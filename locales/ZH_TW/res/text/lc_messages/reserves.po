@@ -1,0 +1,107 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "currency_reserves/buttonText"
+msgstr "購買"
+
+msgid "currency_reserves/description/credit"
+msgstr "《戰車世界》加值帳號的好處"
+
+msgid "currency_reserves/description/freeXP"
+msgstr "X 階加值車輛的好處"
+
+msgid "currency_reserves/description/gold"
+msgstr "「戰車世界 Plus」的好處"
+
+msgid "currency_reserves/header/active"
+msgstr "儲備{{@ style (color #EDE6D9E5)}}每 7 天{{/}}同時打開"
+
+msgid "currency_reserves/header/inactive"
+msgstr "在存入玩家帳號前，暫時存放貨幣的地方。儲備{{@ style (color #EDE6D9E5)}}每 7 天{{/}}同時打開。"
+
+msgid "currency_reserves/inactive/common/description/credit"
+msgstr "《戰車世界》加值帳號"
+
+msgid "currency_reserves/inactive/common/description/freeXP"
+msgstr "X 階加值車輛"
+
+msgid "currency_reserves/inactive/common/description/gold"
+msgstr "戰車世界 Plus"
+
+msgid "currency_reserves/inactive/description/credit"
+msgstr "啟用{{@ style (color #FFE4C0)}}《戰車世界》加值帳號{{/}}，每 7 天獲得多達 {{currency}}"
+
+msgid "currency_reserves/inactive/description/freeXP"
+msgstr "獲得一輛 {{@ style (color #FFE4C0)}}X 階加值{{/}}車輛，每 7 天可獲得多達 {{currency}}"
+
+msgid "currency_reserves/inactive/description/gold"
+msgstr "啟用{{@ style (color #FFE4C0)}}戰車世界 Plus{{/}}，每 7 天獲得多達 {{currency}}"
+
+msgid "currency_reserves/inactive/link/credit"
+msgstr "《戰車世界》加值帳號"
+
+msgid "currency_reserves/inactive/link/gold"
+msgstr "戰車世界 Plus"
+
+msgid "currency_reserves/inactive/text/credit"
+msgstr "只有在啟用{{link}}時，才會補充銀幣儲備"
+
+msgid "currency_reserves/inactive/text/freeXP"
+msgstr "獲得一輛 X 階加值車輛"
+
+msgid "currency_reserves/inactive/text/gold"
+msgstr "只有在啟用「{{link}}」訂閱時，才會補充金幣儲備"
+
+msgid "currency_reserves/notifications/freXP_reserve/button"
+msgstr "前往儲備"
+
+msgid "currency_reserves/notifications/freXP_reserve/description"
+msgstr "您獲得了一輛可在貨幣儲備累積自由經驗的車輛。"
+
+msgid "currency_reserves/notifications/freXP_reserve/title"
+msgstr "在貨幣儲備累積自由經驗！"
+
+msgid "currency_reserves/title/credit"
+msgstr "銀幣儲備"
+
+msgid "currency_reserves/title/freeXP"
+msgstr "自由經驗儲備"
+
+msgid "currency_reserves/title/gold"
+msgstr "金幣儲備"
+
+msgid "currency_reserves/tooltips/freeXP/description"
+msgstr "駕駛 X 階加值車輛參與戰鬥，藉此累積自由經驗並將其存入貨幣儲備。每週一次，累積的所有自由經驗將自動存入您的帳號。"
+
+msgid "currency_reserves/tooltips/freeXP/title"
+msgstr "所有 X 階加值車輛皆可在貨幣儲備累積自由經驗"
+
+msgid "currency_reserves/unavailable"
+msgstr "暫時無法使用"
+
+msgid "currency_reserves/zero"
+msgstr "0"
+
+msgid "rewards/footer"
+msgstr "了解!"
+
+msgid "rewards/title"
+msgstr "貨幣儲備已開啟！"
+
+msgid "rewards/warning/credits/link"
+msgstr "《戰車世界》加值帳號"
+
+msgid "rewards/warning/credits/text"
+msgstr "已暫停累積銀幣。啟用{{link}}以繼續。"
+
+msgid "rewards/warning/freeXP/link"
+msgstr "X 階加值車輛"
+
+msgid "rewards/warning/freeXP/text"
+msgstr "以 {{link}}參與戰鬥以累積更多自由經驗。"
+
+msgid "rewards/warning/gold/link"
+msgstr "戰車世界 Plus"
+
+msgid "rewards/warning/gold/text"
+msgstr "已暫停累積金幣。啟用「{{link}}」以繼續。"

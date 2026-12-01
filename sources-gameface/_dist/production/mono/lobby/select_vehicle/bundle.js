@@ -47,9 +47,9 @@ import {
   Z as U,
   Zt as G,
   _ as W,
-  _t as Z,
-  at as J,
-  b as X,
+  _t as X,
+  at as Z,
+  b as J,
   bn as K,
   ct as Q,
   d as Y,
@@ -104,9 +104,9 @@ import {
   m as Ue,
   n as Ge,
   o as We,
-  p as Ze,
-  r as Je,
-  s as Xe,
+  p as Xe,
+  r as Ze,
+  s as Je,
   t as Ke,
   u as Qe,
 } from "../chunks/vendor.js";
@@ -148,6 +148,7 @@ var Ye = "role",
     rented: "tank_carousel_filter.tooltip.rented.header",
     clanRented: "tank_carousel_filter.tooltip.clanRented.header",
     isCommonProgression: "tank_carousel_filter.tooltip.isCommonProgression.header",
+    freeXpReserve: "tank_carousel_filter.tooltip.freeXpReserve.header",
   },
   rt = {
     type: "vehicleTypes",
@@ -164,6 +165,7 @@ var Ye = "role",
     rented: "rented",
     clanRented: "clanRented",
     isCommonProgression: "isCommonProgression",
+    freeXpReserve: "freeXpReserve",
   },
   it = "isCommonProgression",
   lt = [V.assault, V.universal, V.break, V.sniper, V.scout, V.support],
@@ -173,6 +175,7 @@ var Ye = "role",
     "premium",
     "elite",
     "crystals",
+    "freeXpReserve",
     "canInstallAttachments",
     "own3DStyle",
     "rented",
@@ -206,6 +209,8 @@ function vt(e, t, s, a) {
       return !0;
     case "canInstallAttachments":
       return s.canInstallAttachments;
+    case "freeXpReserve":
+      return s.freeXpReserve;
     case "own3DStyle":
       return a && a.own3DStyle;
     case "event":
@@ -434,7 +439,7 @@ var Ot = (e) => ({ type: "ok", value: e }),
   Rt = (e, t) => ({ type: "error", error: { tag: e, msg: t } }),
   $t = "delete",
   Ht = "import",
-  qt = Xe({
+  qt = Je({
     title: Re(),
     createdAt: Qe(We(), Ge(), Ae(0)),
     modifiedAt: Qe(We(), Ge(), Ae(0)),
@@ -446,10 +451,10 @@ var Ot = (e) => ({ type: "ok", value: e }),
   ),
   Gt = "new",
   Wt = "existing",
-  [Zt, Jt, { Context: Xt }] =
-    (Xe({ id: Qe(Re(), He(1)), playlistState: Oe(Ze([Je(Wt), Je(Gt)])) }),
-    Xe({ title: Re() }),
-    Xe({
+  [Xt, Zt, { Context: Jt }] =
+    (Je({ id: Qe(Re(), He(1)), playlistState: Oe(Xe([Ze(Wt), Ze(Gt)])) }),
+    Je({ title: Re() }),
+    Je({
       titles: Qe(
         Ke(Re()),
         $e((e) => new Set(e)),
@@ -618,7 +623,7 @@ var Ot = (e) => ({ type: "ok", value: e }),
       },
       { useRequires: () => ({ vehicles: Et(), myVehicles: Bt(), filters: wt(), statistic: Pt() }) },
     )),
-  Kt = () => (0, St.useContext)(Xt),
+  Kt = () => (0, St.useContext)(Jt),
   [Qt, Yt] = h("VehiclesInventoryProvider")(
     (e) => {
       const t = e.observableModel.primitives([
@@ -774,10 +779,15 @@ var Ot = (e) => ({ type: "ok", value: e }),
       setAllVehicles: e.createCallback((e) => ({ value: e }), "onIsAllVehiclesChange"),
       select: e.createCallback((e = "") => ({ id: e }), "onSelect"),
     }),
-    { useRequires: () => ({ vehicles: Et(), filters: wt(), statistic: Pt(), playlists: Jt() }) },
+    { useRequires: () => ({ vehicles: Et(), filters: wt(), statistic: Pt(), playlists: Zt() }) },
   ),
   [ss, as, rs] = h()(({ observableModel: e }) => ({
-    ...e.primitives(["isCrystalEarnEnabled", "isDailyMultipliedXpEnabled", "isInfiniteAmmo"]),
+    ...e.primitives([
+      "isCrystalEarnEnabled",
+      "isDailyMultipliedXpEnabled",
+      "isInfiniteAmmo",
+      "isFreeXpReserveEnabled",
+    ]),
   })),
   is = () => (0, St.useContext)(rs.Context),
   ls = (0, St.createContext)(void 0);
@@ -852,7 +862,7 @@ var ns = {
     return (0, cs.jsx)(Me, {
       ...e.tooltip,
       theme: Fe.primary,
-      size: X.extraSmall,
+      size: J.extraSmall,
       className: w(ns.toggle, a && ns.toggle__activated, e.className),
       activated: a,
       onClick: () => {
@@ -905,7 +915,7 @@ function ms(e) {
           event: { field: ut, type: "regular", value: e },
           children: (0, cs.jsx)("div", {
             className: ns.nationWrapper,
-            children: (0, cs.jsx)(J, { className: ns.nationIcon, path: `flags.c_60x40.${e}` }),
+            children: (0, cs.jsx)(Z, { className: ns.nationIcon, path: `flags.c_60x40.${e}` }),
           }),
         },
         e,
@@ -939,7 +949,7 @@ function fs(e) {
     {
       tooltip: { header: e.special, body: e.special },
       event: { field: pt, type: "regular", value: e.special },
-      children: (0, cs.jsx)(J, {
+      children: (0, cs.jsx)(Z, {
         className: w(ns.specialsIcons, "favorite" === e.special && ns.specialsIcons__favorite),
         path: t,
       }),
@@ -955,7 +965,7 @@ function vs() {
   return (0, cs.jsx)(ds, {
     tooltip: { header: it, body: it },
     event: { field: mt, type: "regular", value: it },
-    children: (0, cs.jsx)(J, { className: ns.specialsIcons, path: e }),
+    children: (0, cs.jsx)(Z, { className: ns.specialsIcons, path: e }),
   });
 }
 var gs = Ue(function (e) {
@@ -967,13 +977,18 @@ var gs = Ue(function (e) {
     l = is()?.model,
     o = !l || l.isCrystalEarnEnabled.get(),
     n = !l || l.isDailyMultipliedXpEnabled.get(),
-    c = s.filter(
-      (e) => (0 !== i.length || "rented" !== e) && (n || "bonus" !== e) && (o || "crystals" !== e),
+    c = !!l && l.isFreeXpReserveEnabled.get(),
+    d = s.filter(
+      (e) =>
+        (0 !== i.length || "rented" !== e) &&
+        (n || "bonus" !== e) &&
+        (o || "crystals" !== e) &&
+        (c || "freeXpReserve" !== e),
     );
   return (0, cs.jsxs)("div", {
     className: w(ns.toggleContainer, e.className),
     children: [
-      c.map((e) => (0, cs.jsx)(fs, { imagePath: t.imagesMap?.[e] ?? e, special: e }, e)),
+      d.map((e) => (0, cs.jsx)(fs, { imagePath: t.imagesMap?.[e] ?? e, special: e }, e)),
       r && (0, cs.jsx)(vs, {}),
       e.children,
     ],
@@ -1230,7 +1245,7 @@ function Ps({ value: e, ...t }) {
 var Vs = Ee("IconContainer", "Icon_container_83f4dd0e"),
   Es = Ue(function (e) {
     const t = Yt(),
-      s = Jt().model.byIdUnsafe(e.id);
+      s = Zt().model.byIdUnsafe(e.id);
     ve(void 0 !== s, `Playlist with ${e.id} is not found`);
     const a = t.model.accumulateByIds(s.list).length;
     return s.list.length <= a
@@ -1630,20 +1645,20 @@ var qs = "Item_background_5cb932c1",
   Us = "Item_c5163bf",
   Gs = "Item_base__selected_5f6fcc69",
   Ws = "Item_button_8b3e738d",
-  Zs = "Item_selectedIcon_eb50b3a6",
-  Js = "Item_content_db9841ac",
-  Xs = "Item_title_3edba705",
+  Xs = "Item_selectedIcon_eb50b3a6",
+  Zs = "Item_content_db9841ac",
+  Js = "Item_title_3edba705",
   Ks = "Item_actions_63add2d",
   Qs = le({ container: "Item_alert_31c28fa6", icon: "Item_alertIcon_f872f769" }),
   Ys = Ue(function (e) {
     const { playlist: t } = e,
-      s = Jt(),
+      s = Zt(),
       a = p();
     return (0, cs.jsxs)("div", {
       className: w(Us, s.model.currentId() === e.id && Gs),
       children: [
         (0, cs.jsx)("div", { className: qs }),
-        (0, cs.jsxs)(Z, {
+        (0, cs.jsxs)(X, {
           className: Ws,
           onClick: () => {
             (s.controls.select(e.id), a.close());
@@ -1651,10 +1666,10 @@ var qs = "Item_background_5cb932c1",
           "data-test-id": `playlist-${t.title}`,
           children: [
             (0, cs.jsxs)("span", {
-              className: Js,
+              className: Zs,
               children: [
-                (0, cs.jsx)(Ps, { value: "checked", className: Zs }),
-                (0, cs.jsx)(re, { text: t.title, className: Xs }),
+                (0, cs.jsx)(Ps, { value: "checked", className: Xs }),
+                (0, cs.jsx)(re, { text: t.title, className: Js }),
                 (0, cs.jsx)(Es, { id: e.id, classNames: Qs }),
               ],
             }),
@@ -1715,19 +1730,19 @@ var qs = "Item_background_5cb932c1",
     });
   }),
   ea = Ue(function (e) {
-    const t = Jt().model.byId(e.id);
+    const t = Zt().model.byId(e.id);
     return "ok" === t.type && void 0 !== t.value
       ? (0, cs.jsx)(Ys, { playlist: t.value, id: e.id })
       : null;
   }),
   ta = Ue(function () {
-    const e = Jt(),
+    const e = Zt(),
       t = p();
     return (0, cs.jsxs)("div", {
       className: w(Us, !e.model.currentId() && Gs),
       children: [
         (0, cs.jsx)("div", { className: qs }),
-        (0, cs.jsx)(Z, {
+        (0, cs.jsx)(X, {
           className: Ws,
           onClick: () => {
             (e.controls.select(void 0), t.close());
@@ -1735,7 +1750,7 @@ var qs = "Item_background_5cb932c1",
           "data-test-id": "playlist-AllVehicles",
           children: (0, cs.jsxs)("span", {
             children: [
-              (0, cs.jsx)(Ps, { value: "checked", className: Zs }),
+              (0, cs.jsx)(Ps, { value: "checked", className: Xs }),
               g.resolve("strings").readOrEmpty("pages.titles.allVehicles"),
             ],
           }),
@@ -1748,17 +1763,17 @@ var qs = "Item_background_5cb932c1",
   ra = "Content_trigger_4b0aad5c",
   ia = "Content_triggerText_2dc694b6",
   la = Ue(function () {
-    const e = Jt().model.sortedIds();
+    const e = Zt().model.sortedIds();
     return (0, cs.jsxs)("div", {
       children: [(0, cs.jsx)(ta, {}), e.map((e) => (0, cs.jsx)(ea, { id: e }, e))],
     });
   }),
   oa = Ee("Divider", sa),
   na = Ue(function (e) {
-    const t = Jt(),
+    const t = Zt(),
       s = g.resolve("strings"),
       [a, r] = ye("add");
-    return (0, cs.jsxs)(e.asChild ? W : Z, {
+    return (0, cs.jsxs)(e.asChild ? W : X, {
       className: ra,
       "data-test-id": "createPlaylist",
       onMouseEnter: () => r(!0),
@@ -1771,10 +1786,10 @@ var qs = "Item_background_5cb932c1",
     });
   }),
   ca = function (e) {
-    const t = Jt(),
+    const t = Zt(),
       s = g.resolve("strings"),
       [a, r] = ye("import");
-    return (0, cs.jsxs)(e.asChild ? W : Z, {
+    return (0, cs.jsxs)(e.asChild ? W : X, {
       className: ra,
       "data-test-id": "importPlaylist",
       onClick: t.controls.openImport,
@@ -1923,7 +1938,7 @@ var Ea = Ue(function (e) {
   Ma = "Item_selectedIcon_eb50b3a6",
   Ta = Ue(function (e) {
     const { playlist: t } = e,
-      s = Jt(),
+      s = Zt(),
       a = p(),
       r = i({ body: t.title }),
       [l, o] = Ft(t.title, 20);
@@ -1932,7 +1947,7 @@ var Ea = Ue(function (e) {
       className: w(Ba, s.model.currentId() === e.id && La),
       children: [
         (0, cs.jsx)("div", { className: Da }),
-        (0, cs.jsx)(Z, {
+        (0, cs.jsx)(X, {
           className: Fa,
           onClick: () => {
             (s.controls.select(e.id), a.close());
@@ -1946,20 +1961,20 @@ var Ea = Ue(function (e) {
     });
   }),
   za = Ue(function (e) {
-    const t = Jt().model.byId(e.id);
+    const t = Zt().model.byId(e.id);
     return "ok" === t.type && void 0 !== t.value
       ? (0, cs.jsx)(Ta, { playlist: t.value, id: e.id })
       : null;
   }),
   Aa = Ue(function () {
-    const e = Jt(),
+    const e = Zt(),
       t = p(),
       { model: s, controls: a } = ts();
     return (0, cs.jsxs)("div", {
       className: w(Ba, s.isAllVehicles.get() && !e.model.currentId() && La),
       children: [
         (0, cs.jsx)("div", { className: Da }),
-        (0, cs.jsx)(Z, {
+        (0, cs.jsx)(X, {
           className: Fa,
           onClick: () => {
             (e.controls.select(void 0), a.setAllVehicles(!0), t.close());
@@ -1976,14 +1991,14 @@ var Ea = Ue(function (e) {
     });
   }),
   Oa = Ue(function () {
-    const e = Jt(),
+    const e = Zt(),
       t = p(),
       { model: s, controls: a } = ts();
     return (0, cs.jsxs)("div", {
       className: w(Ba, !s.isAllVehicles.get() && !e.model.currentId() && La),
       children: [
         (0, cs.jsx)("div", { className: Da }),
-        (0, cs.jsx)(Z, {
+        (0, cs.jsx)(X, {
           className: Fa,
           onClick: () => {
             (e.controls.select(void 0), a.setAllVehicles(!1), t.close());
@@ -2013,7 +2028,7 @@ var Ea = Ue(function (e) {
   },
   $a = [25, 25],
   Ha = Ue(function () {
-    const e = Jt().model.sortedIds();
+    const e = Zt().model.sortedIds();
     return (0, cs.jsxs)("div", {
       children: [
         (0, cs.jsx)(Aa, {}),
@@ -2127,9 +2142,9 @@ var Ea = Ue(function (e) {
     });
   },
   Wa = "Filters_toggleContainer_d9b9fbcd",
-  Za = "Filters_typeToggle_e818e249",
-  Ja = "Filters_nationWrapper_752636a8",
-  Xa = "Filters_nationIcon_f766f25f",
+  Xa = "Filters_typeToggle_e818e249",
+  Za = "Filters_nationWrapper_752636a8",
+  Ja = "Filters_nationIcon_f766f25f",
   Ka = "Filters_toggle_3ee9f5ac",
   Qa = "Filters_vehicleLevel_2598a7f7",
   Ya = "Filters_specialsIcons_94a8606c",
@@ -2147,7 +2162,7 @@ function ir(e) {
         {
           tooltip: { header: e, body: et },
           event: { field: dt, type: "regular", value: e },
-          className: Za,
+          className: Xa,
           children: (0, cs.jsx)(O, { type: e, size: O.sizes.x24x24 }),
         },
         e,
@@ -2166,8 +2181,8 @@ function lr(e) {
           event: { field: ut, type: "regular", value: e },
           className: Ka,
           children: (0, cs.jsx)("div", {
-            className: Ja,
-            children: (0, cs.jsx)(J, { className: Xa, path: `flags.c_60x40.${e}` }),
+            className: Za,
+            children: (0, cs.jsx)(Z, { className: Ja, path: `flags.c_60x40.${e}` }),
           }),
         },
         e,
@@ -2203,7 +2218,7 @@ function nr(e) {
       tooltip: { header: e.special, body: e.special },
       event: { field: pt, type: "regular", value: e.special },
       className: Ka,
-      children: (0, cs.jsx)(J, { className: w(Ya, "favorite" === e.special && er), path: t }),
+      children: (0, cs.jsx)(Z, { className: w(Ya, "favorite" === e.special && er), path: t }),
     },
     e.special,
   );
@@ -2506,17 +2521,17 @@ function Ur({ className: e, doubleRow: t, state: s = "inactive", isCornerHidden:
 }
 var Gr = "Background_wotPlus_3cf6035a",
   Wr = "Background_crystal_6112fa42",
-  Zr = "Background_bpBonus_cf76872",
-  Jr = "Background_multiplier_284cda6c",
-  Xr = "Background_flag_beb58b8",
+  Xr = "Background_bpBonus_cf76872",
+  Zr = "Background_multiplier_284cda6c",
+  Jr = "Background_flag_beb58b8",
   Kr = "Background_flag__active_de322c1b",
   Qr = "Background_crystal__limit_61072361",
   Yr = Ee("Favorite", "Background_favorite_d98f92cc", {
     variants: { active: { true: "Background_favorite__active_7f14a6c7" } },
   });
 function ei({ nationId: e, selected: t, active: s, className: a }) {
-  return (0, cs.jsx)(J, {
-    className: w(Xr, t || (s && Kr), a),
+  return (0, cs.jsx)(Z, {
+    className: w(Jr, t || (s && Kr), a),
     path: `hangar.carousel.cards.flags.x400x300.${Te(e)}`,
     position: "top left",
   });
@@ -2544,8 +2559,8 @@ Ue(function ({ vehicle: e, statistic: t, validBP: s, doubleRow: a, classNames: r
       c && (0, cs.jsx)("div", { className: w(Gr, r?.wotPlus) }),
       (0, cs.jsx)(Ur, { state: p, className: r?.proBoostIcon, doubleRow: a, isCornerHidden: d }),
       d && (0, cs.jsx)("div", { className: w(Wr, o && Qr, r?.crystal) }),
-      t?.bpSpecial && s && (0, cs.jsx)("div", { className: w(Zr, r?.bpBonus) }),
-      _ && (0, cs.jsx)("div", { className: Jr }),
+      t?.bpSpecial && s && (0, cs.jsx)("div", { className: w(Xr, r?.bpBonus) }),
+      _ && (0, cs.jsx)("div", { className: Zr }),
     ],
   });
 });
@@ -2899,7 +2914,7 @@ d(
     .addWithProps(Nt, {
       options: { rootId: Li.read((e) => e.select_vehicle.select_vehicle.VehicleFilters("resId")) },
     })
-    .addWithProps(Zt, {
+    .addWithProps(Xt, {
       options: {
         rootId: Li.read((e) => e.select_vehicle.select_vehicle.VehiclePlaylists("resId")),
       },

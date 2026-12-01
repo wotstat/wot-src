@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "크레딧 및 골드 금고 개방!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "통화 금고 개방!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "경합"
 
@@ -2541,6 +2544,9 @@ msgstr "소속 클랜 요새가 중립을 선언했습니다.\n다른 클랜의 
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "사령부 창고에 자원이 %(defResCount)s 추가되었습니다."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "자유 경험치 금고 가득 참: 더 이상 자유 경험치 축적 불가"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "이벤트로 이동"

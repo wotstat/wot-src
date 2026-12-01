@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "bonusName/ny_gp"
+msgstr "禮物硬幣"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "{{date}}為止，每天使用資源來打開方格並獲得禮物。您將能免費\n打開 12 月 31 日的最後一個方格。"
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "資源可透過完成任務來獲得，也能每天從自己或摯友的村鎮中收集，也可能從大箱子中開出。"
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "資源不足"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "在 {{date}}以前使用\n節日大作戰資源打開剩餘的降臨曆方格。"
+
+msgid "notification/nyTerminalToken/title"
+msgstr "禮物發放機代幣已增加"
+
+msgid "notification/ny_gp/title"
+msgstr "禮物硬幣已增加"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}："
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D 配飾"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "隨機聖誕樹顏色"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "銀幣"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "金幣"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "VIII–X 階車輛"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "隨機資源"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "II–V 階加值車輛"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "琥珀石"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "水晶石"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "綠寶石"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "鐵隕石"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "《戰車世界》加值帳號天數"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "隨機裝飾品"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "IX–X 階車輛的 3D 風格"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "大新年箱子"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "每個箱子內有"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "開出清單中物品的機率：{{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "再打開 {{@ style (color #FFE4C0)}}{{count}} 個降臨曆方格{{/}}以獲取此禮物。"
+msgstr[1] "再打開 {{@ style (color #FFE4C0)}}{{count}} 個降臨曆方格{{/}}以獲取此禮物。"
+msgstr[2] "再打開 {{@ style (color #FFE4C0)}}{{count}} 個降臨曆方格{{/}}以獲取此禮物。"
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr "、"
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "未及時領取禮物"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "未獲得"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "獲得進度中的前一個禮物以解鎖。"
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "已獲得"
+
+msgid "purchaseView/cancel"
+msgstr "取消"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "資源可透過完成任務來獲得，\n也能每天從自己或摯友的村鎮中收集，也可能從大箱子中開出。"
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "資源不足"
+
+msgid "purchaseView/open"
+msgstr "打開"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "前往箱子"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "點擊以前往大箱子"
+
+msgid "server_error"
+msgstr "由於技術性原因暫時無法操作。請稍後再試。"

@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=1; plural=0;"
 
 msgid "notifications/count"
-msgstr "x{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "รับรางวัล"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "เลือก"
 
 msgid "notifications/selectVehicles/title"
-msgstr "พาหนะที่มีให้สำหรับปี\nที่ประจำการ"
+msgstr "มีพาหนะให้สำหรับปีที่ประจำการ"
 
 msgid "notifications/tokens/button"
 msgstr "ไปยังร้านค้า"
@@ -40,20 +40,17 @@ msgstr "ดูในโรงรถ"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "ไปยังร้านค้า"
 
-msgid "rewardsView/info"
-msgstr "เพิ่มเติมเกี่ยวกับยศ"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "รางวัลมากขึ้น!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "รางวัลมากขึ้น! ({count})"
+msgstr "รางวัลมากขึ้น! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "มีพาหนะ {{count}} คันให้สำหรับปีที่ประจำการ"
 
-msgid "rewardsView/selection/received"
-msgstr "ได้รับรางวัล"
+msgid "rewardsView/subTitle/info"
+msgstr "คุณใช้เวลาในสนามรบมาพอสมควรแล้ว และเราดีใจที่ได้ร่วมรบไปกับคุณ เพื่อฉลองการเดินทางที่ผ่านมา เราได้เตรียมรางวัลไว้ให้คุณ ขอให้สนุกกับรางวัลเหล่านี้ และขอให้มีการรบสุดยิ่งใหญ่ ยานเกราะทรงพลัง และช่วงเวลาสุดตื่นเต้นอีกมากมายรออยู่ข้างหน้า! ขอให้โชคดีในสนามรบ!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "คุณจะยังได้รับ:"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "ตำนาน"
 
 msgid "rewardsView/subTitle/text"
-msgstr "ได้ยศ {rank}"
+msgstr "ได้ขั้น {{rank}}"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "ยินดีต้อนรับสู่ World of Tanks!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "ปีประจำการ"
+msgstr[1] "ปีประจำการ"
+msgstr[2] "ปีประจำการ"
 
 msgid "rewardsView/textButton/select"
 msgstr "เลือก"
@@ -85,8 +91,14 @@ msgstr "เลือก"
 msgid "rewardsView/title"
 msgstr "ยินดีด้วย!"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "ไปยังการเลือกสาย!"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "x%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "ไปยังรางวัล!"
 
 msgid "specialItem/body"
 msgstr "มอบให้กับเกียรติคุณในการรบ ทันทีที่กิจกรรมจบลง เหรียญที่เหลือทั้งหมดจะถูกลบออกไป"
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10–14 ปี"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 ปี"
+msgstr "15 ปีขึ้นไป"
+
+msgid "tooltip/umg/description/main"
+msgstr "มาคว้ารางวัลประจำปีตามจำนวนปีที่คุณได้ประจำการซึ่งมีทั้งเหรียญ, สิ่งของมีค่าในเกมและยานพิฆาตรถถังเยอรมันระดับ VII คันล่าสุดคือ Jagdpanzer 7 Pfanne"
+
+msgid "tooltip/umg/inactive/text"
+msgstr "การรับไม่มีให้ระหว่างที่คุณอยู่ในหมวดรถถัง, ในคิวเพื่อเข้าร่วมการรบ, กำลังปรับแต่งพาหนะของคุณหรือในห้องฝึกรบ"
+
+msgid "tooltip/umg/title"
+msgstr "รางวัลอันคู่ควร"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "รถถังเบาที่เป็นตำนานมีความคล่องตัวชั้นยอด รถถังคันนี้ทำความเสียหายต่อนาทีได้ดีพอตัวและมีมุมกดกับมุมยกปืนที่ดีทำให้มันสามารถใช้ภูมิประเทศไม่ราบเรียบเป็นที่กำบังในการรบได้"
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "รถถังคันนี้มีปืนลำกล้องใหญ่และมีเกราะที่ใช้ได้ แม้ว่าเกราะจะมีผลกับความคล่องตัวและความว่องไวก็ตาม การควบคุมนั้นอาจจะลำบากเล็กน้อยแต่ก็ทำให้รถถังคันนี้เหมาะกับการวิ่งชนยานรบที่เกราะบางอย่างมาก"
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "รถถังกลางความคล่องตัวปานกลางมีปืนทรงพลังพร้อมมุมกดปืนที่ดีและสามารถเจาะเกราะได้แม้กระทั่งเกราะหน้าของข้าศึกที่มีทรงพลังที่สุด"
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "รถถังเบาอันรวดเร็วที่มีซองกระสุนสี่นัดบรรจุอย่างรวดเร็ว ความคล่องตัวชั้นยอดและความเสียหายต่อเนื่องที่ดีทำให้มันสมบูรณ์แบบสำหรับยุทธวิธีโจมตีโฉบฉวย"
 
 msgid "vehicle/R160_T_50_2"
 msgstr "รถถังเบาสมบูรณ์แบบสำหรับการลาดตระเวนเคลื่อนที่ในทุกช่วง รูปทรงที่เล็กและความเร็วที่สูงของมันทำให้สามารถหลบหลีกกระสุนข้าศึกได้ดีซึ่งจะเป็นการชดเชยให้กับอำนาจการยิงที่ไม่ได้มากนัก"

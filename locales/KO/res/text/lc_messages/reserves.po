@@ -1,0 +1,107 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "currency_reserves/buttonText"
+msgstr "구매"
+
+msgid "currency_reserves/description/credit"
+msgstr "월드 오브 탱크 프리미엄 계정 혜택"
+
+msgid "currency_reserves/description/freeXP"
+msgstr "10단계 프리미엄 전차 혜택"
+
+msgid "currency_reserves/description/gold"
+msgstr "WoT 플러스 혜택"
+
+msgid "currency_reserves/header/active"
+msgstr "금고는 {{@ style (color #EDE6D9E5)}}7일마다{{/}} 동시에 개방됩니다"
+
+msgid "currency_reserves/header/inactive"
+msgstr "통화가 플레이어에게 지급되기 전 임시로 보관되는 공간입니다. 금고는 {{@ style (color #EDE6D9E5)}}7일마다{{/}} 동시에 개방됩니다."
+
+msgid "currency_reserves/inactive/common/description/credit"
+msgstr "월드 오브 탱크 프리미엄 계정"
+
+msgid "currency_reserves/inactive/common/description/freeXP"
+msgstr "10단계 프리미엄 전차"
+
+msgid "currency_reserves/inactive/common/description/gold"
+msgstr "WoT 플러스"
+
+msgid "currency_reserves/inactive/description/credit"
+msgstr "{{@ style (color #FFE4C0)}}월드 오브 탱크 프리미엄 계정{{/}} 활성화 시 7일마다 최대 {{currency}} 획득 가능"
+
+msgid "currency_reserves/inactive/description/freeXP"
+msgstr "{{@ style (color #FFE4C0)}}10단계 프리미엄{{/}} 전차 획득 시 7일마다 최대 {{currency}} 획득 가능"
+
+msgid "currency_reserves/inactive/description/gold"
+msgstr "{{@ style (color #FFE4C0)}}WoT 플러스{{/}} 활성화 시 7일마다 최대 {{currency}} 획득 가능"
+
+msgid "currency_reserves/inactive/link/credit"
+msgstr "월드 오브 탱크 프리미엄 계정"
+
+msgid "currency_reserves/inactive/link/gold"
+msgstr "WoT 플러스"
+
+msgid "currency_reserves/inactive/text/credit"
+msgstr "크레딧 금고는 {{link}} 활성화 시에만 축적됩니다."
+
+msgid "currency_reserves/inactive/text/freeXP"
+msgstr "10단계 프리미엄 전차 획득"
+
+msgid "currency_reserves/inactive/text/gold"
+msgstr "골드 금고는 {{link}} 구독 활성화 시에만 축적됩니다."
+
+msgid "currency_reserves/notifications/freXP_reserve/button"
+msgstr "금고로 이동"
+
+msgid "currency_reserves/notifications/freXP_reserve/description"
+msgstr "통화 금고에 자유 경험치를 축적할 수 있는 전차를 획득했습니다."
+
+msgid "currency_reserves/notifications/freXP_reserve/title"
+msgstr "통화 금고에 자유 경험치를 축적해 보십시오!"
+
+msgid "currency_reserves/title/credit"
+msgstr "크레딧 금고"
+
+msgid "currency_reserves/title/freeXP"
+msgstr "자유 경험치 금고"
+
+msgid "currency_reserves/title/gold"
+msgstr "골드 금고"
+
+msgid "currency_reserves/tooltips/freeXP/description"
+msgstr "10단계 프리미엄 전차로 전투에 참여하여 자유 경험치를 획득하고 자유 경험치 금고에 축적해 보십시오. 일주일에 한 번 축적된 모든 자유 경험치가 계정으로 자동 지급됩니다."
+
+msgid "currency_reserves/tooltips/freeXP/title"
+msgstr "모든 10단계 프리미엄 전차는 자유 경험치 금고에 자유 경험치를 축적합니다."
+
+msgid "currency_reserves/unavailable"
+msgstr "일시적으로 이용 불가"
+
+msgid "currency_reserves/zero"
+msgstr "0"
+
+msgid "rewards/footer"
+msgstr "확인"
+
+msgid "rewards/title"
+msgstr "통화 금고 개방!"
+
+msgid "rewards/warning/credits/link"
+msgstr "월드 오브 탱크 프리미엄 계정"
+
+msgid "rewards/warning/credits/text"
+msgstr "크레딧 축적이 일시 중지되었습니다. {{link}} 활성화 시 축적을 이어갈 수 있습니다."
+
+msgid "rewards/warning/freeXP/link"
+msgstr "10단계 프리미엄 전차"
+
+msgid "rewards/warning/freeXP/text"
+msgstr "자유 경험치를 추가로 축적하려면 {{link}}로 전투에 참여하십시오."
+
+msgid "rewards/warning/gold/link"
+msgstr "WoT 플러스"
+
+msgid "rewards/warning/gold/text"
+msgstr "골드 축적이 일시 중지되었습니다. {{link}} 활성화 시 축적을 이어갈 수 있습니다."

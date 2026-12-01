@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "ขั้นสูงสุดของวิศวกรรมพับกระดาษ ปืนกลยิงเร็วนี้ส่งฝนหนามกระดาษใส่ข้าศึก การเจาะเกราะอาจจะไม่สูงสุดแต่จำนวนกระดาษที่ยิงออกไปนั้นมหาศาลมาก! แรกเริ่มจะแม่นยำแต่ปืนจะค่อยๆเสียความแม่นเมื่อยิงนานขึ้น"
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "ปืนกลพับมาอย่างไร้ที่ติดที่ยิงกระสุนเจาะเกราะได้ดีแต่ช้า สร้างขึ้นด้วยความแม่นยำแห่งศาสตร์การพับกระดาษ มันจะช่วยให้คุณป่นข้าศึกอย่างมีสไตล์"
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "ปืนกระดาษสร้างมาอย่างดีที่ใช้ลูกบอลระเบิดพลังทำลายสูงที่ช้า มันทำความเสียหายมหาศาลและช่วยให้คุณกำจัดข้าศึกได้อย่างสง่างาม"
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "สร้างพายุหิมะโจมตีพื้นที่ระยะประชิดในรัศมี %(ffaf5e_Open)s%(radius)sเมตร%(ffaf5e_Close)s รอบพาหนะของคุณ พายุนี้จะทำความเสียหายในทุกวินาทีและแช่แข็งข้าศึกเป็นเวลา %(ffaf5e_Open)s%(debuffDuration)s วินาที%(ffaf5e_Close)s เป้าหมายที่ถูกแช่แข็งจะไม่สามารถแล่นหรือใช้ความสามารถได้"
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "ยิงลูกบอลกาวที่เจาะเกราะไปยังพื้นที่ที่กำหนด กาวจะค่อยๆทำความเสียหายเรื่อยๆและปิดความสามารถของเป้าหมายทั้งหมดเป็นเวลา %(ffaf5e_Open)s%(duration)s วินาที%(ffaf5e_Close)s กาวสามารถยิงขณะล่องหนได้โดยไม่เปิดเผยตำแหน่งของคุณและทำให้มีประโยชน์อย่างมากกับข้าศึกที่กำลังใช้เดือดดาล"
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "ทำการกำหนดเป้าหมายภายในรัศมี %(ffaf5e_Open)s%(radius)s เมตร%(ffaf5e_Close)s เป็นเวลา %(ffaf5e_Open)s%(duration)s วินาที%(ffaf5e_Close)s เป้าหมายที่ถูกระบุนั้นจะได้รับความเสียหายมากขึ้นและปรากฎให้ทีมตรงข้ามเห็นเสมอและมักถูกโจมตีโดยหุ่นยนต์บ่อยขึ้น"
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "ซ่อมและปลุกใจพันธมิตรทั้งหมดในรัศมี %(ffaf5e_Open)s%(radius)s เมตร%(ffaf5e_Close)sรอบพาหนะของคุณเป็นเวลาช่วงเวลา %(ffaf5e_Open)s%(duration)s%(ffaf5e_Close)s พันธมิตรที่มีขวัญกำลังใจจะบรรจุเร็วขึ้นและแล่นได้เร็วกว่าเดิม"
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "เมื่อคุณต้องการพลังเพิ่มเพื่อหนีจากจุดคับขันหรือพุ่งเข้ากลางการรบ พาหนะของคุณจะกระโดดอย่างรวดเร็วไปยังทิศทางมุมกล้องโดยไม่เสียความเร็ว"
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "ปล่อยขีปนาวุธนำวิถีที่ทำความเสียหายมหาศาลและไล่ตามเป้าหมายจนกระทั่งติดตามต่อไม่ได้หรือพุ่งชนสิ่งกีดขวาง ขีปนาวุธต้องล็อคเข้าเป้าหมาย %(ffaf5e_Open)s%(duration)sวินาที%(ffaf5e_Close)sก่อนที่จะยิงได้"
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "เป็นเวลา %(ffaf5e_Open)s%(duration)s วิ%(ffaf5e_Close)s พาหนะของคุณจะมีเวลาบรรจุ, การหมุนป้อมปืนและกำลังเครื่องยนต์ดีขึ้นแต่ก็จะได้รับความเสียหายในแต่ละวินาที พาหนะของคุณไม่สามารถถูกทำลายได้ในขณะที่ความสามารถยังใช้งานอยู่ ความสามารถนี้สามารถต้านได้ด้วยความสามารถน้ำค้างแข็งของยานจู่โจมหรือความสามารถกาวสำหรับยานขนส่ง"
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "เปิดใช้ตัวเร่งจรวดเป็นเวลา %(ffaf5e_Open)s%(duration)s วินาที%(ffaf5e_Close)s ลดความเสียหายการพุ่งชนที่ได้รับและหยุดการติดตามของขีปนาวุธนำวิถี"
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "เมื่อรถถังกระดาษที่สร้างอย่างดีของคุณถูกยิง ให้ใช้เทปซ่อมด่วนเพราะนี่คืออุปกรณ์ซ่อมชั้นดีที่จะซ่อมตีนตะขาบและชิ้นส่วนและคืนความทนทานเล็กน้อยให้คุณทำการรบต่อได้"
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "ส่งคลื่นไปรอบพื้นที่ที่กำหนด ข้าศึกในพื้นที่จะได้รับความเสียหายเล็กน้อยและถูกระบุเป้าหมายเป็นเวลา %(ffaf5e_Open)s%(duration)s วินาที%(ffaf5e_Close)s เป้าหมายที่ถูกระบุจะได้รับความเสียหายเพิ่มขึ้นและปรากฎให้อีกทีมเห็นเสมอและมักจะถูกหุ่นยนต์โจมตีบ่อยขึ้น"
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "หลังเวลาหน่วงเล็กน้อย คุณจะหายตัวเป็นเวลา %(ffaf5e_Open)s%(duration)sวินาที%(ffaf5e_Close)sในหมอกริ้วกระดาษและไม่สามารถถูกพบได้ ผลนี้จะหมดเมื่อคุณทำการยิง, ได้รับความเสียหายหรือถูกระบุโดยพลุส่องสว่าง กระสุนนัดแรกที่ยิงระหว่างล่องหนจะมีความเสียหายเพิ่มขึ้น"
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "วางป้อมที่จะตรวจจับและโจมตีข้าศึกด้วยตัวเอง คุณสามารถมีป้อมปืนได้ถึงสองป้อมบนรถและวางในแผนที่ได้สูงสุดสองป้อมพร้อมกัน เมื่อคุณวางป้อมที่สาม ป้อมที่วางแรกสุดจะถูกทำลาย"
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "หนามกระดาษ"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "กระสุนกระดาษ"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "ลูกบอลกระดาษ"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "น้ำค้างแข็ง"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "กาว"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "พลุส่องสว่าง"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "รัศมีรักษา"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "กระโดดข้าม"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "ขีปนาวุธ"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "เดือดดาล"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "ระบบเร่ง"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "เทปซ่อมด่วน"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "คลื่น"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "ล่องหน"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "ป้อมปืน"
+
+msgid "abilityTooltip/types/ability"
+msgstr "ความสามารถ"
+
+msgid "abilityTooltip/types/gun"
+msgstr "ปืน"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "คุณยังสามารถได้รับเหรียญของขวัญจากการปฏิบัติภารกิจประจำวันพิเศษสำเร็จในการรบแบบสุ่ม"
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "บทที่ 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "บทที่ 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "บทที่ 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "กำหนดการการบุกฤดูหนาว"
+
+msgid "common/yes"
+msgstr "รับทราบ!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} วัน"
+msgstr[1] "{days} วัน"
+msgstr[2] "{days} วัน"
+
+msgid "duration/hours"
+msgstr "{hours} ชม."
+
+msgid "duration/minutes"
+msgstr "{minutes} นาที"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "ไปยังโรงรถ"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "การบุกฤดูหนาว"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "เกี่ยวกับการบุกฤดูหนาว"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "ทุกรูปแบบ"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "การบุกฤดูหนาว"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "ภารกิจ\nยานจู่โจม"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "ภารกิจ\nยานขนส่ง"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "ภารกิจ\nยานป้องกัน"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "ภารกิจ\nสุ่ม"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "ภารกิจถัดไปมีให้ใน"
+
+msgid "gameBoardView/missionTotal"
+msgstr "ภารกิจ:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "รับทราบ"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "ภารกิจทั้งหมดจะต้องปฏิบัติให้สำเร็จตามลำดับ"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ยานจู่โจม"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "ยานขนส่ง"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "ยานป้องกัน"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "สุ่ม"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "พาหนะระดับ IV-XI การรบแบบสุ่ม"
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "มีภารกิจให้"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "ดูภารกิจที่มีให้สำหรับรูปแบบเกมการบุกฤดูหนาว"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "ภารกิจการบุกฤดูหนาว"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "ดูภารกิจที่มีให้สำหรับการรบแบบสุ่ม"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "ภารกิจสุ่ม"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "คุณได้ปฏิบัติภารกิจทั้งหมดของวันนี้แล้ว โปรดกลับมาในวันพรุ่งนี้"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "ทำได้ดีมาก! คุณได้ผ่านภารกิจทั้งหมดแล้ว"
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "คลิก {T3} เพื่อดูภารกิจที่มีให้ทั้งหมด"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "ดูภารกิจของคุณในการรบแบบสุ่มและรับเหรียญของขวัญ!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "ภารกิจทั้งหมดในการรบแบบสุ่ม นั้นมีไว้สำหรับพาหนะระดับ IV-XI"
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "สุ่ม"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "สัปดาห์"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "ภารกิจยานจู่โจม"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "ภารกิจยานขนส่ง"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "การรบแบบสุ่ม"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "ภารกิจยานป้องกัน"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "คลิก {T1} หรือ {T2} เพื่อดูภารกิจที่มีทั้งหมด!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "เหรียญของขวัญ"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "หาเหรียญของขวัญในการรบอันดุเดือดของแผนที่แนวเทศกาล ปฏิบัติภารกิจให้สำเร็จทั้งในการบุกฤดูหนาวและการรบแบบสุ่มเพื่อเร่งความก้าวหน้าของคุณและปลดล็อครางวัลเฉพาะเมื่อคุณก้าวหน้าไปยังรางวัลมหากาพย์สุดท้ายแล้วเก็บรางวัลโบนัสให้มากขึ้นด้วยรางวัลมอบซ้ำ!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "รูปแบบสองมิติ"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "ชุดติดตั้งสามมิติมหากาพย์"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "ชุดติดตั้งสามมิติหายาก"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "รับ"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "รางวัล"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "คว้ารางวัลทั้งหมดบนแผนที่แล้วปลดล็อคสมบัตมากขึ้นด้วยบัตรรางวัล!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "สำเร็จทั้งหมดแล้ว!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "สำเร็จทั้งหมดแล้ว!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "อยู่ในการรบ"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "ในหน่วยยุทธวิธี"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "ไม่เหมาะสม"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "โจมตีแล้วเข้ายึด"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "แทรกซึมแล้วขโมย"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "ตรวจจับแล้วไล่ล่า"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ยานจู่โจม"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "ยานขนส่ง"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "ยานป้องกัน"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "อยู่ในการรบ"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "ในหน่วยยุทธวิธี"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "เข้าการรบเพื่อหาเหรียญของขวัญ"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "ใช้เหรียญของขวัญเพื่อทำการเดินและรับรางวัล"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "ปฏิบัติภารกิจให้สำเร็จเพื่อรับเหรียญเพิ่มเติม"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "คุณมีเหรียญของขวัญพอที่จะทำการเดินและรับรางวัล"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "เลือกพาหนะเพื่อเข้าร่วมกิจกรรม"
+
+msgid "infoView/backButton"
+msgstr "กลับ"
+
+msgid "infoView/continueButton"
+msgstr "ดำเนินการต่อ"
+
+msgid "infoView/description"
+msgstr "เลือกหนึ่งในสามพาหนะที่เป็นเอกลักษณ์เพื่อเข้าร่วมความรื่นเริงในการบุกฤดูหนาว! คำท้าเฉลิมฉลองและรางวัลที่มีค่ารออยู่ในการรบที่ดุเดือดตั้งแต่{whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} ถึง{whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}"
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "การสะสมเหรียญของขวัญจะเลื่อนรถถังกระดาษของคุณไปบนกระดานการบุกฤดูหนาวและทำให้คุณได้รับรางวัลเฉพาะฉะนั้นอย่าลืมรับรางวัลเหล่านั้นด้วย!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "หาเหรียญของขวัญด้วยการเล่นการบุกฤดูหนาวหรือการรบแบบสุ่ม ภารกิจการบุกฤดูหนาวประจำวันจะมอบรางวัลให้คุณโดยส่วนใหญ่เป็นเหรียญของขวัญอย่าลืมมาปฏิบัติให้สำเร็จให้มากที่สุดเท่าที่คุณจะทำได้!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "ผ่านความก้าวหน้าการบุกฤดูหนาวเพื่อปลดล็อครางวัลมหากาพย์เป็นองค์ประกอบปรับแต่งสามมิติเฉพาะที่จะนำเวทมนตร์ความรื่นเริงมาสู่ทุกการรบ!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "ชนะเกมกระดาน"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "สะสมเหรียญของขวัญ"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "รางวัลมหากาพย์"
+
+msgid "infoView/title"
+msgstr "การบุกฤดูหนาว"
+
+msgid "infoView/toPortal"
+msgstr "รายละเอียดกิจกรรม"
+
+msgid "infoView/toWinterRaid"
+msgstr "ไปยังการบุกฤดูหนาว"
+
+msgid "notification/battleMission/claim/body"
+msgstr "ได้รับเหรียญของขวัญ:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "สำเร็จภารกิจ"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "รับรางวัลแล้ว"
+
+msgid "notification/button/toStyle"
+msgstr "ไปยังรูปแบบ"
+
+msgid "notification/header/itemReceived"
+msgstr "ได้รับ %(itemName)s"
+
+msgid "notification/reward/error"
+msgstr "การดำเนินการทำไม่ได้ชั่วคราว โปรดลองใหม่ภายหลัง"
+
+msgid "tokenTooltip/description/grinch"
+msgstr "เหรียญระลึกนี้เป็นรางวัลที่ใช้ในการปฏิบัติบางภารกิจให้สำเร็จ"
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "สกุลเงินพิเศษใช้ในการก้าวหน้าผ่านกิจกรรมการบุกฤดูหนาว คว้าเหรียญของขวัญด้วยการเล่นและปฏิบัติภารกิจในการบุกฤดูหนาวและการรบแบบสุ่มให้สำเร็จ"
+
+msgid "tokenTooltip/name/grinch"
+msgstr "เหรียญการบุกฤดูหนาว"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "เหรียญของขวัญ"

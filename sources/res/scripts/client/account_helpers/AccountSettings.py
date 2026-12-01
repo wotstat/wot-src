@@ -354,10 +354,12 @@ VEH_SKILL_TREE_POPUP_SHOWN = b'vehSkillTreePopupShown'
 VEH_SKILL_TREE_RECORDED_NOFITICATION_NODE = b'vehSkillTreeRecordedNotificationNode'
 VEH_SKILL_TREE_PRESTIGE_GLARE_SHOWN = b'vehSkillTreePrestigeGlareShown'
 VEH_SKILL_TREE_INTRO_SHOWN = b'vehSkillTreeIntroShown'
+OTG_EVENT_BANNER_ANIMATION_SHOWN = b'OTGEventBannerAnimationShown'
 PERSONAL_MISSION_3 = b'PERSONAL_MISSION_3'
 PERSONAL_MISSION_4 = b'PERSONAL_MISSION_4'
 CHALLENGES_START_SEEN_NOTIFICATION = b'challengesStartSeenNotification'
 CHALLENGES_REMINDER_SEEN_NOTIFICATION = b'challengesReminderSeenNotification'
+OWNS_FREE_XP_VEHICLE_NOTIFICATION = b'ownsFreeXPVehicleNotification'
 HANGAR_VIEW_SETTINGS = b'hangarView'
 HANGAR_KEY_BINDINGS = b'hangarKeyBindings'
 
@@ -405,9 +407,8 @@ class HolidayOps(object):
     HO_CELEBRITY_DAY_QUESTS_COMPLETED_MASK = b'HOCelebrityDayQuestsCompletedMask'
     HO_GUEST_ACTIVITY_SHOWN = b'HOGuestActivityShown'
     HO_MAX_LEVEL_MESSAGE_CLOSE = b'HOMaxLevelMessageClose'
-    HO_DOG_PAGE_VISITED = b'HODogPageVisited'
+    HO_SACK_OWNER_PAGE_VISITED = b'HOSackOwnerPageVisited'
     HO_MARKET_PLACE_PAGE_VISITED = b'HOMarketPlaceVisited'
-    HO_CAT_PAGE_VISITED = b'HOCatPageVisited'
     HO_FRIENDS_BANNER_SHOWN = b'HOFriendsBannerShown'
     HO_NO_FRIENDS_PAGE_RESET_TIME = b'HONoFriendsPageResetTime'
     HO_REWARD_KIT_OPEN = b'HORewardKitOpen'
@@ -418,6 +419,9 @@ class HolidayOps(object):
     HO_LAST_SEEN_NO_FRIENDS_NOTIFY_TIME = b'lastSeenNoFriendsNotifyTime'
     HO_BANNER_FIRST_APPEARANCE_TIMESTAMP = b'bannerFirstAppearanceTimestamp'
     HO_SOMETHING_VISITED_TIMESTAMP = b'somethingVisitedTimestamp'
+    HO_IS_HEADQUARTER_VISITED = b'isHeadquarterVisited'
+    IS_MARKETPLACE_TUTORIAL_VISITED = b'isMarketplaceTutorialVisited'
+    MARKETPLACE_BANNER_VISIBLE = b'marketplaceBannerVisible'
 
 
 class StrongholdEvent(object):
@@ -433,6 +437,13 @@ class ResourceWell(object):
     NOTIFICATIONS = b'resourceWellNotifications'
     IS_BANNER_FIRST_APPEARANCE_SEEN = b'isBannerFirstAppearanceSeen'
     FIRST_BANNER_ENTERING_MADE = b'firstBannerEnteringMade'
+
+
+class SeniorityAwards(object):
+    SETTINGS = b'seniorityAwardsSettings'
+    IS_BANNER_FIRST_APPEARANCE_SEEN = b'isBannerFirstAppearanceSeen'
+    FIRST_BANNER_ENTERING_MADE = b'firstBannerEnteringMade'
+    IS_WELCOME_SCREEN_SHOWN = b'isWelcomeScreenShown'
 
 
 class OptionalDevicesAssistant(object):
@@ -585,7 +596,8 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                                      b'role_LT_universal': False, 
                                      b'role_LT_scout': False, 
                                      b'role_LT_support': False, 
-                                     b'role_SPG': False}, 
+                                     b'role_SPG': False, 
+                                     b'freeXpReserve': False}, 
                  CAROUSEL_FILTER_3: {b'own3DStyle': False, 
                                      b'canInstallAttachments': False}, 
                  CAROUSEL_FILTER_CLIENT_1: {b'searchNameVehicle': b'', 
@@ -642,7 +654,8 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                                             b'role_LT_universal': False, 
                                             b'role_LT_scout': False, 
                                             b'role_LT_support': False, 
-                                            b'role_SPG': False}, 
+                                            b'role_SPG': False, 
+                                            b'freeXpReserve': False}, 
                  RANKED_CAROUSEL_FILTER_3: {b'own3DStyle': False, 
                                             b'canInstallAttachments': False}, 
                  RANKED_CAROUSEL_FILTER_CLIENT_1: {b'searchNameVehicle': b'', 
@@ -683,7 +696,8 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                                             b'favorite': False, 
                                             b'bonus': False, 
                                             b'crystals': False, 
-                                            b'battleRoyale': True}, 
+                                            b'battleRoyale': True, 
+                                            b'freeXpReserve': False}, 
                  ROYALE_CAROUSEL_FILTER_CLIENT_1: {b'searchNameVehicle': b'', 
                                                    b'clanRented': False}, 
                  EPICBATTLE_CAROUSEL_FILTER_1: {b'ussr': False, 
@@ -737,7 +751,8 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                                                 b'role_LT_universal': False, 
                                                 b'role_LT_scout': False, 
                                                 b'role_LT_support': False, 
-                                                b'role_SPG': False}, 
+                                                b'role_SPG': False, 
+                                                b'freeXpReserve': False}, 
                  EPICBATTLE_CAROUSEL_FILTER_3: {b'own3DStyle': False, 
                                                 b'canInstallAttachments': False}, 
                  EPICBATTLE_CAROUSEL_FILTER_CLIENT_1: {b'level_8': True, 
@@ -785,7 +800,6 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                                             b'favorite': False, 
                                             b'bonus': False, 
                                             b'crystals': False, 
-                                            b'newYear': False, 
                                             b'role_HT_assault': False, 
                                             b'role_HT_break': False, 
                                             b'role_HT_support': False, 
@@ -801,7 +815,8 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                                             b'role_LT_universal': False, 
                                             b'role_LT_scout': False, 
                                             b'role_LT_support': False, 
-                                            b'role_SPG': False}, 
+                                            b'role_SPG': False, 
+                                            b'freeXpReserve': False}, 
                  MAPBOX_CAROUSEL_FILTER_3: {b'own3DStyle': False, 
                                             b'canInstallAttachments': False}, 
                  MAPBOX_CAROUSEL_FILTER_CLIENT_1: {b'searchNameVehicle': b'', 
@@ -858,7 +873,8 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                                                 b'role_LT_universal': False, 
                                                 b'role_LT_scout': False, 
                                                 b'role_LT_support': False, 
-                                                b'role_SPG': False}, 
+                                                b'role_SPG': False, 
+                                                b'freeXpReserve': False}, 
                  FUN_RANDOM_CAROUSEL_FILTER_3: {b'own3DStyle': False, 
                                                 b'canInstallAttachments': False}, 
                  FUN_RANDOM_CAROUSEL_FILTER_CLIENT_1: {b'searchNameVehicle': b'', 
@@ -914,7 +930,8 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                                            b'role_LT_universal': False, 
                                            b'role_LT_scout': False, 
                                            b'role_LT_support': False, 
-                                           b'role_SPG': False}, 
+                                           b'role_SPG': False, 
+                                           b'freeXpReserve': False}, 
                  COMP7_CAROUSEL_FILTER_3: {b'own3DStyle': False, 
                                            b'canInstallAttachments': False}, 
                  COMP7_CAROUSEL_FILTER_CLIENT_1: {b'searchNameVehicle': b'', 
@@ -970,7 +987,8 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                                                  b'role_LT_universal': False, 
                                                  b'role_LT_scout': False, 
                                                  b'role_LT_support': False, 
-                                                 b'role_SPG': False}, 
+                                                 b'role_SPG': False, 
+                                                 b'freeXpReserve': False}, 
                  COMP7_LIGHT_CAROUSEL_FILTER_3: {b'own3DStyle': False, 
                                                  b'canInstallAttachments': False}, 
                  COMP7_LIGHT_CAROUSEL_FILTER_CLIENT_1: {b'searchNameVehicle': b'', 
@@ -1387,7 +1405,7 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                   FUN_RANDOM_PROGRESSION: {}, SHOW_DEMO_ACC_REGISTRATION: False, 
                   IS_CUSTOMIZATION_INTRO_VIEWED: False, 
                   CUSTOMIZATION_STYLE_ITEMS_VISITED: (set()), 
-                  CUSTOMIZATION_TABS_VISITED: (set([539, 546, 521, 508, 591, 709, 710])), 
+                  CUSTOMIZATION_TABS_VISITED: (set([543, 550, 525, 512, 595, 713, 714])), 
                   (OptionalDevicesAssistant.SELECTED_PRESET): 0, 
                   OPT_DEVICE_TAB_VISITED: {}, (BattleMatters.BATTLE_MATTERS_SETTINGS): {(BattleMatters.BATTLES_COUNT_WITHOUT_PROGRESS): 0, 
                                                             (BattleMatters.QUEST_IDX_FOR_LAST_UPDATED_PROGRESS): 0, 
@@ -1435,9 +1453,8 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                                           (HolidayOps.HO_GUEST_ACTIVITY_SHOWN): False, 
                                           (HolidayOps.HO_GIFT_MACHINE_BUY_TOKEN_VISITED): False, 
                                           (HolidayOps.HO_MAX_LEVEL_MESSAGE_CLOSE): False, 
-                                          (HolidayOps.HO_DOG_PAGE_VISITED): False, 
+                                          (HolidayOps.HO_SACK_OWNER_PAGE_VISITED): False, 
                                           (HolidayOps.HO_MARKET_PLACE_PAGE_VISITED): None, 
-                                          (HolidayOps.HO_CAT_PAGE_VISITED): False, 
                                           (HolidayOps.HO_FRIENDS_BANNER_SHOWN): False, 
                                           (HolidayOps.HO_NO_FRIENDS_PAGE_RESET_TIME): 0, 
                                           (HolidayOps.HO_SACK_INFO_VISITED): False, 
@@ -1451,9 +1468,15 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                                           (HolidayOps.HO_LAST_SEEN_FRIENDS_NOTIFY_TIME): (-1), 
                                           (HolidayOps.HO_LAST_SEEN_NO_FRIENDS_NOTIFY_TIME): (-1), 
                                           (HolidayOps.HO_BANNER_FIRST_APPEARANCE_TIMESTAMP): 0, 
-                                          (HolidayOps.HO_SOMETHING_VISITED_TIMESTAMP): 0}, 
+                                          (HolidayOps.HO_SOMETHING_VISITED_TIMESTAMP): 0, 
+                                          (HolidayOps.HO_IS_HEADQUARTER_VISITED): False, 
+                                          (HolidayOps.IS_MARKETPLACE_TUTORIAL_VISITED): False, 
+                                          (HolidayOps.MARKETPLACE_BANNER_VISIBLE): True}, 
                   (ResourceWell.SETTINGS): {(ResourceWell.FIRST_BANNER_ENTERING_MADE): (set()), 
                                             (ResourceWell.IS_BANNER_FIRST_APPEARANCE_SEEN): (set())}, 
+                  (SeniorityAwards.SETTINGS): {(SeniorityAwards.FIRST_BANNER_ENTERING_MADE): (set()), 
+                                               (SeniorityAwards.IS_BANNER_FIRST_APPEARANCE_SEEN): (set()), 
+                                               (SeniorityAwards.IS_WELCOME_SCREEN_SHOWN): (set())}, 
                   PERSONAL_MISSION_3: {(PersonalMission3.INTRO): False, 
                                        (PersonalMission3.INTRO_OP_8): False, 
                                        (PersonalMission3.INTRO_OP_9): False, 
@@ -1518,7 +1541,8 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                        OPEN_BUNDLE_NOTIFICATIONS: {OPEN_BUNDLE_START_SHOWN: (set()), 
                                                    OPEN_BUNDLE_REMINDER_SHOWN: (set())}, 
                        CHALLENGES_START_SEEN_NOTIFICATION: (set()), 
-                       CHALLENGES_REMINDER_SEEN_NOTIFICATION: (set())}, 
+                       CHALLENGES_REMINDER_SEEN_NOTIFICATION: (set()), 
+                       OWNS_FREE_XP_VEHICLE_NOTIFICATION: False}, 
    KEY_SESSION_SETTINGS: {STORAGE_VEHICLES_CAROUSEL_FILTER_1: {b'ussr': False, 
                                                                b'germany': False, 
                                                                b'usa': False, 
@@ -1694,7 +1718,8 @@ DEFAULT_VALUES = {KEY_FILTERS: {STORE_TAB: 0,
                   EXCHANGE_XP_RATE_DISCOUNT_ANIMATION_SHOWED: (set()), 
                   VEH_SKILL_TREE_HINT_SHOWN: {}, VEH_SKILL_TREE_POPUP_SHOWN: (set()), 
                   VEH_SKILL_TREE_RECORDED_NOFITICATION_NODE: {}, VEH_SKILL_TREE_PRESTIGE_GLARE_SHOWN: (set()), 
-                  VEH_SKILL_TREE_INTRO_SHOWN: False}, 
+                  VEH_SKILL_TREE_INTRO_SHOWN: False, 
+                  OTG_EVENT_BANNER_ANIMATION_SHOWN: False}, 
    KEY_BATTLE_HINTS: {}, KEY_NEWBIE_HINTS: {}}
 MOUSE_SENSITIVITY_CONTROL_MODE_PATHS = {(CONTROLS.MOUSE_ARCADE_SENS): b'arcadeMode/camera/sensitivity', 
    (CONTROLS.MOUSE_SNIPER_SENS): b'sniperMode/camera/sensitivity', 
@@ -1742,7 +1767,7 @@ def _recursiveStep(defaultDict, savedDict, finalDict):
 
 class AccountSettings(object):
     onSettingsChanging = Event.Event()
-    version = 108
+    version = 110
     settingsCore = dependency.descriptor(ISettingsCore)
     __cache = {b'login': None, b'section': None}
     __sessionSettings = {b'login': None, b'section': None}
@@ -2706,6 +2731,28 @@ class AccountSettings(object):
                     keySettings = AccountSettings._readSection(section, KEY_SETTINGS)
                     adventCalendarDefaultSection = DEFAULT_VALUES[KEY_SETTINGS][AdventCalendar.SETTINGS].copy()
                     keySettings.write(AdventCalendar.SETTINGS, _pack(adventCalendarDefaultSection))
+
+            if currVersion < 109:
+                obsoleteUIFlags = (b'NYDailyQuestsVisited', b'NYGiftMachineBuyTokenVisited', b'NYSackInfoVisited', b'NYSackInfoLastSelected', b'NYResourceCollectingAvailable', b'NYResourceFriendsCollectingAvailable', b'NYCelebrityDayQuestsVisitedMask', b'NYCelebrityDayQuestsCompletedMask', b'NYCelebrityAdvQuestsVisitedMask', b'NYCelebrityAdvQuestsCompletedMask', b'NYGuestActivityShown', b'NYMaxLevelMessageClose', b'NYDogPageVisited', b'NYMarketPlaceVisited', b'NYCatPageVisited', b'NYFriendsBannerShown', b'NYNoFriendsPageResetTime', b'NYRewardKitOpen', b'NYGiftMachineHintVisible', b'NYChallengeLastQuestCompletionCount')
+                staleSettings = (
+                 b'lastSeenCollectingNotifyTime', b'lastSeenFriendsNotifyTime', b'lastSeenNoFriendsNotifyTime',
+                 HolidayOps.SETTINGS, LAST_LOGGED_SERVER_DAY)
+                for _, section in _filterAccountSection(ads):
+                    uiFlags = AccountSettings._readSection(section, KEY_UI_FLAGS)
+                    for obsoleteKey in obsoleteUIFlags:
+                        if uiFlags.has_key(obsoleteKey):
+                            uiFlags.deleteSection(obsoleteKey)
+
+                    accSettings = AccountSettings._readSection(section, KEY_SETTINGS)
+                    for staleKey in staleSettings:
+                        if accSettings.has_key(staleKey):
+                            accSettings.deleteSection(staleKey)
+
+            if currVersion < 110:
+                for _, section in _filterAccountSection(ads):
+                    accSettings = AccountSettings._readSection(section, KEY_SETTINGS)
+                    if accSettings.has_key(b'grinch_key'):
+                        accSettings.deleteSection(b'grinch_key')
 
             ads.writeInt(b'version', AccountSettings.version)
         return

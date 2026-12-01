@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "bonusName/ny_gp"
+msgstr "ギフト・コイン"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "{{date}}までは、「天然リソース」を使ってカレンダーの扉を開けるオプションが用意されています。\n最後の1枚にあたる12月31日の扉は無料で開けることができます。"
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "「天然リソース」は自分やフレンドの「ビレッジ」で採掘できるほか、「デイリーミッション」を達成した際や「大きなボックス」を開封した際にも手に入ります。"
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "天然リソース不足"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "{{date}}までであれば、アドベント・カレンダーの残りの扉を「天然リソース」で開けることができます。"
+
+msgid "notification/nyTerminalToken/title"
+msgstr "ターミナル・トークンを入手"
+
+msgid "notification/ny_gp/title"
+msgstr "ギフト・コインを入手"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D付属品"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "ランダム・ツリーカラー"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "クレジット"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "ゴールド"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Tier VIII～X車輌"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "天然リソース (種類はランダム)"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "プレミアム車輌 (Tier II～V)"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "ウォームアンバー"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "ロッククリスタル"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "ピュアエメラルド"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "メテオアイアン"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "WoTプレミアムアカウント"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "デコレーション (種類はランダム)"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "Tier IX～X車輌専用の3Dスタイル"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "大きなニューイヤーボックス"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "どのボックスにも収録されているアイテム"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "リストにあるアイテムのドロップ率: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "こちらのギフトを入手するには、{{@ style (color #FFE4C0)}}カレンダーの扉をあと{{count}}枚{{/}}開ける必要があります。"
+msgstr[1] "こちらのギフトを入手するには、{{@ style (color #FFE4C0)}}カレンダーの扉をあと{{count}}枚{{/}}開ける必要があります。"
+msgstr[2] "こちらのギフトを入手するには、{{@ style (color #FFE4C0)}}カレンダーの扉をあと{{count}}枚{{/}}開ける必要があります。"
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr "、"
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "ギフトの受け取り期間が終了しています。"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "未取得"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "アンロックするには、まず進捗にある前のギフトを受け取る必要があります。"
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "入手済み"
+
+msgid "purchaseView/cancel"
+msgstr "キャンセル"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "「天然リソース」は自分やフレンドの「ビレッジ」で採掘できるほか、\n「デイリーミッション」を達成した際や「大きなボックス」を開封した際にも手に入ります。"
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "天然リソース不足"
+
+msgid "purchaseView/open"
+msgstr "開ける"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "ボックスへ"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "「大きなボックス」に移動"
+
+msgid "server_error"
+msgstr "こちらの操作は技術的理由により一時的に実行できません。時間をおいて再度お試しください。"

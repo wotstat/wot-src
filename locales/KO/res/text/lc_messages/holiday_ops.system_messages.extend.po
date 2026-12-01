@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "숨겨진 마을 풍경 장식을 모두 찾았습니다."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "축하합니다!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "할인 적용 오류: 서버 오류가 발생했습니다."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "할인 적용 오류: 해당 전차에 이미 할인이 적용되어 있습니다."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "할인 적용 오류: 이미 구매한 전차입니다."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "할인 적용 오류: 해당 전차에 적용할 할인을 찾을 수 없습니다."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "할인 적용 오류: 적용할 할인을 찾을 수 없습니다."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "%(vehName)s 전차에 %(discount)s%% 할인 적용 완료"
+
+msgid "holidayOps/bought/credits"
+msgstr "크레딧 소모: %(count)s"
+
+msgid "holidayOps/bought/gold"
+msgstr "골드 소모: %(count)s"
+
+msgid "holidayOps/bought/header"
+msgstr "구매 완료"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "구매 오류: 자원이 부족합니다."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "오류: 일시적으로 구매할 수 없습니다."
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "구매 오류: 서비스를 일시적으로 이용할 수 없습니다."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "연말연시 작전 숙련 임무를 모두 완료하였습니다."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "연말연시 작전 숙련 임무 완료: %(count)s / %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "연말연시 작전 임무를 모두 완료하였습니다."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "숙련 보상 구매 가격 %(discount)s%% 할인"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "연말연시 작전 임무 완료: %(count)s / %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "%(name)s 전차장 추가"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "자판기 활성화 오류: 서버 오류가 발생했습니다."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "자판기 활성화 중 오류가 발생했습니다. 이전 작업이 완료될 때까지 기다려 주십시오."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "자판기 활성화 오류: 서버 오류가 발생했습니다."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "자판기 활성화 오류: 서버 오류가 발생했습니다."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "토큰 구매 중 오류가 발생했습니다. 토큰 개수가 올바르지 않습니다."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "토큰 구매 중 오류가 발생했습니다. 자원 유형이 올바르지 않습니다."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "토큰 구매 중 오류가 발생했습니다. 자원이 부족합니다."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "자판기 활성화 오류: 서버 오류가 발생했습니다."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "토큰 구매 중 오류가 발생했습니다. 구매 기능을 일시적으로 사용할 수 없습니다."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "자원 수집 완료"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "자원 수집 오류: 서비스를 일시적으로 이용할 수 없습니다."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "자원이 변환되었습니다.\n소모: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "자원 변환"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "자원 변환 오류: 서비스를 일시적으로 이용할 수 없습니다."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "자원이 변환되었습니다.\n획득: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "자원 변환"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "연말연시 차고 장식 단계 상승에 따른 보상 획득 중 오류가 발생했습니다."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "소모: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "선물 자판기 토큰 구매: %(count)s개"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "장식 적용 오류: 서버 오류가 발생했습니다."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "보상이 포함된 패키지를 구매했습니다."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "패키지 구매 중 오류가 발생했습니다. 구매 기능을 일시적으로 사용할 수 없습니다."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "축하합니다!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "%(petName)s 구매를 완료했습니다."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "%(style)s 3D 스타일 구매를 완료했습니다."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "%(vehName)s 구매를 완료했습니다."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "행사장 단계가 상승했습니다. 현재 %(level)s단계입니다. 새로운 행사장 장식 %(items)s개를 보상으로 획득했습니다."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "크리스마스트리 단계가 상승했습니다. 현재 %(level)s단계입니다. 새로운 크리스마스트리 장식 %(items)s개를 보상으로 획득했습니다."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "전시물 단계가 상승했습니다. 현재 %(level)s단계입니다. 새로운 전시물 장식 %(items)s개를 보상으로 획득했습니다."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "단계 상승 중 오류가 발생했습니다."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "축하합니다!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "행사장이 최고 단계에 도달했습니다."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "크리스마스트리가 최고 단계에 도달했습니다."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "전시물이 최고 단계에 도달했습니다."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "보상 획득"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "연말연시 작전 기간에 친구에게서 수집한 자원에 따른 보상입니다."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "보상 획득"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "보상 획득 중 오류가 발생했습니다.\n작업을 일시적으로 수행할 수 없습니다."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "호박: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "수정: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "에메랄드: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "운철: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "%(setName)s 구매가 완료되었습니다."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "기술적인 문제로 구매할 수 없습니다. 나중에 다시 시도해 주십시오."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "구매 불가"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "든든 패키지"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "실속 패키지"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "풍성 패키지"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "환상 패키지"

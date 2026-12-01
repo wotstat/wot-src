@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "added/attachment"
+msgstr "3D付属品"
+
+msgid "added/battle_bonus_x5"
+msgstr "EXP5倍ミッション: %(amount)s"
+
+msgid "added/credits"
+msgstr "クレジット: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "特訓修了証: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "搭乗員EXP3倍ミッション: %(amount)s"
+
+msgid "added/crystal"
+msgstr "ボンズ: %(amount)s"
+
+msgid "added/currencies"
+msgstr "ゲーム内通貨"
+
+msgid "added/emblem"
+msgstr "徽章「%(element_name)s」"
+
+msgid "added/equipment"
+msgstr "拡張パーツ"
+
+msgid "added/gold"
+msgstr "ゴールド: %(amount)s"
+
+msgid "added/inscription"
+msgstr "銘刻「%(element_name)s」"
+
+msgid "added/medal"
+msgstr "勲章「%(element_name)s」"
+
+msgid "added/pm_token"
+msgstr "一連のミッション"
+
+msgid "added/premium"
+msgstr "WoTプレミアムアカウント: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "プレミアム車輌"
+
+msgid "added/projectionDecal"
+msgstr "デカール「%(element_name)s」"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (%(days)s日間)"
+
+msgid "added/slots"
+msgstr "スロット:"
+
+msgid "added/style"
+msgstr "2Dスタイル「%(element_name)s」"
+
+msgid "added/universalManual"
+msgstr "汎用教本: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "車輌"
+
+msgid "added/vehiclesRented"
+msgstr "プレミアム車輌のレンタル"
+
+msgid "addedCollector/badge"
+msgstr "バッジ「%(element_name)s」"
+
+msgid "addedCollector/medal"
+msgstr "勲章「%(element_name)s」"
+
+msgid "addedCollector/stripe"
+msgstr "IGNストライプ「%(element_name)s」"
+
+msgid "additionReward/title"
+msgstr "他に受け取った報酬"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "勲章「{name}」"
+
+msgid "awardNameTemplate/stripe"
+msgstr "IGNストライプ「{name}」"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "他に受け取った報酬"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "了解!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "一連のミッション"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "報酬を入手!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "さらなる報酬!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "ボーナス報酬"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}プレミアム車輌{gold_Close}&nbsp;を入手!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "了解!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "さらなる報酬!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "さらなる車輌!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "別のルートを選択"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "ショップへ"
+
+msgid "awards/branchReward/title"
+msgstr "ルートの全車輌を入手!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "了解!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "さらなる報酬!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "おめでとうございます"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "あなたこそ真の{gold_Open}コレクターです!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "あなたはアカウント登録以来、長きにわたって戦車戦に励み、すべてのTier VI～X車輌の研究と購入を完了されました。よってその戦車兵としての真摯な姿勢と情熱をたたえ、ここに表彰いたします。真のコレクターに相応しい報酬をお受け取りください!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "入手する車輌ルートを選択"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "車輌ルート:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "入手する車輌ルートを選択"
+
+msgid "branchSelection/claimButton/text"
+msgstr "報酬を入手"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "こちらの国家のすべての対象車輌はすでにガレージに所有しています。"
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "報酬を入手"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "イベントの詳細を確認できます。"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "あとで選択"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "手に入る報酬:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value)輌"
+msgstr[1] "%(value)輌"
+msgstr[2] "%(value)輌"
+
+msgid "branchSelection/title"
+msgstr "然るべき報酬の無料ルート"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "別のルートを選択"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "ルート選択"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "リストにあるすべての車輌をすでに所有しています"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "入手する車輌ルートを選択"
+
+msgid "equipmentSet/rewards/label"
+msgstr "拡張パーツセット (%(count)s基)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "拡張パーツセット"
+
+msgid "introPage/button/confirm"
+msgstr "報酬を入手"
+
+msgid "introPage/button/youtube"
+msgstr "イベント概要"
+
+msgid "introPage/content/section1/description"
+msgstr "選択した車輌ルートのTier VI～X車輌を即座に受け取ることができます。ただし、すでに所有している車輌は対象外です。"
+
+msgid "introPage/content/section1/title"
+msgstr "車輌ルート"
+
+msgid "introPage/content/section2/description"
+msgstr "選択した車輌は全モジュールが研究済みで手に入るほか、すぐに戦闘に出撃できるよう必要なリソースやアイテムも合わせて受け取ることができます。"
+
+msgid "introPage/content/section2/title"
+msgstr "戦闘準備"
+
+msgid "introPage/content/section3/description"
+msgstr "12月3日より後にゲームに登録した新規プレイヤーは、さらにもうひとつ車輌ルートを選んで受け取ることができます。"
+
+msgid "introPage/content/section3/title"
+msgstr "新兵へのボーナス"
+
+msgid "introPage/deadline"
+msgstr "受け取り期限: %(datetime)"
+
+msgid "introPage/title"
+msgstr "『WoT 2.0』記念ギフトを再配布!"
+
+msgid "nations/china"
+msgstr "中国"
+
+msgid "nations/czech"
+msgstr "チェコスロバキア"
+
+msgid "nations/france"
+msgstr "フランス"
+
+msgid "nations/germany"
+msgstr "ドイツ"
+
+msgid "nations/italy"
+msgstr "イタリア"
+
+msgid "nations/japan"
+msgstr "日本"
+
+msgid "nations/poland"
+msgstr "ポーランド"
+
+msgid "nations/sweden"
+msgstr "スウェーデン"
+
+msgid "nations/uk"
+msgstr "イギリス"
+
+msgid "nations/usa"
+msgstr "アメリカ"
+
+msgid "nations/ussr"
+msgstr "ソ連"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "こちらの車輌はイベントの対象外です"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Tier %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "入手不可"
+
+msgid "notification/claimButton/text"
+msgstr "報酬を入手"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "小隊やトレーニングルームに参加していたり、戦闘待機中の場合は利用できません。"
+
+msgid "notification/title"
+msgstr "然るべき報酬として\n無料で車輌ルートを丸ごと入手できます!"
+
+msgid "rewardCompensation/button/label"
+msgstr "了解!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "ショップへ"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "トークンはショップで好きな報酬と交換できます"
+
+msgid "rewardCompensation/subTitle"
+msgstr "おめでとうございます"
+
+msgid "rewardCompensation/text"
+msgstr "あなたはアカウント登録以来、長きにわたって戦車の研究に励み、すべてのTier VI～X車輌の研究と購入を終えられました。よってその戦車兵としての真摯な姿勢と情熱を称え、ここに表彰します。今後とも、変わらぬご愛顧を賜りますようお願い申し上げます。"
+
+msgid "rewardCompensation/title"
+msgstr "輝かしき栄誉"
+
+msgid "rewardReceived/title"
+msgstr "報酬を入手しました"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "キャンセル"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "報酬を入手"
+
+msgid "selectionConfirm/description"
+msgstr "一度選択すると後で変更することはできません"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "「%(branchName)」ルートの%(count)輌を入手しますか?"
+msgstr[1] "「%(branchName)」ルートの%(count)輌を入手しますか?"
+msgstr[2] "「%(branchName)」ルートの%(count)輌を入手しますか?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr "、"
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}}はすでにガレージに所有しているため対象外となり、その補償もありません"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}}はすでにガレージに所有しているため対象外となり、その補償もありません"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "無料の技術ツリー研究ルート"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "好きな国家のTier VI～X車輌の研究ルートを丸ごと無料でガレージに追加できます。道中の車輌を1輌ずつ研究することなく、さらに強力な車輌へと続く道を切り拓く絶好の機会です!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "無料の技術ツリー研究ルート"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}ミッション{whiteSpanish_Close}の{whiteSpanish_Open}挑戦期限: %(month)s%(day)s日{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "パーソナルリザーブ30個"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "WoTプレミアムアカウント30日間"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "搭乗員EXP3倍ミッション30回分"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "EXP5倍ミッション30回分"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "一連のミッションに挑戦できるようになります。達成報酬は以下の通りです。"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "一連のミッション"
+
+msgid "tooltips/event_banner/description"
+msgstr "アップデート2.0の記念ギフトを見逃した皆さんのために、『WoT』史上最も豪華な報酬を再び配布します! さらに然るべき報酬の一環として、もうひとつ無料で車輌ルートを受け取ることができます。"
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "小隊やトレーニングルームに参加していたり、車輌のカスタマイズ中、戦闘待機中の場合は利用できません。"
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "イベント期間残り{{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "『WoT 2.0』報酬"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "今年の「然るべき報酬」には、Tier VI～Xの技術ツリー研究ルートが丸ごと1本含まれています。受け取り期限は次回ゲームアップデートまでとなっています。"
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "技術ツリー研究ルートの受け取り期限: {{timer}}"

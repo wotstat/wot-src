@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "added/attachment"
+msgstr "เพิ่มชุดติดตั้งสามมิติ:"
+
+msgid "added/battle_bonus_x5"
+msgstr "เพิ่มภารกิจประสบการณ์ x5: %(amount)s"
+
+msgid "added/credits"
+msgstr "เงิน: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "เพิ่มคำสั่งฝึกใหม่: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "เพิ่มภารกิจประสบการณ์พลรถถัง x3: %(amount)s"
+
+msgid "added/crystal"
+msgstr "พันธบัตร: %(amount)s"
+
+msgid "added/currencies"
+msgstr "เพิ่มสกุลเงิน:"
+
+msgid "added/emblem"
+msgstr "เพิ่มตราสัญลักษณ์ %(element_name)s"
+
+msgid "added/equipment"
+msgstr "เพิ่มอุปกรณ์:"
+
+msgid "added/gold"
+msgstr "ทอง: %(amount)s"
+
+msgid "added/inscription"
+msgstr "เพิ่มคำจารึก %(element_name)s"
+
+msgid "added/medal"
+msgstr "เพิ่มเหรียญตรา %(element_name)s เข้ามา"
+
+msgid "added/pm_token"
+msgstr "เพิ่มชุดภารกิจเข้ามา"
+
+msgid "added/premium"
+msgstr "เพิ่มวันบัญชีพิเศษ WoT เข้ามา: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "เพิ่มพาหนะพิเศษเข้ามา:"
+
+msgid "added/projectionDecal"
+msgstr "เพิ่มลวดลาย %(element_name)s"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (เป็นเวลา %(days)s วัน)"
+
+msgid "added/slots"
+msgstr "เพิ่มช่องเข้ามา:"
+
+msgid "added/style"
+msgstr "เพิ่มรูปแบบสองมิติ %(element_name)s"
+
+msgid "added/universalManual"
+msgstr "เพิ่มคู่มือสากลเข้ามา: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "เพิ่มพาหนะเข้ามา:"
+
+msgid "added/vehiclesRented"
+msgstr "เพิ่มพาหนะพิเศษสำหรับช่วงเช่า:"
+
+msgid "addedCollector/badge"
+msgstr "เพิ่ม %(element_name)s เข้ามา"
+
+msgid "addedCollector/medal"
+msgstr "เพิ่มเหรียญตรา %(element_name)s เข้ามา"
+
+msgid "addedCollector/stripe"
+msgstr "เพิ่มแพรแถบ %(element_name)s เข้ามา"
+
+msgid "additionReward/title"
+msgstr "และยังได้รับ:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "เหรียญตรา: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "แพรแถบ: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "และยังได้รับ:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "รับทราบ!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "ชุดภารกิจ"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "ได้รับรางวัลแล้ว!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "รางวัลมากขึ้น!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "รางวัลโบนัส"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "ได้รับ{gold_Open}พาหนะพิเศษ{gold_Close}&nbsp;แล้ว!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "รับทราบ!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "รางวัลมากขึ้น!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "พาหนะมากขึ้น!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "เลือกสายอื่น"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "ไปยังร้านค้า"
+
+msgid "awards/branchReward/title"
+msgstr "ได้รับสายแล้ว!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "รับทราบ!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "รางวัลมากขึ้น!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "ยินดีด้วย"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "คุณเป็น {gold_Open}นักสะสม!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "คุณได้วิจัยและซื้อพาหนะระดับ VI-X ทั้งหมดแล้วซึ่งถือว่าเป็นสิ่งที่ไม่น่าเชื่ออย่างมาก ความอุทิศตนและความหลงไหลของคุณในตัวเกมนั้นเป็นสิ่งที่น่าชื่นชมอย่างยิ่ง เพื่อเป็นเครื่องหมายความชื่นชมของเรา ทางเราก็ขอทำการมอบตำแหน่งนักสะสมให้คุณ โปรดใช้มันอย่างภาคภูมิใจเพราะคุณคู่ควรกับมัน!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "เลือกสายเพื่อรับ"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "สาย:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "เลือกสายผังวิทยาการเพื่อรับ"
+
+msgid "branchSelection/claimButton/text"
+msgstr "รับรางวัล"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr " พาหนะที่มีทั้งหมดของประเทศนี้อยู่ในโรงรถของคุณแล้ว"
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "รับรางวัล"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "คลิกเพื่อเรียนรู้เกี่ยวกับกิจกรรมดังกล่าว"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "เลือกภายหลัง"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "คุณจะได้รับ:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "พาหนะ %(value) คัน"
+msgstr[1] "พาหนะ %(value) คัน"
+msgstr[2] "พาหนะ %(value) คัน"
+
+msgid "branchSelection/title"
+msgstr "สายพาหนะที่คู่ควรฟรีให้คุณ"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "เลือกสายอื่น"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "การเลือกสาย"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "คุณมีพาหนะทั้งหมดจากรายการนี้แล้ว"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "เลือกสายเพื่อรับ"
+
+msgid "equipmentSet/rewards/label"
+msgstr "ชุดอุปกรณ์ (%(count)s อัน)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "ชุดอุปกรณ์:"
+
+msgid "introPage/button/confirm"
+msgstr "รับรางวัล"
+
+msgid "introPage/button/youtube"
+msgstr "เกี่ยวกับรางวัล"
+
+msgid "introPage/content/section1/description"
+msgstr "พาหนะระดับ VI-X จากสายที่คุณเลือกไว้จะได้รับการวิจัยและมอบให้บัญชีของคุณยกเว้นคคันที่คุณมีอยุ่แล้ว"
+
+msgid "introPage/content/section1/title"
+msgstr "สายผังวิทยาการ"
+
+msgid "introPage/content/section2/description"
+msgstr "คุณจะได้รับชิ้นส่วนทั้งหมดของพาหนะที่คุณเลือกเอาไว้รวมไปถึงทรัพยากรการรบจำนวนมาก"
+
+msgid "introPage/content/section2/title"
+msgstr "พร้อมออกรบ"
+
+msgid "introPage/content/section3/description"
+msgstr "ถ้าคุณเข้าเล่นเกมหลังวันที่ 3 ธันวาคมคุณสามารถเลือกสายเพิ่มเติมเพื่อรับได้"
+
+msgid "introPage/content/section3/title"
+msgstr "สายสำหรับผู้เล่นใหม่"
+
+msgid "introPage/deadline"
+msgstr "รับรางวัลภายใน %(datetime)"
+
+msgid "introPage/title"
+msgstr "รางวัล WOT 2.0 กลับมาแล้ว!"
+
+msgid "nations/china"
+msgstr "จีน"
+
+msgid "nations/czech"
+msgstr "เชคโกสโลวาเกีย"
+
+msgid "nations/france"
+msgstr "ฝรั่งเศส"
+
+msgid "nations/germany"
+msgstr "เยอรมนี"
+
+msgid "nations/italy"
+msgstr "อิตาลี"
+
+msgid "nations/japan"
+msgstr "ญี่ปุ่น"
+
+msgid "nations/poland"
+msgstr "โปแลนด์"
+
+msgid "nations/sweden"
+msgstr "สวีเดน"
+
+msgid "nations/uk"
+msgstr "อังกฤษ"
+
+msgid "nations/usa"
+msgstr "สหรัฐฯ"
+
+msgid "nations/ussr"
+msgstr "โซเวียต"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "พาหนะนี้ไม่สามารถได้รับในช่วงกิจกรรมนี้"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "ระดับ: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "ไม่มีให้"
+
+msgid "notification/claimButton/text"
+msgstr "รับรางวัล"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "เนื้อหานี้ไม่มีให้ระหว่างที่คุณอยู่ในหมวดรถถัง, ในคิวเพื่อเข้าร่วมการรบหรือในห้องฝึกรบ"
+
+msgid "notification/title"
+msgstr "คว้าสาย\nอันคู่ควรฟีของคุณกัน!"
+
+msgid "rewardCompensation/button/label"
+msgstr "รับทราบ!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "ไปยังร้านค้า"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "นำเหรียญของคุณมาแลกเป็นรางวัลจากร้านค้า"
+
+msgid "rewardCompensation/subTitle"
+msgstr "ยินดีด้วย"
+
+msgid "rewardCompensation/text"
+msgstr "คุณได้มาถึงหลักชัยสำคัญอันไม่น่าเชื่อด้วยการสะสมพาหนะวิจัยได้ระดับ VI-X ทุกคัน ความมุ่งมั่นและแน่วแน่ของคุณให้กับเกมนั้นทำให้คุณเป็นตำนานที่แท้จริงของ World of Tanks ขอขอบคุณสำหรับการมาเป็นส่วนหนึ่งของชุมชนของเรา"
+
+msgid "rewardCompensation/title"
+msgstr "ความสำเร็จอันยิ่งใหญ่!"
+
+msgid "rewardReceived/title"
+msgstr "ได้รับรางวัล"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "ยกเลิก"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "รับรางวัล"
+
+msgid "selectionConfirm/description"
+msgstr "คุณจะไม่สามารถเปลี่ยนการเลือกของคุณได้หลังจากการยืนยัน"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "คว้าพาหนะ %(count) คันจากสาย %(branchName)?"
+msgstr[1] "คว้าพาหนะ %(count) คันจากสาย %(branchName)?"
+msgstr[2] "คว้าพาหนะ %(count) คันจากสาย %(branchName)?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} อยู่ในโรงรถของคุณแล้วและจะไม่มอบหรือทำการชดเชยให้"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} อยู่ในโรงรถของคุณแล้วและจะไม่มอบหรือทำการชดเชยให้"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "สายผังวิทยาการฟรี"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "เพิ่มทั้งสายของพาหนะระดับ VI-X ของประเทศที่คุณเลือกได้เข้าโรงรถของคุณได้ฟรี มาเปิดเส้นทางไปสู่ยานเกราะที่ทรงพลังมากกว่าเดิมโดยไม่ต้องทำการวิจัยพาหนะใดๆไปตลอดสาย!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "สายผังวิทยาการฟรี"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}ภารกิจ{whiteSpanish_Close}นั้นมีให้{whiteSpanish_Open}จนถึง%(day)s%(month)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 กำลังสำรองส่วนตัว"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 วันบัญชีพิเศษ WoT"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 ภารกิจประสบการณ์พลรถถัง x3"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 ภารกิจประสบการณ์ x5"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "ทำให้เข้าถึงชุดภารกิจพร้อมด้วยรางวัลเพิ่มเติมเมื่อผ่านได้:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "ชุดภารกิจ"
+
+msgid "tooltips/event_banner/description"
+msgstr "มาคว้ารางวัลที่ใหญ่ที่สุดในประวัติศาสตร์ของ WoT ถ้าคุณพลาดมันไปในช่วงอัพเดต 2.0! คุณยังสามารถได้รับสายผังวิทยาการเพิ่มฟรีในฐานะส่วนหนึ่งของรางวัลอันคู่ควร"
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "เนื้อหานี้ไม่มีให้ระหว่างที่คุณอยู่ในหมวดรถถัง, ในคิวเพื่อเข้าร่วมการรบ, กำลังปรับแต่งพาหนะของคุณหรือในห้องฝึกรบ"
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "กิจกรรมมีให้ {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "รางวัล WoT 2.0"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "รางวัลอันคู่ควรของปีนี้จะเป็นผังวิทยาการสาย VI-X แบบเต็มที่มีให้จนถึงอัพเดตเกมถัดไป"
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "สายผังวิทยาการสามารถรับได้ภายใน: {{timer}}"

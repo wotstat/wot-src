@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "แขกรับเชิญจะทำบางอย่างกับสิ่งของที่คุณนำมาให้"
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "ของประดับงดงามสำหรับหมู่บ้านเฉลิมฉลองของคุณ"
+
+msgid "activityReward/tooltip/body/story"
+msgstr "เรื่องราวอันน่าประทับใจที่ Steve อยากจะแบ่งปันให้คุณ"
+
+msgid "activityReward/tooltip/header/action"
+msgstr "การดำเนินการ"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "การตกแต่งหมู่บ้าน"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "เรื่องราว"
+
+msgid "allTown/defaultHangar"
+msgstr "ใช้ทรัพยากรเพื่อเพิ่มขั้นต้นคริสต์มาส, งานเทศกาลและการติดตั้งต่างๆของคุณ"
+
+msgid "allTown/hello"
+msgstr "ยินดีต้อนรับ!"
+
+msgid "allTown/maxLevel"
+msgstr "หมู่บ้านของคุณได้ยกระดับถึงขั้นสูงสุดแล้ว ขอให้สนุกกับความงดงามบนหน้าจอของคุณ!"
+
+msgid "applyDiscountWindow/infoText"
+msgstr "เลือกพาหนะระดับ %(level)s เพื่อใช้ส่วนลด %(discount)s%% รายการจะไม่แสดงพาหนะที่มีการใช้ส่วนลดเดียวกันหรือมากกว่าไปแล้ว"
+
+msgid "applyDiscountWindow/title"
+msgstr "เลือกพาหนะระดับ %(level)s"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "ไปยังภารกิจ"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "ไปยังภารกิจ"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "ไปยังจตุรัสของเพื่อนคุณ"
+
+msgid "backButton/NyFriendsView"
+msgstr "ไปยังเพื่อน"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "ไปยังเครื่องแจก"
+
+msgid "backButton/NyGladeView"
+msgstr "ไปยังจัตุรัส"
+
+msgid "backButton/NyInfoView"
+msgstr "ไปยังกิจกรรม"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "ไปยังร้านค้า"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "ไปยังรางวัล"
+
+msgid "backButton/capitalizedLabel"
+msgstr "กลับ"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %(value)%"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลาน้อยกว่า 1 วันแต่คุณสามารถเก็บคำจารึกเอาไว้ได้!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลาน้อยกว่า 1 วันแต่คุณสามารถเก็บลวดลายเอาไว้ได้!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "ชุดองค์ประกอบปรับแต่งสำหรับแชฟฟี่จะมีให้เป็นเวลาน้อยกว่า 1 วันแต่คุณสามารถเก็บรูปแบบสองมิติเอาไว้ได้!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลาน้อยกว่า 1 วันแต่คุณสามารถเก็บของอื่นๆเอาไว้ได้!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลา {{daysCount}} วันเท่านั้นแต่คุณสามารถเก็บคำจารึกเอาไว้ได้!"
+msgstr[1] "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลา {{daysCount}} วันเท่านั้นแต่คุณสามารถเก็บคำจารึกเอาไว้ได้!"
+msgstr[2] "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลา {{daysCount}} วันเท่านั้นแต่คุณสามารถเก็บคำจารึกเอาไว้ได้!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลา {{daysCount}} วันเท่านั้นแต่คุณสามารถเก็บลวดลายเอาไว้ได้!"
+msgstr[1] "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลา {{daysCount}} วันเท่านั้นแต่คุณสามารถเก็บลวดลายเอาไว้ได้!"
+msgstr[2] "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลา {{daysCount}} วันเท่านั้นแต่คุณสามารถเก็บลวดลายเอาไว้ได้!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลา {{daysCount}} วันเท่านั้นแต่คุณสามารถเก็บรูปแบบสองมิติเอาไว้ได้!"
+msgstr[1] "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลา {{daysCount}} วันเท่านั้นแต่คุณสามารถเก็บรูปแบบสองมิติเอาไว้ได้!"
+msgstr[2] "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลา {{daysCount}} วันเท่านั้นแต่คุณสามารถเก็บรูปแบบสองมิติเอาไว้ได้!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลา {{daysCount}} วันเท่านั้นแต่คุณสามารถเก็บของอื่นๆเอาไว้ได้!"
+msgstr[1] "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลา {{daysCount}} วันเท่านั้นแต่คุณสามารถเก็บของอื่นๆเอาไว้ได้!"
+msgstr[2] "ชุดองค์ประกอบปรับแต่งสำหรับเฟอร์ดินานด์จะมีให้เป็นเวลา {{daysCount}} วันเท่านั้นแต่คุณสามารถเก็บของอื่นๆเอาไว้ได้!"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "ชุดองค์ประกอบปรับแต่งขั้นสูงและ {{amount}} คำจารึก"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "ชุดองค์ประกอบปรับแต่งชั้นยอดและ {{amount}} ลวดลาย"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "ชุดองค์ประกอบปรับแต่งและรูปแบบสองมิติอันไม่น่าเชื่อ"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "ชุดองค์ประกอบปรับแต่ง, ชุดติดตั้งสามมิติ, รูปแบบสองมิติอันไม่น่าเชื่อและอีกมาก!"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "ถุงนี้กำลังทำงานอยู่"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "ถุงปกติจะมอบหนึ่งในสิ่งของต่อไปนี้:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "แต่ละถุงปรับปรุงจะมอบหนึ่งในสิ่งของต่อไปนี้:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "แต่ละถุงยอดเยี่ยมจะมอบหนึ่งในสิ่งของต่อไปนี้:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "แต่ละถุงสุดเจ๋งจะมอบหนึ่งในสิ่งของต่อไปนี้:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "แต่ละถุงไม่น่าเชื่อจะมอบสิ่งของดังต่อไปนี้ให้:"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "ชุดสินค้าพื้นฐาน"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "ชุดสินค้าปรับปรุง"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "ชุดสินค้าชั้นเยี่ยม"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "ชุดสินค้าสุดเจ๋ง"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "ชุดสินค้าไม่น่าเชื่อ"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "ซื้อชุดสินค้าปรับปรุงเพื่อปลดล็อคชุดสินค้าชั้นเยี่ยม"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "ซื้อชุดสินค้าชั้นเยี่ยมเพื่อปลดล็อคชุดสินค้าสุดเจ๋ง"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "ซื้อชุดสินค้าสุดเจ๋งเพื่อปลดล็อคชุดสินค้าไม่น่าเชื่อ"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "ซื้อชุดสินค้าปรับปรุง"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "ซื้อชุดสินค้าชั้นเยี่ยม"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "ซื้อชุดสินค้าสุดเจ๋ง"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "ไปยังงาน"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "ซื้อ"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "ยกเลิก"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "ซื้อ %(questId)sอัน?"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "ราคา:"
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "ไปยังงาน"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "ใช้งาน"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "ยกเลิก"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "ใช้ส่วนลด {{@ style (color $color)}}{{percent}}%{{/}} กับ {{vehicleIcon}}{{vehicleName}}?"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "มอบให้สำหรับการผ่าน {{@ style (color $color)}}ทั้งสอง{{/}} ภารกิจในด่านคำท้าปฏิบัติการวันหยุด"
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "มอบให้สำหรับการผ่าน {{@ style (color $color)}}หนึ่ง{{/}} ภารกิจในด่านคำท้าปฏิบัติการวันหยุด"
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "เก็บ {{missionsAmount}} เพื่อเพิ่มความก้าวหน้าปฏิบัติการวันหยุด 2026!"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "เก็บเพื่อมก้าวหน้าในคำท้าปฏิบัติการวันหยุด"
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "ผนึกความเชี่ยวชาญ"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "ผนึกคำท้า"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "รับทราบ!"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "ไปยังรูปแบบ"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "ได้รับรางวัลสำหรับการรับทรัพยากรจากเพื่อนสนิท"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "ได้รับรางวัลสำหรับการรับทรัพยากรจากเพื่อนสนิท%(whiteSpanish_Open)s%(numberOfRewards)s ครั้ง%(whiteSpanish_Close)s"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "ยินดีด้วย!"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "ไปยังรางวัล"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s ทรัพยากร"
+msgstr[1] "%(amount)s ทรัพยากร"
+msgstr[2] "%(amount)s ทรัพยากร"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "และ"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "จำเป็นต้องมีสำหรับ {{@ style (color $color)}} ระดับ {{level}}{{/}}: {{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "คุณมีขั้นงานเทศกาลสูงสุดแล้ว"
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "คุณมีขั้นต้นคริสต์มาสสูงสุดแล้ว"
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "คุณมีขั้นการติดตั้งสูงสุดแล้ว"
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "เข้ากองบัญชาการ ปฏิบัติภารกิจและงานมอบหมายของ Steve ให้สำเร็จแล้วรับรางวัล\n\nคุณจะได้รับโบนัสเศรษฐกิจสำหรับการปฏิบัติงานมอบหมายของ Steve สำเร็จ"
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "เพิ่มขั้นงานเทศกาลเพื่อเพิ่มขั้นบรรยากาศเฉลิมฉลอง แต่ละขั้นใหม่งานเทศกาลที่คุณไต่ถึงจะปลดล็อคช่องงานเทศกาลใหม่และรับของประดับในแต่ละช่องงานเทศกาล"
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "ปรับปรุงต้นคริสต์มาสเพื่อเพิ่มขั้นบรรยากาศเฉลิมฉลอง สำหรับแต่ละขั้นต้นคริสต์มาสที่คุณไต่ถึง คุณจะได้ปลดล็อคช่องต้นคริสต์มาสใหม่และรับของประดับสำหรับแต่ละช่อง (ยกเว้นในช่องสี)"
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "เพิ่มขั้นการติดตั้งเพื่อเพิ่มขั้นบรรยากาศเฉลิมฉลอง แต่ละขั้นการติดตั้งใหม่ที่คุณไต่ถึงคุณจะปลดล็อคช่องการติดตั้งใหม่และรับของประดับอันสำหรับแต่ละช่อง"
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "ใช้ทรัพยากรเพื่อผ่านงานมอบหมาย, เพิ่มระดับต้นคริสต์มาส, งานเทศกาลและการติดตั้งต่างๆและการดำเนินการอื่นๆ{{br}} คุณสามารถสะสม {{@ style (color $color)}} {{collectAmount}} ทรัพยากร{{/}}ของแต่ละชนิดได้หนึ่งครั้งต่อวัน{{br}} ถ้าคุณพลาดไปหนึ่งวันหรือมากกว่า คุณจะสามารถเก็บได {{@ style (color $color)}} {{collectAmountExtra}} ทรัพยากร{{/}}ของแต่ละชนิด ทรัพยากรนั้นจะชดเชยให้กับ {{@ style (color $color)}}หนึ่ง {{/}} วันที่ขาดไปเท่านั้น"
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "คุณได้เก็บทรัพยากรทั้งหมดที่มีให้ในหมู่บ้านของปีนี้แล้ว!{{br}} มาดูวิธีการอื่นในการหาทรัพยากรเพิ่มเติมกัน"
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "งานเทศกาล"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "ต้นคริสต์มาส"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "การติดตั้ง"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "ทรัพยากร"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "กองบก."
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "บ้านของสตีฟ"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "ยังไม่ถึงขั้น"
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "ขั้น %(currentLvl)sของ %(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "มีให้สำหรับชุดสะสม"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "สะสมไว้"
+
+msgid "customizations/inscription"
+msgstr "คำจารึก %(name)s"
+
+msgid "customizations/projectionDecal"
+msgstr "ลวดลาย %(name)s"
+
+msgid "customizations/style"
+msgstr "รูปแบบสองมิติ %(name)s"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "รับทราบ!"
+
+msgid "dailyQuests/info/description"
+msgstr "ในช่วงปฏิบัติการวันหยุด คุณจะได้รับ{{@ style (color $color)}}ทรัพยากร{{/}}{{@ style (color $color)}}กิจกรรม{{/}}{{@ style (color $color)}}แบบสุ่ม{{/}}สำหรับการผ่านภารกิจประจำวันปกติและโบนัส นอกเหนือจากรางวัลอื่นๆที่มี ภารกิจปกติหนึ่งภารกิจจะปรับไม่ได้และมีให้ปฏิบัติในทุกๆวัน"
+
+msgid "dailyQuests/info/title"
+msgstr "ทรัพยากรสุ่มสำหรับภารกิจประจำวัน"
+
+msgid "decorationTypes/air_balloon"
+msgstr "ลูกบอลลูนลมร้อน"
+
+msgid "decorationTypes/attraction"
+msgstr "เครื่องเล่น"
+
+msgid "decorationTypes/ball"
+msgstr "จี้ห้อย"
+
+msgid "decorationTypes/bridge"
+msgstr "ทางส่งน้ำใหญ่"
+
+msgid "decorationTypes/castle"
+msgstr "เนเบลเบิร์ก"
+
+msgid "decorationTypes/color_fir"
+msgstr "สี"
+
+msgid "decorationTypes/exposition"
+msgstr "วิทยาศาสตร์และวิทยาการ"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "ชิงช้าสวรรค์"
+
+msgid "decorationTypes/floor"
+msgstr "ของขวัญ"
+
+msgid "decorationTypes/garland_fair"
+msgstr "พู่แขวน: งานเทศกาล"
+
+msgid "decorationTypes/garland_fir"
+msgstr "พู่แขวน: ต้นคริสต์มาส"
+
+msgid "decorationTypes/garland_installation"
+msgstr "พู่แขวน: งานติดตั้ง"
+
+msgid "decorationTypes/gift"
+msgstr "ของประดับใต้ต้นไม้"
+
+msgid "decorationTypes/ground_light"
+msgstr "ไฟประดับเล็ก"
+
+msgid "decorationTypes/hanging"
+msgstr "จี้ห้อย"
+
+msgid "decorationTypes/house_decoration"
+msgstr "บ้าน"
+
+msgid "decorationTypes/house_lamp"
+msgstr "ไฟประดับเล็ก"
+
+msgid "decorationTypes/kiosk"
+msgstr "แผงลอย"
+
+msgid "decorationTypes/kitchen"
+msgstr "ครัว"
+
+msgid "decorationTypes/pavilion"
+msgstr "ศาลาสวน"
+
+msgid "decorationTypes/pyro"
+msgstr "ดอกไม้ไฟ"
+
+msgid "decorationTypes/random"
+msgstr "ชนิดของประดับแบบสุ่ม"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "ถ้วยแมว"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "หมวกแมว"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "เตียงแมว"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "ของเล่นแมว"
+
+msgid "decorationTypes/sculpture"
+msgstr "รูปสลัก"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "ไฟรูปสลัก"
+
+msgid "decorationTypes/snow_item"
+msgstr "งานสลักหิมะ"
+
+msgid "decorationTypes/snowman"
+msgstr "มนุษย์หิมะ"
+
+msgid "decorationTypes/street_garland"
+msgstr "พู่แขวนนอก"
+
+msgid "decorationTypes/table"
+msgstr "โต๊ะ"
+
+msgid "decorationTypes/top"
+msgstr "ของประดับยอดไม้"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "จี้ห้อย"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "ของประดับใต้ต้นไม้"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "พู่แขวน"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "ไฟประดับเล็ก"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "ครัว"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "สุ่ม"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "รูปสลัก"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "ไฟประดับรูปสลัก"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "โต้ะ"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "ของประดับยอดไม้"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "พู่แขวนนอก"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "สีสันจะไม่มีผลกับขั้นของบรรยากาศการเฉลิมฉลอง"
+
+msgid "decorations/tooltip/notaffect"
+msgstr "ของประดับไม่มีผลกับขั้นบรรยากาศเฉลิมฉลอง"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "ในการปลดล็อคสิ่งของนี้ให้ซื้อชุดสินค้าปรับปรุงก่อน"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "ในการปลดล็อคสิ่งของนี้ให้ซื้อชุดสินค้าชั้นยอดก่อน"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "ในการปลดล็อคสิ่งของนี้ให้ซื้อชุดสินค้าสุดเจ๋งก่อน"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "ในการปลดล็อคสิ่งของนี้ ให้ซื้อชุดสินค้าปรับปรุงไม่น่าเชื่อ"
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "สิ่งของเช่านี้จะมีให้เป็นเวลา {{@ style (color $color)}} {{daysCount}} วัน {{/}} หลังจากนั้นมันจะถูกลบออกจากบัญชีของคุณโดยไม่มีการชดเชยใดๆ"
+msgstr[1] "สิ่งของเช่านี้จะมีให้เป็นเวลา {{@ style (color $color)}} {{daysCount}} วัน {{/}} หลังจากนั้นมันจะถูกลบออกจากบัญชีของคุณโดยไม่มีการชดเชยใดๆ"
+msgstr[2] "สิ่งของเช่านี้จะมีให้เป็นเวลา {{@ style (color $color)}} {{daysCount}} วัน {{/}} หลังจากนั้นมันจะถูกลบออกจากบัญชีของคุณโดยไม่มีการชดเชยใดๆ"
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "สิ่งของเช่านี้จะมีให้เป็นเวลา {{@ style (color $color)}} น้อยกว่า 1 วัน {{/}} หลังจากนั้นมันจะถูกลบออกจากบัญชีของคุณโดยไม่มีการชดเชยใดๆ"
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(decorationType)s จาก %(setName)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "ได้รับจากปฏิทินเตรียมฉลอง"
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "ได้รับจากกล่องของขวัญใหญ่"
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "ได้รับจากการยกระดับงานเทศกาล"
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "ได้รับจากการยกระดับต้นคริสต์มาส"
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "ได้รับจากการยกระดับการติดตั้ง"
+
+msgid "decorations/tooltip/source/guest"
+msgstr "ได้รับจากการปฏิบัติงานมอบหมายบางอย่างของ Steve สำเร็จ"
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "ได้รับจากถุงของเฟอร์ดินานด์"
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "มันสามารถได้รับจากปฏิทินเตรียมฉลอง"
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "สามารถได้รับจากกล่องของขวัญใหญ่และวางเอาไว้ในช่องที่กำหนด"
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "สีนี้สามารถได้รับจากปฏิทินเตรียมฉลอง"
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "สีสันสำหรับต้นคริสต์มาสของคุณสามารถได้รับจากกล่องของขวัญใหญ่"
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "เพิ่มขั้นของเขตของประดับเพื่อปลดล็อคช่องใหม่และรับของประดับใหม่ตามกลุ่ม ใช้มรกตบริสุทธิ์เพื่อปรับปรุงงานเทศกาล"
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "เพิ่มขั้นของเขตของประดับเพื่อปลดล็อคช่องใหม่และรับของประดับใหม่ตามกลุ่มยกเว้นกลุ่มสี ใช้หินคริสตัลเพื่อปรับปรุงต้นคริสต์มาส"
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "สามารถได้รับจากการปฏิบัติงานมอบหมายบางอย่างของ Steve สำเร็จ"
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "เพิ่มขั้นของเขตของประดับเพื่อปลดล็อคช่องใหม่และรับของประดับตามกลุ่ม ใช้หินคริสตัลและมรกตบริสุทธิ์เพื่อปรับปรุงการติดตั้ง"
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "สามารถได้รับจากถุงของเฟอร์ดินานด์"
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "%(toyName)s ไม่มีให้ในขณะนี้"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "ไม่สามารถให้ของประดับให้ในขณะนี้"
+
+msgid "dialog/purchase/button/buy"
+msgstr "ซื้อ"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "หาเงินเพิ่ม"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "หาทองเพิ่ม"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "การซื้อไม่มีให้ชั่วคราวเนื่องจากปัญหาทางเทคนิค โปรดลองใหม่ในภายหลัง"
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "การซื้อไม่มีให้ชั่วคราว"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "ให้กับเงิน"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "ให้ประสบการณ์อิสระ"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "ให้ประสบการณ์พลรถถัง"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "ให้กับประสบการณ์การรบ"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "โบนัสต่อเนื่อง"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "โบนัสเลือกได้"
+
+msgid "economicBonuswidget/label/default"
+msgstr "ไปยังงาน"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "เพิ่มขั้นบรรยากาศเฉลิมฉลองหมู่บ้านของคุณเพื่อรับรางวัลที่มีค่า"
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "เพิ่มขั้นบรรยากาศเฉลิมฉลองหมู่บ้านของคุณเพื่อรับรางวัลที่มีค่า"
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "บรรยากาศเฉลิมฉลอง"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "พยายามปฏิบัติภารกิจปฏิบัติการวันหยุดให้สำเร็จเพื่อรับรางวัลมากขึ้น!"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "บรรยากาศเฉลิมฉลองขั้นสูงสุด"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "ปฏิบัติภารกิจรบปฏิบัติการวันหยุดให้สำเร็จ, หาทรัพยากรและเพิ่มขั้นบรรยากาศเฉลิมฉลองของหมู่บ้านคุณเพื่อรับรางวัลที่มีค่า, สกุลเงินกิจกรรมและโบนัสประจำวัน คุณสามารถสะสมทรัพยากรของหมู่บ้านคุณเองและของหมู่บ้านเพื่อนสนิทของคุณ, หามันจากภารกิจประจำวันหรือรับมันจากกล่องใหญ่"
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "กิจกรรมมีให้สำหรับ"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "ปฏิบัติการวันหยุด"
+
+msgid "friends/backLabel"
+msgstr "ไปยังรายชื่อเพื่อน"
+
+msgid "friends/card/collect"
+msgstr "เก็บทรัพยากรจากเพื่อน"
+
+msgid "friends/card/empty/available"
+msgstr "ทำเครื่องหมายเพื่อนสนิทของคุณด้วยดาว"
+
+msgid "friends/card/empty/cooldown"
+msgstr "เมื่อเวลานับถอยหลังหยุดลง คุณจะสามารถเพิ่มเพื่อนเข้าเพื่อนสนิทของคุณได้"
+
+msgid "friends/card/empty/promo/description"
+msgstr "คุณสามารถเก็บทรัพยากรของแต่ละชนิดได้ถึง %(value)s จากหมู่บ้านของพวกเขาในทุกวัน"
+
+msgid "friends/card/empty/promo/title"
+msgstr "หาเพื่อนเพิ่ม!"
+
+msgid "friends/card/moveToHangar"
+msgstr "ไปยังหมู่บ้านของเพื่อน"
+
+msgid "friends/card/resourcesCollected"
+msgstr "ทรัพยากรที่เพื่อนคุณเก็บ"
+
+msgid "friends/card/visited"
+msgstr "จำนวนครั้งที่เพื่อนเข้าเยี่ยมหมู่บ้านของคุณ"
+
+msgid "friends/failure/message"
+msgstr "เกิดข้อผิดพลาดในการปรับรายชื่อหมู่บ้านของเพื่อนคุณ โปรดเข้าส่วนนี้อีกครั้งหรือลองตรวจสอบภายหลังและดูว่าปัญหายังคงอยู่หรือไม่"
+
+msgid "friends/failure/title"
+msgstr "เกิดข้อผิดพลาดในการปรับรายชื่อ"
+
+msgid "friends/glade/welcomeText"
+msgstr "ขอต้อนรับสู่หมู่บ้านของ {{@ style (color $color)}}{{friendName}}{{/}}:{{@ style (color $color)}}{{hangarName}}{{/}}"
+
+msgid "friends/header/best"
+msgstr "เพื่อนสนิท: {{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}} / {{total}}"
+
+msgid "friends/header/friends"
+msgstr "เพื่อนๆ: {{amount}}"
+
+msgid "friends/hint"
+msgstr "ทำเครื่องหมายเพื่อนสนิทของคุณด้วย {{icon}} คุณสามารถเก็บทรัพยากรจากเพื่อนแต่ละคนหนึ่งครั้งต่อวันและเพื่อนคนดังกล่าวจะไม่เสียอะไรไป รายชื่อของเพื่อนสนิทนั้นสามารถถูกเปลี่ยนได้"
+
+msgid "friends/info/banner"
+msgstr "มีเพียงเพื่อนที่ได้เลือกชื่อหมู่บ้านของตนและเข้าร่วมกิจกรรมปฏิบัติการวันหยุด 2027 เท่านั้นที่จะถูกแสดงเอาไว้ การปรับรายชื่อเพื่อนของคุณอาจจะใช้เวลาได้ถึง 30 นาที"
+
+msgid "friends/loading/message"
+msgstr "กำลังปรับรายชื่อเพื่อนของคุณ..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "ถ้าคุณสนุกกับการเล่นด้วยกันกับผู้เล่น คุณสามารถเพิ่มพวกเขาเข้ารายชื่อเพื่อนของคุณได้ในหน้าจอผลการรบ"
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "คุณสามารถหาผู้เล่นที่มีความชอบแบบเดียวกันในกองทัพเพื่อเพิ่มเข้ารายชื่อเพื่อน"
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "เพื่อนๆจะช่วยให้คุณเก็บทรัพยากรของแต่ละชนิดได้ถึง %(value)s ในทุกวัน"
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "ถ้าคุณชอบเล่นหมวดรถถังกับผู้เล่นคนอื่น คุณสามารถเพิ่มพวกเขาเข้ารายชื่อเพื่อนของคุณเพื่อไว้ติดต่อในอนาคตได้"
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "คุณสามารถเพิ่มผู้เล่นเข้ารายชื่อเพื่อนของคุณด้วยการค้นหาชื่อเล่นของพวกเขาในเกม ชื่อเล่นสามารถหาได้จากเครือข่ายสังคมหรือในกระดานสนทนา"
+
+msgid "friends/noFriends/title/battle"
+msgstr "บนหน้าจอผลการรบ"
+
+msgid "friends/noFriends/title/clan"
+msgstr "ในกองทัพ"
+
+msgid "friends/noFriends/title/common"
+msgstr "มาหาเพื่อนของคุณ!"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "ในหมวดรถถัง"
+
+msgid "friends/noFriends/title/social"
+msgstr "จากเครือข่ายสังคม"
+
+msgid "friends/search/backToList"
+msgstr "กลับไปยังรายชื่อ"
+
+msgid "friends/search/found"
+msgstr "พบ: {{count}}"
+
+msgid "friends/search/notFound"
+msgstr "ไม่พบเพื่อนชื่อนี้"
+
+msgid "friends/search/placeholder"
+msgstr "ค้นหาเพื่อน"
+
+msgid "friends/title"
+msgstr "สะสมทรัพยากรจากหมู่บ้านของเพื่อน"
+
+msgid "friends/tooltip/clear"
+msgstr "เคลียร์"
+
+msgid "friends/tooltip/search"
+msgstr "ค้นหา"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "คุณสามารถเก็บทรัพยากรเพิ่มเติมจากเพื่อนสนิทแต่ละคนของคุณหนึ่งครั้งต่อวัน\n\nนี่จะไม่ลดจำนวนทรัพยากรที่เพื่อนของคุณสามารถเก็บได้ รายชื่อเพื่อนสนิทของคุณสามารถถูกเปลี่ยนได้"
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "คุณจะสามารถเข้าหมู่บ้านของเพื่อนที่เข้าร่วมปฏิบัติการวันหยุดเท่านั้น\n\nในการเข้าร่วมกิจกรรม เพื่อนของคุณจำเป็นต้องเข้าเล่นเกมแล้วเลือกชื่อหมู่บ้านของตน"
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "คุณไม่สามารถตั้งเพื่อนสนิทได้มากกว่า {{@ style (color $color)}}{{count}} คน{{/}} ทำการปลดเพื่อนของคุณหนึ่งคนเพื่อตั้งคนนี้เป็นเพื่อนสนิท"
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "คุณได้เก็บทรัพยากรทั้งหมดจากหมู่บ้านเพื่อนสนิทในปีนี้แล้ว"
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "เครื่องหมายสามารถถูกลบได้ใน {{timer}}"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "ทำเครื่องหมายเพื่อนเป็นเพื่อนสนิท"
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "ลบจากเพื่อนสนิท"
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "อยู่ในการรบ"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "ออฟไลน์"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "ออนไลน์"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "คุณสามารถเก็บทรัพยากรเพิ่มจากหมู่บ้านของเพื่อนคนนี้ใน {{timer}}"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "งานมอบหมาย\nของสตีฟ"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "คำท้า \n ปฏิบัติการวันหยุด"
+
+msgid "friendsChallenge/title"
+msgstr "ความก้าวหน้าของ {{@ style (color $color)}} {{friendName}} {{/}} ในกิจกรรม"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "หา\nเหรียญ"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "ใช้\nเหรียญ"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "ไปยังการซื้อ"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "จะมีของขวัญที่แตกต่างกันอย่างมาก ขอให้โชคดีล่ะ!"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "ซื้อด้วย"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "เหรียญมากขึ้น ของขวัญมากขึ้น!"
+
+msgid "giftMachine/error"
+msgstr "ข้อผิดพลาด"
+
+msgid "giftMachine/errorType"
+msgstr "เกิดข้อผิดพลาดในการดำเนินการให้เสร็จสิ้น"
+
+msgid "giftMachine/hint"
+msgstr "คลิกปุ่มแดงสองครั้งหรือกด SPACE สองครั้งเพื่อข้ามภาพเคลื่อนไหว"
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "รับของขวัญ"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "หาเหรียญ"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "คลิกปุ่มกลมแดง"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "ไปยังงาน"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "ปฏิบัติงานมอบหมายของสตีฟทั้งหมดสำเร็จ"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "พิ่มขั้นบรรยากาศเฉลิมฉลองถึง &nbsp;{level}"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "เงื่อนไขในการซื้อเหรียญ"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "ไปยังหมู่บ้าน"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "คุณสามารถได้รับเหรียญเป็นรางวัลสำหรับการผ่านภารกิจคำท้าปฏิบัติการวันหยุดและเพิ่มขั้นบรรยากาศการเฉลิมฉลองในหมู่บ้านของคุณ"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "รับเหรียญเป็นรางวัล"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}} ช่วงเช่าการรบ: {{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}} วันเช่า: {{days}}"
+
+msgid "giftMachine/retry"
+msgstr "คลิกปุ่มกลมแดงอีกครั้ง"
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "ดำเนินการต่อ"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "กลับไปยังโรงรถ"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "ดูในโรงรถ"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s การรบเช่า: %(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s วันเช่า: %(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "แต่ละ {{icon}}{{@ style (color $color)}}เหรียญ{{/}}อาจจะมอบหนึ่งในสิ่งเหล่านี้ให้คุณโดยมีโอกาสดังนี้:"
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "ใช้เหรียญเพื่อเปิดเครื่องแจกของขวัญ คุณจะได้รับของขวัญหนึ่งชิ้นต่อหนึ่งเหรียญ"
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "คุณสามารถได้รับเหรียญเป็นรางวัลสำหรับการผ่านภารกิจคำท้าปฏิบัติการวันหยุดและเพิ่มขั้นบรรยากาศการเฉลิมฉลองในหมู่บ้านของคุณ"
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "เหรียญที่มี:"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "เหรียญเครื่องแจกของขวัญ"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "ซื้อ"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "ยกเลิก"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "การซื้อไม่มีให้ชั่วคราวเนื่องจากปัญหาทางเทคนิค โปรดลองใหม่ในภายหลัง"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "การซื้อไม่มีให้ชั่วคราว"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "กำลังซื้อ..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "เกิดข้อผิดพลาดในการซื้อ โปรดลองใหม่ภายหลัง"
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "ราคา: {{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "ซื้อ {{@ style (color $color)}}{{amount}}{{/}}เหรียญเครื่องแจกของขวัญ?"
+msgstr[1] "ซื้อ {{@ style (color $color)}}{{amount}}{{/}}เหรียญเครื่องแจกของขวัญ?"
+msgstr[2] "ซื้อ {{@ style (color $color)}}{{amount}}{{/}}เหรียญเครื่องแจกของขวัญ?"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "ซื้อสิ่งของสันทนาการเหล่านี้และคุณอาจจะได้พบงานอดิเรกใหม่ของคุณก็ได้"
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "ซื้อรถกระเช้าเทศกาลนี้เพื่อทำให้หมู่บ้านของคุณเป็นดั่งแดนเเวทมนตร์มากขึ้น"
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "ซื้อห่วงถักประดิษฐ์นี้ที่สมบูรณ์แบบสำหรับการพักผ่อนในช่วงฤดูหนาว"
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "ซื้อมนุษย์หิมะนี้เพื่อเป็นเพื่อนฉลองกันในหมู่บ้านของคุณ"
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "ซื้อกล่องรายละเอียดมีรสนิยมนี้เพื่อรวมชุดใดๆก็ตามให้ครบชุด"
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "ซื้อรถของเล่นดั้งเดิมนี้: มันคือของสมบูรณ์แบบสำหรับเทศกาลวันหยุด"
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "ซื้อรถรางเทศกาลนี้เพื่อทำให้หมู่บ้านของคุณเป็นดั่งแดนเเวทมนตร์มากขึ้น"
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "ซื้อชุดขนมเมืองดั้งเดิมเหล่านี้เพื่อเติมพลังให้กับการลุยกันไม่หยุดหนึ่งวันเต็ม"
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "ซื้อชุดแกะสลักเหล่านี้เพื่อสร้างงานศิลป์จากน้ำแข็ง"
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "ซื้อสายไฟประดับเหล่านี้เพื่อให้หมู่บ้านของคุณส่องสว่างไปด้วยความอบอุ่น"
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "ซื้อชุดก่อสร้างนี้เพื่อสร้างโมเดลจิ๋วเทศกาลของคุณเอง"
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "ซื้อชิงช้าสวรรค์นี้สำหรับวิวที่ไม่มีใครเทียบของหมู่บ้านเฉลิมฉลองของคุณ"
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "ซื้อกล้องภาพยนตร์นี้เพื่อบันทึกห้วงเวลาที่น่าทรงจำที่สุดของฤดูกาล"
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "ซื้อชุดการแสดงตลกเดี่ยวนี้แล้วฝึกเล่าเรื่องตลกเต็มไปด้วยไหวพริบของคุณกัน"
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "ซื้อชุดสีน้ำนี้แล้วมาเข้าสู่โลกมหัศจรรย์ของศิลปะกัน"
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "ซื้ออุปกรณ์นักสืบสวนเพื่อลงลึกไขปริศนาทุกอย่าง"
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "ซื้อเสื้อผ้าแนวย้อนยุคและวิทยุพกพานี้เพื่อย้อนความหลังกัน"
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "ซื้อรถไฟของเล่นนี้เพื่อทำให้หมู่บ้านของคุณเดินหน้าเต็มตัวไปยังเทศกาลวันหยุด"
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "ซื้อชุดเคมีนี้แล้วเตรียมตัวสำหรับการทดลองที่จะระเบิดเล็กน้อย"
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "ซื้อกล่องรายละเอียดมีรสนิยมนี้เพื่อรวมชุดใดๆก็ตามให้ครบชุด"
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "สำเร็จแล้ว! แขกรับเชิญของคุณได้รับสิ่งของที่มีค่า"
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "สิ่งของงานอดิเรก"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "รถกระเช้า"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "ห่วงถัก"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "มนุษย์หิมะปลูกเอง"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "การเก็บงานให้เรียบร้อย"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "รถของเล่น"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "รถรางฤดูหนาว"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "ขนมเมือง"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "ชุดแกะสลักน้ำแข็ง"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "สายไฟประดับ"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "อาคารจิ๋ว"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "ชิงช้าสวรรค์"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "กล้องภาพยนตร์"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "ชุดการแสดงตลกเดี่ยว"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "ชุดจานสี"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "อุปกรณ์นักสืบสวน"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "ชุดเจ้าเก่าดั้งเดิม"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "รถไฟของเล่น"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "ชุดเคมี"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "การเก็บงานให้เรียบร้อย"
+
+msgid "hangarNameDialog/accept"
+msgstr "บันทึก"
+
+msgid "hangarNameDialog/cancel"
+msgstr "ยกเลิก"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "คุณจะไม่สามารถเปลี่ยนชื่อหมู่บ้านของคุณได้ในภายหลัง บันทึกชื่อนี้?"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "คุณจะไม่สามารถเปลี่ยนชื่อหมู่บ้านของคุณได้ในภายหลัง บันทึกชื่อดั้งเดิม?"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "ทำการสุ่ม"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "บันทึกดั้งเดิม"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "บันทึกใหม่"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "คุณไม่ได้เปลี่ยนชื่อหมู่บ้านของคุณ"
+
+msgid "hangarNameView/title"
+msgstr "เลือกแล้วบันทึกชื่อใหม่ของหมู่บ้านคุณหรือบันทึกชื่อดั้งเดิมเอาไว้ คุณไม่สามารถเปลี่ยนชื่อในภายหลังได้ฉะนั้นโปรดเลือกให้ดี"
+
+msgid "hangarNameView/welcome/description"
+msgstr "นี่คือชื่อหมู่บ้านของคุณ คุณสามารถเปลี่ยนมันได้ในภายหลัง"
+
+msgid "hangarNameView/welcome/title"
+msgstr "ยินดีต้อนรับ!"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "คำจารึก %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "คำจารึก"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "ลวดลาย %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "ลวดลาย"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "เหรียญตรา %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "รูปแบบสองมิติ %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "รูปแบบสามมิติ %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "การรวมครบ"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "หนึ่งภารกิจ"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "น้อยกว่าหนึ่งนาที"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s วัน %(hours)s ชม"
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s ช. %(minutes)s น."
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s นาที"
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "ได้รับรางวัลทั้งหมดแล้ว"
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "และอีก {{count}}"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "รางวัลอื่นๆ"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "เลือกพาหนะที่จะทำการซื้อโดยมีส่วนลด"
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "งาน\nสำเร็จแล้ว%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "งานทั้งหมด\nปฏิบัติสำเร็จตามลำดับ"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "ผ่านภารกิจด้วยพาหนะระดับ IV-XI\nในการรบแบบสุ่ม"
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "ของสตีฟ"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "ปฏิบัติการวันหยุด"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "งานมอบหมาย"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "คำท้า"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "ปฏิบัติงานให้สำเร็จเพื่อสะสมสิ่งของทั้งชุดจากแขกรับเชิญของคุณแล้วมาฟังเรื่องราวอันน่าตื่นเต้นของพวกเขากัน!"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "เรื่องราวอันไม่น่าเชื่อ\nของสตีฟ"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "แขกของเราจะทำอะไรบางอย่างกับสิ่งของที่นำมาให้แน่นอน"
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "การดำเนินการ"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "เรื่องราวอันไม่น่าเชื่อที่สตีฟตื่นเต้นที่จะแบ่งปันให้คุณ"
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "เรื่องราว"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "โบนัสต่อเนื่อง:"
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}} / {{totalValue}}%"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "โบนัสเลือกได้:"
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "การซื้อไม่มีให้ชั่วคราวเนื่องจากเหตุทางเทคนิค ทางเรากำลังดำเนินการแก้ไขอยู่ โปรดลองใหม่ในภายหลัง"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "ให้กับเงิน"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "ให้ประสบการณ์อิสระ"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "ให้ประสบการณ์พลรถถัง"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "ให้กับประสบการณ์การรบ"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "โบนัสเศรษฐกิจสำหรับการปฏิบัติงานนี้สำเร็จ:"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "โบนัส"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "โบนัสสูงสุดสำหรับการผ่าน%(questsValue)sงานมอบหมายของสตีฟ"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "มีเพียงโบนัสสองอย่างที่จะใช้งานในการรบ: โบนัสให้เงินจะมีผลเสมอในขณะที่โบนัสที่สองที่ให้กับประสบการณ์จะต้อง{{@ style (color $color)}}ถูกเลือกในโรงรถ{{/}}ด้วยตัวคุณเอง"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "โบนัสให้กับประสบการณ์ที่เลือกไว้ใช้กับพาหนะที่มีระดับเดียวกับขั้นบรรยากาศเฉลิมฉลองรวมไปถึงพาหนะที่ระดับต่ำว่าทั้งหมด โบนัสดังกล่าวจะไม่ใช้กับพาหนะเช่าและพาหนะพิเศษ"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "ที่ระดับบรรยากาศเฉลิมฉลอง X โบนัสก็จะมีใช้กับพาหนะระดับ XI ด้วย"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "การสมัครโบนัส"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "โบนัสสูงสุด"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "การซื้อไม่มีให้ชั่วคราว"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "#1: หาสิ่งผลักดันของคุณ{{br}} ชีวิตเป็นเรื่องตลกเพราะระหว่างที่เรากำลังอาศัยอยู่บนก้องหินโบราณขนาดใหญ่ที่กำลังผ่านอวกาศนั้น มันก็ไม่มีอะไรที่ดูมีความหมายจริงแต่เราก็ถูกคาดหวังให้หาความหมายบางอย่างในความบ้าคลั่งนี้{{br}} แล้วเราจะทำไง? และนั่นคือสิ่งที่ดีที่มีให้ เราทำอะไรก็ได้ที่เราต้องการ เล่นกีฬา, วาดรูป, สะสมเทป เราเริ่มชมรายการอาชญากรรมแล้วมาขับรถถังเสมือนกัน เราทำสิ่งที่ดูบ้าบอซึ่งดูไม่ได้สำคัญอะไร แต่ถ้ามันมีของที่ทำให้คุณรู้สึกว่าคุณกำลังมีชีวิตอยู่ มันก็ไม่ใช่ของบ้าบออะไร{{br}} หาสิ่งที่ทำให้คุณยิ้มและทำมันแบบสุดหัวใจ อ้อ และอย่าปล่อยให้ใครบอกคุณว่าคุณกำลังทำเกินตัวได้ล่ะ"
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "#7: ขยับไปตามฤดูกาล{{br}} บางครั้งเราก็ยึดติดกับความกังวลของมนุษย์ซึ่งทำให้เราลืมโลกรอบตัวเรา แทนที่จะปรับตัวไปตามฤดูกาล เราก็พยายามวิ่งหนีมันแทน เราพยายามทำนับล้านสิ่งในเวลาเดียวกันโดยไม่ได้หยุดพักหายใจแม้กระทั่งเวลาที่หนาวเย็นและมืดมน{{br}} แต่พวกเหล่าสัตว์ทำอะไรในฤดูหนาว? พวกมันขยับช้าลง มันเก็บตัวอยู่ในรังและรักษาพลังงานที่ตัวเองมี นั่นไม่ได้เป็นการบอกใบ้ให้เรารู้หรืออย่างไร?{{br}} เราไม่จำเป็นต้องเร่งรีบไปทุกที่ การเปลี่ยนจังหวะชีวิตสามารถช่วยคุณได้ มานั่งชมภาพยนตร์ที่ทำให้รู้สึกดี, หางานอดิเรกแบบไม่เคร่งเครียดทำ, มาเล่นปฏิบัติการวันหยุดกันเล็กน้อย ของบางอย่างนั้นสามารถรอได้จนกระทั่งฤดูใบไม้ผลิมาถึง"
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "#8: รักษาความใจเย็นของคุณ{{br}} ผมเองก็ไม่ใช่ซูเปอร์ฮีโร่อะไร ไม่ใช่แนวของผม แต่ถ้าจะมีอย่างหนึ่งที่ผมเรียกว่าพลังเหนือมนุษย์ในชีวิตจริง นั่นก็น่าจะเป็นการที่ยังใจเย็นได้ในขณะที่ทุกคนรอบตัวกำลังสติแตก ผมเข้าใจว่าเราเป็นสิ่งมีชีวิตที่ไร้เหตุผล บางครั้งอารมณ์ก็มีอำนาจเหนือเรา แต่มันก็ไม่จำเป็นต้องเป็นแบบนั้นเสมอไป{{br}} ครั้งหน้าถ้ามีใครเสียสติแล้วตะโกนให้คุณทำอะไรซักอย่าง แค่หายใจให้ลึกก็พอ อย่าปล่อยความตระหนกของพวกเขามากลายเป็นของคุณ ทำสิ่งต่างๆในเวลาของคุณเอง พวกเขาอาจจะคิดว่าคุณบ้าไปแล้ว แต่ก็ปล่อยเขาไป ความจริงคือคุณจะเป็นคนที่ฉลาดที่สุดในกลุ่ม"
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "#9: แสดงความเป็นตัวเอง{{br}} ผมเคารพคนที่หาแนวของตัวเองเจอเสมอ คนที่คุณเห็นเมื่อเดินข้างนอกแล้วคิดว่า \"เจ๋งมาก\"{{br}} รถถังที่คุณใช้ควรจะเป็นภาพสะท้อนของตัวตนภายในของคุณด้วย มันควรจะบอกอะไรบางอย่างกับคนที่คุณเป็นและสิ่งที่คุณเชื่อมั่น มันมีหลายอย่างปนอยู่ในหัวของคุณ มาทำอะไรพิลึก, ทำของประหลาด มาติดรูปแบบแปลกๆบนรถถังของคุณ แสดงออกตัวเองในแบบที่คุณอยากจะทำ ไม่ต้องขอโทษใครกับการเป็นตัวคุณเอง{{br}} คุณจะเต็มไปด้วยชีวิตและบุคลิคและความเป็นตัวเอง มันจะน่าเสียดายที่จะซ่อนสิ่งเหล่านี้เอาไว้ในตัวคุณเองเพียงคนเดียว"
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "#10: จำรากเหง้าของตัวเอง{{br}} คุณจะได้เลือกหลายอย่างในชีวิต เพื่อน, งาน, หนังที่จะดูและเกมที่จะเล่น แต่คุณไม่ได้เลือกว่าคุณมาจากไหน และไม่ว่าคุณจะชอบหรือไม่ก็ตาม คุณอาจจะออกจากบ้านแต่บ้านไม่ได้ออกจากคุณไปโดยสิ้นเชิง {{br}} คุณจะพาบ้านไปในทุกที่ที่คุณไป คุณอาจจะอยู่อีกฝากโลกและได้เห็นสิ่งเล็กน้อยที่ทำให้คุณได้นึกถึงบ้านที่คุณจากมา ไม่ว่าจะเป็นกลิ่นกาแฟจากร้านมุมถนน, ร้านขนมปังที่กำลังขายโดนัทชุบน้ำตาล, กองหนังสือพิมพ์ข้างแผงลอยทางเท้า{{br}} ไม่ว่าคุณจะไปอยู่ที่ไหน ก็อย่าลืมที่ที่คุณจากมา"
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "#11: สร้างอนาคตของคุณเอง{{br}} คุณคิดว่าในอีกห้าปีคุณจะเป็นอย่างไร? ผมรู้ว่านั่นเป็นคำถามที่ไม่ได้เรื่องมาก นี่เป็นคำถามที่คุณมักถูกถามในช่วงการสัมภาษณ์งานซึ่งคุณเองก็ไม่แน่ใจว่าคุณต้องการงานนั้นหรือเปล่า แต่บางทีคุณก็ต้องกล้าเผชิญหน้ากับมันอยู่เรื่อยๆเพราะการตัดสินใจที่เราทำในวันนี้จะเป็นการกำหนดคนที่เราจะกลายเป็นในเวลาต่อมา{{br}} แต่อย่าติดกับความคิดที่ต้องให้ทุกอย่างลงเอยสมบูรณ์แบบตั้งแต่ครั้งแรกเพราะคุณจะบ้าเสียก่อน แต่ซะว่านี่เป็นคำแนะนำจากคนที่เคยได้เลือกวิถีชีวิตที่มีคนสงสัยได้หลายครั้งละกัน คุณจะต้องใช้ชีิวิตกับตัวคุณในอนาคต ฉะนั้นคุณควรพยายามทำให้ตัวคุณเองในอนาคตเป็นคุณที่คุณสามารถยอมรับและมีชีวิตอยู่ด้วยกันได้"
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "#12: กำกับภาพยนตร์ชีวิตของคุณเอง{{br}} ชอบดูหนังใช่ไหม? ดีแล้ว คุณเองก็กำลังอยู่ในหนังนะ แต่ในเรื่องนี้มันไม่มีบทให้คุณต้องท่องและไม่มีผู้กำกับมาตัดส่วนที่คุณไม่ชอบออก{{br}} ฉะนั้น คุณเองก็ต้องด้นสด มันอาจจะไม่ได้ดูดีหรือง่ายเสมอไป คุณจะลงเอยกับแนวภาพยนตร์ที่แปลกประหลาด อาจจะมีส่วนแอคชั่นตรงนี้ หนังตลกตรงนั้น ถ้าเป็นไปได้ก็อาจจะมีเรื่องโรแมนติคด้วย{{br}} แต่อย่าลืมว่าคุณสามารถควบคุมความสร้างสรรค์ของเรื่องนี้ได้ พล็อตเรื่องเริ่มน่าเบื่อหรือ? งั้นก็เพิ่มความพลิกผันเข้าไป มาลองเปลี่ยนทิศทาง คุณเป็นคนกำหนดเองในชีวิตนี้ มันมีเนื้อหาใหม่ในทุกที่ที่คุณมอง สิ่งที่คุณต้องทำก็แค่ลุยไปกับมันเท่านั้นเอง"
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "#2: ลุยให้เต็มที่{{br}} ฟังนะ ถ้าคุณอยากจะเก่งในเรื่องอะไรซักอย่าง คุณต้องคลั่งกับมันพอสมควร คุณจะต้องหมกมุ่นกับมันและสนใจเรื่องเล็กๆน้อยๆที่เกี่ยวข้อง อยากจะเป็นนักแสดงตลกเดี่ยวไหม? ก็ฝึกรอบการพูดของคุณจนกระทั่งคุณพูดได้แม้แต่กำลังจะนอน ชอบรถถังใช่ไหม? ก็เข้าไปดูตัวตรวจสอบเกราะแล้วดูมุมการปรับมาตรฐานให้ทั่ว{{br}} ผมแค่พูดติดตลกนะ แน่นอนว่าทุกอย่างต้องมีความพอดี แต่ความสนใจของคุณเองคือสิ่งที่ทำให้คุณเป็นตัวคุณ ฉะนั้นทำไมไม่มาลงแรงกันให้เต็มที่ล่ะ? ยิ่งคุณแสดงความหลงไหลของคุณอย่างเต็มภาคภูมิเพียงใด คุณก็จะได้จากมันมากยิ่งขึ้นเท่านั้น"
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "#3: อย่าพลาดรายละเอียดเล็กน้อย{{br}} ไม่ใช่ว่าเราทุกคนมีชะตาต้องกลายเป็นพิธีกรรายการสืบสวนอาชญากรรมหรือนักสืบที่ทำงานกับคดีค้างนับสิบปี ผมไม่ได้บอกให้คุณไปหาแว่นขยายและสมุดจดแล้วเริ่มสืบสวนเรื่องราวสมคบคิดทั้งหมด{{br}} แต่มันก็ไม่ได้เป็นเรื่องเลวร้ายอะไรที่จะเริ่มพิจารณาสิ่งต่างๆแบบมีขั้นตอนมากกว่าเดิม คุณอาจจะต้องช้าลงเล็กน้อยแล้วลงรายละเอียดที่ปกติคุณเลือกจะมองข้ามไป ใช่ แม้แต่ในการรบ พยายามเปิดตามองอยู่เสมอแล้วพิจารณาหลักฐานทั้งหมดก่อนที่คุณจะทำการสรุปเร็วเกินไป คุณอาจจะประหลาดใจว่าคุณได้ค้นพบอะไรบ้าง"
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "#4: รักษาความเป็นเด็กเอาไว้{{br}} ไม่ว่าเราจะชอบหรือไม่ก็ตาม เราทุกคนจะแก่ขึ้น แต่การแก่ไม่ได้แปลว่าเราต้องแก่ไปในทุกเรื่อง สิ่งที่เราสนุกในวัยเด็กก็เป็นสิ่งที่สำคัญของเรื่องราวชีวิตของเรา มันน่าเสียดายที่คุณจะทิ้งมันไปทั้งหมด ทำไมเราต้องสูญเสียความเป็นเด็กในตัวเราไป?{{br}} ฉันไม่คิดว่าเราควรทำอย่างนั้นนะ มันไม่มีเวลาจำกัดในการเป็นตัวคุณเอง ทำสิ่งที่คุณรัก, แต่งตัวในแบบที่เป็นตัวคุณเอง กลับมาลองงานอดิเรกที่คุณเคยทำเมื่อก่อนแล้วลองสิ่งที่ไม่เคยทำมาก่อน อย่ากลัวที่จะดูแปลกบ้าง{{br}} ใครก็ตามที่พยายามบอกให้คุณทำตัวสมอายุของคุณเองก็ไปทำกับตัวเองก่อนเลย คุณจะสนุกกว่าเดิมถ้าคุณยังรักษาความเป็นเด็กของคุณเอาไว้"
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "#5: อย่าหยุดทดลอง{{br}} ตลกไหมที่ตอนเป็นเด็กเราทุกคนต่างก็เป็นนักวิทยาศาสตร์? ชุดของเล่นเคมีนั้นถือเป็นอุปกรณ์ที่สมบูรณ์แบบสำหรับความอยากรู้อยากเห็นของพวกเรา จะเกิดอะไรขึ้นถ้าฉันผสมอันนี้กับอันนั้น? ฉันต้องทำอะไรมั่งเพื่อให้ของนี่ระเบิดได้?{{br}} เมื่อเราโตขึ้น เราก็ปล่อยให้ตัวเองเสียความสงสัยและความอยากเรียนรู้ไป แต่ถ้าเราไม่ปล่อยให้มันเกิดขึ้นล่ะ?{{br}} ผมไม่ได้บอกให้คุณต้องกลายเป็นนักวิทยาศาสตร์สติเฟื่องและเริ่มห้องทดลองชีววิทยาในโรงรถของคุณ คุณแค่เพียงมีความสงสัยและเปิดใจของคุณเอง ชีวิตนั้นสนุกมากขึ้นเมื่อคุณเริ่มเห็นทุกวันเป็นโอกาสที่จะได้เรียนรู้สิ่งใหม่ๆ"
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "#6: เคารพความรับผิดชอบของคุณเอง{{br}} ทำในสิ่งที่คุณรักและทำมันให้มาก แค่อย่าลืมว่าชีวิตไม่ได้มีแค่ความสนุกตลอดเวลา มันยังมีสิ่งที่คุณต้องสะสางให้เรียบร้อยและมีการตัดสินใจสำคัญที่คุณต้องพิจารณาให้รอบคอบ{{br}} การทำตัวให้เหมาะนั้นจะช่วยคุณได้มาก ชุดที่ดูดี, นาฬิกาที่ใช้ได้ ดอกไม้ประดับเล็กน้อย ทั้งหมดนั้นจะทำให้คุณมีความมั่นใจในการรับมือกับทุกสิ่งที่จะเข้ามาในชีวิตของคุณ{{br}} แค่พยายามรักษาสมดุลของชีวิตให้ดี ทำตัวประหลาด, เล่นเกม, หาความสุขกับสิ่งง่ายๆ แต่รู้ว่าเมื่อไหร่จะต้องวางจอยแล้วเริ่มจริงจังเช่นกัน"
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "ปฏิบัติงานมอบหมายของสตีฟให้สำเร้จเพื่อปลดล็อคเรื่องราว"
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "รางวัลถัดไป:"
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "คู่ภารกิจใหม่จะมีให้ในทุกๆวัน"
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "รางวัลจะถูกเปิดเผยเมื่อภารกิจมีให้"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "เลือกพาหนะวิจัยได้ระดับ {{@ style (color $color)}}{{level}}{{/}} เพื่อใช้ส่วนลดเงิน {{@ style (color $color)}}{{discount}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "ราคาพาหนะเป็นเงินนั้นลดลง {{@ style (color $color)}}{{discount}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "เลือกพาหนะวิจัยได้ระดับ {{@ style (color $color)}}{{level}}{{/}} เพื่อใช้ส่วนลดเงิน {{@ style (color $color)}}{{discount}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "ส่วนลดที่ใช้ไปนั้นเป็นการถาวร"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "เลือกพาหนะสำหรับส่วนลด"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "ใช้ส่วนลดแล้ว: {{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "ส่วนลด {{discount}} ให้พาหนะระดับ {{tier}}"
+
+msgid "infoPage/description"
+msgstr "กิจกรรมเทศกาลเกมจะเริ่มระหว่าง {{fromDate}} ถึง {{toDate}} เก็บทรัพยากรเพื่อประดับและยกระดับหมู่บ้านอบอุ่นของคุณ, ปฏิบัติภารกิจและงานมอบหมายจาก Steve เพื่อรับรางวัลที่มีค่า, เพิ่มโบนัสเศรษฐกิจของคุณและเยี่ยมหมู่บ้านเพื่อนของคุณ"
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "กล่องของขวัญใหญ่แต่ละกล่องอาจจะมีพาหนะพิเศษ, รูปแบบสามมิติ, ชุดติดตั้งสามมิติหรือรางวัลที่มีค่าอื่นๆ อีกทั้งยังจะมอบทองและทรัพยากรให้เป็นของขวัญด้วย"
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "กล่องของขวัญใหญ่แต่ละกล่องอาจจะมีพาหนะพิเศษ, รูปแบบสามมิติ, ชุดติดตั้งสามมิติหรือรางวัลที่มีค่าอื่นๆ กล่องใหญ่ยังจะมอบทรัพยากรให้เป็นของขวัญและสิ่งของที่มีประโยชน์อื่นๆอีกด้วย"
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "หาทรัพยากรจากการปฏิบัติภารกิจประจำวันให้สำเร็จหรือเก็บมันจากหมู่บ้านของคุณและหมู่บ้านของเพื่อนคุณ ทรัพยากรยังสามารถได้รับจากกล่องของขวัญใหญ่อีกด้วย"
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "ทรัพยากรสามารถนำมาใช้ในหลายจุดประสงค์รวมไปถึงการยกระดับหมู่บ้านของคุณ, ปฏิบัติงานจากแขกรับเชิญให้สำเร็จและรับโบนัสเศรษฐกิจต่างๆ"
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "เปิดกล่องของขวัญใหญ่แล้วรับสิ่งของที่มีค่า"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "หาทรัพยากรจากแหล่งต่างๆ"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "ใช้สกุลเงินเฉลิมฉลอง: ทรัพยากร"
+
+msgid "infoPage/toBuy"
+msgstr "ไปยังการซื้อ"
+
+msgid "infoPage/toPortal"
+msgstr "รายละเอียดกิจกรรม"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "ไปยังกิจกรรม"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "ไปยังเครื่องแจก"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "ไปร้านค้า"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "ไปยังรางวัล"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "ไปยังแมว"
+
+msgid "levelUpView/additionalRewards"
+msgstr "คุณจะยังได้รับ:"
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "ขั้นบรรยากาศเฉลิมฉลองเพิ่มขึ้น"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "ขั้นสูงสุด!"
+
+msgid "levelUpView/level"
+msgstr "ขั้น %(level)s"
+
+msgid "levelUpView/okButton/default"
+msgstr "รับทราบ!"
+
+msgid "levelUpView/okButton/level1"
+msgstr "ไปยังโรงรถ"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "และอีก %(count)s"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "ได้รับช่องพาหนะปฏิบัติการวันหยุดระดับ {level} แล้ว"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "ปลดล็อคร้านค้าปฏิบัติการวันหยุดแล้ว!"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "ปฏิบัติภารกิจของเฟอร์ดินานด์ให้สำเร็จเพื่อรับรางวัลต่างๆและซื้อชุดสินค้าของเฟอร์ดินานด์เพื่อรับสิ่งของที่ดียิ่งขึ้นและของขวัญพิเศษสำหรับเพื่อนแมวของคุณ"
+
+msgid "levelUpView/rewards/level"
+msgstr "ขั้น %(level)s"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "แมวเฟอร์ดินานด์"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "ของขวัญสำหรับ {{level}}"
+
+msgid "levelUpView/rewards/title"
+msgstr "ยินดีด้วย!"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "เพิ่มขั้นบรรยากาศเฉลิมฉลองด้วยการเพิ่มขั้นต้นคริสต์มาส, งานเทศกาลและการติดตั้งในหมู่บ้านของคุณ ในการทำการดังกล่าว ให้ใช้ทรัพยากรเช่นหินคริสตัลและมรกตบริสุทธิ์"
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "ยังไม่ถึงขั้นบรรยากาศ"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "ทหารเกณฑ์"
+
+msgid "levelsRewards/tankWoman"
+msgstr "สมาชิกพลรถถังหญิง"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "พาหนะปฏิบัติการวันหยุด"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)sx%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "x%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "สถานะบัญชีพิเศษที่ทำให้คุณ\nได้รับเงินและประสบการณ์มากขึ้นและยังมี\nตัวเลือกเพิ่มเติมให้"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "วันบัญชีพิเศษ WoT: %(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "แปลงทรัพยากรที่คุณมีเป็นทรัพยากรที่คุณต้องการ"
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "ตัวแปลงทรัพยากร"
+
+msgid "marketplace/banner"
+msgstr "ไม่มีขีดจำกัดในการซื้อชุดสินค้า กลับมาชมชุดจากปีก่อนๆแล้วคว้าชุดเพิ่มเติมให้องค์ประกอบปรับแต่งที่คุณชอบกัน!"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "ซื้อ «%(name)s»?"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "ซื้อ"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "ยกเลิก"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "รวม:"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "การซื้อไม่มีให้ชั่วคราวเนื่องจากปัญหาทางเทคนิค โปรดลองใหม่ในภายหลัง"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "การซื้อไม่มีให้ชั่วคราว"
+
+msgid "marketplace/kit/button/buy"
+msgstr "ซื้อ"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "ไปยังรูปแบบ"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "รางวัลสำหรับการเพิ่มขั้นบรรยากาศเฉลิมฉลองใน %(year)s ชุดสินค้านี้อาจจะมีรูปแบบด้วย\n\nส่วนลดการซื้อครั้งแรกที่ใช้จะขึ้นกับขั้นบรรยากาศเฉลิมฉลองที่ไต่ถึงในปฏิบัติการวันหยุด %(year)s (ยกเว้นขั้น I)"
+
+msgid "marketplace/kit/description/Bro"
+msgstr "รางวัลสำหรับการเก็บทรัพยากรในหมู่บ้านของเพื่อนสนิทใน %(year)s ชุดสินค้านี้อาจจะมีรูปแบบ, ลวดลายและคำจารึก\n\nส่วนลดการซื้อครั้งแรกที่ใช้จะขึ้นกับจำนวนรางวัลที่ได้รับก่อนหน้า"
+
+msgid "marketplace/kit/description/Cat"
+msgstr "รางวัลสำหรับการผ่านงานของแมวเรดไชร์ใน %(year)s ชุดสินค้านี้อาจจะมีรูปแบบ, ลวดลายและคำจารึก\n\nส่วนลดการซื้อครั้งแรกที่ใช้จะขึ้นกับจำนวนรางวัลที่ได้รับไปแล้ว"
+
+msgid "marketplace/kit/description/Dog"
+msgstr "รางวัลจากการเปิดถุงของแชฟฟี่ในปฏิบัติการวันหยุด%(year)sชุดสินค้านี้อาจจะมีรูปแบบสองมิติ, ลวดลายหรือคำจารึก\n\nส่วนลดการซื้อครั้งแรกจะใช้โดยขึ้นกับจำนวนรางวัลที่ได้รับก่อนหน้า"
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "รางวัลสำหรับการเก็บทรัพยากรในหมู่บ้านของเพื่อนสนิทใน %(year)s ชุดสินค้านี้อาจจะมีรูปแบบ, ลวดลายและคำจารึก\n\nส่วนลดที่ใช้จะขึ้นกับจำนวนรางวัลที่ได้รับก่อนหน้า"
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "รางวัลสำหรับความก้าวหน้าสำหรับไปรษณีย์วันหยุด %(year)s ชุดสินค้านี้อาจจะมีรูปแบบ, ลวดลายและคำจารึก\n\nส่วนลดการซื้อครั้งแรกที่ใช้จะขึ้นกับจำนวนรางวัลที่ได้รับก่อนหน้านี้"
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "รางวัลประหลาดใจในปฏิบัติการวันหยุด %(year)s มีรูปแบบสองมิติ"
+
+msgid "marketplace/kit/description/default"
+msgstr "รางวัลสำหรับการรวมชุดสะสม %(year)s ครบ ชุดสินค้านี้อาจจะมีรูปแบบ, ลวดลาย, ตราสัญลักษณ์และคำจารึก\n\nส่วนลดการซื้อครั้งแรกที่ใช้จะขึ้นกับจำนวนรางวัลที่คุณได้รับก่อนหน้านี้"
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "ชุดสินค้ารูปแบบกล่องของประดับ"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "ชุดสินค้ารูปแบบของขวัญชอคโกแลต"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "ชุดสินค้ารูปแบบหิมะสนุกมาก"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "เทศกาลวันหยุดมาแล้ว"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "ชุดสินค้ารูปแบบมารยาทสร้างบุรุษ"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "ชุดสินค้ารูปแบบจากเบื้องลึก"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "คืนเล่นเกม"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "ชุดสินค้ารูปแบบลายอุ้งเท้า"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "ชุดสินค้ารูปแบบกล่องแมว"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "ชุดสินค้ารูปแบบปุกปุย"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "การทดสอบอุ้งเท้า"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "ชุดสินค้ารูปแบบกระจกนิรภัย"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "ชุดสินค้ารูปแบบเกราะขนมปังขิง"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "ชุดสินค้ารูปแบบ \"G, FIS, E, D, C, H, A, G\""
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "ชุดสินค้ารูปแบบเกราะบุฉนวนความร้อน"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "ชุดสินค้ารูปแบบเฝ้าระวัง"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "ชุดสินค้ารูปแบบเด็กดี"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "ถุงกระดูก"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "ชุดสินค้ารูปแบบของขวัญหนัก"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "ชุดสินค้ารูปแบบแรดส้ม"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "ชุดสินค้ารูปแบบตารางพื้นดวงโหร"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "ชุดสินค้ารูปแบบลายพรางหุ่นยนต์"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "ชุดสินค้ารูปแบบมุ่งหน้าสู่วัยเด็ก"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "ชุดสินค้ารูปแบบเพื่อนไม่ทิ้งกัน"
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "ลวดลายของประดับต้นคริสต์มาส"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "ลวดลายความสนุกไร้ขีดจำกัด"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "ลวดลายแดนมหัศจรรย์"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "ชุดสินค้ารูปแบบยอดนักขับรถถังที่แย่"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "ชุดสินค้ารูปแบบพรมเปอร์เชีย"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "ชุดสินค้ารูปแบบเกราะเม็ดหยาบ"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "ชุดสินค้ารูปแบบลูกส้ม"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "ชุดสินค้ารูปแบบประกายค่ำคืน"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "ชุดสินค้ารูปแบบซากุระบาน"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "ชุดสินค้ารูปแบบมนตร์แพนด้า"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "ชุดสินค้ารูปแบบเกราะชิบะ"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "ชุดสินค้ารูปแบบเข้าสู่เทศกาลคริสต์มาส"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "ชุดสินค้ารูปแบบความรื่นเริงงานฉลอง"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "ห่อสมบูรณ์แบบ"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "ชุดสินค้ารูปแบบตรุษจีน"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "ชุดสินค้ารูปแบบคริสต์มาสสมัยใหม่"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "ชุดสินค้ารูปแบบปีใหม่โซเวียต"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "ชุดสินค้ารูปแบบคริสต์มาสตามธรรมเนียม"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "ได้รับ"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "จำเป็นต้องมีขั้นบรรยากาศเฉลิมฉลอง {{level}}\n เพื่อทำการซื้อ"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "วิธีการซื้อ"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "เนื้อหาชุดสินค้า"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "ราคา"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "ความก้าวหน้าบรรยากาศเฉลิมฉลอง 2023"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "ความก้าวหน้าบรรยากาศเฉลิมฉลอง 2024"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "ความก้าวหน้าบรรยากาศเฉลิมฉลอง 2025"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "ความก้าวหน้าบรรยากาศเฉลิมฉลอง 2026"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "ความก้าวหน้าเพื่อนแท้ 2024"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "ความก้าวหน้าเพื่อนแท้ 2025"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "ความก้าวหน้าเพื่อนแท้ 2026"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "งานของเจ้าเหมียวเรดไชร์ 2023"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "งานของเจ้าเหมียวเรดไชร์ 2024"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "งานของเจ้าเหมียวเรดไชร์ 2025"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "งานของเจ้าเหมียวเรดไชร์ 2026"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "สมุดชุดสะสมคริสต์มาส 2019"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "สมุดชุดสะสมคริสต์มาส 2020"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "สมุดชุดสะสมคริสต์มาส 2021"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "สมุดชุดสะสมคริสต์มาส 2022"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "ภารกิจของแชฟฟี่ 2024"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "ภารกิจของแชฟฟี่ 2025"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "ภารกิจของแชฟฟี่ 2026"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "สมุดชุดสะสมเวทมนตร์ 2019"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "สมุดชุดสะสมเวทมนตร์ 2020"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "สมุดชุดสะสมเวทมนตร์ 2021"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "สมุดชุดสะสมเวทมนตร์ 2022"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "ความก้าวหน้าเพื่อนแท้ 2023"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "ระบบมอบของขวัญ 2022"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "สมุดของประดับใหญ่ 2020"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "สมุดของประดับใหญ่ 2021"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "สมุดของประดับใหญ่ 2022"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "สมุดชุดสะสมปีใหม่ 2019"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "สมุดชุดสะสมปีใหม่ 2020"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "สมุดชุดสะสมปีใหม่ 2021"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "สมุดชุดสะสมปีใหม่ 2022"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "สมุดชุดสะสมปีใหม่จันทรคติ 2019"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "สมุดชุดสะสมปีใหม่จันทรคติ 2020"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "สมุดชุดสะสมปีใหม่จันทรคติ 2021"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "สมุดชุดสะสมปีใหม่จันทรคติ 2022"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "ของขวัญช่วงพิเศษคริสต์มาส 2024"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "ของขวัญช่วงพิเศษคริสต์มาส 2025"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "ของขวัญช่วงพิเศษคริสต์มาส 2026"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "สมุดชุดสะสมตรุษจีน 2018"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "สมุดชุดสะสมคริสต์มาสสมัยใหม่ 2018"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "สมุดชุดสะสมปีใหม่โซเวียต 2018"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "สมุดชุดสะสมคริสต์มาสดั้งเดิม 2018"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "ไม่ได้รับชุดสินค้า"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "ไต่ถึงบรรยากาศเฉลิมฉลองขั้น {level} เพื่อให้เข้าซื้อได้"
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "ความก้าวหน้าบรรยากาศเฉลิมฉลอง"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "ความก้าวหน้าเพื่อนแท้"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "งานของเจ้าเหมียวเรดไชร์"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "สมุดชุดสะสมคริสต์มาส"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "ภารกิจของแชฟฟี่"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "สมุดชุดสะสมเวทมนตร์"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "ความก้าวหน้าเพื่อนแท้"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "ระบบมอบของขวัญ"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "สมุดของประดับใหญ่"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "สมุดชุดสะสมปีใหม่"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "สมุดชุดสะสมปีใหม่จันทรคติ"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "ของขวัญช่วงพิเศษคริสต์มาส"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "สมุดชุดสะสมตรุษจีน"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "สมุดชุดสะสมคริสต์มาสสมัยใหม่"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "สมุดชุดสะสมปีใหม่โซเวียต"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "สมุดชุดสะสมคริสต์มาสดั้งเดิม"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "ขั้นบรรยากาศเฉลิมฉลองที่ไต่ถึงในปฏิบัติการวันหยุด {{year}}: {{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "ได้รับรางวัล {{collectionName}}{{collectionYear}}: {{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "พาหนะคันนี้ต้องทำการซ่อม"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "ไม่มีการปรับแต่งส่วนตัวของพาหนะที่เลือกไว้"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "ไม่มีให้"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "พาหนะคันนี้อยู่ในการรบ"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "พาหนะคันนี้อยู่ในหน่วยยุทธวิธี"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "ไม่มีพาหนะที่เหมาะสม"
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "ทรัพยากรไม่พอ"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "จำเป็นต้องมี:"
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "เก็บสะสมทรัพยากรในหมู่บ้านของคุณและเพื่อนสนิทคุณ, หามันจากการรบหรือรับจากกล่องของขวัญใหญ่"
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "รางวัลจากชุดสะสมปี 2021"
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "รางวัลจากชุดสะสมและรางวัลไปรษณีย์วันหยุดจากปี 2022"
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "รางวัลสำหรับการผ่านความก้าวหน้ากิจกรรมและการรวมทรัพยากรจากเพื่อนของคุณในปฏิบัติการวันหยุด 2023"
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "รางวัลสำหรับการผ่านความก้าวหน้ากิจกรรมและการรวมทรัพยากรจากเพื่อนของคุณในปฏิบัติการวันหยุด 2024"
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "รางวัลสำหรับการผ่านความก้าวหน้ากิจกรรมและการรวมทรัพยากรจากเพื่อนของคุณในปฏิบัติการวันหยุด 2025"
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "รางวัลสำหรับการผ่านความก้าวหน้ากิจกรรมและการรวมทรัพยากรจากเพื่อนของคุณในปฏิบัติการวันหยุด 2026"
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "รางวัลสำหรับชุดสะสมปี 2018-2021"
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "มีให้สำหรับผู้เล่นที่เพิ่มขั้นการเฉลิมฉลองถึงขั้น {level} ในช่วงกิจกรรมปฏิบัติการวันหยุด"
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "คุณสามารถใช้ทรัพยากรเพื่อซื้อรางวัลจากกิจกรรมครั้งก่อนๆในร้านปฏิบัติการวันหยุด"
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "สิ่งของพิเศษในร้านปฏิบัติการวันหยุด"
+
+msgid "masteryProgression/counter/title"
+msgstr "ความเชี่ยวชาญ"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "สะสม {{tokens}} ผนึกความเชี่ยวชาญเป็นส่วนลด {{discount}}% ให้กับรางวัลความเชี่ยวชาญ"
+msgstr[1] "สะสม {{tokens}} ผนึกความเชี่ยวชาญเป็นส่วนลด {{discount}}% ให้กับรางวัลความเชี่ยวชาญ"
+msgstr[2] "สะสม {{tokens}} ผนึกความเชี่ยวชาญเป็นส่วนลด {{discount}}% ให้กับรางวัลความเชี่ยวชาญ"
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "สะสม {{tokens}} ผนึกความเชี่ยวชาญเพื่อรับรางวัลความเชี่ยวชาญได้ฟรี"
+msgstr[1] "สะสม {{tokens}} ผนึกความเชี่ยวชาญเพื่อรับรางวัลความเชี่ยวชาญได้ฟรี"
+msgstr[2] "สะสม {{tokens}} ผนึกความเชี่ยวชาญเพื่อรับรางวัลความเชี่ยวชาญได้ฟรี"
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "ส่วนลด {{discount}}%"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "ส่วนลด"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "รายละเอียด"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "แชฟฟี่จะต้องอยู่ในหมู่บ้านของคุณก่อนที่จะปลดล็อคมันเป็นสัตว์เลี้ยงได้\n\nยกระดับต้นคริสต์มาสและการติดตั้งในหมู่บ้านของคุณเพื่อเพิ่มระดับบรรยากาศเฉลิมฉลองเป็นระดับ II"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "แชฟฟี่กำลังเดินทางไปแล้ว"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "เฟรย่า"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "มีอยู่แล้ว"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "รับทราบ!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "ยกเลิก"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "หาทองเพิ่ม"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "ดูตัวอย่างในบ้าน"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "ซื้อ"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "สัตว์เลี้ยงไม่ได้เข้าร่วมการรบกับคุณ แต่นำบุคลิกมาให้กับโรงรถของคุณและมีโบนัสเศรษฐกิจที่มีประโยชน์ให้ สุนัขฮัสกี้มอบ +10% ให้กับประสบการณ์รบที่ได้รับในการรบแต่ละครั้งโดยได้ถึง 10 ครั้งต่อวัน"
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "สะสม {{masterySealsForDiscount}} ผนึกความเชี่ยวชาญเป็นส่วนลดให้กับการซื้อของคุณหรือ {{masterySealsCountForFree}} ผนึกความเชี่ยวชาญเพื่อคว้าสัตว์เลี้ยงได้ฟรี สัตว์เลี้ยงจะอยู่ในโรงรถของคุณตลอดไปแม้ว่ากิจกรรมจะจบลง"
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "สะสม {{masterySealsForDiscount}} ผนึกความเชี่ยวชาญสำหรับส่วนลดให้การซื้อของคุณหรือ {{masterySealsCountForFree}} ผนึกความเชี่ยวชาญเพื่อให้ได้รับรูปแบบได้ฟรี"
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "สะสม {{masterySealsForDiscount}} ผนึกความเชี่ยวชาญสำหรับส่วนลดให้การซื้อของคุณหรือ {{masterySealsCountForFree}} ผนึกความเชี่ยวชาญเพื่อให้ได้รับพาหนะได้ฟรี"
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "ฮัสกี้"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "สะสมผนึกความเชี่ยวชาญ"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "รางวัลความเชี่ยวชาญ"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "สัตว์เลี้ยงใหม่สำหรับโรงรถคุณ"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "การซื้อไม่มีให้ชั่วคราวเนื่องจากปัญหาทางเทคนิค โปรดลองใหม่ในภายหลัง"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "การซื้อไม่มีให้ชั่วคราว"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "กลับไปยังการแสดง"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "กลับไปยังต้นคริสต์มาส"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "กลับไปยังการติดตั้ง"
+
+msgid "maxLevelReached/description"
+msgstr "คุณได้รับของประดับเป็นรางวัลสำหรับหมู่บ้านของคุณ มันจะสร้างบรรยากาศที่ดีและคงอยู่ในหมู่บ้านของคุณจนกระทั่งจบกิจกรรม"
+
+msgid "maxLevelReached/title/Fair"
+msgstr "ขั้นงานเทศกาลเพิ่มขึ้นถึง %(level)s คุณได้รับของประดับ %(toysCount)s อันและหนึ่งฉาก"
+
+msgid "maxLevelReached/title/Fir"
+msgstr "ขั้นต้นคริสต์มาสเพิ่มขึ้นถึง %(level)s คุณได้รับของประดับ %(toysCount)s อันและหนึ่งฉาก"
+
+msgid "maxLevelReached/title/Installation"
+msgstr "ขั้นการติดตั้งเพิ่มขึ้นถึง %(level)s คุณได้รับของประดับ %(toysCount)s อันและหนึ่งฉาก"
+
+msgid "menu/backToFriendsList"
+msgstr "ไปยังรายชื่อเพื่อน"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "คลิกเพื่อกลับไปยังรายชื่อเพื่อนของคุณ"
+
+msgid "menu/close"
+msgstr "ไปยังโรงรถ"
+
+msgid "menu/closeTooltip"
+msgstr "กลับไปยังโรงรถ"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "อัตราการได้รับ"
+
+msgid "messages/quotes"
+msgstr "«%(text)s»"
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "ชื่อของหมู่บ้านเพื่อนของคุณ"
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "เพื่อนที่เยี่ยมหมู่บ้านของคุณจะเห็นชื่อเฉพาะของหมู่บ้านตลอดช่วงกิจกรรม"
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "ชื่อหมู่บ้นของคุณ"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "ขั้นบรรยากาศเฉลิมฉลองในหมู่บ้านเพื่อนของคุณ"
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "ไปยังโครงภายนอก"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "ไปยังโรงรถ"
+
+msgid "notification/attached3D/description"
+msgstr "มาดูส่วนชุดติดตั้งสามมิติในโครงภายนอก"
+
+msgid "notification/attached3D/subtitle"
+msgstr "ชุดติดตั้งสามมิติ %(rarity)s"
+
+msgid "notification/cityNameChanged"
+msgstr "บันทึกชื่อหมู่บ้านแล้ว"
+
+msgid "notification/cityNameChanged/error"
+msgstr "ไม่สามารถบันทึกชื่อหมู่บ้านได้ โปรดลองใหม่ภายหลัง"
+
+msgid "notification/cityNameChanged/header"
+msgstr "ยินดีด้วย!"
+
+msgid "notification/finish"
+msgstr "ปฏิบัติการวันหยุดจบลงแล้ว ขอขอบคุณที่มาเข้าร่วมเล่นกับเราและพบกันใหม่ในสนามรบ!"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "เก็บทรัพยากรจาก %(friendName)s!"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "เกิดข้อผิดพลาดในการดำเนินการให้เสร็จสิ้น"
+
+msgid "notification/friendService/disabled"
+msgstr "ส่วนเพื่อนไม่มีให้เนื่องด้วยเหตุทางเทคนิค"
+
+msgid "notification/friendService/requestError"
+msgstr "เกิดข้อผิดพลาดในการดำเนินการให้เสร็จสิ้น"
+
+msgid "notification/fullCityName"
+msgstr "%(description)s %(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "ตอนนี้คุณสามารถซื้อเหรียญเครื่องแจกของขวัญได้แล้ว"
+
+msgid "notification/giftMachine/available/button"
+msgstr "ไปยังเครื่องแจก"
+
+msgid "notification/giftMachine/available/header"
+msgstr "ยินดีด้วย!"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "เพิ่มขั้นบรรยากาศเฉลิมฉลอง: %(level)s จาก %(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "ได้รับรางวัลแล้ว!"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "การดำเนินการกับกล่องถูกพักชั่วคราว"
+
+msgid "notification/lootBox/suspend/header"
+msgstr "โปรดทราบ"
+
+msgid "notification/marketplace/available/body"
+msgstr "มีสิ่งของให้ซื้อในร้านค้าปฏิบัติการวันหยุด"
+
+msgid "notification/marketplace/available/button"
+msgstr "ไปยังร้านค้า"
+
+msgid "notification/marketplace/available/header"
+msgstr "ยินดีด้วย!"
+
+msgid "notification/piggyBank/button/default"
+msgstr "รับทราบ!"
+
+msgid "notification/piggyBank/button/style"
+msgstr "ไปยังรูปแบบ"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "ไปยังเพื่อน"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "ได้รับรางวัลจากเพื่อนสนิทแล้ว!"
+
+msgid "notification/piggyBank/title/single"
+msgstr "ได้รับ %(reward)s!"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "ไปยังเพื่อน"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "รวบรวมทรัพยากร"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "ไปยังทรัพยากร"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "เพิ่มเพื่อนแล้วพวกเขาจะแบ่งทรัพยากรให้คุณ!"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "คุณพลาดไปหนึ่งวัน ฉะนั้นอย่าลืมมาเก็บทรัพยากรเพิ่มในวันนี้ล่ะ!"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "อยากจะได้ถึง {{@ style (color $color)}} {{resourcesCount}} {{/}}ทรัพยากรของแต่ละชนิดในทุกวันไหม?"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "สะสม {{@ style (color $color)}} {{resourcesCount}} {{/}}ทรัพยากรของแต่ละชนิดจาก {{@ style (color $color)}}{{friendName}}{{/}}"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "สะสม {{@ style (color $color)}}{{resourcesCount}} ทรัพยากร {{/}} ของแต่ละชนิด!"
+
+msgid "notification/resume"
+msgstr "ปฏิบัติการวันหยุดกลับมาแล้ว"
+
+msgid "notification/rewardsReminder"
+msgstr "คุณยังมีรางวัลบางอย่างที่ไม่ได้ใช้ อย่าลืมที่จะเปิดใช้พวกมันก่อนกลางเดือนมีนาคมล่ะ!"
+
+msgid "notification/suspend"
+msgstr "ปฏิบัติการวันหยุดถูกพักไว้ชั่วคราว"
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "และอีก %(amount)s"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "ไปยังกิจกรรม"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "ถึงระดับบรรยากาศเฉลิมฉลองระดับ: {{@ style (color $color)}}{{level}}{{/}} จาก{{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "ผ่านภารกิจคำท้าปฏิบัติการวันหยุดทั้งหมดแล้ว"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "ภารกิจคำท้าปฏิบัติการวันหยุดสำเร็จแล้ว: {{@ style (color $color)}}{{completedAssignments}}{{/}} จาก {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "ชุดติดตั้งสามมิติ %(rarity)s"
+
+msgid "notifications/challenge/label/discount"
+msgstr "ส่วนลดของพาหนะระดับ %(level)s"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "ผ่านงานมอบหมาย {{guestName}} ทั้งหมดแล้ว!"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "ของสตีฟ"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "ผ่านงาน {{guestName}} แล้ว: {{@ style (color $color)}}{{completedAssignments}}{{/}} จาก {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "ไปยังกล่อง"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "ได้รับกล่องคริสต์มาสแล้ว!"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "ได้รับกล่องเวทมนตร์แล้ว!"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "ได้รับกล่องปีใหม่แล้ว!"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "ได้รับกล่องจันทรคติแล้ว!"
+
+msgid "notifications/mastery/title"
+msgstr "ภารกิจคำท้าปฏิบัติการวันหยุดผ่านด้วยความเชี่ยวชาญ"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "ภารกิจของเฟอร์ดินานด์ {{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "ผ่านแล้ว: {{@ style (color $color)}}{{current}}{{/}} / {{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "สนุกกับของขวัญของคุณ: ชุดติดตั้งสามมิติและอีกมาก"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "สนุกกับของขวัญของคุณ: ได้รับ %(amount)s คำจารึก %(itemName)s"
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "สนุกกับของขวัญของคุณ: ได้รับ %(amount)s ลวดลาย %(itemName)s"
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "สนุกกับของขวัญของคุณ: ได้รับรูปแบบสองมิติ %(itemName)s"
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "ไปยังเฟอร์ดินานด์"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "ซื้อชุดสินค้าเพื่อรับรางวัลปรับปรุงและสิ่งของสำหรับเฟอร์ดินานด์มากขึ้น"
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "เฟอร์ดินานด์มาแล้วพร้อมกับความประหลาดใจให้คุณ!"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "เหรียญที่มี:"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "นำเหรียญมาแลกเป็นรางวัลจากเครื่องแจกของขวัญพิเศษ"
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "หาเหรียญด้วยการปฏิบัติคำท้าปฏิบัติการวันหยุดให้สำเร็จหรือไต่ถึงขั้นบรรยากาศเฉลิมฉลองบางระดับ เหรียญจะถูกใช้ไปในการเปิดเครื่องแจกของขวัญ"
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "เครื่องแจกของขวัญ"
+
+msgid "percentageValue/default"
+msgstr "%(value)s%"
+
+msgid "percentageValue/withMinus"
+msgstr "-{{value}}%"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s%"
+
+msgid "petRewardView/buttonAccept"
+msgstr "รับทราบ!"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "ไปยังบ้านสัตว์เลี้ยง"
+
+msgid "petRewardView/rewardDescription"
+msgstr "{{petName}} จะนำชีวิตชีวามาให้โรงรถของคุณระหว่างการรบ\nคว้ารางวัลเพิ่มเติมและเข้าถึงกิจกรรมเฉพาะ!"
+
+msgid "petRewardView/title"
+msgstr "{{petName}} จะมาอยู่เป็นการถาวร!"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "คำท้าปฏิบัติการวันหยุด"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "ภารกิจคำท้าสำเร็จแล้ว"
+
+msgid "progress/default"
+msgstr "{{value}} / {{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "ไปยังคำท้า"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "ซื้อ"
+
+msgid "promoInfo/text"
+msgstr "ผ่านภารกิจคำท้าปฏิบัติการวันหยุดเพื่อคว้า {{petName}} เป็นสัตว์เลี้ยงถาวรในโรงรถของคุณได้ฟรีหรือซื้อเพื่อนสี่ขาตัวนี้ด้วยทอง {{petName}} จะอยู่กับคุณแม้ว่าจะกิจกรรมจะจบไปแล้วก็ตาม"
+
+msgid "promoInfo/title"
+msgstr "วิธีการได้รับ"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "ใช้เหรียญเพื่อเปิดเครื่องแจกของขวัญ คุณจะได้รับของขวัญหนึ่งชิ้นต่อหนึ่งเหรียญ"
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "โบนัสเศรษฐกิจ"
+
+msgid "randomResourceTooltip/description"
+msgstr "ใช้ทรัพยากรเพื่อปฏิบัติงานจากแขกรับเชิญของคุณให้สำเร็จ เพิ่มขั้นต้นคริสต์มาส, การติดตั้งและงานเทศกาลและดำเนินการอื่นๆ"
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "{{@ style (color $color)}} {{value}} ชุด {{/}}ของหนึ่งในทรัพยากรดังต่อไปนี้:"
+
+msgid "randomResourceTooltip/title"
+msgstr "ทรัพยากรแบบสุ่ม"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "ใช้กับพลรถถังทั้งหมด เมื่อศึกษาแล้ว หนังสือพลรถถังมอบประสบการณ์ 20,000 หน่วยให้สมาชิกแต่ละคน สามารถหาได้จากการปฏิบัติภารกิจสำเร็จหรือเข้าร่วมกิจกรรมต่างๆในเกม"
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "คำสั่งนั้นจะมีผลสำหรับช่วงการรบหนึ่งครั้ง มันจะเพิ่มความสามารถที่ฝึกเอาไว้หรือเปิดใช้งานความสามารถที่ยังไม่ได้ฝึก"
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "ใช้กับพลรถถังทั้งหมด เมื่อศึกษาแล้ว หนังสือพลรถถังมอบประสบการณ์ 100,000 หน่วยให้สมาชิกแต่ละคน สามารถหาได้จากการเข้าร่วมกิจกรรมต่างๆในเกม"
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "คำสั่งจะปรับปรุงผลของอุปกรณ์ที่ติดตั้งเอาไว้บนพาหนะในการบหนึ่งครั้ง"
+
+msgid "randomReward/description/randomHOToy"
+msgstr "ของประดับนั้นไม่มีผลกับขั้นบรรยากาศเฉลิมฉลอง มันจะอยู่กับคุณจนกระทั่งกิจกรรมจบลงและทำให้หมู่บ้านของคุณดูดีและอบอุ่น"
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "ได้รับอนุสารการฝึกเพื่อฝึกสมาชิกพลรถถังของคุณได้เร็วขึ้น"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "ได้รับคำสั่งพลรถถังสุ่ม"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "ได้รับบทแนะนำการฝึกแบบสุ่มเพื่อฝึกสมาชิกพลรถถังของคุณได้เร็วขึ้น"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "ได้รับคำสั่งอุปกรณ์สุ่ม"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "ได้รับของประดับแบบสุ่มสำหรับต้นคริสต์มาส, งานเทศกาลหรือการติดตั้ง"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "อนุสารการฝึกแบบสุ่ม"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "คำสั่งพลรถถังแบบสุ่ม"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "บทแนะนำการฝึกแบบสุ่ม"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "คำสั่งอุปกรณ์แบบสุ่ม"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "ของประดับแบบสุ่ม"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "อำพันอบอุ่น"
+
+msgid "resource/type/ny_crystal"
+msgstr "หินคริสตัล"
+
+msgid "resource/type/ny_emerald"
+msgstr "มรกตบริสุทธิ์"
+
+msgid "resource/type/ny_iron"
+msgstr "เหล็กอุกกาบาต"
+
+msgid "resourceBox/label/multiple"
+msgstr "รับรางวัลของคุณ"
+
+msgid "resourceBox/label/single"
+msgstr "รับรางวัล"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "ได้รับรางวัลทั้งหมดแล้ว"
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "คุณสามารถหาทรัพยากรจากเพื่อนสนิท %(friendsCount)sแต่ละคนของคุณหนึ่งครั้งต่อวัน นี่จะไม่ลดจำนวนทรัพยากรที่พวกเขาสะสมในหมู่บ้านของตนเอง"
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "การรวบรวมทรัพยากร"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "คลิกเพื่อดูรางวัล"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "คุณสามารถได้รับรางวัลเมื่อทำการสะสมทรัพยากรในหมู่บ้านเพื่อนสนิทของคุณ"
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "รางวัลสำหรับการหาทรัพยากรจากเพื่อนสนิท"
+
+msgid "resourceCollector/button/collect"
+msgstr "รวบรวมทรัพยากร"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "ทำเครื่องหมายเป็นเพื่อนสนิท"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "ไปยังเพื่อน"
+
+msgid "resourceCollector/status/Available"
+msgstr "สะสม {{@ style (color $color)}} {{collectAmount}} {{/}}ทรัพยากรของแต่ละชนิดจากหมู่บ้านเพื่อนของคุณในทุกวัน!"
+
+msgid "resourceCollector/status/Finished"
+msgstr "คุณได้เก็บทรัพยากรทั้งหมดที่มีให้ในหมู่บ้านเพื่อนสนิทของปีนี้แล้ว! มาดูวิธีการอื่นในการหาทรัพยากรเพิ่มเติมกัน"
+
+msgid "resourceCollector/status/Limit"
+msgstr "คุณมี{{@ style (color $color)}}เพื่อนสนิทสองคน{{/}}แล้ว ในการเก็บทรัพยากรจากเพื่อนคนนี้ ให้ตั้งเขาเป็นเพื่อนสนิทในรายชื่อเพื่อนของคุณ"
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "คุณมีจำนวน{{@ style (color $color)}}เพื่อนสนิท{{/}}ที่สามารถเก็บทรัพยากรได้เกินขีดจำกัดแล้ว คุณสามารถเปลี่ยนการเลือกในรายชื่อเพื่อนของคุณภายใน {{icon}}{{@ style (color $color)}}{{timer}}{{/}}"
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "ในการเก็บ {{@ style (color $color)}} {{collectAmount}} {{/}}ทรัพยากรของแต่ละชนิดในทุกวันจากหมู่บ้านเพื่อนคนนี้ ให้ทำการตั้งเขาเป็น {{@ style (color $color)}}เพื่อนสนิท{{/}}"
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{icon}} คุณสามารถเก็บ {{@ style (color $color)}} {{collectAmount}}{{/}} ทรัพยากรของแต่ละชนิดจากหมู่บ้านเพื่อนสนิทของคุณใน{{@ style (color $color)}} {{timer}}{{/}}"
+
+msgid "resourceCollector/status/available"
+msgstr "สะสม {{@ style (color $color)}} {{collectAmount}}{{/}} ทรัพยากรของแต่ละชนิด!"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}} วันเก็บทรัพยากรที่ีพลาดไป: {{skippedDays}} วันนี้คุณสามารถเก็บจำนวนประจำวัน {{@ style (color $color)}} {{collectAmount}} {{/}}ของทรัพยากรและทรัพยากรของแต่ละชนิดอีก {{@ style (color $color)}} {{collectAmountExtra}} {{/}}!"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{icon}} คุณสามารถเก็บ {{@ style (color $color)}} {{collectAmount}}{{/}} ทรัพยากรของแต่ละชนิด{{@ style (color $color)}}{{timer}}{{/}}"
+
+msgid "resourceCollector/status/finished"
+msgstr "คุณเก็บทรัพยากรทั้งหมดที่มีให้ในหมู่บ้านปีนี้แล้ว! มาดูวิธีการอื่นๆในการหาทรัพยากรเพิ่มเติมกัน"
+
+msgid "resourceCollector/status/note"
+msgstr "นี่จะไม่ลดจำนวนทรัพยากรที่เพื่อนของคุณสามารถเก็บได้"
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "คุณสามารถเก็บ {{@ style (color $color)}} {{collectAmount}} ทรัพยากร{{/}} ของแต่ละชนิดหนึ่งครั้งต่อวัน {{br}} ถ้าคุณพลาดไปหนึ่งวันหรือมากกว่า คุณจะสามารถเก็บ {{@ style (color $color)}} {{collectAmountExtra}} ทรัพยากร{{/}} ของแต่ละชนิดในครั้งต่อไป{{br}} ทรัพยากรจะชดเชยให้กับ{{@ style (color $color)}}หนึ่ง{{/}} วันที่พลาดไปเท่านั้น"
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "คุณพลาดการเก็บทรัพยากรไปหนึ่งวันหรือมากกว่า ในวันนี้ คุณสามารถเก็บ {{@ style (color $color)}} {{collectAmountExtra}} ทรัพยากร {{/}} ของแต่ละชนิดได้ {{br}} จำนวนปกติต่อวัน: {{@ style (color $color)}} {{collectAmount}} ทรัพยากร {{/}} ของแต่ละชนิด"
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "คุณสามารถเก็บ {{@ style (color $color)}} {{collectAmount}} ทรัพยากร{{/}} ของแต่ละชนิดหนึ่งครั้งต่อวัน {{br}} ถ้าคุณพลาดไปหนึ่งวันหรือมากกว่า คุณจะสามารถเก็บ {{@ style (color $color)}} {{collectAmountExtra}} ทรัพยากร{{/}} ของแต่ละชนิดในครั้งต่อไป{{br}} ทรัพยากรจะชดเชยให้กับ{{@ style (color $color)}}หนึ่ง{{/}} วันที่พลาดไปเท่านั้น"
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "คุณได้เก็บทรัพยากรทั้งหมดที่มีให้ในหมู่บ้านของปีนี้แล้ว!{{br}} มาดูวิธีการอื่นในการหาทรัพยากรเพิ่มเติมกัน"
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "เรากำลังทำการแก้ไขปัญหานี้อยู่ โปรดมาลองใหม่ในภายหลัง"
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "การรวบรวมทรัพยากร"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "ทรัพยากรของวันที่พลาดไป"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "ทรัพยากรจะมีให้ภายใน {{timer}}"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "การรวบรวมทรัพยากร"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "ไม่สามารถเก็บได้"
+
+msgid "resourceListTooltip/title"
+msgstr "ทรัพยากรหลักตามชนิดกล่อง"
+
+msgid "resourceProgression/collectLabel"
+msgstr "รวบรวมรางวัลทั้งหมดแล้ว"
+
+msgid "resourceProgression/finalLabel"
+msgstr "ได้รับรางวัลทั้งหมดแล้ว"
+
+msgid "resourceProgression/label"
+msgstr "การเก็บทรัพยากรจากเพื่อนสนิท"
+
+msgid "resourceTooltip/available"
+msgstr "มีให้"
+
+msgid "resourceTooltip/description"
+msgstr "ที่เก็บต่อวัน"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "ใช้อำพันอบอุ่นเพื่อผ่านงาน"
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "ใช้หินคริสตัลเพื่อเพิ่มขั้นต้นคริสต์มาสและการติดตั้งของคุณ"
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "ใช้มรกตบริสุทธิ์เพื่อเพิ่มขั้นงานเทศกาลและการติดตั้งของคุณ"
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "ใช้เหล็กอุกกาบาตเพื่อผ่านงาน"
+
+msgid "resourceTooltip/forShop/description"
+msgstr "สกุลเงินชั่วคราวในเกมสำหรับปฏิบัติการวันหยุด ใช้ทรัพยากรเพื่อผ่านงานจากแขกรับเชิญของคุณ เพิ่มขั้นต้นคริสต์มาส, การติดตั้งและงานเทศกาลของคุณรวมไปถึงการดำเนินการอื่นๆ"
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "แต่ละกล่องจะมีทรัพยากร"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "ถ้าคุณพลาดไปหนึ่งวันหรือมากกว่า คุณจะได้รับอำพันอบอุ่นเพิ่มในครั้งหน้า"
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "ถ้าคุณพลาดไปหนึ่งวันหรือมากกว่า คุณจะได้รับหินคริสตัลเพิ่มในครั้งหน้า"
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "ถ้าคุณพลาดไปหนึ่งวันหรือมากกว่า คุณจะได้รับมรกตบริสุทธิ์เพิ่มในครั้งหน้า"
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "ถ้าคุณพลาดไปหนึ่งวันหรือมากกว่า คุณจะได้รับเหล็กอุกกาบาตเพิ่มในครั้งหน้า"
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "เรากำลังทำการแก้ไขปัญหานี้อยู่ โปรดมาลองใหม่ในภายหลัง"
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "ไม่มีข้อมูล"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "แปลง"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "ยกเลิก"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "การดำเนินการนี้ไม่มีให้ชั่วคราวเนื่องจากปัญหาทางเทคนิค โปรดลองใหม่ในภายหลัง"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "ไม่สามารถแปลงได้"
+
+msgid "resourcesConvertDialog/title"
+msgstr "แปลง {{from}} เป็น {{to}}?"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "แปลง"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "คุณได้ระบุจำนวนทรัพยากรมากกว่าที่คุณมีอยู่ในคลัง"
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "อัตราแลกเปลี่ยน: {{from}} เป็น {{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "ระบุค่าที่{{@ style (color $color)}}เป็นตัวคูณ {{multiple}}{{/}} เพื่อรับชุดทรัพยากรตามจำนวนที่ต้องใช้ทั้งหมด ค่านั้นจะไม่ใช่ตัวคูณของ {{multiple}} จะถูกปัดลงโดย{{@ style (color $color)}}อัตโนมัติ{{/}}"
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "ระบุค่าที่{{@ style (color $color)}}เป็นตัวคูณ {{multiple}}{{/}} เพื่อใช้ชุดทรัพยากรตามจำนวนที่ต้องใช้ทั้งหมด ค่านั้นจะไม่ใช่ตัวคูณของ {{multiple}} จะถูกปัดลงโดย{{@ style (color $color)}}อัตโนมัติ{{/}}"
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "ไปยังกล่องใหญ่"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "ไปยังภารกิจประจำวัน"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "เก็บสะสมทรัพยากรในหมู่บ้านของคุณและเพื่อนสนิทคุณ, หามันจากการรบหรือรับจากกล่องของขวัญใหญ่"
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "ทรัพยากรไม่พอ"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "คุณได้เลือกทรัพยากรเบื้องต้นแล้ว"
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "ทรัพยากรไม่พอสำหรับการแปลง"
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "จาก"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "ถึง"
+
+msgid "resourcesConvertPopover/title"
+msgstr "ตัวแปลงทรัพยากร"
+
+msgid "reward/label/premiumDay"
+msgstr "วันบัญชีพิเศษ WoT"
+
+msgid "reward/label/premiumDays"
+msgstr "วันบัญชีพิเศษ WoT: %(count)s"
+
+msgid "reward/tmanToken"
+msgstr "สมาชิกพลรถถัง \"%(name)s\""
+
+msgid "rewardKit/Christmas"
+msgstr "คริสต์มาส"
+
+msgid "rewardKit/Fairytale"
+msgstr "เวทมนตร์"
+
+msgid "rewardKit/NewYear"
+msgstr "ปีใหม่"
+
+msgid "rewardKit/Oriental"
+msgstr "จันทรคติ"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "ไม่มีการซื้อและเปิดให้ชั่วคราว"
+
+msgid "rewardKit/buy"
+msgstr "ซื้อ"
+
+msgid "rewardKit/get"
+msgstr "ซื้อเพิ่ม"
+
+msgid "rewardKit/name/premium"
+msgstr "กล่องใหญ่"
+
+msgid "rewardKit/open"
+msgstr "ไปยังกล่อง"
+
+msgid "rewardKit/unavailable"
+msgstr "ไม่สามารถใช้ได้ชั่วคราว"
+
+msgid "rewardKit/upper/get"
+msgstr "ซื้อเพิ่ม"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "มาร่วมคุณที่ {{@ style (color $color)}}ระดับบรรยากาศเฉลิมฉลองระดับ II{{/}}"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "เฟอร์ดินานด์จะมอบถุงให้สำหรับการผ่านภารกิจของมัน คุณสามารถซื้อ{{@ style (color $color)}}ชุดสินค้าเฟอร์ดินานด์{{/}}ปรับปรุงใหม่พร้อมด้วยรางวัลปรับปรุง"
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "สามารถหาได้ที่กองบัญชาการของคุณ"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "เพื่อนแมว"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "เฟอร์ดินานด์"
+
+msgid "sackOwner/backLabel"
+msgstr "ไปยังเฟอร์ดินานด์"
+
+msgid "sackOwner/empty/button"
+msgstr "ไปยังหมู่บ้าน"
+
+msgid "sackOwner/empty/description"
+msgstr "ไต่ถึงบรรยากาศเฉลิมฉลองขั้น II ด้วยการยกระดับต้นคริสต์มาส, งานเทศกาลและการติดตั้งในหมู่บ้านของคุณ เฟอร์ดินานด์จะมาพร้อมกับภารกิจ, รางวัลและองค์ประกอบปรับแต่ง!"
+
+msgid "sackOwner/empty/title"
+msgstr "เฟอร์ดินานด์กำลังเดินทาง"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "คว้าถุงรางวัลปรับปรุงแล้วปลดล็อคชุดสินค้าปรับปรุงสำหรับเฟอร์ดินานด์"
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "คว้าถุงรางวัลชั้นเยี่ยมแล้วปลดล็อคชุดสินค้าชั้นเยี่ยมสำหรับเฟอร์ดินานด์"
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "คว้าถุงรางวัลสุดเจ๋งแล้วปลดล็อคชุดสินค้าสุดเจ๋งสำหรับเฟอร์ดินานด์"
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "คว้าถุงรางวัลไม่น่าเชื่อแล้วปลดล็อคชุดสินค้าไม่น่าเชื่อสำหรับเฟอร์ดินานด์"
+
+msgid "sacksActionButtonWidget/title"
+msgstr "รางวัลเพิ่มเติมสำหรับภารกิจของเฟอร์ดินานด์"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "ภารกิจของเฟอร์ ดินานด์ที่สำเร็จ {{missionsCompleted}} จาก {{missionsTotal}}\nกลับมาดูใหม่สำหรับเพิ่มเติม"
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "สำเร็จแล้ว: {{missionsCompleted}} {{@ style (color $color)}}/ {{missionsTotal}} {{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "ภารกิจของเฟอร์ดินานด์ {{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr "คุณจะได้รับ{{@ style (color $color)}}ถุงพื้นฐาน{{/}}สำหรับการปฏิบัติภารกิจของเฟอร์ดินานด์สำเร็จ{{br}} คลิกซื้อเพื่อให้ได้รับรางวัลที่มีค่ามากขึ้นจากการผ่านภารกิจของเฟอร์ดินานด์"
+
+msgid "sacksTooltip/description/level2"
+msgstr "คุณจะได้รับ{{@ style (color $color)}}ถุงขั้นสูง{{/}}สำหรับการปฏิบัติภารกิจของเฟอร์ดินานด์สำเร็จ{{br}} คลิกซื้อเพื่อให้ได้รับรางวัลที่มีค่ามากขึ้นจากการผ่านภารกิจของเฟอร์ดินานด์"
+
+msgid "sacksTooltip/description/level3"
+msgstr "คุณจะได้รับ{{@ style (color $color)}}ถุงยอดเยี่ยม{{/}}สำหรับการปฏิบัติภารกิจของเฟอร์ดินานด์สำเร็จ{{br}} คลิกซื้อเพื่อให้ได้รับรางวัลที่มีค่ามากขึ้นจากการผ่านภารกิจของเฟอร์ดินานด์"
+
+msgid "sacksTooltip/description/level4"
+msgstr "คุณจะได้รับ{{@ style (color $color)}}ถุงสุดเจ๋ง{{/}}สำหรับการปฏิบัติภารกิจของเฟอร์ดินานด์สำเร็จ{{br}} คลิกซื้อเพื่อให้ได้รับรางวัลที่มีค่ามากขึ้นจากการผ่านภารกิจของเฟอร์ดินานด์"
+
+msgid "sacksTooltip/description/level5"
+msgstr "คุณจะได้รับ{{@ style (color $color)}}ถุงไม่น่าเชือ{{/}}สำหรับการปฏิบัติภารกิจของเฟอร์ดินานด์สำเร็จ{{br}} ถุงนี้จะมีรางวัลที่มีค่าที่สุดจากการผ่านภารกิจของงเฟอร์ดินานด์ได้ ในการอ่านเพิ่มเติมเกี่ยวกับถุง ให้คลิกที่ปุ่มข้อมูลของปุ่ม"
+
+msgid "sacksTooltip/title/level1"
+msgstr "ถุงรางวัลพื้นฐาน"
+
+msgid "sacksTooltip/title/level2"
+msgstr "ถุงปรับปรุง"
+
+msgid "sacksTooltip/title/level3"
+msgstr "ถุงยอดเยี่ยม"
+
+msgid "sacksTooltip/title/level4"
+msgstr "ถุงสุดเจ๋ง"
+
+msgid "sacksTooltip/title/level5"
+msgstr "ถุงไม่น่าเชื่อ"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "คุณสามารถได้รับเหรียญเป็นรางวัลสำหรับการผ่านภารกิจคำท้าปฏิบัติการวันหยุดและเพิ่มขั้นบรรยากาศการเฉลิมฉลองในหมู่บ้านของคุณ"
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "ไม่มีเหรียญให้"
+
+msgid "settings/Christmas"
+msgstr "คริสต์มาส"
+
+msgid "settings/Fairytale"
+msgstr "ปีใหม่เวทมนตร์"
+
+msgid "settings/NewYear"
+msgstr "ปีใหม่"
+
+msgid "settings/Oriental"
+msgstr "ปีใหม่จันทรคติ"
+
+msgid "settings/asian"
+msgstr "ตรุษจีน"
+
+msgid "settings/modernWestern"
+msgstr "คริสต์มาสสมัยใหม่"
+
+msgid "settings/soviet"
+msgstr "ปีใหม่โซเวียต"
+
+msgid "settings/traditionalWestern"
+msgstr "คริสต์มาสตามดั้งเดิม"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "มี {{@ style (color $color)}} {{count}} {{/}}ชุดสินค้าเฉลิมฉลองให้ในวันนี้"
+msgstr[1] "มี {{@ style (color $color)}} {{count}} {{/}}ชุดสินค้าเฉลิมฉลองให้ในวันนี้"
+msgstr[2] "มี {{@ style (color $color)}} {{count}} {{/}}ชุดสินค้าเฉลิมฉลองให้ในวันนี้"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "คุณไม่สามารถซื้อชุดสินค้าเทศกาลได้มากกว่า %(maxCount)s ชุดภายใน 24 ชั่วโมง"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "วันนี้เป็นวันสุดท้ายของกิจกรรม คุณได้รับชุดสินค้าเทศกาลที่มีทั้งหมดแล้ว"
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "วันนี้คุณได้รับชุดสินค้าเทศกาลไปแล้ว %(maxCount)s ชุด ขีดจำกัดจะถูกตั้งใหม่ภายใน %(hours)s ชม. : %(minutes)s นาที"
+
+msgid "shopOverlay/tooltip/title"
+msgstr "การซื้อชุดสินค้าเทศกาล"
+
+msgid "slotLockedTooltip/caption"
+msgstr "เพิ่มขั้นเขตของประดับนี้เป็น {{@ style (color $color)}} ขั้น {{level}} เพื่อปลดล็อคช่องนี้{{/}}"
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "ข้อผิดพลาดการรับของขวัญ: การดำเนินการไม่มีให้ชั่วคราว"
+
+msgid "surpriseBanner/active/description"
+msgstr "ของขวัญมีให้รับแล้ว"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "ของขวัญกำลังจะมาในไม่ช้า"
+
+msgid "surpriseBanner/title"
+msgstr "โฮ่...โฮ่...โฮ่...ผู้บังคับการ!"
+
+msgid "surpriseGift/primaryButton"
+msgstr "ดูในโรงรถ"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "เพิ่ม +%(value)s%% ให้โบนัส %(bonusName)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "ให้กับเงิน"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "ให้ประสบการณ์อิสระ"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "ให้ประสบการณ์พลรถถัง"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "ให้กับประสบการณ์การรบ"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "ของสตีฟ"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "เพิ่มผนึกความเชี่ยวชาญแล้ว"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "เพิ่ม %(count)s ผนึกความเชี่ยวชาญแล้ว"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "เพิ่มผนึกคำท้าแล้ว"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "เพิ่ม %(count)s ผนึกคำท้าแล้ว"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "เพิ่มเหรียญเครื่องแจกของขวัญเข้ามา"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "เพิ่มเหรียญเครื่องแจกของขวัญเข้ามา: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "งานมอบหมาย %(guest)s สำเร็จแล้ว!"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "แมวเฟอร์ดินานด์มาแล้ว"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "สนุกกับของขวัญของคุณ!"
+
+msgid "tabBar/Fair"
+msgstr "งานเทศกาล"
+
+msgid "tabBar/Fir"
+msgstr "ต้นคริสต์มาส"
+
+msgid "tabBar/FriendFair"
+msgstr "งานเทศกาล"
+
+msgid "tabBar/FriendFir"
+msgstr "ต้นคริสต์มาส"
+
+msgid "tabBar/FriendInstallation"
+msgstr "การติดตั้ง"
+
+msgid "tabBar/FriendResources"
+msgstr "ทรัพยากร"
+
+msgid "tabBar/FriendTown"
+msgstr "มุมมองหมู่บ้าน"
+
+msgid "tabBar/Installation"
+msgstr "การติดตั้ง"
+
+msgid "tabBar/Resources"
+msgstr "ทรัพยากร"
+
+msgid "tabBar/Town"
+msgstr "มุมมองหมู่บ้าน"
+
+msgid "tabBar/body/Fair"
+msgstr "ปรับปรุงงานเทศกาลเพื่อเพิ่มขั้นบรรยากาศเฉลิมฉลอง"
+
+msgid "tabBar/body/Fir"
+msgstr "ปรับปรุงต้นคริสต์มาสเพื่อเพิ่มขั้นบรรยากาศเฉลิมฉลอง"
+
+msgid "tabBar/body/FriendFair"
+msgstr "งานเทศกาลที่ีเพื่อนของคุณตกแต่ง"
+
+msgid "tabBar/body/FriendFir"
+msgstr "ต้นคริสต์มาสที่เพื่อนของคุณตกแต่ง"
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "การติดตั้งที่เพื่อนของคุณตกแต่ง"
+
+msgid "tabBar/body/FriendResources"
+msgstr "เก็บทรัพยากรเพิ่มเติมจากหมู่บ้านของเพื่อนสนิทของคุณแล้วรับรางวัล"
+
+msgid "tabBar/body/FriendTown"
+msgstr "มุมมองวัตถุของประดับในหมู่บ้านของเพื่อนคุณ"
+
+msgid "tabBar/body/Installation"
+msgstr "ปรับปรุงการติดตั้งเพื่อเพิ่มขั้นบรรยากาศเฉลิมฉลอง"
+
+msgid "tabBar/body/Resources"
+msgstr "เก็บทรัพยากรเพื่อเพิ่มความก้าวหน้าปฏิบัติการวันหยุด"
+
+msgid "tabBar/body/Town"
+msgstr "ปรับปรุงสิ่งของในหมู่บ้านคุณเพื่อเพิ่มขั้นบรรยากาศเฉลิมฉลอง"
+
+msgid "tabBar/body/guestA"
+msgstr "ปฏิบัติงานมอบหมายของสตีฟให้สำเร็จเพื่อรับรางวัล รวมไปถึงโบนัสทางเศรษฐกิจต่างๆ"
+
+msgid "tabBar/body/headquarters"
+msgstr "ที่กองบัญชาการ คุณจะได้พบกับแขกรับเชิญทั้งหมดรวมไปถึงของขวัญที่พวกเขามอบให้"
+
+msgid "tabBar/body/sackOwner"
+msgstr "ปฏิบัติภารกิจของเฟอร์ดินานด์ให้สำเร็จเพื่อรับรางวัลมากขึ้น!"
+
+msgid "tabBar/body/tournament"
+msgstr "ปฏิบัติภารกิจพิเศษให้สำเร็จแล้วรับรางวัลที่มีค่า"
+
+msgid "tabBar/guestA"
+msgstr "ของ"
+
+msgid "tabBar/headquarters"
+msgstr "กองบก."
+
+msgid "tabBar/previous"
+msgstr "มรดก"
+
+msgid "tabBar/sackOwner"
+msgstr "เฟอร์ดินานด์"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "ของ"
+
+msgid "tabBar/title/headquarters"
+msgstr "กองบัญชาการ"
+
+msgid "tabBar/title/sackOwner"
+msgstr "เฟอร์ดินานด์"
+
+msgid "tabBar/title/tournament"
+msgstr "คำท้าปฏิบัติการวันหยุด"
+
+msgid "tabBar/tournament"
+msgstr "คำท้า"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value)%"
+
+msgid "tankSlot/tooltip/description"
+msgstr "คุณสามารถเลือกพาหนะระดับ V —X (ยกเว้นพาหนะพิเศษและพาหนะเช่า) สำหรับช่องดังกล่าว ระดับพาหนะที่เลือกได้นั้นขึ้นกับระดับบรรยากาศเฉลิมฉลองที่มีอยู่ คุณสามารถเลือกโบนัสของแต่ละช่องที่มีพาหนะอยู่ได้ด้วยตัวคุณเอง"
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "ให้ประสบการณ์อิสระ"
+
+msgid "tankSlot/tooltip/header"
+msgstr "ช่องปฏิบัติการวันหยุด"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "โบนัสสูงสุดให้กับเงินที่เปิดใช้ในช่วงกิจกรรมจะถูกใช้กับพาหนะปฏิบัติการวันหยุดเป็นช่วงเวลาช่วงหนึ่งหลังจากกิจกรรมได้จบไปแล้ว"
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "ให้กับประสบการณ์พลรถถัง"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "ให้กับประสบการณ์การรบ"
+
+msgid "titles/friendHangar"
+msgstr "หมู่บ้านของเพื่อน"
+
+msgid "titles/holidayOps"
+msgstr "ปฏิบัติการวันหยุด"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "รับของประดับแบบสุ่มสำหรับต้นคริสต์มาส, งานเทศกาลหรือการติดตั้ง\n\nของประดับจะไม่มีผลกับระดับบรรยากาศเฉลิมฉลอง มันจะยังคงอยู่กับคุณจนจบกิจกรรมและทำให้หมู่บ้านของคุณดูน่าอยุ่มากยิ่งขึ้น"
+
+msgid "tooltip/randomHOToy/title"
+msgstr "ของประดับแบบสุ่ม"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "รับสีแบบสุ่มสำหรับต้นคริสต์มาสในหมู่บ้านของคุณ\n\nของประดับจะไม่มีผลกับระดับบรรยากาศเฉลิมฉลอง มันจะยังคงอยู่กับคุณจนจบกิจกรรมและทำให้หมู่บ้านของคุณดูน่าอยุ่มากยิ่งขึ้น"
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "สีต้นไม้"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s%%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "ดูเพิ่ม"
+
+msgid "tournament/arrowButton/opened"
+msgstr "ดูน้อยลง"
+
+msgid "tournament/backLabel"
+msgstr "ไปยังคำท้า"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "ระดับการตกแต่ง"
+
+msgid "triggerHints/DecorationZones"
+msgstr "เพิ่มขั้นเขต\nของประดับ!"
+
+msgid "triggerHints/Marketplace"
+msgstr "มีการซื้อ\nชุดสินค้าไม่จำกัดให้"
+
+msgid "triggerHints/Resources"
+msgstr "รวบรวมทรัพยากร!"
+
+msgid "triggerHints/guestA"
+msgstr "ปฏิบัติงานให้สำเร็จ!"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "เพิ่มขั้นเขต\nของประดับ!"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "รวบรวมทรัพยากร!"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "ปฏิบัติงานให้สำเร็จ!"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "ปฏิบัติภารกิจให้สำเร็จ!"
+
+msgid "triggerHints/tournament"
+msgstr "ปฏิบัติภารกิจให้สำเร็จ!"
+
+msgid "upgrade/title/fair"
+msgstr "เพิ่มขั้นงานเทศกาลเป็น %(level)s"
+
+msgid "upgrade/title/fir"
+msgstr "เพิ่มขั้นต้นคริสต์มาสเป็น %(level)s"
+
+msgid "upgrade/title/installation"
+msgstr "เพิ่มขั้นการติดตั้งเป็น %(level)s"
+
+msgid "upgrade/title/notEnough"
+msgstr "ทรัพยากรไม่พอ"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "แสดง/ซ่อนรูปแบบปฏิบัติการวันหยุดที่ใช้เหนือองค์ประกอบปรับแต่งที่มีอยู่ โบนัสให้กับการซ่อนตัวจะไม่ถูกรวมเข้าด้วยกัน"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "แสดง/ซ่อนรูปแบบปฏิบัติการวันหยุดที่ใช้เหนือองค์ประกอบปรับแต่งที่มีอยู่ โบนัสให้กับการซ่อนตัวจะไม่ถูกรวมเข้าด้วยกัน"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "รูปแบบปฏิบัติการวันหยุด"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "รูปแบบปฏิบัติการวันหยุด"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "ไม่มีพาหนะที่เหมาะสม ได้รับพาหนะที่วิจัยได้ระดับ {{level}} ทั้งหมดแล้ว"
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "ประเทศ"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "ชนิด"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "ยกเลิก"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "เลือก"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "ไม่มีพาหนะที่ตรงตามข้อกำหนดที่ตั้งไว้"
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "เลือกพาหนะระดับ {{level}} เพื่อใช้ส่วนลด {{@ style (color $color)}} {{discount}}% {{/}}รายการจะไม่แสดงพาหนะที่มีการใช้ส่วนลดเดียวกันหรือมากกว่าไปแล้ว"
+
+msgid "vehicleDiscountPopover/title"
+msgstr "เลือกพาหนะระดับ {{level}}"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "สายพาหนะนี้นำไปสู่: "
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s%%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "คุณสามารถเลือกโบนัสสำหรับแต่ละช่องที่ปลดล็อคได้ด้วยตัวเอง"
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "ให้ประสบการณ์อิสระ"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "เพิ่มระดับบรรยากาศเฉลิมฉลองของคุณเพื่อเลือกพาหนะระดับสูงขึ้นสำหรับช่องที่มี"
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "หรือ"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "ให้ประสบการณ์พลรถถัง"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "ให้ประสบการณ์การรบ"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s–%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "คุณสามารถเลือกพาหนะระดับ V–X สำหรับช่องดังกล่าว ระดับพาหนะที่เลือกได้จะขึ้นกับระดับบรรยากาศเฉลิมฉลองที่คุณมี"
+
+msgid "vehiclesView/subtitle"
+msgstr "เลือกพาหนะใดก็ได้ (ยกเว้นพาหนะพิเศษและพาหนะเช่า) แล้วรับโบนัสเพิ่มเติมให้กับประสบการณ์ที่เลือกเอาไว้ในการรบแบบสุ่ม"
+
+msgid "vehiclesView/title"
+msgstr "พาหนะปฏิบัติการวันหยุด"
+
+msgid "widget/description"
+msgstr "คุณมีวัตถุสามอันให้ประดับ โดยแต่ละชิ้นจะมีอยู่ห้าขั้น ในการปรับปรุงวัตถุ ให้ใช้ทรัพยากร {{@class $nowrap}}{{crystalIcon}} หินคริสตัลและ{{/}} {{@class $nowrap}}{{emeraldIcon}}มรกตบริสุทธิ์{{/}} การปรับปรุงวัตถุจะเพิ่มขั้นบรรยากาศการเฉลิมฉลอง"
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "ใช้งานถาวร สามารถเพิ่มขึ้นได้เมื่อปฏิบัติงานมอบหมายของสตีฟสำเร็จ"
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "โบนัสให้กับเงิน"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "ปฏิบัติงานมอบหมายของสตีฟสำเร็จ คุณจะรวบรวมโบนัสเศรษฐกิจที่เพิ่มทั้งเงินที่คุณได้รับจากทุกการรบและชนิดประสบการณ์ที่คุณต้องการด้วย"
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "โบนัสเศรษฐกิจ"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "หรือ"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "เพิ่มขั้นบรรยากาศเฉลิมฉลองให้ถึง{{@ style (color $color)}}ขั้น{{level}}{{/}}"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "เลือก{{@ style (color $color)}}พาหนะระดับเท่ากัน{{/}}หรือต่ำกว่าขั้นบรรยากาศเฉลิมฉลองของคุณ"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "ที่ระดับบรรยากาศเฉลิมฉลอง X โบนัสก็จะมีใช้กับพาหนะระดับ XI ด้วย"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "โบนัสให้ประสบการณ์ไม่ได้ถูกใช้"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "โบนัสไม่ได้ใช้กับพาหนะ{{@ style (color $color)}}พิเศษ{{/}}และ{{@ style (color $color)}}พาหนะเช่า{{/}}"
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "โบนัสให้หนึ่งในสามชนิดประสบการณ์ที่คุณเลือกได้"
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "เปิดใช้งานถ้าระดับพาหนะนั้นเท่ากับหรือต่ำกว่าขั้นบรรยากาศเฉลิมฉลอง สามารถเพิ่มขึ้นได้เมื่อปฏิบัติงานมอบหมายของสตีฟสำเร็จ"
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "ที่ระดับบรรยากาศเฉลิมฉลอง X โบนัสก็จะมีใช้กับพาหนะระดับ XI ด้วย"
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "โบนัสให้ประสบการณ์"
+
+msgid "widget/menu/challenge/body"
+msgstr "ปฏิบัติคำท้าปฏิบัติการวันหยุดและงานมอบหมายของสตีฟให้สำเร็จเพื่อรับรางวัลที่มีค่ารวมไปถึงโบนัสเศรษฐกิจต่างๆ"
+
+msgid "widget/menu/challenge/header"
+msgstr "ภารกิจ"
+
+msgid "widget/menu/challenge/title"
+msgstr "ภารกิจ"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "ติดตามความก้าวหน้าของเพื่อนสนิทคุณในงานแขกรับเชิญของกิจกรรมปฏิบัติการวันหยุด"
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "กองบัญชาการของเพื่อน"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "กองบัญชาการของเพื่อน"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "สะสมทรัพยากรจากหมู่บ้านเพื่อนสนิทของคุณแล้วติดตามความก้าวหน้าของพวกเขาในกิจกรรมปฏิบัติการวันหยุด"
+
+msgid "widget/menu/friendGlade/header"
+msgstr "หมู่บ้านของเพื่อน"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "หมู่บ้านของเพื่อน"
+
+msgid "widget/menu/friends/body"
+msgstr "สะสมทรัพยากรจากหมู่บ้านเพื่อนสนิทของคุณแล้วติดตามความก้าวหน้าของพวกเขาในกิจกรรมปฏิบัติการวันหยุด"
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "ส่วนเพื่อนไม่มีให้ชั่วคราวเนื่องด้วยเหตุทางเทคนิค"
+
+msgid "widget/menu/friends/header"
+msgstr "เพื่อน"
+
+msgid "widget/menu/friends/title"
+msgstr "เพื่อน"
+
+msgid "widget/menu/gift/title"
+msgstr "เครื่องแจก"
+
+msgid "widget/menu/glade/body"
+msgstr "ปรับปรุงสิ่งของในหมู่บ้านคุณเพื่อเพิ่มขั้นบรรยากาศเฉลิมฉลอง"
+
+msgid "widget/menu/glade/header"
+msgstr "หมู่บ้าน"
+
+msgid "widget/menu/glade/title"
+msgstr "หมู่บ้าน"
+
+msgid "widget/menu/info/body"
+msgstr "ข้อมูลโดยละเอียดเกี่ยวกับปฏิบัติการวันหยุด"
+
+msgid "widget/menu/info/header"
+msgstr "เกี่ยวกับกิจกรรม"
+
+msgid "widget/menu/marketplace/body"
+msgstr "ซื้อรางวัลจากกิจกรรมปฏิบัติการวันหยุดครั้งก่อน"
+
+msgid "widget/menu/marketplace/header"
+msgstr "ร้านค้าปฏิบัติการวันหยุด"
+
+msgid "widget/menu/marketplace/title"
+msgstr "ร้านค้า"
+
+msgid "widget/menu/rewards/body"
+msgstr "รายการรางวัลสำหรับการเพิ่มขั้นบรรยากาศเฉลิมฉลอง"
+
+msgid "widget/menu/rewards/header"
+msgstr "รางวัล"
+
+msgid "widget/menu/rewards/title"
+msgstr "รางวัล"
+
+msgid "widget/rewardsButton/label"
+msgstr "รางวัลของระดับ"
+
+msgid "widget/title"
+msgstr "บรรยากาศเฉลิมฉลอง"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "ตั้งชื่อใหม่"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "คุณสามารถเลือกและบันทึกชื่อใหม่สำหรับหมู่บ้านของคุณหรือบันทึกชื่อดั้งเดิมได้"
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "การเปลี่ยนชื่อหมู่บ้านของคุณ"
+
+msgid "widgetTooltip/level"
+msgstr "ระดับบรรยากาศ"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints} – {finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "คะแนนบรรยากาศ"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "ระดับบรรยากาศเฉลิมฉลอง"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "เพิ่มระดับบรรยากาศเฉลิมฉลองเพื่อรับรางวัลที่มีค่า"

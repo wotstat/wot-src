@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=1; plural=0;"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "報酬を入手"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "選択"
 
 msgid "notifications/selectVehicles/title"
-msgstr "プレイ歴に応じた\n車輌"
+msgstr "プレイ歴に応じて手に入る車輌"
 
 msgid "notifications/tokens/button"
 msgstr "ショップへ"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "了解！"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "プレイ歴トークンはショップで好きな報酬と交換できます。"
+msgstr "トークンはショップで好きな報酬と交換できます"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "ガレージで表示"
@@ -40,20 +40,17 @@ msgstr "ガレージで表示"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "ショップへ"
 
-msgid "rewardsView/info"
-msgstr "ランクの詳細"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "さらにゲット！"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "さらなる報酬 ({count})"
+msgstr "さらなる報酬 ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "プレイ歴に応じて手に入る車輌数: {{count}}"
 
-msgid "rewardsView/selection/received"
-msgstr "報酬を獲得!"
+msgid "rewardsView/subTitle/info"
+msgstr "もはや戦場は貴官にとって慣れた場所でしょう。貴官とともに戦えることを嬉しく思います。これまでの戦いの軌跡を称え、ささやかながら報酬をご用意しました。どうぞお受け取りください。そしてこれからも、壮大な戦いや強力な車輌、そして心躍る瞬間が貴官を待っています。戦場でのご武運を祈ります!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "他に受け取った報酬"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "レジェンド"
 
 msgid "rewardsView/subTitle/text"
-msgstr "ランク「{rank}」に到達"
+msgstr "ランク「{{rank}}」に到達"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "『World of Tanks』へようこそ!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "年のプレイ歴"
+msgstr[1] "年のプレイ歴"
+msgstr[2] "年のプレイ歴"
 
 msgid "rewardsView/textButton/select"
 msgstr "選択"
@@ -85,8 +91,14 @@ msgstr "選択"
 msgid "rewardsView/title"
 msgstr "おめでとうございます！"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "ルート選択画面へ"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "報酬へ"
 
 msgid "specialItem/body"
 msgstr "戦功に対して授与されるトークンです。イベントが終了すると自動的に削除されます。"
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10～14年"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15年"
+msgstr "15年以上"
+
+msgid "tooltip/umg/description/main"
+msgstr "プレイ歴に応じた年間報酬として、「トークン」、貴重なゲーム内アイテム、そして新登場のドイツTier VII駆逐戦車「Jagdpanzer 7 Pfanne」を獲得できます。"
+
+msgid "tooltip/umg/inactive/text"
+msgstr "小隊やトレーニングルームに参加していたり、車輌のカスタマイズ中、戦闘待機中の場合は利用できません。"
+
+msgid "tooltip/umg/title"
+msgstr "然るべき報酬"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "抜群の機動性を備えた伝説的な軽戦車です。分間火力や仰俯角も悪くないため、地形が不規則でも柔軟に立ち回り、活躍することができます。"
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "口径の大きな主砲と安定した装甲を備えた車輌です。総重量が重いため、足回りにはやや難を抱えているものの、軽装甲の車輌に体当たりを決めれば、大ダメージが期待できます。"
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "中程度の機動性を備えたこの中戦車は、俯角の広い強力な主砲を搭載しており、最も手強い敵の装甲でさえも正面から貫通できる。"
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "素早い装填を可能とする、特別仕様の弾倉装弾数4発の主砲を搭載した機敏な軽戦車。卓越した機動性と確かなダメージ出力により、ヒット・アンド・アウェイ戦法に最適である。"
 
 msgid "vehicle/R160_T_50_2"
 msgstr "積極的に動く偵察を得意とする軽戦車です。サイズが小さく、最大速度に秀でているため、序盤、中盤、終盤のいずれでも活躍できます。火力が平凡な点には気を付けなければなりません。"

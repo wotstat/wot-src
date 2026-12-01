@@ -9,6 +9,7 @@ from gui.impl.gen.view_models.views.lobby.pet_system.pet_card_model import PetCa
 from gui.impl.gen.view_models.views.lobby.pet_system.pet_name_model import PetNameModel
 from gui.impl.gen.view_models.views.lobby.pet_system.pet_storage_view_model import PetStorageViewModel, SynergyStateEnum, VisibilityStateEnum
 from gui.impl.lobby.pet_system.tooltips.synergy_tooltip import SynergyTooltip
+from gui.pet_system.bonus_helper import BonusNameToPromoStr
 from gui.impl.pub import WindowImpl
 from gui.impl.pub.view_component import ViewComponent
 from gui.pet_system.bonus_helper import BonusItem
@@ -25,6 +26,7 @@ from helpers import dependency
 from pet_system_common import pet_constants
 from pet_system_common.PetPromoConfig import PromoSource
 from pet_system_common.pet_constants import PetStateBehavior
+from gui.shared.system_factory import collectDynamicPetPromoInfoPresenters
 from shared_utils import first
 from skeletons.gui.lobby_context import ILobbyContext
 from skeletons.gui.pet_system import IPetSystemController
@@ -47,7 +49,10 @@ class PetStorageView(ViewComponent):
 
     def _onLoading(self, *args, **kwargs):
         super(PetStorageView, self)._onLoading(*args, **kwargs)
-        self.__update()
+        petID = kwargs.get(b'ctx', {}).get(b'petID')
+        if petID:
+            self.__petController.changePet(petID)
+        self.__update(petID)
         return
 
     def _getEvents(self):
@@ -107,13 +112,16 @@ class PetStorageView(ViewComponent):
         showHangar()
         return
 
+    def _getChildComponents(self):
+        return collectDynamicPetPromoInfoPresenters()
+
     def __onClose(self):
         self.closeWindow()
         return
 
-    def __update(self):
+    def __update(self, petID=None):
         self.__setActivePet()
-        self.__updatePetData()
+        self.__updatePetData(petID)
         self.__updateBonuses()
         self.__updateCards()
         self.__updateNameList()
@@ -206,7 +214,7 @@ class PetStorageView(ViewComponent):
                     card.setPetNameID(PromoPetItem.getCurrentNameId(petID))
                     petBonuses = BonusItem.getPetBonuses(petID)
                     if petBonuses:
-                        card.setBonusName(BonusItem.getBonusName(first(petBonuses)))
+                        card.setBonusName(BonusNameToPromoStr.get(BonusItem.getBonusName(first(petBonuses))))
                         card.setBonusValue(BonusItem.getBonusValue(first(petBonuses)))
                 else:
                     card.setPetNameID(PetItem.getCurrentNameId(petID))
@@ -346,14 +354,14 @@ class PetStorageView(ViewComponent):
     def __onToPurchase(self):
         shopUrl = PromoPetItem.getPromoShopUrl(self.viewModel.getPetID())
         url = PromoPetItem.getPromoUrl(self.viewModel.getPetID())
-        if not url and not shopUrl:
-            _logger.error(b'Invalid urls for pet id %s', self.viewModel.getPetID())
-            return
         if shopUrl:
             showShop(shopUrl)
-        else:
+            return
+        if url:
             url = yield URLMacros().parse(url)
             g_eventBus.handleEvent(events_constants.OpenLinkEvent(events_constants.OpenLinkEvent.SPECIFIED, url=url))
+            return
+        _logger.error(b'Invalid urls for pet id %s', self.viewModel.getPetID())
         return
 
     def __onToGameView(self):
@@ -364,5 +372,5 @@ class PetStorageView(ViewComponent):
 class PetStorageViewWindow(WindowImpl):
 
     def __init__(self, layer, **kwargs):
-        super(PetStorageViewWindow, self).__init__(content=PetStorageView(), wndFlags=WindowFlags.WINDOW, layer=layer)
+        super(PetStorageViewWindow, self).__init__(content=PetStorageView(**kwargs), wndFlags=WindowFlags.WINDOW, layer=layer)
         return

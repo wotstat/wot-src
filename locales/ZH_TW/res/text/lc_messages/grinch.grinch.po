@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "在您車輛周圍形成暴風雪，在作用的 %duration% 秒期間持續傷害並凍結敵人，且使其無法移動或使用能力。"
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "冰凍三尺"
+
+msgid "abilityTooltip/dart/body"
+msgstr "發射妨礙膠水，在作用的 %duration% 秒期間持續傷害敵人並使其無法使用所有能力。可在匿蹤狀態下使用。"
+
+msgid "abilityTooltip/dart/header"
+msgstr "妨礙膠水"
+
+msgid "abilityTooltip/jump/body"
+msgstr "讓您的車輛沿鏡頭方向跳躍，過程中不會降低速度。"
+
+msgid "abilityTooltip/jump/header"
+msgstr "猛然跳躍"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "鎖定敵人 %duration% 秒後可發射導引飛彈。追蹤目標直到命中或其離開視線範圍。"
+
+msgid "abilityTooltip/missiles/header"
+msgstr "導引飛彈"
+
+msgid "abilityTooltip/rage/body"
+msgstr "在作用的 %duration% 秒期間，您車輛將有較快的裝填速度、炮塔迴轉速度，以及較高的引擎功率，然而每秒會遭受傷害。在能力作用期間，您的車輛不會被摧毀。"
+
+msgid "abilityTooltip/rage/header"
+msgstr "火冒三丈"
+
+msgid "abilityTooltip/ram/body"
+msgstr "啟用火箭助推器，在作用的 %duration% 秒期間，可降低受到的衝撞傷害並干擾導引飛彈的追蹤。"
+
+msgid "abilityTooltip/ram/header"
+msgstr "火箭提速"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "修理您車輛的履帶並恢復一小部分的血量。"
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "OK 繃"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "一般炮管，發射飛行速度慢、可造成大量傷害的紙球。"
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "紙球"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "彈匣式炮管，發射飛行速度慢、可擊穿裝甲的紙彈。"
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "紙彈"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "射速快的機槍，以紙釘為砲彈。射擊初期甚為準確，但準度隨後迅速降低。"
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "紙釘"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "對車輛前方區域進行掃描，傷害並標記敵人 %duration% 秒。遭標記的目標會維持可見且受到額外傷害。"
+
+msgid "abilityTooltip/sonar/header"
+msgstr "掃描傷害"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "在作用的 %duration% 秒期間無法被偵察到。匿蹤後的首發砲彈具有傷害加成。"
+
+msgid "abilityTooltip/stealth/header"
+msgstr "藏形匿影"
+
+msgid "abilityTooltip/turret/body"
+msgstr "放置防禦炮塔以偵察與攻擊敵人。僅能同時啟用兩個炮塔 — 放置第三個後，最先放置的炮塔將被移除。"
+
+msgid "abilityTooltip/turret/header"
+msgstr "防禦炮塔"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "已超過加入戰鬥的最長佇列時間。請選擇其他伺服器或稍後再試。"
+
+msgid "banner/eventLasts"
+msgstr "直到 %(month)s %(day)s 日"
+
+msgid "banner/info/disabled"
+msgstr "活動即將開放"
+
+msgid "banner/infoSmall/disabled"
+msgstr "活動即將開放"
+
+msgid "banner/new"
+msgstr "新"
+
+msgid "banner/pause"
+msgstr "章節 %(chapter)s 的戰鬥\n開始於 %(date)s"
+
+msgid "banner/postmortem"
+msgstr "活動戰鬥已結束\n進度開放"
+
+msgid "banner/postmortem_until"
+msgstr "直到 %(date)s"
+
+msgid "banner/startsIn"
+msgstr "開始於 %(start)s"
+
+msgid "banner/subtitle"
+msgstr "節日遊戲模式"
+
+msgid "banner/title"
+msgstr "冬季奪寶"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "參與佔領的玩家人數："
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "島嶼已佔領"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "佔領區域有敵人"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "摧毀敵方炮塔"
+
+msgid "battle/baseCapturing/captured"
+msgstr "已佔領！"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "不可用"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "搶奪禮物運送到己方基地"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "禮物會在地圖上的特定區域生成 — 確保您的隊伍到該處收集禮物"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "您可從敵方基地竊取禮物"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "摧毀敵方車輛可使其禮物掉落"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "搶奪禮物運送到己方基地"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "禮物會在地圖上的特定區域生成 — 確保您的隊伍到該處收集禮物"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "您也可從敵方基地竊取禮物"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "摧毀敵方車輛可使其禮物掉落"
+
+msgid "battle/helpView/title"
+msgstr "如何進行遊戲"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "透過收集禮物來獲勝。您可以在地圖各處或敵方基地中找到禮物，也可以在摧毀敵方車輛後拾起對方掉落的禮物。"
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "搶奪禮物！"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "保持警戒，因為其他隊伍將嘗試從您手中竊取禮物。務必阻止他們 — 或搶先竊取他們的禮物！"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "冬季奪寶"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "處於己方基地時，您的血量會逐漸恢復，除非您正遭受敵方攻擊。"
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "家還是最好"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "選擇合適的車輛類型來發揮最大作用。運送者來去無蹤，防禦者可偵察與獵捕敵人，突擊者則能造成大量傷害。"
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "您喜歡哪種類型？"
+
+msgid "battle/missileMarker/shoot"
+msgstr "發射"
+
+msgid "battle/settings/disabled"
+msgstr "您無法在此遊戲模式中變更這些設定"
+
+msgid "common/teams/blue"
+msgstr "藍隊"
+
+msgid "common/teams/magenta"
+msgstr "紫隊"
+
+msgid "common/teams/yellow"
+msgstr "黃隊"
+
+msgid "entryPointTooltip/complete"
+msgstr "獲取額外獎勵"
+
+msgid "entryPointTooltip/description"
+msgstr "節日大作戰村鎮中出現了一輛滿載奇珍異寶的商店。在眾多稀奇古怪的物品中，有一個不尋常的桌遊。仔細一瞧，竟然是由紙做成的小小冬季世界... 那些小東西是在動嗎？此桌遊正在召喚您，一起深入節日挑戰帶來的一場難忘歷險，更能從中獲取眾多獎勵！"
+
+msgid "entryPointTooltip/header"
+msgstr "冬季奪寶"
+
+msgid "entryPointTooltip/mode"
+msgstr "模式"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "— 切換為另一個遊戲模式"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "活動即將開放"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "您的電腦效能不足以執行此模式。您將遇到圖形運算及車輛移動相關問題。遊戲客戶端很有可能會當掉。"
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "此模式需要較高的電腦效能。您將遇到地圖載入、圖形運算，以及車輛移動的相關問題。在效能不足的情況下，可嘗試在設定降低畫面品質。"
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "效能不足"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "效能偏低"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "所有「冬季奪寶」戰鬥已結束"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "戰鬥無法進行"
+
+msgid "npc"
+msgstr "護衛戰車"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "戰鬥統計獎勵"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "能力協助"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "防守基地"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "造成傷害"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "運送禮物"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "摧毀"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "衝撞"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "偵察 / 協助"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "藍隊"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "紫隊"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "黃隊"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "第 1"
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "第 2"
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "第 3"
+
+msgid "postBattle/captionSubtitle"
+msgstr "戰鬥結束時間：%(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "冬季奪寶 %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "關閉"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "加入好寶寶名單"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "加入壞寶寶名單"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "再次一同遊玩"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "從您的好寶寶名單中移除"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "從您的壞寶寶名單中移除"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "傳送佳節祝福"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "玩家檔案"
+
+msgid "postBattle/continueButton"
+msgstr "繼續"
+
+msgid "postBattle/place"
+msgstr "排名"
+
+msgid "postBattle/placeInTeam"
+msgstr "隊伍中排名"
+
+msgid "postBattle/tab/battleResults"
+msgstr "戰鬥結果"
+
+msgid "postBattle/tab/battleScore"
+msgstr "戰鬥統計"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "根據您在隊伍中的排名與個人表現，您獲得了"
+
+msgid "postBattle/team"
+msgstr "隊伍"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "您的總獎勵"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "禮物硬幣"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "能力協助"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "能力協助"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "能力協助"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "防守基地"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "造成傷害"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "受到傷害"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "受到傷害"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "受到傷害"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "造成傷害"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "造成傷害"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "受到傷害"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "運送禮物"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "受到傷害"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "受到傷害"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "造成傷害"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "造成傷害"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "摧毀防禦炮塔"

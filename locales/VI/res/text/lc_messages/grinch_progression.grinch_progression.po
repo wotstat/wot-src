@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Đỉnh cao kỹ thuật origami, khẩu súng máy bắn nhanh này phọt cả loạt đinh gai giấy. Khả năng xuyên không phải cao nhất, nhưng số lượng bù chất lượng! Ban đầu rất chính xác; rất tiếc, sau đó càng bắn lâu càng kém chuẩn."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Một khẩu súng magazine được gấp hoàn hảo, bắn đạn xuyên giáp nhưng bay chậm. Chính xác như nghệ thuật origami, nó sẽ giúp bạn diệt địch một cách điệu đà."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Một khẩu súng giấy tiêu chuẩn được chế tạo tỉ mỉ, bắn đạn hình cầu bay chậm nhưng sức công phá cao. Nó gây ra thiệt hại khủng khiếp để giúp bạn diệt địch vừa bố láo vừa thanh lịch."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Tạo một cơn bão tuyết sát-thương-theo-diện-tích nội trong %(ffaf5e_Open)sbán kính %(radius)s m%(ffaf5e_Close)s quanh xe của bạn. Hiệu ứng gây thiệt hại mỗi giây và đóng băng kẻ địch trong %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s. Mục tiêu bị đóng băng không thể di chuyển hay sử dụng khả năng."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Bắn keo dính hình cầu, bỏ-qua-giáp vào vị trí mục tiêu. Keo gây sát thương nhỏ theo thời gian và vô hiệu hóa mọi kỹ năng của mục tiêu trong %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Keo có thể bắn từ trạng thái tàng hình (Stealth) mà không lộ diện, khiến nó đặc biệt hữu ích chống kẻ thù sử dụng Rage."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Đánh dấu tất cả mục tiêu thuộc %(ffaf5e_Open)sbán kính %(radius)s m%(ffaf5e_Close)s trong %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Mục tiêu bị đánh dấu hứng chịu thêm sát thương, luôn lộ hình cho mọi đội khác và thường xuyên bị AI (bot) tấn công hơn."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Tạo một vòng tròn %(ffaf5e_Open)sbán kính %(radius)s m%(ffaf5e_Close)sxung quanh xe của bạn, chữa lành và tiếp nhuệ khí cho tất cả đồng đội trong %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Đồng đội được tiếp nhuệ khí sẽ nạp đạn và di chuyển nhanh hơn."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Khi cần luồng sức mạnh để thoát tình huống khó hoặc lao vào ẩu đả, xe của bạn sẽ nhảy nhanh theo hướng camera mà không mất tốc độ."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Bắn một tên lửa có-điều-khiển gây sát thương lớn và bám mục tiêu cho đến lúc mất dấu hoặc va chạm chướng ngại vật. Tên lửa phải được khóa mục tiêu trong %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s trước khi có thể phóng."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "Trong %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, xe của bạn sẽ có tốc độ nạp đạn, xoay tháp pháo và công suất động cơ tốt hơn, nhưng cũng hứng chịu thiệt hại mỗi giây nhưng không thể bị phá hủy khi khả năng đang tác dụng. Frost của Assault và Glue của Carrier là \"thiên địch\"."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Kích hoạt rocket tăng tốc trong %(ffaf5e_Open)s%(duration)s giây%(ffaf5e_Close)s, giảm thiệt hại đâm/húc phải hứng chịu và thoát khỏi tên lửa có-điều-khiển đang đuổi theo mình."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Khi chiếc tăng bằng giấy được chế tác tinh xảo của bạn bị trúng đạn, băng dính (Patch Tape) sẽ là cứu tinh: Vừa tiện sửa xích và mô-đun, vừa khôi phục một lượng nhỏ HP để tiếp tục chiến đấu."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Quét điện tử quanh vị trí mục tiêu. Địch trong khu vực Scan sẽ hứng chịu sát thương nhỏ và bị đánh dấu trong %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Mục tiêu bị đánh dấu nhận nhiều thiệt hại hơn lúc ăn đạn, luôn lộ hình cho các phe khác, cũng như thường xuyên bị bot dí."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Với độ trễ nhỏ, bạn sẽ biến mất %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s trong một đám mây hoa giấy và không thể bị phát hiện theo cách chủ động. Hiệu ứng sẽ mất đi nếu khai hỏa, hứng chịu thiệt hại hoặc bị đánh dấu. Phát bắn đầu tiên từ trạng thái ẩn sẽ gây thêm sát thương."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Triển khai một Turret có khả năng tự nó phát hiện và tấn công kẻ thù. Bạn có thể mang tối đa 2 Turret trên xe mình và đặt nhiều nhất 2 Turret cùng tồn tại ở bản đồ. Khi đặt cái thứ ba, Turret cũ nhất sẽ bị phá hủy."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Paper Spikes"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Paper Bullets"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Paper Ball"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Frost"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Glue"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Flare"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Heal Aura"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Jump"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Missile"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Rage"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Boost"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Patch Tape"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Scan"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Stealth"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Turret"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Khả năng"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Súng"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Bạn cũng có thể kiếm Coin Quà bằng cách hoàn thành nhiệm vụ hàng ngày đặc biệt trong Trận đấu Ngẫu nhiên."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Chương 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Chương 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Chương 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Lịch Winter Raid"
+
+msgid "common/yes"
+msgstr "Rõ!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} ngày"
+msgstr[1] "{days} ngày"
+msgstr[2] "{days} ngày"
+
+msgid "duration/hours"
+msgstr "{hours} giờ"
+
+msgid "duration/minutes"
+msgstr "{minutes} ph"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "ĐẾN GA-RA"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "Winter Raid"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "CHI TIẾT WINTER RAID"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "MỌI CHẾ ĐỘ"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "WINTER RAID"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "NHIỆM VỤ\nASSAULT"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "NHIỆM VỤ\nCARRIER"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "NHIỆM VỤ\nDEFENDER"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "NHIỆM VỤ\nNGẪU NHIÊN"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Nhiệm vụ tiếp theo sau"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Nhiệm vụ:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Rõ!"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Tất cả các nhiệm vụ phải được hoàn thành lần lượt từng cái một."
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "NGẪU NHIÊN"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Xe Cấp IV–XI. Trận đấu Ngẫu nhiên."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Nhiệm vụ khả dụng"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Xem các nhiệm vụ cho chế độ game Winter Raid"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Nhiệm vụ Winter Raid"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Xem các nhiệm vụ cho Trận đấu Ngẫu nhiên"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Nhiệm vụ Ngẫu nhiên"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Bạn đã hoàn tất mọi nhiệm vụ của hôm nay. Hãy quay lại vào ngày mai."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Quá tốt! Bạn đã hoàn tất mọi nhiệm vụ."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Click {T3} để xem nhiệm vụ khả dụng!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Xem nhiệm vụ của bạn ở Trận đấu Ngẫu nhiên để nhận Coin Quà!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Mọi nhiệm vụ ở Trận đấu Ngẫu nhiên là dành cho xe Cấp IV–XI."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "R"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "W"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Nhiệm vụ Assault"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Nhiệm vụ Carrier"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Trận đấu Ngẫu nhiên"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Nhiệm vụ Defender"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Click {T1} hoặc {T2} để xem nhiệm vụ khả dụng!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Coin Quà"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Kiếm Coin Quà từ chiến trận đầy tính hành động trên các bản đồ tết. Hoàn thành nhiệm vụ trong cả Winter Raid và Trận đấu Ngẫu nhiên để tăng tốc tiến độ, mở khóa quà xịn xò, hướng tới Phần thưởng Kinh điển chung cuộc—sau đó, ẵm nhiều Bonus hơn nữa với Phần thưởng Định kỳ!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "Kiểu mẫu 2D"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Phụ tùng 3D Kinh điển"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Phụ tùng 3D Hiếm"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Lấy"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Phần thưởng"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Ẵm hết quà trên bản đồ để mở khóa thêm nhiều kho báu chứa Reward Card!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Đã xong hết!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Đã xong hết!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "Trong trận"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "Trong đơn vị tác chiến"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Không phù hợp"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "CÔNG & CHIẾM"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "LẨN & TRỘM"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "SOI & SĂN"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "Trong trận"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "Trong đơn vị tác chiến"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "CHƠI MỘT TRẬN ĐỂ KIẾM COIN QUÀ"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "DÙNG COIN QUÀ ĐỂ CÓ LƯỢT DI CHUYỂN & ĐOẠT THƯỞNG"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "HOÀN TẤT NHIỆM VỤ ĐỂ LẤY THÊM COIN"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "BẠN CÓ ĐỦ COIN QUÀ ĐỂ DI CHUYỂN MỘT LƯỢT VÀ ĐOẠT THƯỞNG"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "CHỌN XE ĐỂ THAM DỰ SỰ KIỆN"
+
+msgid "infoView/backButton"
+msgstr "QUAY LẠI"
+
+msgid "infoView/continueButton"
+msgstr "Tiếp tục"
+
+msgid "infoView/description"
+msgstr "Chọn 1 trong 3 xe độc đáo để chung vui lễ lạc ở Winter Raid! Thử thách ngày Tết và phần thưởng giá trị đang chờ đón. Chiến trận đầy tính hành động diễn ra từ {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} đến {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Thu thập Coin Quà để di chuyển xe tăng giấy của bạn trên bàn cờ Winter Raid và nhận thưởng độc đáo—nhớ lấy!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Kiếm Coin Quà bằng cách chơi Winter Raid hoặc Trận đấu Ngẫu nhiên. Nhiệm vụ hàng ngày của Winter Raid thưởng nhiều Coin Quà nhất, nhớ làm càng nhiều càng tốt!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Hoàn thành Tiến trình Winter Raid để mở khóa Phần thưởng Kinh điển—các tùy biến 3D độc quyền, mang lại phép màu Lễ Tết cho mọi trận chiến!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Thắng Bàn cờ"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Thu thập Coin Quà"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Phần thưởng Kinh điển"
+
+msgid "infoView/title"
+msgstr "WINTER RAID"
+
+msgid "infoView/toPortal"
+msgstr "Chi tiết Sự kiện"
+
+msgid "infoView/toWinterRaid"
+msgstr "ĐẾN WINTER RAID"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Đã nhận Coin Quà:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Đã hoàn thành Nhiệm vụ"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Đã lấy thưởng"
+
+msgid "notification/button/toStyle"
+msgstr "Đến Kiểu mẫu"
+
+msgid "notification/header/itemReceived"
+msgstr "Đã nhận %(itemName)s"
+
+msgid "notification/reward/error"
+msgstr "Tác vụ tạm thời không khả dụng. Hãy thử lại sau."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Giơ-tông này là phần thưởng độc đáo dùng để hoàn thành một nhiệm vụ nhất định."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Đồng tiền đặc biệt dùng thăng tiến trong sự kiện Winter Raid. Kiếm Gift Coin bằng cách chơi và hoàn thành nhiệm vụ ở Winter Raid và Trận đấu Ngẫu nhiên."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Giơ-tông Winter Raid"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Coin Quà"

@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "종이접기 공학의 정점을 보여주는 속사 기관포입니다. 종이칼을 다발로 발사합니다. 관통력이 뛰어난 편은 아니지만, 발사량 자체가 인상적입니다. 초탄 명중률은 뛰어나지만, 오래 쏠수록 탄이 퍼져 맞추기 어려워집니다."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "흠 없이 접힌 클립식 주포입니다. 속도가 느리지만 관통력이 뛰어난 포탄을 발사합니다. 종이접기 특유의 정밀한 설계로 제작되어 적을 멋지게 박살 낼 수 있습니다."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "신중히 제작된 기본 종이포입니다. 속도가 느리지만 위력이 뛰어난 공을 발사합니다. 강력한 화력으로 우아하게 적을 제거해 보십시오."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "전차 주변 %(ffaf5e_Open)s%(radius)sm%(ffaf5e_Close)s 범위에 적을 공격하는 눈보라를 생성합니다. 효과 범위 내 적은 매초 피해를 받고 %(ffaf5e_Open)s%(debuffDuration)s초%(ffaf5e_Close)s 동안 얼어붙습니다. 얼어붙은 적은 기동 및 능력 사용이 불가능합니다."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "목표 위치에 장갑을 무시하는 접착제가 든 포탄을 발사합니다. 접착제가 묻은 적은 일정 시간에 걸쳐 소량의 피해를 받으며 %(ffaf5e_Open)s%(duration)s초%(ffaf5e_Close)s 동안 능력을 사용할 수 없습니다. 접착제는 은신 상태에서도 발사할 수 있으며 발사 시 위치가 노출되지 않습니다. 격노 능력을 사용하는 적에게 특히 효과적입니다."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "%(ffaf5e_Open)s%(radius)sm%(ffaf5e_Close)s 범위 내 모든 목표물에 %(ffaf5e_Open)s%(duration)s초%(ffaf5e_Close)s 동안 유지되는 표식을 남깁니다. 표식이 남은 표적은 입는 피해가 증가하고 다른 모든 팀에게 계속 발각된 상태로 유지되며 봇에게 더 자주 공격 받게 됩니다."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "전차 주변 %(ffaf5e_Open)s%(radius)sm%(ffaf5e_Close)s 범위 내 모든 아군을 회복시키고 사기를 불어넣어 주는 원을 %(ffaf5e_Open)s%(duration)s초%(ffaf5e_Close)s 동안 생성합니다. 사기가 고취된 아군은 재장전 속도와 기동력이 증가합니다."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "보고 있는 방향으로 빠르게 점프합니다. 속력은 감소하지 않습니다. 위기를 벗어나거나 교전 지역에 진입하는 데 효과적입니다."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "표적의 위치를 상실하거나 장애물에 충돌할 때까지 표적을 추적하여 큰 피해를 입히는 유도 미사일을 발사합니다. 미사일은 %(ffaf5e_Open)s%(duration)s초%(ffaf5e_Close)s 동안 표적을 조준한 뒤에만 발사할 수 있습니다."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "%(ffaf5e_Open)s%(duration)s초%(ffaf5e_Close)s 동안 재장전 속도, 포탑 회전 속도, 엔진 출력이 증가하지만, 매초 피해를 받습니다. 능력이 활성화된 상태에서는 전차가 파괴되지 않습니다. 해당 능력은 Assault의 서릿발 능력과 Carrier의 접착제 능력으로 무력화할 수 있습니다."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "%(ffaf5e_Open)s%(duration)s초%(ffaf5e_Close)s 동안 로켓 추진기를 활성화합니다. 충돌로 입는 피해가 감소합니다. 유도 미사일 추적을 뿌리칠 수 있습니다."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "적의 공격에 손상된 종이 전차가 전투를 지속할 수 있도록 궤도 및 부품을 수리하고 내구도를 소량 회복합니다."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "목표 지점을 스캔합니다. 범위 내에 있는 적에게 소량의 피해를 입히고 %(ffaf5e_Open)s%(duration)s초%(ffaf5e_Close)s 동안 표식을 남깁니다. 표식이 부여된 표적은 받는 피해가 증가하고 다른 모든 팀에게 계속 발각된 상태로 유지되며 봇에게 더 자주 공격 받게 됩니다."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "짧은 지연 시간 후 %(ffaf5e_Open)s%(duration)s초%(ffaf5e_Close)s 동안 색종이 구름 속으로 사라져 쉽게 발각되지 않는 상태가 됩니다. 사격하거나, 피격되거나, 표식이 생기면 효과가 사라집니다. 은신 상태에서 사격하는 첫 번째 포탄은 추가 피해를 입힙니다."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "스스로 적을 관측하고 공격하는 포탑을 배치합니다. 포탑은 2개까지 휴대 및 배치할 수 있습니다. 세 번째 포탑을 배치하면 가장 먼저 배치한 포탑이 파괴됩니다."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "종이칼"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "종이탄"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "종이공"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "서릿발"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "접착제"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "도료탄"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "사기 고취"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "점프"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "미사일"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "격노"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "부스터"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "종이 테이프"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "스캔"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "은신"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "포탑"
+
+msgid "abilityTooltip/types/ability"
+msgstr "능력"
+
+msgid "abilityTooltip/types/gun"
+msgstr "주포"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s ~ %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "무작위 전투에서도 특별 일일 임무를 완료하여 선물 코인을 획득할 수 있습니다."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "챕터 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "챕터 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "챕터 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "겨울 난투 일정"
+
+msgid "common/yes"
+msgstr "확인"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days}일"
+msgstr[1] "{days}일"
+msgstr[2] "{days}일"
+
+msgid "duration/hours"
+msgstr "{hours}시간"
+
+msgid "duration/minutes"
+msgstr "{minutes}분"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "차고로 이동"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s ~ %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "겨울 난투"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "겨울 난투 정보"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "모든 모드"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "겨울 난투"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "ASSAULT\n임무"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "CARRIER\n임무"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "DEFENDER\n임무"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "무작위 전투\n임무"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "다음 임무 부여까지"
+
+msgid "gameBoardView/missionTotal"
+msgstr "임무:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "확인"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "모든 임무는 하나씩 차례대로 완료할 수 있습니다."
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "무작위 전투"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "4단계~11단계 전차로 무작위 전투에서 완료 가능"
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "진행 가능 임무"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "겨울 난투 모드에서 완료할 수 있는 임무를 확인합니다."
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "겨울 난투 임무"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "무작위 전투에서 완료할 수 있는 임무를 확인합니다."
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "무작위 전투 임무"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "오늘의 임무를 모두 완료했습니다. 내일 다시 돌아와 주십시오."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "잘하셨습니다! 임무를 모두 완료했습니다."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "{T3} 클릭 시 진행 가능한 임무가 표시됩니다!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "무작위 전투 임무를 확인하고 선물 코인을 획득해 보십시오!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "무작위 전투 임무는 모두 4단계~11단계 전차로 진행할 수 있습니다."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "R"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "W"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Assault 임무"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Carrier 임무"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "무작위 전투"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Defender 임무"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "{T1} 또는 {T2} 클릭 시 진행 가능한 임무가 표시됩니다!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "선물 코인"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "축제 이벤트 테마 지도에서 펼쳐지는 전투에 참여하면 선물 코인을 획득할 수 있습니다. 겨울 난투 모드 및 무작위 전투에서 임무를 완료하여 이벤트를 진행하고 특별한 보상을 해제해 보십시오. 최종 보상을 획득하고 난 뒤에도 반복 보상 시스템을 통해 추가적인 보너스 아이템을 획득할 수 있습니다."
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2D 스타일"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "특급 3D 부착물"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "희귀 3D 부착물"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "수령"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "보상"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "지도 위 모든 보상을 수령하여 보상 카드에 담긴 추가 아이템을 해제해 보십시오!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "모두 완료!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "모두 완료!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "전투 중"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "소대 참가 중"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "참여 불가"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "공격 & 점령"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "잠입 & 탈취"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "탐지 & 사냥"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "전투 중"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "소대 참가 중"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "전투에 참여하여 선물 코인 획득"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "선물 코인을 사용하여 이동 및 보상 획득"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "임무를 완료하여 추가 코인 획득"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "보유 중인 코인으로 이동 및 보상 획득 가능"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "이벤트에 참여하려면 전차 선택"
+
+msgid "infoView/backButton"
+msgstr "뒤로"
+
+msgid "infoView/continueButton"
+msgstr "계속"
+
+msgid "infoView/description"
+msgstr "특별 전차 세 대 중 하나를 선택하고 겨울 난투에 참여하십시오! 다양한 축제 챌린지와 각종 값진 보상이 기다립니다. {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close}부터 {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}까지 이용할 수 있습니다."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "선물 코인을 획득하면 그에 맞춰 겨울 난투 보드게임판 위로 종이 전차가 이동하며 그에 따라 특별한 보상이 지급됩니다. 보상 수령을 잊지 마십시오!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "선물 코인은 겨울 난투 및 무작위 전투에 참여하여 획득할 수 있습니다. 겨울 난투 일일 임무 완료로 획득할 수 있는 선물 코인이 가장 많으므로 최대한 많이 완료하십시오!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "겨울 난투 이벤트 진행을 완료하면 특별 보상으로 전투에서 마법과도 같은 축제의 분위기를 가져다줄 3D 전차 꾸미기 요소를 해제할 수 있습니다."
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "게임판을 정복하라"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "선물 코인 수집"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "막대한 보상"
+
+msgid "infoView/title"
+msgstr "겨울 난투"
+
+msgid "infoView/toPortal"
+msgstr "이벤트 세부 정보"
+
+msgid "infoView/toWinterRaid"
+msgstr "겨울 난투로 이동"
+
+msgid "notification/battleMission/claim/body"
+msgstr "선물 코인 획득:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "임무 완료"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "보상 수령"
+
+msgid "notification/button/toStyle"
+msgstr "스타일로 이동"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s 획득"
+
+msgid "notification/reward/error"
+msgstr "일시적으로 작업을 수행할 수 없습니다. 나중에 다시 시도해 주십시오."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "해당 토큰은 특정 임무 완료에 필요한 보상입니다."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "겨울 난투 이벤트 진행에 필요한 특별 통화입니다. 겨울 난투 및 무작위 전투를 플레이하며 임무를 완료하고 선물 코인을 획득해 보십시오."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "겨울 난투 토큰"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "선물 코인"

@@ -2224,6 +2224,9 @@ msgstr "%(label)s x %(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "「クレジット庫」と「ゴールド庫」が開錠！"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "通貨庫が開錠されました"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "オークション"
 
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "アニバーサリー・コインを獲得"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "フリーEXP取得"
+msgstr "取得したフリーEXP"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "ゴールド取得"
+msgstr "取得したゴールド"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "勲章「現代の英雄」"
@@ -2541,6 +2544,9 @@ msgstr "自拠点が中立状態を宣言しました。\n現在、他のクラ�
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s ユニットの工業資源が司令部の貯蔵庫に追加されました。"
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "「フリーEXP庫」が満杯になりました。これ以上はフリーEXPを貯めることができません。"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "イベントに移動"

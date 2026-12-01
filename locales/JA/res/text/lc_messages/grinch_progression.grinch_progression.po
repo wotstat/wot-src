@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "《折り紙工学》の極致であるこの連射式機関砲は、紙製スパイクの雨を敵に叩き込む。貫通力は最上位とは言えないが、その発射量は圧巻。撃ち始めの精度は抜群であるものの、撃ち続けるほど徐々に精度が落ちていく。"
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "完璧に折り畳まれた弾倉式主砲。低速ではあるものの、相手の装甲を貫く砲弾を発射する。折り紙のような精密さで製造された本車輌は、スタイリッシュに敵を切り刻むことができる。"
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "精密に作られた標準仕様の紙製の主砲。弾速が低いが極めて破壊的な紙製のボールを搭載している。力と優雅さを両立して敵を葬る壊滅的なダメージを叩き込むことができる。"
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "自車輌の%(ffaf5e_Open)s半径%(radius)s m以内%(ffaf5e_Close)sに吹雪を巻き起こす。効果範囲内の敵車輌にダメージを与え、%(ffaf5e_Open)s%(debuffDuration)s秒間%(ffaf5e_Close)s凍らせる。凍った敵車輌は移動およびアビリティーの使用ができなくなる。"
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "指定地点に装甲を無視する粘着弾を発射する。粘着剤は時間経過でわずかなダメージを与え、対象の全アビリティーを%(ffaf5e_Open)s%(duration)s秒間%(ffaf5e_Close)s無効化する。「グルー」はステルス状態から位置を露見させることなく発射でき、とくに「レイジ」を使う敵に有効。"
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "%(ffaf5e_Open)s半径%(radius)s m%(ffaf5e_Close)s以内のすべての車輌を%(ffaf5e_Open)s%(duration)s秒間%(ffaf5e_Close)sマークする。マークされた車輌は受けるダメージが増加し、常に被発見状態となり、AI車輌からも狙われやすくなる。"
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "%(ffaf5e_Open)s%(duration)s秒間%(ffaf5e_Close)s自車輌の%(ffaf5e_Open)s半径%(radius)s m%(ffaf5e_Close)s以内の味方車輌のHPを回復する。さらに、同範囲内の味方車輌の装填速度と走行速度を向上させる。"
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "ピンチを切り抜けるための瞬発力が欲しいときや撃ち合いが行われている真っ只中に飛び込む際に有用なアビリティー。車輌の速度を落とさず、カメラの向いている方向へ素早くダッシュする。"
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "大ダメージの誘導ミサイルを発射し、目標を見失うか障害物に当たるまで追尾する。ミサイルは発射前のロックオンに%(ffaf5e_Open)s%(duration)s秒%(ffaf5e_Close)sを要する。"
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "%(ffaf5e_Open)s%(duration)s秒%(ffaf5e_Close)s間自車輌の装填速度、砲塔旋回速度、エンジン出力が向上する一方、1秒ごとにダメージを受ける。このアビリティーの発動中は自車輌が大破することはない。このアビリティーは「Assault」のアビリティー「フロスト」と「Carrier」のアビリティー「グルー」で無効化できる。"
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "%(ffaf5e_Open)s%(duration)s秒間%(ffaf5e_Close)sロケット・ブーストを発動し、体当たりによる被ダメージを軽減、誘導ミサイルの追尾を振り切る。"
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "丹念に作られた紙製の車輌が被弾したら、「パッチ・テープ」の出番。履帯とモジュールを修理しつつ、車輌HPを少量回復する。"
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "指定地点を中心にスキャンを展開する。範囲内の敵に小ダメージを与え、%(ffaf5e_Open)s%(duration)s秒間%(ffaf5e_Close)sマーキングする。マーキングされた目標は、受けるダメージが増加し、他のすべてのチームから常に被発見状態となり、AI車輌からも狙われやすくなる。"
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "短い遅延の後、%(ffaf5e_Open)s%(duration)s秒間%(ffaf5e_Close)s紙吹雪で自車輌を隠し、発見されない状態になる。砲撃を行うとステルス効果は中断されるものの、その際の砲撃は通常より多くダメージを与えられる。また、ダメージを受けたり、マークされても効果は中断される。"
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "自律的に敵を発見および攻撃するタレットを展開する。車輌に最大2基まで搭載でき、同時にマップ上に展開できるのも最大2基となっている。3基目を展開すると、最も古いタレットが破壊される。"
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "ペーパー・スパイク"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "ペーパー・ブレット"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "ペーパー・ボール"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "フロスト"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "グルー"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "フレア"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "ヒール・オーラ"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "ジャンプ"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "ミサイル"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "レイジ"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "ブースト"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "パッチ・テープ"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "スキャン"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "ステルス"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "タレット"
+
+msgid "abilityTooltip/types/ability"
+msgstr "アビリティー"
+
+msgid "abilityTooltip/types/gun"
+msgstr "主砲"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s～%(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "「ギフト・コイン」は「ランダム戦」で特別なデイリーミッションを達成することでも入手できます。"
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "チャプター1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "チャプター2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "チャプター3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "「ウィンター・レイド」の日程"
+
+msgid "common/yes"
+msgstr "了解!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days}日"
+msgstr[1] "{days}日"
+msgstr[2] "{days}日"
+
+msgid "duration/hours"
+msgstr "{hours}時間"
+
+msgid "duration/minutes"
+msgstr "{minutes}分"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "ガレージへ"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s～%(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "ウィンター・レイド"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "「ウィンター・レイド」について"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "すべてのモード"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "ウィンター・レイド"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "ASSAULT\nミッション"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "CARRIER\nミッション"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "DEFENDER\nミッション"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "ランダム\nミッション"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "次のミッションまで"
+
+msgid "gameBoardView/missionTotal"
+msgstr "ミッション"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "了解"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "ミッションはすべて順番に達成していく必要があります。"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "ランダム"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Tier IV～XI車輌限定、ランダム戦"
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "ミッションに挑戦可能"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "「ウィンター・レイド」モード向けのミッションを表示"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "「ウィンター・レイド」ミッション"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "「ランダム戦」向けのミッションを表示"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "ランダム・ミッション"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "本日のミッションはすべて達成済みです。明日またご確認ください。"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "すべてのミッションを制覇済みです。"
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "{T3}で挑戦できるミッションを確認できます。"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "「ギフト・コイン」を獲得できる「ランダム戦」のミッションをご確認ください。"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "「ランダム戦」のミッションはすべてTier IV以上の車輌限定です。"
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "R"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "W"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Assaultミッション"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Carrierミッション"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "ランダム戦"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Defenderミッション"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "{T1}または{T2}で挑戦できるミッションを確認できます。"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "ギフト・コイン"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "ホリデーをテーマとしたマップで繰り広げられる白熱の戦闘に参加すると「ギフト・コイン」を取得することができます。「ウィンター・レイド」と「ランダム戦」の両方でミッションを達成していくことで、進行度を加速させることができます。最終の快挙報酬に至るまでの過程で、豪華な報酬の数々が待っています。さらに、繰り返し獲得できる報酬も用意されています!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2Dスタイル"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "エピック3D付属品"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "レア3D付属品"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "入手"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "報酬"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "マップ上の報酬をすべて受け取ることで、「リワード・カード」を使ってさらに多くの報酬を入手できるようになります。"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "制覇済み!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "制覇済み!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "戦闘中"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "小隊に参加中"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "不適合"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "攻撃と占領"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "隠密任務と盗み出し"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "発見と撃破"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "戦闘中"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "小隊に参加中"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "戦闘に参加して「ギフト・コイン」を獲得"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "「ギフト・コイン」を使用してマスを進み、報酬を獲得"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "ミッションを達成して追加のコインを獲得"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "「ギフト・コイン」を使用してマスを進んで報酬を獲得"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "車輌を選択してイベントに参加"
+
+msgid "infoView/backButton"
+msgstr "戻る"
+
+msgid "infoView/continueButton"
+msgstr "続行"
+
+msgid "infoView/description"
+msgstr "3輌のモード専用車輌のうち1輌を選び、「ウィンター・レイド」の祝祭ムードに参加しましょう! {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close}から{whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}まで、ホリデーのチャレンジや価値ある報酬がアクション満載の戦闘で待ち受けています。"
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "「ギフト・コイン」を集めると、「ウィンター・レイド」の盤面上で紙の車輌のコマが進み、限定報酬を獲得できます。報酬の受け取りをお忘れなく!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "「ウィンター・レイド」または「ランダム戦」をプレイすることで「ギフト・コイン」を獲得できます。なかでも、「ウィンター・レイド」のデイリーミッションを達成することで最も多くの「ギフト・コイン」が手に入るため、できるだけ多く達成することをおススメします。"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "「ウィンター・レイド」の進捗ステージを制覇すれば、あらゆる戦闘にホリデー・シーズンの魔法をもたらすことができる限定3Dカスタマイズ要素が快挙報酬として手に入ります。"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "盤面を征服せよ"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "「ギフト・コイン」の収集"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "快挙報酬"
+
+msgid "infoView/title"
+msgstr "ウィンター・レイド"
+
+msgid "infoView/toPortal"
+msgstr "イベント詳細"
+
+msgid "infoView/toWinterRaid"
+msgstr "「ウィンター・レイド」へ"
+
+msgid "notification/battleMission/claim/body"
+msgstr "取得した「ギフト・コイン」:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "ミッション達成"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "報酬を入手"
+
+msgid "notification/button/toStyle"
+msgstr "スタイルへ"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)sを獲得"
+
+msgid "notification/reward/error"
+msgstr "こちらの操作は一時的に実行できません。時間をおいて再度お試しください。"
+
+msgid "tokenTooltip/description/grinch"
+msgstr "このトークンは、特定のミッションを達成するために用いる報酬アイテムです。"
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "イベント「ウィンター・レイド」の進行に必要となる特別な通貨です。「ウィンター・レイド」と「ランダム戦」でプレイしてミッションを達成すると、「ギフト・コイン」を取得できます。"
+
+msgid "tokenTooltip/name/grinch"
+msgstr "「ウィンター・レイド」トークン"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "ギフト・コイン"

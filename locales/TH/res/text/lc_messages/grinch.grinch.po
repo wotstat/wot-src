@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "สร้างพายุหิมะรอบพาหนะของคุณที่ทำความเสียหายและแช่แข็งข้าศึกเป็นเวลา %duration% วินาทีและทำให้ข้าศึกแล่นและใช้ความสามารถไม่ได้"
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "น้ำค้างแข็ง"
+
+msgid "abilityTooltip/dart/body"
+msgstr "ยิงกาวที่ปิดความสามารถทั้งหมด %duration% วินาทีและค่อยๆ ทำความเสียหายสามารถใช้ขณะล่องหนได้"
+
+msgid "abilityTooltip/dart/header"
+msgstr "กาว"
+
+msgid "abilityTooltip/jump/body"
+msgstr "ทำให้พาหนะของคุณกระโดดไปตามทิศทางของมุมกล้องโดยไม่เสียความเร็ว"
+
+msgid "abilityTooltip/jump/header"
+msgstr "กระโดดข้าม"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "ยิงขีปนาวุธนำวิถีหลังล็อคเป้าเป็นเวลา %duration% วินาที ติดตามเป้าหมายจนกระทั่งพุ่งชนวัตถุหรือเป้าหมายหลบออกจากแนวการมองเห็น"
+
+msgid "abilityTooltip/missiles/header"
+msgstr "ขีปนาวุธ"
+
+msgid "abilityTooltip/rage/body"
+msgstr "เป็นเวลา %duration% วินาที พาหนะของคุณจะบรรจุได้เร็วขึ้น, หมุนป้อมปืนเร็วขึ้นและมีกำลังเครื่องยนต์มากกว่าเดิมแต่จะได้รับความเสียหายในทุกๆวินาที แต่พาหนะจะไม่สามารถถูกทำลายได้ในช่วงเวลานี้"
+
+msgid "abilityTooltip/rage/header"
+msgstr "เดือดดาล"
+
+msgid "abilityTooltip/ram/body"
+msgstr "เปิดใช้ตัวเร่งจรวดเป็นเวลา %duration% วินาที ลดความเสียหายการพุ่งชนที่ได้รับและหยุดการติดตามของขีปนาวุธนำวิถี"
+
+msgid "abilityTooltip/ram/header"
+msgstr "ระบบเร่ง"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "ซ่อมตีนตะขาบพาหนะของคุณและคืนความทนทานเล็กน้อย"
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "เทปซ่อมด่วน"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "ปืนมาตรฐานที่ยิงลูกบอลกระดาษระเบิดทำความเสียหายสูงความเร็วต่ำ"
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "ลูกบอลกระดาษ"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "ปืนบรรจุโม่กระสุนที่มีกระสุนกระดาษเจาะเกราะที่ช้า"
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "กระสุนกระดาษ"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "ปืนกลยิงเร็วที่ใช้กระสุนหนามกระดาษ แรกเริ่มจะแม่นยำแต่ค่อยๆเสียความแม่นยำ"
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "หนามกระดาษ"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "ส่งคลื่นด้านหน้าพาหนะซึ่งทำความเสียหายและกำหนดเป้าหมายข้าศึกเป็นเวลา %duration% วินาที เป้าหมายถูกกำหนดจะยังคงปรากฎและได้รับความเสียหายเพิ่ม"
+
+msgid "abilityTooltip/sonar/header"
+msgstr "คลื่น"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "ถูกพบไม่ได้เป็นเวลา %duration% วินาที การยิงนัดแรกจะทำความเสียหายเพิ่มเติม"
+
+msgid "abilityTooltip/stealth/header"
+msgstr "ล่องหน"
+
+msgid "abilityTooltip/turret/body"
+msgstr "วางป้อมปืนที่ตรวจจับและโจมตีข้าศึก สามารถวางป้อมปืนพร้อมกันได้เพียงสองป้อม เมื่อวางป้อมที่สาม ป้อมเก่าสุดจะถูกลบออก"
+
+msgid "abilityTooltip/turret/header"
+msgstr "ป้อมปืน"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "เลยเวลาสูงสุดในคิวเข้ารบแล้ว ลองเลือกเซิร์ฟเวอร์อื่นหรือลองใหม่ภายหลัง"
+
+msgid "banner/eventLasts"
+msgstr "จนถึง %(day)s %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "กิจกรรมจะมีให้ในไม่ช้า"
+
+msgid "banner/infoSmall/disabled"
+msgstr "กิจกรรมจะมีให้ในไม่ช้า"
+
+msgid "banner/new"
+msgstr "ใหม่"
+
+msgid "banner/pause"
+msgstr "การรบบทที่ %(chapter)s\nเริ่มใน %(date)s"
+
+msgid "banner/postmortem"
+msgstr "การรบกิจกรรมจบแล้ว\nมีความก้าวหน้าให้"
+
+msgid "banner/postmortem_until"
+msgstr "จนถึง%(date)s"
+
+msgid "banner/startsIn"
+msgstr "เริ่มขึ้นใน %(start)s"
+
+msgid "banner/subtitle"
+msgstr "รูปแบบเกมสนุกสนาน"
+
+msgid "banner/title"
+msgstr "การบุกฤดูหนาว"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "ผู้เล่นที่เข้าอยู่:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "ยึดเกาะได้"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "ข้าศึกในพื้นที่ยีด"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "ทำลายป้อมปืนข้าศึก"
+
+msgid "battle/baseCapturing/captured"
+msgstr "ยึดได้!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "ไม่มีให้"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "คว้าของขวัญแล้วส่งไปยังฐานทัพทีมของคุณ"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "ของขวัญจะปรากฎในบางส่วนของแผนที่ อย่าลืมให้ทีมของคุณเข้าไปเก็บด้วย"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "คุณยังสามารถขโมยของขวัญจากฐานทีมข้าศึกได้ด้วย"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "ทำลายพาหนะข้าศึกเพื่อให้ของขวัญที่เก็บได้หล่นลงมา"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "คว้าของขวัญแล้วส่งไปยังฐานทัพทีมของคุณ"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "ของขวัญจะปรากฎในบางส่วนของแผนที่ อย่าลืมให้ทีมของคุณเข้าไปเก็บด้วย"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "คุณยังสามารถขโมยของขวัญจากฐานทีมข้าศึกได้ด้วย"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "ทำลายพาหนะข้าศึกเพื่อให้ของขวัญที่เก็บได้หล่นลงมา"
+
+msgid "battle/helpView/title"
+msgstr "วิธีการเล่น"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "สะสมของขวัญให้ชนะการรบ คุณสามารถหาของขวัญที่กระจายอยู่ในแผนที่หรือที่ฐานทัพข้าศึกและเก็บมันหลังจากทำลายพาหนะข้าศึกได้"
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "คว้าของขวัญ!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "ระวังตัวให้ดีเพราะทีมอื่นจะพยายามขโมยของขวัญจากคุณ ป้องกันไม่ให้พวกเขามาขโมยได้หรือเข้าชิงขโมยของขวัญพวกเขาก่อน!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "การบุกฤดูหนาว"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "ฐานทัพทีมคุณจะค่อยๆคืนความทนทานให้คุณยกเว้นแต่คุณกำลังถูกยิงโดยข้าศึก"
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "บ้านที่รัก"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "เลือกชนิดพาหนะให้ถูกเพื่อเพิ่มสมรรถนะสูงสุดของคุณ ยานขนส่งนั้นซ่อนตัวได้ดีแต่ยานป้องกันก็สามารถตรวจจับและไล่ล่าข้าศึกได้ ส่วนยานจู่โจมนั้นทำความเสียหายมหาศาล"
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "ชนิดไหนเป็นแบบฉบับของคุณ?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "ยิง"
+
+msgid "battle/settings/disabled"
+msgstr "คุณไม่สามารถเปลี่ยนการตั้งค่าเหล่านี้ในรูปแบบเกมนี้ได้"
+
+msgid "common/teams/blue"
+msgstr "สีน้ำเงิน"
+
+msgid "common/teams/magenta"
+msgstr "สีม่วง"
+
+msgid "common/teams/yellow"
+msgstr "สีเหลือง"
+
+msgid "entryPointTooltip/complete"
+msgstr "รางวัลเพิ่มเติมให้หา"
+
+msgid "entryPointTooltip/description"
+msgstr "ร้านค้าของลึกลับเต็มไปด้วยของน่าฉงนได้มาปรากฎในหมู่บ้านปฏิบัติการวันหยุด ภายในก็จะเต็มไปด้วยบรรดาสิ่งของอันประหลาดมหัศจรรย์และก็มีเกมกระดานที่ไม่ธรรมดา เมื่อมองลึกเข้าไปก็จะมีโลกฤดูหนาวขนาดเล็กที่ทำจากกระดาษและ...หุ่นกระดาษพวกนั้นกำลังขยับ? เกมกระดานนี้เรียกให้เราเข้าคำท้างานรื่นเริงเพื่อการผจญภัยอันลืมไม่ลงและของขวัญกองโต!"
+
+msgid "entryPointTooltip/header"
+msgstr "การบุกฤดูหนาว"
+
+msgid "entryPointTooltip/mode"
+msgstr "รูปแบบ"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "— เปลี่ยนไปยังรูปแบบเกมอื่น"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "กิจกรรมจะมีให้ในไม่ช้า"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "สมรรถนะคอมพิวเตอร์ของคุณนั้นไม่เพียงพอสำหรับรูปแบบนี้ คุณอาจจะประสบปัญหาด้านกราฟฟิคและการเคลื่อนที่ของพาหนะ อาจจะเป็นไปได้ที่โปรแกรมลูกข่ายเกมจะล่มด้วย"
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "รูปแบบนี้ต้องใช้สมรรถนะคอมพิวเตอร์ที่สูง คุณจะเผชิญปัญหาในการโหลดแผนที่ กราฟฟิค และการเคลื่อนที่ของพาหนะ ในกรณีที่สมรรถนะเครื่องไม่เพียงพอ ให้ลองลดคุณภาพกราฟฟิคในการตั้งค่าลง"
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "สมรรถนะต่ำ"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "สมรรถนะที่ลดลง"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "การรบการบุกฤดูหนาวนั้นจบลงแล้ว"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "การรบไม่มีให้"
+
+msgid "npc"
+msgstr "รถถังองครักษ์"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "รางวัลคะแนนการรบ"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "ช่วยด้วยความสามารถ"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "ป้องกันฐานได้"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "ความเสียหายที่ทำได้"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "ส่งได้"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "ทำลายได้"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "การพุ่งชน"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "การชี้เป้า/ช่วยเหลือ"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "สีน้ำเงิน"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "สีม่วง"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "สีเหลือง"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "ที่หนึ่ง"
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "ที่สอง"
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "ที่สาม"
+
+msgid "postBattle/captionSubtitle"
+msgstr "การรบจบ: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "การบุกฤดูหนาว %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "ปิด"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "เพิ่มรายชื่อเด็กดี"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "เพิ่มรายชื่อเด็กดื้อ"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "เล่นด้วยกันอีกครั้ง"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "ลบออกจากรายชื่อเด็กดี"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "ลบออกจากรายการเด็กดื้อ"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "ส่งความรื่นเริงเทศกาลวันหยุด"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "เอกสารของผู้เล่น"
+
+msgid "postBattle/continueButton"
+msgstr "ดำเนินการต่อ"
+
+msgid "postBattle/place"
+msgstr "อันดับ"
+
+msgid "postBattle/placeInTeam"
+msgstr "อันดับในทีม"
+
+msgid "postBattle/tab/battleResults"
+msgstr "ผลการรบ"
+
+msgid "postBattle/tab/battleScore"
+msgstr "คะแนนการรบ"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "ตามอันดับของทีมคุณและผลงานของคุณ คุณได้รับ"
+
+msgid "postBattle/team"
+msgstr "ทีม"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "รางวัลทั้งหมดของคุณ"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "เหรียญของขวัญ"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "ช่วยด้วยความสามารถ"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "ช่วยด้วยความสามารถ"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "ช่วยด้วยความสามารถ"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "ป้องกันฐานได้"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "ความเสียหายที่ทำได้"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "ความเสียหายที่ได้รับ"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "ความเสียหายที่ได้รับ"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "ความเสียหายที่ได้รับ"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "ความเสียหายที่ทำได้"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "ความเสียหายที่ทำได้"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "ความเสียหายที่ได้รับ"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "ส่งได้"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "ความเสียหายที่ได้รับ"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "ความเสียหายที่ได้รับ"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "ความเสียหายที่ทำได้"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "ความเสียหายที่ทำได้"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "ทำลายป้อมปืน"

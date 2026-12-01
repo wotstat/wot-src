@@ -1,5 +1,5 @@
 import { n as t, t as e } from "./rolldown-runtime.js";
-import { bt as n, ct as r, lt as i, ot as o, ut as a, yt as s } from "./lib.js";
+import { Dt as n, Ot as r, ft as i, gt as o, ht as a, mt as s } from "./lib.js";
 var c = function () {
   return (
     (c =
@@ -3103,7 +3103,7 @@ function ie(t, e) {
   return new re(t, e);
 }
 var oe,
-  ae = t(n());
+  ae = t(r());
 !(function (t) {
   ((t[(t.Effect = 1)] = "Effect"), (t[(t.LayoutEffect = 2)] = "LayoutEffect"));
 })(oe || (oe = {}));
@@ -3914,13 +3914,13 @@ var be = e((t) => {
       (t.update = g));
   });
 if (!ae.useState) throw new Error("mobx-react-lite requires React with Hooks support");
-if (!a) throw new Error("mobx-react-lite@3 requires mobx at least version 6 to be available");
-var Oe = s();
+if (!o) throw new Error("mobx-react-lite@3 requires mobx at least version 6 to be available");
+var Oe = n();
 function Te(t) {
   t();
 }
 function Pe(t) {
-  return i(t);
+  return a(t);
 }
 var je,
   Ae,
@@ -4000,8 +4000,8 @@ var je,
     (null === (e = t.reaction) || void 0 === e || e.dispose(), (t.reaction = null));
   }),
   Ie = e((t) => {
-    var e = n();
-    var r =
+    var e = r();
+    var n =
         "function" == typeof Object.is
           ? Object.is
           : function (t, e) {
@@ -4015,8 +4015,8 @@ var je,
       var e = t.getSnapshot;
       t = t.value;
       try {
-        var n = e();
-        return !r(t, n);
+        var r = e();
+        return !n(t, r);
       } catch (mt) {
         return !0;
       }
@@ -4061,7 +4061,7 @@ var je,
     e.exports = Ie();
   })();
 function De(t) {
-  t.reaction = new o("observer".concat(t.name), function () {
+  t.reaction = new i("observer".concat(t.name), function () {
     var e;
     ((t.stateVersion = Symbol()), null === (e = t.onStoreChange) || void 0 === e || e.call(t));
   });
@@ -4169,7 +4169,7 @@ function $e(t, e) {
 var Fe,
   ze,
   Be = { $$typeof: !0, render: !0, compare: !0, type: !0, displayName: !0 };
-((ze = Oe.unstable_batchedUpdates) || (ze = Te), r({ reactionScheduler: ze }));
+((ze = Oe.unstable_batchedUpdates) || (ze = Te), s({ reactionScheduler: ze }));
 Fe = ke.finalizeAllImmediately;
 var Je = e((t) => {
   Object.defineProperty(t, "__esModule", { value: !0 });

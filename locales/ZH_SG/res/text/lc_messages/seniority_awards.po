@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=1; plural=0;"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "领取奖励"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "选择"
 
 msgid "notifications/selectVehicles/title"
-msgstr "可兑换的服役年限\n战车"
+msgstr "可兑换的服役年限战车"
 
 msgid "notifications/tokens/button"
 msgstr "到商店"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "收到!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "用代币在商店中兑换奖励。"
+msgstr "在商店中使用您的代币来兑换奖励"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "在车库中查看"
@@ -40,20 +40,17 @@ msgstr "在车库中查看"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "到商店"
 
-msgid "rewardsView/info"
-msgstr "关于称号的更多信息"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "更多奖励！"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "更多奖励！（{count}个）"
+msgstr "更多奖励！（{{count}}个）"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}}辆可兑换的服役年限战车"
 
-msgid "rewardsView/selection/received"
-msgstr "已获得奖励"
+msgid "rewardsView/subTitle/info"
+msgstr "您已在战场上奋战多时，我们很高兴有您一路相伴。为了庆祝您至今走过的旅程，我们特地为您准备了一些奖励。尽情享受这些奖励，也祝愿您在未来迎来更多史诗般的战斗、驾驭更多强大战车，并创造更多精彩难忘的时刻。祝您武运昌隆！"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "您还获得了："
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "传奇"
 
 msgid "rewardsView/subTitle/text"
-msgstr "已达到“{rank}”称号"
+msgstr "已达到“{{rank}}”称号"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "欢迎来到《坦克世界》！"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "服役年限"
+msgstr[1] "服役年限"
+msgstr[2] "服役年限"
 
 msgid "rewardsView/textButton/select"
 msgstr "选择"
@@ -85,8 +91,14 @@ msgstr "选择"
 msgid "rewardsView/title"
 msgstr "恭喜！"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "前往分支选择！"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "前往奖励!"
 
 msgid "specialItem/body"
 msgstr "战斗资历奖励。一旦活动结束，所有剩余代币将被移除。"
@@ -161,16 +173,31 @@ msgid "tooltip/segment/ctg5"
 msgstr "10–14年"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15年"
+msgstr "15年以上"
+
+msgid "tooltip/umg/description/main"
+msgstr "领取按您服役年限发放的年度奖励，包括代币、珍贵的游戏内物品，以及全新德国VII级坦克歼击车：Jagdpanzer 7 Pfanne。"
+
+msgid "tooltip/umg/inactive/text"
+msgstr "当您在小队中、正在排队等待进入战斗、自定义战车或在训练房时，无法领取。"
+
+msgid "tooltip/umg/title"
+msgstr "应得的奖励"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "操控性优秀的传奇轻型坦克。此战车可造成不错的每分钟伤害且拥有良好的俯仰角，可以利用不规则地形创造优势。"
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
-msgstr "此战车装备了大口径火炮和优秀的装甲，不过这对它的动力和操控性产生了一定影响。这辆坦克虽然有些笨重，但撞击轻装甲战车的效果卓群。"
+msgstr "此战车装备了大口径火炮和优秀的装甲，但这对它的动力和操控性产生了一定影响。虽有些笨重，但它撞击轻装甲战车时效果卓越。"
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "这辆中型坦克机动性中等，搭载一门强大火炮，具有良好的最大俯角，甚至能从正面击穿最强大对手的装甲。"
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "此灵活的轻型坦克主打装填速度快的四发式弹匣。绝佳机动性与扎实的伤害能力，使此战车成为完美的游击战术选择。"
 
 msgid "vehicle/R160_T_50_2"
-msgstr "非常适合在战斗的所有阶段进行主动侦察的轻型坦克。小巧的轮廓和高速度让它能够闪避射击，鉴于它火力平庸，这一点非常重要。"
+msgstr "非常适合在战斗的所有阶段进行主动侦察行动的轻型坦克。小巧的轮廓和高速度让它能够闪避射击，鉴于它火力平庸，这一点非常重要。"
 
 msgid "vehicle/R197_KV_1S_MZ"
 msgstr "同等级中唯一配备了逆向自动再装填火炮的战车。在对敌方战车造成爆发伤害或向队友提供支援火力方面表现最佳。"

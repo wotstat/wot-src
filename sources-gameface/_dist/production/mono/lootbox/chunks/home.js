@@ -104,9 +104,9 @@ var base$37 = "Heading_82ae16e4",
   title = "Heading_title_2b8ff5c5",
   fadeIn$38 = "Heading_fadeIn_da06193d",
   heading_module_default = { base: base$37, subtitle: subtitle, title: title, fadeIn: fadeIn$38 };
-function Heading({ text: e, subtitle: t, className: o }) {
+function Heading({ text: e, subtitle: t, className: a }) {
   return (0, import_jsx_runtime.jsxs)("div", {
-    className: clsx(heading_module_default.base, o),
+    className: clsx(heading_module_default.base, a),
     children: [
       t &&
         (0, import_jsx_runtime.jsx)("div", {
@@ -138,10 +138,10 @@ function Switcher({ children: e, className: t }) {
 var base$34 = "Page_a1e5a08c",
   fadeIn$35 = "Page_fadeIn_fefb19c8",
   page_module_default = { base: base$34, fadeIn: fadeIn$35 };
-function Page({ children: e, className: t, style: o }) {
+function Page({ children: e, className: t, style: a }) {
   return (0, import_jsx_runtime.jsx)("div", {
     className: clsx(page_module_default.base, t),
-    style: o,
+    style: a,
     children: e,
   });
 }
@@ -152,12 +152,12 @@ function Page({ children: e, className: t, style: o }) {
   (Page.Body = Body$2));
 var useCallbackImageLoaded = (e, t) => {
     (0, import_react.useEffect)(() => {
-      const o = new Image();
+      const a = new Image();
       return (
-        o.addEventListener("load", t),
-        (o.src = e),
+        a.addEventListener("load", t),
+        (a.src = e),
         () => {
-          o.removeEventListener("load", t);
+          a.removeEventListener("load", t);
         }
       );
     }, [e, t]);
@@ -165,9 +165,9 @@ var useCallbackImageLoaded = (e, t) => {
   base$33 = "ImageLayer_f8eebc6c",
   fadeIn$34 = "ImageLayer_fadeIn_458f15d4",
   image_layer_module_default = { base: base$33, fadeIn: fadeIn$34 };
-function ImageLayer({ src: e, className: t, onLoaded: o = noop }) {
+function ImageLayer({ src: e, className: t, onLoaded: a = noop }) {
   return (
-    useCallbackImageLoaded(e, o),
+    useCallbackImageLoaded(e, a),
     (0, import_jsx_runtime.jsx)("div", {
       className: clsx(image_layer_module_default.base, t),
       style: { backgroundImage: `url(${e})` },
@@ -177,37 +177,46 @@ function ImageLayer({ src: e, className: t, onLoaded: o = noop }) {
 function VideoLayer({
   src: e,
   className: t,
-  loop: o = !1,
-  onLoaded: a,
+  loop: a = !1,
+  onLoaded: o,
   onEnded: s,
   playVideo: n,
   autoplay: r = !1,
   onPlay: i,
   shouldCleanUp: l = !1,
+  released: d = !1,
 }) {
-  const d = (0, import_react.useRef)(null),
-    _ = useCoverSize(RESOURCE_PROPORTIONS);
-  return (
-    (0, import_react.useEffect)(() => {
-      const e = d.current;
-      e && n && e.goToAndPlay(0);
-    }, [n]),
-    useVideoLoaded(d, () => a?.()),
+  const _ = (0, import_react.useRef)(null),
+    c = useCoverSize(RESOURCE_PROPORTIONS);
+  ((0, import_react.useEffect)(() => {
+    const e = _.current;
+    e && n && e.goToAndPlay(0);
+  }, [n]),
+    useVideoLoaded(_, () => o?.()),
     (0, import_react.useEffect)(() => {
       if (l) {
-        const e = d.current;
+        const e = _.current;
         return () => {
           e && (e.domRef.src = "");
         };
       }
-    }, [l, d]),
+    }, [l, _]));
+  const u = (0, import_react.useRef)(!1);
+  return (
+    (0, import_react.useEffect)(() => {
+      const t = _.current?.domRef;
+      t &&
+        (d
+          ? (t.pause(), (t.src = ""), (u.current = !0))
+          : u.current && ((t.src = e), (u.current = !1)));
+    }, [d, e, _]),
     (0, import_jsx_runtime.jsx)(Video, {
-      ref: d,
+      ref: _,
       className: t,
-      style: _,
+      style: c,
       src: e,
       autoplay: r,
-      loop: o,
+      loop: a,
       onEnded: s,
       onPlay: i,
     })
@@ -226,13 +235,14 @@ var base$32 = "ResourceLayer_62748772",
 function ResourceLayer({
   layer: e,
   className: t,
-  onLoaded: o,
-  onVideoEnded: a,
+  onLoaded: a,
+  onVideoEnded: o,
   playVideo: s,
   loop: n,
   autoplay: r,
   onVideoPlay: i,
   shouldCleanUp: l,
+  released: d,
 }) {
   return (0, import_jsx_runtime.jsxs)("div", {
     className: clsx(resource_layer_module_default.base, t),
@@ -244,19 +254,20 @@ function ResourceLayer({
             resource_layer_module_default.layer__video,
           ),
           src: e.src,
-          onLoaded: o,
-          onEnded: a,
+          onLoaded: a,
+          onEnded: o,
           loop: n,
           autoplay: r,
           playVideo: s,
           onPlay: i,
           shouldCleanUp: l,
+          released: d,
         }),
       e.type === RESOURCE_TYPES.image &&
         (0, import_jsx_runtime.jsx)(ImageLayer, {
           src: e.src,
           className: resource_layer_module_default.layer,
-          onLoaded: o,
+          onLoaded: a,
         }),
     ],
   });
@@ -264,22 +275,22 @@ function ResourceLayer({
 function Box({
   layer: e,
   onLoaded: t,
-  sound: o,
-  onVideoEnded: a,
+  sound: a,
+  onVideoEnded: o,
   playVideo: s,
   onVideoPlay: n,
   className: r,
 }) {
   return (
     (0, import_react.useEffect)(() => {
-      s && play.sound(o);
-    }, [o, s]),
+      s && play.sound(a);
+    }, [a, s]),
     (0, import_jsx_runtime.jsx)("div", {
       className: r,
       children: (0, import_jsx_runtime.jsx)(ResourceLayer, {
         layer: e,
         onLoaded: t,
-        onVideoEnded: a,
+        onVideoEnded: o,
         playVideo: s,
         onVideoPlay: n,
       }),
@@ -293,18 +304,18 @@ var base$31 = "Hover_55af9f42",
 function Hover({
   className: e,
   settings: t,
-  wrapperSize: o,
-  onMouseEnter: a,
+  wrapperSize: a,
+  onMouseEnter: o,
   onMouseLeave: s,
   onClick: n,
 }) {
   return (0, import_jsx_runtime.jsx)("div", {
     className: clsx(hover_module_default.base, e),
-    style: o,
+    style: a,
     children: (0, import_jsx_runtime.jsx)("div", {
       className: hover_module_default.hoverTrigger,
       style: { width: t.width, height: t.height, top: t.verticalOffset, left: t.horizontalOffset },
-      onMouseEnter: a,
+      onMouseEnter: o,
       onMouseLeave: s,
       onClick: n,
     }),
@@ -322,9 +333,9 @@ function Vignette({ className: e, style: t }) {
 var base$29 = "BoxLayout_5663f366",
   fadeIn$30 = "BoxLayout_fadeIn_9c8a2c10",
   box_layout_module_default = { base: base$29, fadeIn: fadeIn$30 };
-function BoxLayout({ children: e, style: t, className: o }) {
+function BoxLayout({ children: e, style: t, className: a }) {
   return (0, import_jsx_runtime.jsx)("div", {
-    className: clsx(box_layout_module_default.base, o),
+    className: clsx(box_layout_module_default.base, a),
     style: t,
     children: e,
   });
@@ -332,18 +343,18 @@ function BoxLayout({ children: e, style: t, className: o }) {
 ((BoxLayout.Box = Box), (BoxLayout.Hover = Hover), (BoxLayout.Vignette = Vignette));
 var usePreviousValue = (e) => {
     const t = (0, import_react.useRef)({ value: e, prev: null }),
-      o = t.current.value;
-    return (e !== o && (t.current = { value: e, prev: o }), t.current.prev);
+      a = t.current.value;
+    return (e !== a && (t.current = { value: e, prev: a }), t.current.prev);
   },
   useCallbackResourcesLoaded = (e, t) => {
-    const [o, a] = (0, import_react.useState)(0),
+    const [a, o] = (0, import_react.useState)(0),
       s = (0, import_react.useCallback)(() => {
-        a((e) => e + 1);
+        o((e) => e + 1);
       }, []);
     return (
       (0, import_react.useEffect)(() => {
-        o === e && t();
-      }, [o, e]),
+        a === e && t();
+      }, [a, e]),
       s
     );
   },
@@ -351,8 +362,8 @@ var usePreviousValue = (e) => {
   compareResource = (e, t) => (isCustom(t) ? t : isCustom(e) ? e : t || e),
   prioritizeResourcesByType = (e, t) => compareResource(e, t),
   defineResource = (e, t) => {
-    const o = prioritizeResourcesByType(e, t);
-    return { src: o, type: o.split(":")[0] };
+    const a = prioritizeResourcesByType(e, t);
+    return { src: a, type: a.split(":")[0] };
   },
   RESOURCES_IMAGES$1 = {
     iconEmpty: "entry_point.lootboxEmpty",
@@ -423,12 +434,12 @@ var usePreviousValue = (e) => {
           showAdditionalLayers: observable.box(!1),
           ...e.primitives(["selectedOpeningOption", "selectedBoxOption"]),
         },
-        o = computedFn(() => {
+        a = computedFn(() => {
           const e = t.boxesInfo.get(),
-            o = t.selectedBoxOption.get();
-          return find(e, (e) => e.boxCategory === o);
+            a = t.selectedBoxOption.get();
+          return find(e, (e) => e.boxCategory === a);
         }),
-        a = computedFn(() => getResources(RESOURCES$1, t.root.get().eventName)),
+        o = computedFn(() => getResources(RESOURCES$1, t.root.get().eventName)),
         s = computedFn(() => getDynamicResources(DYNAMIC_RESOURCES$1, t.root.get().eventName)),
         n = computedFn(() => getConfig(t.root.get().eventName, ComponentsName.HomeView)),
         r = computedFn(() => {
@@ -438,14 +449,14 @@ var usePreviousValue = (e) => {
               [LAYERS.box]: {},
               [LAYERS.hover]: {},
             },
-            { dynamicImages: o, dynamicVideos: a } = s(),
+            { dynamicImages: a, dynamicVideos: o } = s(),
             n = graphicsQuality.isHigh();
           return (
             map(t.boxesInfo.get(), (t) => {
               const s = t.boxCategory;
               Object.values(LAYERS).forEach((t) => {
-                const r = o[t].dynOpt(s),
-                  i = a[t].dynOpt(s),
+                const r = a[t].dynOpt(s),
+                  i = o[t].dynOpt(s),
                   l = defineResource(r, n ? i : "");
                 l.src.includes("customizable/default") || isCommonResource(l.src, t)
                   ? (e[t][COMMON_SUBLAYER_NAME] = l)
@@ -461,30 +472,30 @@ var usePreviousValue = (e) => {
       return {
         ...t,
         computes: {
-          resources: a,
+          resources: o,
           dynamicResources: s,
           viewConfig: n,
           openBoxesCount: d,
-          boxInfo: o,
+          boxInfo: a,
           sublayersNames: l,
           extractSublayers: i,
         },
       };
     },
     ({ externalModel: e, model: t }) => {
-      const o = e.createCallback((e) => ({ count: e }), "onBoxesOpen"),
-        a = e.createCallback((e) => ({ isAnimationActive: e }), "onAnimationStateChanged");
+      const a = e.createCallback((e) => ({ count: e }), "onBoxesOpen"),
+        o = e.createCallback((e) => ({ isAnimationActive: e }), "onAnimationStateChanged");
       return {
         setIsBoxHovered: action((e) => t.isBoxHovered.set(e)),
         setShowAdditionalLayers: action((e) => t.showAdditionalLayers.set(e)),
         openBoxes: action(() => {
-          o(t.computes.openBoxesCount());
+          a(t.computes.openBoxesCount());
         }),
         setAnimationState: action((e) => {
-          a(e);
+          o(e);
         }),
         changeAnimationState: action(() => {
-          a(!t.root.get().isAnimationActive);
+          o(!t.root.get().isAnimationActive);
         }),
         openInfoPage: e.createCallbackNoArgs("onInfoOpen"),
         close: e.createCallbackNoArgs("onClose"),
@@ -510,7 +521,7 @@ var usePreviousValue = (e) => {
   fadeIn$29 = "CompositeScene_fadeIn_c16d0a29",
   hover = "CompositeScene_hover_63da4085",
   box__show = "CompositeScene_box__show_5ad4ed30",
-  base__graphicsHigh = "CompositeScene_base__graphicsHigh_c16d0a29",
+  base__graphicsHigh$1 = "CompositeScene_base__graphicsHigh_c16d0a29",
   composite_scene_module_default = {
     base: base$28,
     vignette: vignette,
@@ -524,25 +535,25 @@ var usePreviousValue = (e) => {
     fadeIn: fadeIn$29,
     hover: hover,
     box__show: box__show,
-    base__graphicsHigh: base__graphicsHigh,
+    base__graphicsHigh: base__graphicsHigh$1,
   };
-function CompositeScene({ onClick: e, onLoaded: t, className: o }) {
-  const { model: a, controls: s } = useModel$1(),
+function CompositeScene({ onClick: e, onLoaded: t, className: a }) {
+  const { model: o, controls: s } = useModel$1(),
     { model: n } = useModel$2(),
-    { hasIdle: r, vignette: i, hoverZone: l } = a.computes.viewConfig(),
-    { sounds: d } = a.computes.resources(),
-    _ = a.showAdditionalLayers.get(),
-    c = a.isBoxHovered.get(),
-    u = a.computes.boxInfo(),
+    { hasIdle: r, vignette: i, hoverZone: l } = o.computes.viewConfig(),
+    { sounds: d } = o.computes.resources(),
+    _ = o.showAdditionalLayers.get(),
+    c = o.isBoxHovered.get(),
+    u = o.computes.boxInfo(),
     m = u?.boxesCount,
     p = u?.boxCategory,
     b = void 0 !== m && m > 0,
     f = hasOverlay(n.subViewIDs.get()),
     x = graphicsQuality.isHigh(),
-    g = a.computes.sublayersNames(LAYERS.background),
-    h = a.computes.sublayersNames(LAYERS.box),
-    y = a.computes.sublayersNames(LAYERS.hover),
-    v = a.computes.sublayersNames(LAYERS.idle),
+    g = o.computes.sublayersNames(LAYERS.background),
+    h = o.computes.sublayersNames(LAYERS.box),
+    y = o.computes.sublayersNames(LAYERS.hover),
+    v = o.computes.sublayersNames(LAYERS.idle),
     C = r && x,
     E = useCoverSize(RESOURCE_PROPORTIONS),
     [w, S] = (0, import_react.useState)(!1),
@@ -557,12 +568,14 @@ function CompositeScene({ onClick: e, onLoaded: t, className: o }) {
     N = usePreviousValue(p),
     B = b ? p : N,
     O = (e, t) => {
-      const o = a.computes.extractSublayers(e);
-      return { active: t === (Boolean(B && o[B]) ? B : COMMON_SUBLAYER_NAME), resource: o[t] };
+      const a = o.computes.extractSublayers(e),
+        s = t === (Boolean(B && a[B]) ? B : COMMON_SUBLAYER_NAME),
+        n = a[t];
+      return { active: s, resource: n, playVideo: w && n?.type === RESOURCE_TYPES.video && s };
     };
   return (
     (0, import_react.useEffect)(() => {
-      const e = a.computes.extractSublayers(LAYERS.box),
+      const e = o.computes.extractSublayers(LAYERS.box),
         t = (p && e[p]) || e.common_sublayer;
       return createLayoutReadyInEffect(() => {
         t?.type === RESOURCE_TYPES.image && s.setShowAdditionalLayers(!0);
@@ -572,11 +585,11 @@ function CompositeScene({ onClick: e, onLoaded: t, className: o }) {
       className: clsx(
         composite_scene_module_default.base,
         x && composite_scene_module_default.base__graphicsHigh,
-        o,
+        a,
       ),
       children: [
         g.map((e) => {
-          const { active: t, resource: o } = O(LAYERS.background, e);
+          const { active: t, resource: a, playVideo: o } = O(LAYERS.background, e);
           return (0, import_jsx_runtime.jsx)(
             ResourceLayer,
             {
@@ -584,16 +597,16 @@ function CompositeScene({ onClick: e, onLoaded: t, className: o }) {
                 composite_scene_module_default.background,
                 t && composite_scene_module_default.background__show,
               ),
-              layer: o,
+              layer: a,
               loop: !0,
               onLoaded: I,
-              playVideo: w && o?.type === RESOURCE_TYPES.video && t,
+              playVideo: o,
             },
             `${LAYERS.background}_${e}`,
           );
         }),
         h.map((e) => {
-          const { active: t, resource: o } = O(LAYERS.box, e);
+          const { active: t, resource: a, playVideo: o } = O(LAYERS.box, e);
           return (0, import_jsx_runtime.jsx)(
             BoxLayout.Box,
             {
@@ -601,51 +614,51 @@ function CompositeScene({ onClick: e, onLoaded: t, className: o }) {
                 composite_scene_module_default.box,
                 t && composite_scene_module_default.box__show,
               ),
-              layer: o,
+              layer: a,
               sound: d.boxAppear,
               onLoaded: I,
               onVideoEnded: j,
-              playVideo: w && o?.type === RESOURCE_TYPES.video && t,
+              playVideo: o,
               onVideoPlay: $,
             },
             `${LAYERS.box}_${e}`,
           );
         }),
-        !f &&
-          y.map((e) => {
-            const { active: t, resource: o } = O(LAYERS.hover, e);
-            return (0, import_jsx_runtime.jsx)(
-              ResourceLayer,
-              {
-                className: clsx(
-                  composite_scene_module_default.glow,
-                  _ && t && c && composite_scene_module_default.glow__show,
-                ),
-                layer: o,
-                onLoaded: I,
-                playVideo: w && o?.type === RESOURCE_TYPES.video && t,
-                loop: !0,
-                shouldCleanUp: !0,
-              },
-              `${LAYERS.hover}_${e}`,
-            );
-          }),
+        y.map((e) => {
+          const { active: t, resource: a, playVideo: o } = O(LAYERS.hover, e);
+          return (0, import_jsx_runtime.jsx)(
+            ResourceLayer,
+            {
+              className: clsx(
+                composite_scene_module_default.glow,
+                !f && _ && t && c && composite_scene_module_default.glow__show,
+              ),
+              layer: a,
+              onLoaded: I,
+              playVideo: !f && o,
+              loop: !0,
+              shouldCleanUp: !0,
+              released: f,
+            },
+            `${LAYERS.hover}_${e}`,
+          );
+        }),
         C &&
-          !f &&
           v.map((e) => {
-            const { active: t, resource: o } = O(LAYERS.idle, e);
+            const { active: t, resource: a, playVideo: o } = O(LAYERS.idle, e);
             return (0, import_jsx_runtime.jsx)(
               ResourceLayer,
               {
                 className: clsx(
                   composite_scene_module_default.idle,
-                  _ && t && composite_scene_module_default.idle__show,
+                  !f && _ && t && composite_scene_module_default.idle__show,
                 ),
-                playVideo: w && o?.type === RESOURCE_TYPES.video && t,
-                layer: o,
+                playVideo: !f && o,
+                layer: a,
                 onLoaded: I,
                 loop: !0,
                 shouldCleanUp: !0,
+                released: f,
               },
               `${LAYERS.idle}_${e}`,
             );
@@ -688,9 +701,9 @@ var composite_scene_default = observer(CompositeScene),
   AlignType = (function (e) {
     return ((e.Center = "center"), (e.Left = "left"), (e.Right = "right"), e);
   })({});
-function SubTitle({ text: e, alignType: t = "left", className: o }) {
+function SubTitle({ text: e, alignType: t = "left", className: a }) {
   return (0, import_jsx_runtime.jsx)("div", {
-    className: clsx(sub_title_module_default.base, sub_title_module_default[`base__${t}`], o),
+    className: clsx(sub_title_module_default.base, sub_title_module_default[`base__${t}`], a),
     children: e,
   });
 }
@@ -746,8 +759,8 @@ var buttons = "Content_buttons_8eaaf71a",
   };
 function Content$2() {
   const { model: e, controls: t } = useModel$1(),
-    { isShopVisible: o } = e.root.get(),
-    { images: a, texts: s, sounds: n } = e.computes.resources(),
+    { isShopVisible: a } = e.root.get(),
+    { images: o, texts: s, sounds: n } = e.computes.resources(),
     r = e.boxesInfo.get().filter((e) => e.boxesCount > 0);
   function i() {
     play.sound(n.purchaseHover);
@@ -758,9 +771,9 @@ function Content$2() {
       (0, import_jsx_runtime.jsx)(Body$1.Shadow, { classNames: content_module_default$2.shadow }),
       (0, import_jsx_runtime.jsxs)(Body$1.Content, {
         children: [
-          a.noBoxesArt &&
+          o.noBoxesArt &&
             (0, import_jsx_runtime.jsx)(Body$1.Asset, {
-              image: a.noBoxesArt,
+              image: o.noBoxesArt,
               classNames: content_module_default$2.asset,
             }),
           (0, import_jsx_runtime.jsx)(SubTitle, {
@@ -768,7 +781,7 @@ function Content$2() {
             alignType: AlignType.Center,
             className: content_module_default$2.subTitle,
           }),
-          o &&
+          a &&
             (0, import_jsx_runtime.jsxs)("div", {
               className: content_module_default$2.buttons,
               children: [
@@ -806,11 +819,11 @@ var content_default = observer(Content$2),
   fadeIn$22 = "NoBoxes_fadeIn_1c22f7df",
   no_boxes_module_default = { base: base$21, layer: layer, fadeIn: fadeIn$22 };
 function NoBoxes({ onLoaded: e, className: t }) {
-  const { model: o, controls: a } = useModel$1(),
-    { images: s, videos: n } = o.computes.resources(),
+  const { model: a, controls: o } = useModel$1(),
+    { images: s, videos: n } = a.computes.resources(),
     r = graphicsQuality.isHigh();
   return (
-    useCallbackOnEsc(a.close),
+    useCallbackOnEsc(o.close),
     (0, import_jsx_runtime.jsxs)(Page, {
       className: clsx(no_boxes_module_default.base, t),
       children: [
@@ -836,12 +849,12 @@ function NoBoxes({ onLoaded: e, className: t }) {
 var no_boxes_default = observer(NoBoxes),
   screenMode = { withBoxes: "withBoxes", empty: "empty" },
   useScreenState = ({ hasBoxes: e, animationState: t }) => {
-    const o = e ? screenMode.withBoxes : screenMode.empty,
-      a = t;
+    const a = e ? screenMode.withBoxes : screenMode.empty,
+      o = t;
     return {
-      mode: o,
-      phase: a,
-      policy: (0, import_react.useMemo)(() => ({ showLoader: a === animationsType.wait }), [a]),
+      mode: a,
+      phase: o,
+      policy: (0, import_react.useMemo)(() => ({ showLoader: o === animationsType.wait }), [o]),
     };
   },
   base$20 = "Content_63f6f934",
@@ -849,12 +862,12 @@ var no_boxes_default = observer(NoBoxes),
   fadeIn$21 = "Content_fadeIn_da09528a",
   content_module_default$1 = { base: base$20, content: content$2, fadeIn: fadeIn$21 },
   DURATION = 150;
-function Content$1({ onLoaded: e, openBox: t, mode: o, className: a }) {
+function Content$1({ onLoaded: e, openBox: t, mode: a, className: o }) {
   const s = (0, import_react.useRef)(!0);
   function n() {
     e();
   }
-  const r = useTransition(o, {
+  const r = useTransition(a, {
     keys: (e) => e,
     from: { opacity: 0 },
     enter: { opacity: 1 },
@@ -867,15 +880,15 @@ function Content$1({ onLoaded: e, openBox: t, mode: o, className: a }) {
       s.current = !1;
     }, []),
     (0, import_jsx_runtime.jsx)("div", {
-      className: clsx(content_module_default$1.base, a),
-      children: r((e, o) =>
+      className: clsx(content_module_default$1.base, o),
+      children: r((e, a) =>
         (0, import_jsx_runtime.jsx)(animated.div, {
           style: e,
           className: content_module_default$1.content,
           children:
-            o === screenMode.withBoxes
+            a === screenMode.withBoxes
               ? (0, import_jsx_runtime.jsx)(composite_scene_default, {
-                  mode: o,
+                  mode: a,
                   onClick: t,
                   onLoaded: n,
                 })
@@ -891,7 +904,7 @@ var base$19 = "NoBoxesPanel_621bbef4",
   no_boxes_panel_module_default = { base: base$19, shadow: shadow$1, fadeIn: fadeIn$20 },
   NoBoxesPanel = observer(function ({ className: e = "" }) {
     const { model: t } = useModel$1(),
-      { boxesCountToGuaranteed: o, boxCategory: a } = t.computes.boxInfo(),
+      { boxesCountToGuaranteed: a, boxCategory: o } = t.computes.boxInfo(),
       { eventName: s } = t.root.get(),
       { hasPanelShadow: n } = getConfig(s);
     return (0, import_jsx_runtime.jsxs)("div", {
@@ -901,21 +914,21 @@ var base$19 = "NoBoxesPanel_621bbef4",
           (0, import_jsx_runtime.jsx)(Shadow$2, {
             className: no_boxes_panel_module_default.shadow,
           }),
-        o > 0 && (0, import_jsx_runtime.jsx)(Line, { counts: o, category: a, eventName: s }),
+        a > 0 && (0, import_jsx_runtime.jsx)(Line, { counts: a, category: o, eventName: s }),
       ],
     });
   });
 function useStateMachine(e) {
-  const { initial: t, transitions: o } = e,
-    [a, s] = (0, import_react.useState)(t),
-    n = (0, import_react.useCallback)((e) => o[a]?.includes(e), [a, o]);
+  const { initial: t, transitions: a } = e,
+    [o, s] = (0, import_react.useState)(t),
+    n = (0, import_react.useCallback)((e) => a[o]?.includes(e), [o, a]);
   return {
-    state: a,
+    state: o,
     goTo: (0, import_react.useCallback)(
       (e) => {
-        s((t) => (o[t]?.includes(e) ? e : t));
+        s((t) => (a[t]?.includes(e) ? e : t));
       },
-      [o],
+      [a],
     ),
     canGo: n,
     reset: (0, import_react.useCallback)(() => {
@@ -926,22 +939,33 @@ function useStateMachine(e) {
 var base$18 = "Close_74b783",
   fadeIn$19 = "Close_fadeIn_fd7bc94e",
   close_module_default = { base: base$18, fadeIn: fadeIn$19 };
-function Close({ className: e = "", onClick: t, onMouseEnter: o }) {
+function Close({ className: e = "", onClick: t, onMouseEnter: a }) {
   return (0, import_jsx_runtime.jsx)(CloseButton, {
     size: CloseButton.size.small,
     className: clsx(close_module_default.base, e),
     onClose: t,
-    onHover: o,
+    onHover: a,
   });
 }
-var base$17 = "Background_9cc315a3",
+var base$17 = "Background_23758e22",
+  base__graphicsHigh = "Background_base__graphicsHigh_fda795d2",
   border = "Background_border_caf5e725",
   noise = "Background_noise_7edfd4f1",
   fadeIn$18 = "Background_fadeIn_26effab7",
-  background_module_default = { base: base$17, border: border, noise: noise, fadeIn: fadeIn$18 };
+  background_module_default = {
+    base: base$17,
+    base__graphicsHigh: base__graphicsHigh,
+    border: border,
+    noise: noise,
+    fadeIn: fadeIn$18,
+  };
 function Background({ className: e = "", img: t }) {
   return (0, import_jsx_runtime.jsxs)("div", {
-    className: clsx(background_module_default.base, e),
+    className: clsx(
+      background_module_default.base,
+      graphicsQuality.isHigh() && background_module_default.base__graphicsHigh,
+      e,
+    ),
     children: [
       (0, import_jsx_runtime.jsx)("div", {
         className: background_module_default.noise,
@@ -978,22 +1002,22 @@ function Shadow({ className: e = "" }) {
 var base$13 = "Layout_8695f8df",
   fadeIn$14 = "Layout_fadeIn_750f09cf",
   layout_module_default = { base: base$13, fadeIn: fadeIn$14 },
-  Layout = (0, import_react.forwardRef)(function ({ children: e, className: t }, o) {
+  Layout = (0, import_react.forwardRef)(function ({ children: e, className: t }, a) {
     return (0, import_jsx_runtime.jsx)("div", {
       className: clsx(layout_module_default.base, t),
-      ref: o,
+      ref: a,
       children: e,
     });
   });
-function ResetButton({ texts: e, disabled: t, onClick: o, className: a = "" }) {
+function ResetButton({ texts: e, disabled: t, onClick: a, className: o = "" }) {
   return (0, import_jsx_runtime.jsx)("div", {
-    className: a,
+    className: o,
     ...useSimpleTooltip({ body: e.tooltip }),
     children: (0, import_jsx_runtime.jsx)(Button, {
       size: Button.sizes.small,
       theme: Button.themes.secondary,
       disabled: t,
-      onClick: o,
+      onClick: a,
       children: e.button,
     }),
   });
@@ -1005,7 +1029,7 @@ function ResetButton({ texts: e, disabled: t, onClick: o, className: a = "" }) {
 var count = "Text_count_c95b6e1",
   fadeIn$13 = "Text_fadeIn_e1d6e9be",
   text_module_default = { count: count, fadeIn: fadeIn$13 };
-function Text({ text: e, count: t, className: o = "" }) {
+function Text({ text: e, count: t, className: a = "" }) {
   return (0, import_jsx_runtime.jsx)(FormatText$1, {
     text: e,
     params: {
@@ -1014,7 +1038,7 @@ function Text({ text: e, count: t, className: o = "" }) {
         children: t,
       }),
     },
-    className: o,
+    className: a,
     upgradeLegacy: !0,
   });
 }
@@ -1052,8 +1076,8 @@ var RESOURCES_IMAGES = { noiseBackground: "statistics.noise", scrollLipTop: "sta
           categories: e.arrayClone("categories"),
           ...e.primitives(["eventName", "openedCount"]),
         },
-        o = computedFn(() => getResources(RESOURCES, t.eventName.get()), { equals: constFalse }),
-        a = computedFn(() => getDynamicResources(DYNAMIC_RESOURCES, t.eventName.get()), {
+        a = computedFn(() => getResources(RESOURCES, t.eventName.get()), { equals: constFalse }),
+        o = computedFn(() => getDynamicResources(DYNAMIC_RESOURCES, t.eventName.get()), {
           equals: constFalse,
         }),
         s = computedFn(() => getResources(RESOURCES, ""), { equals: constFalse }),
@@ -1062,8 +1086,8 @@ var RESOURCES_IMAGES = { noiseBackground: "statistics.noise", scrollLipTop: "sta
       return {
         ...t,
         computes: {
-          resources: o,
-          dynamicResources: a,
+          resources: a,
+          dynamicResources: o,
           defaultResources: s,
           categories: n,
           getEventName: r,
@@ -1077,12 +1101,12 @@ var RESOURCES_IMAGES = { noiseBackground: "statistics.noise", scrollLipTop: "sta
   );
 function Header({ className: e = "" }) {
   const {
-      model: { computes: t, openedCount: o },
+      model: { computes: t, openedCount: a },
     } = useModel(),
-    { texts: a } = t.resources();
+    { texts: o } = t.resources();
   return (0, import_jsx_runtime.jsx)(Header$1, {
     className: e,
-    children: (0, import_jsx_runtime.jsx)(Header$1.Text, { text: a.header, count: o.get() }),
+    children: (0, import_jsx_runtime.jsx)(Header$1.Text, { text: o.header, count: a.get() }),
   });
 }
 var header_default = observer(Header),
@@ -1104,13 +1128,13 @@ var header_default = observer(Header),
     base__big: base__big$3,
     fadeIn: fadeIn$11,
   };
-function Count({ children: e, type: t, imageSize: o, className: a }) {
+function Count({ children: e, type: t, imageSize: a, className: o }) {
   return (0, import_jsx_runtime.jsx)("div", {
     className: clsx(
       count_module_default.base,
       count_module_default[`base__${t}`],
-      count_module_default[`base__${o}`],
-      a,
+      count_module_default[`base__${a}`],
+      o,
     ),
     children: e,
   });
@@ -1128,9 +1152,9 @@ var base$9 = "Icon_d9a247ec",
   base__big$2 = "Icon_base__big_a4d5640f",
   fadeIn$9 = "Icon_fadeIn_55a8ab20",
   icon_module_default = { base: base$9, base__big: base__big$2, fadeIn: fadeIn$9 };
-function Icon({ img: e, imageSize: t, className: o }) {
+function Icon({ img: e, imageSize: t, className: a }) {
   return (0, import_jsx_runtime.jsx)("div", {
-    className: clsx(icon_module_default.base, icon_module_default[`base__${t}`], o),
+    className: clsx(icon_module_default.base, icon_module_default[`base__${t}`], a),
     style: { backgroundImage: `url(${e})` },
   });
 }
@@ -1146,10 +1170,10 @@ var base$8 = "Label_485b9088",
     base__bigDouble: base__bigDouble,
     fadeIn: fadeIn$8,
   };
-function Label({ label: e, imageSize: t, wide: o, className: a }) {
-  const s = o ? label_module_default[`base__${t}Double`] : label_module_default[`base__${t}`];
+function Label({ label: e, imageSize: t, wide: a, className: o }) {
+  const s = a ? label_module_default[`base__${t}Double`] : label_module_default[`base__${t}`];
   return (0, import_jsx_runtime.jsx)("div", {
-    className: clsx(label_module_default.base, s, a),
+    className: clsx(label_module_default.base, s, o),
     children: e,
   });
 }
@@ -1157,9 +1181,9 @@ var base$7 = "Category_11bd884e",
   base__big = "Category_base__big_9223dd50",
   fadeIn$7 = "Category_fadeIn_b894c2f0",
   category_module_default = { base: base$7, base__big: base__big, fadeIn: fadeIn$7 };
-function Category({ children: e, imageSize: t, className: o }) {
+function Category({ children: e, imageSize: t, className: a }) {
   return (0, import_jsx_runtime.jsx)("div", {
-    className: clsx(category_module_default.base, category_module_default[`base__${t}`], o),
+    className: clsx(category_module_default.base, category_module_default[`base__${t}`], a),
     children: e,
   });
 }
@@ -1194,9 +1218,9 @@ var base$5 = "Categories_f228c023",
     lip: lip,
     fadeIn: fadeIn$5,
   };
-function Categories({ lipImage: e, wide: t, children: o, className: a }) {
+function Categories({ lipImage: e, wide: t, children: a, className: o }) {
   return (0, import_jsx_runtime.jsx)("div", {
-    className: clsx(categories_module_default.base, t && categories_module_default.base__wide, a),
+    className: clsx(categories_module_default.base, t && categories_module_default.base__wide, o),
     children: (0, import_jsx_runtime.jsx)(scroll_with_lips_default, {
       lipImage: e,
       classNames: {
@@ -1207,7 +1231,7 @@ function Categories({ lipImage: e, wide: t, children: o, className: a }) {
       },
       children: (0, import_jsx_runtime.jsx)("div", {
         className: categories_module_default.area,
-        children: o,
+        children: a,
       }),
     }),
   });
@@ -1215,14 +1239,14 @@ function Categories({ lipImage: e, wide: t, children: o, className: a }) {
 function Plugin(e) {
   const t = useLoadPlugin(e);
   if ("failure" === t.status || "loading" === t.status) return null;
-  const o = t.result;
-  return { getRewardTooltip: o.getRewardTooltip, statisticCategoryCount: o.statisticCategoryCount };
+  const a = t.result;
+  return { getRewardTooltip: a.getRewardTooltip, statisticCategoryCount: a.statisticCategoryCount };
 }
 ((Categories.Info = Info), (Categories.Category = Category));
-var getTooltipDescription = (e, t, o) => {
-  switch (o.type) {
+var getTooltipDescription = (e, t, a) => {
+  switch (a.type) {
     case Type.PremiumPlus:
-      return `${o.count} ${t.rewardsPremiumDay.plural("premiumDay", o.count)}`;
+      return `${a.count} ${t.rewardsPremiumDay.plural("premiumDay", a.count)}`;
     case Type.Gold:
     case Type.Credits:
     case Type.Crystal:
@@ -1230,10 +1254,10 @@ var getTooltipDescription = (e, t, o) => {
     case Type.Components:
       return e.currency;
     default:
-      return t.defaultCount.plural("count", o.count);
+      return t.defaultCount.plural("count", a.count);
   }
 };
-function Reward({ category: e, wide: t, imageSize: o, className: a }) {
+function Reward({ category: e, wide: t, imageSize: a, className: o }) {
   const {
       model: { computes: s, root: n },
     } = useModel(),
@@ -1255,23 +1279,23 @@ function Reward({ category: e, wide: t, imageSize: o, className: a }) {
       })(),
     ),
     children: (0, import_jsx_runtime.jsxs)(Categories.Category, {
-      imageSize: o,
-      className: a,
+      imageSize: a,
+      className: o,
       children: [
         (0, import_jsx_runtime.jsx)(Categories.Category.Icon, {
-          img: getRewardsCategoryImage(e.type, o),
-          imageSize: o,
+          img: getRewardsCategoryImage(e.type, a),
+          imageSize: a,
         }),
         (0, import_jsx_runtime.jsxs)(Categories.Category.Description, {
           children: [
             (0, import_jsx_runtime.jsx)(Categories.Category.Label, {
-              imageSize: o,
+              imageSize: a,
               wide: t,
               label: u,
             }),
             (0, import_jsx_runtime.jsx)(Categories.Category.Count, {
               type: d,
-              imageSize: o,
+              imageSize: a,
               children: m
                 ? (0, import_jsx_runtime.jsx)(import_react.Fragment, { children: m })
                 : (0, import_jsx_runtime.jsx)(FormatText$1, {
@@ -1302,7 +1326,7 @@ function Rewards({ className: e }) {
   const {
       model: { computes: t },
     } = useModel(),
-    { texts: o, images: a } = t.resources(),
+    { texts: a, images: o } = t.resources(),
     s = t.categories(),
     {
       breakpoint: { weight: n },
@@ -1310,10 +1334,10 @@ function Rewards({ className: e }) {
     r = s.length > MAX_IN_COLUMN;
   return (0, import_jsx_runtime.jsxs)(Categories, {
     className: clsx(rewards_module_default.base, e),
-    lipImage: a.scrollLipTop,
+    lipImage: o.scrollLipTop,
     wide: r,
     children: [
-      0 === s.length && (0, import_jsx_runtime.jsx)(Categories.Info, { children: o.emptyHeader }),
+      0 === s.length && (0, import_jsx_runtime.jsx)(Categories.Info, { children: a.emptyHeader }),
       map(s, (e, t) =>
         (0, import_jsx_runtime.jsx)(
           reward_default,
@@ -1341,9 +1365,9 @@ var rewards_default = observer(Rewards),
       (this.addMouseListener(), this.entries.push({ container: e, callback: t }));
     }
     unregister(e, t) {
-      const o = e,
-        a = t;
-      ((this.entries = this.entries.filter(({ container: e, callback: t }) => e !== o || t !== a)),
+      const a = e,
+        o = t;
+      ((this.entries = this.entries.filter(({ container: e, callback: t }) => e !== a || t !== o)),
         this.removeMouseListener());
     }
     addMouseListener() {
@@ -1356,13 +1380,13 @@ var rewards_default = observer(Rewards),
         (document.removeEventListener("mousedown", this.onMouseDown), (this._listenMouse = !1));
     }
     onMouseDown = (e) => {
-      this.entries.forEach(({ container: t, callback: o }) => {
-        let a = e.target;
+      this.entries.forEach(({ container: t, callback: a }) => {
+        let o = e.target;
         do {
-          if (a === t) return;
-          a = a.parentNode;
-        } while (a);
-        o();
+          if (o === t) return;
+          o = o.parentNode;
+        } while (o);
+        a();
       });
     };
   },
@@ -1389,55 +1413,55 @@ var rewards_default = observer(Rewards),
         }),
         delete this._views[e]);
     };
-    addCallback(e, t, o = 0, a = !0) {
+    addCallback(e, t, a = 0, o = !0) {
       void 0 === this._updateHandler &&
         (this._updateHandler = engine.on("viewEnv.onDataChanged", this._emmitDataChanged, this));
-      const s = env.view.addModelObserver(e, o, a);
+      const s = env.view.addModelObserver(e, a, o);
       return (
         s > 0
           ? ((this._callbacks[s] = t),
-            o > 0 && (this._views[o] ? this._views[o].push(s) : (this._views[o] = [s])))
+            a > 0 && (this._views[a] ? this._views[a].push(s) : (this._views[a] = [s])))
           : console.error("Can't add callback for model:", e),
         s
       );
     }
     removeCallback(e, t = 0) {
-      let o = !1;
+      let a = !1;
       return (
         void 0 !== e &&
           void 0 !== this._callbacks[e] &&
-          ((o = viewEnv.removeDataChangedCallback(e, t)), delete this._callbacks[e]),
-        o || console.error("Can't remove callback by id:", e),
-        o
+          ((a = viewEnv.removeDataChangedCallback(e, t)), delete this._callbacks[e]),
+        a || console.error("Can't remove callback by id:", e),
+        a
       );
     }
-    _emmitDataChanged(e, t, o) {
-      o.forEach((o) => {
-        const a = this._callbacks[o];
-        void 0 !== a && a(e, t);
+    _emmitDataChanged(e, t, a) {
+      a.forEach((a) => {
+        const o = this._callbacks[a];
+        void 0 !== o && o(e, t);
       });
     }
   };
 function dumpViewModel(e) {
   const t = {};
   if ("object" != typeof e) return e;
-  for (const o in e)
-    if (Object.prototype.hasOwnProperty.call(e, o)) {
-      const a = Object.prototype.toString.call(e[o]);
-      if (a.startsWith("[object CoherentArrayProxy]")) {
-        const a = e[o];
-        t[o] = [];
-        for (let e = 0; e < a.length; e++) t[o].push({ value: dumpViewModel(a[e].value) });
+  for (const a in e)
+    if (Object.prototype.hasOwnProperty.call(e, a)) {
+      const o = Object.prototype.toString.call(e[a]);
+      if (o.startsWith("[object CoherentArrayProxy]")) {
+        const o = e[a];
+        t[a] = [];
+        for (let e = 0; e < o.length; e++) t[a].push({ value: dumpViewModel(o[e].value) });
       } else
-        a.startsWith("[object class BW::WULF::ViewModel")
-          ? (t[o] = dumpViewModel(e[o]))
-          : (t[o] = e[o]);
+        o.startsWith("[object class BW::WULF::ViewModel")
+          ? (t[a] = dumpViewModel(e[a]))
+          : (t[a] = e[a]);
     }
   return t;
 }
 var SystemLocale = {
     getNumberFormat: (e, t) => systemLocale.getNumberFormat(e, t),
-    getRealFormat: (e, t, o = 2) => systemLocale.getRealFormat(e, t, o),
+    getRealFormat: (e, t, a = 2) => systemLocale.getRealFormat(e, t, a),
     getTimeFormat: (e, t) => systemLocale.getTimeFormat(e, t),
     getDateFormat: (e, t) => systemLocale.getDateFormat(e, t),
     toUpperCase: (e) => systemLocale.toUpperCase(e),
@@ -1445,8 +1469,8 @@ var SystemLocale = {
   },
   UserLocale = {
     getNumberFormat: (e) => userLocale.getNumberFormat(e),
-    getTimeFormat: (e, t, o) => userLocale.getTimeFormat(e, t, void 0 === o || o),
-    getTimeString: (e, t, o) => userLocale.getTimeString(e, t, void 0 === o || o),
+    getTimeFormat: (e, t, a) => userLocale.getTimeFormat(e, t, void 0 === a || a),
+    getTimeString: (e, t, a) => userLocale.getTimeString(e, t, void 0 === a || a),
   },
   ViewEventType = (function (e) {
     return (
@@ -1522,48 +1546,48 @@ var SystemLocale = {
     }),
   createViewEventArguments = (e) =>
     Object.entries(e).map(([e, t]) => {
-      const o = { __Type: "GFValueProxy", name: e };
+      const a = { __Type: "GFValueProxy", name: e };
       switch (typeof t) {
         case "number":
-          o.number = t;
+          a.number = t;
           break;
         case "boolean":
-          o.bool = t;
+          a.bool = t;
           break;
         default:
-          o.string = t.toString();
+          a.string = t.toString();
       }
-      return o;
+      return a;
     }),
   handleViewEvent = (e, t) => {
-    const o = "GFViewEventProxy";
+    const a = "GFViewEventProxy";
     if (void 0 !== t) {
-      const { args: a, ...s } = t;
-      void 0 !== a
+      const { args: o, ...s } = t;
+      void 0 !== o
         ? viewEnv.handleViewEvent({
-            __Type: o,
+            __Type: a,
             type: e,
             ...s,
-            arguments: createViewEventArguments(a),
+            arguments: createViewEventArguments(o),
           })
-        : viewEnv.handleViewEvent({ __Type: o, type: e, ...s });
-    } else viewEnv.handleViewEvent({ __Type: o, type: e });
+        : viewEnv.handleViewEvent({ __Type: a, type: e, ...s });
+    } else viewEnv.handleViewEvent({ __Type: a, type: e });
   },
   sendMoveEvent = (e) => handleViewEvent(ViewEventType.MOVE, { isMouseEvent: !0, on: e }),
   sendCloseEvent = () => handleViewEvent(ViewEventType.CLOSE),
   sendClosePopOverEvent = () => handleViewEvent(ViewEventType.POP_OVER, { on: !1 }),
-  sendShowContextMenuEvent = (e, t, o = 0) => {
+  sendShowContextMenuEvent = (e, t, a = 0) => {
     handleViewEvent(ViewEventType.CONTEXT_MENU, {
       isMouseEvent: !0,
       contentID: e,
       on: !0,
-      decoratorID: o,
+      decoratorID: a,
       args: t,
     });
   },
-  sendShowPopOverEvent = (e, t, o, a, s = R.invalid("resId"), n) => {
+  sendShowPopOverEvent = (e, t, a, o, s = R.invalid("resId"), n) => {
     const r = env.view.getViewGlobalPosition(),
-      { x: i, y: l, width: d, height: _ } = o.getBoundingClientRect(),
+      { x: i, y: l, width: d, height: _ } = a.getBoundingClientRect(),
       c = {
         x: env.view.pxToRem(i) + r.x,
         y: env.view.pxToRem(l) + r.y,
@@ -1573,7 +1597,7 @@ var SystemLocale = {
     handleViewEvent(ViewEventType.POP_OVER, {
       isMouseEvent: !0,
       contentID: e,
-      decoratorID: a || R.invalid("resId"),
+      decoratorID: o || R.invalid("resId"),
       targetID: s,
       direction: t,
       bbox: makeGlobalBoundingBox(c),
@@ -1679,8 +1703,8 @@ var base$3 = "Popover_b5a0d9d4",
   },
   HIDE_TIMEOUT = 300,
   popoverState = { show: "show", hide: "hide" };
-function Popover({ onHidden: e, isStatsEnabled: t, className: o }) {
-  const [a, s] = (0, import_react.useState)(popoverState.hide),
+function Popover({ onHidden: e, isStatsEnabled: t, className: a }) {
+  const [o, s] = (0, import_react.useState)(popoverState.hide),
     {
       model: { computes: n, root: r, openedCount: i },
       controls: l,
@@ -1694,9 +1718,9 @@ function Popover({ onHidden: e, isStatsEnabled: t, className: o }) {
     b = (0, import_react.useRef)(null);
   ((0, import_react.useEffect)(() => {
     const e = b.current;
-    if (e && a === popoverState.show)
+    if (e && o === popoverState.show)
       return (ClickOutsideManager.register(e, p), () => ClickOutsideManager.unregister(e, p));
-  }, [a, b, s]),
+  }, [o, b, s]),
     (0, import_react.useEffect)(() => {
       d && (p(), l.updateResetState());
     }, [d]),
@@ -1708,16 +1732,16 @@ function Popover({ onHidden: e, isStatsEnabled: t, className: o }) {
       [c, s],
     ),
     (0, import_react.useEffect)(() => {
-      if (a === popoverState.hide)
+      if (o === popoverState.hide)
         return createTimeoutInEffect(() => {
           e();
         }, HIDE_TIMEOUT);
-    }, [e, a]),
+    }, [e, o]),
     (0, import_react.useEffect)(() => {
       t || p();
     }, [t]));
   return (0, import_jsx_runtime.jsxs)(Layout, {
-    className: clsx(popover_module_default.base, popover_module_default[`base__${a}`], o),
+    className: clsx(popover_module_default.base, popover_module_default[`base__${o}`], a),
     ref: b,
     children: [
       (0, import_jsx_runtime.jsxs)(Layout.Body, {
@@ -1793,18 +1817,18 @@ var shiftBottomAnimation = {
   },
   Select = observer(() => {
     const { model: e, controls: t } = useModel$1(),
-      { dynamicTexts: o } = e.computes.dynamicResources(),
-      { texts: a } = e.computes.resources(),
+      { dynamicTexts: a } = e.computes.dynamicResources(),
+      { texts: o } = e.computes.resources(),
       s = e.openingOptions.get(),
       n = e.computes.openBoxesCount(),
       { boxesCount: r, boxCategory: i } = e.computes.boxInfo(),
       l = get(s, 0),
       d = get(s, 1),
       _ = d > r,
-      c = useSimpleTooltip({ body: renderString(a.selectTooltip, { count: d }), disabled: !_ });
+      c = useSimpleTooltip({ body: renderString(o.selectTooltip, { count: d }), disabled: !_ });
     function u(e) {
       return (0, import_jsx_runtime.jsx)(FormatText$1, {
-        text: o.numberOfBoxesToOpen.plural("count", e),
+        text: a.numberOfBoxesToOpen.plural("count", e),
         params: { count: e },
         upgradeLegacy: !0,
       });
@@ -1820,8 +1844,8 @@ var shiftBottomAnimation = {
         classNames: { base: select_module_default.base, content: select_module_default.content },
         onSwitch: () => {
           const e = n === l ? d : l,
-            o = findIndex(s, (t) => t === e);
-          void 0 !== o && t.openingOptionChange(o);
+            a = findIndex(s, (t) => t === e);
+          void 0 !== a && t.openingOptionChange(a);
         },
         type: Switcher$1.types.horizontal,
         checked: d === n,
@@ -1855,12 +1879,12 @@ var shiftBottomAnimation = {
   },
   THROTTLE_DELAY$1 = 1100,
   BoxOpenPanel = observer(({ openClick: e, className: t }) => {
-    const { model: o, controls: a } = useModel$1(),
+    const { model: a, controls: o } = useModel$1(),
       { model: s } = useModel$2(),
-      { texts: n, sounds: r } = o.computes.resources(),
-      { boxesCount: i, boxesCountToGuaranteed: l, boxCategory: d } = o.computes.boxInfo(),
-      _ = o.openingOptions.get(),
-      { eventName: c } = o.root.get(),
+      { texts: n, sounds: r } = a.computes.resources(),
+      { boxesCount: i, boxesCountToGuaranteed: l, boxCategory: d } = a.computes.boxInfo(),
+      _ = a.openingOptions.get(),
+      { eventName: c } = a.root.get(),
       { hasPanelShadow: u } = getConfig(c),
       m = useAdaptive(
         { buttonSize: Button.sizes.medium },
@@ -1869,7 +1893,7 @@ var shiftBottomAnimation = {
       p = _.length > 1,
       b = hasOverlay(s.subViewIDs.get());
     const f = () => {
-        (play.sound(r.boxMouseLeave), a.setIsBoxHovered(!1));
+        (play.sound(r.boxMouseLeave), o.setIsBoxHovered(!1));
       },
       x = useThrottle(
         () => {
@@ -1902,7 +1926,7 @@ var shiftBottomAnimation = {
                       },
                       className: box_open_panel_module_default.button,
                       onMouseEnter: function () {
-                        (play.sound(r.boxMouseEnter), a.setIsBoxHovered(!0));
+                        (play.sound(r.boxMouseEnter), o.setIsBoxHovered(!0));
                       },
                       onMouseLeave: f,
                       size: m.buttonSize,
@@ -1992,9 +2016,9 @@ var shiftBottomAnimation = {
   };
 function App() {
   const { model: e, controls: t } = useModel$1(),
-    { model: o } = useModel$2(),
+    { model: a } = useModel$2(),
     {
-      isAnimationActive: a,
+      isAnimationActive: o,
       isError: s,
       eventName: n,
       useStats: r,
@@ -2002,8 +2026,8 @@ function App() {
       isShopVisible: l,
       eventExpireTime: d,
     } = e.root.get(),
-    _ = o.overlayClosed.get(),
-    c = o.computes.awardViewOpened(),
+    _ = a.overlayClosed.get(),
+    c = a.computes.awardViewOpened(),
     { texts: u, images: m, sounds: p } = e.computes.resources(),
     { dynamicTexts: b } = e.computes.dynamicResources(),
     f = e.boxesInfo.get(),
@@ -2021,10 +2045,10 @@ function App() {
     T = useScreenState({ hasBoxes: h, animationState: I }),
     N = T.mode === screenMode.withBoxes,
     B = useThrottle(() => t.openBoxes(), [t], THROTTLE_DELAY),
-    [O, R] = useSpring(() => shiftBottomAnimation),
-    [L, A] = useSpring(() => shiftTopAnimation),
-    [k, P] = useSpring(() => shiftRightAnimation),
-    M = useTransition(T.policy.showLoader, {
+    [O, L] = useSpring(() => shiftBottomAnimation),
+    [R, A] = useSpring(() => shiftTopAnimation),
+    [k, M] = useSpring(() => shiftRightAnimation),
+    P = useTransition(T.policy.showLoader, {
       from: { opacity: 0 },
       enter: { opacity: 1 },
       leave: { opacity: 0 },
@@ -2035,10 +2059,10 @@ function App() {
     };
   useCallbackOnEsc(V);
   const D = () => {
-      (t.setShowAdditionalLayers(!1), R.start(transitionLeave()), j(animationsType.wait));
+      (t.setShowAdditionalLayers(!1), L.start(transitionLeave()), j(animationsType.wait));
     },
     U = () => {
-      (R.start(transitionEnter), A.start(transitionEnter));
+      (L.start(transitionEnter), A.start(transitionEnter));
     };
   return (
     (0, import_react.useEffect)(() => {
@@ -2062,9 +2086,9 @@ function App() {
         $(animationsType.openView) &&
         (S(!1),
         j(animationsType.openView),
-        R.start(shiftEndAnimation),
+        L.start(shiftEndAnimation),
         A.start(shiftEndAnimation),
-        P.start(shiftEndAnimation));
+        M.start(shiftEndAnimation));
     }, [C, w]),
     (0, import_react.useEffect)(() => {
       (j(animationsType.prepareView), E(!0));
@@ -2118,7 +2142,7 @@ function App() {
               className: app_module_default.boxLayout,
             }),
             (0, import_jsx_runtime.jsxs)(animated.div, {
-              style: L,
+              style: R,
               className: app_module_default.footer,
               children: [
                 h
@@ -2129,7 +2153,7 @@ function App() {
                   : (0, import_jsx_runtime.jsx)(NoBoxesPanel, {
                       className: app_module_default.noBoxPanel,
                     }),
-                M((e, t) =>
+                P((e, t) =>
                   (0, import_jsx_runtime.jsx)(animated.div, {
                     style: e,
                     className: app_module_default.loader,
@@ -2142,7 +2166,7 @@ function App() {
             N &&
               graphicsQuality.isHigh() &&
               (0, import_jsx_runtime.jsx)(AnimationCheckbox, {
-                isActive: a,
+                isActive: o,
                 onClick: t.changeAnimationState,
                 className: app_module_default.checkbox,
                 text: u.animationCheckbox,
@@ -2169,7 +2193,7 @@ function App() {
                   T.policy.showLoader ||
                     (e !== i &&
                       (t.onBoxOptionChanged(e),
-                      R.start(transitionLeave(() => R.start(transitionEnter))),
+                      L.start(transitionLeave(() => L.start(transitionEnter))),
                       A.start(transitionLeave(() => A.start(transitionEnter)))));
                 },
                 active: i,

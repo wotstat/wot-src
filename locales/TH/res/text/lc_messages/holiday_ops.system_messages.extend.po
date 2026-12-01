@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "คุณได้พบชิ้นฉากหมู่บ้านที่ซ่อนไว้ทั้งหมดแล้ว"
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "ยินดีด้วย!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "เกิดข้อผิดพลาดเปิดใช้ส่วนลด: ข้อผิดพลาดเซิร์ฟเวอร์"
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "เกิดข้อผิดพลาดเปิดใช้ส่วนลด: ส่วนลดพาหนะนี้ถูกใช้งานอยู่แล้ว"
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "เกิดข้อผิดพลาดเปิดใช้ส่วนลด: ซื้อพาหนะไปแล้ว"
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "เกิดข้อผิดพลาดเปิดใช้ส่วนลด: ไม่พบส่วนลดของพาหนะนี้"
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "เกิดข้อผิดพลาดเปิดใช้ส่วนลด: ไม่พบส่วนลด"
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "คุณได้เปิดใช้ส่วนลด %(discount)s%% สำหรับ %(vehName)s"
+
+msgid "holidayOps/bought/credits"
+msgstr "ใช้เงินไป: %(count)s"
+
+msgid "holidayOps/bought/gold"
+msgstr "ใช้ทองไป: %(count)s"
+
+msgid "holidayOps/bought/header"
+msgstr "ซื้อแล้ว"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "ข้อผิดพลาดในการซื้อ ทรัพยากรไม่พอ"
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "ข้อผิดพลาด: การซื้อไม่มีให้ชั่วคราว"
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "ข้อผิดพลาดในการซื้อ: บริการไม่มีให้เป็นการชั่วคราว"
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "ผ่านภารกิจคำท้าปฏิบัติการวันหยุดสำหรับความเชี่ยวชาญทั้งหมดแล้ว"
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "ผ่านภารกิจคำท้าปฏิบัติการวันหยุดสำหรับความเชี่ยวชาญแล้ว: %(count)s ของ %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "ผ่านภารกิจคำท้าปฏิบัติการวันหยุดทั้งหมดแล้ว"
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "ส่วนลด %(discount)s%% ให้กับราคาซื้อรางวัลความเชี่ยวชาญ"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "ผ่านภารกิจคำท้าปฏิบัติการวันหยุดแล้ว: %(count)s ของ %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "เพิ่มผู้การ %(name)s เข้ามา"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "เกิดข้อผิดพลาดในการเปิดเครื่องแจก ข้อผิดพลาดเซิร์ฟเวอร์"
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "เกิดข้อผิดพลาดในการเปิดเครื่องแจก โปรดรอจนกว่าการดำเนินการครั้งก่อนหน้าจะเสร็จสิ้น"
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "เกิดข้อผิดพลาดในการเปิดเครื่องแจก ข้อผิดพลาดเซิร์ฟเวอร์"
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "เกิดข้อผิดพลาดในการเปิดเครื่องแจก ข้อผิดพลาดเซิร์ฟเวอร์"
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "เกิดข้อผิดพลาดในการซื้อเหรียญ จำนวนเหรียญที่จะซื้อไม่ถูกต้อง"
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "เกิดข้อผิดพลาดในการซื้อเหรียญ ทรัพยากรที่ใช้ซื้อไม่ถูกต้อง"
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "เกิดข้อผิดพลาดในการซื้อเหรียญ ทรัพยากรไม่พอ"
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "เกิดข้อผิดพลาดในการเปิดเครื่องแจก ข้อผิดพลาดเซิร์ฟเวอร์"
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "เกิดข้อผิดพลาดในการซื้อเหรียญ การซื้อไม่มีให้ชั่วคราว"
+
+msgid "holidayOps/collectingResources/header"
+msgstr "รวบรวมทรัพยากรได้"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "ข้อผิดพลาดในการเก็บทรัพยากร: บริการไม่มีให้เป็นการชั่วคราว"
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "แปลงทรัพยากรแล้ว\nใช้ไป: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "ธุรกรรมทรัพยากร"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "ข้อผิดพลาดในแปลงทรัพยากร: บริการไม่มีให้เป็นการชั่วคราว"
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "แปลงทรัพยากรแล้ว\nได้รับ: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "ธุรกรรมทรัพยากร"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "เกิดข้อผิดพลาในการรับรางวัลจากการเพิ่มขั้นบรรยากาศเฉลิมฉลองของคุณ"
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "ใช้ไป: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "ซื้อเหรียญเครื่องแจกของขวัญ: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "เกิดข้อผิดพลาดวางของประดับ: ข้อผิดพลาดเซิร์ฟเวอร์"
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "ซื้อชุดสินค้าพร้อมรางวัลแล้ว"
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "เกิดข้อผิดพลาดในการซื้อชุดสินค้า การซื้อไม่มีให้ชั่วคราว"
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "ยินดีด้วย!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "ซื้อ %(petName)s แล้วเรียบร้อย "
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "ซื้อรูปแบบสามมิติ %(style)s แล้วเรียบร้อย"
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "ซื้อ %(vehName)s แล้วเรียบร้อย"
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "เพิ่มขั้นงานเทศกาลแล้ว ขั้นปัจจุบัน:%(level)sคุณได้รับรางวัลเป็น %(items)s ของประดับงานเทศกาลใหม่"
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "เพิ่มขั้นต้นคริสต์มาสแล้ว ขั้นปัจจุบัน:%(level)sคุณได้รับรางวัลเป็น  %(items)sของประดับต้นคริสต์มาสใหม่"
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "เพิ่มขั้นต้นคริสต์มาสแล้ว ขั้นปัจจุบัน:%(level)sคุณได้รับรางวัลเป็น  %(items)sของประดับการติดตั้งใหม่"
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "เกิดข้อผิดพลาดในการเพิ่มขั้น"
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "ยินดีด้วย!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "งานเทศกาลของคุณเพิ่มถึงขั้นสูงสุดแล้ว"
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "ต้นคริสต์มาสของคุณเพิ่มถึงขั้นสูงสุดแล้ว"
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "การติดตั้งของคุณเพิ่มถึงขั้นสูงสุดแล้ว"
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "ได้รับรางวัล"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "รางวัลสำหรับการเก็บทรัพยากรจากเพื่อนของคุณในช่วงปฏิบัติการวันหยุด"
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "ได้รับรางวัลแล้ว"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "ข้อผิดพลาดในการรับรางวัล\n การดำเนินการไม่มีให้ชั่วคราว"
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "อำพันอบอุ่น: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "หินคริสตัล: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "มรกตบริสุทธิ์: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "เหล็กอุกกาบาต: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "ทำการซื้อ %(setName)s แล้ว"
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "การซื้อไม่มีให้ชั่วคราวเนื่องจากปัญหาทางเทคนิค โปรดลองใหม่ในภายหลัง"
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "ไม่สามารถซื้อได้"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "ชุดสินค้าปรับปรุง"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "ชุดสินค้าชั้นเยี่ยม"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "ชุดสินค้าสุดเจ๋ง"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "ชุดสินค้าไม่น่าเชื่อ"

@@ -37,10 +37,10 @@ msgstr "大切な相棒を自慢できます。"
 msgid "bonus/showoff/title"
 msgstr "ショウケース"
 
-msgid "bonus/tankmenXP/description"
+msgid "bonus/tankXP/description"
 msgstr "戦闘で取得できる戦闘EXPが増加します。"
 
-msgid "bonus/tankmenXP/title"
+msgid "bonus/tankXP/title"
 msgstr "戦闘EXP"
 
 msgid "breedName/dog_1"
@@ -48,6 +48,9 @@ msgstr "ジャーマン・シェパード"
 
 msgid "breedName/dog_2"
 msgstr "ラブラドール"
+
+msgid "breedName/dog_3"
+msgstr "シベリアン・ハスキー"
 
 msgid "eventView/button"
 msgstr "了解"
@@ -83,10 +86,13 @@ msgid "message/synergyMaxLevel/text"
 msgstr "新アニメーションをアンロック"
 
 msgid "petDescription/dog_1"
-msgstr "ジャーマン・シェパードは研ぎ澄まされた感覚で、戦場を音もなく進む。爆発でハンドラーが倒れると、犬はすぐに倒れた男を物陰のところまで引きずり、救助が来るまでその身で庇い続けた。傷を負ってもなおその忠誠心は揺るがず、彼のそばを決して離れなかった。まさに兵士の守護者である。"
+msgstr "研ぎ澄まされた感覚で、戦場を音もなく進む優秀なジャーマン・シェパード。ある時、爆発でハンドラーが倒れたことがあったが、すぐに倒れた男を物陰まで引きずり、救助が来るまでその身で庇い続けた。傷を負ってもなおその忠誠心は揺るがず、彼のそばを決して離れなかった。まさに兵士の守護者である。"
 
 msgid "petDescription/dog_2"
 msgstr "常に冒険に出たがっているこの活発なラブラドールは、人間の笑い声を聞けばそれに賛同するように吠え、新しい友達ができると尻尾を振る忠実な仲間である。噂によると、同時に2つの場所で目撃されたことがあるそうだが、その方法は誰も解明できていない。"
+
+msgid "petDescription/dog_3"
+msgstr "元気で忠実なシベリアン・ハスキーで、いつでも冒険に出る準備ができている。ただし、それは自分の思い通りになる場合に限る。信頼を勝ち取れば、頼もしい友としてそばにいてくれるだろう。ただし、命令に従わせること自体が、難関であることを覚悟しなくてはならない。"
 
 msgid "petEventTooltip/body"
 msgstr "留守中に%(petName)sがなにか見つけたようです。"
@@ -194,7 +200,7 @@ msgid "petStorageTooltip/warning/unsuitableMode"
 msgstr "互換性のないモードのため、ボーナスが適用されません。"
 
 msgid "petType/dog"
-msgstr "犬　"
+msgstr "犬"
 
 msgid "plusPercentValue"
 msgstr "+{{value}}%"

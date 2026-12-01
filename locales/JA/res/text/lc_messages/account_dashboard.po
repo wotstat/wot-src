@@ -178,11 +178,32 @@ msgstr "WoTプレミアムアカウント\nにアップグレード"
 msgid "premiumQuests/heading"
 msgstr "プレミアムミッション"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "クレジット庫"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "フリーEXPリザーブ"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Tier Xプレミアム車輌が必要です"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "ゴールド庫"
+
+msgid "reserveStock/premiumRequired"
+msgstr "WoTプレミアムアカウントが必要です"
+
+msgid "reserveStock/reserveFull"
+msgstr "リザーブ満杯"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "一時的に利用不可"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "「WoT Plus」の有効化が必要"
 
 msgid "temporarilyUnavailable"
 msgstr "一時的に利用不可"

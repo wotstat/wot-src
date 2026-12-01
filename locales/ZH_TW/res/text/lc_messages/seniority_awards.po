@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=1; plural=0;"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "領取獎勵"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "選擇"
 
 msgid "notifications/selectVehicles/title"
-msgstr "依服役資歷\n選擇車輛"
+msgstr "依服役資歷選擇車輛"
 
 msgid "notifications/tokens/button"
 msgstr "前往商店"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "了解！"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "在商店中使用您的服役資歷代幣來兌換獎勵。"
+msgstr "在商店中使用您的代幣來兌換獎勵"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "在車庫中檢視"
@@ -40,20 +40,17 @@ msgstr "在車庫中檢視"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "前往商店"
 
-msgid "rewardsView/info"
-msgstr "更多有關稱號"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "更多獎勵！"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "更多獎勵！（{count} 個）"
+msgstr "更多獎勵！（{{count}} 個）"
 
 msgid "rewardsView/selection/available"
 msgstr "依服役資歷選擇 {{count}} 輛車輛"
 
-msgid "rewardsView/selection/received"
-msgstr "獎勵已獲得"
+msgid "rewardsView/subTitle/info"
+msgstr "您已經在戰場上征戰了一段時間，我們很高興有您一路相伴。為了慶祝您至今走過的旅程，我們特地為您準備了一些獎勵。盡情享受這些獎勵，也祝願您在未來迎來更多史詩般的戰鬥、駕馭更多強大車輛，並創造更多精彩難忘的時刻。祝您武運昌隆！"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "您還獲得了："
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "傳奇"
 
 msgid "rewardsView/subTitle/text"
-msgstr "已達到「{rank}」稱號"
+msgstr "已達到「{{rank}}」稱號"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "歡迎來到《戰車世界》！"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "服役資歷"
+msgstr[1] "服役資歷"
+msgstr[2] "服役資歷"
 
 msgid "rewardsView/textButton/select"
 msgstr "選擇"
@@ -85,8 +91,14 @@ msgstr "選擇"
 msgid "rewardsView/title"
 msgstr "恭喜！"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "前往分支選擇！"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "前往獎勵!"
 
 msgid "specialItem/body"
 msgstr "依戰鬥資歷頒發。一旦活動結束，將移除所有剩餘的代幣。"
@@ -161,7 +173,16 @@ msgid "tooltip/segment/ctg5"
 msgstr "10–14 年"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 年"
+msgstr "15 年以上"
+
+msgid "tooltip/umg/description/main"
+msgstr "領取按您服役資歷發放的年度獎勵，包括代幣、珍貴的遊戲內物品，以及全新德國 VII 階驅逐戰車：Jagdpanzer 7 Pfanne。"
+
+msgid "tooltip/umg/inactive/text"
+msgstr "當您在裝甲排中、在佇列等待加入戰鬥、自訂車輛或在訓練房時，無法領取。"
+
+msgid "tooltip/umg/title"
+msgstr "「戰有應得」獎勵"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "傳奇輕型戰車，具有很棒的操控性。此車輛可造成不錯的每分鐘傷害，且具有良好的炮管俯角與仰角，讓其可運用不規則地形來在戰鬥中換得優勢。"
@@ -169,8 +190,14 @@ msgstr "傳奇輕型戰車，具有很棒的操控性。此車輛可造成不錯
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "此車輛裝備有大口徑炮管且具備良好的裝甲，然而動力與操控性則因此受影響。此戰車有些笨重，因此能極有效地衝撞輕裝甲車輛。"
 
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "此中型戰車機動性中等，搭載一門強大的炮管，具有良好的最大俯角，甚至能從正面擊穿最強大對手的裝甲。"
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "此靈活的輕型戰車主打裝填速度快的四發裝彈匣。絕佳機動性與扎實的傷害能力，使此車輛成為完美的游擊戰術選擇。"
+
 msgid "vehicle/R160_T_50_2"
-msgstr "輕型戰車，是在各階段戰鬥進行主動偵察的完美選擇。輪廓小且速度快，可讓其避免遭命中，這對火力中等的車輛來說甚為重要。"
+msgstr "輕型戰車，在各階段戰鬥進行主動偵察的完美選擇。輪廓小且速度快，可讓其避免遭命中，這對火力中等的車輛來說甚為重要。"
 
 msgid "vehicle/R197_KV_1S_MZ"
 msgstr "同階中唯一具有反向自動再裝填火炮的車輛。最適合仰賴其單彈匣潛在傷害量收拾對手，或為隊友提供火力支援。"

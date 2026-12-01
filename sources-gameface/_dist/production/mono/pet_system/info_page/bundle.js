@@ -1,12 +1,12 @@
 import { r as s } from "../chunks/rolldown-runtime.js";
-import { Ct as t, J as n, Mt as r, ut as o, wt as a } from "../chunks/lib.js";
+import { Ct as t, Mt as n, Q as r, mt as o, wt as a } from "../chunks/lib.js";
 import "../chunks/global.js";
-r();
+n();
 var e = "App_b6dc3403",
-  m = o();
+  m = s(o(), 1);
 function c() {
   return (0, m.jsx)("div", { className: e, children: "APP!" });
 }
-n((0, m.jsx)(c, {}))
+r((0, m.jsx)(c, {}))
   .then(() => a(document.getElementById("root")))
   .then(() => t());

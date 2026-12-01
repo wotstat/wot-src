@@ -11,3 +11,4 @@ class GFNotificationTemplates(CONST_CONTAINER):
     CHALLENGES_START_NOTIFICATION = b'ChallengesStartNotification'
     CHALLENGES_MISSION_COMPLETED_NOTIFICATION = b'ChallengesMissionCompletedNotification'
     CHALLENGES_CHALLENGE_COMPLETED_NOTIFICATION = b'ChallengesChallengeCompletedNotification'
+    FREE_XP_VEHICLE_OBTAINED_NOTIFICATION = b'FreeXPVehicleObtainedNotification'

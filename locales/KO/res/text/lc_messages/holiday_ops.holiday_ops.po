@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "손님이 받은 아이템으로 어떤 동작을 취합니다."
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "연말연시 차고를 꾸밀 수 있는 아름다운 장식입니다."
+
+msgid "activityReward/tooltip/body/story"
+msgstr "Steve가 여러분에게 들려주고 싶어 하는 멋진 이야기입니다."
+
+msgid "activityReward/tooltip/header/action"
+msgstr "동작"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "마을 장식"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "이야기"
+
+msgid "allTown/defaultHangar"
+msgstr "자원을 사용하여 크리스마스트리, 행사장, 전시물 단계를 올려 보십시오."
+
+msgid "allTown/hello"
+msgstr "환영합니다!"
+
+msgid "allTown/maxLevel"
+msgstr "마을이 최고 단계에 도달했습니다. 순수한 아름다움을 감상해 보십시오!"
+
+msgid "applyDiscountWindow/infoText"
+msgstr "%(discount)s%% 크레딧 할인을 적용할 %(level)s단계 전차를 선택하십시오. 이미 같거나 더 높은 할인이 적용된 전차는 목록에 표시되지 않습니다."
+
+msgid "applyDiscountWindow/title"
+msgstr "%(level)s단계 전차 선택"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "임무로 이동"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "임무로 이동"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "친구의 광장으로 이동"
+
+msgid "backButton/NyFriendsView"
+msgstr "친구로 이동"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "자판기로 이동"
+
+msgid "backButton/NyGladeView"
+msgstr "광장으로 이동"
+
+msgid "backButton/NyInfoView"
+msgstr "이벤트로 이동"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "상점으로 이동"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "보상으로 이동"
+
+msgid "backButton/capitalizedLabel"
+msgstr "뒤로"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %(value)%"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "나루 꾸미기 세트가 1일 이내로 만료됩니다. 문자는 영구적으로 보유할 수 있습니다."
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "나루 꾸미기 세트가 1일 이내로 만료됩니다. 데칼은 영구적으로 보유할 수 있습니다."
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "포탄이 꾸미기 세트가 1일 이내로 만료됩니다. 2D 스타일은 사라지지 않습니다."
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "나루 꾸미기 세트가 1일 이내로 만료됩니다. 그 외 다른 아이템은 영구적으로 보유할 수 있습니다."
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "나루 꾸미기 세트는 {{daysCount}}일 동안 유효합니다. 문자는 영구적으로 보유할 수 있습니다."
+msgstr[1] "나루 꾸미기 세트는 {{daysCount}}일 동안 유효합니다. 문자는 영구적으로 보유할 수 있습니다."
+msgstr[2] "나루 꾸미기 세트는 {{daysCount}}일 동안 유효합니다. 문자는 영구적으로 보유할 수 있습니다."
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "나루 꾸미기 세트는 {{daysCount}}일 동안 유효합니다. 데칼은 영구적으로 보유할 수 있습니다."
+msgstr[1] "나루 꾸미기 세트는 {{daysCount}}일 동안 유효합니다. 데칼은 영구적으로 보유할 수 있습니다."
+msgstr[2] "나루 꾸미기 세트는 {{daysCount}}일 동안 유효합니다. 데칼은 영구적으로 보유할 수 있습니다."
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "나루 꾸미기 세트는 {{daysCount}}일 동안 유효합니다. 2D 스타일은 영구적으로 보유할 수 있습니다."
+msgstr[1] "나루 꾸미기 세트는 {{daysCount}}일 동안 유효합니다. 2D 스타일은 영구적으로 보유할 수 있습니다."
+msgstr[2] "나루 꾸미기 세트는 {{daysCount}}일 동안 유효합니다. 2D 스타일은 영구적으로 보유할 수 있습니다."
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "나루 꾸미기 세트는 {{daysCount}}일 동안 유효합니다. 그 외 다른 아이템은 영구적으로 보유할 수 있습니다."
+msgstr[1] "나루 꾸미기 세트는 {{daysCount}}일 동안 유효합니다. 그 외 다른 아이템은 영구적으로 보유할 수 있습니다."
+msgstr[2] "나루 꾸미기 세트는 {{daysCount}}일 동안 유효합니다. 그 외 다른 아이템은 영구적으로 보유할 수 있습니다."
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "든든 꾸미기 세트와 문자 {{amount}}개"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "실속 꾸미기 세트와 데칼 {{amount}}개"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "풍성 꾸미기 세트와 2D 스타일"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "환상 꾸미기 세트, 3D 부착물 세트, 2D 스타일 등 다양한 아이템!"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "해당 꾸러미는 활성화되었습니다."
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "기본 꾸러미에서 다음 아이템 중 하나 획득 가능"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "든든 꾸러미에서 다음 아이템 중 하나 획득 가능"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "실속 꾸러미에서 다음 아이템 중 하나 획득 가능"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "풍성 꾸러미에서 다음 아이템 중 하나 획득 가능"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "환상 꾸러미에서 다음 아이템 중 하나 획득 가능"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "기본 패키지"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "든든 패키지"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "실속 패키지"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "풍성 패키지"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "환상 패키지"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "실속 패키지를 해제하려면 든든 패키지를 구매해야 합니다."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "풍성 패키지를 해제하려면 실속 패키지를 구매해야 합니다."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "환상 패키지를 해제하려면 풍성 패키지를 구매해야 합니다."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "든든 패키지 구매"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "실속 패키지 구매"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "풍성 패키지 구매"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "의뢰로 이동"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "구매"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "취소"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "%(questId)s 아이템을 구매하시겠습니까?"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "가격:"
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "의뢰로 이동"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "적용"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "취소"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "{{vehicleIcon}} {{vehicleName}}에 {{@ style (color $color)}}{{percent}}% 크레딧 할인{{/}}을 적용하시겠습니까?"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "연말연시 작전 챌린지 임무 {{@ style (color $color)}}두 가지{{/}}를 모두 완료하면 지급되는 보상입니다."
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "연말연시 작전 챌린지 임무 2개 중 {{@ style (color $color)}}하나{{/}}를 완료하면 지급되는 보상입니다."
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "숙련의 인장을 {{missionsAmount}}개 수집하면 연말연시 작전 챌린지를 완전 정복할 수 있습니다!"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "챌린지 인장을 수집하여 연말연시 작전 챌린지를 진행할 수 있습니다."
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "숙련의 인장"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "챌린지 인장"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "확인"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "스타일로 이동"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "단짝으로부터 자원을 수집하여 획득한 보상"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "단짝으로부터 자원을 %(whiteSpanish_Open)s%(numberOfRewards)s회%(whiteSpanish_Close)s 수집하여 획득한 보상"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "축하합니다!"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "보상으로 이동"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "자원 %(amount)s개"
+msgstr[1] "자원 %(amount)s개"
+msgstr[2] "자원 %(amount)s개"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "및"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "{{@ style (color $color)}} 레벨 {{level}}{{/}}에 필요: {{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "행사장 최고 단계를 달성했습니다."
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "크리스마스트리 최고 단계를 달성했습니다."
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "전시물 최고 단계를 달성했습니다."
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "본부로 이동하여 임무와 Steve의 의뢰를 완료하고 보상을 획득해 보십시오.\n\nSteve의 의뢰를 완료하면 수익 보너스가 지급됩니다."
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "행사장을 꾸며 연말연시 차고 장식 단계를 올려 보십시오. 행사장 단계가 오를 때마다 새로운 행사장 슬롯이 해제되고 각 슬롯에 적용할 수 있는 장식도 지급됩니다."
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "크리스마스트리를 꾸며 연말연시 차고 장식 단계를 올려 보십시오. 크리스마스트리 단계가 오를 때마다 새로운 크리스마스트리 슬롯이 해제되고 각 슬롯(색상 슬롯 제외)에 적용할 수 있는 장식도 지급됩니다."
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "전시물을 꾸며 연말연시 차고 장식 단계를 올려 보십시오. 전시물 단계가 오를 때마다 새로운 전시물 슬롯이 해제되고 각 슬롯에 적용할 수 있는 장식도 지급됩니다."
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "자원은 의뢰를 완료하거나 크리스마스트리, 전시물, 행사장 단계를 올리는 등 다양하게 활용할 수 있습니다.{{br}}자원은 매일 유형별로 {{@ style (color $color)}} {{collectAmount}}개{{/}}씩 수집할 수 있습니다.{{br}}하루 이상 자원 수집하는 걸 놓쳤다면 유형별로 {{@ style (color $color)}} {{collectAmountExtra}} 개{{/}}씩 수집할 수 있습니다. 놓친 자원 보너스는 {{@ style (color $color)}}하루치{{/}}만 누적됩니다."
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "올해 마을에서 수집할 수 있는 모든 자원을 수집했습니다!{{br}}자원을 획득할 수 있는 다른 방법을 확인해 보십시오."
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "행사장"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "크리스마스트리"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "전시물"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "자원"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "본부"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "Steve의 숙소"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "단계 미달성 상태입니다."
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "%(maxLvl)s단계 중 %(currentLvl)s단계"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "획득 가능"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "수집 완료"
+
+msgid "customizations/inscription"
+msgstr "%(name)s 문자"
+
+msgid "customizations/projectionDecal"
+msgstr "%(name)s 데칼"
+
+msgid "customizations/style"
+msgstr "%(name)s 2D 스타일"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "확인"
+
+msgid "dailyQuests/info/description"
+msgstr "연말연시 작전 기간에 일반 및 보너스 일일 임무를 완료하면 다른 보상과 함께 {{@ style (color $color)}}무작위 {{/}}{{@ style (color $color)}}이벤트 {{/}}{{@ style (color $color)}}자원{{/}}이 지급됩니다. 일반 임무 하나는 고정되며 매일 완료할 수 있습니다."
+
+msgid "dailyQuests/info/title"
+msgstr "일일 임무 무작위 자원 보상"
+
+msgid "decorationTypes/air_balloon"
+msgstr "열기구"
+
+msgid "decorationTypes/attraction"
+msgstr "놀이기구"
+
+msgid "decorationTypes/ball"
+msgstr "펜던트"
+
+msgid "decorationTypes/bridge"
+msgstr "고가교"
+
+msgid "decorationTypes/castle"
+msgstr "네벨부르크"
+
+msgid "decorationTypes/color_fir"
+msgstr "색상"
+
+msgid "decorationTypes/exposition"
+msgstr "과학 기술"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "대관람차"
+
+msgid "decorationTypes/floor"
+msgstr "선물"
+
+msgid "decorationTypes/garland_fair"
+msgstr "화환: 행사장"
+
+msgid "decorationTypes/garland_fir"
+msgstr "화환: 크리스마스트리"
+
+msgid "decorationTypes/garland_installation"
+msgstr "화환: 전시물"
+
+msgid "decorationTypes/gift"
+msgstr "트리 밑단 장식"
+
+msgid "decorationTypes/ground_light"
+msgstr "소형 조명"
+
+msgid "decorationTypes/hanging"
+msgstr "펜던트"
+
+msgid "decorationTypes/house_decoration"
+msgstr "집"
+
+msgid "decorationTypes/house_lamp"
+msgstr "소형 조명"
+
+msgid "decorationTypes/kiosk"
+msgstr "전시대"
+
+msgid "decorationTypes/kitchen"
+msgstr "취사장"
+
+msgid "decorationTypes/pavilion"
+msgstr "쉼터"
+
+msgid "decorationTypes/pyro"
+msgstr "폭죽"
+
+msgid "decorationTypes/random"
+msgstr "무작위 장식 유형"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "고양이 밥그릇"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "고양이 모자"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "고양이 침대"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "고양이 장난감"
+
+msgid "decorationTypes/sculpture"
+msgstr "조형물"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "조형물 조명"
+
+msgid "decorationTypes/snow_item"
+msgstr "눈조각"
+
+msgid "decorationTypes/snowman"
+msgstr "눈사람"
+
+msgid "decorationTypes/street_garland"
+msgstr "외부 화환"
+
+msgid "decorationTypes/table"
+msgstr "테이블"
+
+msgid "decorationTypes/top"
+msgstr "트리 꼭대기 장식"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "펜던트"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "트리 밑단 장식"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "화환"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "소형 조명"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "취사장"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "무작위"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "조형물"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "조형물 조명"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "테이블"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "트리 꼭대기 장식"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "외부 화환"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "색상은 연말연시 차고 장식 단계에 영향을 주지 않습니다."
+
+msgid "decorations/tooltip/notaffect"
+msgstr "장식은 연말연시 차고 장식 단계에 영향을 주지 않습니다."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "든든 패키지 구매 시 해당 아이템 해제"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "실속 패키지 구매 시 해당 아이템 해제"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "풍성 패키지 구매 시 해당 아이템 해제"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "환상 패키지 구매 시 해당 아이템 해제"
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "해당 대여 아이템은 {{@ style (color $color)}} {{daysCount}}일{{/}} 동안 유효합니다. 대여 기간이 만료된 아이템은 계정에서 제거됩니다."
+msgstr[1] "해당 대여 아이템은 {{@ style (color $color)}} {{daysCount}}일{{/}} 동안 유효합니다. 대여 기간이 만료된 아이템은 계정에서 제거됩니다."
+msgstr[2] "해당 대여 아이템은 {{@ style (color $color)}} {{daysCount}}일{{/}} 동안 유효합니다. 대여 기간이 만료된 아이템은 계정에서 제거됩니다."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "해당 대여 아이템이 {{@ style (color $color)}}1일 이내{{/}}로 만료됩니다. 대여 기간이 만료된 아이템은 계정에서 제거됩니다."
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(setName)s %(decorationType)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "연말연시 달력을 통해 지급되는 보상입니다."
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "대형 상자를 통해 지급되는 보상입니다."
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "행사장 단계를 올리면 지급되는 보상입니다."
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "크리스마스트리 단계를 올리면 지급되는 보상입니다."
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "전시물 단계를 올리면 지급되는 보상입니다."
+
+msgid "decorations/tooltip/source/guest"
+msgstr "특정 Steve의 의뢰를 완료하면 지급되는 보상입니다."
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "나루의 꾸러미에서 획득했습니다."
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "연말연시 달력에서 획득할 수 있습니다."
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "대형 상자에서 획득할 수 있으며 해당하는 모든 슬롯에 적용 가능합니다."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "해당 색상은 연말연시 달력에서 획득할 수 있습니다."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "크리스마스트리 색상은 대형 상자에서 획득할 수 있습니다."
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "장식 구역 단계를 올리면 해당 구역의 새로운 슬롯이 해제되고 장식도 획득할 수 있습니다. 행사장은 에메랄드를 사용하여 단계를 올릴 수 있습니다."
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "장식 구역 단계를 올리면 해당 구역의 새로운 슬롯이 해제되고 장식(색상 제외)도 획득할 수 있습니다. 크리스마스트리는 수정을 사용하여 단계를 올릴 수 있습니다."
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "특정 Steve의 의뢰를 완료하여 획득할 수 있습니다."
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "장식 구역 단계를 올리면 해당 구역의 새로운 슬롯이 해제되고 장식도 획득할 수 있습니다. 전시물은 수정과 에메랄드를 사용하여 단계를 올릴 수 있습니다."
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "나루의 꾸러미에서 획득할 수 있습니다."
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "%(toyName)s 이용 불가"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "장식 이용 불가"
+
+msgid "dialog/purchase/button/buy"
+msgstr "구매"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "크레딧 추가 획득"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "골드 추가 획득"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "기술적인 문제로 구매할 수 없습니다. 나중에 다시 시도해 주십시오."
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "일시적으로 구매 불가"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "크레딧"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "자유 경험치"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "승무원 경험치"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "일반 경험치"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "지속 보너스"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "선택 보너스"
+
+msgid "economicBonuswidget/label/default"
+msgstr "의뢰로 이동"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "마을의 연말연시 차고 장식 단계를 올려 값진 보상을 획득해 보십시오."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "마을의 연말연시 차고 장식 단계를 올려 값진 보상을 획득해 보십시오."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "연말연시 차고 장식"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "연말연시 작전 임무를 계속 완료하고 더 많은 보상을 획득해 보십시오!"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "연말연시 차고 장식 최고 단계"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "연말연시 작전 임무를 완료하고, 자원을 수집하고, 마을의 연말연시 차고 장식 단계를 올려 값진 보상, 이벤트 통화, 일일 보너스를 획득해 보십시오. 자원은 본인 마을 및 단짝의 마을에서 수집하거나, 일일 임무를 통해 획득하거나, 대형 상자에서 획득할 수 있습니다."
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "이벤트 종료까지"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "연말연시 작전"
+
+msgid "friends/backLabel"
+msgstr "친구 목록으로 이동"
+
+msgid "friends/card/collect"
+msgstr "친구에게서 자원 수집"
+
+msgid "friends/card/empty/available"
+msgstr "별표로 단짝을 지정할 수 있습니다."
+
+msgid "friends/card/empty/cooldown"
+msgstr "해당 시간이 끝나면 친구를 단짝 목록에 추가할 수 있습니다."
+
+msgid "friends/card/empty/promo/description"
+msgstr "매일 단짝 마을에서 자원을 유형별로 %(value)s개씩 수집할 수 있습니다."
+
+msgid "friends/card/empty/promo/title"
+msgstr "더 많은 친구 추가"
+
+msgid "friends/card/moveToHangar"
+msgstr "친구의 마을로 이동"
+
+msgid "friends/card/resourcesCollected"
+msgstr "친구가 수집한 자원"
+
+msgid "friends/card/visited"
+msgstr "친구가 내 마을에 방문한 횟수"
+
+msgid "friends/failure/message"
+msgstr "친구의 마을 목록을 업데이트하는 중 오류가 발생했습니다. 해당 항목을 다시 방문해 주십시오. 계속 오류가 발생한다면 나중에 다시 시도해 주십시오."
+
+msgid "friends/failure/title"
+msgstr "목록 업데이트 중 오류 발생"
+
+msgid "friends/glade/welcomeText"
+msgstr "{{@ style (color $color)}} {{friendName}}님의{{/}} 마을: {{@ style (color $color)}} {{hangarName}} {{/}}"
+
+msgid "friends/header/best"
+msgstr "단짝: {{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}} / {{total}}"
+
+msgid "friends/header/friends"
+msgstr "친구: {{amount}}"
+
+msgid "friends/hint"
+msgstr "{{icon}} 아이콘으로 단짝을 지정하십시오. 하루에 한 번 단짝 친구에게서 자원을 수집할 수 있으며, 자원을 수집하더라도 친구가 잃는 것은 없습니다. 단짝 목록은 변경할 수 있습니다."
+
+msgid "friends/info/banner"
+msgstr "2027 연말연시 작전 이벤트에 참가 중이며 마을 이름을 선택한 친구만 표시됩니다. 친구 목록이 업데이트되기까지 최대 30분가량 소요됩니다."
+
+msgid "friends/loading/message"
+msgstr "친구 목록 업데이트 중..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "전투 중 마음이 맞는 플레이어를 만났다면 전투 결과 화면에서 친구 목록에 추가할 수 있습니다."
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "클랜원 중 마음이 맞는 플레이어를 친구 목록에 추가할 수 있습니다."
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "친구를 통해 매일 자원을 유형별로 최대 %(value)s개씩 수집할 수 있습니다."
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "다른 플레이어와 소대 플레이를 즐긴다면 해당 플레이어를 친구 목록에 추가할 수 있습니다."
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "게임 내에서 닉네임으로 플레이어 검색 후 친구 목록에 추가할 수 있습니다. 닉네임은 SNS 또는 게시판에서 찾을 수 있습니다."
+
+msgid "friends/noFriends/title/battle"
+msgstr "전투 결과 화면"
+
+msgid "friends/noFriends/title/clan"
+msgstr "클랜"
+
+msgid "friends/noFriends/title/common"
+msgstr "친구를 찾아 보십시오!"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "소대"
+
+msgid "friends/noFriends/title/social"
+msgstr "SNS"
+
+msgid "friends/search/backToList"
+msgstr "목록으로 돌아가기"
+
+msgid "friends/search/found"
+msgstr "검색 결과: {{count}}"
+
+msgid "friends/search/notFound"
+msgstr "검색 결과가 없습니다."
+
+msgid "friends/search/placeholder"
+msgstr "친구 검색"
+
+msgid "friends/title"
+msgstr "친구 마을에서 자원 수집"
+
+msgid "friends/tooltip/clear"
+msgstr "지우기"
+
+msgid "friends/tooltip/search"
+msgstr "검색"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "하루에 한 번 단짝의 마을에서 추가 자원을 수집할 수 있습니다.\n\n친구가 수집할 수 있는 자원은 줄지 않습니다. 단짝 목록은 바꿀 수도 있습니다."
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "연말연시 작전에 참가 중인 친구의 마을만 방문할 수 있습니다.\n\n이벤트에 참여하려면 친구가 게임에 접속하여 마을 이름을 선택해야 합니다."
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "지정할 수 있는 최대 인원은 {{@ style (color $color)}} {{count}}명입니다.{{/}}해당 플레이어를 지정하려면 친구 한 명을 제외하십시오."
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "올해 해당 단짝의 마을에서 모든 자원을 수집했습니다."
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "{{timer}} 후 지정 해제 가능"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "친구를 단짝으로 지정합니다."
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "단짝에서 제외합니다."
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "전투 중"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "오프라인"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "온라인"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "{{timer}} 후 친구 마을에서 자원 수집 가능"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "Steve의\n의뢰"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "연말연시 작전\n챌린지"
+
+msgid "friendsChallenge/title"
+msgstr "{{@ style (color $color)}} {{friendName}}님의{{/}} 이벤트 진행 상황"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "토큰\n획득"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "토큰\n사용"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "구매로 이동"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "다양한 선물이 준비되어 있습니다. 행운을 빕니다!"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "구매에 사용할 자원"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "더 많은 토큰과 더 많은 선물!"
+
+msgid "giftMachine/error"
+msgstr "오류"
+
+msgid "giftMachine/errorType"
+msgstr "작업 처리 중 오류가 발생했습니다."
+
+msgid "giftMachine/hint"
+msgstr "애니메이션을 건너뛰려면 빨간 버튼을 더블 클릭하거나 SPACE 키를 두 번 누르십시오."
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "선물 수령"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "토큰 획득"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "빨간 버튼 클릭"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "의뢰로 이동"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "Steve의 의뢰 모두 완료"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "연말연시 차고 장식 {level}단계 달성&nbsp;"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "토큰 구매 조건"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "마을로 이동"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "연말연시 작전 챌린지 임무를 완료하거나 마을의 연말연시 차고 장식 단계를 올리면 보상으로 토큰을 획득할 수 있습니다."
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "보상 토큰 획득"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}} 대여 전투 횟수: {{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}} 대여 기간: {{days}}"
+
+msgid "giftMachine/retry"
+msgstr "빨간 버튼을 다시 클릭하십시오."
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "계속"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "차고로 이동"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "차고에서 보기"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s 대여 전투: %(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s 대여 일수: %(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "{{icon}} {{@ style (color $color)}}토큰{{/}}을 사용할 때마다 아래 아이템 중 하나를 다음 확률에 따라 획득할 수 있습니다."
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "토큰을 사용하면 선물 자판기를 활성화할 수 있습니다. 토큰 하나당 선물 한 개가 지급됩니다."
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "연말연시 작전 챌린지 임무를 완료하거나 마을의 연말연시 차고 장식 단계를 올리면 보상으로 토큰을 획득할 수 있습니다."
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "보유 토큰"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "선물 자판기 토큰"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "구매"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "취소"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "기술적인 문제로 구매할 수 없습니다. 나중에 다시 시도해 주십시오."
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "일시적으로 구매 불가"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "구매 중..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "구매 중 오류가 발생했습니다. 나중에 다시 시도해 주십시오."
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "가격: {{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "선물 자판기 토큰 {{@ style (color $color)}}{{amount}}{{/}}개를 구매하시겠습니까?"
+msgstr[1] "선물 자판기 토큰 {{@ style (color $color)}}{{amount}}{{/}}개를 구매하시겠습니까?"
+msgstr[2] "선물 자판기 토큰 {{@ style (color $color)}}{{amount}}{{/}}개를 구매하시겠습니까?"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "여가용 아이템을 구매하여 새롭게 즐길만한 것을 찾아보십시오."
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "축제 케이블카를 구매하여 마을을 더욱 마법 같은 곳으로 꾸며 보십시오."
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "정교한 자수틀을 구매하여 겨울 특유의 분위기에 설렘을 더해 보십시오."
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "장난감 눈사람을 구매하여 축제 마을에 친구를 추가해 보십시오."
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "마무리 장식 용품이 담긴 상자를 구매하여 원하는 외관을 연출해 보십시오."
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "장난감 자동차를 구매하여 연말연시 분위기를 한껏 끌어올려 보십시오."
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "축제 트램을 구매하여 마을을 더욱 마법 같은 곳으로 꾸며 보십시오."
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "길거리 간식을 구매하여 쉴 새 없는 전투에 활력을 더해 보십시오."
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "조각 도구를 구매하여 얼음으로 근사한 작품을 만들어 보십시오."
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "축제 장식 조명을 구매하여 마을에 아늑한 빛을 더해 보십시오."
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "건물 모형을 구매하여 나만의 연말연시 세상을 만들어 보십시오."
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "대관람차를 구매하여 축제 분위기가 깃든 마을을 한눈에 감상해 보십시오."
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "영화 카메라를 구매하여 이번 연말연시 최고의 순간을 포착해 보십시오."
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "스탠드업 세트를 구매하고 재치 있는 농담을 연습해 보십시오."
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "수채화 세트를 구매하여 멋진 예술의 세계로 들어가 보십시오."
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "탐정 도구를 구매하여 모든 수수께끼의 진실을 파헤쳐 보십시오."
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "빈티지 의상과 개인용 스테레오를 구매하여 추억 여행을 떠나보십시오."
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "장난감 기차를 구매하여 마을에서 연말연시를 향해 힘차게 달려가 보십시오."
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "화학 실험 세트를 구매하여 온갖 재미로 가득한 실험을 시작해 보십시오."
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "마무리 장식 용품이 담긴 상자를 구매하여 원하는 외관을 연출해 보십시오."
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "성공! 손님이 값진 아이템을 획득했습니다."
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "취미 용품"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "케이블카"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "자수틀"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "직접 키우는 눈사람"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "마무리 장식 용품"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "장난감 자동차"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "겨울 트램"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "길거리 간식"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "얼음 조각 도구"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "꼬마 전구"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "건물 모형"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "대관람차"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "영화 카메라"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "스탠딩 코미디 세트"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "그림 용품"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "탐정 도구"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "추억의 물건"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "장난감 기차"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "화학 실험 세트"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "마무리 장식 용품"
+
+msgid "hangarNameDialog/accept"
+msgstr "저장"
+
+msgid "hangarNameDialog/cancel"
+msgstr "취소"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "향후 마을 이름을 변경할 수 없습니다. 해당 이름으로 저장하시겠습니까?"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "향후 마을 이름을 변경할 수 없습니다. 기존 이름으로 저장하시겠습니까?"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "무작위"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "기존 이름 저장"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "새로운 이름 저장"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "마을 이름을 변경하지 않음"
+
+msgid "hangarNameView/title"
+msgstr "마을 이름을 새로 선택하고 저장하거나 기존 이름 그대로 저장하십시오. 향후 이름을 변경할 수 없으니 신중히 선택하시기를 바랍니다."
+
+msgid "hangarNameView/welcome/description"
+msgstr "선택한 마을 이름은 변경할 수 있습니다."
+
+msgid "hangarNameView/welcome/title"
+msgstr "환영합니다!"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "%(name)s 문자"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "문자"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "%(name)s 데칼"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "데칼"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "%(name)s 훈장"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "%(name)s 2D 스타일"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "%(name)s 3D 스타일"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "모두 완료"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "임무 1개"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "1분 미만"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s일 %(hours)s시간"
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s시간 %(minutes)s분"
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s분"
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "모든 보상을 수령했습니다."
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "외 {{count}}개"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "기타 보상"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "할인을 적용할 전차를 선택하십시오."
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "완료한\n의뢰%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "모든 의뢰는\n순차적으로 완료 가능"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "무작위 전투에서 4단계~11단계\n전차로 임무 완료 가능"
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "Steve의"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "연말연시 작전"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "의뢰"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "챌린지"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "손님을 위해 준비된 특별 아이템 세트를 모두 수집하고 손님이 전해 주는 이야기를 확인하려면 의뢰를 완료하십시오!"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "Steve의\n멋진 이야기"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "손님이 받은 아이템으로 어떤 동작을 취합니다."
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "동작"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "Steve가 여러분에게 들려주고 싶어 하는 멋진 이야기입니다."
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "이야기"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "지속 보너스"
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}} / {{totalValue}}%"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "선택 보너스"
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "기술적인 문제로 구매 작업을 수행할 수 없습니다. 문제를 수정하고 있습니다. 나중에 다시 시도해 주십시오."
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "크레딧"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "자유 경험치"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "승무원 경험치"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "일반 경험치"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "의뢰 완료 시 다음 수익 보너스를 적용할 수 있습니다."
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "보너스"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "Steve의 의뢰 %(questsValue)s개 완료 시 적용되는 최대 보너스"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "전투에는 두 가지 보너스만 적용됩니다. 크레딧 보너스는 항상 활성화되며 경험치 보너스는 {{@ style (color $color)}}차고에서 직접 선택{{/}}해야 합니다."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "선택한 경험치 보너스는 연말연시 차고 장식 단계와 같거나 낮은 단계 전차에 적용됩니다. 대여 전차와 프리미엄 전차에는 보너스가 적용되지 않습니다."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "연말연시 차고 장식 10단계에서는 11단계 전차에도 보너스가 적용됩니다."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "보너스 적용"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "최대 보너스"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "일시적으로 구매 불가"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "#1: 열정을 찾아라{{br}}인생이란 참 묘한 것이다. 우리는 그저 우주를 떠도는 커다란 암반 위에 있을 뿐이다. 모든 것에 이유와 의미가 있는 것은 아니지만, 우리는 이 혼란 속에서 어떤 의미를 찾아야만 한다.{{br}}그럼 우리는 무엇을 해야 할까? 이러한 의문을 품을 수 있다는 것이 바로 인생이 아름다운 이유다. 우리는 원하는 건 뭐든 할 수 있다. 운동을 하고, 그림을 그리고, 음반을 수집하고, 범죄 실화 프로그램을 즐겨보고, 가상의 세계에서 전차를 몰 수도 있다. 우리는 쓸데없어 보이는 바보 같은 짓을 하기도 한다. 하지만 살아있음을 느끼게 해준다면, 그것은 결코 바보 같은 짓이 아니다.{{br}}당신을 미소 짓게 만드는 일을 찾아라. 그리고 그 일에 온 마음을 다하라. 무엇보다 타인의 말에 휘둘려 스스로를 옭아맬 필요는 없다."
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "#7: 계절의 흐름을 따라가라{{br}}우리는 때로 너무나 진지한 고민에 사로잡혀 주변 세상을 잊고 살아가곤 한다. 계절의 흐름에 몸을 맡기기보다는 계절을 앞지르려 한다. 춥고 어두운 날씨에도 숨 돌릴 틈 없이 한 번에 너무 많은 일을 해내려고 한다.{{br}}하지만 동물들은 겨울을 어떻게 보낼까? 느긋하게 움직이고, 보금자리에 머물며 에너지를 아낀다. 어쩌면 우리도 계절에 맞춰 숨을 고를 시간이 필요한 건 아닐까?{{br}}항상 모든 일을 서두를 필요는 없다. 때로는 속도를 늦추는 것이 도움이 될 수 있다. 느긋하게 영화를 보거나, 취미 생활을 즐기거나, 연말연시 작전을 플레이해 보는 것은 어떨까? 어떤 일들은 봄이 올 때까지 기다려도 괜찮다."
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "#8: 침착함을 유지하라{{br}}나는 슈퍼히어로 같은 건 별로 좋아하지 않는다. 내 스타일이 아니다. 하지만 현실 세계에 존재하는 초능력을 하나 꼽으라면, 주변 사람들이 모두 정신을 못 차릴 때 침착함을 유지하는 능력이라고 생각한다. 이해한다. 우리 인간은 비이성적인 존재라 때로는 감정에 휩쓸리기도 한다. 하지만 항상 그럴 필요는 없다.{{br}}다음에 누군가 이성을 잃고 소리치며 무언가를 하라고 재촉하면, 우선 깊게 숨을 들이쉬어 보라. 상대의 불안에 휩쓸리지 마라. 자신만의 속도로 일을 처리하면 된다. 미친 사람처럼 보일 수도 있다. 그렇게 생각하라고 하라. 가장 현명한 사람은 침착함을 유지한 당신이다."
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "#9: 자신을 표현하라{{br}}나는 자신만의 스타일을 가진 사람들을 항상 존경해 왔다. 길을 걷다가 마주치면 \"멋있다\"라는 생각이 절로 드는 그런 사람들 말이다.{{br}}당신이 모는 전차도 당신의 내면을 반영해야 한다. 당신이 어떤 사람이고 무엇을 추구하는지 보여줘야 한다. 당신의 머릿속에는 정말 많은 생각이 있을 것이다. 엉뚱하고 기발하게 행동하라. 전차를 우스꽝스럽게 꾸미는 것도 괜찮다. 어떤 방법으로든 자신을 표현하고, 있는 그대로의 나를 드러내는 데 사과할 필요는 없다.{{br}}당신은 생기, 개성, 독창성으로 가득한 사람이다. 그 모든 것을 마음속 깊이 숨겨두는 건 너무 아까운 일이다."
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "#10: 자신의 뿌리를 기억하라{{br}}인생에서 많은 것을 선택할 수 있다. 친구, 직업, 영화, 게임 등 많은 것을 고를 수 있다. 하지만 출생을 선택할 수는 없다. 좋든 싫든, 고향을 떠날 수는 있지만 고향은 결코 당신을 떠나지 않는다.{{br}}어디를 가든 그곳의 기억을 가지고 다니게 된다. 지구 반대편에 있더라도 고향을 떠올리게 하는 사소한 것들을 발견하게 될 것이다. 길모퉁이 식료품점의 신선한 커피 향, 글레이즈드 도넛을 파는 빵집, 길가 가판대에 쌓인 신문 더미 같은 것들이 말이다.{{br}}결국 어디에 정착하든, 당신이 어디에서 왔는지 기억하라."
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "#11: 미래를 설계하라{{br}}5년 후 당신은 어떤 모습일까? 정말 끔찍한 질문이다. 마치 다니고 싶다는 확신조차 서지 않는 회사의 면접에서나 받을 법한 질문이라는 것도 안다. 하지만 때로는 이런 질문에 직면해야 한다. 오늘 내리는 결정이 미래의 우리를 만들어 가기 때문이다.{{br}}처음부터 모든 것을 완벽하게 하려고 애쓰지 않아도 된다. 스스로를 지치게 할 뿐이다. 썩 현명하지 못한 선택을 내린 인물들을 여럿 연기해 본 사람으로서 말하자면, 당신은 미래의 자신과 함께 살아가야 한다. 그러니 미래의 자신을 당신이 곁에 두고 싶은 사람으로 만드는 것이 좋지 않겠는가."
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "#12: 인생이라는 영화의 감독이 되어라{{br}}영화를 좋아하는가? 그렇다면 이야기가 좀 쉬워진다. 당신은 이미 한 편의 영화 속에 살고 있다. 단지 이 영화에는 대본도 없고, 마음에 안 드는 부분을 잘라낼 편집자도 없다.{{br}}그래서 즉흥적으로 연기해야 한다. 항상 멋지거나 편안하지는 않을 것이다. 결국 여러 장르가 뒤섞인 작품이 될 것이다. 어느 정도 액션도 있고, 코미디도 약간, 물론 로맨스도 조금 있으면 좋을 것이다.{{br}}하지만 이 영화의 감독은 당신이라는 것을 기억해야 한다. 줄거리가 지루해졌는가? 반전을 넣어서 다른 방향으로 이끌어 가보라. 감독은 당신이다. 주변 어디에나 새로운 소재가 있다. 당신은 그저 활용하기만 하면 되는 것이다."
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "#2: 모든 것을 쏟아부어라{{br}}솔직히 말해서 무언가를 정말 잘하고 싶다면 그것에 약간 미쳐 있어야 한다. 집착하며 사소한 것 하나하나 파고들며 땀을 흘려야 한다. 스탠드업 코미디언을 꿈꾸는가? 잠꼬대로 농담을 할 수 있을 때까지 연습하라. 전차를 좋아하는가? 악착같이 장갑 정보를 확인하고 표준화 각도를 파악하라.{{br}}물론 반은 우스갯소리로 한 말이다. 뭐든 적당함이 필요한 법이다. 하지만 당신의 관심사가 곧 진정한 당신을 만든다는 것을 기억하라. 주저하지 말고 마음껏 즐겨라. 열정을 숨김없이 드러낼수록 더 큰 즐거움과 보람을 맛볼 수 있을 것이다."
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "#3: 디테일을 놓치지 마라{{br}}우리 모두가 실제 범죄 프로그램을 진행하거나 수십 년 된 미제 사건을 파헤치는 사립 탐정이 될 운명은 아니다. 돋보기와 수첩을 들고 음모론의 미궁 속으로 뛰어들라는 말도 아니다.{{br}}하지만 좀 더 체계적으로 접근하는 자세는 결코 나쁘지 않다. 속도를 늦추고 평소에 지나치던 디테일에 조금 더 주의를 기울여 보라. 물론 전장에서도 마찬가지다. 눈을 크게 뜨고, 섣불리 결론을 내리기 전에 눈앞의 단서와 정보를 충분히 따져 보라. 그러면 뜻밖의 무언가를 발견하게 될지도 모른다."
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "#4: 가슴의 불꽃을 잃지 마라{{br}}좋든 싫든, 우리 모두 나이를 먹는다. 하지만 나이를 먹는다고 해서 마음까지 늙어야 하는 것은 아니다. 어릴 때 즐겼던 것들은 우리 인생에 있어 중요한 부분을 차지한다. 그저 포기하기엔 너무 아깝다. 어린 시절의 나와 멀어져야 할 이유가 있을까?{{br}}나는 그렇게 생각하지 않는다. 자신다운 모습으로 살아가는 데는 기한이 없다. 좋아하는 일을 하고, 원하는 대로 옷을 입어보라. 예전에 즐기던 취미를 다시 시작해 보고, 해보지 않았던 일에 도전해 보라. 타인의 시선을 두려워하지 말아라.{{br}}나이에 걸맞게 행동하라는 사람도 있을 것이다. 하지만 신경 쓸 필요 없다. 어차피 당신이 그들보다 훨씬 더 즐거운 인생을 살아갈 테니까."
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "#5: 실험을 멈추지 마라{{br}}사실 우리는 어렸을 때 모두 과학자였다. 재밌지 않은가? 가정용 화학 실험 도구는 우리의 타고난 호기심을 해소할 완벽한 도구였다. 이것과 저것을 섞으면 어떻게 될까? 이걸 폭발시키려면 어떻게 해야 할까?{{br}}나이가 들면서 우리는 호기심과 지식에 대한 갈증을 조금씩 잃어버린다. 하지만 꼭 그렇게 변해야만 할까?{{br}}차고에 실험실을 차리고 생물을 연구하는 정신 나간 과학자가 되라는 말이 아니다. 그저 호기심을 잃지 말고 마음을 열어두는 것이 좋다는 이야기다. 매일을 새로운 것을 배울 기회로 보기 시작하면 인생이 훨씬 더 즐거워질 것이다."
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "#6: 책임을 다하라{{br}}좋아하는 일을 하고, 되도록 마음껏 즐겨라. 하지만 불행히도 인생이 항상 재미와 게임으로만 가득할 수는 없다는 걸 기억하라. 항상 신경 써야 할 일들이 있고, 중요한 결정을 내려야 하는 순간들도 찾아온다.{{br}}그럴 땐 겉모습에 힘을 주는 게 의외로 도움이 된다. 멋진 정장, 세련된 손목시계, 품격을 더해줄 옷깃의 꽃 한 송이 같은 것들 말이다. 이 모든 것이 인생의 어떤 어려움에도 맞설 수 있는 자신감을 줄 것이다.{{br}}그저 균형을 유지하라. 우스꽝스럽게 굴고, 게임을 하고, 소소한 것에서 즐거움을 찾아보라. 하지만 컨트롤러를 내려놓고 진지해져야 할 때가 언제인지도 알아야 한다."
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "이야기를 해제하려면 Steve의 의뢰를 완료하십시오."
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "다음 보상"
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "매일 새로운 임무를 진행할 수 있습니다."
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "보상은 임무가 활성화되면 공개됩니다."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "크레딧 {{@ style (color $color)}}{{discount}}{{/}} 할인을 적용할 {{@ style (color $color)}}{{level}}{{/}}단계 일반 전차를 선택하십시오."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "전차의 크레딧 가격이 {{@ style (color $color)}}{{discount}}{{/}} 감소합니다."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "크레딧 {{@ style (color $color)}}{{discount}}{{/}} 할인을 적용할 {{@ style (color $color)}}{{level}}{{/}}단계 일반 전차를 선택하십시오."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "적용된 할인은 영구적으로 유지됩니다."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "할인을 적용할 전차 선택"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "할인 적용: {{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "{{tier}}단계 전차 {{discount}} 할인"
+
+msgid "infoPage/description"
+msgstr "연말연시 게임 이벤트는 {{fromDate}}부터 {{toDate}}까지 진행됩니다. 마을을 장식하여 개발하려면 자원을 수집하십시오. 일일 임무와 Steve의 의뢰를 완료하여 수익 보너스 등 다양한 보상을 획득할 수 있습니다. 친구의 마을도 방문해 보십시오."
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "대형 상자를 개봉하면 프리미엄 전차, 3D 스타일, 3D 부착물과 같이 값진 보상을 획득할 수 있습니다. 또한, 골드와 자원이 선물로 함께 지급됩니다."
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "대형 상자를 개봉하면 프리미엄 전차, 3D 스타일, 3D 부착물과 같이 값진 보상을 획득할 수 있습니다. 또한, 자원 등 유용한 아이템이 선물로 함께 지급됩니다."
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "자원은 일일 임무를 완료하여 획득하거나 본인 마을과 단짝의 마을에서 수집할 수 있습니다. 또한, 대형 상자에서 획득할 수도 있습니다."
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "자원은 다양한 용도로 사용할 수 있습니다. 마을을 업그레이드하고 손님의 의뢰를 완료하거나 수익 보너스를 획득해 보십시오."
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "값진 아이템을 획득할 수 있는 대형 상자"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "다양한 자원 획득 방법"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "연말연시 통화: 자원"
+
+msgid "infoPage/toBuy"
+msgstr "구매로 이동"
+
+msgid "infoPage/toPortal"
+msgstr "이벤트 세부 정보"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "이벤트로 이동"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "자판기로 이동"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "상점으로 이동"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "보상으로 이동"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "고양이에게 이동"
+
+msgid "levelUpView/additionalRewards"
+msgstr "그 외 보상:"
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "연말연시 차고 장식 단계 상승!"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "최고 단계!"
+
+msgid "levelUpView/level"
+msgstr "%(level)s단계"
+
+msgid "levelUpView/okButton/default"
+msgstr "확인"
+
+msgid "levelUpView/okButton/level1"
+msgstr "차고로 이동"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "외 %(count)s개"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "{level}단계 연말연시 작전 전차 슬롯 획득"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "연말연시 작전 상점이 해제되었습니다!"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "나루의 임무를 완료하면 다양한 보상을 획득할 수 있습니다. 나루 패키지 구매 시 더욱더 값진 상품과 함께 고양이에게 줄 특별한 선물도 획득할 수 있습니다."
+
+msgid "levelUpView/rewards/level"
+msgstr "%(level)s단계"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "고양이 나루"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "{{level}} 선물"
+
+msgid "levelUpView/rewards/title"
+msgstr "축하합니다!"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "마을에 장식된 크리스마스트리, 행사장, 전시물 단계를 올려 연말연시 차고 장식 단계를 향상하십시오. 수정, 에메랄드 등 자원을 사용하여 강화할 수 있습니다."
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "연말연시 차고 장식 단계 미달성"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "충원"
+
+msgid "levelsRewards/tankWoman"
+msgstr "여성 승무원"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "연말연시 작전 전차"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)sx%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "x%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "특별한 계정 상태로\n크레딧과 경험치를 더 많이 획득할 수 있으며\n추가 기능도 이용할 수 있습니다."
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "월드 오브 탱크 프리미엄 계정: %(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "보유 중인 자원을 필요한 자원으로 변환해 보십시오."
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "자원 변환기"
+
+msgid "marketplace/banner"
+msgstr "제한 없이 패키지를 구매할 수 있습니다. 지난 이벤트 세트를 다시 확인하고 마음에 드는 전차 꾸미기 요소를 추가로 획득해 보십시오!"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "\"%(name)s\" 아이템을 구매하시겠습니까?"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "구매"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "취소"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "총합:"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "기술적인 문제로 구매할 수 없습니다. 나중에 다시 시도해 주십시오."
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "일시적으로 구매 불가"
+
+msgid "marketplace/kit/button/buy"
+msgstr "구매"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "스타일로 이동"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "%(year)s 연말연시 차고 장식 단계 달성 보상입니다. 해당 패키지에는 스타일이 포함되어 있을 수 있습니다.\n\n최초 구매 시 %(year)s 연말연시 작전에서 달성한 연말연시 차고 장식 단계에 따라 할인이 적용됩니다. 1단계는 할인에서 제외됩니다."
+
+msgid "marketplace/kit/description/Bro"
+msgstr "%(year)s 단짝의 마을에서 수집한 자원에 따른 보상입니다. 해당 패키지에는 스타일, 데칼, 문자가 포함되어 있을 수 있습니다.\n\n최초 구매 시 이전에 획득한 보상 수에 따라 할인이 적용됩니다."
+
+msgid "marketplace/kit/description/Cat"
+msgstr "%(year)s 도탄이의 의뢰 완료 보상입니다. 해당 패키지에는 스타일, 데칼, 문자가 포함되어 있을 수 있습니다.\n\n최초 구매 시 이미 획득한 보상 수에 따라 할인이 적용됩니다."
+
+msgid "marketplace/kit/description/Dog"
+msgstr "%(year)s 연말연시 작전 포탄이의 꾸러미 개봉 보상입니다. 해당 패키지에는 2D 스타일, 데칼, 문자가 포함되어 있을 수 있습니다.\n\n최초 구매 시 이전에 획득한 보상 수에 따라 할인이 적용됩니다."
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "%(year)s년에 단짝의 마을에서 수집한 자원에 따른 보상입니다. 해당 패키지에는 스타일, 데칼, 문자가 포함되어 있을 수 있습니다.\n\n이미 획득한 보상 수에 따라 할인이 적용됩니다."
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "%(year)s 연말연시 우편 진행 상황에 따른 보상입니다. 해당 패키지에는 스타일, 데칼, 문자가 포함되어 있을 수 있습니다.\n\n최초 구매 시 이전에 획득한 보상 수에 따라 할인이 적용됩니다."
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "%(year)s 연말연시 작전 깜짝 보상입니다. 2D 스타일이 포함되어 있습니다."
+
+msgid "marketplace/kit/description/default"
+msgstr "%(year)s 컬렉션 완료 보상입니다. 해당 패키지에는 스타일, 데칼, 문양, 문자가 포함되어 있을 수 있습니다.\n\n최초 구매 시 적용되는 할인은 이전에 획득한 보상 수에 따라 달라집니다."
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "장식 상자 스타일 패키지"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "초콜릿 선물 스타일 패키지"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "신나눈사람 스타일 패키지"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "기다리던 연말연시"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "매너가 사람을 만든다 스타일 패키지"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "심해로부터 스타일 패키지"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "게임의 밤"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "고양이 발바닥 스타일 패키지"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "고양이 상자 스타일 패키지"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "털뭉치 스타일 패키지"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "로르샤흐 고양이"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "강화 유리 스타일 패키지"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "과자로 만든 장갑 스타일 패키지"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "G, Fis, E, D, C, H, A, G 스타일 패키지"
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "보온 장갑 스타일 패키지"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "듬직한 파수견 스타일 패키지"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "굿보이 스타일 패키지"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "뼈다귀 꾸러미"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "무거운 선물 스타일 패키지"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "겨울 감귤 스타일 패키지"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "출생 차트 스타일 패키지"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "로봇 위장 스타일 패키지"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "어린 시절로 스타일 패키지"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "언벤트, 언\"브로\"큰 스타일 패키지"
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "크리스마스트리 장식 데칼"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "순수한 즐거움 데칼"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "원더랜드 데칼"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "나쁜 전차 에이스 스타일 패키지"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "카르페 디엠 스타일 패키지"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "알갱이 장갑 스타일 패키지"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "감귤 스타일 패키지"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "반짝이는 밤 스타일 패키지"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "벚꽃 만개 스타일 패키지"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "판다 마법 스타일 패키지"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "심쿵 장갑 스타일 패키지"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "크리스마스 출동 스타일 패키지"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "축제의 환호 스타일 패키지"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "완벽한 포장"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "설날 스타일 패키지"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "모던 크리스마스 스타일 패키지"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "신년 스타일 패키지"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "전통 크리스마스 스타일 패키지"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "획득"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "구매하려면 연말연시 차고 장식 \n{{level}}단계 달성 필요"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "구매 방법"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "패키지 구성"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "가격"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "2023 연말연시 차고 장식 진행 상황"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "2024 연말연시 차고 장식 진행 상황"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "2025 연말연시 차고 장식 진행 상황"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "2026 연말연시 차고 장식 진행 상황"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "2024 단짝 진행 상황"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "2025 단짝 진행 상황"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "2026 단짝 진행 상황"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "2023 도탄이의 의뢰"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "2024 도탄이의 의뢰"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "2025 도탄이의 의뢰"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "2026 도탄이의 의뢰"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "2019 크리스마스 컬렉션 앨범"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "2020 크리스마스 컬렉션 앨범"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "2021 크리스마스 컬렉션 앨범"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "2022 크리스마스 컬렉션 앨범"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "2024 포탄이의 임무"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "2025 포탄이의 임무"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "2026 포탄이의 임무"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "2019 마법 컬렉션 앨범"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "2020 마법 컬렉션 앨범"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "2021 마법 컬렉션 앨범"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "2022 마법 컬렉션 앨범"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "2023 단짝 진행 상황"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "2022 선물 시스템"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "2020 대형 장식 앨범"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "2021 대형 장식 앨범"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "2022 대형 장식 앨범"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "2019 새해 컬렉션 앨범"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "2020 새해 컬렉션 앨범"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "2021 새해 컬렉션 앨범"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "2022 새해 컬렉션 앨범"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "2019 정월 초하루 컬렉션 앨범"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "2020 정월 초하루 컬렉션 앨범"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "2021 정월 초하루 컬렉션 앨범"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "2022 정월 초하루 컬렉션 앨범"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "2024 크리스마스 특별 선물"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "2025 크리스마스 특별 선물"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "2026 크리스마스 특별 선물"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "2018 설날 컬렉션 앨범"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "2018 모던 크리스마스 컬렉션 앨범"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "2018 신년 컬렉션 앨범"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "2018 전통 크리스마스 컬렉션 앨범"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "패키지 미획득"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "구매하려면 연말연시 차고 장식 {level}단계를 달성해야 합니다."
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "연말연시 차고 장식 진행 상황"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "단짝 진행 상황"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "도탄이의 의뢰"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "크리스마스 컬렉션 앨범"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "포탄이의 임무"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "마법 컬렉션 앨범"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "단짝 진행 상황"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "선물 시스템"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "대형 장식 앨범"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "새해 컬렉션 앨범"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "정월 초하루 컬렉션 앨범"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "크리스마스 특별 선물"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "설날 컬렉션 앨범"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "모던 크리스마스 컬렉션 앨범"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "신년 컬렉션 앨범"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "전통 크리스마스 컬렉션 앨범"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "{{year}} 연말연시 작전에서 달성한 연말연시 차고 장식 단계: {{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "{{collectionName}} {{collectionYear}} 보상 획득: {{currentAmount}} / {{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "수리가 필요한 전차입니다."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "선택한 전차는 전차 꾸미기를 이용할 수 없습니다."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "이용 불가"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "전투 중인 전차입니다."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "소대에 소속된 전차입니다."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "적합한 전차 없습니다."
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "자원 부족"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "부족:"
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "자원은 마을과 단짝으로부터 수집하거나, 전투에서 획득하거나, 대형 상자를 통해 입수할 수 있습니다."
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "2021 컬렉션 보상입니다."
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "2022 컬렉션 및 연말연시 우편 보상입니다."
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "2023 연말연시 작전 이벤트 진행 상황 완료 및 친구 자원 수집에 따른 보상입니다."
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "2024 연말연시 작전 이벤트 진행 상황 완료 및 친구 자원 수집에 따른 보상입니다."
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "2025 연말연시 작전 이벤트 진행 상황 완료 및 친구 자원 수집에 따른 보상입니다."
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "2026 연말연시 작전 이벤트 진행 상황 완료 및 친구 자원 수집에 따른 보상입니다."
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "2018~2021 컬렉션 보상입니다."
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "연말연시 작전 이벤트 기간에 연말연시 차고 장식 {level}단계를 달성한 플레이어만 이용할 수 있습니다."
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "연말연시 작전 상점에서 자원을 사용하여 이전 이벤트의 보상을 구매할 수 있습니다."
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "연말연시 작전 상점 특별 아이템"
+
+msgid "masteryProgression/counter/title"
+msgstr "숙련"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "숙련의 인장을 {{tokens}}개 수집하면 숙련 보상을 {{discount}}% 할인가에 구매할 수 있습니다."
+msgstr[1] "숙련의 인장을 {{tokens}}개 수집하면 숙련 보상을 {{discount}}% 할인가에 구매할 수 있습니다."
+msgstr[2] "숙련의 인장을 {{tokens}}개 수집하면 숙련 보상을 {{discount}}% 할인가에 구매할 수 있습니다."
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "숙련의 인장을 {{tokens}}개 수집하면 숙련 보상을 무료로 획득할 수 있습니다."
+msgstr[1] "숙련의 인장을 {{tokens}}개 수집하면 숙련 보상을 무료로 획득할 수 있습니다."
+msgstr[2] "숙련의 인장을 {{tokens}}개 수집하면 숙련 보상을 무료로 획득할 수 있습니다."
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "{{discount}}% 할인"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "할인"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "세부 정보"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "동물 대원 포탄이를 해제하려면 마을에 포탄이가 있어야 합니다.\n\n마을 크리스마스트리, 행사장, 전시물 단계를 올려 연말연시 차고 장식 2단계를 달성해 보십시오."
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "포탄이가 달려오는 중"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "설랑"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "보유 중"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "확인"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "취소"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "골드 추가 획득"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "거처에서 미리 보기"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "구매"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "동물 대원은 전투에 참여하지 않습니다. 동물 대원의 역할은 차고에 활기를 불어넣는 것과 유용한 수익 보너스를 제공하는 것입니다. 허스키를 배치하면 전투당 일반 경험치 획득량 +10% 보너스를 하루에 10회까지 적용할 수 있습니다."
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "숙련의 인장을 {{masterySealsForDiscount}}개 수집하면 구매 시 할인이 적용됩니다. {{masterySealsCountForFree}}개를 수집하면 동물 대원을 완전 무료로 획득할 수 있습니다. 동물 대원은 이벤트 종료 이후에도 차고에 영구적으로 머무릅니다."
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "숙련의 인장을 {{masterySealsForDiscount}}개 수집하면 구매 시 할인이 적용됩니다. {{masterySealsCountForFree}}개를 수집하면 스타일을 무료로 획득할 수 있습니다."
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "숙련의 인장을 {{masterySealsForDiscount}}개 수집하면 구매 시 할인이 적용됩니다. {{masterySealsCountForFree}}개를 수집하면 전차를 무료로 획득할 수 있습니다."
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "허스키"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "숙련의 인장 수집"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "숙련 보상"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "차고의 새로운 동물 대원"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "기술적인 문제로 구매할 수 없습니다. 나중에 다시 시도해 주십시오."
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "일시적으로 구매 불가"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "행사장으로 돌아가기"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "크리스마스트리로 돌아가기"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "전시물로 돌아가기"
+
+msgid "maxLevelReached/description"
+msgstr "마을 장식을 보상으로 획득했습니다. 장식은 마을을 더 멋지게 만들어 주며 이벤트 종료 시까지 유지됩니다."
+
+msgid "maxLevelReached/title/Fair"
+msgstr "행사장 %(level)s단계를 달성했습니다. 장식 %(toysCount)s개와 풍경 장식 1개를 획득했습니다."
+
+msgid "maxLevelReached/title/Fir"
+msgstr "크리스마스트리 %(level)s단계를 달성했습니다. 장식 %(toysCount)s개와 풍경 장식 1개를 획득했습니다."
+
+msgid "maxLevelReached/title/Installation"
+msgstr "전시물 %(level)s단계를 달성했습니다. 장식 %(toysCount)s개와 풍경 장식 1개를 획득했습니다."
+
+msgid "menu/backToFriendsList"
+msgstr "친구 목록으로 이동"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "친구 목록으로 이동합니다."
+
+msgid "menu/close"
+msgstr "차고로 이동"
+
+msgid "menu/closeTooltip"
+msgstr "차고로 복귀"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "획득 확률"
+
+msgid "messages/quotes"
+msgstr "\"%(text)s\""
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "친구 마을 이름"
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "이벤트 진행 중 마을에 방문한 친구는 여러분의 특별한 마을 이름을 확인할 수 있습니다."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "마을 이름"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "친구 마을의 연말연시 차고 장식 단계"
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "전차 꾸미기로 이동"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "차고로 이동"
+
+msgid "notification/attached3D/description"
+msgstr "전차 꾸미기에서 3D 부착물 항목을 확인해 보십시오."
+
+msgid "notification/attached3D/subtitle"
+msgstr "%(rarity)s 3D 부착물"
+
+msgid "notification/cityNameChanged"
+msgstr "마을 이름이 저장되었습니다."
+
+msgid "notification/cityNameChanged/error"
+msgstr "마을 이름을 저장할 수 없습니다. 나중에 다시 시도해 주십시오."
+
+msgid "notification/cityNameChanged/header"
+msgstr "축하합니다!"
+
+msgid "notification/finish"
+msgstr "연말연시 작전이 종료되었습니다. 참여해 주셔서 감사드리며 전장에서 뵙겠습니다!"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "%(friendName)s 님 마을에서 자원 수집!"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "작업 처리 중 오류가 발생했습니다."
+
+msgid "notification/friendService/disabled"
+msgstr "기술적인 문제로 친구 기능을 이용할 수 없습니다."
+
+msgid "notification/friendService/requestError"
+msgstr "작업 처리 중 오류가 발생했습니다."
+
+msgid "notification/fullCityName"
+msgstr "%(description)s %(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "이제 선물 자판기 토큰을 구매할 수 있습니다."
+
+msgid "notification/giftMachine/available/button"
+msgstr "자판기로 이동"
+
+msgid "notification/giftMachine/available/header"
+msgstr "축하합니다!"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "연말연시 차고 장식 단계: %(level)s / %(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "보상 획득!"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "상자 관련 작업이 일시적으로 중단되었습니다."
+
+msgid "notification/lootBox/suspend/header"
+msgstr "주의!"
+
+msgid "notification/marketplace/available/body"
+msgstr "연말연시 작전 상점에서 아이템을 구매할 수 있습니다."
+
+msgid "notification/marketplace/available/button"
+msgstr "상점으로 이동"
+
+msgid "notification/marketplace/available/header"
+msgstr "축하합니다!"
+
+msgid "notification/piggyBank/button/default"
+msgstr "확인"
+
+msgid "notification/piggyBank/button/style"
+msgstr "스타일로 이동"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "친구로 이동"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "단짝 보상 획득!"
+
+msgid "notification/piggyBank/title/single"
+msgstr "%(reward)s 획득!"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "친구로 이동"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "자원 수집"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "자원으로 이동"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "친구를 추가해 보십시오. 친구들에게서 자원을 나눠 받을 수 있습니다!"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "자원 수집을 깜빡하셨습니다. 오늘은 놓치지 말고 더 많은 자원을 수집해 보십시오"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "매일 유형별로 {{@ style (color $color)}} 자원을 최대 {{resourcesCount}}개씩{{/}} 획득하고 싶으십니까?"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "{{@ style (color $color)}}{{friendName}}{{/}}에서 유형별로 {{@ style (color $color)}} 자원을 {{resourcesCount}}개씩{{/}} 수집해 보십시오!"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "유형별로 {{@ style (color $color)}}자원을 {{resourcesCount}}개씩{{/}} 수집해 보십시오!"
+
+msgid "notification/resume"
+msgstr "연말연시 작전이 재개되었습니다."
+
+msgid "notification/rewardsReminder"
+msgstr "사용하지 않은 보상이 있습니다. 3월 중순 전까지 활성화하는 것을 잊지 마십시오!"
+
+msgid "notification/suspend"
+msgstr "연말연시 작전이 일시적으로 중지되었습니다."
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "외 %(amount)s개"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "이벤트로 이동"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "연말연시 차고 장식 단계 달성: {{@ style (color $color)}}{{level}}{{/}} / {{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "연말연시 작전 임무 모두 완료"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "연말연시 작전 챌린지 임무 완료: {{@ style (color $color)}}{{completedAssignments}}{{/}} / {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "%(rarity)s 3D 부착물"
+
+msgid "notifications/challenge/label/discount"
+msgstr "%(level)s단계 전차 할인"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "{{guestName}} 의뢰 모두 완료!"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "Steve의"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "{{guestName}} 의뢰 완료: {{@ style (color $color)}}{{completedAssignments}}{{/}} / {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "상자로 이동"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "크리스마스 상자 획득!"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "마법 상자 획득!"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "새해 상자 획득!"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "정월 초하루 상자 획득!"
+
+msgid "notifications/mastery/title"
+msgstr "연말연시 작전 숙련 챌린지 완료"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "나루의 임무 {{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "완료: {{@ style (color $color)}}{{current}}{{/}} / {{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "선물: 3D 부착물 등 다양한 보상"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "기분 좋은 선물: \"%(itemName)s\" 문자 %(amount)s개 획득"
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "기분 좋은 선물: \"%(itemName)s\" 데칼 %(amount)s개 획득"
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "기분 좋은 선물: \"%(itemName)s\" 2D 스타일 획득"
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "나루에게 이동"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "더 값진 보상 획득하고 나루에게 선물을 주고 싶다면 패키지를 구매하십시오."
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "나루가 깜짝 선물과 함께 도착!"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "보유 토큰"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "특별 선물 자판기에서 토큰을 보상으로 교환하십시오."
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "연말연시 작전 챌린지 임무를 완료하거나 일정 연말연시 차고 장식 단계를 달성하여 토큰을 획득하십시오. 토큰은 선물 자판기에서 사용할 수 있습니다."
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "선물 자판기"
+
+msgid "percentageValue/default"
+msgstr "%(value)s%"
+
+msgid "percentageValue/withMinus"
+msgstr "-{{value}}%"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s%"
+
+msgid "petRewardView/buttonAccept"
+msgstr "확인"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "동물 대원 거처로 이동"
+
+msgid "petRewardView/rewardDescription"
+msgstr "{{petName}} 대원이 차고에서 대기하며 전투 사이마다 활기를 가져옵니다.\n추가 보상을 획득하고 독특한 이야기를 확인해 보십시오!"
+
+msgid "petRewardView/title"
+msgstr "{{petName}} 대원이 합류하였습니다!"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "연말연시 작전 챌린지"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "챌린지 임무 완료"
+
+msgid "progress/default"
+msgstr "{{value}} / {{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "챌린지로 이동"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "구매"
+
+msgid "promoInfo/text"
+msgstr "연말연시 작전 챌린지 임무를 완료하면 {{petName}}를 무료로 획득하여 차고에 영구적으로 둘 수 있습니다. 임무를 모두 완료하기 어렵다면 해당 동물 대원을 골드로 구매할 수도 있습니다. {{petName}}는 이벤트가 종료된 후에도 차고에 머무릅니다."
+
+msgid "promoInfo/title"
+msgstr "획득 방법"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "선물 자판기를 활성화하려면 토큰을 사용하십시오. 토큰 하나당 선물 한 개를 획득할 수 있습니다."
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "수익 보너스"
+
+msgid "randomResourceTooltip/description"
+msgstr "자원은 손님의 의뢰를 완료하거나 크리스마스트리, 행사장, 전시물 단계를 올리는 등 다양하게 활용할 수 있습니다."
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "다음 자원 중 한 종류의 {{@ style (color $color)}} 아이템 {{value}}개{{/}}"
+
+msgid "randomResourceTooltip/title"
+msgstr "무작위 자원"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "전체 승무원에 적용됩니다. 승무원 훈련서 사용 시 각 승무원이 20,000 경험치를 획득합니다. 임무를 완료하거나 게임 이벤트에 참여하여 획득할 수 있습니다."
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "지휘명령은 한 전투에 적용되며 훈련한 능력을 강화하거나 훈련하지 않은 능력을 활성화합니다."
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "전체 승무원에 적용됩니다. 승무원 훈련서 사용 시 각 승무원이 100,000 경험치를 획득합니다. 게임 이벤트에 참여하여 획득할 수 있습니다."
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "지휘명령은 한 전투에서 적용되며 전차에 장착된 장비의 효과를 강화합니다."
+
+msgid "randomReward/description/randomHOToy"
+msgstr "장식은 연말연시 차고 장식 단계에 영향을 주지 않으며 이벤트 종료 시까지 유지되어 마을을 멋지고 아늑하게 만들어 줄 것입니다."
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "승무원 훈련을 가속할 무작위 훈련 책자 획득"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "무작위 승무원 지휘명령 획득"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "승무원 훈련을 가속할 훈련 지침 무작위 획득"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "무작위 장비 지휘명령 획득"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "무작위 크리스마스트리, 행사장, 전시물 장식 획득"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "무작위 훈련 책자"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "무작위 승무원 지휘명령"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "무작위 훈련 지침"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "무작위 장비 지휘명령"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "무작위 장식"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "호박"
+
+msgid "resource/type/ny_crystal"
+msgstr "수정"
+
+msgid "resource/type/ny_emerald"
+msgstr "에메랄드"
+
+msgid "resource/type/ny_iron"
+msgstr "운철"
+
+msgid "resourceBox/label/multiple"
+msgstr "보상 수령"
+
+msgid "resourceBox/label/single"
+msgstr "보상 수령"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "모든 보상을 수령했습니다."
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "하루에 한 번씩 단짝 %(friendsCount)s명에게서 자원을 수집할 수 있습니다. 단짝이 본인 마을에서 수집할 수 있는 자원은 줄지 않습니다."
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "자원 수집"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "보상 확인"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "단짝의 마을에서 자원을 수집하면 보상을 획득할 수 있습니다."
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "단짝 자원 수집 보상"
+
+msgid "resourceCollector/button/collect"
+msgstr "자원 수집"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "단짝 지정"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "친구로 이동"
+
+msgid "resourceCollector/status/Available"
+msgstr "친구의 마을에서 매일 자원을 유형별로 {{@ style (color $color)}} {{collectAmount}}개씩{{/}} 수집해 보십시오!"
+
+msgid "resourceCollector/status/Finished"
+msgstr "올해 해당 단짝의 마을에서 수집할 수 있는 자원을 모두 수집했습니다! 자원을 획득할 수 있는 다른 방법을 확인해 보십시오."
+
+msgid "resourceCollector/status/Limit"
+msgstr "{{@ style (color $color)}}단짝이 이미 두 명{{/}} 존재합니다. 해당 친구에게서 자원을 수집하려면 친구 목록에서 단짝으로 지정하십시오."
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "추가 자원을 수집할 수 있는 {{@ style (color $color)}}단짝{{/}} 정원을 초과했습니다. {{icon}} {{@ style (color $color)}} {{timer}} 후 친구 목록에서 단짝을 변경할 수 있습니다.{{/}}"
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "친구를 {{@ style (color $color)}}단짝{{/}}으로 지정하면 해당 친구의 마을에서 유형별로 {{@ style (color $color)}} 자원을 {{collectAmount}} 개씩{{/}} 수집할 수 있습니다."
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{@ style (color $color)}} {{timer}}{{/}} 후에 {{icon}} 단짝의 마을에서 유형별로 {{@ style (color $color)}} 자원을 {{collectAmount}}개씩{{/}} 수집할 수 있습니다."
+
+msgid "resourceCollector/status/available"
+msgstr "유형별로 {{@ style (color $color)}} 자원을 {{collectAmount}}개씩 {{/}}수집해 보십시오!"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}}{{skippedDays}}일 동안 자원을 수집하지 않았습니다. 오늘은 유형별로 자원을 {{@ style (color $color)}} {{collectAmount}}개에 더해{{/}} {{@ style (color $color)}} {{collectAmountExtra}}개씩{{/}} 추가로 수집할 수 있습니다!"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{@ style (color $color)}}{{timer}}{{/}} 후에 {{icon}} 자원을 유형별로 {{@ style (color $color)}} {{collectAmount}}개씩{{/}} 수집할 수 있습니다."
+
+msgid "resourceCollector/status/finished"
+msgstr "올해 마을에서 수집할 수 있는 자원을 모두 수집했습니다! 자원을 획득할 수 있는 다른 방법을 확인해 보십시오."
+
+msgid "resourceCollector/status/note"
+msgstr "친구가 본인 마을에서 수집할 수 있는 자원은 줄지 않습니다."
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "자원은 매일 유형별로 {{@ style (color $color)}}{{collectAmount}}{{/}}개씩 수집할 수 있습니다.{{br}}하루 이상 자원 수집하는 걸 놓쳤다면 유형별로 {{@ style (color $color)}}{{collectAmountExtra}}{{/}}개씩 수집할 수 있습니다.{{br}}놓친 자원 보너스는 {{@ style (color $color)}}하루치{{/}}만 누적됩니다."
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "하루 이상 자원을 수집하지 않았습니다. 오늘은 자원을 유형별로 {{@ style (color $color)}} {{collectAmountExtra}}개씩{{/}} 수집할 수 있습니다.{{br}}매일 유형별로 수집할 수 있는 자원의 기본 수량은 {{@ style (color $color)}} {{collectAmount}} 개{{/}}입니다."
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "자원은 매일 유형별로 {{@ style (color $color)}}{{collectAmount}}{{/}}개씩 수집할 수 있습니다.{{br}}하루 이상 자원 수집하는 걸 놓쳤다면 유형별로 {{@ style (color $color)}}{{collectAmountExtra}}{{/}}개씩 수집할 수 있습니다.{{br}}놓친 자원 보너스는 {{@ style (color $color)}}하루치{{/}}만 누적됩니다."
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "올해 마을에서 수집할 수 있는 모든 자원을 수집했습니다!{{br}}자원을 획득할 수 있는 다른 방법을 확인해 보십시오."
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "문제를 해결하고 있습니다. 나중에 다시 시도해 주십시오."
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "자원 수집"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "놓친 자원 보너스"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "{{timer}} 후에 자원 이용 가능"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "자원 수집"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "수집 불가"
+
+msgid "resourceListTooltip/title"
+msgstr "상자 유형별 주요 자원"
+
+msgid "resourceProgression/collectLabel"
+msgstr "모든 보상 수집 완료"
+
+msgid "resourceProgression/finalLabel"
+msgstr "모든 보상 획득 완료"
+
+msgid "resourceProgression/label"
+msgstr "단짝 자원 수집 횟수"
+
+msgid "resourceTooltip/available"
+msgstr "보유 중"
+
+msgid "resourceTooltip/description"
+msgstr "일일 수집"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "호박을 사용하여 의뢰를 완료해 보십시오."
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "수정을 사용하여 크리스마스트리, 전시물 단계를 올려 보십시오."
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "에메랄드를 사용하여 행사장, 전시물 단계를 올려 보십시오."
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "운철을 사용하여 의뢰를 완료해 보십시오."
+
+msgid "resourceTooltip/forShop/description"
+msgstr "연말연시 작전에서 사용할 수 있는 게임 내 임시 통화입니다. 자원은 손님의 의뢰를 완료하거나 크리스마스트리, 행사장, 전시물 단계를 올리는 등 다양하게 활용할 수 있습니다."
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "각 상자에 자원 포함"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "하루 이상 호박을 수집하지 않으면 놓친 자원에 대한 보너스가 지급됩니다."
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "하루 이상 수정을 수집하지 않으면 놓친 자원에 대한 보너스가 지급됩니다."
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "하루 이상 에메랄드를 수집하지 않으면 놓친 자원에 대한 보너스가 지급됩니다."
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "하루 이상 운철을 수집하지 않으면 놓친 자원에 대한 보너스가 지급됩니다."
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "문제를 해결하고 있습니다. 나중에 다시 시도해 주십시오."
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "정보 없음"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "변환"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "취소"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "기술적인 문제로 작업을 수행할 수 없습니다. 나중에 다시 시도해 주십시오."
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "변환 불가"
+
+msgid "resourcesConvertDialog/title"
+msgstr "전환: {{from}} -> {{to}}"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "변환"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "지정한 값이 보유한 자원보다 많습니다."
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "전환 비율 {{from}} : {{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "필요한 자원을 정수 단위로 획득할 수 있도록 {{@ style (color $color)}}{{multiple}}의 배수{{/}}를 입력하십시오. {{multiple}}의 배수가 되지 않는 값은 {{@ style (color $color)}}자동{{/}}으로 내림 처리됩니다."
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "필요한 자원을 정수 단위로 사용할 수 있도록 {{@ style (color $color)}}{{multiple}}의 배수{{/}}를 입력하십시오. {{multiple}}의 배수가 되지 않는 값은 {{@ style (color $color)}}자동{{/}}으로 내림 처리됩니다."
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "대형 상자로 이동"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "일일 임무로 이동"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "자원은 마을과 단짝으로부터 수집하거나, 전투에서 획득하거나, 대형 상자를 통해 입수할 수 있습니다."
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "자원 부족"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "변환할 자원을 이미 선택했습니다."
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "변환할 자원이 부족합니다."
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "사용"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "획득"
+
+msgid "resourcesConvertPopover/title"
+msgstr "자원 변환기"
+
+msgid "reward/label/premiumDay"
+msgstr "월드 오브 탱크 프리미엄 계정"
+
+msgid "reward/label/premiumDays"
+msgstr "월드 오브 탱크 프리미엄 계정: %(count)s"
+
+msgid "reward/tmanToken"
+msgstr "승무원 \"%(name)s\""
+
+msgid "rewardKit/Christmas"
+msgstr "크리스마스"
+
+msgid "rewardKit/Fairytale"
+msgstr "마법"
+
+msgid "rewardKit/NewYear"
+msgstr "새해"
+
+msgid "rewardKit/Oriental"
+msgstr "정월 초하루"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "일시적으로 구매 및 개봉 불가"
+
+msgid "rewardKit/buy"
+msgstr "구매"
+
+msgid "rewardKit/get"
+msgstr "추가 획득"
+
+msgid "rewardKit/name/premium"
+msgstr "대형 상자"
+
+msgid "rewardKit/open"
+msgstr "상자로 이동"
+
+msgid "rewardKit/unavailable"
+msgstr "일시적으로 이용 불가"
+
+msgid "rewardKit/upper/get"
+msgstr "추가 획득"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "{{@ style (color $color)}}연말연시 차고 장식 2단계{{/}} 달성 시 등장"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "나루의 임무를 완료하면 나루가 꾸러미를 가져다줍니다. 또한, 새롭게 강화된 {{@ style (color $color)}}나루 패키지{{/}}를 구매하여 향상된 보상을 획득할 수도 있습니다."
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "본부에서 확인 가능"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "고양이 친구"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "나루"
+
+msgid "sackOwner/backLabel"
+msgstr "나루에게 이동"
+
+msgid "sackOwner/empty/button"
+msgstr "마을로 이동"
+
+msgid "sackOwner/empty/description"
+msgstr "크리스마스트리, 행사장, 전시물 단계를 올려 연말연시 차고 장식 2단계를 달성하면 마을에 나루가 등장합니다. 나루가 가져다주는 임무, 보상, 전차 꾸미기 요소를 기대해 주십시오."
+
+msgid "sackOwner/empty/title"
+msgstr "나루가 다가오는 중"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "든든 꾸러미를 획득하고 나루를 위한 든든 패키지를 해제해 보십시오."
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "실속 꾸러미를 획득하고 나루를 위한 실속 패키지를 해제해 보십시오."
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "풍성 꾸러미를 획득하고 나루를 위한 풍성 패키지를 해제해 보십시오."
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "환상 꾸러미를 획득하고 나루를 위한 환상 패키지를 해제해 보십시오."
+
+msgid "sacksActionButtonWidget/title"
+msgstr "나루의 임무 추가 보상"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "나루의 임무 {{missionsTotal}}개 중 {{missionsCompleted}}개를 완료했습니다.\n나중에 더 많은 임무를 확인해 보십시오."
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "완료: {{missionsCompleted}} {{@ style (color $color)}} / {{missionsTotal}} {{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "나루의 임무 {{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr "나루의 임무를 완료하면 {{@ style (color $color)}}기본 꾸러미{{/}}를 획득할 수 있습니다.{{br}}구매 버튼을 클릭하여 나루의 임무 보상을 향상해 보십시오."
+
+msgid "sacksTooltip/description/level2"
+msgstr "나루의 임무를 완료하면 {{@ style (color $color)}}든든 꾸러미{{/}}를 획득할 수 있습니다.{{br}}구매 버튼을 클릭하여 나루의 임무 보상을 향상해 보십시오."
+
+msgid "sacksTooltip/description/level3"
+msgstr "나루의 임무를 완료하면 {{@ style (color $color)}}실속 꾸러미{{/}}를 획득할 수 있습니다.{{br}}구매 버튼을 클릭하여 나루의 임무 보상을 향상해 보십시오."
+
+msgid "sacksTooltip/description/level4"
+msgstr "나루의 임무를 완료하면 {{@ style (color $color)}}풍성 꾸러미{{/}}를 획득할 수 있습니다.{{br}}구매 버튼을 클릭하여 나루의 임무 보상을 향상해 보십시오."
+
+msgid "sacksTooltip/description/level5"
+msgstr "나루의 임무를 완료하면 {{@ style (color $color)}}환상 꾸러미{{/}}를 획득할 수 있습니다.{{br}}해당 꾸러미에는 나루의 임무 보상 중 가장 값진 보상이 포함되어 있습니다. 보상에 관한 세부 정보는 꾸러미 정보 버튼을 클릭하여 확인할 수 있습니다."
+
+msgid "sacksTooltip/title/level1"
+msgstr "기본 꾸러미"
+
+msgid "sacksTooltip/title/level2"
+msgstr "든든 꾸러미"
+
+msgid "sacksTooltip/title/level3"
+msgstr "실속 꾸러미"
+
+msgid "sacksTooltip/title/level4"
+msgstr "풍성 꾸러미"
+
+msgid "sacksTooltip/title/level5"
+msgstr "환상 꾸러미"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "연말연시 작전 챌린지 임무를 완료하거나 마을의 연말연시 차고 장식 단계를 올리면 보상으로 토큰을 획득할 수 있습니다."
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "토큰 미보유"
+
+msgid "settings/Christmas"
+msgstr "크리스마스"
+
+msgid "settings/Fairytale"
+msgstr "마법"
+
+msgid "settings/NewYear"
+msgstr "새해"
+
+msgid "settings/Oriental"
+msgstr "정월 초하루"
+
+msgid "settings/asian"
+msgstr "설날"
+
+msgid "settings/modernWestern"
+msgstr "모던 크리스마스"
+
+msgid "settings/soviet"
+msgstr "신년"
+
+msgid "settings/traditionalWestern"
+msgstr "전통 크리스마스"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "오늘 이용 가능한 축제 패키지 {{@ style (color $color)}} {{count}} {{/}}개"
+msgstr[1] "오늘 이용 가능한 축제 패키지 {{@ style (color $color)}} {{count}} {{/}}개"
+msgstr[2] "오늘 이용 가능한 축제 패키지 {{@ style (color $color)}} {{count}} {{/}}개"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "24시간 내에 연말연시 패키지 %(maxCount)s개까지 구매 가능"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "오늘은 이벤트 마지막 날입니다. 이미 모든 연말연시 패키지를 획득했습니다."
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "오늘 이미 연말연시 패키지를 %(maxCount)s개 획득했습니다. %(hours)s시간 %(minutes)s분 후 구매 가능 횟수가 초기화됩니다."
+
+msgid "shopOverlay/tooltip/title"
+msgstr "연말연시 패키지 구매"
+
+msgid "slotLockedTooltip/caption"
+msgstr "본 장식 구역을 {{@ style (color $color)}}{{level}}단계{{/}}까지 올리고 해당 슬롯을 해제해 보십시오."
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "선물 수령 중 오류가 발생했습니다. 작업을 일시적으로 수행할 수 없습니다."
+
+msgid "surpriseBanner/active/description"
+msgstr "선물 수령 가능"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "곧 선물 도착"
+
+msgid "surpriseBanner/title"
+msgstr "호호호!"
+
+msgid "surpriseGift/primaryButton"
+msgstr "차고에서 보기"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "%(bonusName)s %(value)s%% 보너스 추가"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "크레딧"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "자유 경험치"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "승무원 경험치"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "일반 경험치"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "Steve의"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "숙련의 인장 추가"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "숙련의 인장 추가 %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "챌린지 인장 추가"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "챌린지 인장 추가 %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "선물 자판기 토큰 추가"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "선물 자판기 토큰 추가: %(count)s개"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "%(guest)s 의뢰 완료!"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "고양이 나루 등장"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "선물을 만끽할 시간!"
+
+msgid "tabBar/Fair"
+msgstr "행사장"
+
+msgid "tabBar/Fir"
+msgstr "크리스마스트리"
+
+msgid "tabBar/FriendFair"
+msgstr "행사장"
+
+msgid "tabBar/FriendFir"
+msgstr "크리스마스트리"
+
+msgid "tabBar/FriendInstallation"
+msgstr "전시물"
+
+msgid "tabBar/FriendResources"
+msgstr "자원"
+
+msgid "tabBar/FriendTown"
+msgstr "마을 감상"
+
+msgid "tabBar/Installation"
+msgstr "전시물"
+
+msgid "tabBar/Resources"
+msgstr "자원"
+
+msgid "tabBar/Town"
+msgstr "마을 감상"
+
+msgid "tabBar/body/Fair"
+msgstr "행사장 단계를 올리면 연말연시 차고 장식 단계가 향상됩니다."
+
+msgid "tabBar/body/Fir"
+msgstr "크리스마스트리 단계를 올리면 연말연시 차고 장식 단계가 향상됩니다."
+
+msgid "tabBar/body/FriendFair"
+msgstr "친구가 장식한 행사장입니다."
+
+msgid "tabBar/body/FriendFir"
+msgstr "친구가 장식한 크리스마스트리입니다."
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "친구가 장식한 전시물입니다."
+
+msgid "tabBar/body/FriendResources"
+msgstr "단짝의 마을에서 자원을 수집하고 보상을 획득하십시오."
+
+msgid "tabBar/body/FriendTown"
+msgstr "단짝의 마을 장식을 감상합니다."
+
+msgid "tabBar/body/Installation"
+msgstr "전시물 단계를 올리면 연말연시 차고 장식 단계가 향상됩니다."
+
+msgid "tabBar/body/Resources"
+msgstr "연말연시 작전을 진행하려면 자원을 수집하십시오."
+
+msgid "tabBar/body/Town"
+msgstr "마을 장식 요소 단계를 올리면 연말연시 차고 장식 단계가 향상됩니다."
+
+msgid "tabBar/body/guestA"
+msgstr "Steve의 의뢰를 완료하면 수익 보너스 등 여러 보상을 획득할 수 있습니다."
+
+msgid "tabBar/body/headquarters"
+msgstr "본부에서는 모든 손님과 선물한 아이템을 확인할 수 있습니다."
+
+msgid "tabBar/body/sackOwner"
+msgstr "나루의 임무를 완료하면 더 많은 보상을 획득할 수 있습니다."
+
+msgid "tabBar/body/tournament"
+msgstr "특별 임무를 완료하고 값진 보상을 획득해 보십시오."
+
+msgid "tabBar/guestA"
+msgstr "의뢰"
+
+msgid "tabBar/headquarters"
+msgstr "본부"
+
+msgid "tabBar/previous"
+msgstr "이전 이벤트"
+
+msgid "tabBar/sackOwner"
+msgstr "나루"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "의뢰"
+
+msgid "tabBar/title/headquarters"
+msgstr "본부"
+
+msgid "tabBar/title/sackOwner"
+msgstr "나루"
+
+msgid "tabBar/title/tournament"
+msgstr "연말연시 작전 챌린지"
+
+msgid "tabBar/tournament"
+msgstr "챌린지"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value)%"
+
+msgid "tankSlot/tooltip/description"
+msgstr "해당 슬롯에는 5단계~10단계 전차(프리미엄 및 대여 전차를 제외)를 추가할 수 있습니다. 슬롯에 추가할 수 있는 전차 단계는 연말연시 차고 장식 단계에 따라 달라집니다. 또한, 각 슬롯의 보너스는 직접 선택할 수 있습니다."
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "자유 경험치"
+
+msgid "tankSlot/tooltip/header"
+msgstr "연말연시 작전 슬롯"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "이벤트 기간에 활성화한 최대 크레딧 보너스는 이벤트 종료 후에도 일정 기간 유지되어 연말연시 작전 전차에 적용됩니다."
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "승무원 경험치"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "일반 경험치"
+
+msgid "titles/friendHangar"
+msgstr "친구 마을"
+
+msgid "titles/holidayOps"
+msgstr "연말연시 작전"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "크리스마스트리, 행사장, 전시물 장식이 무작위로 지급됩니다.\n\n장식은 연말연시 차고 장식 단계에 영향을 주지 않지만, 이벤트 종료 시까지 유지되어 마을을 멋지고 아늑하게 만들어 줄 것입니다."
+
+msgid "tooltip/randomHOToy/title"
+msgstr "무작위 장식"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "마을 크리스마스트리에 적용할 수 있는 무작위 색상을 획득할 수 있습니다.\n\n장식은 연말연시 차고 장식 단계에 영향을 주지 않지만, 이벤트 종료 시까지 유지되어 마을을 멋지고 아늑하게 만들어 줄 것입니다."
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "트리 색상"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s%%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "넓게 보기"
+
+msgid "tournament/arrowButton/opened"
+msgstr "좁게 보기"
+
+msgid "tournament/backLabel"
+msgstr "챌린지로 이동"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "장식 단계"
+
+msgid "triggerHints/DecorationZones"
+msgstr "장식 구역 단계를\n올리십시오!"
+
+msgid "triggerHints/Marketplace"
+msgstr "무제한 패키지\n구매 가능"
+
+msgid "triggerHints/Resources"
+msgstr "자원을 수집하십시오!"
+
+msgid "triggerHints/guestA"
+msgstr "의뢰를 완료하십시오!"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "장식 구역 단계를\n올리십시오!"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "자원을 수집하십시오!"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "의뢰를 완료하십시오!"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "임무를 완료하십시오!"
+
+msgid "triggerHints/tournament"
+msgstr "임무를 완료하십시오!"
+
+msgid "upgrade/title/fair"
+msgstr "행사장 %(level)s단계로 올리기"
+
+msgid "upgrade/title/fir"
+msgstr "크리스마스트리 %(level)s단계로 올리기"
+
+msgid "upgrade/title/installation"
+msgstr "전시물 %(level)s단계로 올리기"
+
+msgid "upgrade/title/notEnough"
+msgstr "자원 부족"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "적용 중인 전차 꾸미기 요소에 연말연시 작전 스타일 표시 여부를 설정합니다. 위장률 보너스는 추가로 적용되지 않습니다."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "적용 중인 전차 꾸미기 요소에 연말연시 작전 스타일 표시 여부를 설정합니다. 위장률 보너스는 추가로 적용되지 않습니다."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "연말연시 작전 스타일"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "연말연시 작전 스타일"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "적합한 전차가 없습니다. {{level}}단계 일반 전차를 모두 보유하고 있습니다."
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "국가"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "유형"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "취소"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "선택"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "조건에 일치하는 전차가 없습니다."
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "{{@ style (color $color)}} {{discount}}% 크레딧 할인{{/}}을 적용할 {{level}}단계 전차를 선택하십시오. 이미 같거나 더 높은 할인이 적용된 전차는 목록에 표시되지 않습니다."
+
+msgid "vehicleDiscountPopover/title"
+msgstr "{{level}}단계 전차 선택"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "해당 전차 계통도의 다음 단계:"
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s%%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "해제한 슬롯에 각각 적용할 보너스는 직접 선택할 수 있습니다."
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "자유 경험치"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "연말연시 차고 장식 단계를 올리면 단계가 더 높은 전차를 슬롯에 추가할 수 있습니다."
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "또는"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "승무원 경험치"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "일반 경험치"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s~%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "해당 슬롯에 5단계~10단계 전차를 추가할 수 있습니다. 추가할 수 있는 전차 단계는 연말연시 차고 장식 단계에 따라 달라집니다."
+
+msgid "vehiclesView/subtitle"
+msgstr "원하는 전차(프리미엄 및 대여 전차를 제외)를 추가하고 무작위 전투에서 경험치 보너스를 획득해 보십시오."
+
+msgid "vehiclesView/title"
+msgstr "연말연시 작전 전차"
+
+msgid "widget/description"
+msgstr "장식할 수 있는 요소는 3가지가 있으며 각각 5단계까지 올릴 수 있습니다. {{@class $nowrap}}{{crystalIcon}}수{{/}}정과 {{@class $nowrap}}{{emeraldIcon}}에{{/}}메랄드를 사용하여 각 요소의 단계를 올려 보십시오. 요소 단계를 올리면 연말연시 차고 장식 단계를 높일 수 있습니다."
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "계속 활성화됩니다. Steve의 의뢰를 완료하면 증가합니다."
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "크레딧 보너스"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "Steve의 의뢰를 완료하면 수익 보너스가 누적되어 전투 후 크레딧과 선택한 유형 경험치의 획득량이 증가합니다."
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "수익 보너스"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "또는"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "연말연시 차고 장식 단계를 {{@ style (color $color)}}{{level}}단계{{/}}까지 올리십시오."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "연말연시 차고 장식 단계와 {{@ style (color $color)}}같거나 더 낮은 단계 전차{{/}}를 선택하십시오."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "연말연시 차고 장식 10단계에서는 11단계 전차에도 보너스가 적용됩니다."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "경험치 보너스 비활성화"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "{{@ style (color $color)}}프리미엄 전차{{/}} 및 {{@ style (color $color)}}대여 전차{{/}}에는 보너스가 적용되지 않습니다."
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "세 가지 유형 중 선택한 유형의 경험치에 적용되는 보너스입니다."
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "전차 단계가 연말연시 차고 장식 단계와 같거나 더 낮으면 활성화됩니다. Steve의 의뢰를 완료하여 올릴 수 있습니다."
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "연말연시 차고 장식 10단계에서는 11단계 전차에도 보너스가 적용됩니다."
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "경험치 보너스"
+
+msgid "widget/menu/challenge/body"
+msgstr "수익 보너스를 포함한 다양한 보상을 획득하려면 연말연시 작전 챌린지와 Steve의 의뢰를 완료하십시오."
+
+msgid "widget/menu/challenge/header"
+msgstr "임무"
+
+msgid "widget/menu/challenge/title"
+msgstr "임무"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "단짝의 연말연시 작전 이벤트 손님의 의뢰 진행 상황을 계속 확인하십시오."
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "친구의 본부"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "친구의 본부"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "단짝의 마을에서 자원을 수집하고 단짝의 연말연시 작전 진행 상황을 확인하십시오."
+
+msgid "widget/menu/friendGlade/header"
+msgstr "친구 마을"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "친구 마을"
+
+msgid "widget/menu/friends/body"
+msgstr "단짝의 마을에서 자원을 수집하고 단짝의 연말연시 작전 진행 상황을 확인하십시오."
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "현재 기술적인 문제로 친구 기능을 이용할 수 없습니다."
+
+msgid "widget/menu/friends/header"
+msgstr "친구"
+
+msgid "widget/menu/friends/title"
+msgstr "친구"
+
+msgid "widget/menu/gift/title"
+msgstr "자판기"
+
+msgid "widget/menu/glade/body"
+msgstr "마을 장식 요소 단계를 올리면 연말연시 차고 장식 단계가 향상됩니다."
+
+msgid "widget/menu/glade/header"
+msgstr "마을"
+
+msgid "widget/menu/glade/title"
+msgstr "마을"
+
+msgid "widget/menu/info/body"
+msgstr "연말연시 작전 세부 정보입니다."
+
+msgid "widget/menu/info/header"
+msgstr "이벤트 정보"
+
+msgid "widget/menu/marketplace/body"
+msgstr "이전 연말연시 작전 이벤트 보상을 구매해 보십시오."
+
+msgid "widget/menu/marketplace/header"
+msgstr "연말연시 작전 상점"
+
+msgid "widget/menu/marketplace/title"
+msgstr "상점"
+
+msgid "widget/menu/rewards/body"
+msgstr "연말연시 차고 장식 단계에 따른 보상 목록입니다."
+
+msgid "widget/menu/rewards/header"
+msgstr "보상"
+
+msgid "widget/menu/rewards/title"
+msgstr "보상"
+
+msgid "widget/rewardsButton/label"
+msgstr "단계 보상"
+
+msgid "widget/title"
+msgstr "연말연시 차고 장식"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "이름 변경"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "마을 이름을 새로 선택하고 저장하거나 기존 이름 그대로 저장할 수 있습니다."
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "마을 이름 변경 중..."
+
+msgid "widgetTooltip/level"
+msgstr "차고 장식 단계"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints} ~ {finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "차고 장식 점수"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "연말연시 차고 장식 단계"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "연말연시 차고 장식 단계를 올리면 값진 보상을 획득할 수 있습니다."

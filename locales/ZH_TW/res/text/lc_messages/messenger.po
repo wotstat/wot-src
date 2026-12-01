@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "銀幣和金幣儲備已開啟！"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "貨幣儲備已開啟！"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "拍賣"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "已獲得代幣"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "獲得銀幣"
+msgstr "已獲得銀幣"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "已獲得點券"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "已獲得週年紀念幣"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "獲得自由經驗"
+msgstr "已獲得自由經驗"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "已收到金幣"
+msgstr "已獲得金幣"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Hero of Our Time 獎項"
@@ -2541,6 +2544,9 @@ msgstr "您的根據地已宣布中立。\n現在其它公會不能攻擊您。�
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s 單位工業資源已增加到指揮中心的貨棧中。"
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "您的自由經驗儲備已滿。您無法累積更多自由經驗"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "前往活動"

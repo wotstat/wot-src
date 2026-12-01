@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Bạn đã tìm thấy mọi mảnh phong cảnh Làng được ẩn giấu."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Xin chúc mừng!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Lỗi kích hoạt giảm giá: Lỗi máy chủ."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Lỗi kích hoạt giảm giá: Ưu đãi dành cho xe này đã có tác dụng rồi."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Lỗi kích hoạt giảm giá: Đã mua xe rồi."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Lỗi kích hoạt giảm giá: Không tìm thấy ưu đãi dành cho xe này."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Lỗi kích hoạt giảm giá: Không tìm thấy ưu đãi nào."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Bạn đã kích hoạt giảm giá %(discount)s%% đối với %(vehName)s."
+
+msgid "holidayOps/bought/credits"
+msgstr "Chi phí theo bạc: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Chi phí theo vàng: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Đã mua"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Lỗi khi mua: Không đủ tài nguyên."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Lỗi: Tạm thời không thể mua."
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Lỗi khi mua: Hệ thống tạm thời không khả dụng."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Đã Xong Mọi Nhiệm vụ Ít trận của Thử thách Chiến dịch Tết."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Nhiệm vụ Ít trận đã hoàn tất của Thử thách Chiến dịch Tết: %(count)s trên %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Đã Xong Mọi Nhiệm vụ Thử thách Chiến dịch Tết."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "Giảm %(discount)s%% giá mua Phần thưởng Mastery (Ít trận)"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Nhiệm vụ đã hoàn tất của Thử thách Chiến dịch Tết: %(count)s trên %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Đã thêm chỉ huy %(name)s"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Lỗi kích hoạt Ga. Lỗi máy chủ."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Lỗi kích hoạt Ga. Xin vui lòng chờ tới khi tác vụ trước được hoàn tất."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Lỗi kích hoạt Ga. Lỗi máy chủ."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Lỗi kích hoạt Ga. Lỗi máy chủ."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Lỗi mua Giơ-tông. Sai số Giơ-tông để mua."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Lỗi mua Giơ-tông. Sai loại nguồn lực để thanh toán."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Lỗi mua Giơ-tông. Không đủ nguồn lực."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Lỗi kích hoạt Ga. Lỗi máy chủ."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Lỗi mua Giơ-tông. Tính năng mua tạm thời không khả dụng."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Đã Thu thập Nguồn lực"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Lỗi khi thu tài nguyên: Hệ thống tạm thời không khả dụng."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Đã quy đổi tài nguyên.\nDùng hết: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Giao dịch nguồn lực"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Lỗi khi quy đổi tài nguyên: Hệ thống tạm thời không khả dụng."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Đã quy đổi tài nguyên.\nNhận được: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Giao dịch nguồn lực"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Lỗi khi nhận thưởng từ việc tăng Cấp Không khí Tết của bạn."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Đã tiêu: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Đã mua Giơ-tông Ga Quà: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Lỗi khi áp dụng đồ trang trí: Lỗi máy chủ."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Gói có thưởng đã được mua."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Lỗi mua gói. Tính năng mua tạm thời không khả dụng."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Xin chúc mừng!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "Mua %(petName)s thành công."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "Đã mua kiểu mẫu 3D %(style)s thành công."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "Đã mua %(vehName)s thành công."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Cấp Hội chợ đã tăng lên. Mức hiện tại: %(level)s. Bạn được thưởng %(items)s đồ trang trí mới cho Hội chợ."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Cấp Cây Thông đã tăng lên. Mức hiện tại: %(level)s. Bạn được thưởng %(items)s đồ trang trí mới cho Cây Thông."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Cấp Cụm thể đã tăng lên. Mức hiện tại: %(level)s. Bạn được thưởng %(items)s đồ trang trí mới cho Cụm thể."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Lỗi khi tăng Cấp."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Xin chúc mừng!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Hội chợ của bạn đã đạt Cấp tối đa."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Cây Thông của bạn đã đạt Cấp tối đa."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Cụm thể của bạn đã đạt Cấp tối đa."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "Đã nhận Phần thưởng"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Phần thưởng khi thu thập nguồn lực từ bạn bè trong Chiến dịch Tết."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Đã nhận Phần thưởng"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Lỗi nhận thưởng.\nTác vụ tạm thời không khả dụng."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Hổ phách: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Pha lê: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Lục bảo: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Sắt Thiên: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "Đã mua %(setName)s thành công."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "Tính năng mua tạm thời không khả dụng vì các lý do kỹ thuật. Hãy thử lại sau."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Không thể Mua"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Gói Enhanced"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Gói Excellent"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Gói Awesome"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Gói Kinh ngạc"

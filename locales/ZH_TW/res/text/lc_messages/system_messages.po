@@ -1858,6 +1858,15 @@ msgstr "交通運輸已成功地完成。%(res)s 工業資源已從 %(fromBuildi
 msgid "fortification/vacationSet"
 msgstr "根據地維持中立 %(vacationPeriod)s。"
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "已暫停累積自由經驗。"
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "自由經驗儲備目前無法使用"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "自由經驗儲備已可用"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "無法使用的操作。"
 
@@ -3252,6 +3261,9 @@ msgstr "「『戰有應得』獎勵」活動因維護中而暫時中止。"
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "獲得禮物時發生錯誤。操作暫時無法使用。"
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "操作暫時無法使用。請稍後再試。"
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "獲得獎勵時發生錯誤。請聯絡玩家服務。"

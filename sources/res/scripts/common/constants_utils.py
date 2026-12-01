@@ -133,12 +133,14 @@ def addClientUnitCmd(extClientUnitCmd, personality):
     return
 
 
-def addAttackReasonTypesFromExtension(extAttackReasonType, personality):
+def addAttackReasonTypesFromExtension(extAttackReasonType, personality, afterDeathBattleFeedbackReasons=None):
     extraAttrs = extAttackReasonType.getExtraAttrs()
     extraValues = sorted(viewvalues(extraAttrs))
     extAttackReasonType.inject(personality)
     ATTACK_REASONS.extend(extraValues)
     ATTACK_REASON_INDICES.update(dict((value, index) for index, value in enumerate(ATTACK_REASONS)))
+    if afterDeathBattleFeedbackReasons:
+        constants.BATTLE_FEEDBACK_REASONS_AFTER_DEATH.update(afterDeathBattleFeedbackReasons)
     return
 
 
@@ -1140,6 +1142,11 @@ class AbstractBattleMode(object):
     def registerDevReplayMode(self):
         if not IS_DEVELOPMENT:
             self.registerNonReplayMode()
+        return
+
+    def registerQueueCtrlMatchmakerStatsName(self, matchmakerStatsSectionName):
+        from battle_modes.QueueController import registerMatchmakerStatsName
+        registerMatchmakerStatsName(self._QUEUE_TYPE, matchmakerStatsSectionName)
         return
 
     def registerControlModes(self):

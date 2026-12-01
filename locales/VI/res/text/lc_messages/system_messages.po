@@ -1858,6 +1858,15 @@ msgstr "Vận tải thành công. %(res)s Tài nguyên Công nghiệp đã đư�
 msgid "fortification/vacationSet"
 msgstr "Pháo đài duy trì Tình trạng Trung lập %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Quá trình tích lũy XP Tự do đã bị tạm ngưng."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Kho Dự trữ XP Tự do hiện không khả dụng"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Kho Dự trữ XP Tự do đã khả dụng trở lại"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Tác vụ không khả dụng."
 
@@ -3252,6 +3261,9 @@ msgstr "Sự kiện Phần thưởng Xứng đáng tạm thời bị gián đo�
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Lỗi nhận thưởng. Tác vụ tạm thời không khả dụng."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Tác vụ tạm thời không khả dụng. Vui lòng thử lại sau."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Lỗi khi nhận phần thưởng. Xin vui lòng liên hệ bộ phận Hỗ trợ Người chơi."

@@ -1,0 +1,107 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "currency_reserves/buttonText"
+msgstr "ซื้อ"
+
+msgid "currency_reserves/description/credit"
+msgstr "สิทธิประโยชน์บัญชีพิเศษ WoT"
+
+msgid "currency_reserves/description/freeXP"
+msgstr "สิทธิประโยชน์พาหนะระดับ X"
+
+msgid "currency_reserves/description/gold"
+msgstr "สิทธิประโยชน์ WoT Plus"
+
+msgid "currency_reserves/header/active"
+msgstr "คลังสำรองจะเปิดขึ้นในเวลาเดียวกัน {{@ style (color #EDE6D9E5)}} ทุกๆ 7 วัน{{/}}"
+
+msgid "currency_reserves/header/inactive"
+msgstr "ที่ที่จะทำการเก็บสกุลเงินเอาไว้ชั่วคราวก่อนที่จะส่งให้กับผู้เล่น คลังสำรองจะเปิดขึ้นในเวลาเดียวกัน {{@ style (color #EDE6D9E5)}} ทุกๆ 7 วัน{{/}}"
+
+msgid "currency_reserves/inactive/common/description/credit"
+msgstr "บัญชีพิเศษ WoT"
+
+msgid "currency_reserves/inactive/common/description/freeXP"
+msgstr "พาหนพิเศษระดับ X"
+
+msgid "currency_reserves/inactive/common/description/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/description/credit"
+msgstr "เปิดใช้{{@ style (color #FFE4C0)}}บัญชีพิเศษ WoT{{/}}แล้วได้รับถึง {{currency}} ในทุกๆ 7 วัน"
+
+msgid "currency_reserves/inactive/description/freeXP"
+msgstr "คว้า {{@ style (color #FFE4C0)}}พาหนะพิเศษระดับ X{{/}} แล้วรับได้ถึง {{currency}}ในทุกๆ 7 วัน"
+
+msgid "currency_reserves/inactive/description/gold"
+msgstr "เปิดใช้{{@ style (color #FFE4C0)}}WoT Plus{{/}}แล้วได้รับถึง {{currency}} ในทุกๆ 7 วัน"
+
+msgid "currency_reserves/inactive/link/credit"
+msgstr "บัญชีพิเศษ WoT"
+
+msgid "currency_reserves/inactive/link/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/text/credit"
+msgstr "คลังสำรองเงินจะเติมได้ด้วยช่วง {{link}} เท่านั้น"
+
+msgid "currency_reserves/inactive/text/freeXP"
+msgstr "คว้าพาหนะพิเศษระดับ X"
+
+msgid "currency_reserves/inactive/text/gold"
+msgstr "คลังสำรองทองจะเติมด้วยช่วงการสมัคร {{link}} ที่มีอยู่เท่านั้น"
+
+msgid "currency_reserves/notifications/freXP_reserve/button"
+msgstr "ไปยังคลังสำรอง"
+
+msgid "currency_reserves/notifications/freXP_reserve/description"
+msgstr "คุณได้รับพาหนะที่มีให้ด้วยการสะสมประสบการณ์อิสระในคลังสกุลเงิน"
+
+msgid "currency_reserves/notifications/freXP_reserve/title"
+msgstr "หาประสบการณ์อิสระสำหรับคลังสกุลเงิน!"
+
+msgid "currency_reserves/title/credit"
+msgstr "คลังเงิน"
+
+msgid "currency_reserves/title/freeXP"
+msgstr "คลังประสบการณ์อิสระ"
+
+msgid "currency_reserves/title/gold"
+msgstr "คลังทอง"
+
+msgid "currency_reserves/tooltips/freeXP/description"
+msgstr "ออกรบด้วยพาหนะพิเศษระดับ X เพื่อหาประสบการณ์อิสระและเก็บมันไว้ในคลังสกุลเงิน หนึ่งครั้งต่อสัปดาห์ ประสบการณ์อิสระที่สะสมเอาไว้ทั้งหมดจะส่งให้บัญชีของคุณโดยอัตโนมัติ"
+
+msgid "currency_reserves/tooltips/freeXP/title"
+msgstr "พาหนะพิเศษระดับ X ทั้งหมดจะหาประสบการณ์อิสระให้กับคลังสกุลเงิน"
+
+msgid "currency_reserves/unavailable"
+msgstr "ไม่มีให้ชั่วคราว"
+
+msgid "currency_reserves/zero"
+msgstr "0"
+
+msgid "rewards/footer"
+msgstr "รับทราบ!"
+
+msgid "rewards/title"
+msgstr "คลังสกุลเงินเปิดแล้ว!"
+
+msgid "rewards/warning/credits/link"
+msgstr "บัญชีพิเศษ WoT"
+
+msgid "rewards/warning/credits/text"
+msgstr "การสะสมเงินถูกพักเอาไว้ เปิดใช้ {{link}} เพื่อดำเนินการต่อ"
+
+msgid "rewards/warning/freeXP/link"
+msgstr "พาหนพิเศษระดับ X"
+
+msgid "rewards/warning/freeXP/text"
+msgstr "ออกรบใน {{link}} เพื่อสะสมประสบการณ์อิสระมากขึ้น"
+
+msgid "rewards/warning/gold/link"
+msgstr "WoT Plus"
+
+msgid "rewards/warning/gold/text"
+msgstr "การสะสมทองถูกพักเอาไว้ เปิดใช้ {{link}} เพื่อดำเนินการต่อ"

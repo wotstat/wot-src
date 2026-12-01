@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "bonusName/ny_gp"
+msgstr "선물 코인"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "{{date}}까지 매일 자원을 사용하여 달력을 떼고 선물을 획득해 보십시오.\n12월 31일 마지막 달력은 무료로 뗄 수 있습니다."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "자원은 임무를 완료하거나, 본인 및 친구 마을에서 수집하거나, 대형 상자를 개봉하여 획득할 수 있습니다."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "자원 부족"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "{{date}}까지 연말연시 작전 자원을 사용하여 남은 연말연시 달력을 모두 떼어내 보십시오."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "선물 자판기 토큰 추가"
+
+msgid "notification/ny_gp/title"
+msgstr "선물 코인 추가"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D 부착물"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "무작위 트리 색상"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "크레딧"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "골드"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "8단계~10단계 전차"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "무작위 자원"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "2단계~5단계 프리미엄 전차"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "호박"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "수정"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "에메랄드"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "운철"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "월드 오브 탱크 프리미엄 계정"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "무작위 장식"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "9단계~10단계 전차 전용 3D 스타일"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "대형 새해 상자"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "각 상자 구성"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "목록 내 아이템 획득 확률: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "달력 일자를 {{@ style (color #FFE4C0)}} {{count}}개 더 떼면{{/}} 해당 선물을 획득할 수 있습니다."
+msgstr[1] "달력 일자를 {{@ style (color #FFE4C0)}} {{count}}개 더 떼면{{/}} 해당 선물을 획득할 수 있습니다."
+msgstr[2] "달력 일자를 {{@ style (color #FFE4C0)}} {{count}}개 더 떼면{{/}} 해당 선물을 획득할 수 있습니다."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "선물 수령 기간 만료"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "미획득"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "해제하려면 진행 상황에서 이전 선물을 수령해야 합니다."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "획득"
+
+msgid "purchaseView/cancel"
+msgstr "취소"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "자원은 임무를 완료하거나\n본인 및 친구 마을에서 수집하거나, 대형 상자를 개봉하여 획득할 수 있습니다."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "자원 부족"
+
+msgid "purchaseView/open"
+msgstr "떼어내기"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "상자로 이동"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "대형 상자로 이동합니다."
+
+msgid "server_error"
+msgstr "기술적인 문제로 해당 작업을 수행할 수 없습니다. 나중에 다시 시도해 주십시오."

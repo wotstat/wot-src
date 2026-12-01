@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "嘉宾会与您带来的物品进行互动。"
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "用于装点节日村镇的漂亮装饰品。"
+
+msgid "activityReward/tooltip/body/story"
+msgstr "史蒂夫迫不及待地想与您分享的精彩故事。"
+
+msgid "activityReward/tooltip/header/action"
+msgstr "镜头"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "村镇装饰"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "故事"
+
+msgid "allTown/defaultHangar"
+msgstr "使用资源提升圣诞树、集市和装置艺术的等级。"
+
+msgid "allTown/hello"
+msgstr "欢迎！"
+
+msgid "allTown/maxLevel"
+msgstr "您的村镇已升级到最高等级。在屏幕前享受令人窒息的美景吧！"
+
+msgid "applyDiscountWindow/infoText"
+msgstr "选择一辆%(level)s级战车使用%(discount)s%%银币折扣。列表中不会显示已有相同或更高折扣的战车。"
+
+msgid "applyDiscountWindow/title"
+msgstr "选择一辆%(level)s级战车"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "到任务"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "到任务"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "到您好友的广场"
+
+msgid "backButton/NyFriendsView"
+msgstr "到好友"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "到发放机"
+
+msgid "backButton/NyGladeView"
+msgstr "到广场"
+
+msgid "backButton/NyInfoView"
+msgstr "到活动"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "到商店"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "到奖励"
+
+msgid "backButton/capitalizedLabel"
+msgstr "返回"
+
+msgid "bonusPercentage"
+msgstr "%(operand)%(value)%"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "费迪南的自定义组合仅可使用不到1天，但铭刻可以永久保留！"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "费迪南的自定义组合仅可使用不到1天，但贴花可以永久保留！"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "查菲犬的自定义组合有效期仅剩不到1天，但2D风格可以永久保留！"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "费迪南的自定义组合仅可使用不到1天，但其他好物可以永久保留！"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "费迪南的自定义组合仅可使用{{daysCount}}天，但铭刻可永久保留！"
+msgstr[1] "费迪南的自定义组合仅可使用{{daysCount}}天，但铭刻可永久保留！"
+msgstr[2] "费迪南的自定义组合仅可使用{{daysCount}}天，但铭刻可永久保留！"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "费迪南的自定义组合仅可使用{{daysCount}}天，但贴花可永久保留！"
+msgstr[1] "费迪南的自定义组合仅可使用{{daysCount}}天，但贴花可永久保留！"
+msgstr[2] "费迪南的自定义组合仅可使用{{daysCount}}天，但贴花可永久保留！"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "费迪南的自定义组合仅可使用{{daysCount}}天，但2D风格可永久保留！"
+msgstr[1] "费迪南的自定义组合仅可使用{{daysCount}}天，但2D风格可永久保留！"
+msgstr[2] "费迪南的自定义组合仅可使用{{daysCount}}天，但2D风格可永久保留！"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "费迪南的自定义组合仅可使用{{daysCount}}天，但是其他好物可以永久保留！"
+msgstr[1] "费迪南的自定义组合仅可使用{{daysCount}}天，但是其他好物可以永久保留！"
+msgstr[2] "费迪南的自定义组合仅可使用{{daysCount}}天，但是其他好物可以永久保留！"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "增量自定义组合和{{amount}}个铭刻"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "豪华自定义组合和{{amount}}个贴花"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "终极自定义组合和2D风格"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "令人赞叹不已的自定义组合、3D配饰组合、2D风格和更多内容！"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "此宝袋已激活。"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "基本宝袋会掉落以下物品之一："
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "增量宝袋会掉落以下物品之一："
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "豪华宝袋会掉落以下物品之一："
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "终极宝袋会掉落以下物品之一："
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "惊奇宝袋会掉落以下物品之一："
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "基本礼包"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "增量礼包"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "豪华礼包"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "终极礼包"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "惊奇礼包"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "购买增量礼包以解锁豪华礼包。"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "购买豪华礼包以解锁终极礼包。"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "购买终极礼包以解锁惊奇礼包。"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "需购买增量礼包"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "需购买豪华礼包"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "购买终极礼包"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "前往要务"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "购买"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "取消"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "购买%(questId)s吗？"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "价格："
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "前往要务"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "应用"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "取消"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "要为{{vehicleIcon}}{{vehicleName}}应用{{@ style (color $color)}}{{percent}}%银币折扣{{/}}？"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "在节日大作战挑战阶段完成{{@ style (color $color)}}两个{{/}}任务的奖励。"
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "在节日大作战挑战阶段完成{{@ style (color $color)}}其中一个{{/}}任务的奖励。"
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "收集{{missionsAmount}}个印记即可精通节日大作战挑战！"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "收集印记以推进节日大作战挑战的进度。"
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "精通印记"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "挑战印记"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "收到！"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "前往风格"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "已通过从挚友处收集资源而获得奖励"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "已通过从挚友处收集资源%(whiteSpanish_Open)s%(numberOfRewards)s次%(whiteSpanish_Close)s而获得奖励"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "恭喜！"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "到奖励"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s资源"
+msgstr[1] "%(amount)s资源"
+msgstr[2] "%(amount)s资源"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "和"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "升到{{@ style (color $color)}}等级{{level}}{{/}}需要：{{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "您的集市已达到最高等级。"
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "您的圣诞树已达到最高等级。"
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "您的装置艺术已达到最高等级。"
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "进入总部完成任务与史蒂夫要务，以获得奖励。\n\n完成史蒂夫要务后即可获得经济加成。"
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "升级集市以提高欢乐气氛等级。每当集市达到新等级，您将解锁新的集市槽位并获得新装饰品。"
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "升级圣诞树以提高欢乐气氛等级。每当圣诞树达到新等级，您将解锁新的圣诞树槽位并获得新装饰品。（颜色槽位除外）。"
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "升级装置艺术以提高欢乐气氛等级。每当装置艺术达到新等级，您将解锁新的装置艺术槽位并获得新装饰品。"
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "使用资源完成要务，提升圣诞树、装置艺术和集市等级，或进行其他操作。{{br}}您每天可收集每种类型的{{@ style (color $color)}}{{collectAmount}}个资源{{/}}。{{br}}如果您错过了一天或更多天，下次仍可收集每种类型的{{@ style (color $color)}}{{collectAmountExtra}}个资源{{/}}。资源补偿仅限错过的{{@ style (color $color)}}一天{{/}}。"
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "您已获得今年可通过村镇收集到的所有资源！{{br}}查看其他方式获取更多资源。"
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "集市"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "圣诞树"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "装置艺术"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "资源"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "总部"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "史蒂夫住所"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "无等级"
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "等级%(currentLvl)s/%(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "可供收集"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "已收集"
+
+msgid "customizations/inscription"
+msgstr "%(name)s铭刻"
+
+msgid "customizations/projectionDecal"
+msgstr "%(name)s贴花"
+
+msgid "customizations/style"
+msgstr "%(name)s2D风格"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "收到!"
+
+msgid "dailyQuests/info/description"
+msgstr "节日大作战期间，完成普通和红利每日任务除了其他奖励之外，还可以获得{{@ style (color $color)}}随机{{/}}{{@ style (color $color)}}活动{{/}}{{@ style (color $color)}}资源{{/}}。其中一个普通任务为固定任务，将会每天开放。"
+
+msgid "dailyQuests/info/title"
+msgstr "完成每日任务获取随机资源"
+
+msgid "decorationTypes/air_balloon"
+msgstr "热气球"
+
+msgid "decorationTypes/attraction"
+msgstr "游乐设施"
+
+msgid "decorationTypes/ball"
+msgstr "吊饰"
+
+msgid "decorationTypes/bridge"
+msgstr "巨大高架桥"
+
+msgid "decorationTypes/castle"
+msgstr "内伯尔镇"
+
+msgid "decorationTypes/color_fir"
+msgstr "颜色"
+
+msgid "decorationTypes/exposition"
+msgstr "科技展品"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "摩天轮"
+
+msgid "decorationTypes/floor"
+msgstr "礼物"
+
+msgid "decorationTypes/garland_fair"
+msgstr "串饰：集市"
+
+msgid "decorationTypes/garland_fir"
+msgstr "串饰：圣诞树"
+
+msgid "decorationTypes/garland_installation"
+msgstr "串饰：装置艺术"
+
+msgid "decorationTypes/gift"
+msgstr "树裙饰品"
+
+msgid "decorationTypes/ground_light"
+msgstr "小型照明"
+
+msgid "decorationTypes/hanging"
+msgstr "吊饰"
+
+msgid "decorationTypes/house_decoration"
+msgstr "房屋"
+
+msgid "decorationTypes/house_lamp"
+msgstr "小型照明"
+
+msgid "decorationTypes/kiosk"
+msgstr "摊位"
+
+msgid "decorationTypes/kitchen"
+msgstr "厨房"
+
+msgid "decorationTypes/pavilion"
+msgstr "亭子"
+
+msgid "decorationTypes/pyro"
+msgstr "烟火"
+
+msgid "decorationTypes/random"
+msgstr "随机装饰品类型"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "猫碗"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "猫帽"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "猫窝"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "猫玩具"
+
+msgid "decorationTypes/sculpture"
+msgstr "雕像"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "雕像灯饰"
+
+msgid "decorationTypes/snow_item"
+msgstr "雪雕"
+
+msgid "decorationTypes/snowman"
+msgstr "雪人"
+
+msgid "decorationTypes/street_garland"
+msgstr "外部串饰"
+
+msgid "decorationTypes/table"
+msgstr "餐桌"
+
+msgid "decorationTypes/top"
+msgstr "树顶饰品"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "吊饰"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "树裙饰品"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "串饰"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "小型照明"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "厨房"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "随机"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "雕像"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "雕像灯饰"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "餐桌"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "树顶饰品"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "外部串饰"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "颜色不影响欢乐气氛等级。"
+
+msgid "decorations/tooltip/notaffect"
+msgstr "装饰品不影响欢乐气氛等级。"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "要解锁此物品，请购买增量礼包。"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "要解锁此物品，请购买豪华礼包。"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "要解锁此物品，请购买终极礼包。"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "要解锁此物品，请购买惊奇礼包。"
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "此物品的租用期还有{{@ style (color $color)}}{{daysCount}}天{{/}}，租用期结束后，将从您的账号移除且不会有补偿。"
+msgstr[1] "此物品的租用期还有{{@ style (color $color)}}{{daysCount}}天{{/}}，租用期结束后，将从您的账号移除且不会有补偿。"
+msgstr[2] "此物品的租用期还有{{@ style (color $color)}}{{daysCount}}天{{/}}，租用期结束后，将从您的账号移除且不会有补偿。"
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "此物品的租用期{{@ style (color $color)}}少于1天{{/}}，租用期结束后，将从您的账号移除且不会有补偿。"
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(setName)s中的%(decorationType)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "通过圣诞日历获取。"
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "通过大箱子获取。"
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "通过升级集市获取。"
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "通过升级圣诞树获取。"
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "通过升级装置艺术获取。"
+
+msgid "decorations/tooltip/source/guest"
+msgstr "通过完成特定的史蒂夫要务获得。"
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "通过费迪南宝袋获取。"
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "可通过圣诞日历获取。"
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "可从大箱子中获取并放置在所有对应槽位中。"
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "此颜色可通过圣诞日历获取。"
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "圣诞树颜色可从大箱子中获取。"
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "升级此装饰区以解锁新槽位并获得对应的新装饰品。使用绿宝石升级集市。"
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "升级此装饰区以解锁新槽位并获得对应的新装饰品（颜色除外）。使用水晶石升级圣诞树。"
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "可通过完成特定的史蒂夫要务获得。"
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "升级此装饰区以解锁新槽位并获得对应的新装饰品。使用水晶石和绿宝石升级装置艺术。"
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "可从费迪南宝袋中获取。"
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "未解锁%(toyName)s"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "未解锁装饰品"
+
+msgid "dialog/purchase/button/buy"
+msgstr "购买"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "获取更多银币"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "获取更多金币"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "由于技术原因，暂时无法购买。请稍后重试。"
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "暂时无法购买"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "银币"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "全局经验"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "乘员经验"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "战斗经验"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "持续加成"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "可选择的加成"
+
+msgid "economicBonuswidget/label/default"
+msgstr "前往要务"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "提升您村镇的欢乐气氛等级来获取珍贵奖励。"
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "提升您村镇的欢乐气氛等级来获取珍贵奖励。"
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "欢乐气氛"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "继续完成节日大作战任务，获取更多奖励！"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "最高欢乐气氛等级"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "完成节日大作战任务，收集资源并提升您村镇的欢乐气氛等级，即可获得珍贵奖励、活动货币和每日加成。您可在自己和挚友的村镇中收集资源，也能通过完成每日任务或从大箱子中获取资源。"
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "活动开放"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "节日大作战"
+
+msgid "friends/backLabel"
+msgstr "前往好友列表"
+
+msgid "friends/card/collect"
+msgstr "从挚友处收集资源"
+
+msgid "friends/card/empty/available"
+msgstr "用星星标记您的挚友。"
+
+msgid "friends/card/empty/cooldown"
+msgstr "一旦计时器结束，您将能把好友设置为挚友。"
+
+msgid "friends/card/empty/promo/description"
+msgstr "您可以从他们的村镇中收集资源，每种类型每天最多%(value)s个。"
+
+msgid "friends/card/empty/promo/title"
+msgstr "添加更多好友！"
+
+msgid "friends/card/moveToHangar"
+msgstr "前往好友的村镇"
+
+msgid "friends/card/resourcesCollected"
+msgstr "好友收集的资源数"
+
+msgid "friends/card/visited"
+msgstr "好友访问您村镇的次数"
+
+msgid "friends/failure/message"
+msgstr "更新好友村镇列表时出错。请重新进入此版块，如果再次出错，请稍后重试。"
+
+msgid "friends/failure/title"
+msgstr "更新列表时出错"
+
+msgid "friends/glade/welcomeText"
+msgstr "欢迎来到{{@ style (color $color)}}{{friendName}}{{/}}的村镇：{{@ style (color $color)}}{{hangarName}}{{/}}"
+
+msgid "friends/header/best"
+msgstr "挚友：{{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}} / {{total}}"
+
+msgid "friends/header/friends"
+msgstr "好友：{{amount}}"
+
+msgid "friends/hint"
+msgstr "用{{icon}}标记您的挚友。您每天可从每名挚友收集一次资源，他们不会因此有任何损失。挚友列表可修改。"
+
+msgid "friends/info/banner"
+msgstr "只显示已选择村镇名称并参与了2027年节日大作战活动的好友。更新好友列表最多可能需要30分钟。"
+
+msgid "friends/loading/message"
+msgstr "正在更新好友列表…"
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "如果您和一名玩家在战斗中合作愉快，可以在战斗结果界面将其添加至好友列表。"
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "您可以将军团中志同道合的玩家添加至好友列表。"
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "好友将帮助您收集更多资源，每天每种类型最多%(value)s个。"
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "如果您与小队中的其他玩家在战斗中合作愉快，可以将他们添加至您的好友列表以保持联系。"
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "浏览社交网络或论坛时，可能看到其他玩家的昵称。您可以在游戏中搜索玩家昵称并将其添加至好友列表。"
+
+msgid "friends/noFriends/title/battle"
+msgstr "战斗结果界面"
+
+msgid "friends/noFriends/title/clan"
+msgstr "军团"
+
+msgid "friends/noFriends/title/common"
+msgstr "寻找好友！"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "小队"
+
+msgid "friends/noFriends/title/social"
+msgstr "社交网络"
+
+msgid "friends/search/backToList"
+msgstr "返回列表"
+
+msgid "friends/search/found"
+msgstr "找到：{{count}}"
+
+msgid "friends/search/notFound"
+msgstr "未找到使用此名称的好友。"
+
+msgid "friends/search/placeholder"
+msgstr "搜索好友"
+
+msgid "friends/title"
+msgstr "从挚友的村镇收集资源"
+
+msgid "friends/tooltip/clear"
+msgstr "清除"
+
+msgid "friends/tooltip/search"
+msgstr "搜索"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "您每天可以从每名挚友处收集一次资源。\n\n这不会减少他们从自己村镇中收集到的资源。挚友列表可修改。"
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "您只能拜访已参加节日大作战的好友的村镇。\n\n想要参与活动，您的好友需要登录游戏并为其村镇选择名称。"
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "您不能标记超过{{@ style (color $color)}}{{count}}名好友。{{/}}请先移除一个标记，再标记此好友。"
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "您已收集今年可以从此挚友村镇获取的所有资源。"
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "标记可在{{timer}}后移除"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "将好友标记为挚友。"
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "从挚友中移除。"
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "战斗中"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "离线"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "在线"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s%(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "您在{{timer}}后可从此好友的村镇收集更多资源"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "史蒂夫\n要务"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "节日大作战\n挑战"
+
+msgid "friendsChallenge/title"
+msgstr "{{@ style (color $color)}}{{friendName}}{{/}}在活动中的进度"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "获取代币"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "使用代币"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "前往购买"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "礼物种类繁多。祝您好运！"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "购买方式"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "代币越多，礼物越多！"
+
+msgid "giftMachine/error"
+msgstr "错误"
+
+msgid "giftMachine/errorType"
+msgstr "完成操作时出错。"
+
+msgid "giftMachine/hint"
+msgstr "双击红色按钮或按两下空白键来跳过动画。"
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "换取礼物"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "获取代币"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "点击红色圆按钮"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "前往要务"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "完成所有史蒂夫要务"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "达到欢乐气氛等级{level}"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "购买代币的条件"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "前往村镇"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "您可通过完成节日大作战挑战任务和提升村镇欢乐气氛等级获取代币。"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "获得代币奖励"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}}租用战斗场次：{{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}}租用天数：{{days}}"
+
+msgid "giftMachine/retry"
+msgstr "再次点击红色圆按钮。"
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "继续"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "返回车库"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "在车库中查看"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s租用战斗：%(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s租用天数：%(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "每个{{icon}}{{@ style (color $color)}}代币{{/}}可能让您获取以下物品之一，几率如下："
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "使用代币激活礼物发放机。每个代币可让您获得一个礼物。"
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "您可通过完成节日大作战挑战任务和提升村镇欢乐气氛等级获取代币。"
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "持有代币"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "礼物发放机代币"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "购买"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "取消"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "由于技术原因，暂时无法购买。请稍后重试。"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "暂时无法购买"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "正在购买…"
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "购买时出错。请稍后重试。"
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "价格：{{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "要购买{{@ style (color $color)}}{{amount}}{{/}}个礼物发放机代币？"
+msgstr[1] "要购买{{@ style (color $color)}}{{amount}}{{/}}个礼物发放机代币？"
+msgstr[2] "要购买{{@ style (color $color)}}{{amount}}{{/}}个礼物发放机代币？"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "购买休闲用品，说不定能就此找到您新的兴趣爱好。"
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "购买节日缆车，让您的村镇更添魔幻色彩。"
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "购买精致的刺绣圈，最适合用来在今年冬天放松身心。"
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "购买玩具雪人，作为您村镇的节日伙伴。"
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "购买品味独具的点缀配饰，来搭配任何服装。"
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "购买经典玩具车：最适合塞入圣诞袜的节日礼物。"
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "购买节日电车，让您的村镇更具魔幻气氛。"
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "购买经典城市点心，为行程不间断的一天补充能量。"
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "购买雕塑工具来创作冰冷的艺术品。"
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "购买节日灯串，为您的村镇带来温馨的光芒。"
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "购买微缩建筑套组，打造您专属的节日微缩建筑。"
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "购买摩天轮，饱览您节日村镇的无敌美景。"
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "购买电影摄像机来捕捉这个季节最难忘的时刻。"
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "购买脱口秀套组，开始练习您最有梗的笑话。"
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "购买此水彩套装，步入奇妙的艺术世界。"
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "购买调查工具，查明每个谜团的真相。"
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "购买复古服饰与随身听，重温美好旧时光。"
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "购买玩具火车，与您的村镇全速驶向佳节。"
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "购买化学实验套组，准备进行一些爆炸性的实验。"
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "购买品味独具的点缀配饰，来搭配任何服装。"
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "成功！您的嘉宾收到了您意义非凡的礼物。"
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "休闲娱乐用品"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "缆车"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "刺绣圈"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "玩具雪人"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "点睛之笔"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "玩具车"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "冬季电车"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "城市点心"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "冰雕工具"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "灯串"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "微缩建筑"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "摩天轮"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "电影摄像机"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "脱口秀套组"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "水彩用具"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "调查工具"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "复古好物"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "玩具火车"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "化学实验套组"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "点睛之笔"
+
+msgid "hangarNameDialog/accept"
+msgstr "保存"
+
+msgid "hangarNameDialog/cancel"
+msgstr "取消"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "您之后无法更改您的村镇名称。确认保存此名称吗？"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "您之后无法更改您的村镇名称。确认保存原名称吗？"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "随机"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "保存原名称"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "保存新名称"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "您未更改您的村镇名称"
+
+msgid "hangarNameView/title"
+msgstr "为您的村镇选择并保存新名称，或保存原名称。之后无法更改名称，请务必谨慎！"
+
+msgid "hangarNameView/welcome/description"
+msgstr "这是您村镇的名称。您之后可进行修改。"
+
+msgid "hangarNameView/welcome/title"
+msgstr "欢迎！"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "%(name)s铭刻"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "铭刻"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "%(name)s贴花"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "贴花"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "%(name)s勋章"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "%(name)s2D风格"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "“%(name)s”3D风格"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "全数完成"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "完成一个"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "少于1分钟"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s天%(hours)s小时"
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s小时%(minutes)s分钟"
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s分钟"
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "已获得所有奖励。"
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "还有{{count}}个"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "其他奖励"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "选择一辆要使用折扣购买的战车。"
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "已完成\n要务%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "所有要务\n需依序完成"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "驾驶IV–XI级战车在随机战\n完成任务。"
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "史蒂夫"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "节日大作战"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "要务"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "挑战"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "完成要务为您的嘉宾收集整套物品，听听他们的精彩故事！"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "史蒂夫的\n精彩故事"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "我们的嘉宾一定会好好利用您带来的物品。"
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "镜头"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "史蒂夫迫不及待地想与您分享的精彩故事。"
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "故事"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "持续加成："
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}} / {{totalValue}}%"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "可选择的加成："
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "由于技术原因，暂时无法购买。我们正在努力修复此问题。请稍后重试。"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "银币"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "全局经验"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "乘员经验"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "战斗经验"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "完成此要务的经济加成："
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "加成"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "完成%(questsValue)s个史蒂夫要务能获得的最高加成"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "在战斗中，仅2种加成会生效：银币加成是常驻加成，另一种经验加成必须{{@ style (color $color)}}在车库中手动选用{{/}}。"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "选用的经验加成对所有等级等于或低于欢乐气氛等级的战车生效。此加成对租用和高级战车无效。"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "达到欢乐气氛X级时，加成也将应用到XI级战车。"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "加成的应用"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "最大加成"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "暂时无法购买"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "#1：找到您的热情{{br}}人生很有意思。我们就这样在这颗古老的大石头上，随着它在浩瀚宇宙中飞驰。很多事情似乎都毫无道理，我们却偏偏得在这片疯狂中找出意义。{{br}}那我们该怎么办呢？妙就妙在这里：想做什么就做什么。运动、画画、收集唱片；录制真实犯罪节目、驾驶虚拟坦克。做些无关紧要的傻事也无妨。只要能让您觉得活得起劲，那就不傻。{{br}}找到能让您笑逐颜开的事，全心投入吧。哦对了，永远别听信任何人说您不适合做某件事。"
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "#7：顺时而变{{br}}有时我们太专注于严肃的俗事，以至于忘了周遭的世界。我们非但没有顺应季节的更替，反而总想反其道而行。即使外面天寒地冻、夜色昏暗，我们仍试图同时处理千头万绪，连喘口气的时间都没有。{{br}}但动物在冬天里都做些什么呢？它们会放慢脚步，待在窝里，保存能量。这难道没能给我们一些启示吗？{{br}}我们不必总是行色匆匆。换个节奏对您有益。看一部温馨的电影，培养一个让您放松的爱好，玩一下节日大作战。有些事情可以等到春天再说。"
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "#8：处变不惊{{br}}我对超级英雄没什么兴趣。那非我所好。但真要说，我认为现实生活中能叫做超能力的，是当周遭所有人都惊慌失措时，还能保持冷静的能力。我懂：我们多少都有点不理性。有时情绪会战胜理智。但并非总是如此。{{br}}下次有人失去理智对您大吼大叫时，就深呼吸一口气。别被他们的恐慌感染。按照自己的节奏行事。他们可能会觉得您疯了；随他们去吧。事实上，您将是全场最聪明的人。"
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "#9：表达自我{{br}}我一向很敬佩那些活出自我的人。就是那种在街上遇到时，会让您心想“太酷了”的人。{{br}}您驾驶的战车也应该反映出这一点。反映您的内心。它应该能点出您是谁，您代表什么。您的脑中充满各种想法。古怪一点。疯狂一点。为您的坦克应用滑稽的风格。尽您所能表达自我。做自己，不必感到不好意思。{{br}}您充满活力、个性与独特性。把这一切都藏在心里太浪费了。"
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "#10：莫忘来处{{br}}人生中有很多事情是可以选择的。您的朋友、您的工作、您看的电影和玩的游戏。但您无法选择自己的出身。无论喜欢与否，您可以离开家乡，但家乡永远不会完全离开您。{{br}}无论您走到哪里，都带着那个地方的印记。即使身在地球的另一端，您也会发现一些不起眼的小事能勾起您的回忆：街角熟食店飘来的现煮咖啡香、贩售糖霜甜甜圈的面包店、人行道书报摊旁的一叠报纸。{{br}}无论您最终身在何处，都别忘了您来自哪里。"
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "#11：塑造未来{{br}}您认为五年后的自己会是什么样子呢？我知道这是个很糟的问题。那种您在面试自己也不确定是否想要的工作时，可能会被问到的问题。但您时不时都得面对。我们今天所做的决定，将塑造我们未来的样貌。{{br}}别执着于第一次就把所有事情都做对，那会把您逼疯。我曾饰演过不少把生活过得一团糟的角色，请姑且听听我的建议：未来的自己终究要由您来面对。既然如此，不妨试着让未来的自己成为一个您愿意与之相处的人。"
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "#12：执导您的人生电影{{br}}喜欢电影吗？很好，您就在一部电影里。只是在这部电影中，没有剧本让您跟随，也没有剪辑师剪掉您不喜欢的画面。{{br}}所以您必须即兴发挥。过程不一定美好，或很惬意。您最终会得到一部类型混杂的作品：这里有些动作场面，那里有些喜剧元素。希望也会有一点浪漫情节。{{br}}但别忘了，这部电影的创作全由您掌控。情节变得陈腐了吗？不妨加入转折，把它带往不同的方向。您才是主导者。您所见之处都有新素材。您唯一需要做的，就是顺其自然发展下去。"
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "#2：全力以赴{{br}}听着，如果您想精通某件事，就得对它有点疯狂，着迷到连小细节都不放过。觉得自己有当脱口秀演员的天分？那就把段子练到睡梦中都能脱口而出。喜欢坦克？那就打开“装甲查看”，对炮弹转正角度乐此不疲地钻研。{{br}}我当然有一半是在开玩笑。凡事还是要适可而止。但话说回来，兴趣正是造就您的重要一部分。既然如此，为什么不尽情拥抱它们呢？越是坦然、骄傲地展现自己的热爱，就能从中收获越多。"
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "#3：别忽略细节{{br}}我们并非都注定成为真实犯罪节目的主持人，或是调查数十年悬案的私家侦探。我没要您拿着放大镜和笔记本，一头扎进阴谋论的兔子洞里。{{br}}但试着用更有条理的方式处理事情，这绝不是个坏主意。放慢脚步，多注意一些您平时可能忽略的细节。没错，即使在战斗中也是如此。睁大双眼，在得出结论前权衡所有证据。您可能会惊讶于自己的发现。"
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "#4：永保赤子之心{{br}}不管愿不愿意，人终究会变老。但年纪渐长，不代表心也得跟着老。那些在童年时期热爱的事物，都是人生故事里不可或缺的一部分。就这样把它们抛下未免有些可惜。何必丢掉心中那份童真？{{br}}做自己从来没有年龄限制。去做热爱的事，穿喜欢的衣服。重拾那些曾经着迷的兴趣，也勇敢尝试从未接触过的新事物。别害怕看起来有那么一点傻气。{{br}}谁要是叫您“成熟点、像个大人”，请他闪一边去。反正，到头来您一定玩得比他们开心。"
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "#5：探索不止{{br}}我们小时候都是科学家，有趣吧？那些家庭化学实验套组，正是满足与生俱来的好奇心的绝佳方式。如果我把这个跟那个混合，会发生什么事？我该怎样做才能让这东西爆炸？{{br}}随着年龄增长，我们眼见自己失去对知识的惊奇与渴望。但要是我们仍保有初心呢？{{br}}我不是指您必须变成疯狂科学家，在车库里建造生物科技实验室。只需要保持好奇和开放的心态。当您开始将每一天都视为学习新事物的机会，生活就会变得有趣许多。"
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "#6：收放自如{{br}}遇见所爱的事物，全力以赴。但请记住，遗憾的是生活并不总是充满欢声笑语。总有一些事情必须时刻注意，也总有一些重要的决定您必须做出。{{br}}您会发现穿着得体对此有所帮助。一套得体的西装、一只做工精美的腕表，在翻领别上一朵花，为自己增添几分风度。这一切都会赋予您应对生活中任何挑战所需的信心。{{br}}重点是保持平衡。可以滑稽，玩玩游戏，从简单的事物中获得乐趣。但也该知道何时应放下控制器，拿出认真的态度行事。"
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "完成史蒂夫要务以解锁故事。"
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "下一个奖励："
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "每天将开放一对新任务。"
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "奖励将在任务开放时揭晓。"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "选择一辆{{@ style (color $color)}}{{level}}级{{/}}可研发战车来套用{{@ style (color $color)}}{{discount}}{{/}}银币折扣。"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "战车银币价格已降低{{@ style (color $color)}}{{discount}}{{/}}。"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "选择一辆{{@ style (color $color)}}{{level}}级{{/}}可研发战车来套用{{@ style (color $color)}}{{discount}}{{/}}银币折扣。"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "折扣应用后永久生效。"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "选择战车来套用折扣"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "已套用折扣至：{{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "{{tier}}级战车的{{discount}}折扣"
+
+msgid "infoPage/description"
+msgstr "节日游戏活动将从{{fromDate}}持续至{{toDate}}。您能收集资源来装饰和升级您的温馨村镇，完成每日任务和史蒂夫要务获取大量珍贵奖励，提高经济加成，访问好友的村镇。"
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "每个大箱子可能包含高级战车、3D风格、3D配饰，或其他珍贵奖励。还会附赠金币和资源。"
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "每个大箱子可能包含高级战车、3D风格、3D配饰，或其他珍贵奖励。还会附赠资源和其他实用物品。"
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "通过完成每日任务获取资源，或从您和您挚友的村镇中收集。大箱子也会掉落资源。"
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "资源有多种用途，包括升级您的村镇、完成嘉宾要务和解锁经济加成。"
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "开启大箱子获得珍贵物品"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "从多种途径获取资源"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "节日货币“资源”的使用"
+
+msgid "infoPage/toBuy"
+msgstr "前往购买"
+
+msgid "infoPage/toPortal"
+msgstr "活动详情"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "前往活动"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "前往发放机"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "前往商店"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "前往奖励"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "前往猫咪"
+
+msgid "levelUpView/additionalRewards"
+msgstr "您还获得了："
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "欢乐气氛等级已提升！"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "最高等级！"
+
+msgid "levelUpView/level"
+msgstr "等级%(level)s"
+
+msgid "levelUpView/okButton/default"
+msgstr "收到！"
+
+msgid "levelUpView/okButton/level1"
+msgstr "前往车库"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "还有%(count)s个"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "已获得{level}级节日大作战战车车位"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "节日大作战商店已解锁！"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "完成费迪南任务来获取各种奖励，购买费迪南礼包不仅能获得更好的物品，还可为费迪南送上特殊礼物。"
+
+msgid "levelUpView/rewards/level"
+msgstr "等级%(level)s"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "猫咪费迪南"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "达到{{level}}的礼物"
+
+msgid "levelUpView/rewards/title"
+msgstr "恭喜！"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "通过升级村镇中的圣诞树、集市和装置艺术来提升欢乐气氛等级。您可以使用水晶石和绿宝石来进行升级。"
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "未达到欢乐气氛等级"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "征募"
+
+msgid "levelsRewards/tankWoman"
+msgstr "女性乘员"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "节日大作战战车"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)sx%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "x%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "特殊的账号状态，\n提供银币和经验加成，\n以及其他权益。"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "《坦克世界》高级账号天数：%(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "转换已有资源为所需资源。"
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "资源转换器"
+
+msgid "marketplace/banner"
+msgstr "购买礼包无次数限制。重温往年套组，并额外获得几组您最爱的自定义元素！"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "购买%(name)s吗？"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "购买"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "取消"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "总计："
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "由于技术原因，暂时无法购买。请稍后重试。"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "暂时无法购买"
+
+msgid "marketplace/kit/button/buy"
+msgstr "购买"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "前往风格"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "在%(year)s年节日大作战中升级欢乐气氛等级的奖励。 此礼包可能包含风格。\n\n应用的首次购买折扣取决于在%(year)s节日大作战中达到的等级（等级I除外）。"
+
+msgid "marketplace/kit/description/Bro"
+msgstr "在%(year)s年节日大作战中从挚友村镇收集资源的奖励。此礼包可能包含风格、贴花和铭刻。\n\n应用的首次购买折扣取决于之前获得奖励的数量。"
+
+msgid "marketplace/kit/description/Cat"
+msgstr "在%(year)s年节日大作战中完成红郡猫要务的奖励。此礼包可能包含风格、贴花和铭刻。\n\n应用的首次购买折扣取决于已获得奖励的数量。"
+
+msgid "marketplace/kit/description/Dog"
+msgstr "在%(year)s年节日大作战中开启查菲犬宝袋的奖励。 此礼包可能包含2D风格、贴花或铭刻。\n\n应用的首次购买折扣取决于之前获得奖励的数量。"
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "在%(year)s年节日大作战从挚友村镇收集资源的奖励。此礼包可能包含风格、贴花和铭刻。\n\n应用的折扣取决于之前获得奖励的数量。"
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "在%(year)s年节日大作战中推进节日邮局进度的奖励。此礼包可能包含风格、贴花和铭刻。\n\n应用的首次购买折扣取决于您之前已获得的奖励数量。"
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "%(year)s节日大作战中的惊喜奖励。\n包含2D风格。"
+
+msgid "marketplace/kit/description/default"
+msgstr "完成%(year)s年收藏的奖励。此礼包可能包含风格、贴花、标志和铭刻。\n\n应用的首次购买折扣取决于您先前获得的奖励数量。"
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "“装饰品盒”风格礼包"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "“巧克力礼盒”风格礼包"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "“雪人同欢”风格礼包"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "节日来到"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "“人靠衣装”风格礼包"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "“出自深渊”风格礼包"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "游戏之夜"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "“猫咪肉球”风格礼包"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "“猫猫箱见欢”风格礼包"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "“茸茸猫”风格礼包"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "猫猫墨迹测验"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "“钢化玻璃”风格礼包"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "“姜饼装甲”风格礼包"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "“胡桃夹子兵团”风格礼包"
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "“隔热装甲”风格礼包"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "“时刻警戒”风格礼包"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "“乖乖狗”风格礼包"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "美味骨头"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "“丰厚的礼物”风格礼包"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "“柑橘”风格礼包"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "“出生图”风格礼包"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "“机器人伪装”风格礼包"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "“童年时光”风格礼包"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "“兄弟情，坚如山”风格礼包"
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "“圣诞树装饰”贴花"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "“无尽的欢乐”贴花"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "“仙境”贴花"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "“坏王牌”风格礼包"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "“地毯”风格礼包"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "“颗粒装甲”风格礼包"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "“橘子”风格礼包"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "“闪亮的夜”风格礼包"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "“樱花”风格礼包"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "“魔法熊猫”风格礼包"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "“可爱装甲”风格礼包"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "“迎战圣诞”风格礼包"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "“节日欢呼”风格礼包"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "完美包装"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "“中国新年”风格礼包"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "“现代圣诞”风格礼包"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "“苏联新年”风格礼包"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "“传统圣诞”风格礼包"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "已获得"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "需要欢乐气氛等级{{level}}\n才能购买"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "购买方式"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "礼包内容"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "价格"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "2023年欢乐气氛进度"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "2024年欢乐气氛进度"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "2025年欢乐气氛进度"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "2026年欢乐气氛进度"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "2024年挚友进度"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "2025年挚友进度"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "2026年挚友进度"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "2023年红郡猫要务"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "2024年红郡猫要务"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "2025年红郡猫要务"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "2026年红郡猫要务"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "2019年圣诞节收藏相簿"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "2020年圣诞节收藏相簿"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "2021年圣诞节收藏相簿"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "2022年圣诞节收藏相簿"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "2024年查菲犬任务"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "2025年查菲犬任务"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "2026年查菲犬任务"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "2019年魔幻收藏相簿"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "2020年魔幻收藏相簿"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "2021年魔幻收藏相簿"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "2022年魔幻收藏相簿"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "2023年挚友进度"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "2022年送礼系统"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "2020年大型装饰品相簿"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "2021年大型装饰品相簿"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "2022年大型装饰品相簿"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "2019年新年收藏相簿"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "2020年新年收藏相簿"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "2021年新年收藏相簿"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "2022年新年收藏相簿"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "2019年农历新年收藏相簿"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "2020年农历新年收藏相簿"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "2021年农历新年收藏相簿"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "2022年农历新年收藏相簿"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "2024年圣诞节特殊礼物"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "2025年圣诞节特殊礼物"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "2026年圣诞节特殊礼物"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "2018年中国新年收藏相簿"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "2018年现代圣诞收藏相簿"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "2018年苏联新年收藏相簿"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "2018年传统圣诞收藏相簿"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "未获得礼包"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "达到欢乐气氛等级{level}以解锁购买。"
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "欢乐气氛进度"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "挚友进度"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "红郡猫要务"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "圣诞节收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "查菲犬任务"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "魔幻收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "挚友进度"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "送礼系统"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "大型装饰品相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "新年收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "农历新年收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "圣诞节特殊礼物"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "中国新年收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "现代圣诞收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "苏联新年收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "传统圣诞收藏相簿"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "在{{year}}年节日大作战达到的欢乐气氛等级：{{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "已获得{{collectionYear}}{{collectionName}}的奖励：{{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "此战车需要修复。"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "所选战车自定义不开放。"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "不开放"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "此战车正在战斗中。"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "此战车正在作战部队中。"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "没有合适的战车。"
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "资源不足"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "需要："
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "资源可从您和您挚友的村镇收集，也可以在战斗中获取，或从大箱子中获取。"
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "2021年收藏奖励。"
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "2022年收藏和节日邮局的奖励。"
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "2023年节日大作战期间完成活动进度和从挚友处收集资源的奖励。"
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "2024年节日大作战期间完成活动进度和从挚友处收集资源的奖励。"
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "2025年节日大作战期间完成活动进度和从挚友处收集资源的奖励。"
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "2026年节日大作战期间完成活动进度和从挚友处收集资源的奖励。"
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "2018–2021年收藏的奖励。"
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "对节日大作战中欢乐气氛达到{level}级的玩家开放。"
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "您可以使用资源在节日大作战商店中购买往年活动的奖励。"
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "节日大作战商店中的特殊物品"
+
+msgid "masteryProgression/counter/title"
+msgstr "精通"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "收集{{tokens}}个精通印记即可获得精通奖励的{{discount}}%折扣。"
+msgstr[1] "收集{{tokens}}个精通印记即可获得精通奖励的{{discount}}%折扣。"
+msgstr[2] "收集{{tokens}}个精通印记即可获得精通奖励的{{discount}}%折扣。"
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "收集{{tokens}}个精通印记来免费获得精通奖励。"
+msgstr[1] "收集{{tokens}}个精通印记来免费获得精通奖励。"
+msgstr[2] "收集{{tokens}}个精通印记来免费获得精通奖励。"
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "-{{discount}}%折扣"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "折扣"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "详情"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "查菲犬必须先来到您的村镇，后续才能解锁并收为宠物。\n\n通过升级您村镇中的圣诞树、集市或装置艺术来达到欢乐气氛II级。"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "查菲犬马上就到"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "弗雷娅"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "已拥有"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "收到!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "取消"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "获取更多金币"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "在宠物小窝查看"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "购买"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "宠物虽无法直接参与战斗，但能让您的车库更有个人特色并带来实用的经济加成。哈士奇为每场战斗提供+10%战斗经验，每天可用多达10次。"
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "收集{{masterySealsForDiscount}}个精通印记可获得购买折扣，收集{{masterySealsCountForFree}}个精通印记可免费获得宠物。您的宠物将永久留在您的车库，就算活动结束后也不会消失。"
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "收集{{masterySealsForDiscount}}个精通印记可获得购买折扣，收集{{masterySealsCountForFree}}个精通印记可免费获得风格。"
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "收集{{masterySealsForDiscount}}个精通印记可获得购买折扣，收集{{masterySealsCountForFree}}个精通印记可免费获得战车。"
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "哈士奇"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "收集精通印记"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "精通奖励"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "车库的新宠物"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "由于技术原因暂时无法购买。请稍后重试。"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "暂时无法购买"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "返回集市"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "返回圣诞树"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "返回装置艺术"
+
+msgid "maxLevelReached/description"
+msgstr "您已获得村镇装饰品作为奖励。装饰品可以营造温馨的氛围，在活动结束前会一直保留在村镇中。"
+
+msgid "maxLevelReached/title/Fair"
+msgstr "集市等级提升至%(level)s。您已获得%(toysCount)s个装饰品和1个景观装饰。"
+
+msgid "maxLevelReached/title/Fir"
+msgstr "圣诞树等级提升至%(level)s。您已获得%(toysCount)s个装饰品和1个景观装饰。"
+
+msgid "maxLevelReached/title/Installation"
+msgstr "装置艺术等级提升至%(level)s。您已获得%(toysCount)s个装饰品和1个景观装饰。"
+
+msgid "menu/backToFriendsList"
+msgstr "前往好友列表"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "点击返回您的好友列表。"
+
+msgid "menu/close"
+msgstr "前往车库"
+
+msgid "menu/closeTooltip"
+msgstr "返回车库"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "发放几率"
+
+msgid "messages/quotes"
+msgstr "“%(text)s”"
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "您好友村镇的名称。"
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "活动期间访问您村镇的好友将看到其独特名称。"
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "您村镇的名称"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "您好友村镇的欢乐气氛等级。"
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "前往外观"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "前往车库"
+
+msgid "notification/attached3D/description"
+msgstr "在外观版块中查看3D配饰。"
+
+msgid "notification/attached3D/subtitle"
+msgstr "%(rarity)s3D配饰"
+
+msgid "notification/cityNameChanged"
+msgstr "已保存村镇名称。"
+
+msgid "notification/cityNameChanged/error"
+msgstr "无法保存村镇名称。请稍后重试。"
+
+msgid "notification/cityNameChanged/header"
+msgstr "恭喜！"
+
+msgid "notification/finish"
+msgstr "节日大作战已结束，感谢您的参与，我们战场上见！"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "已从%(friendName)s收集到资源！"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "完成操作时出错。"
+
+msgid "notification/friendService/disabled"
+msgstr "由于技术原因“好友”版块不开放。"
+
+msgid "notification/friendService/requestError"
+msgstr "完成操作时出错。"
+
+msgid "notification/fullCityName"
+msgstr "%(description)s%(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "您现在可以购买礼物发放机代币了。"
+
+msgid "notification/giftMachine/available/button"
+msgstr "前往发放机"
+
+msgid "notification/giftMachine/available/header"
+msgstr "恭喜！"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "已达到欢乐气氛等级：%(level)s/%(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "已获得奖励！"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "暂时无法进行与箱子相关的操作。"
+
+msgid "notification/lootBox/suspend/header"
+msgstr "注意！"
+
+msgid "notification/marketplace/available/body"
+msgstr "现可在节日大作战商店购买物品。"
+
+msgid "notification/marketplace/available/button"
+msgstr "前往商店"
+
+msgid "notification/marketplace/available/header"
+msgstr "恭喜！"
+
+msgid "notification/piggyBank/button/default"
+msgstr "收到！"
+
+msgid "notification/piggyBank/button/style"
+msgstr "前往风格"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "前往好友"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "已获得挚友奖励！"
+
+msgid "notification/piggyBank/title/single"
+msgstr "已获得%(reward)s！"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "前往好友"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "收集资源"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "前往资源"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "广交好友益处多多！好友会与您分享资源！"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "您错过了1天，别忘了您今天可以收集更多资源！"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "想每天获得每种类型最多{{@ style (color $color)}}{{resourcesCount}}个资源{{/}}？"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "从{{@ style (color $color)}}{{friendName}}{{/}}收集每种类型的{{@ style (color $color)}}{{resourcesCount}}个资源{{/}}！"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "收集每种类型的{{@ style (color $color)}}{{resourcesCount}}{{/}}个资源！"
+
+msgid "notification/resume"
+msgstr "节日大作战已恢复。"
+
+msgid "notification/rewardsReminder"
+msgstr "您还有未使用的奖励。别忘记在三月中旬之前使用它们！"
+
+msgid "notification/suspend"
+msgstr "节日大作战暂时中止。"
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "还有%(amount)s个"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "前往活动"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "欢乐气氛等级已达到：{{@ style (color $color)}}{{level}}{{/}} / {{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "已完成节日大作战挑战的所有任务"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "节日大作战挑战任务已完成：{{@ style (color $color)}}{{completedAssignments}}{{/}} / {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "%(rarity)s3D配饰"
+
+msgid "notifications/challenge/label/discount"
+msgstr "%(level)s级战车的折扣"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "已完成所有{{guestName}}要务！"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "史蒂夫"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "{{guestName}}要务已完成：{{@ style (color $color)}}{{completedAssignments}}{{/}} / {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "前往箱子"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "已获得圣诞节箱子！"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "已获得魔幻箱子！"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "已获得新年箱子！"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "已获得农历新年箱子！"
+
+msgid "notifications/mastery/title"
+msgstr "节日大作战挑战的“精通”已完成"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "费迪南任务{{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "已完成：{{@ style (color $color)}}{{current}}{{/}} / {{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "享受您的礼物：3D配饰与更多内容"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "礼物送达：已获得%(amount)s个“%(itemName)s”铭刻"
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "礼物送达：已获得%(amount)s个“%(itemName)s”贴花"
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "礼物送达：已获得“%(itemName)s”2D风格"
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "前往费迪南"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "购买礼包以获得更诱人的奖励和给费迪南的物品。"
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "费迪南来了——还为您准备了一份惊喜！"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "持有代币"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "用代币在特殊礼物发放机兑换奖励。"
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "通过完成节日大作战挑战任务或达到特定欢乐气氛等级来获取代币。代币用于激活礼物发放机。"
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "礼物发放机"
+
+msgid "percentageValue/default"
+msgstr "%(value)s%"
+
+msgid "percentageValue/withMinus"
+msgstr "-{{value}}%"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s%"
+
+msgid "petRewardView/buttonAccept"
+msgstr "收到！"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "前往宠物小窝"
+
+msgid "petRewardView/rewardDescription"
+msgstr "{{petName}}将为车库增添一抹生机，让您在战斗之余，也能享受乐趣。\n获取奖励并解锁独特轶事！"
+
+msgid "petRewardView/title"
+msgstr "{{petName}}与您永久相伴！"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "节日大作战挑战"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "挑战任务已完成"
+
+msgid "progress/default"
+msgstr "{{value}}/{{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "前往挑战"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "购买"
+
+msgid "promoInfo/text"
+msgstr "通过完成节日大作战挑战任务，可免费将{{petName}}添加至车库让它成为您的永久伙伴，或使用金币购买这只四脚伙伴。即便活动结束后，{{petName}}仍会留在您身边。"
+
+msgid "promoInfo/title"
+msgstr "如何获得"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "使用代币激活礼物发放机。每个代币可让您获得一个礼物。"
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "经济加成"
+
+msgid "randomResourceTooltip/description"
+msgstr "资源用于完成嘉宾要务；提升圣诞树、装置艺术和集市等级；以及进行其他操作。"
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "以下其中一种资源{{@ style (color $color)}}{{value}}个{{/}}："
+
+msgid "randomResourceTooltip/title"
+msgstr "随机资源"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "对全体乘员生效。学习时，乘员书籍为每名乘员提供20,000点经验。可通过完成任务和参与游戏活动获取。"
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "指令效果持续一场战斗，可提升已训练的特长或激活未训练的特长。"
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "对全体乘员生效。学习时，乘员书籍为每名乘员提供100,000点经验。可通过参与游戏活动获取。"
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "指令会在一场战斗中强化战车上装备的效果。"
+
+msgid "randomReward/description/randomHOToy"
+msgstr "装饰品不影响欢乐气氛等级。它们会一直陪伴您到活动结束，让您的村镇温馨祥和。"
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "随机获得一本用于加速乘员训练的训练参考"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "获得随机乘员指令"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "随机获得一本用于加速乘员训练的训练指南"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "获得随机装备指令"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "获得用于装饰圣诞树、集市或装置艺术的一个随机装饰品"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "随机训练参考"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "随机乘员指令"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "随机训练指南"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "随机装备指令"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "随机装饰品"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "琥珀石"
+
+msgid "resource/type/ny_crystal"
+msgstr "水晶石"
+
+msgid "resource/type/ny_emerald"
+msgstr "绿宝石"
+
+msgid "resource/type/ny_iron"
+msgstr "铁陨石"
+
+msgid "resourceBox/label/multiple"
+msgstr "领取奖励"
+
+msgid "resourceBox/label/single"
+msgstr "领取奖励"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "已获得所有奖励。"
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "您可以从您%(friendsCount)s名挚友的村镇收集资源，每天每名挚友一次。这不会减少他们从自己村镇中收集到的资源数。"
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "资源收集"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "点击查看奖励"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "您可通过从挚友村镇中收集资源获得奖励。"
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "从挚友处收集资源的奖励"
+
+msgid "resourceCollector/button/collect"
+msgstr "收集资源"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "标记为挚友"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "前往好友"
+
+msgid "resourceCollector/status/Available"
+msgstr "每天从您好友的村镇收集每种类型的{{@ style (color $color)}} {{collectAmount}}个{{/}}资源！"
+
+msgid "resourceCollector/status/Finished"
+msgstr "您已获得今年可从此挚友村镇收集到的所有资源！查看其他方式获取更多资源。"
+
+msgid "resourceCollector/status/Limit"
+msgstr "您已拥有{{@ style (color $color)}}两名挚友{{/}}。想要从此好友处收集资源，请在您的好友列表中将其标记为挚友。"
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "可从中获取额外资源的{{@ style (color $color)}}挚友人数{{/}}已达上限。您在{{icon}}{{@ style (color $color)}}{{timer}}{{/}}后可以在好友列表中更改您的挚友人选。"
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "要每天从这名好友的村镇收集每种类型的{{@ style (color $color)}} {{collectAmount}}个资源{{/}}，请先将对方标记为{{@ style (color $color)}}挚友{{/}}。"
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{icon}}您可在{{@ style (color $color)}}{{timer}}{{/}}后，从挚友的村镇收集每种类型的{{@ style (color $color)}} {{collectAmount}}个资源{{/}}。"
+
+msgid "resourceCollector/status/available"
+msgstr "收集每种类型的{{@ style (color $color)}} {{collectAmount}}{{/}}个资源！"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}}错过收集的天数：{{skippedDays}}。您除了可以收集今天的{{@ style (color $color)}} {{collectAmount}}个资源{{/}}，还可额外收集每种类型的{{@ style (color $color)}}{{collectAmountExtra}}个资源{{/}}！"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{icon}}您可在{{@ style (color $color)}}{{timer}}{{/}}后，收集每种类型的{{@ style (color $color)}} {{collectAmount}}个资源{{/}}。"
+
+msgid "resourceCollector/status/finished"
+msgstr "您已获得今年可通过村镇收集到的所有资源！查看其他方式获取更多资源。"
+
+msgid "resourceCollector/status/note"
+msgstr "这不会减少挚友在自己村镇中收集到的资源数量。"
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "您每天可收集每种类型的{{@ style (color $color)}}{{collectAmount}}个资源{{/}}。{{br}}如果您错过一天或多天，下次仍可收集每种类型的{{@ style (color $color)}}{{collectAmountExtra}}个资源{{/}}。{{br}}资源补偿仅限错过的{{@ style (color $color)}}一天{{/}}。"
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "您已错过一天或多天，且并未收集资源。您今天可收集每种类型的{{@ style (color $color)}}{{collectAmountExtra}}个资源{{/}}。{{br}}一般情况下，每天可收集每种类型的{{@ style (color $color)}}{{collectAmount}}个资源{{/}}。"
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "您每天可收集每种类型的{{@ style (color $color)}}{{collectAmount}}个资源{{/}}。{{br}}如果您错过一天或多天，下次仍可收集每种类型的{{@ style (color $color)}}{{collectAmountExtra}}个资源{{/}}。{{br}}资源补偿仅限错过的{{@ style (color $color)}}一天{{/}}。"
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "您已获得今年可通过村镇收集到的所有资源！{{br}}查看其他方式获取更多资源。"
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "我们正在努力解决这个问题。请稍后重试。"
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "资源收集"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "错过天数的资源"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "{{timer}}后可收集资源"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "资源收集"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "无法收集"
+
+msgid "resourceListTooltip/title"
+msgstr "各类型箱子包含的主要资源"
+
+msgid "resourceProgression/collectLabel"
+msgstr "已收集所有奖励"
+
+msgid "resourceProgression/finalLabel"
+msgstr "已获得所有奖励"
+
+msgid "resourceProgression/label"
+msgstr "从挚友处收集资源的次数"
+
+msgid "resourceTooltip/available"
+msgstr "持有"
+
+msgid "resourceTooltip/description"
+msgstr "每天可收集"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "琥珀石用于完成要务。"
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "使用水晶石来提升圣诞树与装置艺术的等级。"
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "使用绿宝石来提升集市与装置艺术的等级。"
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "铁陨石用于完成要务。"
+
+msgid "resourceTooltip/forShop/description"
+msgstr "节日大作战的临时游戏内货币。资源用于完成嘉宾要务；提升圣诞树、装置艺术和集市的等级；以及进行其他操作。"
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "每个箱子都包含资源"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "如果您错过1天或更多天，下次收集将获得更多琥珀石。"
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "如果您错过1天或更多天，下次收集将获得更多水晶石。"
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "如果您错过1天或更多天，下次收集将获得更多绿宝石。"
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "如果您错过1天或更多天，下次收集将获得更多铁陨石。"
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "我们正在努力解决这个问题。请稍后重试。"
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "无法查看数据"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "转换"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "取消"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "由于技术原因，暂时无法完成操作。请稍后重试。"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "无法转换"
+
+msgid "resourcesConvertDialog/title"
+msgstr "要将{{from}}转换为{{to}}？"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "转换"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "您指定的资源数超过您的持有数。"
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "转换率：{{from}}兑{{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "请输入{{@ style (color $color)}}{{multiple}}的倍数{{/}}，以获得整数数量的所需资源。非{{multiple}}倍数的数值将{{@ style (color $color)}}自动{{/}}向下取整。"
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "请输入{{@ style (color $color)}}{{multiple}}的倍数{{/}}，以花费整数数量的所需资源。非{{multiple}}倍数的数值将{{@ style (color $color)}}自动{{/}}向下取整。"
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "前往大箱子"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "前往每日任务"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "资源可从您和您挚友的村镇收集，也可以在战斗中获取，或从大箱子中获取。"
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "资源不足"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "您已选择初始资源。"
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "资源不足，无法转换。"
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "从"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "到"
+
+msgid "resourcesConvertPopover/title"
+msgstr "资源转换器"
+
+msgid "reward/label/premiumDay"
+msgstr "《坦克世界》高级账号天数"
+
+msgid "reward/label/premiumDays"
+msgstr "《坦克世界》高级账号天数：%(count)s"
+
+msgid "reward/tmanToken"
+msgstr "乘员：“%(name)s”"
+
+msgid "rewardKit/Christmas"
+msgstr "圣诞节"
+
+msgid "rewardKit/Fairytale"
+msgstr "魔幻"
+
+msgid "rewardKit/NewYear"
+msgstr "新年"
+
+msgid "rewardKit/Oriental"
+msgstr "农历新年"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "暂时无法购买和开启"
+
+msgid "rewardKit/buy"
+msgstr "购买"
+
+msgid "rewardKit/get"
+msgstr "获得更多"
+
+msgid "rewardKit/name/premium"
+msgstr "大箱子"
+
+msgid "rewardKit/open"
+msgstr "前往箱子"
+
+msgid "rewardKit/unavailable"
+msgstr "暂不开放"
+
+msgid "rewardKit/upper/get"
+msgstr "获取更多"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "达到{{@ style (color $color)}}欢乐气氛等级II{{/}}时加入您"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "完成费迪南任务后，它将带给您宝袋。您也可以购买奖励更丰厚的全新{{@ style (color $color)}}费迪南礼包{{/}}。"
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "可在总部查看"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "猫咪朋友"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "费迪南"
+
+msgid "sackOwner/backLabel"
+msgstr "前往费迪南"
+
+msgid "sackOwner/empty/button"
+msgstr "前往村镇"
+
+msgid "sackOwner/empty/description"
+msgstr "通过升级您村镇中的圣诞树、集市和装置艺术来达到欢乐气氛等级II。届时费迪南就会带着任务、奖励和自定义元素来到这里。"
+
+msgid "sackOwner/empty/title"
+msgstr "费迪南要来了"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "获得增量宝袋并解锁费迪南的增量礼包。"
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "获得豪华宝袋并解锁费迪南的豪华礼包。"
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "获得终极宝袋并解锁费迪南的终极礼包。"
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "获得惊奇宝袋并解锁费迪南的惊奇礼包。"
+
+msgid "sacksActionButtonWidget/title"
+msgstr "完成费迪南任务时获得更多奖励"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "费迪南任务已完成：{{missionsCompleted}}/{{missionsTotal}}。\n稍后再来查看更多任务。"
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "已完成：{{missionsCompleted}}{{@ style (color $color)}}/ {{missionsTotal}}{{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "费迪南任务{{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr "完成一个费迪南任务后，您将获得一个{{@ style (color $color)}}基本宝袋{{/}}。{{br}}点击“购买”，即可在完成费迪南任务后获得更多珍贵奖励。"
+
+msgid "sacksTooltip/description/level2"
+msgstr "完成一个费迪南任务后，您将获得一个{{@ style (color $color)}}增量宝袋{{/}}。{{br}}点击“购买”，即可在完成费迪南任务后获得更多珍贵奖励。"
+
+msgid "sacksTooltip/description/level3"
+msgstr "完成一个费迪南任务后，您将获得一个{{@ style (color $color)}}豪华宝袋{{/}}。{{br}}点击“购买”，即可在完成费迪南任务后获得更多珍贵奖励。"
+
+msgid "sacksTooltip/description/level4"
+msgstr "完成一个费迪南任务后，您将获得一个{{@ style (color $color)}}终极宝袋{{/}}。{{br}}点击“购买”，即可在完成费迪南任务后获得更多珍贵奖励。"
+
+msgid "sacksTooltip/description/level5"
+msgstr "完成一个费迪南任务后，您将获得一个{{@ style (color $color)}}惊奇宝袋{{/}}。{{br}}此宝袋包含费迪南任务最珍贵的完成奖励。想了解更多，点击宝袋信息按钮。"
+
+msgid "sacksTooltip/title/level1"
+msgstr "基本宝袋"
+
+msgid "sacksTooltip/title/level2"
+msgstr "增量宝袋"
+
+msgid "sacksTooltip/title/level3"
+msgstr "豪华宝袋"
+
+msgid "sacksTooltip/title/level4"
+msgstr "终极宝袋"
+
+msgid "sacksTooltip/title/level5"
+msgstr "惊奇宝袋"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "您可通过完成节日大作战挑战任务和提升村镇欢乐气氛等级获取代币。"
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "无代币"
+
+msgid "settings/Christmas"
+msgstr "圣诞节"
+
+msgid "settings/Fairytale"
+msgstr "魔幻新年"
+
+msgid "settings/NewYear"
+msgstr "新年"
+
+msgid "settings/Oriental"
+msgstr "农历新年"
+
+msgid "settings/asian"
+msgstr "中国新年"
+
+msgid "settings/modernWestern"
+msgstr "现代圣诞"
+
+msgid "settings/soviet"
+msgstr "苏联新年"
+
+msgid "settings/traditionalWestern"
+msgstr "传统圣诞"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "今天有{{@ style (color $color)}}{{count}}个{{/}}节庆礼包上架"
+msgstr[1] "今天有{{@ style (color $color)}}{{count}}个{{/}}节庆礼包上架"
+msgstr[2] "今天有{{@ style (color $color)}}{{count}}个{{/}}节庆礼包上架"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "您在24小时内不能购买超过%(maxCount)s个节日礼包"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "今天是活动的最后一天，您已获得所有可获得的节日礼包。"
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "您今天已获得%(maxCount)s个节日礼包。上限将在%(hours)s小时%(minutes)s分钟后重置。"
+
+msgid "shopOverlay/tooltip/title"
+msgstr "节日礼包的购买"
+
+msgid "slotLockedTooltip/caption"
+msgstr "将此装饰区提升至{{@ style (color $color)}}等级{{level}}{{/}}以解锁该栏位。"
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "领取礼物时出错。操作暂时不可用。"
+
+msgid "surpriseBanner/active/description"
+msgstr "已可领取礼物"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "礼物即将到来"
+
+msgid "surpriseBanner/title"
+msgstr "车长们，节日快乐！"
+
+msgid "surpriseGift/primaryButton"
+msgstr "在车库中查看"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "已添加+%(value)s%%%(bonusName)s加成"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "银币"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "全局经验"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "乘员经验"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "战斗经验"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "史蒂夫"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "已添加精通印记"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "已添加精通印记：%(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "已添加挑战印记"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "已添加挑战印记：%(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "已添加礼物发放机代币"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "已添加礼物发放机代币：%(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "已完成%(guest)s要务！"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "猫咪费迪南来了"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "享用您的礼物吧！"
+
+msgid "tabBar/Fair"
+msgstr "集市"
+
+msgid "tabBar/Fir"
+msgstr "圣诞树"
+
+msgid "tabBar/FriendFair"
+msgstr "集市"
+
+msgid "tabBar/FriendFir"
+msgstr "圣诞树"
+
+msgid "tabBar/FriendInstallation"
+msgstr "装置艺术"
+
+msgid "tabBar/FriendResources"
+msgstr "资源"
+
+msgid "tabBar/FriendTown"
+msgstr "村镇视角"
+
+msgid "tabBar/Installation"
+msgstr "装置艺术"
+
+msgid "tabBar/Resources"
+msgstr "资源"
+
+msgid "tabBar/Town"
+msgstr "村镇视角"
+
+msgid "tabBar/body/Fair"
+msgstr "升级集市以提升欢乐气氛等级。"
+
+msgid "tabBar/body/Fir"
+msgstr "升级圣诞树以提升欢乐气氛等级。"
+
+msgid "tabBar/body/FriendFair"
+msgstr "您好友精心装饰的集市。"
+
+msgid "tabBar/body/FriendFir"
+msgstr "您好友精心装饰的圣诞树。"
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "您好友精心装饰的装置艺术。"
+
+msgid "tabBar/body/FriendResources"
+msgstr "在挚友的村镇中收集资源并获得奖励。"
+
+msgid "tabBar/body/FriendTown"
+msgstr "从这个视角能看到您好友村镇中的装饰物件。"
+
+msgid "tabBar/body/Installation"
+msgstr "升级装置艺术以提升欢乐气氛等级。"
+
+msgid "tabBar/body/Resources"
+msgstr "收集资源以推进节日大作战进度。"
+
+msgid "tabBar/body/Town"
+msgstr "升级您村镇中的物件以提升欢乐气氛等级。"
+
+msgid "tabBar/body/guestA"
+msgstr "完成史蒂夫要务以获得奖励，包括经济加成。"
+
+msgid "tabBar/body/headquarters"
+msgstr "您可在总部拜访所有嘉宾，并查看您送给他们的礼物。"
+
+msgid "tabBar/body/sackOwner"
+msgstr "完成费迪南任务以获得更多奖励。"
+
+msgid "tabBar/body/tournament"
+msgstr "完成特殊任务并获得珍贵奖励。"
+
+msgid "tabBar/guestA"
+msgstr "要务"
+
+msgid "tabBar/headquarters"
+msgstr "总部"
+
+msgid "tabBar/previous"
+msgstr "过往内容"
+
+msgid "tabBar/sackOwner"
+msgstr "费迪南"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "要务"
+
+msgid "tabBar/title/headquarters"
+msgstr "总部"
+
+msgid "tabBar/title/sackOwner"
+msgstr "费迪南"
+
+msgid "tabBar/title/tournament"
+msgstr "节日大作战挑战"
+
+msgid "tabBar/tournament"
+msgstr "挑战"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value)%"
+
+msgid "tankSlot/tooltip/description"
+msgstr "您可为车位选择一辆V–X级战车（高级和租用战车除外）。可选战车等级取决于欢乐气氛等级。每个车位的加成可以手动选择："
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "全局经验"
+
+msgid "tankSlot/tooltip/header"
+msgstr "节日大作战车位"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "活动期间激活的最大银币加成将在活动结束后对节日大作战战车持续生效一段时间。"
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "乘员经验"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "战斗经验"
+
+msgid "titles/friendHangar"
+msgstr "好友的村镇"
+
+msgid "titles/holidayOps"
+msgstr "节日大作战"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "为圣诞树、集市或装置艺术添加随机装饰品。\n\n装饰品不会影响欢乐气氛等级。活动结束前，您将能保留这些装饰品，让您的村镇既美丽又温馨。"
+
+msgid "tooltip/randomHOToy/title"
+msgstr "随机装饰品"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "为您村镇中的圣诞树添加随机颜色。\n\n装饰品不会影响欢乐气氛等级。活动结束前，您将能保留这些装饰品，让您的村镇既美丽又温馨。"
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "圣诞树颜色"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s%%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "查看更多"
+
+msgid "tournament/arrowButton/opened"
+msgstr "显示较少"
+
+msgid "tournament/backLabel"
+msgstr "到挑战"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "装饰品等级"
+
+msgid "triggerHints/DecorationZones"
+msgstr "提升装饰区\n等级！"
+
+msgid "triggerHints/Marketplace"
+msgstr "可无限次数\n购买礼包"
+
+msgid "triggerHints/Resources"
+msgstr "收集资源！"
+
+msgid "triggerHints/guestA"
+msgstr "完成要务！"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "提升装饰区\n等级！"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "收集资源！"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "完成要务！"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "完成任务！"
+
+msgid "triggerHints/tournament"
+msgstr "完成任务！"
+
+msgid "upgrade/title/fair"
+msgstr "提升集市等级至%(level)s"
+
+msgid "upgrade/title/fir"
+msgstr "提升圣诞树等级至%(level)s"
+
+msgid "upgrade/title/installation"
+msgstr "提升装置艺术等级至%(level)s"
+
+msgid "upgrade/title/notEnough"
+msgstr "资源不足"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "在自定义元素之上显示/隐藏节日大作战风格。隐蔽性加成不会叠加。"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "在自定义元素之上显示/隐藏节日大作战风格。隐蔽性加成不会叠加。"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "节日大作战风格"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "节日大作战风格"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "没有合适的战车。已获得所有可研发的{{level}}级战车。"
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "国家"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "类型"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "取消"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "选择"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "找不到符合条件的合适战车。"
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "选择一辆{{level}}级战车使用{{@ style (color $color)}}{{discount}}%银币折扣{{/}}。列表中不会显示已有相同或更高折扣的战车。"
+
+msgid "vehicleDiscountPopover/title"
+msgstr "选择一辆{{level}}级战车"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "此战车分支通往："
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s%%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "每个已解锁车位的加成可手动选择。"
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "全局经验"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "需要先提升欢乐气氛等级，才能为车位选择更高等级的战车。"
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "或"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "乘员经验"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "战斗经验"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s–%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "您可以为车位选择一辆V–X级战车。战车等级取决于欢乐气氛等级。"
+
+msgid "vehiclesView/subtitle"
+msgstr "选择任意战车（不包含高级战车和租用战车）并在随机战中获得选定类型的额外经验加成。"
+
+msgid "vehiclesView/title"
+msgstr "节日大作战战车"
+
+msgid "widget/description"
+msgstr "您有3个可装饰的物件。每个物件有5个等级。升级物件需要使用{{@class $nowrap}}{{crystalIcon}}水{{/}}晶石和{{@class $nowrap}}{{emeraldIcon}}绿{{/}}宝石。升级物件可提升欢乐气氛等级。"
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "永久激活。可通过完成史蒂夫要务来提高数值。"
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "银币加成"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "完成史蒂夫要务所获得的经济加成可以累积，并在您的每场战斗中提供银币加成和您自选类型的经验加成。"
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "经济加成"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "或"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "将欢乐气氛提升至{{@ style (color $color)}}{{level}}级{{/}}"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "请选择一辆等级{{@ style (color $color)}}小于或等于欢乐气氛等级的战车{{/}}。"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "达到欢乐气氛X级时，加成也将应用到XI级战车。"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "经验加成不可用"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "加成无法应用到{{@ style (color $color)}}高级{{/}}与{{@ style (color $color)}}租用战车{{/}}。"
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "可从三种类型中自选的经验加成。"
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "战车等级等于或低于欢乐气氛等级时激活。可通过完成史蒂夫要务来提高数值。"
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "达到欢乐气氛X级时，加成也将应用到XI级战车。"
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "经验加成"
+
+msgid "widget/menu/challenge/body"
+msgstr "完成节日大作战挑战和史蒂夫要务以获得珍贵奖励，包括经济加成。"
+
+msgid "widget/menu/challenge/header"
+msgstr "任务"
+
+msgid "widget/menu/challenge/title"
+msgstr "任务"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "追踪您挚友在节日大作战中的嘉宾要务进度。"
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "好友的总部"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "好友的总部"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "从您挚友的村镇收集资源，并追踪他们的节日大作战活动进度。"
+
+msgid "widget/menu/friendGlade/header"
+msgstr "好友的村镇"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "好友的村镇"
+
+msgid "widget/menu/friends/body"
+msgstr "从您挚友的村镇收集资源，并追踪他们的节日大作战活动进度。"
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "由于技术原因目前“好友”版块暂不可用。"
+
+msgid "widget/menu/friends/header"
+msgstr "好友"
+
+msgid "widget/menu/friends/title"
+msgstr "好友"
+
+msgid "widget/menu/gift/title"
+msgstr "发放机"
+
+msgid "widget/menu/glade/body"
+msgstr "升级您村镇中的物件以提升欢乐气氛等级。"
+
+msgid "widget/menu/glade/header"
+msgstr "村镇"
+
+msgid "widget/menu/glade/title"
+msgstr "村镇"
+
+msgid "widget/menu/info/body"
+msgstr "关于节日大作战的详细信息。"
+
+msgid "widget/menu/info/header"
+msgstr "关于活动"
+
+msgid "widget/menu/marketplace/body"
+msgstr "购买往年节日大作战活动的奖励。"
+
+msgid "widget/menu/marketplace/header"
+msgstr "节日大作战商店"
+
+msgid "widget/menu/marketplace/title"
+msgstr "商店"
+
+msgid "widget/menu/rewards/body"
+msgstr "提升欢乐气氛等级的奖励列表。"
+
+msgid "widget/menu/rewards/header"
+msgstr "奖励"
+
+msgid "widget/menu/rewards/title"
+msgstr "奖励"
+
+msgid "widget/rewardsButton/label"
+msgstr "等级奖励"
+
+msgid "widget/title"
+msgstr "欢乐气氛"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "重命名"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "您可为村镇选择并保存一个新名称，或保存原名称。"
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "更改您的村镇名称"
+
+msgid "widgetTooltip/level"
+msgstr "气氛等级"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints}–{finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "气氛点数"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "欢乐气氛等级"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "提升欢乐气氛等级以获得奖励。"

@@ -1,0 +1,107 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "currency_reserves/buttonText"
+msgstr "購入"
+
+msgid "currency_reserves/description/credit"
+msgstr "WoTプレミアムアカウントの特典"
+
+msgid "currency_reserves/description/freeXP"
+msgstr "Tier Xプレミアム車輌の特典"
+
+msgid "currency_reserves/description/gold"
+msgstr "「WoT Plus」の特典"
+
+msgid "currency_reserves/header/active"
+msgstr "リザーブは{{@ style (color #EDE6D9E5)}}7日ごとに{{/}}同時に開錠されます"
+
+msgid "currency_reserves/header/inactive"
+msgstr "蓄積した通貨は、プレイヤーのアカウントに追加されるまで一時的に保管されます。リザーブは{{@ style (color #EDE6D9E5)}}7日ごとに{{/}}同時に開錠されます。"
+
+msgid "currency_reserves/inactive/common/description/credit"
+msgstr "WoTプレミアムアカウント"
+
+msgid "currency_reserves/inactive/common/description/freeXP"
+msgstr "Tier Xプレミアム車輌"
+
+msgid "currency_reserves/inactive/common/description/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/description/credit"
+msgstr "「{{@ style (color #FFE4C0)}}WoTプレミアムアカウント{{/}}」を利用すると7日ごとに最大{{currency}}を追加で取得できるようになります。"
+
+msgid "currency_reserves/inactive/description/freeXP"
+msgstr "{{@ style (color #FFE4C0)}}Tier Xプレミアム車輌{{/}}を獲得すると7日ごとに最大{{currency}}を取得できるようになります。"
+
+msgid "currency_reserves/inactive/description/gold"
+msgstr "「{{@ style (color #FFE4C0)}}WoT Plus{{/}}」を利用すると7日ごとに最大{{currency}}を追加で取得できるようになります。"
+
+msgid "currency_reserves/inactive/link/credit"
+msgstr "WoTプレミアムアカウント"
+
+msgid "currency_reserves/inactive/link/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/text/credit"
+msgstr "「クレジット庫」の機能を利用するには「{{link}}」の有効化が必要です。"
+
+msgid "currency_reserves/inactive/text/freeXP"
+msgstr "Tier Xプレミアム車輌を獲得"
+
+msgid "currency_reserves/inactive/text/gold"
+msgstr "「ゴールド庫」の機能を利用するには「{{link}}」の有効化が必要です。"
+
+msgid "currency_reserves/notifications/freXP_reserve/button"
+msgstr "リザーブへ"
+
+msgid "currency_reserves/notifications/freXP_reserve/description"
+msgstr "通貨庫にフリーEXPを蓄積できる対象の車輌を入手しました。"
+
+msgid "currency_reserves/notifications/freXP_reserve/title"
+msgstr "通貨庫にフリーEXPを貯蓄"
+
+msgid "currency_reserves/title/credit"
+msgstr "クレジット庫"
+
+msgid "currency_reserves/title/freeXP"
+msgstr "フリーEXP庫"
+
+msgid "currency_reserves/title/gold"
+msgstr "ゴールド庫"
+
+msgid "currency_reserves/tooltips/freeXP/description"
+msgstr "Tier Xプレミアム車輌で戦闘を行うと、フリーEXPが通貨庫に蓄積されます。週に一度、蓄積されたすべてのフリーEXPが自動的にアカウントに追加されます。"
+
+msgid "currency_reserves/tooltips/freeXP/title"
+msgstr "すべてのTier Xプレミアム車輌で、通貨庫に蓄積されるフリーEXPを取得できます。"
+
+msgid "currency_reserves/unavailable"
+msgstr "一時的に利用不可"
+
+msgid "currency_reserves/zero"
+msgstr "0"
+
+msgid "rewards/footer"
+msgstr "了解!"
+
+msgid "rewards/title"
+msgstr "通貨庫が開錠されました"
+
+msgid "rewards/warning/credits/link"
+msgstr "WoTプレミアムアカウント"
+
+msgid "rewards/warning/credits/text"
+msgstr "クレジットの蓄積が停止しました。続行するには「{{link}}」を有効化する必要があります"
+
+msgid "rewards/warning/freeXP/link"
+msgstr "Tier Xプレミアム車輌"
+
+msgid "rewards/warning/freeXP/text"
+msgstr "フリーEXPをさらに蓄積するには、「{{link}}」で戦闘を行う必要があります。"
+
+msgid "rewards/warning/gold/link"
+msgstr "WoT Plus"
+
+msgid "rewards/warning/gold/text"
+msgstr "ゴールドの蓄積が停止しました。続行するには「{{link}}」を有効化する必要があります"

@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "added/attachment"
+msgstr "3D 配飾已新增："
+
+msgid "added/battle_bonus_x5"
+msgstr "5 倍經驗加成任務已新增：%(amount)s 個"
+
+msgid "added/credits"
+msgstr "銀幣：%(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "重新訓練命令已新增：%(amount)s 個"
+
+msgid "added/crew_bonus_x3"
+msgstr "3 倍乘員經驗加成任務已新增：%(amount)s 個"
+
+msgid "added/crystal"
+msgstr "點券：%(amount)s"
+
+msgid "added/currencies"
+msgstr "貨幣已新增："
+
+msgid "added/emblem"
+msgstr "「%(element_name)s」標誌已新增"
+
+msgid "added/equipment"
+msgstr "裝備已新增："
+
+msgid "added/gold"
+msgstr "金幣：%(amount)s"
+
+msgid "added/inscription"
+msgstr "「%(element_name)s」標語已新增"
+
+msgid "added/medal"
+msgstr "「%(element_name)s」勳章已新增"
+
+msgid "added/pm_token"
+msgstr "系列任務已新增"
+
+msgid "added/premium"
+msgstr "《戰車世界》加值帳號天數已新增：%(amount)s 天"
+
+msgid "added/premiumVehicles"
+msgstr "加值車輛已新增："
+
+msgid "added/projectionDecal"
+msgstr "「%(element_name)s」花樣已新增"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s（租用 %(days)s 天）"
+
+msgid "added/slots"
+msgstr "車位已新增："
+
+msgid "added/style"
+msgstr "「%(element_name)s」2D 風格已新增"
+
+msgid "added/universalManual"
+msgstr "通用訓練手冊已新增：%(amount)s 本"
+
+msgid "added/vehicles"
+msgstr "車輛已新增："
+
+msgid "added/vehiclesRented"
+msgstr "租用加值車輛已新增："
+
+msgid "addedCollector/badge"
+msgstr "「%(element_name)s」已新增"
+
+msgid "addedCollector/medal"
+msgstr "「%(element_name)s」勳章已新增"
+
+msgid "addedCollector/stripe"
+msgstr "「%(element_name)s」條章已新增"
+
+msgid "additionReward/title"
+msgstr "同時獲得："
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "勳章：{name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "條章：{name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "同時獲得："
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "了解!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "系列任務"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "獎勵已獲得！"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "更多獎勵！"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "額外獎勵"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}加值車輛{gold_Close}已獲得！"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "了解!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "更多獎勵！"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "更多車輛！"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "選擇其他分支"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "前往商店"
+
+msgid "awards/branchReward/title"
+msgstr "分支已獲得！"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "了解!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "更多獎勵！"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "恭喜"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "您是名副其實的{gold_Open}收藏家！{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "您已研發並購買所有的 VI–X 階車輛，真是個了不起的成就。您對遊戲的投入與熱情值得大力讚許。為表達我們對您的感謝，我們頒發給您「收藏家」頭銜。自豪展現此頭銜，因為您值得！"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "選擇要獲得的分支"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "分支："
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "選擇要獲得的科技樹分支"
+
+msgid "branchSelection/claimButton/text"
+msgstr "領取獎勵"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "您已在車庫中擁有此國家所有可獲取的車輛。"
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "領取獎勵"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "點擊以深入了解此活動"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "稍後選擇"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "您將獲得："
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) 輛車輛"
+msgstr[1] "%(value) 輛車輛"
+msgstr[2] "%(value) 輛車輛"
+
+msgid "branchSelection/title"
+msgstr "您「戰有應得」的免費分支"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "選擇其他分支"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "分支選擇"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "您已擁有此清單中的所有車輛"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "選擇要獲得的分支"
+
+msgid "equipmentSet/rewards/label"
+msgstr "裝備套組（%(count)s 個）"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "裝備套組："
+
+msgid "introPage/button/confirm"
+msgstr "領取獎勵"
+
+msgid "introPage/button/youtube"
+msgstr "關於獎勵"
+
+msgid "introPage/content/section1/description"
+msgstr "您所選分支的 VI–X 階車輛將研發完畢並新增到您的帳號，您已擁有的車輛除外。"
+
+msgid "introPage/content/section1/title"
+msgstr "科技樹分支"
+
+msgid "introPage/content/section2/description"
+msgstr "您將獲得所選車輛的所有配件，另有豐富的戰鬥資源補給。"
+
+msgid "introPage/content/section2/title"
+msgstr "備戰就緒"
+
+msgid "introPage/content/section3/description"
+msgstr "若您在 12 月 3 日以後才加入遊戲，您可額外選擇一個分支來獲取。"
+
+msgid "introPage/content/section3/title"
+msgstr "給新玩家的分支"
+
+msgid "introPage/deadline"
+msgstr "領取獎勵，期限為 %(datetime)"
+
+msgid "introPage/title"
+msgstr "《戰車世界》2.0 獎勵再次來到！"
+
+msgid "nations/china"
+msgstr "中國"
+
+msgid "nations/czech"
+msgstr "捷克斯洛伐克"
+
+msgid "nations/france"
+msgstr "法國"
+
+msgid "nations/germany"
+msgstr "德國"
+
+msgid "nations/italy"
+msgstr "義大利"
+
+msgid "nations/japan"
+msgstr "日本"
+
+msgid "nations/poland"
+msgstr "波蘭"
+
+msgid "nations/sweden"
+msgstr "瑞典"
+
+msgid "nations/uk"
+msgstr "英國"
+
+msgid "nations/usa"
+msgstr "美國"
+
+msgid "nations/ussr"
+msgstr "蘇聯"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "此車輛無法在此活動期間獲得"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "階級：%(vehicleLevel)%(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "不可用"
+
+msgid "notification/claimButton/text"
+msgstr "領取獎勵"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "當您在裝甲排中、在佇列等待加入戰鬥或在訓練房時，無法使用此功能。"
+
+msgid "notification/title"
+msgstr "免費領取您的\n「戰有應得」分支！"
+
+msgid "rewardCompensation/button/label"
+msgstr "了解!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "前往商店"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "在商店中使用您的代幣來兌換獎勵"
+
+msgid "rewardCompensation/subTitle"
+msgstr "恭喜"
+
+msgid "rewardCompensation/text"
+msgstr "您已達成一項令人難以置信的里程碑，收集了每一輛 VI–X 階可研發車輛。您對遊戲的投入與堅持，讓您成為《戰車世界》的真正傳奇。感謝您作為我們社群的一分子！"
+
+msgid "rewardCompensation/title"
+msgstr "了不起的成就"
+
+msgid "rewardReceived/title"
+msgstr "獎勵已獲得"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "取消"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "領取獎勵"
+
+msgid "selectionConfirm/description"
+msgstr "確認後，您將無法變更選擇"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "要領取 %(count) 輛 %(branchName) 分支的車輛？"
+msgstr[1] "要領取 %(count) 輛 %(branchName) 分支的車輛？"
+msgstr[2] "要領取 %(count) 輛 %(branchName) 分支的車輛？"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr "、"
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} 已在您的車庫中，您將不會獲得相同戰車或補償"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} 已在您的車庫中，您將不會獲得相同戰車或補償"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "免費科技樹分支"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "免費將所選國家的一整個 VI–X 階車輛分支加入車庫。為您開闢通往更強大戰車的道路，省下在過程中逐一研發每輛車輛的心力！"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "免費科技樹分支"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}任務{whiteSpanish_Close}開放{whiteSpanish_Open}直到 %(month)s%(day)s 日{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 個個人儲備"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 天《戰車世界》加值帳號"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 個 3 倍乘員經驗加成任務"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 個 5 倍經驗加成任務"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "進行系列任務，完成後可額外獲取獎勵："
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "系列任務"
+
+msgid "tooltips/event_banner/description"
+msgstr "若您在 2.0 更新期間錯過了《戰車世界》史上最大的獎勵，務必把握此次機會來領取！作為「戰有應得」獎勵的一部分，您還可免費額外領取一個科技樹分支。"
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "當您在裝甲排中、在佇列等待加入戰鬥、自訂車輛或在訓練房時，無法使用此功能。"
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "活動開放 {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "《戰車世界》2.0 獎勵"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "今年的「戰有應得」獎勵也包括一整個 VI–X 階科技樹車輛分支，開放至下一次遊戲更新為止。"
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "領取科技樹分支：{{timer}}"

@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "bonusName/ny_gp"
+msgstr "เหรียญของขวัญ"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "ใช้ทรัพยากรเพื่อเปิดประตูมีของขวัญในทุกวันจนถึง {{date}} คุณจะสามารถเปิด\nประตูสุดท้ายในวันที่ 31 ธันวาคมได้ฟรี"
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "ทรัพยากรสามารถได้รับจากการปฏิบัติภารกิจสำเร็จ, เก็บทุกวันจากหมู่บ้านของคุณและของเพื่อนสนิทของคุณหรือได้รับจากกล่องของขวัญใหญ่"
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "ทรัพยากรไม่พอ"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "เปิดประตูปฏิทินเตรียมฉลองที่เหลือด้วยการใช้ทรัพยากรปฏิบัติการวันหยุดภายใน {{date}}"
+
+msgid "notification/nyTerminalToken/title"
+msgstr "เพิ่มเหรียญเครื่องแจกของขวัญเข้ามา"
+
+msgid "notification/ny_gp/title"
+msgstr "เพิ่มเหรียญของขวัญเข้ามาแล้ว"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "ชุดติดตั้งสามมิติ"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "สีต้นไม้สุ่ม"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "เงิน"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "ทอง"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "พาหนะระดับ VIII–X"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "ทรัพยากรแบบสุ่ม"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "พาหนะพิเศษระดับ II–V"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "อำพันอบอุ่น"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "หินคริสตัล"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "มรกตบริสุทธิ์"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "เหล็กอุกกาบาต"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "วันบัญชีพิเศษ WoT"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "ของประดับแบบสุ่ม"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "รูปแบบสามมิติพาหนะระดับ IX–X"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "กล่องของขวัญปีใหม่ใหญ่"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "แต่ละกล่องประกอบด้วย"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "โอกาสการได้รับสิ่งของจากรายการ: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "เปิดประตูปฏิทินอีก {{@ style (color #FFE4C0)}} {{count}} บาน{{/}}เพื่อรับของขวัญนี้"
+msgstr[1] "เปิดประตูปฏิทินอีก {{@ style (color #FFE4C0)}} {{count}} บาน{{/}}เพื่อรับของขวัญนี้"
+msgstr[2] "เปิดประตูปฏิทินอีก {{@ style (color #FFE4C0)}} {{count}} บาน{{/}}เพื่อรับของขวัญนี้"
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "ไม่ได้รับของขวัญในเวลา"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "ไม่ได้รับ"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "รับของขวัญก่อนหน้าในความก้าวหน้าเพื่อปลดล็อค"
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "ได้รับ"
+
+msgid "purchaseView/cancel"
+msgstr "ยกเลิก"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "ทรัพยากรสามารถได้รับจากการปฏิบัติภารกิจสำเร็จ\nเก็บทุกวันจากหมู่บ้านของคุณและของเพื่อนสนิทของคุณหรือได้รับจากกล่องของขวัญใหญ่"
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "ทรัพยากรไม่พอ"
+
+msgid "purchaseView/open"
+msgstr "เปิด"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "ไปยังกล่อง"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "คลิกเพื่อไปยังกล่องใหญ่"
+
+msgid "server_error"
+msgstr "การดำเนินการไม่มีให้ชั่วคราวเนื่องจากปัญหาทางเทคนิค โปรดลองใหม่ในภายหลัง"

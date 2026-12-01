@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "自車輌の周囲に吹雪を巻き起こす。効果範囲内の敵車輌にダメージを与え、%duration%秒間凍らせる。凍った敵車輌は移動およびアビリティーの使用ができなくなる。"
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "フロスト"
+
+msgid "abilityTooltip/dart/body"
+msgstr "接着剤を発射し、%duration%秒間すべてのアビリティーを無効化し、一定時間ダメージを与え続ける。ステルス状態でも使用できる。"
+
+msgid "abilityTooltip/dart/header"
+msgstr "グルー"
+
+msgid "abilityTooltip/jump/body"
+msgstr "速度を落とすことなく、カメラが向いている方向へジャンプする。"
+
+msgid "abilityTooltip/jump/header"
+msgstr "ジャンプ"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "ロックオンしてから%duration%秒後に誘導ミサイルを発射する。命中するか、射線が切れるまで目標を追尾する。"
+
+msgid "abilityTooltip/missiles/header"
+msgstr "ミサイル"
+
+msgid "abilityTooltip/rage/body"
+msgstr "%duration%秒間にわたって、自車輌の装填速度、砲塔旋回速度、エンジン出力が向上する一方、1秒ごとにダメージを受ける。このアビリティーの発動中は自車輌が大破することはない。"
+
+msgid "abilityTooltip/rage/header"
+msgstr "レイジ"
+
+msgid "abilityTooltip/ram/body"
+msgstr "%duration%秒間ロケット・ブーストを発動し、体当たりによる被ダメージを軽減、誘導ミサイルの追尾を振り切る。"
+
+msgid "abilityTooltip/ram/header"
+msgstr "ブースト"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "自車輌の履帯を修理し、車輌HPを少量回復する。"
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "パッチ・テープ"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "弾速が低く、高ダメージの紙製のボールを発射できる標準的な主砲。"
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "ペーパー・ボール"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "弾速が低く、徹甲弾に似た紙製の砲弾を発射できる弾倉装弾式の主砲。"
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "ペーパー・ブレット"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "紙製のスパイク弾を発射できる、発射速度の高い機関砲。撃ち始めは正確だが、すぐに射撃精度が落ちる。"
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "ペーパー・スパイク"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "自車輌前方をスキャンし、%duration%秒間敵にダメージを与えてマーキングする。マークされた目標は被発見状態のままとなり、追加ダメージを受ける。"
+
+msgid "abilityTooltip/sonar/header"
+msgstr "スキャン"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "%duration%秒間、発見されなくなる。ステルス状態で発射した1発目の砲弾は追加ダメージを与える。"
+
+msgid "abilityTooltip/stealth/header"
+msgstr "ステルス"
+
+msgid "abilityTooltip/turret/body"
+msgstr "敵を発見して攻撃するタレットを展開する。同時に2基まで展開でき、3基目を展開すると最も古いものが自動的に撤去される。"
+
+msgid "abilityTooltip/turret/header"
+msgstr "タレット"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "待機時間の上限に到達しました。サーバーを変更するか時間をおいて再度お試しください。"
+
+msgid "banner/eventLasts"
+msgstr "%(month)s%(day)s日まで"
+
+msgid "banner/info/disabled"
+msgstr "イベントはまもなく開始します"
+
+msgid "banner/infoSmall/disabled"
+msgstr "イベントはまもなく開始します"
+
+msgid "banner/new"
+msgstr "NEW"
+
+msgid "banner/pause"
+msgstr "チャプター%(chapter)sは\n%(date)sより開始"
+
+msgid "banner/postmortem"
+msgstr "イベントは終了しています\n進捗報酬を獲得できます"
+
+msgid "banner/postmortem_until"
+msgstr "%(date)sまで"
+
+msgid "banner/startsIn"
+msgstr "開始まで%(start)s"
+
+msgid "banner/subtitle"
+msgstr "ホリデー仕様のゲームモード"
+
+msgid "banner/title"
+msgstr "ウィンター・レイド"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "占領中のプレイヤー:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "アイランドを占領"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "陣地に敵車輌あり"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "敵のタレットを破壊せよ"
+
+msgid "battle/baseCapturing/captured"
+msgstr "占領完了!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "占領不可"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "集めたプレゼントは味方チームの陣地へ運ぶ必要があります。"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "プレゼントはマップの特定エリアに出現します。プレゼントを回収できるよう、出現エリアに味方チームがいることを確認するのが大切です。"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "敵チームの陣地からプレゼントを盗むこともできます。"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "プレゼントを運んでいる敵車輌を撃破すると、プレゼントを横取りすることができます。"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "集めたプレゼントは味方チームの陣地へ運ぶ必要があります。"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "プレゼントはマップの特定エリアに出現します。プレゼントを回収できるよう、出現エリアに味方チームがいることを確認するのが大切です。"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "敵チームの陣地からプレゼントを盗むこともできます。"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "プレゼントを運んでいる敵車輌を撃破すると、プレゼントを横取りすることができます。"
+
+msgid "battle/helpView/title"
+msgstr "プレイ方法"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "本モードではマップや敵陣地に散らばったプレゼントを拾い集め、自陣地に持ち帰ります。一番多くのプレゼントを集めたチームが勝利します。"
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "プレゼントを収集!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "自陣地に集めたプレゼントは敵チームに狙われることがあるため、注意が必要です。盗まれる前に先手を打って他のチームのプレゼントを盗むのも手です。"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "ウィンター・レイド"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "敵車輌の砲撃を受けている最中でなければ、自陣地の中では時間経過により車輌HPが回復します。"
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "時には陣地で休息を"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "戦闘で活躍するためには適切な車輌タイプを選択することが大切です。隠密行動をするなら「Carrier」、敵車輌を発見して撃破するなら「Defender」、大ダメージを与えたいなら「Assault」がおススメです。"
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "タイプこそすべて"
+
+msgid "battle/missileMarker/shoot"
+msgstr "発射"
+
+msgid "battle/settings/disabled"
+msgstr "本モードでこちらの設定を変更することはできません。"
+
+msgid "common/teams/blue"
+msgstr "ブルー"
+
+msgid "common/teams/magenta"
+msgstr "パープル"
+
+msgid "common/teams/yellow"
+msgstr "イエロー"
+
+msgid "entryPointTooltip/complete"
+msgstr "追加報酬を獲得可能"
+
+msgid "entryPointTooltip/description"
+msgstr "「ホリデー作戦」のビレッジに謎めいたショップがやってきた。中にはおかしなものやステキなもの、そして不思議なボードゲームが……。ボードゲームをよく見てみると、盤面には紙でできたミニチュアの冬景色が広がっている。しかもコマがひとりでに動いている!? 忘れられない大冒険と報酬の数々が待ち受けるボードゲームの世界へ飛び込め!"
+
+msgid "entryPointTooltip/header"
+msgstr "ウィンター・レイド"
+
+msgid "entryPointTooltip/mode"
+msgstr "モード"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "— 別のゲームモードに切り替え中"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "イベントはまもなく開始します"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "お使いのPCが本モードのシステム要件を満たしていません。グラフィックや車輌の操作に問題が生じたり、クライアントがクラッシュする可能性があります。"
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "本モードを快適にプレイするには性能の高いPCが必要になります。お使いのPCではマップの読み込み、グラフィック、車輌の操作などに不具合が生じる可能性があります。パフォーマンスに問題がある場合は、「設定」画面で「グラフィック品質」の変更をお試しください。"
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "低パフォーマンス"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "パフォーマンス低下"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "「ウィンター・レイド」は終了しています。"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "モードはプレイ不可"
+
+msgid "npc"
+msgstr "Guardian tank"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "戦闘スコア報酬"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "アビリティーによるアシスト"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "陣地の防衛"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "与ダメージ"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "届けたプレゼント"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "撃破"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "体当たり"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "発見/アシスト"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "ブルー"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "パープル"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "イエロー"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "第1位"
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "第2位"
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "第3位"
+
+msgid "postBattle/captionSubtitle"
+msgstr "戦闘終了: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "ウィンター・レイド%(nickname)s"
+
+msgid "postBattle/close"
+msgstr "閉じる"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "良い子リストに追加"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "悪い子リストに追加"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "もう一度一緒にプレイ"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "良い子リストから削除"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "悪い子リストから削除"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "ホリデーの挨拶を送る"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "プレイヤーの記録"
+
+msgid "postBattle/continueButton"
+msgstr "続行"
+
+msgid "postBattle/place"
+msgstr "順位"
+
+msgid "postBattle/placeInTeam"
+msgstr "チーム内順位"
+
+msgid "postBattle/tab/battleResults"
+msgstr "戦闘結果"
+
+msgid "postBattle/tab/battleScore"
+msgstr "戦闘スコア"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "チームでの順位と個人の活躍に応じて、以下を獲得しました。"
+
+msgid "postBattle/team"
+msgstr "チーム"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "合計報酬"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "ギフト・コイン"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "アビリティーによるアシスト"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "アビリティーによるアシスト"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "アビリティーによるアシスト"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "陣地の防衛"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "与ダメージ"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "被ダメージ"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "被ダメージ"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "被ダメージ"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "与ダメージ"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "与ダメージ"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "被ダメージ"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "届けたプレゼント"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "被ダメージ"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "被ダメージ"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "与ダメージ"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "与ダメージ"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "撃破したタレット"

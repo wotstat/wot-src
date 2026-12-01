@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "嘉賓肯定會善加利用他獲得的物品。"
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "您節日村鎮的美麗裝飾品。"
+
+msgid "activityReward/tooltip/body/story"
+msgstr "史蒂夫等不及要分享的精彩故事。"
+
+msgid "activityReward/tooltip/header/action"
+msgstr "開麥拉"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "村鎮裝飾"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "故事"
+
+msgid "allTown/defaultHangar"
+msgstr "使用資源來提升聖誕樹、園遊會與裝置藝術的等級。"
+
+msgid "allTown/hello"
+msgstr "歡迎！"
+
+msgid "allTown/maxLevel"
+msgstr "您的村鎮已升到最高等級。在螢幕前享受這極致美景吧！"
+
+msgid "applyDiscountWindow/infoText"
+msgstr "選擇 %(level)s 階車輛來套用 %(discount)s%% 銀幣折扣。清單中不會顯示已套用相同或更高折扣的車輛。"
+
+msgid "applyDiscountWindow/title"
+msgstr "選擇 %(level)s 階車輛"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "前往任務"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "前往任務"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "前往好友的廣場"
+
+msgid "backButton/NyFriendsView"
+msgstr "前往好友"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "前往發放機"
+
+msgid "backButton/NyGladeView"
+msgstr "前往廣場"
+
+msgid "backButton/NyInfoView"
+msgstr "前往活動"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "前往商店"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "前往獎勵"
+
+msgid "backButton/capitalizedLabel"
+msgstr "返回"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %(value)%"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "費迪南的自訂套組僅剩下不到 1 天的效期，然而您可保留標語！"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "費迪南的自訂套組僅剩下不到 1 天的效期，然而您可保留花樣！"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "查菲犬的自訂套組僅剩下不到 1 天的效期，然而您可保留 2D 風格！"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "費迪南的自訂套組僅剩下不到 1 天的效期，然而您可保留其他好物！"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "費迪南的自訂套組僅剩下 {{daysCount}} 天的效期，然而您可保留標語！"
+msgstr[1] "費迪南的自訂套組僅剩下 {{daysCount}} 天的效期，然而您可保留標語！"
+msgstr[2] "費迪南的自訂套組僅剩下 {{daysCount}} 天的效期，然而您可保留標語！"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "費迪南的自訂套組僅剩下 {{daysCount}} 天的效期，然而您可保留花樣！"
+msgstr[1] "費迪南的自訂套組僅剩下 {{daysCount}} 天的效期，然而您可保留花樣！"
+msgstr[2] "費迪南的自訂套組僅剩下 {{daysCount}} 天的效期，然而您可保留花樣！"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "費迪南的自訂套組僅剩下 {{daysCount}} 天的效期，然而您可保留 2D 風格！"
+msgstr[1] "費迪南的自訂套組僅剩下 {{daysCount}} 天的效期，然而您可保留 2D 風格！"
+msgstr[2] "費迪南的自訂套組僅剩下 {{daysCount}} 天的效期，然而您可保留 2D 風格！"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "費迪南的自訂套組僅剩下 {{daysCount}} 天的效期，然而您可保留其他好物！"
+msgstr[1] "費迪南的自訂套組僅剩下 {{daysCount}} 天的效期，然而您可保留其他好物！"
+msgstr[2] "費迪南的自訂套組僅剩下 {{daysCount}} 天的效期，然而您可保留其他好物！"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "增量自訂要素套組與 {{amount}} 個標語"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "豪華自訂要素套組與 {{amount}} 個花樣"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "終極自訂要素套組與 2D 風格"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "令人讚嘆的自訂要素套組、3D 配飾套組、2D 風格和更多內容！"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "此寶袋已可用。"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "基本寶袋將開出以下的一個物品："
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "每個增量寶袋將開出以下的一個物品："
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "每個豪華寶袋將開出以下的一個物品："
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "每個終極寶袋將開出以下的一個物品："
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "每個驚奇寶袋將開出以下的一個物品："
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "基本組合包"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "增量組合包"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "豪華組合包"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "終極組合包"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "驚奇組合包"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "購買增量組合包以解鎖豪華組合包。"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "購買豪華組合包以解鎖終極組合包。"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "購買終極組合包以解鎖驚奇組合包。"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "購買增量組合包"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "購買豪華組合包"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "購買終極組合包"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "前往要務"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "購買"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "取消"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "要購買「%(questId)s」？"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "費用："
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "前往要務"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "套用"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "取消"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "要套用 {{@ style (color $color)}}{{percent}}% 銀幣折扣{{/}}到 {{vehicleIcon}} {{vehicleName}}？"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "頒發給在節日大作戰挑戰階段完成{{@ style (color $color)}}兩個{{/}}任務的玩家。"
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "頒發給在節日大作戰挑戰階段完成{{@ style (color $color)}}其中一個{{/}}任務的玩家。"
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "收集 {{missionsAmount}} 個印記來完成節日大作戰挑戰的精通進度！"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "收集印記來挺進節日大作戰挑戰的進度。"
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "精通印記"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "挑戰印記"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "了解！"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "前往風格"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "從摯友村鎮收集資源所獲得的獎勵"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "從摯友村鎮收集資源 %(whiteSpanish_Open)s%(numberOfRewards)s 次%(whiteSpanish_Close)s所獲得的獎勵"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "恭喜！"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "前往獎勵"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s 單位的資源"
+msgstr[1] "%(amount)s 單位的資源"
+msgstr[2] "%(amount)s 單位的資源"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "與"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "升到{{@ style (color $color)}}等級 {{level}}{{/}} 需要：{{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "您已達到最高的園遊會等級。"
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "您已達到最高的聖誕樹等級。"
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "您已達到最高的裝置藝術等級。"
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "進入總部，完成任務與史蒂夫要務以獲得獎勵。\n\n完成史蒂夫要務後即可獲得經濟加成。"
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "升級園遊會以提升歡樂氣氛等級。每達到新的園遊會等級，您將解鎖新的園遊會欄位並獲得相應的全新裝飾品。"
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "升級聖誕樹以提升歡樂氣氛等級。每達到新的聖誕樹等級，您將解鎖新的聖誕樹欄位並獲得相應的全新裝飾品（顏色欄位除外）。"
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "升級裝置藝術以提升歡樂氣氛等級。每達到新的裝置藝術等級，您將解鎖新的裝置藝術欄位並獲得相應的全新裝飾品。"
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "使用資源來完成要務，提升聖誕樹、裝置藝術與園遊會等級，或進行其他操作。{{br}}每天可收集每種類型的資源各 {{@ style (color $color)}} {{collectAmount}} 單位{{/}}。{{br}}要是您錯過一天或更多天，您可收集每種類型的資源各 {{@ style (color $color)}} {{collectAmountExtra}} 單位{{/}}。資源補償僅限錯過的{{@ style (color $color)}}一天{{/}}。"
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "您已收集今年可從村鎮中收集的所有資源！{{br}}請查看獲得更多資源的其他方式。"
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "園遊會"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "聖誕樹"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "裝置藝術"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "資源"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "總部"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "史蒂夫住所"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "尚無等級。"
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "等級 %(currentLvl)s/%(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "可供收集"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "已收集"
+
+msgid "customizations/inscription"
+msgstr "「%(name)s」標語"
+
+msgid "customizations/projectionDecal"
+msgstr "「%(name)s」花樣"
+
+msgid "customizations/style"
+msgstr "「%(name)s」2D 風格"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "了解!"
+
+msgid "dailyQuests/info/description"
+msgstr "節日大作戰期間，完成一般與獎勵每日任務除可{{@ style (color $color)}}隨機{{/}}{{@ style (color $color)}}獲得活動{{/}}{{@ style (color $color)}}資源{{/}}外，也可獲取其他獎勵。其中一個一般任務條件固定且開放每天完成。"
+
+msgid "dailyQuests/info/title"
+msgstr "每日任務的隨機資源獎勵"
+
+msgid "decorationTypes/air_balloon"
+msgstr "熱氣球"
+
+msgid "decorationTypes/attraction"
+msgstr "遊樂設施"
+
+msgid "decorationTypes/ball"
+msgstr "吊飾"
+
+msgid "decorationTypes/bridge"
+msgstr "巨大高架橋"
+
+msgid "decorationTypes/castle"
+msgstr "尼德堡"
+
+msgid "decorationTypes/color_fir"
+msgstr "顏色"
+
+msgid "decorationTypes/exposition"
+msgstr "科技展品"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "摩天輪"
+
+msgid "decorationTypes/floor"
+msgstr "禮物"
+
+msgid "decorationTypes/garland_fair"
+msgstr "串飾：園遊會"
+
+msgid "decorationTypes/garland_fir"
+msgstr "串飾：聖誕樹"
+
+msgid "decorationTypes/garland_installation"
+msgstr "串飾：裝置藝術"
+
+msgid "decorationTypes/gift"
+msgstr "樹裙飾品"
+
+msgid "decorationTypes/ground_light"
+msgstr "小型照明"
+
+msgid "decorationTypes/hanging"
+msgstr "吊飾"
+
+msgid "decorationTypes/house_decoration"
+msgstr "房屋"
+
+msgid "decorationTypes/house_lamp"
+msgstr "小型照明"
+
+msgid "decorationTypes/kiosk"
+msgstr "攤位"
+
+msgid "decorationTypes/kitchen"
+msgstr "廚房"
+
+msgid "decorationTypes/pavilion"
+msgstr "亭子"
+
+msgid "decorationTypes/pyro"
+msgstr "煙火"
+
+msgid "decorationTypes/random"
+msgstr "隨機裝飾品類型"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "貓碗"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "貓帽"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "貓窩"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "貓玩具"
+
+msgid "decorationTypes/sculpture"
+msgstr "雕像"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "雕像燈飾"
+
+msgid "decorationTypes/snow_item"
+msgstr "雪雕"
+
+msgid "decorationTypes/snowman"
+msgstr "雪人"
+
+msgid "decorationTypes/street_garland"
+msgstr "外部串飾"
+
+msgid "decorationTypes/table"
+msgstr "餐桌"
+
+msgid "decorationTypes/top"
+msgstr "樹頂飾品"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "吊飾"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "樹裙飾品"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "串飾"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "小型照明"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "廚房"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "隨機"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "雕像"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "雕像燈飾"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "餐桌"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "樹頂飾品"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "外部串飾"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "顏色不會影響歡樂氣氛等級。"
+
+msgid "decorations/tooltip/notaffect"
+msgstr "裝飾品不會影響歡樂氣氛等級。"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "要解鎖此物品，購買增量組合包。"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "要解鎖此物品，購買豪華組合包。"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "要解鎖此物品，購買終極組合包。"
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "要解鎖此物品，購買驚奇組合包。"
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "此物品的租用期剩下 {{@ style (color $color)}}{{daysCount}} 天{{/}}，待租用期過後，將從您的帳號移除物品且不會有補償。"
+msgstr[1] "此物品的租用期剩下 {{@ style (color $color)}}{{daysCount}} 天{{/}}，待租用期過後，將從您的帳號移除物品且不會有補償。"
+msgstr[2] "此物品的租用期剩下 {{@ style (color $color)}}{{daysCount}} 天{{/}}，待租用期過後，將從您的帳號移除物品且不會有補償。"
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "此物品的租用期剩下{{@ style (color $color)}}不到 1 天{{/}}，待租用期過後，將從您的帳號移除物品且不會有補償。"
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(setName)s的%(decorationType)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "透過降臨曆獲得。"
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "透過大箱子獲得。"
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "透過升級園遊會獲得。"
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "透過升級聖誕樹獲得。"
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "透過升級裝置藝術獲得。"
+
+msgid "decorations/tooltip/source/guest"
+msgstr "透過完成特定史蒂夫要務獲得。"
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "透過費迪南的寶袋獲得。"
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "可從降臨曆中獲得。"
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "可從大箱子中獲得並在相應的欄位中放置。"
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "可從降臨曆中獲得此顏色。"
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "可從大箱子中獲得您聖誕樹的顏色。"
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "提升裝飾區等級以解鎖新的欄位並獲得相應類別的全新裝飾品。使用綠寶石來升級園遊會。"
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "提升裝飾區等級以解鎖新的欄位並獲得相應類別的全新裝飾品，顏色除外。使用水晶石來升級聖誕樹。"
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "可藉由完成特定的史蒂夫要務獲得。"
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "提升裝飾區等級以解鎖新的欄位並獲得相應類別的全新裝飾品。使用水晶石與綠寶石來升級裝置藝術。"
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "可從費迪南的寶袋中獲得。"
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "%(toyName)s目前不可用"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "裝飾品目前不可用"
+
+msgid "dialog/purchase/button/buy"
+msgstr "購買"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "獲得更多銀幣"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "獲得更多金幣"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "由於技術性問題而暫時無法購買。請稍後再試。"
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "暫時無法購買"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "銀幣"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "自由經驗"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "乘員經驗"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "戰鬥經驗"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "持續加成"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "可選擇的加成"
+
+msgid "economicBonuswidget/label/default"
+msgstr "前往要務"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "提升您村鎮的歡樂氣氛等級來獲得珍貴獎勵。"
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "提升您村鎮的歡樂氣氛等級來獲得珍貴獎勵。"
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "歡樂氣氛"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "持續完成節日大作戰任務，來獲得更多獎勵！"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "最高歡樂氣氛等級"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "完成節日大作戰任務，收集資源並提升您村鎮的歡樂氣氛等級，來獲得珍貴獎勵、活動貨幣與每日加成。資源可以在自己與摯友的村鎮中收集，也能透過完成每日任務或從大箱子中獲得。"
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "活動開放"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "節日大作戰"
+
+msgid "friends/backLabel"
+msgstr "前往好友名單"
+
+msgid "friends/card/collect"
+msgstr "從摯友收集資源"
+
+msgid "friends/card/empty/available"
+msgstr "以星號標記您的摯友。"
+
+msgid "friends/card/empty/cooldown"
+msgstr "一旦計時器停止，您即可將好友加入到摯友。"
+
+msgid "friends/card/empty/promo/description"
+msgstr "您每天可從他們的村鎮收集每種類型的資源多達各 %(value)s 單位。"
+
+msgid "friends/card/empty/promo/title"
+msgstr "新增更多好友！"
+
+msgid "friends/card/moveToHangar"
+msgstr "前往好友的村鎮"
+
+msgid "friends/card/resourcesCollected"
+msgstr "好友收集的資源"
+
+msgid "friends/card/visited"
+msgstr "好友訪問您村鎮的次數"
+
+msgid "friends/failure/message"
+msgstr "更新您的好友村鎮清單時發生錯誤。若錯誤仍持續，請再次載入此頁面或稍後再回來檢視。"
+
+msgid "friends/failure/title"
+msgstr "更新清單時發生錯誤"
+
+msgid "friends/glade/welcomeText"
+msgstr "歡迎來到 {{@ style (color $color)}}{{friendName}}{{/}} 的村鎮：{{@ style (color $color)}}{{hangarName}}{{/}}"
+
+msgid "friends/header/best"
+msgstr "摯友人數：{{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}} / {{total}}"
+
+msgid "friends/header/friends"
+msgstr "好友：{{amount}}"
+
+msgid "friends/hint"
+msgstr "以 {{icon}} 標記您的摯友。您每天可從每名摯友收集一次資源，該名摯友將不會有任何損失。您可變更摯友名單。"
+
+msgid "friends/info/banner"
+msgstr "僅會顯示已經命名村鎮且正在參與 2027 節日大作戰活動的好友。更新好友名單可能需要至多 30 分鐘。"
+
+msgid "friends/loading/message"
+msgstr "更新您的好友名單中..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "若您與一名玩家在戰鬥中合作愉快，您可在戰鬥結果畫面將該名玩家加入到您的好友名單。"
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "您可在公會中找到志同道合的玩家，並將對方加入到您的好友名單。"
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "好友將幫助您每天收集每種類型的資源多達各 %(value)s 單位。"
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "若您與另一名玩家在裝甲排中合作愉快，您可將對方加入到好友名單以保持聯繫。"
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "您可在遊戲中搜尋對方暱稱來將該名玩家加入到好友名單。您可在社群網站或論壇查詢暱稱。"
+
+msgid "friends/noFriends/title/battle"
+msgstr "於戰鬥結果畫面"
+
+msgid "friends/noFriends/title/clan"
+msgstr "於公會"
+
+msgid "friends/noFriends/title/common"
+msgstr "尋找您的好友！"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "於裝甲排"
+
+msgid "friends/noFriends/title/social"
+msgstr "從社群網路"
+
+msgid "friends/search/backToList"
+msgstr "回到名單"
+
+msgid "friends/search/found"
+msgstr "已找到：{{count}}"
+
+msgid "friends/search/notFound"
+msgstr "找不到此名稱的好友。"
+
+msgid "friends/search/placeholder"
+msgstr "搜尋好友"
+
+msgid "friends/title"
+msgstr "從您摯友的村鎮收集資源"
+
+msgid "friends/tooltip/clear"
+msgstr "清除"
+
+msgid "friends/tooltip/search"
+msgstr "搜尋"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "您每天可從每名摯友各收集一次額外資源。\n\n這不會減少您摯友可收集的資源數量。您可變更摯友名單。"
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "您僅能進入參與節日大作戰的好友村鎮。\n\n要參與活動，您的好友應登入遊戲並為村鎮選擇名稱。"
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "您無法標記超過 {{@ style (color $color)}}{{count}} 名摯友。{{/}}取消標記一名摯友來標記另一名。"
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "您已收集今年可從此名摯友的村鎮中收集的所有資源。"
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "標記可移除於 {{timer}}"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "將好友標記為摯友。"
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "從摯友中移除。"
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "戰鬥中"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "離線"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "上線"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "您可從此名摯友的村鎮收集更多資源，尚需等待 {{timer}}"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "史蒂夫\n要務"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "節日大作戰\n挑戰"
+
+msgid "friendsChallenge/title"
+msgstr "{{@ style (color $color)}}{{friendName}}{{/}} 在活動中的進度"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "獲得\n代幣"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "使用\n代幣"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "前往購買"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "有許多不同種類的禮物。\n祝您好運！"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "購買方式"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "代幣越多，禮物越多！"
+
+msgid "giftMachine/error"
+msgstr "錯誤"
+
+msgid "giftMachine/errorType"
+msgstr "進行操作時發生錯誤。"
+
+msgid "giftMachine/hint"
+msgstr "雙擊紅色按鈕或按兩下空白鍵來跳過動畫。"
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "獲得禮物"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "獲得代幣"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "點擊紅色圓按鈕"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "前往要務"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "完成所有史蒂夫要務"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "達到歡樂氣氛 {level}&nbsp;級"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "購買代幣的條件"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "前往村鎮"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "您可透過完成節日大作戰挑戰任務，或提升村鎮的歡樂氣氛等級來獲得代幣作為獎勵。"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "獲得代幣作為獎勵"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}} 租用戰鬥場數：{{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}} 租用天數：{{days}}"
+
+msgid "giftMachine/retry"
+msgstr "再次點擊紅色圓按鈕。"
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "繼續"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "回到車庫"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "在車庫中檢視"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s 租用戰鬥場數：%(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s 租用天數：%(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "每枚 {{icon}} {{@ style (color $color)}}代幣{{/}}可能讓您獲取其中一個物品且機率如下所示："
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "使用代幣來啟用禮物發放機。每一枚代幣可兌換一個禮物。"
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "您可透過完成節日大作戰挑戰任務，或提升村鎮的歡樂氣氛等級來獲得代幣作為獎勵。"
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "可用代幣"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "禮物發放機代幣"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "購買"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "取消"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "由於技術性問題而暫時無法購買。請稍後再試。"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "暫時無法購買"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "購買中..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "購買時發生錯誤。請稍後再試。"
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "費用：{{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "要購買 {{@ style (color $color)}}{{amount}}{{/}} 枚禮物發放機代幣？"
+msgstr[1] "要購買 {{@ style (color $color)}}{{amount}}{{/}} 枚禮物發放機代幣？"
+msgstr[2] "要購買 {{@ style (color $color)}}{{amount}}{{/}} 枚禮物發放機代幣？"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "購買休閒用品，說不定能就此找到您的新嗜好。"
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "購買節日纜車，讓您的村鎮更添魔幻色彩。"
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "購買精緻的刺繡圈，最適合用來在今年冬天放鬆身心。"
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "購買玩具雪人，作為您村鎮的節日夥伴。"
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "購買品味獨具的點綴配件，來搭配任何服裝。"
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "購買經典玩具車：最適合塞入聖誕襪的節日禮物。"
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "購買節日電車，讓您的村鎮更具魔幻氣氛。"
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "購買經典城市點心，為行程不間斷的一天補充能量。"
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "購買雕塑工具來創作冰冷的藝術品。"
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "購買節日燈串，為您的村鎮帶來溫馨的光芒。"
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "購買建築模型套組，打造您專屬的節日模型。"
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "購買摩天輪，飽覽您節日村鎮的無敵美景。"
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "購買電影攝影機來捕捉這個季節最難忘的時刻。"
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "購買單口喜劇套組，開始練習您最有梗的笑話。"
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "購買這套水彩用具，踏入美好的藝術世界。"
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "購買調查工具，查明每個謎團的真相。"
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "購買復古服飾與隨身聽，重溫美好舊時光。"
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "購買玩具火車，與您的村鎮全速駛向佳節。"
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "購買化學實驗套組，準備進行一些爆炸性的實驗。"
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "購買品味獨具的點綴配件，來搭配任何服裝。"
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "成功！您的嘉賓獲得了珍藏物品。"
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "休閒娛樂用品"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "纜車"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "刺繡圈"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "玩具雪人"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "點睛之筆"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "玩具車"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "冬季電車"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "城市點心"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "冰雕工具"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "燈串"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "建築模型"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "摩天輪"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "電影攝影機"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "單口喜劇套組"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "水彩用具"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "調查工具"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "復古好物"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "玩具火車"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "化學實驗套組"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "點睛之筆"
+
+msgid "hangarNameDialog/accept"
+msgstr "儲存"
+
+msgid "hangarNameDialog/cancel"
+msgstr "取消"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "往後您將無法變更您村鎮的名稱。要儲存此名稱？"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "往後您將無法變更您村鎮的名稱。要儲存原名稱？"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "隨機名稱"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "儲存原名稱"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "儲存新名稱"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "您並未變更您村鎮的名稱"
+
+msgid "hangarNameView/title"
+msgstr "為您的村鎮選擇並儲存新名稱，或儲存原名稱。往後您無法變更名稱，因此務必慎選！"
+
+msgid "hangarNameView/welcome/description"
+msgstr "這是您村鎮的名稱。之後您可變更此名稱。"
+
+msgid "hangarNameView/welcome/title"
+msgstr "歡迎！"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "「%(name)s」標語"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "標語"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "「%(name)s」花樣"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "花樣"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "「%(name)s」勳章"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "「%(name)s」2D 風格"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "「%(name)s」3D 風格"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "全數完成"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "完成一個"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "少於 1 分鐘"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s 天 %(hours)s 小時"
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s 小時 %(minutes)s 分鐘"
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s 分鐘"
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "所有獎勵已獲得。"
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "還有 {{count}} 個"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "其他獎勵"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "選擇要套用折扣並購買的車輛。"
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "要務\n已完成%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "所有要務\n需依序完成"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "駕駛 IV–XI 階車輛在隨機戰鬥\n完成任務。"
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "史蒂夫"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "節日大作戰"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "要務"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "挑戰"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "完成要務來為嘉賓收集整套物品，並聽他們分享精彩故事！"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "史蒂夫的\n精彩故事"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "我們的嘉賓肯定會善加利用獲得的物品。"
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "開麥拉"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "史蒂夫等不及要分享的精彩故事。"
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "故事"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "持續加成："
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}} / {{totalValue}}%"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "可選擇的加成："
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "由於技術性問題而暫時無法購買。我們正在處理該問題。請稍後再試。"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "銀幣"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "自由經驗"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "乘員經驗"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "戰鬥經驗"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "完成此要務可獲得的經濟加成："
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "加成"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "完成 %(questsValue)s 個史蒂夫要務可獲得的最高加成"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "戰鬥中僅會啟用兩種加成：銀幣加成總是會啟用，經驗加成則必須{{@ style (color $color)}}在車庫中手動選擇{{/}}。"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "選擇的經驗加成會套用到階級與當前歡樂氣氛等級相同的車輛，也包括其他階級較低的車輛。此加成不適用於租用與加值車輛。"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "歡樂氣氛 X 級時，加成也將套用到 XI 階車輛。"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "套用加成"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "最高加成"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "暫時無法購買"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "#1：找到您的熱情{{br}}人生很有意思。我們就這樣在這顆古老的大石頭上，隨著它在浩瀚宇宙中飛馳。很多事情似乎都毫無道理，我們卻偏偏得在這片瘋狂中找出意義。{{br}}那我們該怎麼辦呢？妙就妙在這裡：想做什麼就做什麼。運動、畫畫、收集唱片；錄製真實犯罪節目、駕駛虛擬戰車。做些無關緊要的傻事也無妨。只要能讓您覺得活得起勁，那就不傻。{{br}}找到能讓您笑逐顏開的事，全心投入吧。喔對了，永遠別聽信任何人說您不適合做某件事。"
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "#7：順時而動{{br}}有時我們深陷於繁雜俗事，以至於忘了周遭的世界。我們非但沒有順應季節的更替，反而總想快它們一步。即使外面天寒地凍、夜色昏暗，我們仍試圖同時處理千頭萬緒，甚至連喘口氣的時間都沒有。{{br}}但動物在冬天會怎麼做呢？牠們會放慢節奏，待在窩裡，節省體力。這難道沒有給我們一些啟示嗎？{{br}}我們不必總是行色匆匆。改變一下步調對您有益。看一部溫馨的電影，培養一個讓您放鬆的愛好，玩一下節日大作戰。有些事情可以等到春天再說。"
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "#8：處變不驚{{br}}我對超級英雄沒什麼興趣。那非我所好。但真要說，我認為現實生活中能叫做超能力的，是當周遭所有人都驚慌失措時，還能保持冷靜。我明白，我們多少都有點不理性。有時情緒會戰勝理智。但並非總是如此。{{br}}下次有人失去理智，對您大吼大叫時，不妨先深吸一口氣。別被他們的恐慌感染。按照自己的步調行事。他們可能會覺得您瘋了；隨他們去吧。事實上，您將是全場最聰明的人。"
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "#9：表達自我{{br}}我一向很敬佩那些活出自我的人。就是那種在街上遇到時，會讓您心想「太酷了」的人。{{br}}您駕駛的車輛也應如此。它應該反映您的內心世界，展現您的個性，以及您所堅持的信念。您的腦海裡有無數奇思妙想。大膽一點，瘋狂一點。為您的戰車換上有趣的風格。盡情用各種方式表達自我，不必為做自己而感到不好意思。{{br}}您充滿活力、個性與獨特性。把這一切都藏在心裡未免太過可惜。"
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "#10：莫忘來處{{br}}人生中有很多事情是可以選擇的。朋友、工作、觀看的電影和玩的遊戲。但您無法選擇自己的出身。無論喜歡與否，您可以離開家鄉，但家鄉從未真正離開您。{{br}}無論走到哪裡，都帶著那個地方的印記。即使身處地球的另一端，您也會發現一些不起眼的事物能勾起您的回憶：街角熟食店飄來的現煮咖啡香、販售糖霜甜甜圈的麵包店、人行道書報攤旁的一疊報紙。{{br}}無論最終落腳何處，都別忘了您的來處。"
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "#11：塑造未來{{br}}您認為五年後的自己會是什麼樣子呢？我知道這是個令人頭疼的問題。就像在面試一份自己也不確定是否想要的工作時，可能會被問到的問題。但您終究還是得面對它。因為我們今天所做的決定，會塑造未來的自己。{{br}}別執著於第一次就把所有事情都做對，那會把您逼瘋。我曾飾演過不少把生活過得一團糟的角色，請姑且聽聽我的建議：未來的自己終究要由您來面對。既然如此，不妨試著讓未來的自己成為一個您願意與之相處的人。"
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "#12：執導人生{{br}}喜歡電影嗎？很好，因為您正身處其中。只是這部電影沒有劇本供您遵循，也沒有剪輯師替您剪掉不喜歡的片段。{{br}}因此您只能即興發揮。過程未必總是美好，或很愜意。您最終會得到一部類型混雜的作品：這裡有些動作場面，那裡有些喜劇元素，但願也會有一點浪漫情節。{{br}}但別忘了，這部電影的創作全由您主導。情節變得乏味了？不妨加入轉折，把故事帶往不同的方向。在這裡，您說了算。放眼望去，到處都有新的素材。您需要做的就是順其自然，盡情發揮。"
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "#2：全力以赴{{br}}聽著，如果您想精通某件事，就得對它有點瘋狂，著迷到連小細節都不放過。覺得自己有當單口喜劇演員的天分？那就把段子練到睡夢中都能脫口而出。喜歡戰車？那就打開「裝甲檢視」，對標準化角度樂此不疲地鑽研。{{br}}我當然有一半是在開玩笑。凡事還是要適可而止。但話說回來，興趣正是造就您的重要一部分。既然如此，為什麼不盡情擁抱它們呢？越是坦然、驕傲地展現自己的熱愛，就能從中收穫越多。"
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "#3：見微知著{{br}}並非每個人都會成為犯罪紀實節目的主持人，或是調查數十年懸案的私家偵探。我沒要您拿著放大鏡和筆記本，一頭栽進陰謀論的兔子洞裡。{{br}}但試著用更有條理的方式處理事情，這絕不是個壞主意。放慢腳步，多注意那些您平時可能忽略的細節。沒錯，即使在戰鬥中也是如此。睜大雙眼，在得出結論前權衡所有證據。您或許會對自己的發現感到訝異。"
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "#4：永保赤子之心{{br}}不管願不願意，人終究會變老。但年紀漸長，不代表心也得跟著老。那些在童年時期熱愛的事物，都是人生故事裡不可或缺的一部分。就這樣把它們拋下未免有些可惜。何必丟掉心中那份童真？{{br}}做自己從來沒有年齡限制。去做熱愛的事，穿喜歡的衣服。重拾那些曾經著迷的興趣，也勇敢嘗試從未接觸過的新事物。別害怕看起來有那麼一點傻氣。{{br}}誰要是叫您「成熟點、像個大人」，請他閃一邊去。反正，到頭來您一定玩得比他們開心。"
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "#5：探索不止{{br}}說來有趣，我們小時候似乎都是科學家，不是嗎？那些居家化學實驗器材，正好用來滿足我們與生俱來的好奇心。如果把這個跟那個混合，會發生什麼事？怎樣才能讓這東西爆炸？{{br}}隨著年齡增長，我們逐漸失去了那種好奇心和求知慾。但如果我們仍保有初心呢？{{br}}我不是要您變成什麼瘋狂科學家，在車庫裡建造生技實驗室。只需要保持好奇和開放的心態。當您開始將每一天都視為學習新事物的機會，生活就會變得有趣許多。"
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "#6：收放自如{{br}}遇見所愛的事物，全力以赴。但請記住，遺憾的是生活並不總是充滿歡聲笑語。總有一些事情必須時刻注意，也總有一些重要的決定您必須做出。{{br}}您會發現穿著得體對此有所幫助。一套得體的西裝、一只精美的腕錶，在翻領別上一朵花，為自己增添幾分風度。這些都會賦予您信心來應對生活中的任何挑戰。{{br}}重點是保持平衡。可以滑稽，玩玩遊戲，從簡單的事物中獲得樂趣。但也該知道何時應放下控制器，拿出認真的態度行事。"
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "完成史蒂夫要務來解鎖故事。"
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "下一個獎勵："
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "每天將開放一對全新任務。"
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "獎勵將在任務開放時揭曉。"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "選擇一輛 {{@ style (color $color)}}{{level}} 階{{/}}可研發車輛來套用 {{@ style (color $color)}}{{discount}} {{/}}銀幣折扣。"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "車輛的銀幣費用已調降 {{@ style (color $color)}}{{discount}}{{/}}。"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "選擇一輛 {{@ style (color $color)}}{{level}} 階{{/}}可研發車輛來套用 {{@ style (color $color)}}{{discount}} {{/}}銀幣折扣。"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "套用的折扣永久有效。"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "選擇車輛來套用折扣"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "已套用折扣至：{{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "{{tier}} 階車輛的 {{discount}} 折扣"
+
+msgid "infoPage/description"
+msgstr "節日遊戲活動將從 {{fromDate}}進行到 {{toDate}}。收集資源來裝飾並升級您溫馨的村鎮，完成每日任務或史蒂夫要務來獲得多項珍貴獎勵，提高您的經濟加成，並拜訪好友的村鎮。"
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "每個大箱子可能包含加值車輛、3D 風格、3D 配飾，或其他珍貴獎勵，也提供您金幣與資源作為禮物。"
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "每個大箱子可能包含加值車輛、3D 風格、3D 配飾，或其他珍貴獎勵，也提供您作為禮物的資源與其他實用物品。"
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "資源可透過完成每日任務來獲得，也能從自己或摯友的村鎮中收集，也可能從大箱子中開出。"
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "資源有各種用途，包括升級村鎮，完成嘉賓要務並獲得經濟加成。"
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "打開大箱子並獲得珍貴物品"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "從不同來源獲取資源"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "使用節日貨幣：資源"
+
+msgid "infoPage/toBuy"
+msgstr "前往購買"
+
+msgid "infoPage/toPortal"
+msgstr "活動詳情"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "前往活動"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "前往發放機"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "前往商店"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "前往獎勵"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "前往貓咪"
+
+msgid "levelUpView/additionalRewards"
+msgstr "您還獲得了："
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "歡樂氣氛等級已提升！"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "最高等級！"
+
+msgid "levelUpView/level"
+msgstr "%(level)s 級"
+
+msgid "levelUpView/okButton/default"
+msgstr "了解！"
+
+msgid "levelUpView/okButton/level1"
+msgstr "前往車庫"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "還有 %(count)s 個"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "已獲得 {level} 階節日大作戰車輛車位"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "已解鎖節日大作戰商店！"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "完成費迪南任務來獲取各種獎勵，並購買費迪南組合包來獲得還要更好的物品，還能送特殊禮物給費迪南。"
+
+msgid "levelUpView/rewards/level"
+msgstr "%(level)s 級"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "貓咪費迪南"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "達到 {{level}}的禮物"
+
+msgid "levelUpView/rewards/title"
+msgstr "恭喜！"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "在村鎮中升級聖誕樹、園遊會、裝置藝術以提升歡樂氣氛等級。您可使用水晶石與綠寶石來進行升級。"
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "尚未達到此歡樂氣氛等級"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "招募"
+
+msgid "levelsRewards/tankWoman"
+msgstr "女性乘員"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "節日大作戰車輛"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)sx%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "x%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "特殊帳號狀態能帶給您\n更多的銀幣與經驗，並且提供\n額外的選項。"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "《戰車世界》加值帳號天數：%(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "將手中資源轉換為您需要的資源。"
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "資源轉換器"
+
+msgid "marketplace/banner"
+msgstr "購買組合包無次數限制。重溫往年套組，並額外獲得幾組您最愛的自訂要素！"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "要購買「%(name)s」？"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "購買"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "取消"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "總共："
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "由於技術性問題而暫時無法購買。請稍後再試。"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "暫時無法購買"
+
+msgid "marketplace/kit/button/buy"
+msgstr "購買"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "前往風格"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "在 %(year)s 年提升歡樂氣氛等級的獎勵。此組合包可能內有風格。\n\n套用的首次購買折扣與在 %(year)s 節日大作戰達到的歡樂氣氛等級有關（I 級除外）。"
+
+msgid "marketplace/kit/description/Bro"
+msgstr "在 %(year)s 年於摯友的村鎮收集資源的獎勵。此組合包可能內有風格、花樣與標語。\n\n套用的首次購買折扣與先前獲得的獎勵數量有關。"
+
+msgid "marketplace/kit/description/Cat"
+msgstr "在 %(year)s 年完成紅郡貓要務的獎勵。此組合包可能內有風格、花樣與標語。\n\n套用的首次購買折扣與已獲得的獎勵數量有關。"
+
+msgid "marketplace/kit/description/Dog"
+msgstr "在 %(year)s 節日大作戰打開查菲犬寶袋的獎勵。此組合包可能內有 2D 風格、花樣或標語。\n\n套用的首次購買折扣與先前獲得的獎勵數量有關。"
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "在 %(year)s 年於摯友的村鎮收集資源的獎勵。此組合包可能內有風格、花樣與標語。\n\n套用的折扣與先前獲得的獎勵數量有關。"
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "%(year)s 節日郵政的進度獎勵。此組合包可能內有風格、花樣與標語。\n\n套用的首次購買折扣與先前獲得的獎勵數量有關。"
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "%(year)s 節日大作戰的驚喜獎勵。內有 2D 風格。"
+
+msgid "marketplace/kit/description/default"
+msgstr "完成 %(year)s 收藏的獎勵。此組合包可能內有風格、花樣、標誌與標語。\n\n套用的首次購買折扣與先前獲得的獎勵數量有關。"
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "「裝飾品盒」風格組合包"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "「巧克力禮盒」風格組合包"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "「雪人同歡」風格組合包"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "節日來到"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "「人靠衣裝」風格組合包"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "「出自深淵」風格組合包"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "遊戲之夜"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "「貓咪肉球」風格組合包"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "「貓貓箱見歡」風格組合包"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "「茸茸貓」風格組合包"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "貓貓墨漬測驗"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "「鋼化玻璃」風格組合包"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "「薑餅裝甲」風格組合包"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "「胡桃鉗兵團」風格組合包"
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "「隔熱裝甲」風格組合包"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "「時刻警戒」風格組合包"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "「乖乖狗」風格組合包"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "美味骨頭"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "「沉重的禮物」風格組合包"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "「柑橘犀牛」風格組合包"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "「出生圖」風格組合包"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "「機器人偽裝」風格組合包"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "「童年時光」風格組合包"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "「兄弟情，堅如山」風格組合包"
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "「聖誕樹裝飾」花樣"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "「無盡的歡樂」花樣"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "「仙境」花樣"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "「超強戰車王牌」風格組合包"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "「活在毯下」風格組合包"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "「顆粒裝甲」風格組合包"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "「柑橘」風格組合包"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "「閃亮之夜」風格組合包"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "「櫻花瓣」風格組合包"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "「魔法熊貓」風格組合包"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "「可愛裝甲」風格組合包"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "「迎戰聖誕」風格組合包"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "「節日歡呼」風格組合包"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "完美包裝"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "「中國新年」風格組合包"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "「現代聖誕」風格組合包"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "「蘇聯新年」風格組合包"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "「傳統聖誕」風格組合包"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "已獲得"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "需達到歡樂氣氛 {{level}} 級\n才能購買"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "購買方式"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "組合包內容"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "費用"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "2023 歡樂氣氛進度"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "2024 歡樂氣氛進度"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "2025 歡樂氣氛進度"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "2026 歡樂氣氛進度"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "2024 摯友進度"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "2025 摯友進度"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "2026 摯友進度"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "2023 紅郡貓要務"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "2024 紅郡貓要務"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "2025 紅郡貓要務"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "2026 紅郡貓要務"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "2019 聖誕節收藏相簿"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "2020 聖誕節收藏相簿"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "2021 聖誕節收藏相簿"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "2022 聖誕節收藏相簿"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "2024 查菲犬任務"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "2025 查菲犬任務"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "2026 查菲犬任務"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "2019 魔幻收藏相簿"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "2020 魔幻收藏相簿"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "2021 魔幻收藏相簿"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "2022 魔幻收藏相簿"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "2023 摯友進度"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "2022 禮物發放系統"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "2020 大型裝飾品收藏相簿"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "2021 大型裝飾品收藏相簿"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "2022 大型裝飾品收藏相簿"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "2019 新年收藏相簿"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "2020 新年收藏相簿"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "2021 新年收藏相簿"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "2022 新年收藏相簿"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "2019 農曆新年收藏相簿"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "2020 農曆新年收藏相簿"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "2021 農曆新年收藏相簿"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "2022 農曆新年收藏相簿"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "2024 特殊聖誕禮物"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "2025 特殊聖誕禮物"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "2026 特殊聖誕禮物"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "2018 中國新年收藏相簿"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "2018 現代聖誕收藏相簿"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "2018 蘇聯新年收藏相簿"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "2018 傳統聖誕收藏相簿"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "尚未獲得組合包"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "達到歡樂氣氛 {level} 級以解鎖購買。"
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "歡樂氣氛進度"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "摯友進度"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "紅郡貓要務"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "聖誕節收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "查菲犬任務"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "魔幻收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "摯友進度"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "禮物發放系統"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "大型裝飾品收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "新年收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "農曆新年收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "特殊聖誕禮物"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "中國新年收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "現代聖誕收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "蘇聯新年收藏相簿"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "傳統聖誕收藏相簿"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "在 {{year}} 節日大作戰達到的歡樂氣氛等級：{{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "獲得的 {{collectionYear}}{{collectionName}}獎勵：{{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "此車輛需要修理。"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "所選車輛的自訂功能無法使用。"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "無法使用"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "此車輛正於戰鬥中。"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "此車輛正於戰術單位中。"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "沒有適合的車輛。"
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "資源不足"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "還需要："
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "在自己或摯友的村鎮中收集資源，也能在戰鬥中獲取，或從大箱子中開出。"
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "完成 2021 收藏的獎勵。"
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "完成 2022 收藏與節日郵政獎勵的獎勵。"
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "在 2023 節日大作戰完成活動進度與從摯友收集資源的獎勵。"
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "在 2024 節日大作戰完成活動進度與從摯友收集資源的獎勵。"
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "在 2025 節日大作戰完成活動進度與從摯友收集資源的獎勵。"
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "在 2026 節日大作戰完成活動進度與從摯友收集資源的獎勵。"
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "來自 2018–2021 年收藏的獎勵。"
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "在節日大作戰活動期間，開放給達到歡樂氣氛 {level} 級的玩家。"
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "您可在節日大作戰商店花費資源來購買先前年度活動的獎勵。"
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "節日大作戰商店中的特殊物品"
+
+msgid "masteryProgression/counter/title"
+msgstr "精通"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "收集 {{tokens}} 個精通印記來獲取用以購買精通獎勵的 {{discount}}% 折扣。"
+msgstr[1] "收集 {{tokens}} 個精通印記來獲取用以購買精通獎勵的 {{discount}}% 折扣。"
+msgstr[2] "收集 {{tokens}} 個精通印記來獲取用以購買精通獎勵的 {{discount}}% 折扣。"
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "收集 {{tokens}} 個精通印記來免費獲得精通獎勵。"
+msgstr[1] "收集 {{tokens}} 個精通印記來免費獲得精通獎勵。"
+msgstr[2] "收集 {{tokens}} 個精通印記來免費獲得精通獎勵。"
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "-{{discount}}% 折扣"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "折扣"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "詳情"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "查菲犬必須先來到您的村鎮，後續才能解鎖並收為寵物。\n\n升級您村鎮中的聖誕樹、園遊會或裝置藝術，藉此達到歡樂氣氛 II 級。"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "查菲犬要來了"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "芙蕾雅"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "已擁有"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "了解!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "取消"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "獲得更多金幣"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "在寵物小窩預覽"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "購買"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "寵物雖然無法直接參與戰鬥，但能讓您的車庫更有個人特色並帶來實用的經濟加成。哈士奇為每場戰鬥提供 +10% 戰鬥經驗加成，每天可用多達 10 次。"
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "收集 {{masterySealsForDiscount}} 個精通印記來獲取用以購買的折扣，或 {{masterySealsCountForFree}} 個精通印記來免費獲取寵物。您的寵物將永久留在您的車庫，就算活動結束後也不會消失。"
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "收集 {{masterySealsForDiscount}} 個精通印記來獲取用以購買的折扣，或{{masterySealsCountForFree}} 個精通印記來免費獲取風格。"
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "收集 {{masterySealsForDiscount}} 個精通印記來獲取用以購買的折扣，或{{masterySealsCountForFree}} 個精通印記來免費獲取車輛。"
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "哈士奇"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "收集精通印記"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "精通獎勵"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "車庫的新寵物"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "由於技術性問題而暫時無法購買。請稍後再試。"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "暫時無法購買"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "回到園遊會"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "回到聖誕樹"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "回到裝置藝術"
+
+msgid "maxLevelReached/description"
+msgstr "作為獎勵，您獲得了用來裝飾村鎮的裝飾品。這些裝飾品營造出溫馨的氣氛，且在活動結束前都會留在您的村鎮。"
+
+msgid "maxLevelReached/title/Fair"
+msgstr "園遊會等級已提升到 %(level)s。您已獲得 %(toysCount)s 個裝飾品與一個景色物件。"
+
+msgid "maxLevelReached/title/Fir"
+msgstr "聖誕樹等級已提升到 %(level)s。您已獲得 %(toysCount)s 個裝飾品與一個景色物件。"
+
+msgid "maxLevelReached/title/Installation"
+msgstr "裝置藝術等級已提升到 %(level)s。您已獲得 %(toysCount)s 個裝飾品與一個景色物件。"
+
+msgid "menu/backToFriendsList"
+msgstr "前往好友名單"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "點擊以返回好友名單。"
+
+msgid "menu/close"
+msgstr "前往車庫"
+
+msgid "menu/closeTooltip"
+msgstr "回到車庫"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "發放機率"
+
+msgid "messages/quotes"
+msgstr "「%(text)s」"
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "您好友村鎮的名稱。"
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "在整個活動期間，造訪您村鎮的好友將能見到您村鎮的獨特名稱。"
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "您村鎮的名稱"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "您好友村鎮的歡樂氣氛等級。"
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "前往外觀"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "前往車庫"
+
+msgid "notification/attached3D/description"
+msgstr "在外觀的「3D 配飾」區塊查看。"
+
+msgid "notification/attached3D/subtitle"
+msgstr "%(rarity)s 3D 配飾"
+
+msgid "notification/cityNameChanged"
+msgstr "村鎮名稱已儲存。"
+
+msgid "notification/cityNameChanged/error"
+msgstr "無法儲存村鎮名稱。請稍後再試。"
+
+msgid "notification/cityNameChanged/header"
+msgstr "恭喜！"
+
+msgid "notification/finish"
+msgstr "節日大作戰已結束，感謝您的參與，我們戰場上見！"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "已從 %(friendName)s 收集到資源！"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "進行操作時發生錯誤。"
+
+msgid "notification/friendService/disabled"
+msgstr "由於技術性問題而無法進入好友頁面。"
+
+msgid "notification/friendService/requestError"
+msgstr "進行操作時發生錯誤。"
+
+msgid "notification/fullCityName"
+msgstr "%(description)s%(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "您現在可購買禮物發放機代幣。"
+
+msgid "notification/giftMachine/available/button"
+msgstr "前往發放機"
+
+msgid "notification/giftMachine/available/header"
+msgstr "恭喜！"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "歡樂氣氛等級已達到：%(level)s/%(maxLevel)s。"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "已獲得獎勵！"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "箱子的操作暫時被中止。"
+
+msgid "notification/lootBox/suspend/header"
+msgstr "注意！"
+
+msgid "notification/marketplace/available/body"
+msgstr "已可在節日大作戰商店購買物品。"
+
+msgid "notification/marketplace/available/button"
+msgstr "前往商店"
+
+msgid "notification/marketplace/available/header"
+msgstr "恭喜！"
+
+msgid "notification/piggyBank/button/default"
+msgstr "了解！"
+
+msgid "notification/piggyBank/button/style"
+msgstr "前往風格"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "前往好友"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "已獲得摯友獎勵！"
+
+msgid "notification/piggyBank/title/single"
+msgstr "已獲得%(reward)s！"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "前往好友"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "收集資源"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "前往資源"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "加入些好友，他們將與您分享資源！"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "您錯過了一天，因此今天務必來收集更多資源！"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "想要每天收集每種類型的資源多達各 {{@ style (color $color)}}{{resourcesCount}}{{/}} 單位？"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "從 {{@ style (color $color)}} {{friendName}}{{/}} 收集每個類型的資源各 {{@ style (color $color)}} {{resourcesCount}} 單位{{/}}！"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "收集每種類型的資源各 {{@ style (color $color)}}{{resourcesCount}}{{/}} 單位！"
+
+msgid "notification/resume"
+msgstr "節日大作戰已恢復。"
+
+msgid "notification/rewardsReminder"
+msgstr "您有一些未使用的獎勵。別忘了在 3 月中旬前啟用它們！"
+
+msgid "notification/suspend"
+msgstr "節日大作戰暫時被中止。"
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "還有 %(amount)s 個"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "前往活動"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "歡樂氣氛等級已達到：{{@ style (color $color)}}{{level}}{{/}} / {{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "已完成節日大作戰挑戰的所有任務"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "節日大作戰挑戰任務已完成：{{@ style (color $color)}}{{completedAssignments}}{{/}} / {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "%(rarity)s 3D 配飾"
+
+msgid "notifications/challenge/label/discount"
+msgstr "%(level)s 階車輛的折扣"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "已完成所有{{guestName}}要務！"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "史蒂夫"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "{{guestName}}要務已完成：{{@ style (color $color)}}{{completedAssignments}}{{/}} / {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "前往箱子"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "「聖誕節箱子」已獲得！"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "「魔幻箱子」已獲得！"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "「新年箱子」已獲得！"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "「農曆新年箱子」已獲得！"
+
+msgid "notifications/mastery/title"
+msgstr "節日大作戰挑戰的「精通」已完成"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "費迪南任務{{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "已完成：{{@ style (color $color)}}{{current}}{{/}} / {{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "這是您的禮物：3D 配飾與更多內容"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "享受您的禮物：已獲得 %(amount)s 個「%(itemName)s」標語"
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "享受您的禮物：已獲得 %(amount)s 個「%(itemName)s」花樣"
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "享受您的禮物：已獲得「%(itemName)s」2D 風格"
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "前往費迪南"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "購買組合包以獲得較佳的獎勵與送給費迪南的物品。"
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "費迪南來了，還要帶給您驚喜！"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "可用代幣"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "在特殊禮物發放機使用代幣來兌換獎勵。"
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "透過完成節日大作戰挑戰任務或達到特定歡樂氣氛等級來獲取代幣。代幣可用來啟用禮物發放機。"
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "禮物發放機"
+
+msgid "percentageValue/default"
+msgstr "%(value)s%"
+
+msgid "percentageValue/withMinus"
+msgstr "-{{value}}%"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s%"
+
+msgid "petRewardView/buttonAccept"
+msgstr "了解!"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "前往寵物小窩"
+
+msgid "petRewardView/rewardDescription"
+msgstr "{{petName}}將為車庫增添一抹生機，讓您在戰鬥之餘，也能享受樂趣。\n獲取額外獎勵並解鎖獨特軼事！"
+
+msgid "petRewardView/title"
+msgstr "{{petName}}與您永久相伴！"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "節日大作戰挑戰"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "挑戰任務已完成"
+
+msgid "progress/default"
+msgstr "{{value}} / {{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "前往挑戰"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "購買"
+
+msgid "promoInfo/text"
+msgstr "完成節日大作戰挑戰任務，藉此免費將{{petName}}加入車庫並成為您的永久夥伴，或花費金幣購買。即便活動結束後，{{petName}}仍會留在您身邊。"
+
+msgid "promoInfo/title"
+msgstr "如何獲得"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "使用代幣來啟用禮物發放機。每一枚代幣可兌換一個禮物。"
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "經濟加成"
+
+msgid "randomResourceTooltip/description"
+msgstr "使用資源來完成嘉賓要務，提升聖誕樹、裝置藝術與園遊會等級，或用來進行其他操作。"
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "以下其中一種資源 {{@ style (color $color)}}{{value}} 單位{{/}}："
+
+msgid "randomResourceTooltip/title"
+msgstr "隨機資源"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "套用到整組乘員。研讀時，乘員書籍會為每名乘員提供 20,000 經驗。可藉由完成任務和參與遊戲活動獲得。"
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "技術指南在一場戰鬥期間有效，可用來提升已訓練歷練的訓練程度或啟用尚未訓練的歷練。"
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "套用到整組乘員。研讀時，乘員書籍會為每名乘員提供 100,000 經驗。可藉由參與遊戲活動獲得。"
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "技術指南在一場戰鬥期間提升安裝在車輛上之裝備的效率。"
+
+msgid "randomReward/description/randomHOToy"
+msgstr "裝飾品不會影響歡樂氣氛等級。活動結束前，您將能保留這些裝飾品，讓您的村鎮既美麗又溫馨。"
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "獲得隨機訓練手札來加速乘員訓練"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "獲得隨機乘員技術指南"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "獲得隨機訓練指南來加速乘員訓練"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "獲得隨機裝備技術指南"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "獲得聖誕樹、園遊會或裝置藝術的隨機裝飾品"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "隨機訓練手札"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "隨機乘員技術指南"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "隨機訓練指南"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "隨機裝備技術指南"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "隨機裝飾品"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "琥珀石"
+
+msgid "resource/type/ny_crystal"
+msgstr "水晶石"
+
+msgid "resource/type/ny_emerald"
+msgstr "綠寶石"
+
+msgid "resource/type/ny_iron"
+msgstr "鐵隕石"
+
+msgid "resourceBox/label/multiple"
+msgstr "領取獎勵"
+
+msgid "resourceBox/label/single"
+msgstr "領取獎勵"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "已獲得所有獎勵。"
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "您每天可以從 %(friendsCount)s 名摯友各收集一次額外\n資源。這不會減少他們可於各自村鎮中收集的資源數量。"
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "收集資源"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "點擊以檢視獎勵"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "您可藉由在摯友村鎮收集資源來獲得獎勵。"
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "從摯友村鎮收集資源可獲得的獎勵"
+
+msgid "resourceCollector/button/collect"
+msgstr "收集資源"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "標記為摯友"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "前往好友"
+
+msgid "resourceCollector/status/Available"
+msgstr "每天從您摯友的村鎮收集每種類型的資源各 {{@ style (color $color)}} {{collectAmount}} 單位{{/}}！"
+
+msgid "resourceCollector/status/Finished"
+msgstr "您已收集今年可從此名摯友村鎮中收集的所有資源！請查看獲得更多資源的其他方式。"
+
+msgid "resourceCollector/status/Limit"
+msgstr "您已有{{@ style (color $color)}}兩名摯友{{/}}。要從此名好友收集資源，在您的好友名單中將對方標記為摯友。"
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "可從中獲取額外資源的{{@ style (color $color)}}摯友人數{{/}}已達上限。您可在 {{icon}}{{@ style (color $color)}}{{timer}}{{/}}後於好友名單變更摯友選擇。"
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "要每天從這名好友的村鎮收集每種類型的資源各 {{@ style (color $color)}} {{collectAmount}} 單位{{/}}，先將對方標記為{{@ style (color $color)}}摯友{{/}}。"
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{icon}} 您可在 {{@ style (color $color)}}{{timer}}{{/}}後於摯友的村鎮收集每種類型的資源各 {{@ style (color $color)}} {{collectAmount}} 單位{{/}}。"
+
+msgid "resourceCollector/status/available"
+msgstr "收集每種類型的資源各 {{@ style (color $color)}} {{collectAmount}}{{/}} 單位！"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}} 錯過的天數：{{skippedDays}}。您除了可收集今天的 {{@ style (color $color)}} {{collectAmount}}{{/}} 單位，還可額外收集每種類型的資源各 {{@ style (color $color)}}{{collectAmountExtra}}{{/}} 單位！"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{icon}} 您可於 {{@ style (color $color)}}{{timer}}{{/}}後收集每種類型的資源各 {{@ style (color $color)}} {{collectAmount}}{{/}} 單位。"
+
+msgid "resourceCollector/status/finished"
+msgstr "您已收集今年可從村鎮中收集的所有資源！請查看獲得更多資源的其他方式。"
+
+msgid "resourceCollector/status/note"
+msgstr "這不會減少您摯友可收集的資源數量。"
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "您每天可收集每種類型的資源各 {{@ style (color $color)}}{{collectAmount}}{{/}} 單位。{{br}}要是您錯過一天或更多天，您下次可收集每種類型的資源各 {{@ style (color $color)}}{{collectAmountExtra}}{{/}} 單位。{{br}}資源補償僅限錯過的{{@ style (color $color)}}一天{{/}}。"
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "您已錯過一天或更多天，且並未收集資源。您今天可收集每種類型的資源各 {{@ style (color $color)}} {{collectAmountExtra}}{{/}} 單位。{{br}}一般情況下，每天可收集每種類型的資源各 {{@ style (color $color)}} {{collectAmount}}{{/}} 單位。"
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "您每天可收集每種類型的資源各 {{@ style (color $color)}}{{collectAmount}}{{/}} 單位。{{br}}要是您錯過一天或更多天，您下次可收集每種類型的資源各 {{@ style (color $color)}}{{collectAmountExtra}}{{/}} 單位。{{br}}資源補償僅限錯過的{{@ style (color $color)}}一天{{/}}。"
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "您已收集今年可從村鎮中收集的所有資源！{{br}}請查看獲得更多資源的其他方式。"
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "我們正在處理該問題。請稍後再試。"
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "收集資源"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "錯過天數的資源"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "資源將開放於 {{timer}}"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "收集資源"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "無法收集"
+
+msgid "resourceListTooltip/title"
+msgstr "各類型箱子的主要資源"
+
+msgid "resourceProgression/collectLabel"
+msgstr "已收集所有獎勵"
+
+msgid "resourceProgression/finalLabel"
+msgstr "已獲得所有獎勵"
+
+msgid "resourceProgression/label"
+msgstr "從摯友村鎮收集資源的次數"
+
+msgid "resourceTooltip/available"
+msgstr "可用"
+
+msgid "resourceTooltip/description"
+msgstr "每天收集"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "使用琥珀石來完成要務。"
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "使用水晶石來提升聖誕樹與裝置藝術的等級。"
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "使用綠寶石來提升園遊會與裝置藝術的等級。"
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "使用鐵隕石來完成要務。"
+
+msgid "resourceTooltip/forShop/description"
+msgstr "節日大作戰的暫時性遊戲內貨幣。使用資源來完成嘉賓要務，提升聖誕樹、裝置藝術與園遊會等級，或用來進行其他操作。"
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "每個箱子皆包含資源"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "要是您錯過一天或更多天，您下次將獲得更多琥珀石。"
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "要是您錯過一天或更多天，您下次將獲得更多水晶石。"
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "要是您錯過一天或更多天，您下次將獲得更多綠寶石。"
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "要是您錯過一天或更多天，您下次將獲得更多鐵隕石。"
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "我們正在處理該問題。請稍後再試。"
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "資料無法使用"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "轉換"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "取消"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "此操作由於技術性問題而暫時無法使用。請稍後再試。"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "無法轉換"
+
+msgid "resourcesConvertDialog/title"
+msgstr "要將 {{from}}轉換為 {{to}}？"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "轉換"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "您輸入的資源數量超過您現有的數量。"
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "轉換率：{{from}} 比 {{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "指定一個 {{@ style (color $color)}}{{multiple}} 之倍數{{/}}的數值來獲取所需資源數量的整數。非 {{multiple}}{{@ style (color $color)}} 之倍數的數值將自動{{/}}捨去尾數。"
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "指定一個 {{@ style (color $color)}}{{multiple}} 之倍數{{/}}的數值來花費所需資源數量的整數。非 {{multiple}}{{@ style (color $color)}} 之倍數的數值將自動{{/}}捨去尾數。"
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "前往大箱子"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "前往每日任務"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "在自己或摯友的村鎮中收集資源，也能在戰鬥中獲取，或從大箱子中開出。"
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "資源不足"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "您已選擇了初始資源。"
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "資源不足，無法轉換。"
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "花費"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "獲得"
+
+msgid "resourcesConvertPopover/title"
+msgstr "資源轉換器"
+
+msgid "reward/label/premiumDay"
+msgstr "《戰車世界》加值帳號天數"
+
+msgid "reward/label/premiumDays"
+msgstr "《戰車世界》加值帳號天數：%(count)s"
+
+msgid "reward/tmanToken"
+msgstr "乘員「%(name)s」"
+
+msgid "rewardKit/Christmas"
+msgstr "聖誕節"
+
+msgid "rewardKit/Fairytale"
+msgstr "魔幻"
+
+msgid "rewardKit/NewYear"
+msgstr "新年"
+
+msgid "rewardKit/Oriental"
+msgstr "農曆新年"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "購買與開箱暫時無法使用"
+
+msgid "rewardKit/buy"
+msgstr "購買"
+
+msgid "rewardKit/get"
+msgstr "獲得更多"
+
+msgid "rewardKit/name/premium"
+msgstr "大箱子"
+
+msgid "rewardKit/open"
+msgstr "前往箱子"
+
+msgid "rewardKit/unavailable"
+msgstr "暫時無法使用"
+
+msgid "rewardKit/upper/get"
+msgstr "獲得更多"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "達到{{@ style (color $color)}}歡樂氣氛 II 級{{/}}時加入您"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "完成費迪南任務後，費迪南將帶給您寶袋。您也可購買全新、獎勵內容更豐富的{{@ style (color $color)}}費迪南組合包{{/}}。"
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "可於總部中查看"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "貓咪朋友"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "費迪南"
+
+msgid "sackOwner/backLabel"
+msgstr "前往費迪南"
+
+msgid "sackOwner/empty/button"
+msgstr "前往村鎮"
+
+msgid "sackOwner/empty/description"
+msgstr "藉由升級村鎮中的聖誕樹、園遊會或裝置藝術，來達到歡樂氣氛 II 級。接著，費迪南將會帶著任務、獎勵及自訂要素來到這裡！"
+
+msgid "sackOwner/empty/title"
+msgstr "費迪南要來了"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "獲得增量組合包並為費迪南解鎖增量寶袋。"
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "獲得豪華組合包並為費迪南解鎖豪華寶袋。"
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "獲得終極組合包並為費迪南解鎖終極寶袋。"
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "獲得驚奇組合包並為費迪南解鎖驚奇寶袋。"
+
+msgid "sacksActionButtonWidget/title"
+msgstr "更多費迪南任務的獎勵"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "費迪南任務已完成：{{missionsCompleted}} / {{missionsTotal}}。\n稍後再來查看更多。"
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "已完成：{{missionsCompleted}} {{@ style (color $color)}}/ {{missionsTotal}} {{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "費迪南任務{{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr "完成一個費迪南任務後，您將獲得一個{{@ style (color $color)}}基本寶袋{{/}}。{{br}}點擊「購買」，藉此在完成費迪南任務後獲得更多珍貴獎勵。"
+
+msgid "sacksTooltip/description/level2"
+msgstr "完成一個費迪南任務後，您將獲得一個{{@ style (color $color)}}增量寶袋{{/}}。{{br}}點擊「購買」，藉此在完成費迪南任務後獲得更多珍貴獎勵。"
+
+msgid "sacksTooltip/description/level3"
+msgstr "完成一個費迪南任務後，您將獲得一個{{@ style (color $color)}}豪華寶袋{{/}}。{{br}}點擊「購買」，藉此在完成費迪南任務後獲得更多珍貴獎勵。"
+
+msgid "sacksTooltip/description/level4"
+msgstr "完成一個費迪南任務後，您將獲得一個{{@ style (color $color)}}終極寶袋{{/}}。{{br}}點擊「購買」，藉此在完成費迪南任務後獲得更多珍貴獎勵。"
+
+msgid "sacksTooltip/description/level5"
+msgstr "完成一個費迪南任務後，您將獲得一個{{@ style (color $color)}}驚奇寶袋{{/}}。{{br}}此寶袋內有完成一個費迪南任務後可獲取最珍貴的獎勵。欲知獎勵詳情，點擊寶袋的資訊按鈕。"
+
+msgid "sacksTooltip/title/level1"
+msgstr "基本寶袋"
+
+msgid "sacksTooltip/title/level2"
+msgstr "增量寶袋"
+
+msgid "sacksTooltip/title/level3"
+msgstr "豪華寶袋"
+
+msgid "sacksTooltip/title/level4"
+msgstr "終極寶袋"
+
+msgid "sacksTooltip/title/level5"
+msgstr "驚奇寶袋"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "您可透過完成節日大作戰挑戰任務，或提升村鎮的歡樂氣氛等級來獲得代幣作為獎勵。"
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "沒有可用的代幣"
+
+msgid "settings/Christmas"
+msgstr "聖誕節"
+
+msgid "settings/Fairytale"
+msgstr "魔幻新年"
+
+msgid "settings/NewYear"
+msgstr "新年"
+
+msgid "settings/Oriental"
+msgstr "農曆新年"
+
+msgid "settings/asian"
+msgstr "中國新年"
+
+msgid "settings/modernWestern"
+msgstr "現代聖誕"
+
+msgid "settings/soviet"
+msgstr "蘇聯新年"
+
+msgid "settings/traditionalWestern"
+msgstr "傳統聖誕"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "今天有 {{@ style (color $color)}}{{count}} 個{{/}}節慶組合包上架"
+msgstr[1] "今天有 {{@ style (color $color)}}{{count}} 個{{/}}節慶組合包上架"
+msgstr[2] "今天有 {{@ style (color $color)}}{{count}} 個{{/}}節慶組合包上架"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "您在 24 小時內可購買的節日組合包不得超過 %(maxCount)s 個"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "今天是活動的最後一天 — 您已獲得所有可獲取的節日組合包。"
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "您今天已獲得 %(maxCount)s 個節日組合包。上限將於 %(hours)s 小時 %(minutes)s 分鐘後重置。"
+
+msgid "shopOverlay/tooltip/title"
+msgstr "節日組合包購買"
+
+msgid "slotLockedTooltip/caption"
+msgstr "將此裝飾區提升為{{@ style (color $color)}}等級 {{level}}{{/}} 以解鎖此欄位。"
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "領取禮物時發生錯誤。暫時無法進行此操作。"
+
+msgid "surpriseBanner/active/description"
+msgstr "已可領取禮物"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "禮物即將來到"
+
+msgid "surpriseBanner/title"
+msgstr "向車長們祝賀！"
+
+msgid "surpriseGift/primaryButton"
+msgstr "在車庫中檢視"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "已新增 +%(value)s%% %(bonusName)s加成"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "銀幣"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "自由經驗"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "乘員經驗"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "戰鬥經驗"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "史蒂夫"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "已增加精通印記"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "已增加精通印記：%(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "已增加挑戰印記"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "已增加挑戰印記：%(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "已增加禮物發放機代幣"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "已增加禮物發放機代幣：%(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "已完成%(guest)s要務！"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "貓咪費迪南來了"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "享用您的禮物吧！"
+
+msgid "tabBar/Fair"
+msgstr "園遊會"
+
+msgid "tabBar/Fir"
+msgstr "聖誕樹"
+
+msgid "tabBar/FriendFair"
+msgstr "園遊會"
+
+msgid "tabBar/FriendFir"
+msgstr "聖誕樹"
+
+msgid "tabBar/FriendInstallation"
+msgstr "裝置藝術"
+
+msgid "tabBar/FriendResources"
+msgstr "資源"
+
+msgid "tabBar/FriendTown"
+msgstr "村鎮視角"
+
+msgid "tabBar/Installation"
+msgstr "裝置藝術"
+
+msgid "tabBar/Resources"
+msgstr "資源"
+
+msgid "tabBar/Town"
+msgstr "村鎮視角"
+
+msgid "tabBar/body/Fair"
+msgstr "升級園遊會以提升歡樂氣氛等級。"
+
+msgid "tabBar/body/Fir"
+msgstr "升級聖誕樹以提升歡樂氣氛等級。"
+
+msgid "tabBar/body/FriendFair"
+msgstr "由您好友裝飾的園遊會。"
+
+msgid "tabBar/body/FriendFir"
+msgstr "由您好友裝飾的聖誕樹。"
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "由您好友裝飾的裝置藝術。"
+
+msgid "tabBar/body/FriendResources"
+msgstr "從您摯友的村鎮收集資源並獲取獎勵。"
+
+msgid "tabBar/body/FriendTown"
+msgstr "欣賞您好友村鎮中裝飾物件的視角。"
+
+msgid "tabBar/body/Installation"
+msgstr "升級裝置藝術以提升歡樂氣氛等級。"
+
+msgid "tabBar/body/Resources"
+msgstr "收集資源來挺進節日大作戰的進度。"
+
+msgid "tabBar/body/Town"
+msgstr "升級您村鎮中的物件來提升歡樂氣氛等級。"
+
+msgid "tabBar/body/guestA"
+msgstr "完成史蒂夫要務以獲得獎勵，包括經濟加成。"
+
+msgid "tabBar/body/headquarters"
+msgstr "您將在總部見到所有嘉賓，以及他們已獲得的禮物。"
+
+msgid "tabBar/body/sackOwner"
+msgstr "完成費迪南任務以獲得更多獎勵。"
+
+msgid "tabBar/body/tournament"
+msgstr "完成特殊任務並獲得珍貴獎勵。"
+
+msgid "tabBar/guestA"
+msgstr "要務"
+
+msgid "tabBar/headquarters"
+msgstr "總部"
+
+msgid "tabBar/previous"
+msgstr "過往內容"
+
+msgid "tabBar/sackOwner"
+msgstr "費迪南"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "要務"
+
+msgid "tabBar/title/headquarters"
+msgstr "總部"
+
+msgid "tabBar/title/sackOwner"
+msgstr "費迪南"
+
+msgid "tabBar/title/tournament"
+msgstr "節日大作戰挑戰"
+
+msgid "tabBar/tournament"
+msgstr "挑戰"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value)%"
+
+msgid "tankSlot/tooltip/description"
+msgstr "您可為車位選擇一輛 V–X 階車輛（加值與租用車輛除外）。可選擇的車輛階級取決於歡樂氣氛等級。每個有車輛之車位的加成可手動選擇："
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "自由經驗"
+
+msgid "tankSlot/tooltip/header"
+msgstr "節日大作戰車位"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "活動期間啟用的最高銀幣加成，將於活動結束之後的一定期間內，持續在節日大作戰車輛上維持效用。"
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "乘員經驗"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "戰鬥經驗"
+
+msgid "titles/friendHangar"
+msgstr "好友的村鎮"
+
+msgid "titles/holidayOps"
+msgstr "節日大作戰"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "為聖誕樹、園遊會或裝置藝術增添隨機裝飾品。\n\n裝飾品不會影響歡樂氣氛等級。活動結束前，您將能保留這些裝飾品，讓您的村鎮既美麗又溫馨。"
+
+msgid "tooltip/randomHOToy/title"
+msgstr "隨機裝飾品"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "為您村鎮中的聖誕樹增添隨機顏色。\n\n裝飾品不會影響歡樂氣氛等級。活動結束前，您將能保留這些裝飾品，讓您的村鎮既美麗又溫馨。"
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "聖誕樹顏色"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s%%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "查看更多"
+
+msgid "tournament/arrowButton/opened"
+msgstr "顯示較少"
+
+msgid "tournament/backLabel"
+msgstr "前往挑戰"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "裝飾品等級"
+
+msgid "triggerHints/DecorationZones"
+msgstr "提升裝飾區\n等級！"
+
+msgid "triggerHints/Marketplace"
+msgstr "可無限次數\n購買組合包"
+
+msgid "triggerHints/Resources"
+msgstr "收集資源！"
+
+msgid "triggerHints/guestA"
+msgstr "完成要務！"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "提升裝飾區\n等級！"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "收集資源！"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "完成要務！"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "完成任務！"
+
+msgid "triggerHints/tournament"
+msgstr "完成任務！"
+
+msgid "upgrade/title/fair"
+msgstr "提升園遊會等級至 %(level)s"
+
+msgid "upgrade/title/fir"
+msgstr "提升聖誕樹等級至 %(level)s"
+
+msgid "upgrade/title/installation"
+msgstr "提升裝置藝術等級至 %(level)s"
+
+msgid "upgrade/title/notEnough"
+msgstr "資源不足"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "顯示/隱藏節日大作戰風格，於套用的自訂要素之上。隱蔽性加成將不會累加。"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "顯示/隱藏節日大作戰風格，於套用的自訂要素之上。隱蔽性加成將不會累加。"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "節日大作戰風格"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "節日大作戰風格"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "沒有適合的車輛。已獲得所有可研發的 {{level}} 階車輛。"
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "國家"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "類型"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "取消"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "選擇"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "找不到符合條件的適合車輛。"
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "選擇 {{level}} 階車輛來套用 {{@ style (color $color)}}{{discount}}% 銀幣折扣{{/}}。清單中不會顯示已套用相同或更高折扣的車輛。"
+
+msgid "vehicleDiscountPopover/title"
+msgstr "選擇一輛 {{level}} 階車輛"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "此車輛分支通往："
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s%%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "每個已解鎖車位的加成可手動選擇。"
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "自由經驗"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "提升您的歡樂氣氛等級，來為車位選擇更高階級的車輛。"
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "或"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "乘員經驗"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "戰鬥經驗"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s–%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "您可為車位選擇一輛 V–X 階車輛。可選擇的車輛階級取決於歡樂氣氛等級。"
+
+msgid "vehiclesView/subtitle"
+msgstr "選擇任何車輛（加值與租用車輛除外）並在隨機戰鬥獲得選擇的經驗加成。"
+
+msgid "vehiclesView/title"
+msgstr "節日大作戰車輛"
+
+msgid "widget/description"
+msgstr "您有三個可裝飾的物件。每個物件有五個等級。要升級物件，可使用 {{@class $nowrap}}{{crystalIcon}} 水{{/}}晶石與 {{@class $nowrap}}{{emeraldIcon}} 綠{{/}}寶石資源。升級物件可提升歡樂氣氛等級。"
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "總是啟用。可在完成史蒂夫要務後提高數值。"
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "銀幣加成"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "完成史蒂夫要務可讓您累積經濟加成，藉此從每場戰鬥獲得銀幣與自選經驗類型的加成。"
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "經濟加成"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "或"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "將歡樂氣氛提升至 {{@ style (color $color)}}{{level}} 級{{/}}"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "選擇一輛{{@ style (color $color)}}階級不高於歡樂氣氛等級{{/}}的車輛。"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "歡樂氣氛 X 級時，加成也將套用到 XI 階車輛。"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "經驗加成不可用"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "加成無法套用到{{@ style (color $color)}}加值{{/}}與{{@ style (color $color)}}租用車輛{{/}}。"
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "可自選的經驗類型加成（三選一）。"
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "會套用到階級等於或低於歡樂氣氛等級的車輛。可透過完成史蒂夫要務來提高數值。"
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "歡樂氣氛 X 級時，加成也將套用到 XI 階車輛。"
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "經驗加成"
+
+msgid "widget/menu/challenge/body"
+msgstr "完成節日大作戰挑戰或史蒂夫要務以獲取珍貴獎勵，其中包括經濟加成。"
+
+msgid "widget/menu/challenge/header"
+msgstr "任務"
+
+msgid "widget/menu/challenge/title"
+msgstr "任務"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "追蹤您摯友在節日大作戰中的嘉賓要務進度。"
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "好友的總部"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "好友的總部"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "從您摯友的村鎮收集資源，並追蹤他們在節日大作戰活動的進度。"
+
+msgid "widget/menu/friendGlade/header"
+msgstr "好友的村鎮"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "好友的村鎮"
+
+msgid "widget/menu/friends/body"
+msgstr "從您摯友的村鎮收集資源，並追蹤他們在節日大作戰活動的進度。"
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "由於技術性問題，目前無法進入好友頁面。"
+
+msgid "widget/menu/friends/header"
+msgstr "好友"
+
+msgid "widget/menu/friends/title"
+msgstr "好友"
+
+msgid "widget/menu/gift/title"
+msgstr "發放機"
+
+msgid "widget/menu/glade/body"
+msgstr "升級您村鎮中的物件來提升歡樂氣氛等級。"
+
+msgid "widget/menu/glade/header"
+msgstr "村鎮"
+
+msgid "widget/menu/glade/title"
+msgstr "村鎮"
+
+msgid "widget/menu/info/body"
+msgstr "節日大作戰的詳細資訊。"
+
+msgid "widget/menu/info/header"
+msgstr "關於活動"
+
+msgid "widget/menu/marketplace/body"
+msgstr "購買往年節日大作戰活動的獎勵。"
+
+msgid "widget/menu/marketplace/header"
+msgstr "節日大作戰商店"
+
+msgid "widget/menu/marketplace/title"
+msgstr "商店"
+
+msgid "widget/menu/rewards/body"
+msgstr "提升歡樂氣氛等級的獎勵清單。"
+
+msgid "widget/menu/rewards/header"
+msgstr "獎勵"
+
+msgid "widget/menu/rewards/title"
+msgstr "獎勵"
+
+msgid "widget/rewardsButton/label"
+msgstr "等級獎勵"
+
+msgid "widget/title"
+msgstr "歡樂氣氛"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "重新命名"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "您可為您的村鎮選擇並儲存新名稱，或儲存原名稱。"
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "變更您的村鎮名稱"
+
+msgid "widgetTooltip/level"
+msgstr "氣氛等級"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints} – {finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "氣氛點數"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "歡樂氣氛等級"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "提升歡樂氣氛等級以獲得珍貴獎勵。"

@@ -4,26 +4,30 @@ from BWUtil import AsyncReturn
 from constants import ROLE_TYPE
 from frameworks.wulf import ViewSettings, WindowLayer
 from gui.Scaleform.Waiting import Waiting
+from gui.Scaleform.daapi.view.lobby.store.browser.shop_helpers import getPlayerSeniorityAwardsUrl
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
 from gui.game_control.seniority_awards_controller import VehicleSelectionState, VehiclesForSelectionState, SELECT_REWARD_TIMEOUT
 from gui.impl import backport
 from gui.impl.auxiliary.rewards_helper import getRewardTooltipContent, getSeniorityAwardsVehicles
 from gui.impl.backport import createTooltipData
 from gui.impl.gen import R
+from gui.impl.gen.view_models.views.lobby.seniority_awards.enums import ShopOnOpenState
 from gui.impl.gen.view_models.views.lobby.seniority_awards.seniority_awards_tooltip_constants import SeniorityAwardsTooltipConstants
 from gui.impl.gen.view_models.views.lobby.seniority_awards.seniority_awards_vehicle_model import SeniorityAwardsVehicleModel
 from gui.impl.gen.view_models.views.lobby.seniority_awards.seniority_awards_vehicles_view_model import SeniorityAwardsVehiclesViewModel, ViewState
 from gui.impl.lobby.common.vehicle_model_helpers import fillVehicleModel
 from gui.impl.lobby.common.view_wrappers import createBackportTooltipDecorator
 from gui.impl.lobby.platoon.platoon_helpers import removeNationFromTechName
-from gui.impl.lobby.seniority_awards.seniority_awards_helper import getVehicleCD, showVehicleSelectionTimeoutError, showVehicleSelectionMultipleTokensError, getRewardCategoryForUI
+from gui.impl.lobby.seniority_awards.seniority_awards_helper import getVehicleCD, showVehicleSelectionTimeoutError, showVehicleSelectionMultipleTokensError, getRewardCategoryForUI, isWelcomeScreenNeeded, markWelcomeScreenShown
 from gui.impl.lobby.seniority_awards.seniority_awards_sounds import SENIORITY_REWARD_SOUND_SPACE
 from gui.impl.lobby.seniority_awards.tooltip.seniority_awards_tooltip import SeniorityAwardsTooltip
 from gui.impl.lobby.tooltips.vehicle_role_descr_view import VehicleRolesTooltipView
 from gui.impl.pub import ViewImpl
 from gui.impl.pub.lobby_window import LobbyNotificationWindow
 from gui.shared import event_dispatcher
+from gui.shared.event_dispatcher import showShop
 from gui.shared.gui_items.Vehicle import Vehicle
+from gui.shared.system_factory import collectSeniorityVehicleViewClass
 from helpers import dependency
 from skeletons.gui.game_control import ISeniorityAwardsController
 from skeletons.gui.lobby_context import ILobbyContext
@@ -33,6 +37,7 @@ from uilogging.seniority_awards.loggers import VehicleSelectionErrorNotification
 from wg_async import wg_async, wg_await, BrokenPromiseError, AsyncScope, AsyncEvent, TimeoutError
 _logger = logging.getLogger(__name__)
 _SENIORITY_VEHICLES_ORDER = (
+ b'germany:G205_Jagdpanzer_7_Pfanne',
  b'uk:GB156_Black_Prince_II',
  b'uk:GB146_Gabler_s_Destroyer',
  b'germany:G170_PzKpfwIV_Ausf_F2',
@@ -67,6 +72,7 @@ class SeniorityRewardVehiclesView(ViewImpl):
         self.__vehicles = []
         self.__selectedVehicleId = b''
         self.__state = None
+        self._isInitialFlow = False
         self.__scope = AsyncScope()
         self.__vehicleSelectionQuestCompletedEvent = AsyncEvent(scope=self.__scope)
         self.__vehicleSelectionQuestId = b''
@@ -75,30 +81,6 @@ class SeniorityRewardVehiclesView(ViewImpl):
     @property
     def viewModel(self):
         return self.getViewModel()
-
-    @wg_async
-    def __selectVehicleReward(self, vehicleRewardId):
-        if self.__seniorityAwardsCtrl.isVehicleSelectionAvailable:
-            self.__vehicleSelectionQuestId = vehicleRewardId
-            token = self.__seniorityAwardsCtrl.claimVehicleRewardTokenPattern.format(id=vehicleRewardId)
-            BigWorld.player().requestSingleToken(token)
-            try:
-                try:
-                    yield wg_await(self.__vehicleSelectionQuestCompletedEvent.wait(), timeout=SELECT_REWARD_TIMEOUT)
-                    result = VehicleSelectionState.RECIEVED
-                except TimeoutError:
-                    result = VehicleSelectionState.SELECTION_FAILED
-                except BrokenPromiseError:
-                    _logger.debug(b'%s has been destroyed before %s completed', self, self.__seniorityAwardsCtrl.vehicleSelectionQuestPattern.format(id=self.__vehicleSelectionQuestId))
-                    result = VehicleSelectionState.SELECTION_FAILED
-
-            finally:
-                self.__vehicleSelectionQuestId = b''
-
-        else:
-            result = VehicleSelectionState.HAS_CLIENT_TOKENS
-        raise AsyncReturn(result)
-        return
 
     @createBackportTooltipDecorator()
     def createToolTip(self, event):
@@ -117,85 +99,8 @@ class SeniorityRewardVehiclesView(ViewImpl):
             return SeniorityAwardsTooltip(str(self.viewModel.getCategory()), self.viewModel.getMaxCategory(), self.__seniorityAwardsCtrl.yearsInGame)
         return getRewardTooltipContent(event, self.__getBackportTooltipData(event))
 
-    def _onLoading(self, vehicles, fromEntryPoint, *args, **kwargs):
-        super(SeniorityRewardVehiclesView, self)._onLoading(*args, **kwargs)
-        if not self.__seniorityAwardsCtrl.isVehicleSelectionAvailable and not vehicles:
-            _logger.error(b'Wrong data to show view')
-            return
-        with self.viewModel.transaction() as vm:
-            category = getRewardCategoryForUI()
-            vm.setCategory(category.lower())
-            vm.setMaxCategory(self.__seniorityAwardsCtrl.maxCategory)
-            vm.setFromEntryPoint(fromEntryPoint)
-            if self.__seniorityAwardsCtrl.isVehicleSelectionAvailable:
-                self.__state = ViewState.SELECTION
-                self.__setAvailableVehicles(vm)
-                vm.setAvailableRewardsCount(self.__seniorityAwardsCtrl.getVehiclesForSelectionCount)
-            else:
-                self.__state = ViewState.VIEW_REWARD
-                self.__updateVehicles(vehicles)
-                self.__setRewards(vm)
-            vm.setViewState(self.__state)
-        return
-
-    def _getEvents(self):
-        return ((self.viewModel.onMoreRewards, self.__handleOnMoreRewards),
-         (
-          self.viewModel.onGoToHangar, self.__handleShowHangar),
-         (
-          self.viewModel.onClose, self.__handleOnClose),
-         (
-          self.viewModel.onSelectVehicleReward, self.__handleOnSelectVehicleReward),
-         (
-          self.__seniorityAwardsCtrl.onUpdated, self.__onSettingsChange),
-         (
-          self.__seniorityAwardsCtrl.onVehicleSelectionChanged, self.__onVehicleSelectionChanged),
-         (
-          self.__seniorityAwardsCtrl.onQuestsReceived, self.__onQuestsReceived))
-
-    def _finalize(self):
-        self.__vehicles = []
-        self.__selectedVehicleId = b''
-        self.__vehicleSelectionQuestCompletedEvent.clear()
-        self.__scope.destroy()
-        super(SeniorityRewardVehiclesView, self)._finalize()
-        return
-
-    def __onQuestsReceived(self, *_, **__):
-        if self.__vehicleSelectionQuestId and not self.__vehicleSelectionQuestCompletedEvent.is_set() and self.__seniorityAwardsCtrl.isVehicleSelectionQuestCompleted(self.__vehicleSelectionQuestId):
-            self.__vehicleSelectionQuestCompletedEvent.set()
-        return
-
-    def __setRewards(self, viewModel):
-        vehiclesList = viewModel.getVehicles()
-        vehiclesList.clear()
-        for vehicleCD in self.__vehicles:
-            vehicleItem = self.__itemsCache.items.getItemByCD(vehicleCD)
-            vehicleModel = SeniorityAwardsVehicleModel()
-            fillVehicleModel(vehicleModel, vehicleItem)
-            vehiclesList.addViewModel(vehicleModel)
-
-        vehiclesList.invalidate()
-        return
-
-    def __setAvailableVehicles(self, viewModel):
-        vehiclesList = viewModel.getVehicles()
-        vehiclesList.clear()
-        availableVehicles = sorted(self.__seniorityAwardsCtrl.getAvailableVehicleSelectionRewards().items(), key=_sortVehiclesDict)
-        for vehicleId, vehicle in availableVehicles:
-            vehicleModel = SeniorityAwardsVehicleModel()
-            fillVehicleModel(vehicleModel, vehicle)
-            if vehicle.role == ROLE_TYPE.NOT_DEFINED:
-                vehicleModel.setRoleKey(b'')
-            vehName = removeNationFromTechName(vehicle.name)
-            vehicleModel.setDescription(backport.text(R.strings.seniority_awards.vehicle.dyn(vehName)()))
-            vehicleModel.setVehicleId(vehicleId)
-            vehiclesList.addViewModel(vehicleModel)
-
-        vehiclesList.invalidate()
-        return
-
-    def __getBackportTooltipData(self, event):
+    @staticmethod
+    def __getBackportTooltipData(event):
         tooltipId = event.getArgument(b'tooltipId')
         if tooltipId is None:
             return
@@ -217,6 +122,99 @@ class SeniorityRewardVehiclesView(ViewImpl):
                  True,
                  False))
             return
+
+    def _onLoading(self, vehicles, category=None, isInitialFlow=False, *args, **kwargs):
+        self._isInitialFlow = isInitialFlow
+        super(SeniorityRewardVehiclesView, self)._onLoading(*args, **kwargs)
+        if not self.__seniorityAwardsCtrl.isVehicleSelectionAvailable and not vehicles:
+            _logger.error(b'Wrong data to show view')
+            return
+        else:
+            showWelcomeScreen = isWelcomeScreenNeeded()
+            with self.viewModel.transaction() as vm:
+                if category is None:
+                    category = getRewardCategoryForUI()
+                vm.setCategory(category.lower())
+                vm.setMaxCategory(self.__seniorityAwardsCtrl.maxCategory)
+                vm.setYears(self.__seniorityAwardsCtrl.yearsInGame)
+                vm.setIsInitialFlow(self._getIsInitialFlow())
+                vm.setIsOtgRewardsAvailable(self._getIsOtgRewardsAvailable())
+                vm.setShowWelcomeScreen(showWelcomeScreen)
+                if self.__seniorityAwardsCtrl.isVehicleSelectionAvailable:
+                    self.__state = ViewState.SELECTION
+                    self.__setAvailableVehicles(vm)
+                    vm.setAvailableRewardsCount(self.__seniorityAwardsCtrl.getVehiclesForSelectionCount)
+                else:
+                    self.__state = ViewState.VIEW_REWARD
+                    self.__updateVehicles(vehicles)
+                    self.__setRewards(vm)
+                    self.__setCurrency(vm)
+                vm.setViewState(self.__state)
+            if showWelcomeScreen:
+                markWelcomeScreenShown()
+            return
+
+    def _getIsInitialFlow(self):
+        return self._isInitialFlow
+
+    def _getIsOtgRewardsAvailable(self):
+        return False
+
+    def _getEvents(self):
+        return (
+         (
+          self.viewModel.onMoreRewards, self.__handleOnMoreRewards),
+         (
+          self.viewModel.onGoToHangar, self.__handleShowHangar),
+         (
+          self.viewModel.onClose, self.__handleOnClose),
+         (
+          self.viewModel.onSelectVehicleReward, self.__handleOnSelectVehicleReward),
+         (
+          self.viewModel.onShopBtnClick, self.__onShopBtnClick),
+         (
+          self.__seniorityAwardsCtrl.onUpdated, self.__onSettingsChange),
+         (
+          self.__seniorityAwardsCtrl.onVehicleSelectionChanged, self.__onVehicleSelectionChanged),
+         (
+          self.__seniorityAwardsCtrl.onQuestsReceived, self.__onQuestsReceived))
+
+    def _finalize(self):
+        self.__vehicles = []
+        self.__selectedVehicleId = b''
+        self.__vehicleSelectionQuestCompletedEvent.clear()
+        self.__scope.destroy()
+        super(SeniorityRewardVehiclesView, self)._finalize()
+        return
+
+    def __setAvailableVehicles(self, viewModel):
+        vehiclesList = viewModel.getVehicles()
+        vehiclesList.clear()
+        availableVehicles = sorted(self.__seniorityAwardsCtrl.getAvailableVehicleSelectionRewards().items(), key=_sortVehiclesDict)
+        for vehicleId, vehicle in availableVehicles:
+            vehicleModel = SeniorityAwardsVehicleModel()
+            fillVehicleModel(vehicleModel, vehicle)
+            if vehicle.role == ROLE_TYPE.NOT_DEFINED:
+                vehicleModel.setRoleKey(b'')
+            vehName = removeNationFromTechName(vehicle.name)
+            vehicleModel.setDescription(backport.text(R.strings.seniority_awards.vehicle.dyn(vehName)()))
+            vehicleModel.setVehicleId(vehicleId)
+            vehiclesList.addViewModel(vehicleModel)
+
+        vehiclesList.invalidate()
+        return
+
+    def __setRewards(self, viewModel):
+        vehiclesList = viewModel.getVehicles()
+        vehiclesList.clear()
+        for vehicleCD in self.__vehicles:
+            vehicleItem = self.__itemsCache.items.getItemByCD(vehicleCD)
+            vehicleModel = SeniorityAwardsVehicleModel()
+            fillVehicleModel(vehicleModel, vehicleItem)
+            vehiclesList.addViewModel(vehicleModel)
+
+        vehiclesList.invalidate()
+        return
 
     def __updateVehicles(self, vehicles):
         self.__vehicles = getSeniorityAwardsVehicles(vehicles, sortKey=_vehiclesSortOrder)
@@ -240,6 +238,10 @@ class SeniorityRewardVehiclesView(ViewImpl):
             _logger.error(b'ShowHangar was called with invalid state - %s', self.__state)
         return
 
+    def __handleOnClose(self):
+        self.destroyWindow()
+        return
+
     @wg_async
     def __handleOnSelectVehicleReward(self, event):
         if self.__state == ViewState.SELECTION:
@@ -250,7 +252,7 @@ class SeniorityRewardVehiclesView(ViewImpl):
                 return
             self.__showWaiting()
             result = yield wg_await(self.__selectVehicleReward(self.__selectedVehicleId))
-            if result == VehicleSelectionState.RECIEVED:
+            if result == VehicleSelectionState.RECEIVED:
                 self.__state = ViewState.VIEW_REWARD_AFTER_SELECTION
                 vehicle = self.__seniorityAwardsCtrl.getVehicleSelectionQuestReward(self.__selectedVehicleId)
                 if vehicle:
@@ -273,8 +275,28 @@ class SeniorityRewardVehiclesView(ViewImpl):
             _logger.error(b"SelectVehicleRewardBtnClick was called with invalid state: '%s'", self.__state)
         return
 
-    def __handleOnClose(self):
-        self.destroyWindow()
+    @wg_async
+    def __selectVehicleReward(self, vehicleRewardId):
+        if self.__seniorityAwardsCtrl.isVehicleSelectionAvailable:
+            self.__vehicleSelectionQuestId = vehicleRewardId
+            token = self.__seniorityAwardsCtrl.claimVehicleRewardTokenPattern.format(id=vehicleRewardId)
+            BigWorld.player().requestSingleToken(token)
+            try:
+                try:
+                    yield wg_await(self.__vehicleSelectionQuestCompletedEvent.wait(), timeout=SELECT_REWARD_TIMEOUT)
+                    result = VehicleSelectionState.RECEIVED
+                except TimeoutError:
+                    result = VehicleSelectionState.SELECTION_FAILED
+                except BrokenPromiseError:
+                    _logger.debug(b'%s has been destroyed before %s completed', self, self.__seniorityAwardsCtrl.vehicleSelectionQuestPattern.format(id=self.__vehicleSelectionQuestId))
+                    result = VehicleSelectionState.SELECTION_FAILED
+
+            finally:
+                self.__vehicleSelectionQuestId = b''
+
+        else:
+            result = VehicleSelectionState.HAS_CLIENT_TOKENS
+        raise AsyncReturn(result)
         return
 
     @staticmethod
@@ -289,20 +311,39 @@ class SeniorityRewardVehiclesView(ViewImpl):
 
     def __updateModelAfterSelection(self):
         with self.getViewModel().transaction() as vm:
+            self.__setCurrency(vm)
             self.__setRewards(vm)
             vm.setViewState(self.__state)
+        return
+
+    def __setCurrency(self, viewModel):
+        currencyCount = self.__seniorityAwardsCtrl.getSACoin()
+        if currencyCount:
+            viewModel.setSpecialCurrencyCount(currencyCount)
+        viewModel.setShopOnOpenState(self.__getShopOnOpenState())
+        return
+
+    def __getShopOnOpenState(self):
+        if self.__needBlockShopTransition:
+            return ShopOnOpenState.NOT_AVAILABLE
+        if not self.__seniorityAwardsCtrl.isAvailable:
+            return ShopOnOpenState.DISABLED
+        return ShopOnOpenState.AVAILABLE
+
+    @property
+    def __needBlockShopTransition(self):
+        return not self.__seniorityAwardsCtrl.getSACoin()
+
+    def __onShopBtnClick(self):
+        if self.viewModel.getShopOnOpenState() == ShopOnOpenState.AVAILABLE:
+            showShop(getPlayerSeniorityAwardsUrl())
         return
 
     def __onSettingsChange(self):
         if self.__state == ViewState.SELECTION and (not self.__seniorityAwardsCtrl.isAvailable or not self.__seniorityAwardsCtrl.isVehicleSelectionAvailable):
             self.destroyWindow()
-        return
-
-    def __onVehicleForSelectionChanged(self):
-        if self.__state == ViewState.SELECTION:
-            with self.viewModel.transaction() as vm:
-                self.__setAvailableVehicles(vm)
-                vm.setAvailableRewardsCount(self.__seniorityAwardsCtrl.getVehiclesForSelectionCount)
+        with self.getViewModel().transaction() as vm:
+            vm.setShopOnOpenState(self.__getShopOnOpenState())
         return
 
     def __onVehicleSelectionChanged(self, state):
@@ -315,10 +356,22 @@ class SeniorityRewardVehiclesView(ViewImpl):
         _logger.error(b'Vehicle selection state is undefined %s', state)
         return
 
+    def __onVehicleForSelectionChanged(self):
+        if self.__state == ViewState.SELECTION:
+            with self.viewModel.transaction() as vm:
+                self.__setAvailableVehicles(vm)
+                vm.setAvailableRewardsCount(self.__seniorityAwardsCtrl.getVehiclesForSelectionCount)
+        return
+
+    def __onQuestsReceived(self, *_, **__):
+        if self.__vehicleSelectionQuestId and not self.__vehicleSelectionQuestCompletedEvent.is_set() and self.__seniorityAwardsCtrl.isVehicleSelectionQuestCompleted(self.__vehicleSelectionQuestId):
+            self.__vehicleSelectionQuestCompletedEvent.set()
+        return
+
 
 class SeniorityRewardVehiclesWindow(LobbyNotificationWindow):
-    __slots__ = ()
 
-    def __init__(self, viewID=None, vehicles=None, fromEntryPoint=True):
-        super(SeniorityRewardVehiclesWindow, self).__init__(content=SeniorityRewardVehiclesView(viewID, vehicles=vehicles, fromEntryPoint=fromEntryPoint), layer=WindowLayer.TOP_WINDOW)
+    def __init__(self, viewID=None, vehicles=None, category=None, isInitialFlow=False):
+        viewCls = collectSeniorityVehicleViewClass() or SeniorityRewardVehiclesView
+        super(SeniorityRewardVehiclesWindow, self).__init__(content=viewCls(viewID, vehicles=vehicles, category=category, isInitialFlow=isInitialFlow), layer=WindowLayer.TOP_WINDOW)
         return

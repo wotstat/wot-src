@@ -1858,6 +1858,15 @@ msgstr "輸送完了。%(res)s 工業資源を建造物 %(fromBuilding)s から�
 msgid "fortification/vacationSet"
 msgstr "拠点が中立状態を維持: %(vacationPeriod)s"
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "フリーEXPの蓄積が停止しました。"
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "「フリーEXP庫」の機能が停止"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "「フリーEXP庫」の機能がアンロック"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "この操作はご利用頂けません。"
 
@@ -3252,6 +3261,9 @@ msgstr "イベント「然るべき報酬」はメンテナンスのため一時
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "報酬の受け取り中にエラーが発生しました。一時的に操作を行うことができません。"
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "こちらの操作は一時的に利用できません。時間をおいて再度お試しください。"
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "報酬の受け取り中にエラーが発生しました。お手数ですがプレイヤーサポートにお問合せください。"

@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<FeatureName>one_time_gift</FeatureName>
+	<IsEnabled>True</IsEnabled>
+	<Personality>OneTimeGiftPersonality</Personality>
+	<EditorPersonality></EditorPersonality>
+	<Components>
+		<StaticComponents>
+			<OneTimeGiftAccountComponent></OneTimeGiftAccountComponent>
+		</StaticComponents>
+		<DynamicComponents></DynamicComponents>
+	</Components>
+	<Entities></Entities>
+	<ExternalComponents></ExternalComponents>
+</root>

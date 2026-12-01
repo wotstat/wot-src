@@ -139,6 +139,15 @@ msgstr "มอบให้กับผู้เล่นสำหรับกา
 msgid "15YearsOfService_descr"
 msgstr "คุณได้มาร่วมเล่นเกมนับตั้งแต่ %(regDate)s"
 
+msgid "16YearsOfService"
+msgstr "สำหรับ 16 ปีของการประจำการ"
+
+msgid "16YearsOfService_condition"
+msgstr "มอบให้กับผู้เล่นสำหรับการมีส่วนร่วมที่มีค่าอย่างมากกับวิวัฒนาการของ World of Tanks"
+
+msgid "16YearsOfService_descr"
+msgstr "คุณได้มาร่วมเล่นเกมนับตั้งแต่ %(regDate)s"
+
 msgid "BPReserveAchievement_4"
 msgstr "ความสำเร็จกำลังสำรองบัตรผ่านการรบ 4"
 
@@ -933,6 +942,21 @@ msgstr "คุณได้ปฏิบัติภารกิจทั้งห
 
 msgid "HE17A3_notification"
 msgstr "คุณได้ปฏิบัติภารกิจทั้งหมดของกิจกรรมฮัลโลวีน 2017 สำเร็จแล้ว!"
+
+msgid "HO27_AtmsphrLevel"
+msgstr "ประกายส่องแสง"
+
+msgid "HO27_AtmsphrLevel_condition"
+msgstr "• คุณสามารถเสริมบรรยากาศเฉลิมฉลองได้ด้วย การเพิ่มขั้นของประดับในหมู่บ้านของคุณ\n• มอบให้กับผู้เล่นทุกคนที่ได้บรรลุเงื่อนไขตามกำหนด ของช่วงปฏิบัติการวันหยุด 2027"
+
+msgid "HO27_AtmsphrLevel_descr"
+msgstr "เพิ่มระดับบรรยากาศเฉลิมฉลองให้ถึงระดับ X ด้วยการเข้าร่วมปฏิบัติการวันหยุด 2027"
+
+msgid "HO27_CelebChallenge"
+msgstr "ดั้งเดิมสุดเจ๋ง"
+
+msgid "HO27_CelebChallenge_descr"
+msgstr "มอบให้กับการปฏิบัติภารกิจจากสตีฟสำเร็จในช่วงปฏิบัติการวันหยุด 2027"
 
 msgid "LunarNY2026CN"
 msgstr "เหรียญมงคล"
@@ -2271,6 +2295,15 @@ msgstr "มอบให้กับผู้เล่นทุกคนที่
 
 msgid "grinch_medal_2026_descr"
 msgstr "ผ่านความก้าวหน้าการบุกฤดูหนาว"
+
+msgid "grinch_medal_2027"
+msgstr "ความบ้าคลั่งเทศกาล"
+
+msgid "grinch_medal_2027_condition"
+msgstr "มอบให้กับผู้เล่นทุกคนที่ผ่านเงื่อนไขตามที่กำหนดในช่วงกิจกรรมเกมพิเศษ"
+
+msgid "grinch_medal_2027_descr"
+msgstr "ผ่านสายความก้าวหน้ารูปแบบการบุกฤดูหนาวของช่วงปฏิบัติการวันหยุด 2027"
 
 msgid "guardsman"
 msgstr "องครักษ์ %(rank)s"

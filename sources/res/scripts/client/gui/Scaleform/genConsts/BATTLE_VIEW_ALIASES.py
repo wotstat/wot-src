@@ -127,3 +127,4 @@ class BATTLE_VIEW_ALIASES(object):
     BR_SHAMROCK_CONTROLLER = b'BRShamrockController'
     BR_SHAMROCK_SIDEBAR = b'ShamrockSideBar'
     BR_SHAMROCK_COLLECT = b'ShamrockCollect'
+    GRINCH_HUD = b'grinchHud'

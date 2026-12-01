@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "เปิดคลังเงินและทองแล้ว!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "คลังสกุลเงินเปิดแล้ว!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "การประมูล"
 
@@ -2276,7 +2279,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "ได้รับเหรียญฉลองครบรอบ"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "ค่าประสบการณ์อิสระที่ได้รับ"
+msgstr "ประสบการณ์อิสระที่ได้รับ"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
 msgstr "ได้รับทอง"
@@ -2541,6 +2544,9 @@ msgstr "ฐานที่มั่นของคุณประกาศสถ
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s หน่วยของทรัพยากรอุตสาหกรรมเพิ่มเข้าห้องเก็บศูนย์บัญชาการ"
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "คลังประสบการณ์ของคุณเต็มแล้ว คุณไม่สามารถสะสมประสบการณ์อิสระเพิ่มได้อีก"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "ไปยังกิจกรรม"

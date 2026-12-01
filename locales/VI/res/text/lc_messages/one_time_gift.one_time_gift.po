@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "added/attachment"
+msgstr "Đã thêm Phụ tùng 3D:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Đã thêm Nhiệm vụ x5 XP: %(amount)s"
+
+msgid "added/credits"
+msgstr "Bạc: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Đã thêm Bằng Đào tạo: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Đã thêm Nhiệm vụ x3 XP Kíp lái: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Trái phiếu: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Đã thêm tiền tệ:"
+
+msgid "added/emblem"
+msgstr "Đã thêm biểu tượng \"%(element_name)s\""
+
+msgid "added/equipment"
+msgstr "Đã thêm Thiết bị:"
+
+msgid "added/gold"
+msgstr "Vàng: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Đã thêm khẩu hiệu \"%(element_name)s\""
+
+msgid "added/medal"
+msgstr "Đã thêm huy chương \"%(element_name)s\""
+
+msgid "added/pm_token"
+msgstr "Đã thêm Chuỗi nhiệm vụ"
+
+msgid "added/premium"
+msgstr "Đã thêm Ngày tài khoản Premium WoT: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Đã thêm xe Premium:"
+
+msgid "added/projectionDecal"
+msgstr "Đã thêm đề-can \"%(element_name)s\""
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (cho %(days)s ngày)"
+
+msgid "added/slots"
+msgstr "Đã thêm Chỗ để xe:"
+
+msgid "added/style"
+msgstr "Đã thêm Kiểu mẫu 2D \"%(element_name)s\""
+
+msgid "added/universalManual"
+msgstr "Đã thêm Giáo trình Phổ dụng: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Đã thêm xe:"
+
+msgid "added/vehiclesRented"
+msgstr "Đã thêm xe Premium thuê:"
+
+msgid "addedCollector/badge"
+msgstr "Đã thêm %(element_name)s"
+
+msgid "addedCollector/medal"
+msgstr "Đã thêm huy chương \"%(element_name)s\""
+
+msgid "addedCollector/stripe"
+msgstr "Đã thêm lon tên \"%(element_name)s\""
+
+msgid "additionReward/title"
+msgstr "Cũng nhận được:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Huân chương: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Lon tên: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Cũng nhận được:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Rõ!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Chuỗi Nhiệm vụ"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "ĐÃ NHẬN THƯỞNG!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Thêm Quà!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "PHẦN THƯỞNG BONUS"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "ĐÃ&nbsp;NHẬN {gold_Open}XE PREMIUM{gold_Close}!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Rõ!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Thêm Quà!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Nhiều Xe Hơn!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Chọn Nhánh Khác"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Đến Cửa hàng"
+
+msgid "awards/branchReward/title"
+msgstr "ĐÃ NHẬN NHÁNH!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Rõ!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Thêm Quà!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "XIN CHÚC MỪNG"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "BẠN LÀ {gold_Open}NHÀ SƯU TẬP ĐẠI GIA!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Bạn đã nghiên cứu và mua hết xe Cấp VI–X — một thành tích thật sự đáng nể. Sự cống hiến, đam mê với trò chơi xứng đáng được ghi nhận. Như lời cảm ơn, chúng tôi xin trao tặng danh hiệu Collector. Tự hào đeo nó — bạn xứng đáng!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "CHỌN NHÁNH ĐỂ NHẬN"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Nhánh:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Chọn một nhánh Công Nghệ để nhận"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Lấy Thưởng"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Tất cả xe từ quốc gia này đã có trong Ga-ra của bạn."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "LẤY THƯỞNG"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Click để tìm hiểu thêm về sự kiện"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Chọn Sau"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Bạn sẽ nhận:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) xe"
+msgstr[1] "%(value) xe"
+msgstr[2] "%(value) xe"
+
+msgid "branchSelection/title"
+msgstr "Nhánh Miễn phí Xứng đáng của bạn"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Chọn Nhánh Khác"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "LỰA NHÁNH"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Bạn đã sở hữu mọi xe trong danh sách này"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "CHỌN NHÁNH ĐỂ NHẬN"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Bộ Thiết bị (%(count)s cái)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Bộ Thiết bị:"
+
+msgid "introPage/button/confirm"
+msgstr "Lấy Thưởng"
+
+msgid "introPage/button/youtube"
+msgstr "Chi tiết Phần thưởng"
+
+msgid "introPage/content/section1/description"
+msgstr "Các xe Cấp VI–X từ nhánh chỉ định chọn sẽ được nghiên cứu và ghi nhận vào tài khoản của bạn, trừ những chiếc đã sở hữu rồi."
+
+msgid "introPage/content/section1/title"
+msgstr "Nhánh Công nghệ"
+
+msgid "introPage/content/section2/description"
+msgstr "Bạn sẽ nhận được tất cả mô-đun cho xe đã chọn, cùng một lượng lớn tài nguyên chiến đấu."
+
+msgid "introPage/content/section2/title"
+msgstr "Sẵn sàng Tham chiến"
+
+msgid "introPage/content/section3/description"
+msgstr "Nếu tham gia game sau ngày 03/12, bạn có thể chọn và nhận thêm một nhánh nữa."
+
+msgid "introPage/content/section3/title"
+msgstr "Nhánh cho Người mới"
+
+msgid "introPage/deadline"
+msgstr "Lấy quà trước %(datetime)"
+
+msgid "introPage/title"
+msgstr "QUÀ WOT 2.0 TIẾP NỮA!"
+
+msgid "nations/china"
+msgstr "Trung Quốc"
+
+msgid "nations/czech"
+msgstr "Tiệp Khắc"
+
+msgid "nations/france"
+msgstr "Pháp"
+
+msgid "nations/germany"
+msgstr "Đức"
+
+msgid "nations/italy"
+msgstr "Italia"
+
+msgid "nations/japan"
+msgstr "Nhật Bản"
+
+msgid "nations/poland"
+msgstr "Ba Lan"
+
+msgid "nations/sweden"
+msgstr "Thụy Điển"
+
+msgid "nations/uk"
+msgstr "Anh"
+
+msgid "nations/usa"
+msgstr "Mỹ"
+
+msgid "nations/ussr"
+msgstr "Liên Xô"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Không thể nhận xe này ở sự kiện hiện tại"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Cấp: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Bất khả dụng"
+
+msgid "notification/claimButton/text"
+msgstr "Lấy Thưởng"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Tính năng này không khả dụng khi bạn đang trong Trung đội, chờ tham chiến, hoặc phòng huấn luyện."
+
+msgid "notification/title"
+msgstr "Lấy Nhánh\nMiễn phí Xứng đáng của bạn"
+
+msgid "rewardCompensation/button/label"
+msgstr "Rõ!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Đến Cửa hàng"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Quy đổi Giơ-tông của bạn lấy quà trong Cửa hàng"
+
+msgid "rewardCompensation/subTitle"
+msgstr "XIN CHÚC MỪNG"
+
+msgid "rewardCompensation/text"
+msgstr "Bạn đã đạt cột mốc đáng kinh ngạc khi sưu tầm hết mọi xe Cấp VI–X có thể nghiên cứu. Sự quyết tâm và tận tụy với game này thực sự đứng vào hàng huyền thoại World of Tanks. Xin cảm ơn thay mặt cộng đồng!"
+
+msgid "rewardCompensation/title"
+msgstr "THÀNH TỰU ĐÁNG KỂ"
+
+msgid "rewardReceived/title"
+msgstr "Đã nhận thưởng"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Hủy bỏ"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Lấy Thưởng"
+
+msgid "selectionConfirm/description"
+msgstr "Bạn sẽ không thể đổi lựa chọn của mình sau khi xác nhận"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Lấy %(count) xe từ nhánh %(branchName)?"
+msgstr[1] "Lấy %(count) xe từ nhánh %(branchName)?"
+msgstr[2] "Lấy %(count) xe từ nhánh %(branchName)?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} đã có trong Garage của bạn rồi và sẽ không được ghi nhận hay bồi thường"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} đã có trong Garage của bạn rồi và sẽ không được ghi nhận hay bồi thường"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Nhánh công nghệ miễn phí"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Thêm nhánh xe Cấp VI–X của quốc gia tùy ý vào Ga-ra miễn phí. Mở khóa những cỗ máy mạnh hơn mà không cần nghiên cứu từng chiếc!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Nhánh công nghệ miễn phí"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Nhiệm vụ{whiteSpanish_Close} khả dụng {whiteSpanish_Open}đến %(day)s %(month)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 Trợ cấp Cá nhân"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 Ngày Tài khoản Premium WoT"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 Nhiệm vụ x3 XP Kíp lái"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 Nhiệm vụ x5 XP"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Cho quyền truy cập một chuỗi nhiệm vụ, thêm phần thưởng khi hoàn thành:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Chuỗi Nhiệm vụ"
+
+msgid "tooltips/event_banner/description"
+msgstr "Nhận quà lớn nhất lịch sử WoT nếu bỏ lỡ hồi Cập nhật 2.0! Bạn cũng có thể ẵm thêm miễn phí một Nhánh Công nghệ theo chương trình Phần thưởng Xứng đáng."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Tính năng này không khả dụng khi bạn đang trong Trung đội, chờ tham chiến, tùy biến xe, hoặc ở phòng huấn luyện."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Sự kiện khả dụng trong {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "Quà WoT 2.0"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Phần thưởng Xứng đáng năm nay cũng bao gồm 1 nhánh Công nghệ đầy đủ Cấp VI–X, khả dụng đến bản cập nhật game tiếp theo."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Thời hạn lấy Nhánh Công nghệ: {{timer}}"

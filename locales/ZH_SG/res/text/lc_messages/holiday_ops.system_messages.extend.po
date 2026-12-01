@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "您已找到所有隐藏的村镇景观装饰。"
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "恭喜！"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "激活折扣时出错：服务器错误。"
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "激活折扣时出错：此战车的折扣已激活。"
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "激活折扣时出错：已购买此战车。"
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "激活折扣时出错：未找到此战车的折扣。"
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "激活折扣时出错：未找到折扣。"
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "您激活了%(vehName)s的%(discount)s%%折扣。"
+
+msgid "holidayOps/bought/credits"
+msgstr "已花费银币：%(count)s。"
+
+msgid "holidayOps/bought/gold"
+msgstr "已花费金币：%(count)s。"
+
+msgid "holidayOps/bought/header"
+msgstr "已购买"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "购买时出错：资源不足。"
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "错误：暂时无法购买。"
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "购买时出错：服务暂时不可用。"
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "已完成节日大作战挑战的所有精通任务"
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "已完成节日大作战挑战精通任务：%(count)s/%(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "已完成节日大作战挑战的所有任务"
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "精通奖励%(discount)s%%折扣"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "已完成节日大作战挑战任务：%(count)s/%(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "已添加车长%(name)s"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "激活发放机时出错。服务器错误。"
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "激活发放机时出错。请等待上个操作完成。"
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "激活发放机时出错。服务器错误。"
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "激活发放机时出错。服务器错误。"
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "购买代币时出错。购买的代币数量不对。"
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "购买代币时出错。支付的资源类型不对。"
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "购买代币时出错。资源不足。"
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "激活发放机时出错。服务器错误。"
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "购买代币时出错。暂时无法购买。"
+
+msgid "holidayOps/collectingResources/header"
+msgstr "已收集资源"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "收集资源时出错：服务暂时不可用。"
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "已转换资源。\n花费：%(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "资源交易"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "转换资源时出错：服务暂时不可用。"
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "已转换资源。\n获得：%(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "资源交易"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "获取提升欢乐气氛等级的奖励时出错。"
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "花费：%(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "已购买礼物发放机代币：%(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "放置装饰品时出错：服务器错误。"
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "已购买内含奖励的礼包。"
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "购买礼包时出错。暂时无法购买。"
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "恭喜！"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "已成功购买“%(petName)s”。"
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "已成功购买“%(style)s”3D风格。"
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "已成功购买%(vehName)s。"
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "集市等级已提升。当前等级：%(level)s。您获得了%(items)s个新的集市装饰品作为奖励。"
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "圣诞树等级已提升。当前等级：%(level)s。您获得了%(items)s个新的圣诞树装饰品作为奖励。"
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "装置艺术等级已提升。当前等级：%(level)s。您获得了%(items)s个新的装置艺术装饰品作为奖励。"
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "提升等级时出错。"
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "恭喜！"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "您的集市已达到最高等级。"
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "您的圣诞树已达到最高等级。"
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "您的装置艺术已达到最高等级。"
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "已获得奖励"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "节日大作战期间从好友处收集资源的奖励。"
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "已获得奖励"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "获得奖励时出错。\n操作暂时不可用。"
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "琥珀石：%(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "水晶石：%(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "绿宝石：%(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "铁陨石：%(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "已成功购买%(setName)s。"
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "由于技术原因暂时无法购买。请稍后重试。"
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "无法购买"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "增量礼包"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "豪华礼包"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "终极礼包"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "惊奇礼包"

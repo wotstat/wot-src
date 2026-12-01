@@ -178,11 +178,32 @@ msgstr "升级为\n《坦克世界》高级账号"
 msgid "premiumQuests/heading"
 msgstr "高级任务"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "银币储备"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "全局经验储备"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "需要X级高级战车"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "金币储备"
+
+msgid "reserveStock/premiumRequired"
+msgstr "需要《坦克世界》高级账号"
+
+msgid "reserveStock/reserveFull"
+msgstr "储备已满"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "暂时不可用"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "需要坦克世界Plus"
 
 msgid "temporarilyUnavailable"
 msgstr "暂时不可用"

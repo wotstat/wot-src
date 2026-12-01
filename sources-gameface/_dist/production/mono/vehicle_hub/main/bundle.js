@@ -32,8 +32,8 @@ import {
   Lt as M,
   M as P,
   Mn as E,
-  N as A,
-  Nn as R,
+  N as R,
+  Nn as A,
   Nt as O,
   O as B,
   On as L,
@@ -86,8 +86,8 @@ import {
   jn as Me,
   jt as Pe,
   k as Ee,
-  kn as Ae,
-  kt as Re,
+  kn as Re,
+  kt as Ae,
   ln as Oe,
   lt as Be,
   mn as Le,
@@ -183,7 +183,7 @@ var [ft, Nt] = O("WalletModel")(
       s = Pe.structural(() =>
         L(t.groups.get(), ({ id: e, tooltipID: t, indicator: s, params: a, extraParams: r }) => ({
           id: e,
-          header: At(e, t, s),
+          header: Rt(e, t, s),
           characteristics: Et(a),
           modifications: Et(r),
         })),
@@ -201,7 +201,7 @@ function Pt(e) {
     type: t,
     tooltipId: r,
     amount: i.length > 1 ? i : i[0],
-    name: Rt(t, n),
+    name: At(t, n),
     templatePath: Mt(e) ? e.template : void 0,
     measure: Mt(e) ? e.measureUnit : void 0,
   };
@@ -210,7 +210,7 @@ function Et(e) {
   const t = L(e, Pt);
   return t.length > 0 ? t : void 0;
 }
-function At(e, t, s) {
+function Rt(e, t, s) {
   return {
     name: It.readOrEmpty(`menu.tank_params.${e}`),
     type: e,
@@ -220,7 +220,7 @@ function At(e, t, s) {
     tooltipId: t,
   };
 }
-function Rt(e, { key: t, name: s }) {
+function At(e, { key: t, name: s }) {
   return "" !== s && "" !== t
     ? It.readOr(`tank_setup.kpi.bonus.ttc.${t}.${s}`, () =>
         It.readOrEmpty(`tank_setup.kpi.bonus.${t}.${s}`),
@@ -782,8 +782,8 @@ var Cs = "enabled",
   Ms = "VehicleInfo_additionalInfo_96947fa6",
   Ps = "VehicleInfo_role_dbc46b2d",
   Es = "VehicleInfo_roleIcon_918ece55",
-  As = "VehicleInfo_roleLabel_32656129",
-  Rs = "VehicleInfo_comparison_606a8b9b",
+  Rs = "VehicleInfo_roleLabel_32656129",
+  As = "VehicleInfo_comparison_606a8b9b",
   Os = "VehicleInfo_rent_1732f1f0",
   Bs = "VehicleInfo_rentLabel_33c8aaa",
   Ls = "VehicleInfo_rentCounter_771ad73b",
@@ -894,7 +894,7 @@ var Fs = {
               theme: z.themes.secondary,
               size: z.sizes.extraSmall,
               onClick: r.controls.addToComparison,
-              className: Rs,
+              className: As,
               autoAlignContent: !1,
               disabled: l !== Cs,
               children: (0, Yt.jsx)(Ve, { path: C, width: "20rem", height: "20rem" }),
@@ -913,7 +913,7 @@ var Fs = {
                     (0, Yt.jsx)(_.Role, { size: j.roleSize, roleKey: o, classNames: { base: Es } }),
                   c &&
                     (0, Yt.jsx)("div", {
-                      className: As,
+                      className: Rs,
                       children: (0, Yt.jsx)(pe, {
                         upgradeLegacy: !0,
                         path: `menu.roleExp.roleName.${c}`,
@@ -1087,7 +1087,12 @@ var [Js, Qs] = O()(
     }),
   ),
   [ea, ta, sa] = O()(({ observableModel: e }) => ({
-    ...e.primitives(["isCrystalEarnEnabled", "isDailyMultipliedXpEnabled", "isInfiniteAmmo"]),
+    ...e.primitives([
+      "isCrystalEarnEnabled",
+      "isDailyMultipliedXpEnabled",
+      "isInfiniteAmmo",
+      "isFreeXpReserveEnabled",
+    ]),
   }));
 var aa = {
     base: "ProBoost_7490b440",
@@ -1222,8 +1227,8 @@ var fa = "Slot_977dd8f1",
   Ma = "AttackerButton_back_f3468fb6",
   Pa = "AttackerButton_d0427a70",
   Ea = "AttackerButton_info_862cb902",
-  Aa = "AttackerButton_details_79ecbf83",
-  Ra = "AttackerButton_text_f887a965",
+  Ra = "AttackerButton_details_79ecbf83",
+  Aa = "AttackerButton_text_f887a965",
   Oa = "AttackerButton_text__premium_22deecb8",
   Ba = "AttackerButton_text__level_f95a8a25",
   La = "AttackerButton_vehicleImage_4e081b7d",
@@ -1254,9 +1259,9 @@ var fa = "Slot_977dd8f1",
             className: Ea,
             children: [
               (0, Yt.jsxs)("div", {
-                className: Aa,
+                className: Ra,
                 children: [
-                  (0, Yt.jsx)(_.Level, { className: ne(Ra, Ba), value: r.tier }),
+                  (0, Yt.jsx)(_.Level, { className: ne(Aa, Ba), value: r.tier }),
                   Z(r.type) &&
                     (0, Yt.jsx)(_.Type, {
                       type: r.type,
@@ -1266,7 +1271,7 @@ var fa = "Slot_977dd8f1",
                 ],
               }),
               (0, Yt.jsx)("div", {
-                className: ne(Ra, r.isPremium && Oa),
+                className: ne(Aa, r.isPremium && Oa),
                 children: (0, Yt.jsx)(Q, { text: r.name }),
               }),
             ],
@@ -1509,7 +1514,7 @@ var fa = "Slot_977dd8f1",
             position: "bottom",
             pivot: 0,
             lazy: !0,
-            children: (0, Yt.jsx)(Rr, {
+            children: (0, Yt.jsx)(Ar, {
               children: (0, Yt.jsx)("div", {
                 className: Sr,
                 children: e.map((e) =>
@@ -1532,7 +1537,7 @@ var fa = "Slot_977dd8f1",
                     className: yr,
                     children: e.find((e) => e.id === t)?.label,
                   }),
-                  (0, Yt.jsx)(Ar, {}),
+                  (0, Yt.jsx)(Rr, {}),
                 ],
               }),
           }),
@@ -1550,11 +1555,11 @@ var fa = "Slot_977dd8f1",
       children: [(0, Yt.jsx)("div", { className: xr }), (0, Yt.jsx)("span", { children: e.label })],
     });
   });
-function Ar(e) {
+function Rr(e) {
   const t = d.use();
   return (0, Yt.jsx)("div", { className: ne(kr, t.opened && wr, e.className) });
 }
-function Rr({ children: e }) {
+function Ar({ children: e }) {
   const t = d.use(),
     s = t.trigger.bounding.get(),
     [a, r] = Kt.useState(s?.width),
@@ -2148,8 +2153,8 @@ var Pi = xe(function ({ className: e }) {
       });
   }),
   Ei = "Control_6fe95751",
-  Ai = "Control_topContainer_5fe23b14",
-  Ri = "Control_fieldModification_9434b7fa",
+  Ri = "Control_topContainer_5fe23b14",
+  Ai = "Control_fieldModification_9434b7fa",
   Oi = "Control_separator_523d2573",
   Bi = "Control_descriptor_6451bfc5",
   Li = "Control_controls_c1ed063f",
@@ -2292,8 +2297,8 @@ var mn = xe(function () {
       className: Ei,
       children: [
         (0, Yt.jsxs)("div", {
-          className: Ai,
-          children: [(0, Yt.jsx)(Pi, { className: Ri }), (0, Yt.jsx)("div", { className: Oi })],
+          className: Ri,
+          children: [(0, Yt.jsx)(Pi, { className: Ai }), (0, Yt.jsx)("div", { className: Oi })],
         }),
         m
           ? (0, Yt.jsx)("div", {
@@ -2568,8 +2573,8 @@ var mn = xe(function () {
   Mn = s.resolve("images"),
   Pn = s.resolve("sounds"),
   En = "default",
-  An = "locked",
-  Rn = "disabled",
+  Rn = "locked",
+  An = "disabled",
   On = "inGarage",
   Bn = t("Vehicle", Tn.base, {
     variants: {
@@ -2591,7 +2596,7 @@ var Ln = xe(function ({ id: e, isPrevNode: t = !1 }) {
       l = (function (e) {
         if (e && Z(e)) return e;
       })(n.primaryClass),
-      d = ((e, t, s) => (t ? On : s ? En : e ? Rn : An))(
+      d = ((e, t, s) => (t ? On : s ? En : e ? An : Rn))(
         n.isDisabled,
         n.isInInventory,
         n.isResearched,
@@ -2648,7 +2653,7 @@ var Ln = xe(function ({ id: e, isPrevNode: t = !1 }) {
                 backgroundImage: `url(${Mn.readOrEmpty(`vehicle.x190x152.${st(n.image)}`)})`,
               },
             }),
-            d === Rn && (0, Yt.jsx)("div", { className: Tn.disabled }),
+            d === An && (0, Yt.jsx)("div", { className: Tn.disabled }),
             (0, Yt.jsxs)("div", {
               className: Tn.tankInfo,
               children: [
@@ -2674,7 +2679,7 @@ var Ln = xe(function ({ id: e, isPrevNode: t = !1 }) {
                   className: Tn.name,
                   children: (0, Yt.jsx)(Q, { text: n.userName }),
                 }),
-                (d === En || d === An || d === Rn) &&
+                (d === En || d === Rn || d === An) &&
                   (0, Yt.jsxs)("div", {
                     className: ne(
                       Tn.price,
@@ -3699,7 +3704,7 @@ var [bo, go] = O()(
           }));
         }),
         r = Pe.structural(() =>
-          Ae(t.mechanics.get(), (e, t) => (e[t.special ? "special" : "common"].push(t), e), {
+          Re(t.mechanics.get(), (e, t) => (e[t.special ? "special" : "common"].push(t), e), {
             common: [],
             special: [],
           }),
@@ -3724,6 +3729,7 @@ var yo = (function (e) {
       (e.CREWS_TRAIN = "crewsTrain"),
       (e.REPAIR_KIT = "repairKit"),
       (e.BONDS = "bonds"),
+      (e.FREE_XP_RESERVE = "freeXpReserve"),
       e
     );
   })({}),
@@ -3761,91 +3767,119 @@ function Mo({ className: e }) {
     ],
   });
 }
-var Po = "Premium_46145a21",
-  Eo = "Premium_benefit_2adaef1e",
-  Ao = "Premium_benefit__shortened_aa8afe2a",
-  Ro = "Premium_content_d6722ba0",
-  Oo = "Premium_name_f2b278b",
-  Bo = "Premium_description_2a3350ed",
-  Lo = s.resolve("strings"),
-  Do = xe(function ({ className: e }) {
+var Po = "Premium_f8532e3a",
+  Eo = "Premium_base__singleRow_e1015a0e",
+  Ro = "Premium_base__fourInRow_1eb06e9b",
+  Ao = "Premium_grid_1691df45",
+  Oo = "Premium_gridFull_ecbec08e",
+  Bo = "Premium_benefit_f1a7e501",
+  Lo = "Premium_benefitSecondRow_7c4f6683",
+  Do = "Premium_benefitWide_504a2aae",
+  Vo = "Premium_benefitFourInRow_128e8dd1",
+  $o = "Premium_content_d3cdcc4c",
+  zo = "Premium_icon_920adfb5",
+  Ho = "Premium_name_f9ceedd0",
+  Fo = "Premium_description_2a3350ed",
+  Wo = s.resolve("strings"),
+  Go = xe(function ({ className: e }) {
     const t = go().model.benefits.get(),
-      s = [...i(t, 0, 3)];
+      s = [...i(t, 0, 4)],
+      a = ((e) => {
+        if (e.length <= 4) return [e];
+        const t = [];
+        for (let s = 0; s < e.length; s += 3) t.push(e.slice(s, s + 3));
+        return t;
+      })(s),
+      r = 1 === a.length,
+      n = 4 === s.length;
     return (0, Yt.jsx)("div", {
-      className: ne(Po, e),
-      children: L(s, (e) =>
-        (0, Yt.jsxs)(
+      className: ne(Po, r && Eo, n && Ro, e),
+      children: a.map((e, t) => {
+        const s = 3 === e.length;
+        return (0, Yt.jsx)(
           "div",
           {
-            className: ne(Eo, 4 === s.length && Ao),
-            children: [
-              (0, Yt.jsx)(Ve, {
-                path: `vehicle_hub.benefits.${ec[e]}_gold_40x40`,
-                width: 40,
-                height: 40,
-                adaptive: {
-                  large: {
-                    width: 48,
-                    height: 48,
-                    path: `vehicle_hub.benefits.${ec[e]}_gold_48x48`,
-                  },
+            className: ne(Ao, r && s && Oo),
+            children: e.map((e) =>
+              (0, Yt.jsxs)(
+                "div",
+                {
+                  className: ne(Bo, n && Vo, t > 0 && Lo, t > 0 && !s && Do),
+                  children: [
+                    (0, Yt.jsx)(Ve, {
+                      className: zo,
+                      path: `vehicle_hub.benefits.${oc[e]}_gold_40x40`,
+                      width: 40,
+                      height: 40,
+                      adaptive: {
+                        large: {
+                          width: 48,
+                          height: 48,
+                          path: `vehicle_hub.benefits.${oc[e]}_gold_48x48`,
+                        },
+                      },
+                    }),
+                    (0, Yt.jsxs)("div", {
+                      className: $o,
+                      children: [
+                        (0, Yt.jsx)("div", {
+                          className: Ho,
+                          children: Wo.readOrEmpty(
+                            `vehicle_hub.overview.benefits.premium.name.${e}`,
+                          ),
+                        }),
+                        (0, Yt.jsx)("div", {
+                          className: Fo,
+                          children: Wo.readOrEmpty(
+                            `vehicle_hub.overview.benefits.premium.description.${e}`,
+                          ),
+                        }),
+                      ],
+                    }),
+                  ],
                 },
-              }),
-              (0, Yt.jsxs)("div", {
-                className: Ro,
-                children: [
-                  (0, Yt.jsx)("div", {
-                    className: Oo,
-                    children: Lo.readOrEmpty(`vehicle_hub.overview.benefits.premium.name.${e}`),
-                  }),
-                  (0, Yt.jsx)("div", {
-                    className: Bo,
-                    children: Lo.readOrEmpty(
-                      `vehicle_hub.overview.benefits.premium.description.${e}`,
-                    ),
-                  }),
-                ],
-              }),
-            ],
+                e,
+              ),
+            ),
           },
-          e,
-        ),
-      ),
+          t,
+        );
+      }),
     });
   }),
-  Vo = "Special_9ac51d30",
-  $o = "Special_border_791bf4fa",
-  zo = "Special_benefit_735ba88d",
-  Ho = "Special_name_d0fbc6d",
-  Fo = s.resolve("strings"),
-  Wo = xe(function ({ className: e }) {
+  Uo = "Special_9ac51d30",
+  Xo = "Special_border_791bf4fa",
+  Ko = "Special_benefit_735ba88d",
+  Zo = "Special_name_d0fbc6d",
+  Yo = s.resolve("strings"),
+  qo = xe(function ({ className: e }) {
     const t = go().model.benefits.get(),
       s = [...i(t, 0, 3)];
     return (0, Yt.jsxs)("div", {
-      className: ne(Vo, e),
+      className: ne(Uo, e),
       children: [
-        (0, Yt.jsx)("div", { className: $o }),
+        (0, Yt.jsx)("div", { className: Xo }),
         L(s, (e) =>
           (0, Yt.jsxs)(
             "div",
             {
-              className: zo,
+              className: Ko,
               children: [
                 (0, Yt.jsx)(Ve, {
-                  path: `vehicle_hub.benefits.${ec[e]}_silver_40x40`,
+                  path: `vehicle_hub.benefits.${oc[e]}_silver_40x40`,
                   width: 40,
                   height: 40,
                   adaptive: {
                     large: {
                       width: 48,
                       height: 48,
-                      path: `vehicle_hub.benefits.${ec[e]}_silver_48x48`,
+                      path: `vehicle_hub.benefits.${oc[e]}_silver_48x48`,
                     },
                   },
                 }),
                 (0, Yt.jsx)("div", {
-                  className: Ho,
-                  children: Fo.readOrEmpty(`vehicle_hub.overview.benefits.special.name.${e}`),
+                  className: Zo,
+                  children: Yo.readOrEmpty(`vehicle_hub.overview.benefits.special.name.${e}`),
                 }),
               ],
             },
@@ -3855,46 +3889,46 @@ var Po = "Premium_46145a21",
       ],
     });
   }),
-  Go = "Wotplus_c632672c",
-  Uo = "Wotplus_benefit_e2288955",
-  Xo = "Wotplus_benefit__shortened_94d63461",
-  Ko = "Wotplus_content_bf057e11",
-  Zo = "Wotplus_name_1dd1c2ac",
-  Yo = "Wotplus_description_f8ab1d3b",
-  qo = s.resolve("strings"),
-  Jo = xe(function ({ className: e }) {
+  Jo = "Wotplus_20919840",
+  Qo = "Wotplus_benefit_e2288955",
+  ec = "Wotplus_benefit__shortened_94d63461",
+  tc = "Wotplus_content_bf057e11",
+  sc = "Wotplus_name_1dd1c2ac",
+  ac = "Wotplus_description_f8ab1d3b",
+  rc = s.resolve("strings"),
+  ic = xe(function ({ className: e }) {
     const { model: t } = go(),
       s = t.computes.slicedBenefits();
     return (0, Yt.jsx)("div", {
-      className: ne(Go, e),
+      className: ne(Jo, e),
       children: s.map((e) =>
         (0, Yt.jsxs)(
           "div",
           {
-            className: ne(Uo, 4 === s.length && Xo),
+            className: ne(Qo, 4 === s.length && ec),
             children: [
               (0, Yt.jsx)(Ve, {
-                path: `vehicle_hub.benefits.${ec[e]}_gold_40x40`,
+                path: `vehicle_hub.benefits.${oc[e]}_gold_40x40`,
                 width: 40,
                 height: 40,
                 adaptive: {
                   large: {
                     width: 48,
                     height: 48,
-                    path: `vehicle_hub.benefits.${ec[e]}_gold_48x48`,
+                    path: `vehicle_hub.benefits.${oc[e]}_gold_48x48`,
                   },
                 },
               }),
               (0, Yt.jsxs)("div", {
-                className: Ko,
+                className: tc,
                 children: [
                   (0, Yt.jsx)("div", {
-                    className: Zo,
-                    children: qo.readOrEmpty(`vehicle_hub.overview.benefits.wotPlus.name.${e}`),
+                    className: sc,
+                    children: rc.readOrEmpty(`vehicle_hub.overview.benefits.wotPlus.name.${e}`),
                   }),
                   (0, Yt.jsx)("div", {
-                    className: Yo,
-                    children: qo.readOrEmpty(
+                    className: ac,
+                    children: rc.readOrEmpty(
                       `vehicle_hub.overview.benefits.wotPlus.description.${e}`,
                     ),
                   }),
@@ -3907,53 +3941,54 @@ var Po = "Premium_46145a21",
       ),
     });
   }),
-  Qo = {
+  nc = {
     base: "Benefits_1d3e7064",
     premium: "Benefits_premium_52b989b9",
     special: "Benefits_special_52b989b9",
     collectors: "Benefits_collectors_ac9481a0",
   },
-  ec = {
+  oc = {
     [yo.EXPERIENCE]: "star",
     [yo.CREDITS]: "coins",
     [yo.CREWS_TRAIN]: "crew",
     [yo.REPAIR_KIT]: "unlimited",
     [yo.BONDS]: "bonds",
+    [yo.FREE_XP_RESERVE]: "freeXpReserve",
   },
-  tc = xe(function ({ className: e }) {
+  cc = xe(function ({ className: e }) {
     const t = Ct().model.tags.get().split(",");
     return (0, Yt.jsxs)("div", {
-      className: ne(Qo.base, e),
+      className: ne(nc.base, e),
       children: [
         t.includes(m.premium)
           ? t.includes(m.special)
-            ? (0, Yt.jsx)(Wo, { className: Qo.special })
+            ? (0, Yt.jsx)(qo, { className: nc.special })
             : t.includes(m.wotPlus)
-              ? (0, Yt.jsx)(Jo, { className: Qo.wotPlus })
-              : (0, Yt.jsx)(Do, { className: Qo.premium })
+              ? (0, Yt.jsx)(ic, { className: nc.wotPlus })
+              : (0, Yt.jsx)(Go, { className: nc.premium })
           : null,
-        t.includes(m.collectorVehicle) && (0, Yt.jsx)(Mo, { className: Qo.collectors }),
+        t.includes(m.collectorVehicle) && (0, Yt.jsx)(Mo, { className: nc.collectors }),
       ],
     });
   }),
-  sc = "Description_48a84f65",
-  ac = "Description_header_6bb7a700",
-  rc = "Description_title_2add40ca",
-  ic = "Description_3f21acdc",
-  nc = xe(function ({ className: e }) {
+  lc = "Description_48a84f65",
+  dc = "Description_header_6bb7a700",
+  hc = "Description_title_2add40ca",
+  mc = "Description_3f21acdc",
+  uc = xe(function ({ className: e }) {
     const { model: t } = go(),
       a = s.resolve("strings"),
       r = t.historicalReference.get(),
       i = t.customDescription.get(),
       n = ee({ body: r });
     return (0, Yt.jsxs)("div", {
-      className: ne(sc, e),
+      className: ne(lc, e),
       children: [
         (0, Yt.jsxs)("div", {
-          className: ac,
+          className: dc,
           children: [
             (0, Yt.jsx)("div", {
-              className: rc,
+              className: hc,
               children: i
                 ? a.readOrEmpty("vehicle_hub.overview.title.generalDescription")
                 : a.readOrEmpty("vehicle_hub.overview.title.historicalReference"),
@@ -3970,11 +4005,11 @@ var Po = "Premium_46145a21",
         }),
         (i || r)
           .split("\n")
-          .map((e, t) => (0, Yt.jsx)(ze, { className: ic, text: e, split: !0 }, t)),
+          .map((e, t) => (0, Yt.jsx)(ze, { className: mc, text: e, split: !0 }, t)),
       ],
     });
   }),
-  oc = {
+  _c = {
     base: "Mechanics_779ccfc1",
     mechanic: "Mechanics_mechanic_100f931d",
     base__single: "Mechanics_base__single_23828917",
@@ -3983,19 +4018,19 @@ var Po = "Premium_46145a21",
     name: "Mechanics_name_b0bc436d",
     description: "Mechanics_description_234553f2",
   },
-  cc = xe(function ({ className: e }) {
+  pc = xe(function ({ className: e }) {
     const t = s.resolve("strings"),
       { model: a } = go(),
       r = a.computes.mechanics().special.length > 0,
       i = a.computes.mechanics().common.slice(0, 3),
       n = 1 === i.length && !1 === r;
     return (0, Yt.jsx)("div", {
-      className: ne(oc.base, n && oc.base__single, e),
+      className: ne(_c.base, n && _c.base__single, e),
       children: L(i, (e) =>
         (0, Yt.jsxs)(
           "div",
           {
-            className: oc.mechanic,
+            className: _c.mechanic,
             children: [
               n &&
                 (0, Yt.jsx)(Ve, {
@@ -4004,10 +4039,10 @@ var Po = "Premium_46145a21",
                   height: 96,
                 }),
               (0, Yt.jsxs)("div", {
-                className: oc.content,
+                className: _c.content,
                 children: [
                   (0, Yt.jsxs)("div", {
-                    className: oc.header,
+                    className: _c.header,
                     children: [
                       !n &&
                         (0, Yt.jsx)(Ve, {
@@ -4016,13 +4051,13 @@ var Po = "Premium_46145a21",
                           height: 48,
                         }),
                       (0, Yt.jsx)("div", {
-                        className: oc.name,
+                        className: _c.name,
                         children: t.readOrEmpty(`vehicle_hub.abilities.common.name.${e.id}`),
                       }),
                     ],
                   }),
                   (0, Yt.jsx)(pe, {
-                    className: oc.description,
+                    className: _c.description,
                     split: !0,
                     path: `vehicle_hub.abilities.common.description.${e.id}`,
                   }),
@@ -4035,22 +4070,22 @@ var Po = "Premium_46145a21",
       ),
     });
   }),
-  lc = "SpecialMechanic_61a5d496",
-  dc = "SpecialMechanic_content_4adcaa8e",
-  hc = "SpecialMechanic_iconContainer_b16ec9b9",
-  mc = "SpecialMechanic_icon_261dc586",
-  uc = "SpecialMechanic_glow_f14361c3",
-  _c = "SpecialMechanic_dust_781e0ca5",
-  pc = "SpecialMechanic_name_8dbc8acc",
-  vc = "SpecialMechanic_description_185cf2ea",
-  bc = { iconSize: "x96x96", glowSize: "small" },
-  gc = { large: { iconSize: "x128x128", glowSize: "large" } },
-  xc = xe(function ({ className: e }) {
+  vc = "SpecialMechanic_61a5d496",
+  bc = "SpecialMechanic_content_4adcaa8e",
+  gc = "SpecialMechanic_iconContainer_b16ec9b9",
+  xc = "SpecialMechanic_icon_261dc586",
+  fc = "SpecialMechanic_glow_f14361c3",
+  Nc = "SpecialMechanic_dust_781e0ca5",
+  jc = "SpecialMechanic_name_8dbc8acc",
+  Cc = "SpecialMechanic_description_185cf2ea",
+  yc = { iconSize: "x96x96", glowSize: "small" },
+  kc = { large: { iconSize: "x128x128", glowSize: "large" } },
+  wc = xe(function ({ className: e }) {
     const t = s.resolve("images"),
       a = s.resolve("strings"),
       { model: r } = go(),
       i = r.computes.mechanics().special[0],
-      n = Ie(bc, gc);
+      n = Ie(yc, kc);
     if (!i) return;
     const o = i.rank == xi.GOLD,
       c = o
@@ -4062,74 +4097,74 @@ var Po = "Premium_46145a21",
         )
         .split("\n");
     return (0, Yt.jsxs)("div", {
-      className: ne(lc, e),
+      className: ne(vc, e),
       children: [
         t.has(c) &&
           (0, Yt.jsxs)("div", {
-            className: hc,
+            className: gc,
             children: [
-              (0, Yt.jsx)(Ve, { path: c, className: mc }),
+              (0, Yt.jsx)(Ve, { path: c, className: xc }),
               o &&
                 (0, Yt.jsxs)(Yt.Fragment, {
                   children: [
                     (0, Yt.jsx)(Ve, {
                       path: `vehicle_hub.mechanics.special.dust_${n.glowSize}`,
-                      className: _c,
+                      className: Nc,
                     }),
                     (0, Yt.jsx)(Ve, {
                       path: `vehicle_hub.mechanics.special.glow_front_${n.glowSize}`,
-                      className: uc,
+                      className: fc,
                     }),
                   ],
                 }),
             ],
           }),
         (0, Yt.jsxs)("div", {
-          className: dc,
+          className: bc,
           children: [
             (0, Yt.jsx)("div", {
-              className: pc,
+              className: jc,
               children: a.readOr(`vehicle_hub.abilities.special.name.${i.id}`, () =>
                 a.readOrEmpty(`vehicle_hub.abilities.common.name.${i.id}`),
               ),
             }),
-            l.map((e, t) => (0, Yt.jsx)(ze, { text: e, className: vc, split: !0 }, t)),
+            l.map((e, t) => (0, Yt.jsx)(ze, { text: e, className: Cc, split: !0 }, t)),
           ],
         }),
       ],
     });
   }),
-  fc = "TtcProgressBar_ec222f42",
-  Nc = "TtcProgressBar_bar_dce0790e",
-  jc = "TtcProgressBar_bar__filled_89fad18",
-  Cc = "TtcProgressBar_bar__empty_9d98c6c",
-  yc = "TtcProgressBar_bar__first_2e768770",
-  kc = "TtcProgressBar_bar__last_cdbba2",
-  wc = "TtcProgressBar_bar__default_bcb8090d",
-  Ic = "TtcProgressBar_gap_56f87635";
-function Sc({ vehicleAmount: e, currentAmount: t, maxAmount: s, className: a }) {
+  Ic = "TtcProgressBar_ec222f42",
+  Sc = "TtcProgressBar_bar_dce0790e",
+  Tc = "TtcProgressBar_bar__filled_89fad18",
+  Mc = "TtcProgressBar_bar__empty_9d98c6c",
+  Pc = "TtcProgressBar_bar__first_2e768770",
+  Ec = "TtcProgressBar_bar__last_cdbba2",
+  Rc = "TtcProgressBar_bar__default_bcb8090d",
+  Ac = "TtcProgressBar_gap_56f87635";
+function Oc({ vehicleAmount: e, currentAmount: t, maxAmount: s, className: a }) {
   const r = Math.min(Math.ceil((e / s) * 100), 98),
     i = Math.ceil((t / s) * 100);
   return (0, Yt.jsxs)("div", {
-    className: ne(fc, a),
+    className: ne(Ic, a),
     children: [
       i > 0 &&
         r > 0 &&
-        (0, Yt.jsx)("div", { className: ne(Nc, jc, yc), style: { width: `${Math.min(i, r)}%` } }),
+        (0, Yt.jsx)("div", { className: ne(Sc, Tc, Pc), style: { width: `${Math.min(i, r)}%` } }),
       i < r &&
         (0, Yt.jsxs)(Yt.Fragment, {
           children: [
-            i > 0 && (0, Yt.jsx)("div", { className: Ic }),
-            (0, Yt.jsx)("div", { className: ne(Nc, Cc), style: { width: r - i + "%" } }),
+            i > 0 && (0, Yt.jsx)("div", { className: Ac }),
+            (0, Yt.jsx)("div", { className: ne(Sc, Mc), style: { width: r - i + "%" } }),
           ],
         }),
-      (0, Yt.jsx)("div", { className: wc }),
+      (0, Yt.jsx)("div", { className: Rc }),
       i > r &&
         (0, Yt.jsxs)(Yt.Fragment, {
           children: [
-            (0, Yt.jsx)("div", { className: Ic }),
+            (0, Yt.jsx)("div", { className: Ac }),
             (0, Yt.jsx)("div", {
-              className: ne(Nc, jc, i >= 98 && kc),
+              className: ne(Sc, Tc, i >= 98 && Ec),
               style: { width: i - r + "%" },
             }),
           ],
@@ -4138,9 +4173,9 @@ function Sc({ vehicleAmount: e, currentAmount: t, maxAmount: s, className: a }) 
         r < 98 &&
         (0, Yt.jsxs)(Yt.Fragment, {
           children: [
-            (0, Yt.jsx)("div", { className: Ic }),
+            (0, Yt.jsx)("div", { className: Ac }),
             (0, Yt.jsx)("div", {
-              className: ne(Nc, Cc, kc),
+              className: ne(Sc, Mc, Ec),
               style: { width: 98 - Math.max(r, i) + "%" },
             }),
           ],
@@ -4148,21 +4183,21 @@ function Sc({ vehicleAmount: e, currentAmount: t, maxAmount: s, className: a }) 
     ],
   });
 }
-var Tc = "TtcCrew_270e7733",
-  Mc = "TtcCrew_titleColumn_78281294",
-  Pc = "TtcCrew_ttcColumn_9115579c",
-  Ec = "TtcCrew_ttcRow_2a9163ab",
-  Ac = "TtcCrew_name_a1f1eb7e",
-  Rc = "TtcCrew_nameText_6a61cee0",
-  Oc = "TtcCrew_amount_ed7c76e1",
-  Bc = "TtcCrew_progressBar_48de0078",
-  Lc = "TtcCrew_crewTitle_a70b6855",
-  Dc = "TtcCrew_crewBrackets_74968740",
-  Vc = "TtcCrew_crewAmount_7fb6cbca",
-  $c = "TtcCrew_crewIcons_54c0985b",
-  zc = "TtcCrew_crewIcon_9ffe1104",
-  Hc = "TtcCrew_crewIcon__plus_71e8955d";
-function Fc({ roleName: e, plus: t, slotIndex: s, tankmanId: a }) {
+var Bc = "TtcCrew_270e7733",
+  Lc = "TtcCrew_titleColumn_78281294",
+  Dc = "TtcCrew_ttcColumn_9115579c",
+  Vc = "TtcCrew_ttcRow_2a9163ab",
+  $c = "TtcCrew_name_a1f1eb7e",
+  zc = "TtcCrew_nameText_6a61cee0",
+  Hc = "TtcCrew_amount_ed7c76e1",
+  Fc = "TtcCrew_progressBar_48de0078",
+  Wc = "TtcCrew_crewTitle_a70b6855",
+  Gc = "TtcCrew_crewBrackets_74968740",
+  Uc = "TtcCrew_crewAmount_7fb6cbca",
+  Xc = "TtcCrew_crewIcons_54c0985b",
+  Kc = "TtcCrew_crewIcon_9ffe1104",
+  Zc = "TtcCrew_crewIcon__plus_71e8955d";
+function Yc({ roleName: e, plus: t, slotIndex: s, tankmanId: a }) {
   return (0, Yt.jsx)(Ve, {
     ...ct({
       args: {
@@ -4171,58 +4206,58 @@ function Fc({ roleName: e, plus: t, slotIndex: s, tankmanId: a }) {
       },
     }),
     path: `tankmen.roles.ttc_crew.${e}${t ? "_plus" : ""}`,
-    className: ne(zc, t && Hc),
+    className: ne(Kc, t && Zc),
   });
 }
-var Wc = xe(function () {
+var qc = xe(function () {
     const e = s.resolve("intl"),
       { model: t } = go(),
       a = t.crew.get(),
       r = t.computes.crewRoles(),
       i = Tt().model.computes.columns();
     return (0, Yt.jsxs)("div", {
-      className: Tc,
+      className: Bc,
       children: [
         (0, Yt.jsxs)("div", {
-          className: Mc,
+          className: Lc,
           children: [
             L(i, ({ header: e }, t) =>
               (0, Yt.jsx)(
                 "div",
-                { className: Ac, children: (0, Yt.jsx)(Q, { text: e.name, className: Rc }) },
+                { className: $c, children: (0, Yt.jsx)(Q, { text: e.name, className: zc }) },
                 t,
               ),
             ),
             (0, Yt.jsx)("div", {
-              className: Lc,
+              className: Wc,
               children: (0, Yt.jsx)(pe, {
                 path: "vehicle_hub.overview.crew.name",
                 params: {
                   amount: e.formatNumber("integral", a.length),
-                  classBracket: Dc,
-                  classAmount: Vc,
+                  classBracket: Gc,
+                  classAmount: Uc,
                 },
               }),
             }),
           ],
         }),
         (0, Yt.jsxs)("div", {
-          className: Pc,
+          className: Dc,
           children: [
             L(i, ({ header: t }, s) =>
               (0, Yt.jsxs)(
                 "div",
                 {
-                  className: Ec,
+                  className: Vc,
                   children: [
-                    (0, Yt.jsx)(Sc, {
+                    (0, Yt.jsx)(Oc, {
                       vehicleAmount: t.vehicleAmount,
                       currentAmount: t.currentAmount,
                       maxAmount: t.maxAmount,
-                      className: Bc,
+                      className: Fc,
                     }),
                     (0, Yt.jsx)("div", {
-                      className: Oc,
+                      className: Hc,
                       children: e.formatNumber("integral", t.currentAmount),
                     }),
                   ],
@@ -4231,10 +4266,10 @@ var Wc = xe(function () {
               ),
             ),
             (0, Yt.jsx)("div", {
-              className: $c,
+              className: Xc,
               children: r.map((e, t) =>
                 (0, Yt.jsx)(
-                  Fc,
+                  Yc,
                   {
                     roleName: e.roleName,
                     plus: e.plus,
@@ -4250,7 +4285,7 @@ var Wc = xe(function () {
       ],
     });
   }),
-  Gc = {
+  Jc = {
     sceneWrapper: "Overview_sceneWrapper_c7ea5401",
     base: "Overview_3677defd",
     mainContent: "Overview_mainContent_b276d38",
@@ -4275,26 +4310,26 @@ var Wc = xe(function () {
     vehicleBox: "Overview_vehicleBox_9a822404",
     boxWithCoords: "Overview_boxWithCoords_95133da",
   },
-  Uc = s.resolve("sounds"),
-  Xc = t("VideoButton", Gc.videoButton);
-function Kc({ children: e }) {
+  Qc = s.resolve("sounds"),
+  el = t("VideoButton", Jc.videoButton);
+function tl({ children: e }) {
   const { api: t } = it(),
     [s, a] = K(t);
   return (0, Yt.jsxs)("div", {
-    className: Gc.scrollContainer,
+    className: Jc.scrollContainer,
     children: [
       (0, Yt.jsx)(he, {
         classNames: {
-          wrapper: Gc.scrollWrapper,
-          content: ne(Gc.scrollContent, Gc[`scrollContent__${Co(s, a)}`]),
+          wrapper: Jc.scrollWrapper,
+          content: ne(Jc.scrollContent, Jc[`scrollContent__${Co(s, a)}`]),
         },
         children: e,
       }),
-      (0, Yt.jsx)(Qe, { classNames: { base: Gc.verticalBar } }),
+      (0, Yt.jsx)(Qe, { classNames: { base: Jc.verticalBar } }),
     ],
   });
 }
-var Zc = function () {
+var sl = function () {
   const e = s.resolve("intl"),
     t = s.resolve("strings"),
     { controls: a } = Xs(),
@@ -4304,45 +4339,45 @@ var Zc = function () {
     c = o.includes(m.special) || o.includes(m.premium) || o.includes(m.collectorVehicle),
     l = r.computes.mechanics().common.length > 0;
   return (0, Yt.jsx)("div", {
-    className: Gc.base,
+    className: Jc.base,
     children: (0, Yt.jsxs)("div", {
-      className: Gc.mainContent,
+      className: Jc.mainContent,
       children: [
         (0, Yt.jsx)(Te, {
-          className: Gc.sceneWrapper,
+          className: Jc.sceneWrapper,
           moveSpace: a.sceneWrapper.onMoveSpace,
           onMouseOver3dScene: a.sceneWrapper.onMouseOver3dScene,
         }),
         (0, Yt.jsx)(Si, {
-          className: Gc.vehicleBox,
-          classNames: { boxWithCoords: Gc.boxWithCoords },
+          className: Jc.vehicleBox,
+          classNames: { boxWithCoords: Jc.boxWithCoords },
         }),
         (0, Yt.jsxs)("div", {
-          className: Gc.contentWrapper,
+          className: Jc.contentWrapper,
           children: [
             n &&
               (0, Yt.jsxs)(Yt.Fragment, {
                 children: [
-                  (0, Yt.jsx)(xc, { className: Gc.specialMechanic }),
-                  (l || !c) && (0, Yt.jsx)("div", { className: Gc.separator }),
+                  (0, Yt.jsx)(wc, { className: Jc.specialMechanic }),
+                  (l || !c) && (0, Yt.jsx)("div", { className: Jc.separator }),
                 ],
               }),
             (0, Yt.jsx)(ye, {
-              children: (0, Yt.jsx)(Kc, {
+              children: (0, Yt.jsx)(tl, {
                 children: (0, Yt.jsxs)("div", {
-                  className: ne(Gc.content, n && Gc.content__offset),
+                  className: ne(Jc.content, n && Jc.content__offset),
                   children: [
                     l &&
                       (0, Yt.jsxs)(Yt.Fragment, {
                         children: [
-                          (0, Yt.jsx)(cc, { className: Gc.mechanics }),
-                          !c && (0, Yt.jsx)("div", { className: Gc.separator }),
+                          (0, Yt.jsx)(pc, { className: Jc.mechanics }),
+                          !c && (0, Yt.jsx)("div", { className: Jc.separator }),
                         ],
                       }),
-                    c && (0, Yt.jsx)(tc, { className: Gc.benefits }),
-                    (0, Yt.jsx)(nc, { className: Gc.description }),
-                    (0, Yt.jsx)("div", { className: Gc.separator }),
-                    (0, Yt.jsx)(Wc, {}),
+                    c && (0, Yt.jsx)(cc, { className: Jc.benefits }),
+                    (0, Yt.jsx)(uc, { className: Jc.description }),
+                    (0, Yt.jsx)("div", { className: Jc.separator }),
+                    (0, Yt.jsx)(qc, {}),
                   ],
                 }),
               }),
@@ -4351,17 +4386,17 @@ var Zc = function () {
         }),
         n &&
           n.hasVideo &&
-          (0, Yt.jsxs)(Xc, {
+          (0, Yt.jsxs)(el, {
             onMouseEnter: () => {
-              Uc.play("highlight");
+              Qc.play("highlight");
             },
             onClick: () => {
-              (Uc.play("play"), i.watchMechanicsVideo({ mechanicsName: n.id }));
+              (Qc.play("play"), i.watchMechanicsVideo({ mechanicsName: n.id }));
             },
             children: [
-              (0, Yt.jsx)("div", { className: Gc.videoButtonIcon }),
+              (0, Yt.jsx)("div", { className: Jc.videoButtonIcon }),
               (0, Yt.jsx)("div", {
-                className: Gc.videoButtonLabel,
+                className: Jc.videoButtonLabel,
                 children: e.toUpperCase(t.readOrEmpty("vehicle_hub.overview.mechanicsVideo.label")),
               }),
             ],
@@ -4370,13 +4405,13 @@ var Zc = function () {
     }),
   });
 };
-function Yc() {
+function al() {
   return (0, Yt.jsx)(bo, {
     options: { context: "model.overviewModel" },
-    children: (0, Yt.jsx)(Zc, {}),
+    children: (0, Yt.jsx)(sl, {}),
   });
 }
-var [qc, Jc] = O()(({ observableModel: e }) => {
+var [rl, il] = O()(({ observableModel: e }) => {
     const t = { shellParams: e.dict("shellParams") },
       a = {
         root: e.object(),
@@ -4419,55 +4454,55 @@ var [qc, Jc] = O()(({ observableModel: e }) => {
       );
     return { ...a, computes: { specialHeader: i, specialParams: n, shellParams: o } };
   }, j),
-  Qc = {
+  nl = {
     [Oe.extraSmall]: 30,
     [Oe.small]: 30,
     [Oe.medium]: 15,
     [Oe.large]: 48,
     [Oe.extraLarge]: 48,
   },
-  el = { [Oe.extraSmall]: 20, [Oe.small]: 20, [Oe.medium]: 0, [Oe.large]: 0, [Oe.extraLarge]: 15 },
-  tl = {
+  ol = { [Oe.extraSmall]: 20, [Oe.small]: 20, [Oe.medium]: 0, [Oe.large]: 0, [Oe.extraLarge]: 15 },
+  cl = {
     [Oe.extraSmall]: 15,
     [Oe.small]: 15,
     [Oe.medium]: 15,
     [Oe.large]: 15,
     [Oe.extraLarge]: 15,
   },
-  sl = {
+  ll = {
     [Oe.extraSmall]: 300,
     [Oe.small]: 300,
     [Oe.medium]: 300,
     [Oe.large]: 364,
     [Oe.extraLarge]: 480,
   },
-  al = {
+  dl = {
     [Oe.extraSmall]: 270,
     [Oe.small]: 270,
     [Oe.medium]: 300,
     [Oe.large]: 414,
     [Oe.extraLarge]: 390,
   },
-  rl = {
+  hl = {
     [Oe.extraSmall]: 280,
     [Oe.small]: 280,
     [Oe.medium]: 312,
     [Oe.large]: 392,
     [Oe.extraLarge]: 430,
   },
-  il = (0, Kt.createContext)({
+  ml = (0, Kt.createContext)({
     specialWidth: 0,
     commonWidth: 0,
     commonNarowlWidth: 0,
     gap: 0,
     enoughSpace: !1,
   });
-function nl(e, t, s, a) {
-  const r = e ? al[s] : sl[s],
-    i = e ? tl[s] : el[s],
+function ul(e, t, s, a) {
+  const r = e ? dl[s] : ll[s],
+    i = e ? cl[s] : ol[s],
     n = i * (t - 1) + (e ? i : 0),
-    o = e ? rl[s] : 0,
-    c = a - 2 * Qc[s],
+    o = e ? hl[s] : 0,
+    c = a - 2 * nl[s],
     l = r * t + n + o <= c;
   return {
     specialWidth: o,
@@ -4477,72 +4512,72 @@ function nl(e, t, s, a) {
     enoughSpace: l,
   };
 }
-function ol({ children: e }) {
+function _l({ children: e }) {
   const { breakpoint: t, screenWidthRem: s } = Ke(),
-    a = Jc(),
+    a = il(),
     r = Tt().model.computes.columns(),
     i =
       Boolean(a.model.computes.specialHeader().type) &&
       "unknown" !== a.model.computes.specialHeader().type,
-    [n, o] = (0, Kt.useState)(() => nl(i, r.length, t.name, s));
+    [n, o] = (0, Kt.useState)(() => ul(i, r.length, t.name, s));
   return (
     (0, Kt.useEffect)(() => {
-      o(nl(i, r.length, t.name, s));
+      o(ul(i, r.length, t.name, s));
     }, [s, t.name, i, r.length]),
-    (0, Yt.jsx)(il.Provider, { value: n, children: e })
+    (0, Yt.jsx)(ml.Provider, { value: n, children: e })
   );
 }
-function cl() {
-  const e = (0, Kt.useContext)(il);
+function pl() {
+  const e = (0, Kt.useContext)(ml);
   if (!e) throw new Error("useColumnsSize must be used within a ColumnsSizeProvider");
   return e;
 }
-var ll = "TtcRow_373d52d9",
-  dl = "TtcRow_amounts_c53cc9e3",
-  hl = "TtcRow_amountsSpecial_b3d9c938",
-  ml = "TtcRow_amount_dc4ddd90",
-  ul = "TtcRow_narrowContainer_b52bfce9",
-  _l = "TtcRow_slash_ddbb818b",
-  pl = "TtcRow_slash__amount_86b3162b",
-  vl = "TtcRow_iconContainer_f249bca4",
-  bl = "TtcRow_icon_4cf3eded",
-  gl = "TtcRow_icon__overlay_f011559b",
-  xl = "TtcRow_name_d24bf53",
-  fl = s.resolve("intl"),
-  Nl = s.resolve("strings"),
-  jl = s.resolve("aliases"),
-  Cl = (e, t) => {
-    const s = Nl.readOr(t, () => "%(value)%s"),
+var vl = "TtcRow_373d52d9",
+  bl = "TtcRow_amounts_c53cc9e3",
+  gl = "TtcRow_amountsSpecial_b3d9c938",
+  xl = "TtcRow_amount_dc4ddd90",
+  fl = "TtcRow_narrowContainer_b52bfce9",
+  Nl = "TtcRow_slash_ddbb818b",
+  jl = "TtcRow_slash__amount_86b3162b",
+  Cl = "TtcRow_iconContainer_f249bca4",
+  yl = "TtcRow_icon_4cf3eded",
+  kl = "TtcRow_icon__overlay_f011559b",
+  wl = "TtcRow_name_d24bf53",
+  Il = s.resolve("intl"),
+  Sl = s.resolve("strings"),
+  Tl = s.resolve("aliases"),
+  Ml = (e, t) => {
+    const s = Sl.readOr(t, () => "%(value)%s"),
       a = e
-        .replace(/-?\d+(?:\.\d+)?/g, (e) => fl.formatReal("woZeroDigits", Number(e)))
+        .replace(/-?\d+(?:\.\d+)?/g, (e) => Il.formatReal("woZeroDigits", Number(e)))
         .replace(/\//g, "{{@ class $classSecondary}}/{{/}}");
     return s.replace("%(value)%s", a);
   };
-function yl({ value: e, templatePath: t = "", className: s }) {
+function Pl({ value: e, templatePath: t = "", className: s }) {
   if (fe(e))
-    return (0, Yt.jsx)("span", { className: ml, children: fl.formatReal("woZeroDigits", e) });
+    return (0, Yt.jsx)("span", { className: xl, children: Il.formatReal("woZeroDigits", e) });
   if ("string" == typeof e)
     return (0, Yt.jsx)(
       ze,
-      { className: ne(hl, s), text: Cl(e, t), params: { classSecondary: ne(_l, pl) } },
+      { className: ne(gl, s), text: Ml(e, t), params: { classSecondary: ne(Nl, jl) } },
       e,
     );
   if (Array.isArray(e)) {
     const t = e.slice(0, 5),
-      s = Nl.readOrEmpty("common.common.slash");
+      s = Sl.readOrEmpty("common.common.slash");
     return (0, Yt.jsx)("div", {
-      className: dl,
+      className: bl,
       children: t.map((e, a) =>
         (0, Yt.jsxs)(
           Kt.Fragment,
           {
             children: [
               (0, Yt.jsx)("span", {
-                className: ml,
+                className: xl,
                 "data-test-id": "amountValue",
-                children: fe(e) ? fl.formatReal("woZeroDigits", e) : e,
+                children: fe(e) ? Il.formatReal("woZeroDigits", e) : e,
               }),
-              a < t.length - 1 && (0, Yt.jsx)("span", { className: ne(_l, pl), children: s }),
+              a < t.length - 1 && (0, Yt.jsx)("span", { className: ne(Nl, jl), children: s }),
             ],
           },
           a,
@@ -4552,7 +4587,7 @@ function yl({ value: e, templatePath: t = "", className: s }) {
   }
   console.error("Incorrect amount type is in TTCRow component");
 }
-function kl({ value: e, measure: t = "" }) {
+function El({ value: e, measure: t = "" }) {
   const s = "" !== t ? " " + t : "";
   return "string" == typeof e
     ? e.split("\n").map((e, t) => (0, Yt.jsx)(ze, { text: e + s, split: !0 }, t))
@@ -4564,7 +4599,7 @@ function kl({ value: e, measure: t = "" }) {
               {
                 children: [
                   (0, Yt.jsx)("span", { children: t + (a === e.length - 1 && s) }),
-                  a < e.length - 1 && (0, Yt.jsx)("span", { className: _l, children: "/" }),
+                  a < e.length - 1 && (0, Yt.jsx)("span", { className: Nl, children: "/" }),
                 ],
               },
               a,
@@ -4573,15 +4608,15 @@ function kl({ value: e, measure: t = "" }) {
         })
       : void console.error("Incorrect name type is in TTCRow component");
 }
-var wl = "TtcDivider_eb891d7d",
-  Il = "TtcDivider_base__narrow_92988388";
-var Sl = "TtcHeader_9275bbc3",
-  Tl = "TtcHeader_header_766d9c80",
-  Ml = "TtcHeader_icon_f5e541ab",
-  Pl = "TtcHeader_name_289f6f3",
-  El = "x20x20",
-  Al = "x24x24";
-function Rl({
+var Rl = "TtcDivider_eb891d7d",
+  Al = "TtcDivider_base__narrow_92988388";
+var Ol = "TtcHeader_9275bbc3",
+  Bl = "TtcHeader_header_766d9c80",
+  Ll = "TtcHeader_icon_f5e541ab",
+  Dl = "TtcHeader_name_289f6f3",
+  Vl = "x20x20",
+  $l = "x24x24";
+function zl({
   name: e,
   type: t,
   vehicleAmount: a,
@@ -4593,27 +4628,27 @@ function Rl({
   classNames: l,
 }) {
   const d = s.resolve("intl"),
-    h = Ie({ iconSize: El }, { large: { iconSize: Al } }),
+    h = Ie({ iconSize: Vl }, { large: { iconSize: $l } }),
     m = ct({
       resId: s.resolve("aliases").read((e) => e.vehicle_hub.default.VehicleParams("resId")),
       args: (0, Kt.useMemo)(() => ({ tooltipId: n, paramId: t, extendedTooltip: !0 }), [t, n]),
     });
   return (0, Yt.jsxs)("div", {
-    className: ne(Sl, c),
+    className: ne(Ol, c),
     ...m,
     children: [
       (0, Yt.jsxs)("div", {
-        className: Tl,
+        className: Bl,
         children: [
-          (0, Yt.jsx)(Ve, { path: `${o}.${h.iconSize}.${t}`, className: ne(Ml, l?.icon) }),
+          (0, Yt.jsx)(Ve, { path: `${o}.${h.iconSize}.${t}`, className: ne(Ll, l?.icon) }),
           (0, Yt.jsx)("div", {
-            className: ne(Pl, l?.name),
+            className: ne(Dl, l?.name),
             children: (0, Yt.jsx)(Q, { text: e, "data-test-id": e }),
           }),
           (0, Yt.jsx)("div", { className: l?.amount, children: d.formatNumber("integral", r) }),
         ],
       }),
-      (0, Yt.jsx)(Sc, {
+      (0, Yt.jsx)(Oc, {
         className: l?.progressBar,
         vehicleAmount: a,
         currentAmount: r,
@@ -4622,12 +4657,12 @@ function Rl({
     ],
   });
 }
-var Ol = "TtcList_ff11812f",
-  Bl = (0, Kt.forwardRef)(function ({ className: e, ...t }, s) {
-    return (0, Yt.jsx)("div", { ...t, ref: s, className: ne(Ol, e) });
+var Hl = "TtcList_ff11812f",
+  Fl = (0, Kt.forwardRef)(function ({ className: e, ...t }, s) {
+    return (0, Yt.jsx)("div", { ...t, ref: s, className: ne(Hl, e) });
   });
-((Bl.Header = Rl),
-  (Bl.Row = function ({
+((Fl.Header = zl),
+  (Fl.Row = function ({
     name: e,
     type: t,
     amount: s,
@@ -4640,33 +4675,33 @@ var Ol = "TtcList_ff11812f",
     classNames: l,
   }) {
     const d = ct({
-      resId: jl.read((e) => e.vehicle_hub.default.VehicleParams("resId")),
+      resId: Tl.read((e) => e.vehicle_hub.default.VehicleParams("resId")),
       args: (0, Kt.useMemo)(() => ({ tooltipId: a, paramId: t, extendedTooltip: !0 }), [t, a]),
     });
     return (0, Yt.jsxs)("div", {
-      className: ne(ll, c),
+      className: ne(vl, c),
       "data-test-id": t,
       ...d,
       children: [
         (0, Yt.jsxs)("div", {
-          className: ul,
+          className: fl,
           children: [
-            (0, Yt.jsx)(yl, { value: s, templatePath: i, className: l?.amount }),
+            (0, Yt.jsx)(Pl, { value: s, templatePath: i, className: l?.amount }),
             (0, Yt.jsx)("div", {
-              className: vl,
-              children: (0, Yt.jsx)(Ve, { path: `${o}.${t}`, className: bl }),
+              className: Cl,
+              children: (0, Yt.jsx)(Ve, { path: `${o}.${t}`, className: yl }),
             }),
           ],
         }),
         !r &&
           (0, Yt.jsx)("div", {
-            className: xl,
-            children: (0, Yt.jsx)(kl, { value: e, measure: n }),
+            className: wl,
+            children: (0, Yt.jsx)(El, { value: e, measure: n }),
           }),
       ],
     });
   }),
-  (Bl.ShellRow = function ({ shellParam: e, vehicleId: t, className: s }) {
+  (Fl.ShellRow = function ({ shellParam: e, vehicleId: t, className: s }) {
     const a = ct({
       args: (0, Kt.useMemo)(
         () => ({ tooltipId: "techMainShell", shellCD: e.intCD, vehicleId: t }),
@@ -4674,36 +4709,36 @@ var Ol = "TtcList_ff11812f",
       ),
     });
     return (0, Yt.jsxs)("div", {
-      className: ne(ll, s),
+      className: ne(vl, s),
       ...a,
       children: [
         (0, Yt.jsx)("div", {
-          className: ul,
+          className: fl,
           children: (0, Yt.jsxs)("div", {
-            className: vl,
+            className: Cl,
             children: [
               (0, Yt.jsx)(Ve, {
                 path: `vehParams.mechanics.shells.${e.type}${e.premium ? "_PREMIUM" : ""}`,
-                className: bl,
+                className: yl,
               }),
               (0, Yt.jsx)(Ve, {
                 path: `vehParams.mechanics.shells.${e.overlayType}`,
-                className: ne(bl, gl),
+                className: ne(yl, kl),
               }),
             ],
           }),
         }),
         (0, Yt.jsx)("div", {
-          className: xl,
-          children: Nl.readOrEmpty(`vehicle_hub.characteristics.${e.overlayType}.${e.type}`),
+          className: wl,
+          children: Sl.readOrEmpty(`vehicle_hub.characteristics.${e.overlayType}.${e.type}`),
         }),
       ],
     });
   }),
-  (Bl.Divider = function ({ narrow: e = !1, className: t }) {
-    return (0, Yt.jsx)("div", { className: ne(wl, e && Il, t) });
+  (Fl.Divider = function ({ narrow: e = !1, className: t }) {
+    return (0, Yt.jsx)("div", { className: ne(Rl, e && Al, t) });
   }));
-var Ll = {
+var Wl = {
   base: "TtcColumn_d19a3707",
   header: "TtcColumn_header_67a81366",
   base__enoughSpace: "TtcColumn_base__enoughSpace_dbeaff6f",
@@ -4725,16 +4760,16 @@ var Ll = {
   dividerRow: "TtcColumn_dividerRow_834e9bb1",
   divider: "TtcColumn_divider_809fe562",
 };
-function Dl({ children: e }) {
+function Gl({ children: e }) {
   const { api: t } = it(),
     [s, a] = K(t);
   return (0, Yt.jsx)(he, {
-    className: Ll.scrollArea,
-    classNames: { content: ne(Ll.scrollContent, Ll[`scrollContent__${Co(s, a)}`]) },
+    className: Wl.scrollArea,
+    classNames: { content: ne(Wl.scrollContent, Wl[`scrollContent__${Co(s, a)}`]) },
     children: e,
   });
 }
-function Vl({
+function Ul({
   index: e,
   narrow: t,
   header: s,
@@ -4742,41 +4777,41 @@ function Vl({
   modifications: r,
   className: i,
 }) {
-  const { commonWidth: n, commonNarowlWidth: o, enoughSpace: c } = cl();
+  const { commonWidth: n, commonNarowlWidth: o, enoughSpace: c } = pl();
   return (0, Yt.jsx)("div", {
     className: ne(
-      Ll.base,
-      c && Ll.base__enoughSpace,
-      t && Ll.base__narrow,
-      0 === e && Ll.base__first,
+      Wl.base,
+      c && Wl.base__enoughSpace,
+      t && Wl.base__narrow,
+      0 === e && Wl.base__first,
       i,
     ),
     style: { "--width": `${n}rem`, "--widthNarrow": `${o}rem` },
-    children: (0, Yt.jsxs)(Bl, {
-      className: Ll.list,
+    children: (0, Yt.jsxs)(Fl, {
+      className: Wl.list,
       children: [
-        (0, Yt.jsx)(Rl, { ...s, className: Ll.header, classNames: { name: Ll.headerName } }),
+        (0, Yt.jsx)(zl, { ...s, className: Wl.header, classNames: { name: Wl.headerName } }),
         (0, Yt.jsx)("div", {
-          className: Ll.content,
+          className: Wl.content,
           children: (0, Yt.jsxs)(ye, {
             children: [
               (0, Yt.jsx)("div", {
-                className: Ll.scrollClip,
-                children: (0, Yt.jsx)(Dl, {
+                className: Wl.scrollClip,
+                children: (0, Yt.jsx)(Gl, {
                   children: (0, Yt.jsxs)("div", {
-                    className: Ll.listContent,
+                    className: Wl.listContent,
                     children: [
                       a &&
                         a.map((e, t) =>
                           (0, Yt.jsx)(
-                            Bl.Row,
+                            Fl.Row,
                             {
                               name: e.name,
                               type: e.type,
                               amount: e.amount,
                               tooltipId: e.tooltipId,
                               narrow: !1,
-                              className: Ll.listRow,
+                              className: Wl.listRow,
                             },
                             t,
                           ),
@@ -4785,22 +4820,22 @@ function Vl({
                         (0, Yt.jsxs)(Yt.Fragment, {
                           children: [
                             (0, Yt.jsx)("div", {
-                              className: Ll.dividerRow,
-                              children: (0, Yt.jsx)(Bl.Divider, {
+                              className: Wl.dividerRow,
+                              children: (0, Yt.jsx)(Fl.Divider, {
                                 narrow: t,
-                                className: Ll.divider,
+                                className: Wl.divider,
                               }),
                             }),
                             r.map((e, t) =>
                               (0, Yt.jsx)(
-                                Bl.Row,
+                                Fl.Row,
                                 {
                                   name: e.name,
                                   type: e.type,
                                   amount: e.amount,
                                   tooltipId: e.tooltipId,
                                   narrow: !1,
-                                  className: Ll.listRow,
+                                  className: Wl.listRow,
                                 },
                                 t,
                               ),
@@ -4811,7 +4846,7 @@ function Vl({
                   }),
                 }),
               }),
-              (0, Yt.jsx)(Qe, { classNames: { base: Ll.verticalBar } }),
+              (0, Yt.jsx)(Qe, { classNames: { base: Wl.verticalBar } }),
             ],
           }),
         }),
@@ -4819,7 +4854,7 @@ function Vl({
     }),
   });
 }
-var $l = {
+var Xl = {
     base: "TtcColumnSpecial_cfe40f97",
     header: "TtcColumnSpecial_header_5fed6267",
     iconContainer: "TtcColumnSpecial_iconContainer_efa85af1",
@@ -4848,20 +4883,20 @@ var $l = {
     wrapper: "TtcColumnSpecial_wrapper_ae2ae6d9",
     verticalBar: "TtcColumnSpecial_verticalBar_5bb30112",
   },
-  zl = "x68x68",
-  Hl = "x96x96",
-  Fl = "small",
-  Wl = "large";
-function Gl({ children: e }) {
+  Kl = "x68x68",
+  Zl = "x96x96",
+  Yl = "small",
+  ql = "large";
+function Jl({ children: e }) {
   const { api: t } = it(),
     [s, a] = K(t);
   return (0, Yt.jsx)(he, {
-    className: $l.scrollArea,
-    classNames: { content: ne($l.scrollContent, $l[`scrollContent__${Co(s, a)}`]) },
+    className: Xl.scrollArea,
+    classNames: { content: ne(Xl.scrollContent, Xl[`scrollContent__${Co(s, a)}`]) },
     children: e,
   });
 }
-function Ul({
+function Ql({
   name: e,
   vehicleId: t,
   type: a,
@@ -4872,8 +4907,8 @@ function Ul({
   descriptionIcon: c,
   className: l,
 }) {
-  const { specialWidth: d } = cl(),
-    h = Ie({ iconSize: zl, glowSize: Fl }, { large: { iconSize: Hl, glowSize: Wl } }),
+  const { specialWidth: d } = pl(),
+    h = Ie({ iconSize: Kl, glowSize: Yl }, { large: { iconSize: Zl, glowSize: ql } }),
     m = s.resolve("images"),
     u = r && i === xi.GOLD,
     _ = u
@@ -4884,55 +4919,55 @@ function Ul({
       : `vehicle_hub.characteristics.abilities.common.description.${a}`,
     v = s.resolve("strings");
   return (0, Yt.jsx)("div", {
-    className: ne($l.base, l),
+    className: ne(Xl.base, l),
     style: { "--width": `${d}rem` },
-    children: (0, Yt.jsxs)(Bl, {
-      className: $l.list,
+    children: (0, Yt.jsxs)(Fl, {
+      className: Xl.list,
       children: [
         (0, Yt.jsxs)("div", {
-          className: $l.header,
+          className: Xl.header,
           children: [
             m.has(_) &&
               (0, Yt.jsxs)("div", {
-                className: $l.iconContainer,
+                className: Xl.iconContainer,
                 children: [
                   u &&
                     (0, Yt.jsx)(Ve, {
                       path: `vehicle_hub.mechanics.special.glow_back_${h.glowSize}`,
-                      className: ne($l.glow, $l.glow__back),
+                      className: ne(Xl.glow, Xl.glow__back),
                     }),
-                  (0, Yt.jsx)(Ve, { path: _, className: $l.icon }),
+                  (0, Yt.jsx)(Ve, { path: _, className: Xl.icon }),
                   u &&
                     (0, Yt.jsxs)(Yt.Fragment, {
                       children: [
                         (0, Yt.jsx)(Ve, {
                           path: `vehicle_hub.mechanics.special.dust_${h.glowSize}`,
-                          className: $l.dust,
+                          className: Xl.dust,
                         }),
                         (0, Yt.jsx)(Ve, {
                           path: `vehicle_hub.mechanics.special.glow_front_${h.glowSize}`,
-                          className: ne($l.glow, $l.glow__front),
+                          className: ne(Xl.glow, Xl.glow__front),
                         }),
                       ],
                     }),
                 ],
               }),
-            (0, Yt.jsx)("div", { className: $l.title, children: e }),
+            (0, Yt.jsx)("div", { className: Xl.title, children: e }),
           ],
         }),
         (0, Yt.jsx)("div", {
-          className: $l.content,
+          className: Xl.content,
           children: (0, Yt.jsxs)(ye, {
             children: [
-              (0, Yt.jsxs)(Gl, {
+              (0, Yt.jsxs)(Jl, {
                 children: [
                   (0, Yt.jsxs)("div", {
-                    className: $l.listContent,
+                    className: Xl.listContent,
                     children: [
                       n &&
                         n.map((e, t) =>
                           (0, Yt.jsx)(
-                            Bl.Row,
+                            Fl.Row,
                             {
                               name: e.name,
                               type: e.type,
@@ -4940,38 +4975,38 @@ function Ul({
                               templatePath: e.templatePath,
                               measure: e.measure,
                               tooltipId: e.tooltipId,
-                              className: $l.listRow,
-                              classNames: { amount: $l.amount },
+                              className: Xl.listRow,
+                              classNames: { amount: Xl.amount },
                             },
                             t,
                           ),
                         ),
                       o.map((e) =>
                         (0, Yt.jsx)(
-                          Bl.ShellRow,
-                          { shellParam: e, vehicleId: t, className: $l.listRow },
+                          Fl.ShellRow,
+                          { shellParam: e, vehicleId: t, className: Xl.listRow },
                           e.intCD,
                         ),
                       ),
                     ],
                   }),
                   (0, Yt.jsxs)("div", {
-                    className: $l.description,
+                    className: Xl.description,
                     children: [
-                      c && (0, Yt.jsx)(Ve, { path: c, className: $l.descriptionIcon }),
+                      c && (0, Yt.jsx)(Ve, { path: c, className: Xl.descriptionIcon }),
                       (0, Yt.jsxs)("div", {
-                        className: $l.descriptionText,
+                        className: Xl.descriptionText,
                         children: [
                           (0, Yt.jsx)(ze, {
-                            className: $l.descriptionTextLine,
+                            className: Xl.descriptionTextLine,
                             text: v.readOrEmpty(p),
                             split: !0,
                           }),
                           (0, Yt.jsx)(ze, {
                             className: ne(
-                              $l.descriptionTextLine,
-                              $l.descriptionTextLine__secondary,
-                              $l.secondaryTextLine,
+                              Xl.descriptionTextLine,
+                              Xl.descriptionTextLine__secondary,
+                              Xl.secondaryTextLine,
                             ),
                             text: v.readOrEmpty(
                               "vehicle_hub.characteristics.abilities.special.notes",
@@ -4984,7 +5019,7 @@ function Ul({
                   }),
                 ],
               }),
-              (0, Yt.jsx)(Qe, { classNames: { base: $l.verticalBar } }),
+              (0, Yt.jsx)(Qe, { classNames: { base: Xl.verticalBar } }),
             ],
           }),
         }),
@@ -4992,14 +5027,14 @@ function Ul({
     }),
   });
 }
-var Xl = "Stats_6c5a71f3",
-  Kl = "Stats_base__enoughSpace_d737aebe",
-  Zl = "Stats_column_386905a7",
-  Yl = "Stats_glow_bc5fc822",
-  ql = "Stats_glow__narrow_23403efa",
-  Jl = s.resolve("sounds"),
-  Ql = xe(function () {
-    const { model: e } = Jc(),
+var ed = "Stats_6c5a71f3",
+  td = "Stats_base__enoughSpace_d737aebe",
+  sd = "Stats_column_386905a7",
+  ad = "Stats_glow_bc5fc822",
+  rd = "Stats_glow__narrow_23403efa",
+  id = s.resolve("sounds"),
+  nd = xe(function () {
+    const { model: e } = il(),
       [t, s] = (0, Kt.useState)(0),
       a = Tt().model,
       r = Ct().model,
@@ -5008,13 +5043,13 @@ var Xl = "Stats_6c5a71f3",
       o = e.computes.specialParams(),
       c = e.computes.shellParams(),
       l = r.vehicleId.get(),
-      { gap: d, enoughSpace: h } = cl();
+      { gap: d, enoughSpace: h } = pl();
     return (0, Yt.jsxs)("div", {
-      className: ne(Xl, h && Kl),
+      className: ne(ed, h && td),
       children: [
         n.type &&
           Boolean(n.mechanicPriority) &&
-          (0, Yt.jsx)(Ul, {
+          (0, Yt.jsx)(Ql, {
             vehicleId: l,
             name: n.name,
             type: n.type,
@@ -5028,14 +5063,14 @@ var Xl = "Stats_6c5a71f3",
           return (0, Yt.jsxs)(
             "div",
             {
-              className: Zl,
+              className: sd,
               onMouseEnter: () => {
-                r && (Jl.play("gui_characteristics_highlight"), s(a));
+                r && (id.play("gui_characteristics_highlight"), s(a));
               },
               style: { "--gap": `${d}rem` },
               children: [
-                (0, Yt.jsx)("div", { className: ne(Yl, (h || r) && ql) }),
-                (0, Yt.jsx)(Vl, {
+                (0, Yt.jsx)("div", { className: ne(ad, (h || r) && rd) }),
+                (0, Yt.jsx)(Ul, {
                   index: a,
                   narrow: r,
                   header: e.header,
@@ -5050,13 +5085,13 @@ var Xl = "Stats_6c5a71f3",
       ],
     });
   });
-function ed() {
-  return (0, Yt.jsx)(qc, {
+function od() {
+  return (0, Yt.jsx)(rl, {
     options: { context: "model.statsModel" },
-    children: (0, Yt.jsx)(ol, { children: (0, Yt.jsx)(Ql, {}) }),
+    children: (0, Yt.jsx)(_l, { children: (0, Yt.jsx)(nd, {}) }),
   });
 }
-var td = G({
+var cd = G({
     click: {
       researchChainLargePerk: "gui_perk_research_chain_large",
       researchChainSmallPerk: "gui_perk_research_chain_small",
@@ -5068,39 +5103,39 @@ var td = G({
       deselect: "yes",
     },
   }),
-  sd = 420,
-  ad = 570;
-function rd(e) {
-  return { duration: "opacity" === e ? sd : ad };
+  ld = 420,
+  dd = 570;
+function hd(e) {
+  return { duration: "opacity" === e ? ld : dd };
 }
-var id = { config: { easing: y.easeInOutCirc } },
-  nd = {
+var md = { config: { easing: y.easeInOutCirc } },
+  ud = {
     tree: {
       tree: {
         from: { opacity: "0", transform: "translate(-100%)" },
         to: { opacity: "1", transform: "translate(0%)" },
-        config: rd,
+        config: hd,
       },
       prestige: {
         from: { opacity: "1", transform: "translate(0%)" },
         to: { opacity: "0", transform: "translate(100%)" },
-        config: rd,
+        config: hd,
       },
     },
     prestige: {
       tree: {
         from: { opacity: "1", transform: "translate(0%)" },
         to: { opacity: "0", transform: "translate(-100%)" },
-        config: rd,
+        config: hd,
       },
       prestige: {
         from: { opacity: "0", transform: "translate(100%)" },
         to: { opacity: "1", transform: "translate(0%)" },
-        config: rd,
+        config: hd,
       },
     },
   },
-  od = {
+  _d = {
     base: "VehSkillTree_d74c4861",
     content: "VehSkillTree_content_caf211e7",
     progression: "VehSkillTree_progression_e4efd00a",
@@ -5112,7 +5147,7 @@ var id = { config: { easing: y.easeInOutCirc } },
     prestigeEntryPoint: "VehSkillTree_prestigeEntryPoint_6d89a066",
     prestigeEntryPointBg: "VehSkillTree_prestigeEntryPointBg_5b6c912c",
   },
-  cd = xe(() => {
+  pd = xe(() => {
     const { model: e } = xt(),
       t = Je(),
       s = C(),
@@ -5124,30 +5159,30 @@ var id = { config: { easing: y.easeInOutCirc } },
     }
     const i = e.locationId.get(),
       [n] = de(
-        () => ({ from: nd[i].tree.from, to: nd[i].tree.to, initConfig: id, immediate: a }),
+        () => ({ from: ud[i].tree.from, to: ud[i].tree.to, initConfig: md, immediate: a }),
         [i, a],
       ),
       [o] = de(
-        () => ({ from: nd[i].prestige.from, to: nd[i].prestige.to, initConfig: id, immediate: a }),
+        () => ({ from: ud[i].prestige.from, to: ud[i].prestige.to, initConfig: md, immediate: a }),
         [i, a],
       );
     return (0, Yt.jsx)("div", {
-      className: ne(od.base, od[`base__${i}`]),
+      className: ne(_d.base, _d[`base__${i}`]),
       children: (0, Yt.jsxs)("div", {
-        className: od.content,
+        className: _d.content,
         children: [
           (0, Yt.jsxs)(oe.div, {
-            className: od.progression,
+            className: _d.progression,
             style: n,
             children: [
               (0, Yt.jsx)(ht, {
                 options: Kt.useMemo(() => ({ context: "model.vehSkillTreeModel.tree" }), []),
                 children: (0, Yt.jsxs)("div", {
-                  className: od.progressionContent,
+                  className: _d.progressionContent,
                   children: [
                     (0, Yt.jsx)(ut, {}),
                     (0, Yt.jsx)("div", {
-                      className: od.progressionEntryPoint,
+                      className: _d.progressionEntryPoint,
                       children: (0, Yt.jsx)(gt, { onClick: () => r("prestige") }),
                     }),
                   ],
@@ -5162,13 +5197,13 @@ var id = { config: { easing: y.easeInOutCirc } },
           (0, Yt.jsx)(mt, {
             options: Kt.useMemo(() => ({ context: "model.vehSkillTreeModel.prestige" }), []),
             children: (0, Yt.jsxs)(oe.div, {
-              className: od.prestigeContent,
+              className: _d.prestigeContent,
               style: o,
               children: [
                 (0, Yt.jsxs)("div", {
-                  className: od.prestigeEntryPoint,
+                  className: _d.prestigeEntryPoint,
                   children: [
-                    (0, Yt.jsx)("div", { className: od.prestigeEntryPointBg }),
+                    (0, Yt.jsx)("div", { className: _d.prestigeEntryPointBg }),
                     (0, Yt.jsx)(gt, { onClick: () => r("tree"), vanity: !0 }),
                   ],
                 }),
@@ -5180,13 +5215,13 @@ var id = { config: { easing: y.easeInOutCirc } },
       }),
     });
   });
-function ld() {
+function vd() {
   return (0, Yt.jsx)(_t, {
     options: { context: "model.vehSkillTreeModel" },
-    children: (0, Yt.jsx)(p, { overrides: td, children: (0, Yt.jsx)(cd, {}) }),
+    children: (0, Yt.jsx)(p, { overrides: cd, children: (0, Yt.jsx)(pd, {}) }),
   });
 }
-var dd = {
+var bd = {
     base: "Page_d77d0d04",
     base__stats: "Page_base__stats_822895b4",
     base__armor: "Page_base__armor_98641d97",
@@ -5197,10 +5232,10 @@ var dd = {
     vehicleInfo: "Page_vehicleInfo_92516112",
     researchPurchaseControl: "Page_researchPurchaseControl_471abc56",
   },
-  hd = ["overview", "modules", "vehSkillTree"],
-  md = { context: "model.comparisonModel" },
-  ud = { context: "model.researchPurchaseModel" },
-  _d = xe(function () {
+  gd = ["overview", "modules", "vehSkillTree"],
+  xd = { context: "model.comparisonModel" },
+  fd = { context: "model.researchPurchaseModel" },
+  Nd = xe(function () {
     const { model: e } = Xs(),
       t = Je(),
       s = V(t.location, { paths: [`${Ks.root}/:tab`] })?.params.tab ?? "overview",
@@ -5215,15 +5250,15 @@ var dd = {
         { medium: { tabsAdaptive: Y.medium }, large: { tabsAdaptive: Y.large } },
       );
     return (
-      a(R.ESCAPE, () => {
+      a(A.ESCAPE, () => {
         t.goBack();
       }),
-      a(R.ARROW_RIGHT, () => {
+      a(A.ARROW_RIGHT, () => {
         const t = e.menuItems.get().findIndex((e) => e.id === s),
           a = t > -1 && t + 1 < e.menuItems.get().length && e.menuItems.get()[t + 1]?.id;
         a && r(a);
       }),
-      a(R.ARROW_LEFT, () => {
+      a(A.ARROW_LEFT, () => {
         const t = e.menuItems.get().findIndex((e) => e.id === s),
           a = t > 0 && e.menuItems.get()[t - 1]?.id;
         a && r(a);
@@ -5232,12 +5267,12 @@ var dd = {
         c(!0);
       }),
       (0, Yt.jsx)("div", {
-        className: ne(dd.base, dd[`base__${s}`]),
+        className: ne(bd.base, bd[`base__${s}`]),
         children: (0, Yt.jsxs)("div", {
-          className: dd.content,
+          className: bd.content,
           children: [
             (0, Yt.jsxs)("div", {
-              className: dd.screenContent,
+              className: bd.screenContent,
               children: [
                 (0, Yt.jsx)(js, {
                   tabsList: e.menuItems.get(),
@@ -5245,52 +5280,52 @@ var dd = {
                   onActiveChange: r,
                   theme: te.primary,
                   size: i,
-                  className: dd.tabNavigation,
+                  className: bd.tabNavigation,
                 }),
-                (0, Yt.jsxs)(A, {
+                (0, Yt.jsxs)(R, {
                   children: [
-                    (0, Yt.jsx)(P, { path: Ks.overview, component: Yc }),
+                    (0, Yt.jsx)(P, { path: Ks.overview, component: al }),
                     (0, Yt.jsx)(P, { path: Ks.modules, component: vo }),
-                    (0, Yt.jsx)(P, { path: Ks.stats, component: ed }),
+                    (0, Yt.jsx)(P, { path: Ks.stats, component: od }),
                     (0, Yt.jsx)(P, { path: Ks.armor, component: bi }),
-                    (0, Yt.jsx)(P, { path: Ks.vehSkillTree, component: ld }),
+                    (0, Yt.jsx)(P, { path: Ks.vehSkillTree, component: vd }),
                   ],
                 }),
               ],
             }),
             (0, Yt.jsx)(Lt, {
-              options: md,
-              children: (0, Yt.jsx)(Ws, { className: dd.vehicleInfo }),
+              options: xd,
+              children: (0, Yt.jsx)(Ws, { className: bd.vehicleInfo }),
             }),
-            hd.includes(s) &&
+            gd.includes(s) &&
               (0, Yt.jsx)(Ot, {
-                options: ud,
-                children: (0, Yt.jsx)(hs, { className: dd.researchPurchaseControl }),
+                options: fd,
+                children: (0, Yt.jsx)(hs, { className: bd.researchPurchaseControl }),
               }),
           ],
         }),
       })
     );
   }),
-  pd = "App_fac56ab6";
-function vd() {
-  return (0, Yt.jsx)("div", { className: pd, children: (0, Yt.jsx)(_d, {}) });
+  jd = "App_fac56ab6";
+function Cd() {
+  return (0, Yt.jsx)("div", { className: jd, children: (0, Yt.jsx)(Nd, {}) });
 }
-var bd = s.resolve("aliases"),
-  gd = { "mouse-enter": M("highlightx"), click: M("tabs") };
-Re(
+var yd = s.resolve("aliases"),
+  kd = { "mouse-enter": M("highlightx"), click: M("tabs") };
+Ae(
   new n()
     .add(Ne)
     .addWithProps(Be, { context: "model.router" })
     .addWithProps(jt, { options: { context: "model.vehicleInfoModel" } })
     .addWithProps(St, {
-      options: { rootId: bd.read((e) => e.vehicle_hub.default.VehicleParams("resId")) },
+      options: { rootId: yd.read((e) => e.vehicle_hub.default.VehicleParams("resId")) },
     })
     .addWithProps(ft, {
-      options: { rootId: bd.read((e) => e.vehicle_hub.default.Wallet("resId")) },
+      options: { rootId: yd.read((e) => e.vehicle_hub.default.Wallet("resId")) },
     })
-    .addWithProps(p, { overrides: gd })
+    .addWithProps(p, { overrides: kd })
     .add(Us)
-    .render((0, Yt.jsx)(vd, {})),
+    .render((0, Yt.jsx)(Cd, {})),
   { fullScreen: !0 },
 ).then(() => c(!1));

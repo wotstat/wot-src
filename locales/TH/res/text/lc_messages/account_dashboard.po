@@ -178,11 +178,32 @@ msgstr "ยกระดับเป็น\nบัญชีพิเศษ WoT �
 msgid "premiumQuests/heading"
 msgstr "ภารกิจพิเศษ"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "เงินทุนสำรอง"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "กำลังสำรองส่วนตัว"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "จำเป็นต้องมีพาหนะพิเศษระดับ X"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "คลังทอง"
+
+msgid "reserveStock/premiumRequired"
+msgstr "จำเป็นต้องมีบัญชีพิเศษ WoT"
+
+msgid "reserveStock/reserveFull"
+msgstr "กำลังสำรองเต็ม"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "ไม่มีให้ชั่วคราว"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "จำเป็นต้องมี WoT Plus"
 
 msgid "temporarilyUnavailable"
 msgstr "ไม่มีให้ชั่วคราว"

@@ -1858,6 +1858,15 @@ msgstr "보급을 완료했습니다. %(fromBuilding)s 군영에서 자원을 %(
 msgid "fortification/vacationSet"
 msgstr "요새가 %(vacationPeriod)s 동안 중립 상태가 됩니다."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "자유 경험치 축적이 일시 중지되었습니다."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "현재 자유 경험치 금고 이용 불가"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "자유 경험치 금고 이용 가능"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "작전을 이용할 수 없습니다."
 
@@ -3252,6 +3261,9 @@ msgstr "점검 중이므로 연차 보상 이벤트를 이용할 수 없습니�
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "보상 획득 중 오류가 발생했습니다. 작업을 일시적으로 수행할 수 없습니다."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "일시적으로 작업을 수행할 수 없습니다. 나중에 다시 시도해 주십시오."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "보상 획득 중 오류가 발생했습니다. 고객 지원에 문의해 주십시오."

@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "ビレッジに隠されたすべての景観アイテムを発見しました。"
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "おめでとうございます!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "サーバーエラーが発生したため割引の使用に失敗しました。"
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "割引の使用に失敗しました。こちらの車輌にはすでに割引が適用されています。"
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "割引の使用に失敗しました。こちらの車輌は購入済みです。"
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "割引の使用に失敗しました。選択した車輌に使用できる割引が見つかりません。"
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "割引の使用に失敗しました。適用できる割引がありません。"
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "「%(vehName)s」に%(discount)s%%の購入割引を使用しました。"
+
+msgid "holidayOps/bought/credits"
+msgstr "消費したクレジット: %(count)s"
+
+msgid "holidayOps/bought/gold"
+msgstr "消費したゴールド: %(count)s"
+
+msgid "holidayOps/bought/header"
+msgstr "購入が完了"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "購入中にエラーが発生しました。リソースが不足しています。"
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "購入に失敗しました。一時的に購入を行うことができません。"
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "購入に失敗しました。一時的に操作を行うことができません。"
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "「ホリデー作戦」マスター・ミッションを制覇"
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "達成済みの「ホリデー作戦」マスター・ミッション: %(count)s/%(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "「ホリデー作戦」チャレンジ・ミッションを制覇"
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "マスター報酬の購入価格が%(discount)s%%OFF"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "達成済みの「ホリデー作戦」チャレンジ・ミッション: %(count)s/%(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "車長「%(name)s」追加"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "ターミナルの起動中にサーバーエラーが発生しました。"
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "ターミナルの起動中にエラーが発生しました。直前の操作が完了するまでお待ちください。"
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "ターミナルの起動中にサーバーエラーが発生しました。"
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "ターミナルの起動中にサーバーエラーが発生しました。"
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "トークンの購入に失敗しました。トークンの枚数が正しくありません。"
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "トークンの購入に失敗しました。リソースのタイプが正しくありません。"
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "トークンの購入に失敗しました。リソースが不足しています。"
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "ターミナルの起動中にサーバーエラーが発生しました。"
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "トークンの購入に失敗しました。一時的に購入を行うことができません。"
+
+msgid "holidayOps/collectingResources/header"
+msgstr "採掘したリソース"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "採掘に失敗しました。一時的に操作を行うことができません。"
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "「天然リソース」の変換が完了しました。\n消費した「天然リソース」: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "「天然リソース」の変換"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "「天然リソース」の変換に失敗しました。一時的に変換を行うことができません。"
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "「天然リソース」の変換が完了しました。\n入手した「天然リソース」: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "「天然リソース」の変換"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "「お祭り気分レベル」の到達報酬の受け取りに失敗しました。"
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "消費: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "購入したターミナル・トークン: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "サーバーエラーによりデコレーションを設置できませんでした。"
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "報酬を収録したパックの購入が完了しました。"
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "パックの購入に失敗しました。一時的に購入できません。"
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "おめでとうございます!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "%(petName)sの購入が完了しました。"
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "3Dスタイル「%(style)s」の購入が完了しました。"
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "%(vehName)sの購入が完了しました。"
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "「クリスマスマーケット」のレベルが上昇しました。現在のレベルは%(level)sです。「クリスマスマーケット」専用の新たなデコレーションを合計%(items)s個入手しました。"
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "「クリスマスツリー」のレベルが上昇しました。現在のレベルは%(level)sです。「クリスマスツリー」専用の新たなデコレーションを合計%(items)s個入手しました。"
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "「インスタレーション」のレベルが上昇しました。現在のレベルは%(level)sです。「インスタレーション」専用の新たなデコレーションを合計%(items)s個入手しました。"
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "オブジェクトのアップグレード中にエラーが発生しました。"
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "おめでとうございます!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "「クリスマスマーケット」が最大レベルに到達しました。"
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "「クリスマスツリー」が最大レベルに到達しました。"
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "「インスタレーション」が最大レベルに到達しました。"
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "報酬を獲得!"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "「ホリデー作戦」の期間中に「ベストフレンドのビレッジ」で採掘を行ったことに対する報酬を受け取りました。"
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "報酬を入手"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "報酬の受け取り中にエラーが発生しました。\n一時的に操作を行うことができません。"
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "ウォームアンバー ×%(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "ロッククリスタル ×%(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "ピュアエメラルド ×%(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "メテオアイアン ×%(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "「%(setName)s」の購入が完了しました。"
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "技術的な理由により一時的に購入できません。時間をおいて再度お試しください。"
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "購入不可"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "エンハンスド・パック"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "エクセレント・パック"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "ワンダフル・パック"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "アメージング・パック"

@@ -438,3 +438,33 @@ class ScheduleDelayedSound2D(Block, SoundMeta):
         sound = self._sound.getValue()
         sound.stop()
         return
+
+
+class PlaySoundOnVehicleSoundObject(Block, SoundMeta):
+    _TANK_SOUND_OBJ_NAME_TO_INDEX = {b'chassis': (tankStructure.TankSoundObjectsIndexes.CHASSIS), 
+       b'engine': (tankStructure.TankSoundObjectsIndexes.ENGINE), 
+       b'gun': (tankStructure.TankSoundObjectsIndexes.GUN), 
+       b'hit': (tankStructure.TankSoundObjectsIndexes.HIT), 
+       b'count': (tankStructure.TankSoundObjectsIndexes.COUNT)}
+
+    def __init__(self, *args, **kwargs):
+        super(PlaySoundOnVehicleSoundObject, self).__init__(*args, **kwargs)
+        self._in = self._makeEventInputSlot(b'in', self._execute)
+        self._vehicle = self._makeDataInputSlot(b'vehicle', SLOT_TYPE.VEHICLE)
+        self._soundObjId = self._makeDataInputSlot(b'soundObjID', SLOT_TYPE.STR, EDITOR_TYPE.ENUM_SELECTOR)
+        self._soundObjId.setEditorData(list(self._TANK_SOUND_OBJ_NAME_TO_INDEX.keys()))
+        self._sndName = self._makeDataInputSlot(b'soundName', SLOT_TYPE.STR)
+        self._out = self._makeEventOutputSlot(b'out')
+        return
+
+    def _execute(self):
+        vehicle = self._vehicle.getValue()
+        if vehicle and vehicle.appearance and vehicle.appearance.engineAudition:
+            soundObjectIndex = self._TANK_SOUND_OBJ_NAME_TO_INDEX.get(self._soundObjId.getValue(), None)
+            if soundObjectIndex is None:
+                soundObjectIndex = tankStructure.TankSoundObjectsIndexes.CHASSIS
+            soundObject = vehicle.appearance.engineAudition.getSoundObject(soundObjectIndex)
+            if soundObject:
+                soundObject.play(self._sndName.getValue())
+        self._out.call()
+        return

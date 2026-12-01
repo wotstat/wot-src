@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "added/attachment"
+msgstr "3D 부착물 추가:"
+
+msgid "added/battle_bonus_x5"
+msgstr "경험치 5배 획득 임무 추가: %(amount)s"
+
+msgid "added/credits"
+msgstr "크레딧: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "재훈련 명령서 추가: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "승무원 경험치 3배 획득 임무 추가: %(amount)s"
+
+msgid "added/crystal"
+msgstr "전쟁 채권: %(amount)s"
+
+msgid "added/currencies"
+msgstr "통화 추가:"
+
+msgid "added/emblem"
+msgstr "\"%(element_name)s\" 문양 추가"
+
+msgid "added/equipment"
+msgstr "장비 추가:"
+
+msgid "added/gold"
+msgstr "골드: %(amount)s"
+
+msgid "added/inscription"
+msgstr "\"%(element_name)s\" 문자 추가"
+
+msgid "added/medal"
+msgstr "\"%(element_name)s\" 훈장 추가"
+
+msgid "added/pm_token"
+msgstr "연속 임무 추가"
+
+msgid "added/premium"
+msgstr "월드 오브 탱크 프리미엄 계정 추가: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "프리미엄 전차 추가:"
+
+msgid "added/projectionDecal"
+msgstr "\"%(element_name)s\" 데칼 추가"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (%(days)s일 대여)"
+
+msgid "added/slots"
+msgstr "슬롯 추가:"
+
+msgid "added/style"
+msgstr "\"%(element_name)s\" 2D 스타일 추가"
+
+msgid "added/universalManual"
+msgstr "범용 교본 추가: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "전차 추가:"
+
+msgid "added/vehiclesRented"
+msgstr "대여 프리미엄 전차 추가:"
+
+msgid "addedCollector/badge"
+msgstr "%(element_name)s 추가"
+
+msgid "addedCollector/medal"
+msgstr "\"%(element_name)s\" 훈장 추가"
+
+msgid "addedCollector/stripe"
+msgstr "\"%(element_name)s\" 수장 추가"
+
+msgid "additionReward/title"
+msgstr "그 외 보상"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "훈장: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "수장: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "그 외 보상"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "확인"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "연속 임무"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "보상 획득!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "더 많은 보상!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "보너스 보상"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}프리미엄 전차{gold_Close} 획득!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "확인"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "더 많은 보상!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "더 많은 전차!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "다른 계통도 선택"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "상점으로 이동"
+
+msgid "awards/branchReward/title"
+msgstr "계통도 획득!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "확인"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "더 많은 보상!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "축하합니다!"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "{gold_Open}수집가{gold_Close} 지위 달성!"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "6단계~10단계 전차를 모두 연구 및 구매하였습니다. 게임에 대한 남다른 헌신과 열정에 감사드립니다. 이를 기리는 의미로 수집가 칭호가 지급되었습니다."
+
+msgid "branchSelection/basic/subtitle"
+msgstr "수령할 계통도 선택"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "계통도:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "수령할 연구 계통도 선택"
+
+msgid "branchSelection/claimButton/text"
+msgstr "보상 수령"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "해당 국가의 대상 전차를 모두 차고에 보유하고 있습니다."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "보상 수령"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "이벤트 관련 세부 정보 확인"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "나중에 선택"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "획득 예정:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "전차 %(value)대"
+msgstr[1] "전차 %(value)대"
+msgstr[2] "전차 %(value)대"
+
+msgid "branchSelection/title"
+msgstr "연차 보상 무료 계통도"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "다른 계통도 선택"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "계통도 선택"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "이미 목록 내 전차 모두 보유 중"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "수령할 계통도 선택"
+
+msgid "equipmentSet/rewards/label"
+msgstr "장비 세트(%(count)s개)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "장비 세트"
+
+msgid "introPage/button/confirm"
+msgstr "보상 수령"
+
+msgid "introPage/button/youtube"
+msgstr "보상 정보"
+
+msgid "introPage/content/section1/description"
+msgstr "선택한 계통도의 6단계~10단계 전차 중 보유하지 않은 전차가 연구 처리되고 지급됩니다."
+
+msgid "introPage/content/section1/title"
+msgstr "연구 계통도"
+
+msgid "introPage/content/section2/description"
+msgstr "선택한 전차의 부품이 모두 지급되며 풍성한 전투 자원도 보급됩니다."
+
+msgid "introPage/content/section2/title"
+msgstr "전투 준비 완료"
+
+msgid "introPage/content/section3/description"
+msgstr "12월 3일 이후에 회원 가입을 했다면 계통도 하나를 추가로 선택할 수 있습니다."
+
+msgid "introPage/content/section3/title"
+msgstr "신규 플레이어를 위한 선물"
+
+msgid "introPage/deadline"
+msgstr "보상 수령 기한: %(datetime)"
+
+msgid "introPage/title"
+msgstr "돌아온 월드 오브 탱크 2.0 보상!"
+
+msgid "nations/china"
+msgstr "중국"
+
+msgid "nations/czech"
+msgstr "체코"
+
+msgid "nations/france"
+msgstr "프랑스"
+
+msgid "nations/germany"
+msgstr "독일"
+
+msgid "nations/italy"
+msgstr "이탈리아"
+
+msgid "nations/japan"
+msgstr "일본"
+
+msgid "nations/poland"
+msgstr "폴란드"
+
+msgid "nations/sweden"
+msgstr "스웨덴"
+
+msgid "nations/uk"
+msgstr "영국"
+
+msgid "nations/usa"
+msgstr "미국"
+
+msgid "nations/ussr"
+msgstr "소련"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "해당 전차는 이번 이벤트 기간 수령 불가"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "%(vehicleLevel)단계 %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "이용 불가"
+
+msgid "notification/claimButton/text"
+msgstr "보상 수령"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "소대, 전투 대기열, 연습방에 참여 중일 땐 해당 기능을 이용할 수 없습니다."
+
+msgid "notification/title"
+msgstr "연차 보상\n무료 계통도 수령!"
+
+msgid "rewardCompensation/button/label"
+msgstr "확인"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "상점으로 이동"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "상점에서 토큰을 보상으로 교환"
+
+msgid "rewardCompensation/subTitle"
+msgstr "축하합니다!"
+
+msgid "rewardCompensation/text"
+msgstr "6단계~10단계 일반 전차를 모두 수집하며 또 하나의 이정표를 세우셨습니다. 전차장님이 게임에 보내주신 헌신과 열정 덕에 전설적인 월드 오브 탱크의 역사를 만들 수 있었습니다. 그동안 함께해 주셔서 감사합니다!"
+
+msgid "rewardCompensation/title"
+msgstr "놀라운 업적"
+
+msgid "rewardReceived/title"
+msgstr "보상 획득"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "취소"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "보상 수령"
+
+msgid "selectionConfirm/description"
+msgstr "확정 후에는 선택을 변경할 수 없습니다."
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "%(branchName) 계통도 전차 %(count)대를 수령하시겠습니까?"
+msgstr[1] "%(branchName) 계통도 전차 %(count)대를 수령하시겠습니까?"
+msgstr[2] "%(branchName) 계통도 전차 %(count)대를 수령하시겠습니까?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} 전차는 이미 차고에 보유하고 있어 지급되지 않습니다."
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} 전차는 이미 차고에 보유하고 있어 지급되지 않습니다."
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "무료 연구 계통도"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "원하는 국가의 6단계~10단계 전차의 계통도 전체를 차고에 무료로 추가해 보십시오. 계통도 내 모든 전차를 하나씩 연구하지 않고도 더욱 강력한 전차를 획득할 수 있습니다!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "무료 연구 계통도"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}%(month)s %(day)s일까지{whiteSpanish_Close} {whiteSpanish_Open}임무{whiteSpanish_Close} 진행 가능"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "개인 물자 30개"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "월드 오브 탱크 프리미엄 계정 30일"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "승무원 경험치 3배 획득 임무 30개"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "경험치 5배 획득 임무 30개"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "완료 시 다음과 같은 추가 보상을 획득할 수 있는 연속 임무 진행 가능"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "연속 임무"
+
+msgid "tooltips/event_banner/description"
+msgstr "2.0 업데이트 적용을 기념하여 제공된 월드 오브 탱크 역사상 최대 규모의 보상을 아직 수령하지 않았다면 지금 바로 수령해 보십시오! 또한 연차 보상의 일부로 계통도 하나를 무료로 해제할 수 있습니다."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "소대, 전투 대기열, 연습방에 참여 중이거나 전차 꾸미기 기능을 사용 중일 땐 해당 기능을 이용할 수 없습니다."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "이벤트 남은 시간: {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "월드 오브 탱크 2.0 보상"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "올해 연차 보상에는 6단계~10단계 연구 계통도 전체가 포함되어 있으며 다음 게임 업데이트 전까지 수령할 수 있습니다."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "연구 계통도 수령 가능 기한 {{timer}}"

@@ -1858,6 +1858,15 @@ msgstr "การขนส่งสำเร็จเรียบร้อย �
 msgid "fortification/vacationSet"
 msgstr "ฐานที่มั่นยังคงสถานะเป็นกลาง %(vacationPeriod)s"
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "การสะสมประสบการณ์อิสระถูกพักเอาไว้"
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "คลังประสบการณ์อิสระไม่มีให้ในตอนนี้"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "คลังประสบการณ์อิสระมีให้แล้ว"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "ปฏิบัติการไม่สามารถเลือกได้"
 
@@ -3252,6 +3261,9 @@ msgstr "กิจกรรมรางวัลที่คู่ควรถู
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "ข้อผิดพลาดในการรับรางวัล: การดำเนินการไม่มีให้ชั่วคราว"
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "การดำเนินการไม่มีให้ชั่วคราว โปรดลองใหม่ภายหลัง"
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "เกิดข้อผิดพลาดในการรับรางวัล โปรดติดต่อฝ่ายสนับสนุนผู้เล่น"

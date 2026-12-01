@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "折纸工程的巅峰之作，此速射机枪可连续发射尖锐纸钉。尽管穿透力并非最高，然而纸钉的数量着实令人赞叹！射击初期准度甚高，但连续射击后会逐渐损失准度。"
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "折得完美无瑕的弹匣火炮，炮弹飞行速度较慢，但能有效击穿装甲。具有折纸工艺般的精准，让您一边撕裂敌人，一边展现个人风采。"
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "一把精心制作的标准纸质火炮，使用飞行速度极慢但破坏力惊人的爆炸球。即便没有直接命中目标，仍能以威力与优雅兼具的方式造成毁灭性伤害并助您消灭敌人。"
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "在战车周围%(ffaf5e_Open)s半径%(radius)s米%(ffaf5e_Close)s形成可造成范围攻击的暴风雪。效果为每秒造成伤害并冻结敌人%(ffaf5e_Open)s%(debuffDuration)s秒%(ffaf5e_Close)s。被冻结的目标无法移动或使用能力。"
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "朝瞄准的位置发射不受装甲抵挡的胶水球。妨碍胶水会在作用期间持续造成少量伤害，并使目标在%(ffaf5e_Open)s%(duration)s秒%(ffaf5e_Close)s内无法使用所有能力。妨碍胶水可在藏形匿影状态下发射且不会暴露您的位置，对付使用“火冒三丈”的敌人尤其管用。"
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "标记%(ffaf5e_Open)s半径%(radius)s米%(ffaf5e_Close)s内的所有目标%(ffaf5e_Open)s%(duration)s秒%(ffaf5e_Close)s。被标记的目标会受到更高的伤害，始终对所有其他团队可见，并且更频繁地遭到AI敌人攻击。"
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "治疗并鼓舞您周围半径%(ffaf5e_Open)s%(radius)s米%(ffaf5e_Close)s内的所有己方战车，持续%(ffaf5e_Open)s%(duration)s秒%(ffaf5e_Close)s。受鼓舞的战车的装填速度和移动速度会提升。"
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "当需要瞬间提升动力来脱离困境或直闯激战时，您的战车可沿镜头方向快速跳跃，过程中不会降低速度。"
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "发射造成大量伤害的导弹，追踪目标直到其离开视线范围或导弹命中障碍物。必须先锁定敌人%(ffaf5e_Open)s%(duration)s秒%(ffaf5e_Close)s后才能发射导弹。"
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "您战车的装填速度、炮塔转向速度和发动机功率都会得到提高，但每秒也会受到伤害，持续%(ffaf5e_Open)s%(duration)s秒%(ffaf5e_Close)s。能力激活时，您的战车无法被摧毁。突击者的“冰冻三尺”和运送者的“妨碍胶水”能力可反制此能力。"
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "激活火箭助推器，在作用的%(ffaf5e_Open)s%(duration)s秒%(ffaf5e_Close)s期间，可降低受到的撞击伤害并干扰导弹的追踪。"
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "当您精心打造的纸战车遭命中时，“创可贴”将能派上用场：此实用工具能修复履带与模块，同时恢复一小部分的血量，让您能在场上持续战斗。"
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "朝瞄准位置周围进行扫描。范围内的敌人会受到少量伤害并被标记%(ffaf5e_Open)s%(duration)s秒%(ffaf5e_Close)s。被标记的目标会受到更高的伤害，始终对所有其他团队可见，并且更频繁地遭到AI敌人攻击。"
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "在一小段延迟后，五彩纸屑纷飞，让您消失于无形并无法被主动侦察到，持续%(ffaf5e_Open)s%(duration)s秒%(ffaf5e_Close)s。在射击、受到伤害或被标记时失效。匿踪状态下的第一发炮弹会造成更高伤害。"
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "部署一个可独立侦察和攻击敌人的防御炮塔。您的战车最多可携带两个炮塔，且可在地图上同时部署最多两个。部署第3个时，最先部署的炮塔将被摧毁。"
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "纸钉"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "纸弹"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "纸球"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "冰冻三尺"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "妨碍胶水"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "信号弹"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "治愈光环"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "猛然跳跃"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "导弹"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "火冒三丈"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "火箭提速"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "创可贴"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "扫描伤害"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "藏形匿影"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "防御炮塔"
+
+msgid "abilityTooltip/types/ability"
+msgstr "能力"
+
+msgid "abilityTooltip/types/gun"
+msgstr "火炮"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "您也可以在随机战中通过完成特殊每日任务获得更多礼物硬币。"
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "章节1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "章节2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "章节3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "冬季夺宝时间表"
+
+msgid "common/yes"
+msgstr "收到！"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days}天"
+msgstr[1] "{days}天"
+msgstr[2] "{days}天"
+
+msgid "duration/hours"
+msgstr "{hours}小时"
+
+msgid "duration/minutes"
+msgstr "{minutes}分钟"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "前往车库"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "冬季夺宝"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "关于冬季夺宝"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "全部模式"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "冬季夺宝"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "突击\n任务"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "运送\n任务"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "防御\n任务"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "随机\n任务"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "下一个任务开放于"
+
+msgid "gameBoardView/missionTotal"
+msgstr "任务："
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "收到"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "所有任务都必须依序完成"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "突击"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "运送"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "防御"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "随机"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "IV–XI级战车。随机战。"
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "开放的任务"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "查看可在“冬季夺宝”游戏模式进行的任务"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "冬季夺宝任务"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "查看可在随机战进行的任务"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "随机任务"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "您已完成今天的所有任务。明天再回来。"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "干得漂亮！您已完成所有任务。"
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "点击{T3}查看所有任务！"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "查看您的随机战任务并获得礼物硬币！"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "随机战的所有任务都需要使用IV–XI级战车完成。"
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "随机"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "冬季"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "突击任务"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "运送任务"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "随机战"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "防御任务"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "点击{T1}或{T2}查看可用任务！"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "礼物硬币"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "在节日地图中进行激烈战斗并获取礼物硬币。在“冬季夺宝”与随机战完成任务以加快进度，更能在迈向最终史诗奖励的过程解锁其他独特奖励，随后还能通过循环奖励收获更多好物！"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2D风格"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "史诗3D配饰"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "稀有3D配饰"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "领取"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "奖励"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "领取地图的所有奖励，并以奖励卡解锁更多珍贵物品！"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "全数完成！"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "全数完成！"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "在战斗中"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "在作战部队中"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "不适用"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "攻击与占领"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "潜入与窃取"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "侦察与猎捕"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "突击者"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "运送者"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "防御者"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "在战斗中"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "在作战部队中"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "参加战斗获取礼物硬币"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "花费礼物硬币来移动和收集奖励"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "完成任务获取额外硬币"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "您有足够的礼物硬币来移动并收集奖励"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "选择一辆战车参与活动"
+
+msgid "infoView/backButton"
+msgstr "返回"
+
+msgid "infoView/continueButton"
+msgstr "继续"
+
+msgid "infoView/description"
+msgstr "从三辆独特战车择一进行战斗，在“冬季夺宝”畅享节日乐趣！战力提升的坦克、全新能力与珍贵奖励，全在刺激战斗中等着您，活动开放期间为{whiteSpanish_Open}%(startDate)s{whiteSpanish_Close}到{whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}。"
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "收集礼物硬币以在“冬季夺宝”桌游上移动您的纸战车，并获取独特奖励——千万别忘了领取！"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "进行“冬季夺宝”战斗或随机战获取礼物硬币。您可通过每日冬季夺宝任务获得最多数量的礼物硬币，请务必尽可能多地完成这些任务！"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "完成“冬季夺宝”进度以解锁史诗奖励——为每场战斗带来节日氛围的专属3D自定义元素！"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "征服桌游"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "收集礼物硬币"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "史诗奖励"
+
+msgid "infoView/title"
+msgstr "冬季夺宝"
+
+msgid "infoView/toPortal"
+msgstr "活动详情"
+
+msgid "infoView/toWinterRaid"
+msgstr "前往冬季夺宝"
+
+msgid "notification/battleMission/claim/body"
+msgstr "已获得礼物硬币："
+
+msgid "notification/battleMission/claim/header"
+msgstr "已完成任务"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "已领取奖励"
+
+msgid "notification/button/toStyle"
+msgstr "前往风格"
+
+msgid "notification/header/itemReceived"
+msgstr "已获得%(itemName)s"
+
+msgid "notification/reward/error"
+msgstr "操作暂时无法使用。请稍后再试。"
+
+msgid "tokenTooltip/description/grinch"
+msgstr "此代币是完成特定任务所需的奖励物品。"
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "用来在“冬季夺宝”活动推进进度的特殊货币。在“冬季夺宝”和随机战中游玩和完成任务以获取礼物硬币。"
+
+msgid "tokenTooltip/name/grinch"
+msgstr "冬季夺宝代币"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "礼物硬币"

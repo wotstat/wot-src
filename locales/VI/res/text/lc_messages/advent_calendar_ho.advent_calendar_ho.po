@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "bonusName/ny_gp"
+msgstr "Coin Quà"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Dùng tài nguyên để mở cửa với quà mỗi hôm cho đến {{date}}. Bạn sẽ có thể mở\ncửa cuối cùng hôm 31/12 miễn phí."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Tài nguyên có thể nhận được khi hoàn thành nhiệm vụ, thu thập mỗi ngày từ Làng mình và Làng của Bạn Tốt, hoặc trong các Hộp Lớn."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Không Đủ Nguồn lực"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Mở các cửa Lịch Mùa vọng còn lại bằng tài nguyên Chiến dịch Tết trước {{date}}."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Đã thêm Giơ-tông Ga Quà"
+
+msgid "notification/ny_gp/title"
+msgstr "Đã nhận Gift Coin"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "Phụ tùng 3D"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Màu cây ngẫu nhiên"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Bạc"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Vàng"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Xe Cấp VIII–X"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Tài nguyên ngẫu nhiên"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Xe Premium Cấp II–V"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Hổ phách"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Pha lê"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Lục bảo"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Sắt thiên"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Ngày Tài khoản Premium WoT"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Đồ trang trí ngẫu nhiên"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "Kiểu mẫu 3D cho xe Cấp IX–X"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Hộp Năm Mới Lớn"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "MỖI HỘP CÓ CHỨA"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Xác suất cho ra đồ từ danh sách: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Mở {{@ style (color #FFE4C0)}} {{count}} cửa Lịch nữa{{/}} để nhận món quà này."
+msgstr[1] "Mở {{@ style (color #FFE4C0)}} {{count}} cửa Lịch nữa{{/}} để nhận món quà này."
+msgstr[2] "Mở {{@ style (color #FFE4C0)}} {{count}} cửa Lịch nữa{{/}} để nhận món quà này."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Quà không được lấy kịp lúc"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Chưa nhận"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Lấy quà trước đó trong Tiến trình để mở khóa."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Đã nhận"
+
+msgid "purchaseView/cancel"
+msgstr "Hủy bỏ"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Tài nguyên có thể nhận được khi hoàn thành nhiệm vụ,\nthu thập mỗi ngày từ Làng mình và Làng của Bạn Tốt, hoặc trong các Hộp Lớn."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Không Đủ Nguồn lực"
+
+msgid "purchaseView/open"
+msgstr "Mở"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Đến Hộp"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Click để đến Hộp Lớn"
+
+msgid "server_error"
+msgstr "Tác vụ này tạm thời không khả dụng vì các lý do kỹ thuật. Hãy thử lại sau."

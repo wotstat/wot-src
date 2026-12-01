@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "전차 주변에 눈보라를 생성합니다. 범위 내 적은 매초 피해를 받고 %duration%초 동안 얼어붙습니다. 얼어붙은 적은 기동 및 능력 사용이 불가능합니다."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "서릿발"
+
+msgid "abilityTooltip/dart/body"
+msgstr "%duration%초 동안 모든 능력을 비활성화하고 일정 시간에 걸쳐 피해를 입히는 접착제를 발사합니다. 은신 상태에서도 사용할 수 있습니다."
+
+msgid "abilityTooltip/dart/header"
+msgstr "접착제"
+
+msgid "abilityTooltip/jump/body"
+msgstr "보고 있는 방향으로 전차가 점프합니다. 속력은 감소하지 않습니다."
+
+msgid "abilityTooltip/jump/header"
+msgstr "점프"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "%duration%초 동안 표적을 조준한 후 유도 미사일을 발사합니다. 미사일은 표적이 소실되거나 장애물에 충돌 때까지 표적을 추적합니다."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "미사일"
+
+msgid "abilityTooltip/rage/body"
+msgstr "%duration%초 동안 재장전 속도, 포탑 회전 속도, 엔진 출력이 증가하지만, 매초 피해를 받습니다. 능력 지속 시간 동안은 전차가 파괴되지 않습니다."
+
+msgid "abilityTooltip/rage/header"
+msgstr "격노"
+
+msgid "abilityTooltip/ram/body"
+msgstr "%duration%초 동안 로켓 추진기를 활성화합니다. 충돌로 받는 피해가 감소합니다. 유도 미사일 추적을 뿌리칠 수 있습니다."
+
+msgid "abilityTooltip/ram/header"
+msgstr "부스터"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "전차 궤도를 수리하고 내구도를 소량 회복합니다."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "종이 테이프"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "탄속은 느리지만 공격력이 높은 종이공을 사용하는 표준형 주포입니다."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "종이공"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "속도가 느린 종이탄을 사용하는 클립식 주포입니다."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "종이탄"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "종이칼을 발사하는 고연사 기관포입니다. 초탄 명중률은 높지만, 빠른 속도로 저하됩니다."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "종이칼"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "전차 전방 일정 범위를 스캔하여 적에게 피해를 입히고 %duration%초 동안 표식을 부여합니다. 표식이 남은 표적은 발각된 상태로 유지됩니다."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "스캔"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "%duration%초 동안 발각되지 않는 상태가 됩니다. 처음 발사하는 포탄 공격력이 향상됩니다."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "은신"
+
+msgid "abilityTooltip/turret/body"
+msgstr "스스로 적을 관측하고 공격하는 포탑을 배치합니다. 포탑은 2개까지 배치할 수 있습니다. 세 번째 포탑을 배치하면 가장 먼저 배치한 포탑이 파괴됩니다."
+
+msgid "abilityTooltip/turret/header"
+msgstr "포탑"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "최대 전투 대기 시간을 초과하여 전투 대기열에서 제외됩니다. 다른 서버를 선택하거나 나중에 다시 시도해 주십시오."
+
+msgid "banner/eventLasts"
+msgstr "%(month)s %(day)s일까지"
+
+msgid "banner/info/disabled"
+msgstr "이벤트 곧 활성화"
+
+msgid "banner/infoSmall/disabled"
+msgstr "이벤트 곧 활성화"
+
+msgid "banner/new"
+msgstr "신규"
+
+msgid "banner/pause"
+msgstr "챕터 %(chapter)s 전투\n%(date)s에 시작"
+
+msgid "banner/postmortem"
+msgstr "이벤트 전투 종료\n진행 상황 이용 가능"
+
+msgid "banner/postmortem_until"
+msgstr "%(date)s까지"
+
+msgid "banner/startsIn"
+msgstr "시작까지 %(start)s"
+
+msgid "banner/subtitle"
+msgstr "축제 게임 모드"
+
+msgid "banner/title"
+msgstr "겨울 난투"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "점령 중인 플레이어:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "섬 점령 완료"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "점령 구역 내에 적 존재"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "적 포탑 격파"
+
+msgid "battle/baseCapturing/captured"
+msgstr "점령 완료!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "이용 불가"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "선물을 주워 팀 기지로 운반하십시오."
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "선물은 지도 내 특정 구역에 생성됩니다. 아군이 확보하지 못하면 적에게 빼앗길 수도 있습니다."
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "적 팀 기지에서 선물을 훔쳐 올 수도 있습니다."
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "적 전차를 격파하면 해당 전차가 들고 있는 선물이 떨어집니다."
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "선물을 주워 팀 기지로 운반하십시오."
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "선물은 지도 내 특정 구역에 생성됩니다. 아군이 확보하지 못하면 적에게 빼앗길 수도 있습니다."
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "적 팀 기지에서 선물을 훔쳐 올 수도 있습니다."
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "적 전차를 격파하면 해당 전차가 들고 있는 선물이 떨어집니다."
+
+msgid "battle/helpView/title"
+msgstr "플레이 방법"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "승리하려면 선물을 수집해야 합니다. 선물은 지도 곳곳에 흩어져 있으며 적 기지에서 훔쳐 오거나 적 전차를 격파하여 입수할 수도 있습니다."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "선물 확보!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "다른 팀이 선물을 훔쳐 갈 수도 있으니 조심하십시오. 다른 팀이 선물을 훔쳐 가지 못하게 저지하거나, 먼저 다른 팀의 선물을 훔쳐 오십시오!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "겨울 난투"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "적에게 공격당하고 있는 상태가 아니라면 팀 기지에 있을 때 내구도가 점차 회복됩니다."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "행복한 우리 집"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "최대한 멋지게 활약할 수 있도록 플레이 스타일에 알맞은 유형의 전차를 선택해 보십시오. Carrier는 은밀한 잠입에, Defender는 적 관측 및 격파에, Assault는 막대한 피해 기록에 특화되어 있습니다."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "유형별 전차"
+
+msgid "battle/missileMarker/shoot"
+msgstr "발사"
+
+msgid "battle/settings/disabled"
+msgstr "해당 게임 모드에서는 해당 설정 변경 불가"
+
+msgid "common/teams/blue"
+msgstr "파랑"
+
+msgid "common/teams/magenta"
+msgstr "보라"
+
+msgid "common/teams/yellow"
+msgstr "노랑"
+
+msgid "entryPointTooltip/complete"
+msgstr "추가 보상 획득 가능"
+
+msgid "entryPointTooltip/description"
+msgstr "연말연시 작전 마을에 수수께끼의 상점이 나타났습니다. 안에는 기묘하고 멋진 잡동사니 사이로 독특한 보드게임판이 하나 놓여있습니다. 자세히 들여다보니 종이로 만들어진 작은 겨울 세상이 보이고... 지금 저 모형들은 움직이는 건가요? 잊지 못할 모험과 선물로 가득한 축제 챌린지에 뛰어들라고 게임판이 손짓하고 있습니다!"
+
+msgid "entryPointTooltip/header"
+msgstr "겨울 난투"
+
+msgid "entryPointTooltip/mode"
+msgstr "모드"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "— 다른 게임 모드로 전환"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "이벤트 곧 활성화"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "사용 중인 컴퓨터 사양이 해당 모드를 플레이하기에 부족합니다. 그래픽 왜곡 및 전차 이동 시 문제를 경험할 수 있으며 게임 클라이언트가 충돌할 수도 있습니다."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "고사양 컴퓨터가 필요한 모드입니다. 지도 불러오기 시간 지연, 그래픽 왜곡, 전차 이동 문제 등을 경험할 수도 있습니다. 사용 중인 컴퓨터 사양에 따라 그래픽 품질을 설정해 주십시오."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "고사양 모드"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "고사양 모드"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "겨울 난투 전투 모두 종료"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "전투 참여 불가"
+
+msgid "npc"
+msgstr "Guardian tank"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "전투 점수 보상"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "능력 지원"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "기지 방어"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "입힌 피해"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "운반"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "격파"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "충돌"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "발견 / 도움 피해 기록"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "파랑"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "보라"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "노랑"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1위"
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2위"
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3위"
+
+msgid "postBattle/captionSubtitle"
+msgstr "전투 종료: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "겨울 난투 %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "닫기"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "착한 아이 명단에 추가"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "나쁜 아이 명단에 추가"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "다시 함께 플레이"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "착한 아이 명단에서 삭제"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "나쁜 아이 명단에서 삭제"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "연말연시 축하 인사 보내기"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "플레이어 전적"
+
+msgid "postBattle/continueButton"
+msgstr "계속"
+
+msgid "postBattle/place"
+msgstr "순위"
+
+msgid "postBattle/placeInTeam"
+msgstr "팀 내 순위"
+
+msgid "postBattle/tab/battleResults"
+msgstr "전투 결과"
+
+msgid "postBattle/tab/battleScore"
+msgstr "전투 점수"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "팀 순위 및 개인 성과에 따라 획득한 점수입니다."
+
+msgid "postBattle/team"
+msgstr "팀"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "획득한 보상"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "선물 코인"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "능력 지원"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "능력 지원"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "능력 지원"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "기지 방어"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "입힌 피해"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "받은 피해"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "받은 피해"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "받은 피해"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "입힌 피해"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "입힌 피해"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "받은 피해"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "운반"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "받은 피해"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "받은 피해"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "입힌 피해"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "입힌 피해"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "포탑 격파"

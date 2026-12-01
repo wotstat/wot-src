@@ -37,10 +37,10 @@ msgstr "แสดงเพื่อนผู้ซื่อสัตย์ขอ
 msgid "bonus/showoff/title"
 msgstr "ส่วนแสดง"
 
-msgid "bonus/tankmenXP/description"
+msgid "bonus/tankXP/description"
 msgstr "รับโบนัสประสบการณ์การรบมากขึ้นในการรบ!"
 
-msgid "bonus/tankmenXP/title"
+msgid "bonus/tankXP/title"
 msgstr "ประสบการณ์การรบ"
 
 msgid "breedName/dog_1"
@@ -48,6 +48,9 @@ msgstr "เยอรมัน เชพเพิร์ด"
 
 msgid "breedName/dog_2"
 msgstr "ลาบราดอร์"
+
+msgid "breedName/dog_3"
+msgstr "ฮัสกี้"
 
 msgid "eventView/button"
 msgstr "รับทราบ"
@@ -87,6 +90,9 @@ msgstr "สุนัขเยอรมัน เชพเพิร์ดย่�
 
 msgid "petDescription/dog_2"
 msgstr "แลบราดอร์อันมีชีวิตชีวาตัวนี้พร้อมสำหรับการผจญภัยเสมอและเป็นเพื่อนคู่ใจที่เห่าร่วมกับเสียงหัวเราะของมนุษย์และแกว่งหางไปมาเมื่อได้พบเพื่อนใหม่ มักลือกันว่าเจ้าตูบนี้ปรากฎในสองที่พร้อมกันแต่ก็ยังไม่มีใครนึกออกว่ามันเป็นไปได้อย่างไร"
+
+msgid "petDescription/dog_3"
+msgstr "ฮัสกี้มีชีวิตชีวาตัวนี้เป็นเพื่อนผู้ซื่อสัตย์ที่พร้อมสำหรับการผจญภัยเสมอ...ตราบเท่าที่มันเป็นไปตามความต้องการของมัน ทำให้มันเชื่อใจคุณแล้วคุณก็จะได้เพื่อนที่ไม่หนีไปไหนตลอดเวลา แค่อย่าลืมว่าการทำให้มันเชื่อคำสั่งของคุณนั้นก็เป็นการผจญภัยที่ไม่แพ้กัน"
 
 msgid "petEventTooltip/body"
 msgstr "%(petName)sพบของบางอย่างระหว่างที่คุณไม่อยู่! ไปดูกันเลย!"

@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=1; plural=0;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=1; plural=0;"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "摺紙工程的巔峰之作，此速射機槍可連續發射尖銳紙釘。儘管穿透力並非最高，然而紙釘的數量著實令人讚嘆！射擊初期準度甚高，但連續射擊後準度會逐漸下降。"
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "摺得完美無瑕的彈匣式炮管，砲彈飛行速度較慢，但能有效擊穿裝甲。具有摺紙工藝般的精準，讓您一邊撕裂敵人，一邊展現個人風采。"
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "一把精心製作的一般紙炮，發射飛行速度慢但破壞力驚人的紙球。能以威力與優雅兼具的方式，造成毀滅性傷害並助您消滅敵人。"
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "在您車輛周圍半徑 %(ffaf5e_Open)s%(radius)s 公尺%(ffaf5e_Close)s的範圍內形成暴風雪，對目標進行範圍攻擊。作用期間的每一秒都會對敵人造成傷害，並凍結敵人，效果持續 %(ffaf5e_Open)s%(debuffDuration)s 秒%(ffaf5e_Close)s。遭凍結的車輛無法移動或使用能力。"
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "朝瞄準的位置發射不受裝甲阻擋的膠水球。妨礙膠水會在作用期間持續造成少量傷害，並使目標在 %(ffaf5e_Open)s%(duration)s 秒%(ffaf5e_Close)s內無法使用所有能力。妨礙膠水可在匿蹤狀態下發射且不會洩漏您的位置，對付使用「火冒三丈」的敵人尤其管用。"
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "標記半徑 %(ffaf5e_Open)s%(radius)s 公尺%(ffaf5e_Close)s內的所有目標，效果持續 %(ffaf5e_Open)s%(duration)s 秒%(ffaf5e_Close)s。遭標記的目標會受到較高的傷害，持續被其他隊伍的車輛見到，也會較常受到 AI 敵人的攻擊。"
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "治療與鼓舞在您車輛周圍半徑 %(ffaf5e_Open)s%(radius)s 公尺%(ffaf5e_Close)s內的所有我方車輛，效果持續 %(ffaf5e_Open)s%(duration)s 秒%(ffaf5e_Close)s。受鼓舞的我方車輛裝填速度與移動速度都會加快。"
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "當需要瞬間提升動力來脫離困境或直闖激戰時，您的車輛可沿鏡頭方向快速跳躍，過程中不會降低速度。"
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "發射造成大量傷害的導引飛彈，追蹤目標直到其離開視線範圍或飛彈命中障礙物。必須先鎖定敵人 %(ffaf5e_Open)s%(duration)s 秒%(ffaf5e_Close)s後才能發射飛彈。"
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "提高您車輛的裝填速度、炮塔迴轉速度與引擎功率，但每秒會遭受傷害。效果持續 %(ffaf5e_Open)s%(duration)s 秒%(ffaf5e_Close)s。在能力作用期間，您的車輛不會被摧毀。突擊者的「冰凍三尺」與運送者的「妨礙膠水」能力可反制此能力。"
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "啟用火箭助推器，在作用的 %(ffaf5e_Open)s%(duration)s 秒%(ffaf5e_Close)s期間，可降低受到的衝撞傷害並干擾導引飛彈的追蹤。"
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "當您精心打造的紙戰車遭到命中時，「OK 繃」將能派上用場：此實用工具能修理履帶與配件，並恢復一小部分的血量，讓您能在場上持續戰鬥。"
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "朝瞄準的位置周圍進行掃描。範圍內的敵人會受到少量傷害並被標記 %(ffaf5e_Open)s%(duration)s 秒%(ffaf5e_Close)s。遭標記的目標會受到較高的傷害，持續被其他隊伍的車輛見到，也會較常受到 AI 敵人的攻擊。"
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "短暫延遲後，您會消失在一團紙屑中，且無法被主動偵察到，效果持續 %(ffaf5e_Open)s%(duration)s 秒%(ffaf5e_Close)s。效果會在射擊、受到傷害，或遭標記時失效。在匿蹤狀態下發射的首發砲彈，可造成較高的傷害。"
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "放置一個自主偵察與攻擊敵人的防禦炮塔。您的車輛最多可攜帶兩個炮塔，且可在地圖上放置多達兩個。當您放置第三個時，最先放置的炮塔會被摧毀。"
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "紙釘"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "紙彈"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "紙球"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "冰凍三尺"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "妨礙膠水"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "信號彈"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "治癒光環"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "猛然跳躍"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "導引飛彈"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "火冒三丈"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "火箭提速"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "OK 繃"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "掃描傷害"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "藏形匿影"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "防禦炮塔"
+
+msgid "abilityTooltip/types/ability"
+msgstr "能力"
+
+msgid "abilityTooltip/types/gun"
+msgstr "炮管"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "您也可透過在隨機戰鬥完成特殊每日任務獲得更多禮物硬幣。"
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "章節 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "章節 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "章節 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "冬季奪寶時間表"
+
+msgid "common/yes"
+msgstr "了解!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} 天"
+msgstr[1] "{days} 天"
+msgstr[2] "{days} 天"
+
+msgid "duration/hours"
+msgstr "{hours} 小時"
+
+msgid "duration/minutes"
+msgstr "{minutes} 分鐘"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "前往車庫"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "冬季奪寶"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "關於冬季奪寶"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "所有模式"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "冬季奪寶"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "突擊\n任務"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "運送\n任務"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "防禦\n任務"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "隨機\n任務"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "下一個任務可用於"
+
+msgid "gameBoardView/missionTotal"
+msgstr "任務："
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "了解"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "所有任務都必須依序完成"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "突擊"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "運送"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "防禦"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "隨機"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "IV–XI 階車輛。隨機戰鬥。"
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "開放的任務"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "查看可在「冬季奪寶」遊戲模式進行的任務"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "冬季奪寶任務"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "查看可在隨機戰鬥進行的任務"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "隨機任務"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "您已完成今天的所有任務。明天再回來繼續。"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "做得好！您已完成所有任務。"
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "點擊 {T3} 以檢視可進行的任務！"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "檢視您可在隨機戰鬥進行的任務，完成這些任務來獲取禮物硬幣！"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "隨機戰鬥中的所有任務適用於 IV 至 XI 階車輛。"
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "隨機"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "冬季"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "突擊任務"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "運送任務"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "隨機任務"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "防禦任務"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "點擊 {T1} 或 {T2} 以檢視可進行的任務！"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "禮物硬幣"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "在節日主題地圖中進行激烈戰鬥並從中獲取禮物硬幣。在「冬季奪寶」與隨機戰鬥完成任務以加快進度，更能在邁向最終史詩獎勵的過程中解鎖其他獨特獎勵，隨後還能在「循環獎勵」中收穫更多額外物品！"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2D 風格"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "史詩 3D 配飾"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "稀有 3D 配飾"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "領取"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "獎勵"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "領取地圖上的所有獎勵並以「獎勵卡」解鎖更多珍貴物品！"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "全數完成！"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "全數完成！"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "戰鬥中"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "於戰術單位中"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "不適合"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "攻擊與佔領"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "潛入與竊取"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "偵察與獵捕"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "突擊者"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "運送者"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "防禦者"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "戰鬥中"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "於戰術單位中"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "進行一場戰鬥以獲取禮物硬幣"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "使用禮物硬幣來移動模型並收集獎勵"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "完成任務以獲得額外硬幣"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "您已有足夠的禮物硬幣來移動模型並收集獎勵"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "選擇車輛來參與活動"
+
+msgid "infoView/backButton"
+msgstr "返回"
+
+msgid "infoView/continueButton"
+msgstr "繼續"
+
+msgid "infoView/description"
+msgstr "從三輛獨特車輛擇一進行戰鬥，在「冬季奪寶」暢享節日樂趣！戰力提升的戰車、全新能力與珍貴獎勵在刺激戰鬥中等著您，活動開放期間為 {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close}到 {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}。"
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "收集禮物硬幣以在「冬季奪寶」桌遊上移動您的紙戰車，並獲取獨特獎勵 — 千萬別忘了領取獎勵！"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "進行「冬季奪寶」戰鬥或隨機戰鬥以獲取禮物硬幣。您可藉由每日冬季奪寶任務獲得最多數量的禮物硬幣，請務必盡可能多地完成這些任務！"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "完成「冬季奪寶」進度以解鎖史詩獎勵 — 為每場戰鬥帶來節日氛圍的獨家 3D 自訂要素！"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "征服桌遊"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "收集禮物硬幣"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "史詩獎勵"
+
+msgid "infoView/title"
+msgstr "冬季奪寶"
+
+msgid "infoView/toPortal"
+msgstr "活動詳情"
+
+msgid "infoView/toWinterRaid"
+msgstr "前往冬季奪寶"
+
+msgid "notification/battleMission/claim/body"
+msgstr "已獲得禮物硬幣："
+
+msgid "notification/battleMission/claim/header"
+msgstr "已完成任務"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "已領取獎勵"
+
+msgid "notification/button/toStyle"
+msgstr "前往風格"
+
+msgid "notification/header/itemReceived"
+msgstr "已獲得%(itemName)s"
+
+msgid "notification/reward/error"
+msgstr "操作暫時無法使用。請稍後再試。"
+
+msgid "tokenTooltip/description/grinch"
+msgstr "此代幣是用來完成某些任務的獎勵物品。"
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "特殊貨幣，用來在「冬季奪寶」活動推進進度。在「冬季奪寶」與隨機戰鬥中遊玩和完成任務以獲取禮物硬幣。"
+
+msgid "tokenTooltip/name/grinch"
+msgstr "冬季奪寶代幣"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "禮物硬幣"

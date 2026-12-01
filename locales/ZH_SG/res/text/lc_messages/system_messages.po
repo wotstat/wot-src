@@ -1858,6 +1858,15 @@ msgstr "输送完成。%(res)s 资源已从建筑 %(fromBuilding)s 输送至 %(t
 msgid "fortification/vacationSet"
 msgstr "要塞调整中立时间为 %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "已暂停全局经验累积。"
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "全局经验储备当前不可用"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "全局经验储备已可用"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "操作失败。"
 
@@ -3252,6 +3261,9 @@ msgstr "由于维护，应得的奖励活动暂时中止。"
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "获得奖励时出错。操作暂时不可用。"
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "操作暂时不可用，请稍后重试。"
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "获得奖励时出错。请联系玩家支持。"

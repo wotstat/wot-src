@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Kho Dự trữ Vàng Bạc đã Mở!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Đã mở Dự trữ Tiền tệ!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Đấu thầu"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Giơ-tông nhận được"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Bạc nhận được"
+msgstr "Bạc kiếm được"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Trái phiếu nhận được"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Đã nhận Xu Kỷ niệm"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Kinh nghiệm tự do nhận được"
+msgstr "XP Tự do kiếm được"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Vàng đã nhận được"
+msgstr "Vàng kiếm được"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Danh hiệu \"Hero of Our Time\""
@@ -2541,6 +2544,9 @@ msgstr "Pháo đài đã tuyên bố Trung lập.\nNhững Clan khác giờ khô
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s đơn vị Tài nguyên Công nghiệp đã được thêm vào kho của Trung tâm Chỉ huy."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Kho Dự trữ XP Tự do đã đầy. Bạn không thể tích thêm nữa"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Đến Sự kiện"
