@@ -1,7 +1,7 @@
 import { r as e } from "./rolldown-runtime.js";
-import { Mt as r, ut as s } from "./lib.js";
+import { Mt as r, mt as s } from "./lib.js";
 r();
-var t = s(),
+var t = e(s()),
   a = (e) =>
     (0, t.jsxs)("svg", {
       width: 36,

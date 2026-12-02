@@ -1858,6 +1858,15 @@ msgstr "Transportation successfully completed. %(res)s Industrial Resource trans
 msgid "fortification/vacationSet"
 msgstr "Stronghold maintains the Neutrality %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Free Experience accumulation has been suspended."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Free Experience Reserve is currently unavailable"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Free Experience Reserve is available"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Operation is not available."
 
@@ -3252,6 +3261,9 @@ msgstr "The Well-Deserved Reward event is temporarily suspended due to maintenan
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Error receiving rewards. The operation is temporarily unavailable."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Action is temporarily unavailable. Please try again later."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Error receiving the reward. Please contact Player Support."

@@ -1,0 +1,20 @@
+from holiday_ops.gui.impl.gen.view_models.views.lobby.holiday_ops.components.ho_tab_model import HoTabModel
+
+class HoMainMenuTabModel(HoTabModel):
+    __slots__ = ()
+
+    def __init__(self, properties=6, commands=0):
+        super(HoMainMenuTabModel, self).__init__(properties=properties, commands=commands)
+        return
+
+    def getIsEnabled(self):
+        return self._getBool(5)
+
+    def setIsEnabled(self, value):
+        self._setBool(5, value)
+        return
+
+    def _initialize(self):
+        super(HoMainMenuTabModel, self)._initialize()
+        self._addBoolProperty(b'isEnabled', True)
+        return

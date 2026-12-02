@@ -37,17 +37,20 @@ msgstr "¡Muéstrale al mundo tu camarada leal!"
 msgid "bonus/showoff/title"
 msgstr "Escaparate"
 
-msgid "bonus/tankmenXP/description"
-msgstr "¡Obtén una bonificación a la XP de combate para ganar más en batalla!"
+msgid "bonus/tankXP/description"
+msgstr "¡Obtén una bonificación a la XP de combate para ganar más en batalla!"
 
-msgid "bonus/tankmenXP/title"
-msgstr "XP de combate"
+msgid "bonus/tankXP/title"
+msgstr "XP de combate"
 
 msgid "breedName/dog_1"
 msgstr "Ovejero alemán"
 
 msgid "breedName/dog_2"
 msgstr "Labrador"
+
+msgid "breedName/dog_3"
+msgstr "Husky"
 
 msgid "eventView/button"
 msgstr "Afirmativo"
@@ -87,6 +90,9 @@ msgstr "El ovejero alemán recorrió el campo de batalla sin hacer ruido, con to
 
 msgid "petDescription/dog_2"
 msgstr "Este labrador, siempre con energía y ansioso de tener aventuras, es un compañero leal que ladra de alegría cuando escucha a humanos reír y mueve la cola cuando hace nuevos amigos. Según los rumores, lo han visto en dos lugares al mismo tiempo, aunque nadie entiende cómo."
+
+msgid "petDescription/dog_3"
+msgstr "Este enérgico husky es un compañero leal que está listo para la aventura en todo momento... siempre y cuando sea a su manera. Gánate su confianza y tendrás un amigo inquebrantable a tu lado. Eso sí, convencerlo de que obedezca tus órdenes ya es toda una aventura."
 
 msgid "petEventTooltip/body"
 msgstr "Mientras no estabas, %(petName)s encontró algo. ¡Échale un vistazo!"

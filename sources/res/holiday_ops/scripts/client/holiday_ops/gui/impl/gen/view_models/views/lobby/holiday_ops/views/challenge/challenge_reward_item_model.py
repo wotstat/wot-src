@@ -1,0 +1,20 @@
+from gui.impl.gen.view_models.common.missions.bonuses.icon_bonus_model import IconBonusModel
+
+class ChallengeRewardItemModel(IconBonusModel):
+    __slots__ = ()
+
+    def __init__(self, properties=10, commands=0):
+        super(ChallengeRewardItemModel, self).__init__(properties=properties, commands=commands)
+        return
+
+    def getIntCD(self):
+        return self._getNumber(9)
+
+    def setIntCD(self, value):
+        self._setNumber(9, value)
+        return
+
+    def _initialize(self):
+        super(ChallengeRewardItemModel, self)._initialize()
+        self._addNumberProperty(b'intCD', 0)
+        return

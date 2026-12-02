@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Libera uma tempestade de neve em volta do seu veículo, danificando e congelando inimigos durante %duration% s, desabilitando o movimento e as habilidades deles."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Frost"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Dispara uma cola que desativa todas as habilidades durante %duration% s e provoca dano progressivo. Pode ser usado com furtividade."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Cola"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Faz com que o seu veículo pule na direção da câmera sem perder velocidade."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Pular"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Dispara um míssil guiado após fixar a mira durante %duration% s. Ele acompanha o alvo até o impacto ou após perder a visão no alvo."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Míssil"
+
+msgid "abilityTooltip/rage/body"
+msgstr "Durante %duration% s, o seu veículo ganha mais velocidade para recarga, rotação da torre e potência do motor, mas ele recebe dano a cada segundo. Ele não pode ser destruído durante este período."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Ira"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Ativa um impulso de foguete durante %duration% s, reduzindo o dano por impacto recebido e interrompendo o rastreamento de mísseis guiados."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Impulso"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Conserta as esteiras do seu veículo e restaura um pouco de HP."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Fita Adesiva"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Canhão padrão com bolas de papel lentas que provocam muito dano."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Bola de Papel"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Um canhão com carregador que dispara projéteis de papel lentos e penetrantes."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Projéteis de Papel"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Uma metralhadora de disparo rápido carregada com pontas de papel. Inicialmente precisa, mas perde precisão rapidamente."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Pontas de Papel"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Escaneia uma área na frente do veículo, danificando e marcando os inimigos durante %duration% s. Os alvos marcados ficam visíveis e recebem dano extra."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Escaneio"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Fique indetectável durante %duration% s. O primeiro disparo provoca dano bônus."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Furtividade"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Implanta uma torre que detecta e ataca inimigos. Apenas duas torres podem ficar ativas ao mesmo tempo — quando uma terceira é colocada, a mais antiga é removida."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Torre"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "O tempo máximo na fila para a batalha expirou. Selecione outro servidor ou tente novamente mais tarde."
+
+msgid "banner/eventLasts"
+msgstr "Até %(day)s %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "O evento vai ficar ativo em breve"
+
+msgid "banner/infoSmall/disabled"
+msgstr "O evento vai ficar ativo em breve"
+
+msgid "banner/new"
+msgstr "NOVO"
+
+msgid "banner/pause"
+msgstr "Capítulo %(chapter)s batalhas \ncomeçando em %(date)s"
+
+msgid "banner/postmortem"
+msgstr "As batalhas do evento acabaram\nA Progressão está disponível"
+
+msgid "banner/postmortem_until"
+msgstr "Até %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Começa em %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Modo de jogo festivo"
+
+msgid "banner/title"
+msgstr "ATAQUE NA NEVE"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Jogadores ativos:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "ILHA CAPTURADA"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Inimigo na zona de captura"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Destrua torres inimigas"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Capturado!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Indisponível"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Pegue e entregue os presentes na base da sua equipe"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Os presentes dão spawn em certas áreas do mapa — garanta que a sua equipe esteja lá para coletá-los"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Você também pode furtar presentes das bases das equipes adversárias"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Destrua os veículos inimigos para pegar os presentes deles"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Pegue e entregue os presentes na base da sua equipe"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Os presentes dão spawn em certas áreas do mapa — garanta que a sua equipe esteja lá para coletá-los"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Você também pode furtar presentes das bases das equipes adversárias"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Destrua os veículos inimigos para pegar os presentes deles"
+
+msgid "battle/helpView/title"
+msgstr "Como Jogar"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Colete presentes para vencer. Eles estão espalhados pelo mapa ou nas bases inimigas e podem ser obtidos ao destruir veículos adversários."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Pegue os presentes!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Fique atento, pois outras equipes podem tentar roubar seus presentes. Não deixe eles fazerem isso ou pegue os presentes deles primeiro!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "ATAQUE NA NEVE"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Restaura a HP da sua base ao longo do tempo, a não ser que ela esteja recebendo dano inimigo."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Lar Doce Lar"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Escolha o veículo correto para maximizar sua performance. Os Entregadores são muito furtivos, os Defensores podem detectar e caçar inimigos, e os Atacantes provocam muito dano."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Qual é o seu tipo?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Disparar"
+
+msgid "battle/settings/disabled"
+msgstr "Você não pode mudar as configurações desse modo de jogo"
+
+msgid "common/teams/blue"
+msgstr "Azul"
+
+msgid "common/teams/magenta"
+msgstr "Roxo"
+
+msgid "common/teams/yellow"
+msgstr "Amarelo"
+
+msgid "entryPointTooltip/complete"
+msgstr "Recompensas adicionais para ganhar"
+
+msgid "entryPointTooltip/description"
+msgstr "Uma misteriosa loja de curiosidades apareceu na Aldeia das Operações Festivas. Ela tem coisas estranhas e maravilhosas, até um jogo de tabuleiro incomum. Com um olhar mais atencioso, percebemos um mundo de inverno em miniatura feito de papel, e... essas figuras estão se movendo? O tabuleiro traz um desafio festivo com uma aventura inesquecível e uma porção de presentes!"
+
+msgid "entryPointTooltip/header"
+msgstr "ATAQUE NA NEVE"
+
+msgid "entryPointTooltip/mode"
+msgstr "MODO"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "— trocando para outro modo de jogo"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "O evento vai ficar ativo em breve"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "O desempenho do seu computador é insuficiente para este modo. Você terá problemas com gráficos e movimento do veículo. Falhas no cliente do jogo também são prováveis."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Esse modo exige um computador com alta performance. Você vai presenciar problemas com carregamento de mapas, gráficos e movimentação dos veículos. Se não tiver potência o suficiente, tente baixar a qualidade gráfica nas Configurações."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Desempenho Baixo"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Desempenho Reduzido"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "As batalhas do Ataque na Neve terminaram"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Batalhas indisponíveis"
+
+msgid "npc"
+msgstr "Tanque Guardião"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Recompensa do Placar da Batalha"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Assistência de Habilidade"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Base Defendida"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Dano Provocado"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Entregue"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Destruído"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Impacto"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Detecção / Assistência"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Azul"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Roxo"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Amarelo"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1°"
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2°"
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3°"
+
+msgid "postBattle/captionSubtitle"
+msgstr "A batalha terminou: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Ataque na Neve %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "FECHAR"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Adicionar na sua Lista dos Bonzinhos"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Adicionar na sua Lista dos Arteiros"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Jogar juntos novamente"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Remover da sua Lista dos Bonzinhos"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Remover da sua Lista dos Arteiros"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Enviar saudações festivas"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Documentos do Jogador"
+
+msgid "postBattle/continueButton"
+msgstr "Continuar"
+
+msgid "postBattle/place"
+msgstr "Posição"
+
+msgid "postBattle/placeInTeam"
+msgstr "Posição na Equipe"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Resultado da Batalha"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Placar da Batalha"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "Com base na sua colocação na equipe e no seu desempenho pessoal, você ganhou"
+
+msgid "postBattle/team"
+msgstr "Equipe"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Sua recompensa total"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Moedas de Presente"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Assistência de Habilidade"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Assistência de Habilidade"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Assistência de Habilidade"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Base Defendida"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Dano Provocado"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Dano Recebido"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Dano Recebido"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Dano Recebido"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Dano Provocado"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Dano Provocado"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Dano Recebido"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Entregue"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Dano Recebido"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Dano Recebido"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Dano Provocado"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Dano Provocado"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Torre Destruída"

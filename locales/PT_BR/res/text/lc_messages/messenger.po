@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Reservas de Crédito e Ouro Abertas"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "A Reserva Econômica está aberta!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Leilão"
 
@@ -2541,6 +2544,9 @@ msgstr "Sua Fortaleza declarou Neutralidade.\nOutros clãs não podem atacar voc
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "Adicionadas %(defResCount)s unidades de Recursos Industriais adicionadas no depósito do Centro de Comando."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Sua Reserva de XP Livre está cheia. Você não pode mais acumular XP Livre"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Ir para o Evento"

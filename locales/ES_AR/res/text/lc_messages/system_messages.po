@@ -1858,6 +1858,15 @@ msgstr "Transporte completado con éxito. %(res)s Recursos Industriales transpor
 msgid "fortification/vacationSet"
 msgstr "La Fortaleza mantiene la Neutralidad %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Se suspendió la acumulación de experiencia libre."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "La reserva de experiencia libre no está disponible en este momento"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "La reserva de experiencia libre está disponible"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Operación no disponible."
 
@@ -3249,6 +3258,9 @@ msgstr "El evento Bien merecida recompensa no está disponible por el momento de
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Error al obtener las recompensas. La operación no está disponible temporalmente."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "De momento, no puedes realizar esta acción. Intenta de nuevo más tarde."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Error al recibir la recompensa. Contacta al soporte."

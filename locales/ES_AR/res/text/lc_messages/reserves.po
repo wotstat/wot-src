@@ -1,0 +1,107 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "currency_reserves/buttonText"
+msgstr "Comprar"
+
+msgid "currency_reserves/description/credit"
+msgstr "Beneficio de una Cuenta Premium de WoT"
+
+msgid "currency_reserves/description/freeXP"
+msgstr "Beneficio de vehículo premium de nivel X"
+
+msgid "currency_reserves/description/gold"
+msgstr "Beneficio de WoT Plus"
+
+msgid "currency_reserves/header/active"
+msgstr "Las reservas se abren al mismo tiempo {{@ style (color #EDE6D9E5)}}cada 7 días{{/}}"
+
+msgid "currency_reserves/header/inactive"
+msgstr "Un lugar donde la moneda se almacena temporalmente antes de acreditarse al jugador. Las reservas se abren al mismo tiempo {{@ style (color #EDE6D9E5)}}cada 7 días{{/}}."
+
+msgid "currency_reserves/inactive/common/description/credit"
+msgstr "Cuenta Premium de WoT"
+
+msgid "currency_reserves/inactive/common/description/freeXP"
+msgstr "Vehículo premium de nivel X"
+
+msgid "currency_reserves/inactive/common/description/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/description/credit"
+msgstr "Activa la {{@ style (color #FFE4C0)}}Cuenta Premium de WoT{{/}} y recibe hasta {{currency}} cada 7 días."
+
+msgid "currency_reserves/inactive/description/freeXP"
+msgstr "Obtén un vehículo {{@ style (color #FFE4C0)}}premium de nivel X{{/}} y recibe hasta {{currency}} cada 7 días."
+
+msgid "currency_reserves/inactive/description/gold"
+msgstr "Activa {{@ style (color #FFE4C0)}}WoT Plus{{/}} y recibe hasta {{currency}} cada 7 días."
+
+msgid "currency_reserves/inactive/link/credit"
+msgstr "Cuenta Premium de WoT"
+
+msgid "currency_reserves/inactive/link/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/text/credit"
+msgstr "La reserva de créditos solo se recarga con una {{link}} activa."
+
+msgid "currency_reserves/inactive/text/freeXP"
+msgstr "Obtén un vehículo premium de nivel X"
+
+msgid "currency_reserves/inactive/text/gold"
+msgstr "La reserva de oro solo se recarga con una suscripción activa a {{link}}."
+
+msgid "currency_reserves/notifications/freXP_reserve/button"
+msgstr "A la reserva"
+
+msgid "currency_reserves/notifications/freXP_reserve/description"
+msgstr "Obtuviste un vehículo habilitado para acumular experiencia libre en la reserva de moneda."
+
+msgid "currency_reserves/notifications/freXP_reserve/title"
+msgstr "¡Gana experiencia libre para la reserva de moneda!"
+
+msgid "currency_reserves/title/credit"
+msgstr "Reserva de créditos"
+
+msgid "currency_reserves/title/freeXP"
+msgstr "Reserva de experiencia libre"
+
+msgid "currency_reserves/title/gold"
+msgstr "Reserva de oro"
+
+msgid "currency_reserves/tooltips/freeXP/description"
+msgstr "Libra batallas en vehículos premium de nivel X para ganar experiencia libre y almacenarla en la reserva de moneda. Una vez por semana, toda la experiencia libre acumulada se acredita automáticamente a tu cuenta."
+
+msgid "currency_reserves/tooltips/freeXP/title"
+msgstr "Todos los vehículos premium de nivel X ganan experiencia libre para la reserva de moneda"
+
+msgid "currency_reserves/unavailable"
+msgstr "Temporalmente no disponible"
+
+msgid "currency_reserves/zero"
+msgstr "0"
+
+msgid "rewards/footer"
+msgstr "¡Afirmativo!"
+
+msgid "rewards/title"
+msgstr "¡LA RESERVA DE MONEDA ESTÁ ABIERTA!"
+
+msgid "rewards/warning/credits/link"
+msgstr "Cuenta Premium de WoT"
+
+msgid "rewards/warning/credits/text"
+msgstr "Acumulación de créditos en pausa. Activa la {{link}} para continuar."
+
+msgid "rewards/warning/freeXP/link"
+msgstr "vehículos premium de nivel X"
+
+msgid "rewards/warning/freeXP/text"
+msgstr "Libra batallas en {{link}} para acumular más XP libre."
+
+msgid "rewards/warning/gold/link"
+msgstr "WoT Plus"
+
+msgid "rewards/warning/gold/text"
+msgstr "Acumulación de oro en pausa. Activa {{link}} para continuar."

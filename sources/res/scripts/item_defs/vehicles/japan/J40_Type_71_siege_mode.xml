@@ -88,6 +88,11 @@
 					<destroyed>vehicles/japan/J40_Type_71/_skins/J40_Type_71_BPXVI_3Dst/crash/lod0/Hull.model</destroyed>
 					<exploded>vehicles/japan/J40_Type_71/_skins/J40_Type_71_BPXVI_3Dst/crash/lod0/Hull.model</exploded>
 				</J40_Type_71_BPXVI_3Dst>
+				<J40_Type_71_HO26_3Dst>
+					<undamaged>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/normal/lod0/Hull.model</undamaged>
+					<destroyed>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/crash/lod0/Hull.model</destroyed>
+					<exploded>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/crash/lod0/Hull.model</exploded>
+				</J40_Type_71_HO26_3Dst>
 			</sets>
 		</models>
 		<swinging>
@@ -124,6 +129,16 @@
 				<rayUp>0.000015 0.554685 -0.83206</rayUp>
 				<compatibleModels>J40_Type_71_BPXVI_3Dst</compatibleModels>
 				<size>0.27</size>
+			</slot>
+			<slot>
+				<slotType>clan</slotType>
+				<slotId>10002</slotId>
+				<rayStart>0.669824004 0.397017002 2.79185295</rayStart>
+				<rayEnd>0.669824004 0.230605006 2.68091702</rayEnd>
+				<rayUp>0 0.554681 -0.832063</rayUp>
+				<compatibleModels>J40_Type_71_HO26_3Dst</compatibleModels>
+				<size>0.3</size>
+				<isUVProportional>false</isUVProportional>
 			</slot>
 			<slot>
 				<slotType>paint</slotType>
@@ -750,6 +765,28 @@
 				<showOn>16</showOn>
 			</slot>
 			<slot>
+				<slotType>projectionDecal</slotType>
+				<slotId>15058</slotId>
+				<position>0.649954021 1.547171 2.07678199</position>
+				<rotation>0.217145994 0.00104100001 3.14039397</rotation>
+				<scale>0.730670989 0.223334 0.730673015</scale>
+				<tags>formfactor_square</tags>
+				<compatibleModels>J40_Type_71_HO26_3Dst</compatibleModels>
+				<showOn>16</showOn>
+				<anchorShift>0.13</anchorShift>
+			</slot>
+			<slot>
+				<slotType>projectionDecal</slotType>
+				<slotId>15059</slotId>
+				<position>0.266775995 1.80068195 -3.91375494</position>
+				<rotation>0.001743 3.14158797 3.14158201</rotation>
+				<scale>0.482567012 0.147501007 0.482571006</scale>
+				<tags>formfactor_square</tags>
+				<compatibleModels>J40_Type_71_HO26_3Dst</compatibleModels>
+				<showOn>16</showOn>
+				<verticalMirror>true</verticalMirror>
+			</slot>
+			<slot>
 				<slotType>attachment</slotType>
 				<slotId>18000</slotId>
 				<position>0 0 0</position>
@@ -831,6 +868,11 @@
 						<destroyed>vehicles/japan/J40_Type_71/_skins/J40_Type_71_BPXVI_3Dst/crash/lod0/Chassis.model</destroyed>
 						<exploded>vehicles/japan/J40_Type_71/_skins/J40_Type_71_BPXVI_3Dst/crash/lod0/Chassis.model</exploded>
 					</J40_Type_71_BPXVI_3Dst>
+					<J40_Type_71_HO26_3Dst>
+						<undamaged>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/normal/lod0/Chassis.model</undamaged>
+						<destroyed>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/crash/lod0/Chassis.model</destroyed>
+						<exploded>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/crash/lod0/Chassis.model</exploded>
+					</J40_Type_71_HO26_3Dst>
 				</sets>
 			</models>
 			<traces>
@@ -896,6 +938,14 @@
 								<boxCollider>3.51785994 0.000349999988 -0.000261999987 6.00000021e-06 0.141175002 0.264706999 0.000136000002 -0.977190971 0.521160007 -5.99999985e-05 1.21167696 3.27123308</boxCollider>
 								<boxCollider>0.300000012 0 -0 -0 1 -0 0 0 8.09111023 -1.82908905 0.816425025 -0.772813022</boxCollider>
 							</hullCollider>
+							<hullCollider>
+								<modelsSet>J40_Type_71_HO26_3Dst</modelsSet>
+								<boxCollider>1.98411298 0 -0 0 1.36800003 0 0 -0 8.76299953 0 1.04400003 -0.861000001</boxCollider>
+								<boxCollider>3.54999995 -0 -0 0 0.602577984 0 0 0 8.18599987 0 1.53454995 -0.888999999</boxCollider>
+								<boxCollider>3.51785994 0 -9.99999997e-07 -0 0.0485670008 -0.296043009 0 0.67325902 0.110451996 -0 1.40867901 -4.87093496</boxCollider>
+								<boxCollider>3.55800009 0.000354999996 -0.00026500001 -1.29999999e-05 0.249945998 0.165913001 6.80000012e-05 -0.320129991 0.482273012 -7.9999998e-05 1.33105004 3.16492105</boxCollider>
+								<boxCollider>0.300000012 0 -0 0 1 0 0 0 7.9829998 -1.83200002 1.12800002 -0.772813022</boxCollider>
+							</hullCollider>
 						</physicalParams>
 					</trackDebris>
 					<trackDebris>
@@ -947,6 +997,14 @@
 								<boxCollider>3.51785994 0 0 0 0.248153001 -0.168583006 0 0.622340024 0.916079998 0 1.16645098 -4.61066008</boxCollider>
 								<boxCollider>3.51785994 -0.000349999988 0.000261999987 -6.00000021e-06 0.141175002 0.264706999 -0.000136000002 -0.977190971 0.521160007 5.99999985e-05 1.21167696 3.27123308</boxCollider>
 								<boxCollider>0.300000012 0 0 0 1 0 0 0 8.09111023 1.82908905 0.816425025 -0.772813022</boxCollider>
+							</hullCollider>
+							<hullCollider>
+								<modelsSet>J40_Type_71_HO26_3Dst</modelsSet>
+								<boxCollider>1.98411 0 -0 0 1.36800003 0 0 -0 8.76299953 0 1.04400003 -0.861000001</boxCollider>
+								<boxCollider>3.54999995 -0 -0 0 0.602577984 0 0 0 8.18599987 0 1.53454995 -0.888999999</boxCollider>
+								<boxCollider>3.51785994 0 -9.99999997e-07 -0 0.0485670008 -0.296043009 0 0.67325902 0.110451996 -0 1.40867996 -4.87093019</boxCollider>
+								<boxCollider>3.55800009 0.000354999996 -0.00026500001 -1.29999999e-05 0.249945998 0.165913001 6.80000012e-05 -0.320129991 0.482273012 -7.9999998e-05 1.33105004 3.16492009</boxCollider>
+								<boxCollider>0.300000012 -0 -0 0 1 0 0 0 7.9829998 1.83200002 1.12800002 -0.772813022</boxCollider>
 							</hullCollider>
 						</physicalParams>
 					</trackDebris>
@@ -1095,14 +1153,14 @@
 					<startNode>Lever_Start_L0</startNode>
 					<jointNode>Lever_Joint_L0</jointNode>
 					<trackNode>Track_L0</trackNode>
-					<limits>222 108.300003</limits>
+					<limits>200 108.300003</limits>
 					<collisionSamplesCount>5</collisionSamplesCount>
 				</lever>
 				<lever>
 					<startNode>Lever_Start_R0</startNode>
 					<jointNode>Lever_Joint_R0</jointNode>
 					<trackNode>Track_R0</trackNode>
-					<limits>222 108.300003</limits>
+					<limits>200 108.300003</limits>
 					<collisionSamplesCount>5</collisionSamplesCount>
 				</lever>
 				<lever>
@@ -1191,7 +1249,7 @@
 						</backwardMovement>
 						<forwardMovement>
 							<back>0.0736019984</back>
-							<top>0.0800219998</top>
+							<top>0.079</top>
 							<front>0.07868</front>
 							<bottom>0.0444089994</bottom>
 						</forwardMovement>
@@ -1209,6 +1267,10 @@
 							<mainSegmentModel>vehicles/japan/J40_Type_71/_skins/J40_Type_71_BPXVI_3Dst/track/segment_01.model</mainSegmentModel>
 							<secSegmentModel>vehicles/japan/J40_Type_71/_skins/J40_Type_71_BPXVI_3Dst/track/segment_02.model</secSegmentModel>
 						</J40_Type_71_BPXVI_3Dst>
+						<J40_Type_71_HO26_3Dst>
+							<mainSegmentModel>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/track/segment_01.model</mainSegmentModel>
+							<secSegmentModel>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/track/segment_02.model</secSegmentModel>
+						</J40_Type_71_HO26_3Dst>
 					</modelSets>
 					<collisionHull>
 						<top>
@@ -1444,7 +1506,7 @@
 						</backwardMovement>
 						<forwardMovement>
 							<back>0.0736019984</back>
-							<top>0.0800219998</top>
+							<top>0.079</top>
 							<front>0.07868</front>
 							<bottom>0.0444089994</bottom>
 						</forwardMovement>
@@ -1462,6 +1524,10 @@
 							<mainSegmentModel>vehicles/japan/J40_Type_71/_skins/J40_Type_71_BPXVI_3Dst/track/segment_01.model</mainSegmentModel>
 							<secSegmentModel>vehicles/japan/J40_Type_71/_skins/J40_Type_71_BPXVI_3Dst/track/segment_02.model</secSegmentModel>
 						</J40_Type_71_BPXVI_3Dst>
+						<J40_Type_71_HO26_3Dst>
+							<mainSegmentModel>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/track/segment_01.model</mainSegmentModel>
+							<secSegmentModel>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/track/segment_02.model</secSegmentModel>
+						</J40_Type_71_HO26_3Dst>
 					</modelSets>
 					<collisionHull>
 						<top>
@@ -1845,6 +1911,16 @@
 							<applyToFabric>false</applyToFabric>
 							<size>0.4</size>
 						</slot>
+						<slot>
+							<slotType>insigniaOnGun</slotType>
+							<slotId>49001</slotId>
+							<compatibleModels>J40_Type_71_HO26_3Dst</compatibleModels>
+							<rayStart>0.000039 0 4.99</rayStart>
+							<rayEnd>0.000039 0 5.47</rayEnd>
+							<rayUp>0.17 0 0</rayUp>
+							<applyToFabric>false</applyToFabric>
+							<size>0.48</size>
+						</slot>
 					</customizationSlots>
 					<customization>
 						<customizableVehicleAreas>
@@ -1862,6 +1938,11 @@
 								<destroyed>vehicles/japan/J40_Type_71/_skins/J40_Type_71_BPXVI_3Dst/crash/lod0/Gun_01.model</destroyed>
 								<exploded>vehicles/japan/J40_Type_71/_skins/J40_Type_71_BPXVI_3Dst/crash/lod0/Gun_01.model</exploded>
 							</J40_Type_71_BPXVI_3Dst>
+							<J40_Type_71_HO26_3Dst>
+								<undamaged>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/normal/lod0/Gun_01.model</undamaged>
+								<destroyed>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/crash/lod0/Gun_01.model</destroyed>
+								<exploded>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/crash/lod0/Gun_01.model</exploded>
+							</J40_Type_71_HO26_3Dst>
 						</sets>
 					</models>
 					<hitTester>
@@ -1886,6 +1967,11 @@
 						<destroyed>vehicles/japan/J40_Type_71/_skins/J40_Type_71_BPXVI_3Dst/crash/lod0/Turret_01.model</destroyed>
 						<exploded>vehicles/japan/J40_Type_71/_skins/J40_Type_71_BPXVI_3Dst/crash/lod0/Turret_01.model</exploded>
 					</J40_Type_71_BPXVI_3Dst>
+					<J40_Type_71_HO26_3Dst>
+						<undamaged>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/normal/lod0/Turret_01.model</undamaged>
+						<destroyed>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/crash/lod0/Turret_01.model</destroyed>
+						<exploded>vehicles/japan/J40_Type_71/_skins/J40_Type_71_HO26_3Dst/crash/lod0/Turret_01.model</exploded>
+					</J40_Type_71_HO26_3Dst>
 				</sets>
 			</models>
 			<hitTester>
@@ -2465,6 +2551,42 @@
 					<showOn>256</showOn>
 					<clipAngle>1.18864</clipAngle>
 					<anchorShift>0.07</anchorShift>
+				</slot>
+				<slot>
+					<slotType>projectionDecal</slotType>
+					<slotId>35046</slotId>
+					<position>-1.06764 2.17745 0.516075</position>
+					<rotation>0.961884975 -1.05583298 -3.06529498</rotation>
+					<scale>0.520035982 0.168972 0.520038009</scale>
+					<tags>formfactor_square</tags>
+					<compatibleModels>J40_Type_71_HO26_3Dst</compatibleModels>
+					<showOn>256</showOn>
+					<clipAngle>1.29406</clipAngle>
+					<anchorShift>0.1</anchorShift>
+				</slot>
+				<slot>
+					<slotType>projectionDecal</slotType>
+					<slotId>35047</slotId>
+					<position>1.068 2.17745 0.516075</position>
+					<rotation>0.961851001 1.05574906 3.06532192</rotation>
+					<scale>0.520035982 0.168972 0.520036995</scale>
+					<tags>formfactor_square</tags>
+					<compatibleModels>J40_Type_71_HO26_3Dst</compatibleModels>
+					<showOn>256</showOn>
+					<clipAngle>1.29406</clipAngle>
+					<anchorShift>0.1</anchorShift>
+				</slot>
+				<slot>
+					<slotType>projectionDecal</slotType>
+					<slotId>35048</slotId>
+					<tags>formfactor_square</tags>
+					<compatibleModels>J40_Type_71_HO26_3Dst</compatibleModels>
+					<position>7.99999998e-06 2.45506907 0.560011983</position>
+					<rotation>0.000005 -0.000002 3.14112</rotation>
+					<scale>0.698150992 0.206808001 0.698150992</scale>
+					<showOn>256</showOn>
+					<clipAngle>0.788034022</clipAngle>
+					<anchorShift>0.12</anchorShift>
 				</slot>
 				<slot>
 					<slotType>attachment</slotType>

@@ -1,49 +1,49 @@
 import { r as e } from "../chunks/rolldown-runtime.js";
 import {
   At as s,
-  J as a,
+  K as a,
   Mt as t,
   Nt as r,
-  R as p,
-  St as i,
-  Tt as l,
-  U as n,
-  Z as m,
-  _ as o,
-  ut as d,
-  y as c,
+  Q as p,
+  S as i,
+  St as l,
+  Tt as n,
+  V as m,
+  b as d,
+  mt as c,
+  q as o,
+  tt as b,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
-import { t as u } from "../chunks/vendor.js";
 var h = e(t(), 1),
-  [_, f] = m()(
+  [u, _] = b()(
     ({ observableModel: e }) => ({ ...e.primitives(["petNameID", "hasUpdate", "isVisible"]) }),
-    i,
+    l,
   ),
-  b = "App_4f546f10",
+  f = "App_4f546f10",
   j = "App_base__hidden_4f2b7a98",
   x = "App_inner_f0b59ee5",
   N = "App_name_a1466fa8",
   v = "App_bubble_14dbfc23",
-  g = d(),
-  k = r.resolve("strings"),
-  A = u(function () {
+  g = e(c(), 1),
+  A = r.resolve("strings"),
+  k = a(function () {
     const e = h.useRef(null),
-      { model: a } = f(),
+      { model: a } = _(),
       t = a.isVisible.get(),
       r = a.petNameID.get(),
-      i = a.hasUpdate.get();
+      p = a.hasUpdate.get();
     return (
       (0, h.useEffect)(() => {
         const s = e.current;
         if (!s) return;
         const a = s.scrollWidth,
           t = s.scrollHeight;
-        l(a, t);
+        n(a, t);
       }, [e]),
       (0, g.jsx)("div", {
         ref: e,
-        className: s(b, !t && j),
+        className: s(f, !t && j),
         children: (0, g.jsxs)("div", {
           className: x,
           children: [
@@ -51,24 +51,24 @@ var h = e(t(), 1),
               className: N,
               children:
                 0 === r
-                  ? (0, g.jsx)(p, { path: "pet_system.petHouseMarker.default" })
-                  : (0, g.jsx)(p, {
+                  ? (0, g.jsx)(m, { path: "pet_system.petHouseMarker.default" })
+                  : (0, g.jsx)(m, {
                       path: "pet_system.petHouseMarker.pet",
                       params: {
-                        petName: k.readOr(`pet_names.petName_${r}`, () =>
-                          k.readOrEmpty("pet_names.petName_default"),
+                        petName: A.readOr(`pet_names.petName_${r}`, () =>
+                          A.readOrEmpty("pet_names.petName_default"),
                         ),
                       },
                     }),
             }),
-            (0, g.jsx)(o.Root, {
+            (0, g.jsx)(d.Root, {
               className: v,
-              hidden: !i,
-              children: (0, g.jsx)(o.Icon, { type: c.bubble }),
+              hidden: !p,
+              children: (0, g.jsx)(d.Icon, { type: i.bubble }),
             }),
           ],
         }),
       })
     );
   });
-a((0, g.jsx)(n, { children: (0, g.jsx)(_, { children: (0, g.jsx)(A, {}) }) }));
+p((0, g.jsx)(o, { children: (0, g.jsx)(u, { children: (0, g.jsx)(k, {}) }) }));

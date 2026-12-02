@@ -238,6 +238,7 @@ _ACHIEVEMENTS_BY_NAME = {(_AB.TOTAL, b'warrior'): (_CustomAchieveFactory.get(_as
    (_AB.SINGLE, b'twitchPrime4'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement)), 
    (_AB.SINGLE, b'alphaTester'): (_AchieveFactory.get(LoyalServiceAchievement)), 
    (_AB.SINGLE, b'betaTester'): (_AchieveFactory.get(LoyalServiceAchievement)), 
+   (_AB.SINGLE, b'16YearsOfService'): (_AchieveFactory.get(LoyalServiceAchievement)), 
    (_AB.SINGLE, b'15YearsOfService'): (_AchieveFactory.get(LoyalServiceAchievement)), 
    (_AB.SINGLE, b'14YearsOfService'): (_AchieveFactory.get(LoyalServiceAchievement)), 
    (_AB.SINGLE, b'13YearsOfService'): (_AchieveFactory.get(LoyalServiceAchievement)), 
@@ -539,6 +540,8 @@ _ACHIEVEMENTS_BY_NAME = {(_AB.TOTAL, b'warrior'): (_CustomAchieveFactory.get(_as
    (_AB.SINGLE, b'hw2026Medal_3'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement)), 
    (_AB.SINGLE, b'NY26_AtmsphrLevel'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement)), 
    (_AB.SINGLE, b'NY26_CelebChallenge'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement)), 
+   (_AB.SINGLE, b'HO27_AtmsphrLevel'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement)), 
+   (_AB.SINGLE, b'HO27_CelebChallenge'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement)), 
    (_AB.SINGLE, b'grinch_medal_2026'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement)), 
    (_AB.SINGLE, b'LunarNY2026CN'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement)), 
    (_AB.SINGLE, b'wot16thAnniversary'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement)), 
@@ -550,7 +553,8 @@ _ACHIEVEMENTS_BY_NAME = {(_AB.TOTAL, b'warrior'): (_CustomAchieveFactory.get(_as
    (_AB.SINGLE, b'comp7_6_yearly_gold'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement)), 
    (_AB.SINGLE, b'comp7_6_yearly_champion'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement)), 
    (_AB.SINGLE, b'comp7_6_yearly_legend'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement)), 
-   (_AB.SINGLE, b'FortRushMedal_2026'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement))}
+   (_AB.SINGLE, b'FortRushMedal_2026'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement)), 
+   (_AB.SINGLE, b'grinch_medal_2027'): (_AchieveFactory.get(_abstract_achievements.DeprecatedAchievement))}
 for _nID, _ in enumerate(nations.NAMES):
     _ACHIEVEMENTS_BY_NAME[(_AB.TOTAL, b'tankExpert%d' % _nID)] = _NationAchieveFactory.get(_as.nation_specific.TankExpertAchievement, _nID)
     _ACHIEVEMENTS_BY_NAME[(_AB.TOTAL, b'mechanicEngineer%d' % _nID)] = _NationAchieveFactory.get(_as.nation_specific.MechEngineerAchievement, _nID)

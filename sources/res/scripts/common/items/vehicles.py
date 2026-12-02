@@ -6841,22 +6841,20 @@ def _readAndRegisterDamageStickerTextureParams(xmlCtx, section, stickerName, rai
     if not section.has_key(b'texName'):
         if raiseError:
             _xml.raiseWrongXml(xmlCtx, section.name, b'texName for damage sticker is not specified')
-        return
+        return None
     texAM = _xml.readNonEmptyString(xmlCtx, section, b'texName')
     texNM = _xml.readNonEmptyString(xmlCtx, section, b'bumpTexName') if section.has_key(b'bumpTexName') else b''
     texGMM = _xml.readNonEmptyString(xmlCtx, section, b'smTexName') if section.has_key(b'smTexName') else b''
-    randomYaw = True
-    subsection = section[b'randomYaw']
-    if subsection is not None:
-        randomYaw = subsection.asBool
+    randomYaw = section.readBool(b'randomYaw', True)
+    ignoreAlbedo = section.readBool(b'ignoreAlbedo', False)
     variation = section.readFloat(b'variation', 0.0)
     v = _xml.readPositiveVector2(xmlCtx, section, b'modelSizes')
     modelSizes = v.tuple()
-    result = BigWorld.wg_registerDamageSticker(stickerName, texAM, texNM, texGMM, modelSizes, variation, randomYaw)
+    result = BigWorld.wg_registerDamageSticker(stickerName, texAM, texNM, texGMM, modelSizes, variation, randomYaw, ignoreAlbedo)
     if pdc.isEnabled():
         _auxSerializingData[DAMAGE_STICKERS_DATA].append((
          (
-          stickerName, texAM, texNM, texGMM, modelSizes, variation, randomYaw),
+          stickerName, texAM, texNM, texGMM, modelSizes, variation, randomYaw, ignoreAlbedo),
          result))
     return result
 

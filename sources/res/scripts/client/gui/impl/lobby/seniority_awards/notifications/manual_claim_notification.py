@@ -24,17 +24,23 @@ class ManualClaimNotification(NotificationBase):
          (
           self.viewModel.onClick, self.__onClick),
          (
-          self.viewModel.onClose, self.__onClose))
+          self.viewModel.onClose, self.__onClose),
+         (
+          self.__seniorityAwardsController.onEntryPointUpdated, self._update))
 
     def _update(self):
         with self.viewModel.transaction() as tx:
             tx.setIsPopUp(self._isPopUp)
+            tx.setIsDisabled(not self.__seniorityAwardsController.isEntryPointActive)
         return
 
     def __onClick(self):
+        if not self.__seniorityAwardsController.isEntryPointActive:
+            return
         displaySpace = SeniorityAwardsLogSpaces.HANGAR if self._isPopUp else SeniorityAwardsLogSpaces.NOTIFICATION_CENTER
         self.__uiRewardNotificationLogger.handleClickAction(displaySpace)
         self.__seniorityAwardsController.claimReward()
+        self._closeNotificationCenter()
         return
 
     def __onClose(self):

@@ -1,5 +1,5 @@
 import { r as e } from "./rolldown-runtime.js";
-import { En as t, I as r, M as o, T as s, lt as i, qt as a, ut as d } from "./lib.js";
+import { A as t, En as r, F as s, ct as o, j as i, qt as a, st as d } from "./lib.js";
 import { t as c } from "./divider.js";
 var n = "ExtendedTooltipDecorator_312a767e",
   l = "ExtendedTooltipDecorator_header_37374fa6",
@@ -12,26 +12,26 @@ function h({
   header: e,
   description: a,
   descriptionParams: h,
-  invertedColors: T,
-  timerTimeLeft: f = 0,
-  timerPath: v = "user_missions.tooltip.common.timer",
-  className: D,
-  children: E,
+  invertedColors: f,
+  timerTimeLeft: v = 0,
+  timerPath: D = "user_missions.tooltip.common.timer",
+  className: E,
+  children: T,
 }) {
-  return (0, j.jsx)(r, {
-    children: (0, j.jsx)(r.Decorator, {
+  return (0, j.jsx)(t, {
+    children: (0, j.jsx)(t.Decorator, {
       children: (0, j.jsxs)("div", {
-        className: t(n, T && m, D),
+        className: r(n, f && m, E),
         children: [
-          e && (0, j.jsx)(d, { text: e, className: l }),
+          e && (0, j.jsx)(o, { text: e, className: l }),
           (0, j.jsx)(s, { text: a, binding: h, classMix: x }),
-          E,
-          f > 0 &&
+          T,
+          v > 0 &&
             (0, j.jsxs)("div", {
               className: p,
               children: [
                 (0, j.jsx)(c, { className: _ }),
-                (0, j.jsx)(i, { path: v, params: { timeLeft: (0, j.jsx)(o, { start: f }) } }),
+                (0, j.jsx)(d, { path: D, params: { timeLeft: (0, j.jsx)(i, { start: v }) } }),
               ],
             }),
         ],

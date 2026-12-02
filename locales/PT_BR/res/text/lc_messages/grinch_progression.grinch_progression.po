@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n > 1);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "O ápice da engenharia de origami, esta metralhadora de tiro rápido dispara uma rajada de pontas de papel. Sua penetração não é das mais altas, mas o volume de papel é impressionante! Altamente precisa no início, a arma perde precisão gradualmente à medida que dispara."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Um canhão carregador perfeitamente dobrado que dispara projéteis lentos, porém perfurantes. Feito com a precisão de um origami, ele ajudará você a destruir seus inimigos com estilo."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Um canhão de papel padrão cuidadosamente construído, equipado com uma bola muito lenta, mas altamente destrutiva. Ele causa dano devastador para ajudar você a eliminar seus inimigos com potência e elegância."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Cria uma tempestade de neve de ataque numa área dentro de um raio de %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s ao redor do seu veículo. O efeito causa dano a cada segundo e congela os inimigos durante %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s. Alvos congelados não podem se mover ou usar habilidades."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Dispara uma bola de cola que atravessa a blindagem na posição alvo. A cola causa pouco dano progressivo e desabilita todas as habilidades do alvo durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. A cola pode ser disparada furtivamente sem revelar sua posição, o que a torna particularmente útil contra inimigos usando Fúria."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Marca todos os alvos em um raio de %(ffaf5e_Open)s%(radius)s metros%(ffaf5e_Close)s durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Alvos marcados recebem mais dano, permanecem detectados por todas as outras equipes e são atacados com mais frequência por bots."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Cura e inspira todos os aliados dentro de um raio de %(ffaf5e_Open)s%(radius)s metros%(ffaf5e_Close)s ao redor do seu veículo durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Aliados inspirados se movimentam e recarregam mais rápido."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Quando você precisar de um impulso de potência para fugir de um local perigoso ou atacar mais rapidamente, seu veículo fará um pulo rápido na direção da câmera sem perder velocidade."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Dispara um míssil guiado que causa dano massivo e segue o alvo até que ele perca o controle ou atinja um obstáculo. Os mísseis devem ser travados durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s antes de serem disparados."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "Durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, seu veículo terá velocidade de recarga, rotação da torre e potência do motor melhorados, mas também receberá dano por segundo. Seu veículo não pode ser destruído enquanto a habilidade estiver ativa. Esta habilidade pode ser neutralizada pelas habilidades Ataque de Frost e Cola do Transportador."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Ativa um impulso de foguete durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, reduzindo o dano por impacto recebido e interrompendo o rastreamento de mísseis guiados."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Quando seu tanque de papel recebe dano, a Fita Adesiva entra em ação: esta ferramenta útil conserta esteiras e módulos enquanto restaura uma pequena quantidade de HP para mantê-lo na luta."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Faça um escaneamento da posição alvo. Os inimigos na área recebem uma pequena quantidade de dano e são marcados durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Alvos marcados recebem mais dano, permanecem constantemente visíveis para todas as outras equipes e são atacados com mais frequência por bots."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Você desaparece em uma explosão de confete e não pode ser detectado ativamente durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. O efeito é cancelado ao disparar, receber dano ou ser marcado por um sinalizador. O primeiro disparo furtivo causa mais dano."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Implanta uma torre que detecta e ataca inimigos de forma independente. Você pode carregar até duas delas no seu veículo e ter até duas no mapa ao mesmo tempo. A torre mais antiga será destruída ao implantar uma terceira."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Pontas de Papel"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Projéteis de Papel"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Bola de Papel"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Frost"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Cola"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Bomba do Poder"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Aura de Cura"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Pular"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Míssil"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Ira"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Impulso"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Fita Adesiva"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Escaneio"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Furtividade"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Torre"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Habilidade"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Canhão"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Você também pode ganhar mais Moedas de Presente ao completar missões diárias especiais em Batalhas Aleatórias."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Capítulo 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Capítulo 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Capítulo 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Calendário do Ataque na Neve"
+
+msgid "common/yes"
+msgstr "Afirmativo!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} dia"
+msgstr[1] "{days} dias"
+msgstr[2] "{days} dias"
+
+msgid "duration/hours"
+msgstr "{hours} h"
+
+msgid "duration/minutes"
+msgstr "{minutes} min"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "PARA A GARAGEM"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "ATAQUE NA NEVE"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "SOBRE O ATAQUE NA NEVE"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "TODOS OS MODOS"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "ATAQUE NA NEVE"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "MISSÃO\nATAQUE"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "MISSÃO\nENTREGADOR"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "MISSÃO\nDEFENSOR"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "MISSÃO\nALEATÓRIA"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "A próxima missão ficará disponível em"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Missões:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Afirmativo"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Todas as missões devem ser cumpridas em sequência"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ATACANTE"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "ENTREGADOR"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "DEFENSOR"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "ALEATÓRIA"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Veículos de Nível IX-XI. Batalhas Aleatórias."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Missões disponíveis"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Ver missões disponíveis para o modo de jogo Ataque na Neve"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Missões do Ataque na Neve"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Ver missões disponíveis para as Batalhas Aleatórias"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Missões Aleatórias"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Você completou todas as missões de hoje. Volte amanhã."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Bom trabalho! Você completou todas as missões de hoje."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Clique em {T3} para ver as missões disponíveis!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Veja suas missões para as Batalhas Aleatórias e ganhe Moedas de Presente!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Todas as missões em Batalhas Aleatórias são para veículos de Nível IV–XI."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "R"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "A"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Missão Ataque"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Missão Entregador"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Batalhas Aleatórias"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Missão Defensor"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Clique em {T1} ou {T2} para ver as missões disponíveis!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Moedas de Presente"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Ganhe Moedas de Presente em batalhas repletas de ação entre mapas temáticos festivos. Cumpra missões no Ataque na Neve e nas Batalhas Aleatórias para acelerar o seu progresso e desbloquear prêmios únicos enquanto avança para obter a Recompensa Épica final — depois, colete ainda mais itens bônus com a Recompensa Recorrente!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "Estilo 2D"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Anexo 3D Épico"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Anexo 3D Raro"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Resgatar"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Recompensa"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Resgate todas as recompensas no mapa para desbloquear ainda mais tesouros com a Carta de Recompensa!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Tudo concluído!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Tudo concluído!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "Na batalha"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "Na unidade tática"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Inadequado"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "ATACAR & CAPTURAR"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "SER FURTIVO & ROUBAR"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "DETECTAR & CAÇAR"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ATACANTE"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "ENTREGADOR"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "DEFENSOR"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "Na batalha"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "Na unidade tática"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "JOGUE UMA BATALHA PARA GANHAR MOEDAS DE PRESENTE"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "USE MOEDAS DE PRESENTE PARA SE MOVER E COLETAR RECOMPENSAS"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "CUMPRA MISSÕES PARA GANHAR MAIS MOEDAS"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "VOCÊ TEM MOEDAS DE PRESENTE PARA SE MOVIMENTAR E GANHAR UMA RECOMPENSA"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "ESCOLHA UM VEÍCULO PARA PARTICIPAR DO EVENTO"
+
+msgid "infoView/backButton"
+msgstr "VOLTAR"
+
+msgid "infoView/continueButton"
+msgstr "Continuar"
+
+msgid "infoView/description"
+msgstr "Escolha um entre três veículos exclusivos e participe da diversão festiva no Ataque na Neve! Desafios festivos e recompensas valiosas aguardam você em batalhas repletas de ação entre {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} e {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Coletar Moedas de Presente faz com que os seus tanques de papel se movam pelo tabuleiro do Ataque na Neve, além de obter recompensas únicas — mas lembre-se de resgatá-las!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Ganhe Moedas de Presente ao jogar o Ataque na Neve ou as Batalhas Aleatórias. As missões diárias do Ataque na Neve concedem bastante Moedas de Presente, portanto, lembre-se de cumprir o máximo delas que puder!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Conclua a Progressão do Ataque na Neve para desbloquear a Recompensa Épica — elementos de customização 3D que vão trazer a mágica festiva para suas batalhas!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Conquiste o Tabuleiro"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Colete Moedas de Presente"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Recompensa Épica"
+
+msgid "infoView/title"
+msgstr "ATAQUE NA NEVE"
+
+msgid "infoView/toPortal"
+msgstr "Detalhes do Evento"
+
+msgid "infoView/toWinterRaid"
+msgstr "ACESSAR ATAQUE NA NEVE"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Moedas de Presente recebidas:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Missão Cumprida"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Recompensa resgatada"
+
+msgid "notification/button/toStyle"
+msgstr "Acessar Estilo"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s recebido"
+
+msgid "notification/reward/error"
+msgstr "Ação temporariamente indisponível. Tente novamente mais tarde."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Este token é um item de recompensa usado para completar uma determinada missão."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Uma moeda especial usada para progredir no evento Ataque na Neve. Ganhe Moedas de Presente jogando e completando missões no Ataque na Neve e nas Batalhas Aleatórias."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Token do Ataque na Neve"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Moedas de Presente"

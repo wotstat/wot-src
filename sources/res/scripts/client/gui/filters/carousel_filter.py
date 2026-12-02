@@ -3,7 +3,7 @@ from account_helpers.AccountSettings import AccountSettings, CAROUSEL_FILTER_1, 
 from gui.prb_control.settings import VEHICLE_LEVELS
 from gui.shared.utils import makeSearchableString
 from gui.shared.utils.requesters import REQ_CRITERIA, RequestCriteria
-from gui.shared.gui_items.Vehicle import VEHICLE_ROLES_LABELS, VEHICLE_CLASS_NAME
+from gui.shared.gui_items.Vehicle import VEHICLE_ROLES_LABELS, VEHICLE_CLASS_NAME, VEHICLE_TAGS
 from helpers import dependency
 from skeletons.account_helpers.settings_core import ISettingsCore
 from gui.shared.gui_items import GUI_ITEM_TYPE
@@ -25,6 +25,7 @@ class FILTER_KEYS(object):
     RANKED = b'ranked'
     OWN_3D_STYLE = b'own3DStyle'
     CAN_INSTALL_ATTACHMENTS = b'canInstallAttachments'
+    FREE_XP_RESERVE = b'freeXpReserve'
 
 
 def _filterDict(dictionary, keys):
@@ -302,6 +303,7 @@ class BasicCriteriesGroup(CriteriesGroup):
         self._setXPBonusCriteria(filters)
         self._setFavoriteVehicleCriteria(filters)
         self._setEarnCrystalsCriteria(filters)
+        self._setFreeXpReserveCriteria(filters)
         self._setVehicleNameCriteria(filters)
         return
 
@@ -371,6 +373,11 @@ class BasicCriteriesGroup(CriteriesGroup):
     def _setEarnCrystalsCriteria(self, filters):
         if filters[FILTER_KEYS.CRYSTALS]:
             self._criteria |= REQ_CRITERIA.VEHICLE.EARN_CRYSTALS
+        return
+
+    def _setFreeXpReserveCriteria(self, filters):
+        if filters.get(FILTER_KEYS.FREE_XP_RESERVE):
+            self._criteria |= REQ_CRITERIA.VEHICLE.HAS_TAGS((VEHICLE_TAGS.FREE_XP_RESERVE,))
         return
 
     def _setVehicleNameCriteria(self, filters):

@@ -1858,6 +1858,15 @@ msgstr "Transporte completado com sucesso. %(res)s Recursos Industriais transpor
 msgid "fortification/vacationSet"
 msgstr "Fortaleza mantém Neutralidade %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "O acúmulo de XP Livre foi suspenso."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "A Reserva de XP Livre está atualmente indisponível"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "A Reserva de XP Livre está atualmente disponível"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Operação indisponível."
 
@@ -3252,6 +3261,9 @@ msgstr "O evento Recompensa Merecida está temporariamente suspenso para manuten
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Erro ao receber recompensas. A operação está temporariamente indisponível."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Opção temporariamente indisponível. Por favor, tente novamente mais tarde."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Erro ao receber a recompensa. Por favor, entre em contato com o Suporte ao Jogador."

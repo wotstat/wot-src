@@ -1,24 +1,24 @@
 import { r as s } from "../../chunks/rolldown-runtime.js";
 import {
-  En as e,
-  H as a,
+  B as e,
+  En as a,
   L as l,
-  St as o,
-  U as n,
-  V as i,
-  at as r,
-  cn as c,
-  dt as t,
-  it as p,
-  ln as m,
-  qt as d,
-  ut as _,
-  vt as b,
-  yt as u,
+  R as o,
+  St as n,
+  _t as i,
+  cn as r,
+  ct as c,
+  ln as t,
+  nt as p,
+  qt as m,
+  rt as d,
+  vt as _,
+  yt as b,
+  z as u,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
 /* empty css                 */ import { t as h } from "../../chunks/rewards.js";
-var [g, j] = o()(
+var [g, j] = n()(
     ({ observableModel: s }) => ({ root: s.object(), bonuses: s.array("rewards") }),
     ({ externalModel: s }) => ({ openChallenge: s.createCallbackNoArgs("onClick") }),
   ),
@@ -31,46 +31,46 @@ var [g, j] = o()(
   w = "App_rewards_e7ebd125",
   y = "App_button_a92a5123",
   C = "App_close_654073f5",
-  M = s(d(), 1),
-  z = R.strings.user_missions.hub.challenge_missions.notification.mission_complete,
-  I = b(function () {
-    const { model: s, controls: o } = j(),
-      { missionID: t, isPopUp: d } = s.root.get(),
-      b = s.bonuses.get(),
-      u = c(b);
-    return (0, M.jsxs)(l, {
-      className: e(f, d && A),
+  z = s(m(), 1),
+  M = R.strings.user_missions.hub.challenge_missions.notification.mission_complete,
+  I = i(function () {
+    const { model: s, controls: n } = j(),
+      { missionID: i, isPopUp: m } = s.root.get(),
+      _ = s.bonuses.get(),
+      b = r(_);
+    return (0, z.jsxs)(e, {
+      className: a(f, m && A),
       children: [
-        (0, M.jsxs)("div", {
+        (0, z.jsxs)("div", {
           className: k,
           children: [
-            (0, M.jsx)("div", {
+            (0, z.jsx)("div", {
               className: x,
               style: {
                 backgroundImage: `url(${R.images.gui.maps.icons.userMissions.hub.challenge.mission_complete_challenge()})`,
               },
             }),
-            (0, M.jsx)("div", {
+            (0, z.jsx)("div", {
               className: N,
-              children: (0, M.jsx)(_, {
-                params: { mission: t },
-                text: z.title(),
+              children: (0, z.jsx)(c, {
+                params: { mission: i },
+                text: M.title(),
                 className: v,
                 upgradeLegacy: !0,
               }),
             }),
-            (0, M.jsx)("div", { className: w, children: (0, M.jsx)(h, { bonuses: u }) }),
-            (0, M.jsx)(i, {
+            (0, z.jsx)("div", { className: w, children: (0, z.jsx)(h, { bonuses: b }) }),
+            (0, z.jsx)(l, {
               className: y,
-              size: a.small,
-              onClick: o.openChallenge,
-              theme: n.secondary,
-              children: z.button(),
+              size: o.small,
+              onClick: n.openChallenge,
+              theme: u.secondary,
+              children: M.button(),
             }),
           ],
         }),
-        d && (0, M.jsx)(p, { size: r.small, onClose: m, className: C }),
+        m && (0, z.jsx)(p, { size: d.small, onClose: t, className: C }),
       ],
     });
   });
-u((0, M.jsx)(g, { children: (0, M.jsx)(t, { children: (0, M.jsx)(I, {}) }) }));
+b((0, z.jsx)(g, { children: (0, z.jsx)(_, { children: (0, z.jsx)(I, {}) }) }));

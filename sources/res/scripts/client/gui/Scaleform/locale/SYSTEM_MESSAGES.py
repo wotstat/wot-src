@@ -818,6 +818,7 @@ class SYSTEM_MESSAGES(object):
     WALLET_NOT_AVAILABLE_GOLD = b'#system_messages:wallet/not_available_gold'
     WALLET_NOT_AVAILABLE_FREEXP = b'#system_messages:wallet/not_available_freexp'
     SENIORITY_AWARDS_CLAIM_REWARD_FAILED = b'#system_messages:seniority_awards/claim_reward_failed'
+    SENIORITY_AWARDS_ENTRY_POINT_UNAVAILABLE = b'#system_messages:seniority_awards/entry_point_unavailable'
     SENIORITY_AWARDS_SELECTION_MULTIPLE_TOKENS = b'#system_messages:seniority_awards/selection_multiple_tokens'
     SENIORITY_AWARDS_SELECTION_TIMEOUT = b'#system_messages:seniority_awards/selection_timeout'
     PERSONALMISSIONS_SELECT_SUCCESS = b'#system_messages:personalMissions/select/success'
@@ -1215,6 +1216,9 @@ class SYSTEM_MESSAGES(object):
     PIGGYBANK_SWITCH_ON_TITLE = b'#system_messages:piggybank/switch_on/title'
     PIGGYBANK_SWITCH_ON_BODY = b'#system_messages:piggybank/switch_on/body'
     PIGGYBANK_PIGGYBANKFULL = b'#system_messages:piggyBank/piggyBankFull'
+    FREEXPRESERVE_SWITCH_OFF_TITLE = b'#system_messages:freeXpReserve/switch_off/title'
+    FREEXPRESERVE_SWITCH_OFF_BODY = b'#system_messages:freeXpReserve/switch_off/body'
+    FREEXPRESERVE_SWITCH_ON_TITLE = b'#system_messages:freeXpReserve/switch_on/title'
     MAPS_TRAINING_SWITCH_TITLE = b'#system_messages:maps_training/switch/title'
     MAPS_TRAINING_SWITCH_OFF_BODY = b'#system_messages:maps_training/switch_off/body'
     MAPS_TRAINING_SWITCH_ON_BODY = b'#system_messages:maps_training/switch_on/body'
@@ -2424,6 +2428,7 @@ class SYSTEM_MESSAGES(object):
      WALLET_NOT_AVAILABLE_GOLD,
      WALLET_NOT_AVAILABLE_FREEXP,
      SENIORITY_AWARDS_CLAIM_REWARD_FAILED,
+     SENIORITY_AWARDS_ENTRY_POINT_UNAVAILABLE,
      SENIORITY_AWARDS_SELECTION_MULTIPLE_TOKENS,
      SENIORITY_AWARDS_SELECTION_TIMEOUT,
      PERSONALMISSIONS_SELECT_SUCCESS,
@@ -2821,6 +2826,9 @@ class SYSTEM_MESSAGES(object):
      PIGGYBANK_SWITCH_ON_TITLE,
      PIGGYBANK_SWITCH_ON_BODY,
      PIGGYBANK_PIGGYBANKFULL,
+     FREEXPRESERVE_SWITCH_OFF_TITLE,
+     FREEXPRESERVE_SWITCH_OFF_BODY,
+     FREEXPRESERVE_SWITCH_ON_TITLE,
      MAPS_TRAINING_SWITCH_TITLE,
      MAPS_TRAINING_SWITCH_OFF_BODY,
      MAPS_TRAINING_SWITCH_ON_BODY,

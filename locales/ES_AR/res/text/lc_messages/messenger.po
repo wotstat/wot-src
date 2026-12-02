@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "¡Reservas de créditos y oro abiertas!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "¡La reserva de moneda está abierta!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Subasta"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Fichas recibidas"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Créditos recibidos"
+msgstr "Créditos obtenidos"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Bonos recibidos"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Monedas del aniversario recibidas"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Experiencia Libre Recibida"
+msgstr "Experiencia libre obtenida"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Oro recibido"
+msgstr "Oro obtenido"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Logro \"Héroe de nuestro tiempo\""
@@ -2541,6 +2544,9 @@ msgstr "Tu Fortaleza ha declarado la Neutralidad.\nLos otros clanes no pueden at
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s unidades de Recurso Industrial añadidas al depósito del Centro de Comando."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Tu reserva de experiencia libre está llena. No puedes acumular más experiencia libre."
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Ir a evento"
