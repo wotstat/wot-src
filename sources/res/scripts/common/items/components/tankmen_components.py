@@ -1,5 +1,5 @@
-from debug_utils import LOG_ERROR
 import typing, weakref, itertools
+from debug_utils import LOG_ERROR
 from constants import IS_CLIENT
 from items.components import component_constants
 from items.components import legacy_stuff
@@ -25,6 +25,7 @@ class SPECIAL_VOICE_TAG(object):
     WITCHES_CREW = b'witchesSpecialVoice'
     HW_CREW = b'crewHWvoice'
     ARIA_CREW = b'ariaCrew'
+    NY_2027_CREW = b'ny27Crew'
     A157F = b'a157FSpecialVoice'
     BP_18_5_STALCRAFT = b'bp18_5_stalcraft_specialVoice'
     DR26_TIMURKA = b'DR26_Timurka_specialVoice'
@@ -44,8 +45,9 @@ class SPECIAL_VOICE_TAG(object):
     WT_2026 = (b'wt26_Tapok_specialVoice', b'wt26_Krieger_specialVoice')
     PORTAL_2026 = (b'portal26_1_specialVoice', b'portal26_2_specialVoice', b'portal26_3_specialVoice', b'portal26_4_specialVoice')
     WDR_2026 = (b'wdr2026_1_specialVoice', b'wdr2026_2_specialVoice', b'wdr2026_3_specialVoice')
+    NY_2027 = (b'ny27_girl_specialVoice', b'ny27_boy_specialVoice', b'ny27_cat_specialVoice', b'ny27_dog_specialVoice')
     ALL = (
-     ARIA_2023, BUFFON, SABATON, OFFSPRING, RACER, RACER_EN, CELEBRITY_2021, MIHO, YHA, CELEBRITY_2022, DAY_OF_COSMONAUTICS_21, SABATON_2021, WITCHES_CREW, HW_CREW, CELEBRITY_2023, A157F, BP_18_5_STALCRAFT, DR26_TIMURKA) + BATTLE_OF_BLOGGERS + BATTLE_OF_BLOGGERS_2021 + G_I_JOE_TWITCH_2021 + WHITE_TIGER_EVENT_2021 + WHITE_TIGER_EVENT_2022 + BPH_MT_2022 + MOSFILM_2023 + HW_2023 + KIN_DZA_DZA_2024 + BATTLE_OF_BLOGGERS_2025 + PORTAL_2025 + NY_2026 + WT_2026 + PORTAL_2026 + WDR_2026
+     ARIA_2023, BUFFON, SABATON, OFFSPRING, RACER, RACER_EN, CELEBRITY_2021, MIHO, YHA, CELEBRITY_2022, DAY_OF_COSMONAUTICS_21, SABATON_2021, WITCHES_CREW, HW_CREW, CELEBRITY_2023, A157F, BP_18_5_STALCRAFT, DR26_TIMURKA, NY_2027_CREW) + BATTLE_OF_BLOGGERS + BATTLE_OF_BLOGGERS_2021 + G_I_JOE_TWITCH_2021 + WHITE_TIGER_EVENT_2021 + WHITE_TIGER_EVENT_2022 + BPH_MT_2022 + MOSFILM_2023 + HW_2023 + KIN_DZA_DZA_2024 + BATTLE_OF_BLOGGERS_2025 + PORTAL_2025 + NY_2026 + WT_2026 + PORTAL_2026 + WDR_2026 + NY_2027
 
 
 class SPECIAL_CREW_TAG(object):
@@ -56,8 +58,9 @@ class SPECIAL_CREW_TAG(object):
     WITCHES_CREW = b'witchesCrew'
     HW_CREW = b'hwCrew'
     ARIA_CREW = b'ariaCrew'
+    NY_2027_CREW = b'ny27Crew'
     ALL = (
-     SABATON, OFFSPRING, MIHO, YHA, WITCHES_CREW, HW_CREW, ARIA_CREW)
+     SABATON, OFFSPRING, MIHO, YHA, WITCHES_CREW, HW_CREW, ARIA_CREW, NY_2027_CREW)
 
 
 class GROUP_TAG(object):
