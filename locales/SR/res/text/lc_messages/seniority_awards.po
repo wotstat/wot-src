@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "Preuzmi nagrade"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Izaberi"
 
 msgid "notifications/selectVehicles/title"
-msgstr "Vozilo dostupno za godine\nslužbe"
+msgstr "Vozilo dostupno za godine službe"
 
 msgid "notifications/tokens/button"
 msgstr "Na prodavnicu"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "Razumem!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Razmeni tokene za nagrade u Prodavnici."
+msgstr "Razmeni tokene za nagrade u Prodavnici"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "Pogledaj u garaži"
@@ -40,20 +40,17 @@ msgstr "Pogledaj u garaži"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "Na prodavnicu"
 
-msgid "rewardsView/info"
-msgstr "Više o rankovima"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "Više nagrada!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "Više nagrada! ({count})"
+msgstr "Više nagrada! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}} vozilo dostupno za godine službe"
 
-msgid "rewardsView/selection/received"
-msgstr "DOBIJENA NAGRADA"
+msgid "rewardsView/subTitle/info"
+msgstr "Već si proveo neko vreme na bojnom polju i drago nam je što si sa nama. Kako bismo obeležili tvoj dosadašnji put, pripremili smo nekoliko nagrada, baš za tebe. Uživaj u njima, a pred tobom neka bude još mnogo epskih bitaka, moćnih vozila i uzbudljivih trenutaka. Srećno na bojnom polju!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "Takođe si dobio:"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "LEGENDA"
 
 msgid "rewardsView/subTitle/text"
-msgstr "{rank} RANG DOSTIGNUT"
+msgstr "RANG {{rank}} DOSTIGNUT"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "DOBRODOŠAO U WORLD OF TANKS!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "GODINA SLUŽBE"
+msgstr[1] "GODINE SLUŽBE"
+msgstr[2] "GODINE SLUŽBE"
 
 msgid "rewardsView/textButton/select"
 msgstr "Izaberi"
@@ -85,8 +91,14 @@ msgstr "Izaberi"
 msgid "rewardsView/title"
 msgstr "ČESTITAMO!"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "Na izbor grane!"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "Ka nagradama!"
 
 msgid "specialItem/body"
 msgstr "Nagrada za borbene zasluge. Kada se događaj završi, svi preostali tokeni če biti uklonjeni."
@@ -131,7 +143,7 @@ msgid "tooltip/rank/ctg1"
 msgstr "Regrut"
 
 msgid "tooltip/rank/ctg2"
-msgstr "Borac"
+msgstr "Ratnik"
 
 msgid "tooltip/rank/ctg3"
 msgstr "Komandat"
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10 - 14 godina"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 godina"
+msgstr "15+ godina"
+
+msgid "tooltip/umg/description/main"
+msgstr "Uzmi godišnje nagrade na osnovu godina službe, uključujući tokene, vredne stvari u igri i potpuno novi Nemački lovac tenkova VII nivoa: Jagdpanzer 7 Pfanne."
+
+msgid "tooltip/umg/inactive/text"
+msgstr "Preuzimanje je nedostupno kada si u vodu, u redu za borbu, prilagođavaš svoje vozilo ili u trening sobi."
+
+msgid "tooltip/umg/title"
+msgstr "Dobro zaslužena nagrada"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "Legendarni laki tenk koji se odlikuje velikom sposobnošću za manevrisanje. Vozilo prouzrokuje pristojnu količinu štete u minuti i ima dobre uglove depresije i elevacije, što mu omogućava da koristi nepravilnosti terena u svoju korist u borbi."
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "Ovo vozilo je naoružano topom velikog kalibra i ima dobar oklop, ali to utiče na njegovu dinamiku i upravljivost. Tenk je pomalo nezgrapan, što ga čini izuzetno efikasnim kada se sudara sa lako oklopljenim vozilima."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "Ovaj srednji tenk, osrednje pokretljivosti, odlikuje se snažnim topom koji ima dobar maksimalni ugao depresije i može probiti oklop čak i najmoćnijih protivnika, čak i kada gađa njihov prednji deo."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "Ovaj okretan laki tenk odlikuje se jedinstvenim šaržerom sa četiri granate uz mogućnost brzog punjenja. Zahvaljujući izuzetnoj pokretljivosti i solidnoj vatrenoj moći, savršen je za taktiku udari i beži."
 
 msgid "vehicle/R160_T_50_2"
 msgstr "Laki tenk koji je savršen za aktivno skautovanje u svim fazama bitke. Njegova mala silueta i velika brzina mu omogućavaju da izbegne napad, što je izuzetno važno s obzirom na njegovu skromnu vatrenu moć."

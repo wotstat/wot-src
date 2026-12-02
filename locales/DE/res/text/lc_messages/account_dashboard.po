@@ -178,11 +178,32 @@ msgstr "Holen Sie sich das\nWoT-Premiumkonto"
 msgid "premiumQuests/heading"
 msgstr "Premiumaufträge"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Kreditpunkte-\nReserve"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Freie-EP-Reserve"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Premiumfahrzeug der Stufe X erforderlich"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Gold-Reserve"
+
+msgid "reserveStock/premiumRequired"
+msgstr "WoT-Premiumkonto erforderlich"
+
+msgid "reserveStock/reserveFull"
+msgstr "Reserve gefüllt"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Vorübergehend nicht verfügbar"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "WoT Plus erforderlich"
 
 msgid "temporarilyUnavailable"
 msgstr "Vorübergehend nicht verfügbar"

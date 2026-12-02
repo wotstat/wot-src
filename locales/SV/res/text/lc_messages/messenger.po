@@ -2224,6 +2224,9 @@ msgstr "%(label)sx%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Kredit- och guldreserv öpnnade!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Valutareserven är öppen!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Auktion"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Marker mottagna"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Krediter mottagna"
+msgstr "Krediter intjänade"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Obligationer mottagna"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Jubileumsmynt mottagna"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Fri erfarenhet mottagen"
+msgstr "Fri erfarenhet intjänad"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Guld mottaget"
+msgstr "Guld intjänat"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Utmärkelsen Vår tids hjälte"
@@ -2541,6 +2544,9 @@ msgstr "Befästningen är neutral.\nAndra klaner kan inte anfalla för tillfäll
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s enheter industriresurser har lagts till lagret i högkvarteret."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Din fria erfarenhetsreserv är full. Du kan inte samla mer fri erfarenhet"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Gå till evenemanget"

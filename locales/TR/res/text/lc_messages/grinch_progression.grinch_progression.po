@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Origami mühendisliğinin zirvesi olan bu hızlı ateş eden makineli tüfek, kâğıttan çiviler yağdırır. Delme gücü en yüksek olmasa da, kâğıt miktarı etkileyicidir! Başlangıçta oldukça isabetli olan tüfek, ateş ettikçe hassasiyetini yavaş yavaş kaybeder."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Yavaş ama zırh delici mermiler ateşleyen, kusursuz bir şekilde katlanmış magazinli silah. Origami benzeri bir hassasiyetle üretilmiş bu silah, düşmanlarınızı şık bir şekilde parçalamanıza yardımcı olacak."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Yavaş ama son derece yıkıcı bir top atan, özenle tasarlanmış standart bir kâğıt silah. Düşmanlarınızı hem güç hem de zarafetle ortadan kaldırmanıza yardımcı olacak yıkıcı hasar verir."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Aracınızın etrafında %(ffaf5e_Open)s%(radius)s m yarıçapında%(ffaf5e_Close)s alan etkili kar fırtınası saldırısı oluşturur. Etki her saniye hasar verir ve düşmanları %(ffaf5e_Open)s%(debuffDuration)s sn.%(ffaf5e_Close)s boyunca dondurur. Donmuş hedefler hareket edemez veya başka yetenekler kullanamaz."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Hedeflenen konuma zırhı pas geçen bir tutkal topu ateşler. Tutkal zamanla az miktarda hasar verir ve hedefin tüm yeteneklerini %(ffaf5e_Open)s%(duration)s sn.%(ffaf5e_Close)s boyunca devre dışı bırakır. Tutkal, gizliyken, konumunuzu belli etmeden ateşlenebilir, Öfke kullanan düşmanlara karşı özellikle faydalıdır."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "%(ffaf5e_Open)s%(radius)s m yarıçapındaki%(ffaf5e_Close)s tüm hedefleri %(ffaf5e_Open)s%(duration)s sn.%(ffaf5e_Close)s boyunca işaretler. İşaretli hedefler daha fazla hasar alır, tüm diğer ekipler için sürekli olarak tespit edilmiş olarak kalır ve botlar onlarla daha sık çatışmaya girer."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Aracınızın etrafında %(ffaf5e_Open)s%(radius)s m yarıçapı%(ffaf5e_Close)s içindeki tüm müttefikleri %(ffaf5e_Open)s%(duration)s sn.%(ffaf5e_Close)s boyunca iyileştirir ve ilham verir. İlham alan müttefikler daha hızlı yükler ve daha yüksek hareket hızına sahip olur."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Zor bir durumdan kurtulmak veya savaşın ortasına dalmak için ani bir güç artışına ihtiyaç duyduğunuzda, aracınız hızını kaybetmeden kamera yönünde hızlı bir atlama yapar."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Büyük hasar veren ve hedefi izini kaybedene veya bir engele çarpana kadar takip eden güdümlü bir füze ateşler. Füzeler ateşlenmeden önce %(ffaf5e_Open)s%(duration)s sn.%(ffaf5e_Close)s süre boyunca hedefe kilitlenmelidir."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "%(ffaf5e_Open)s%(duration)s sn.%(ffaf5e_Close)s boyunca aracınız iyileştirilmiş yükleme hızına, kule dönüşü ve motor gücüne sahip olacak ancak her saniye hasar da alacak. Aracınız bu yetenek aktifken yok edilemez. Bu yetenek, Taarruzcu'nun Ayaz ve Kurye'nin Tutkal yetenekleri ile etkisiz hâle getirilebilir."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "%(ffaf5e_Open)s%(duration)s sn.%(ffaf5e_Close)s boyunca roket takviye etkinleştirir, alınan çarpma hasarını azaltır, güdümlü füze takibini bozar."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Özenle üretilmiş kâğıttan tankınız bir darbe aldığında, Yama Bandı imdadınıza yetişir: Bu kullanışlı nesne, paletleri ve parçaları onarırken, savaşta kalabilmeniz için az miktarda CP geri kazandırır."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Hedef konumun çevresinde bir tarama yapar. Bölgedeki düşmanlar az miktarda hasar alır ve %(ffaf5e_Open)s%(duration)s sn.%(ffaf5e_Close)s için işaretlenir. İşaretlenen hedefler daha fazla hasar alır, diğer tüm takımlar tarafından sürekli olarak görülür ve botlar tarafından daha sık saldırıya uğrar."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Kısa bir gecikmeden sonra %(ffaf5e_Open)s%(duration)s sn.%(ffaf5e_Close)s boyunca konfeti bulutu içinde kaybolursunuz ve aktif olarak tespit edilemezsiniz. Etki, ateş ettiğinizde, hasar aldığınızda veya işaretlendiğinizde iptal edilir. Gizli hâldeyken yapılan ilk atış bonus hasar verir."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Düşmanları bağımsız olarak tespit edip saldırıya geçen bir kule yerleştirir. Aracınızda en fazla iki tane taşıyabilir ve haritada aynı anda en fazla iki tane bulundurabilirsiniz. Üçüncüyü yerleştirdiğinizde, en eski kule yok edilir."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Kâğıttan Çiviler"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Kâğıttan Mermiler"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Kâğıttan Top"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Ayaz"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Tutkal"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "İşaret Fişeği"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "İyileştirme Aurası"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Atlama"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Füze"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Öfke"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Takviye"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Yama Bandı"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Tarama"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Gizlilik"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Kule"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Yetenek"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Silah"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s - %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Ayrıca Rastgele Savaşlar'da özel günlük görevler tamamlayarak da Hediye Akçeleri kazanabilirsiniz."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "1. Bölüm"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "2. Bölüm"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "3. Bölüm"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Kış Baskını programı"
+
+msgid "common/yes"
+msgstr "Olumlu!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} gün"
+msgstr[1] "{days} gün"
+msgstr[2] "{days} gün"
+
+msgid "duration/hours"
+msgstr "{hours} sa."
+
+msgid "duration/minutes"
+msgstr "{minutes} dk."
+
+msgid "gameBoardView/closeButton/label"
+msgstr "GARAJA GİDİN"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s - %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "Kış Baskını"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "KIŞ BASKINI HAKKINDA"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "TÜM KİPLER"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "KIŞ BASKINI"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "TAARRUZCU\nGÖREVİ"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "KURYE\nGÖREVİ"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "SAVUNMACI\nGÖREVİ"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "RASTGELE\nGÖREV"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Bir sonraki görevin açılışına"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Görevler:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Onaylayın"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Tüm görevler birbiri ardına tamamlanmalıdır"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "TAARRUZCU"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "KURYE"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "SAVUNMACI"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "RASTGELE"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Seviye IV-XI araçlar. Rastgele Savaşlar."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Görevler var"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Kış Baskını oyun kipi için geçerli görevlere bakın"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Kış Baskını Görevleri"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Rastgele Savaşlar için geçerli görevlere bakın"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Rastgele Görevler"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Bugünlük tüm görevleri tamamladınız. Yarın tekrar gelin."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Harika! Tüm görevleri tamamladınız."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Alabileceğiniz görevleri görmek için {T3} tuşuna tıklayın!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Rastgele Savaşlar için görevlerinize bakın ve Hediye Akçeleri alın!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Tüm görevler, Rastgele Savaşlar'da Seviye IV-XI araçlar içindir."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "R"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "H"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Taarruzcu Görevi"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Kurye Görevi"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Rastgele Savaşlar"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Savunmacı Görevi"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Alabileceğiniz görevleri görmek için {T1} veya {T2} tuşuna tıklayın!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Hediye Akçeleri"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Temalı şenlikli haritalarda aksiyon dolu savaşlarda Hediye Akçeleri kazanın. Kış Baskını ve Rastgele Savaşlarda görevleri tamamlayarak gelişiminizi hızlandırın ve son Destansı Ödüle ilerledikçe özgün ödüller açın. Ardından, Tekrarlayan Ödül ile daha da fazla bonus ürün toplayın!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2B stil"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Destansı 3B Eklenti"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Nadir 3B Eklenti"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Alın"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Ödül"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Haritadaki tüm ödülleri alarak Ödül Kartı ile daha da çok define açın!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Tümü tamamlandı!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Tümü tamamlandı!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "Savaşta"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "Taktik birimde"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Uygun değil"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "SALDIRIN VE ELE GEÇİRİN"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "SIZIN VE ÇALIN"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "TESPİT EDİN VE AVLAYIN"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "TAARRUZCU"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "KURYE"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "SAVUNMACI"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "Savaşta"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "Taktik birimde"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "HEDİYE AKÇELERİ KAZANMAK İÇİN BİR SAVAŞ OYNAYIN"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "HAMLE YAPMAK VE ÖDÜLLER TOPLAMAK İÇİN HEDİYE AKÇELERİ KULLANIN"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "EKSTRA AKÇE İÇİN GÖREVLERİ TAMAMLAYIN"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "BİR HAMLE YAPMAK VE BİR ÖDÜL TOPLAMAK İÇİN YETERLİ HEDİYE AKÇENİZ VAR"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "ETKİNLİĞE KATILMAK İÇİN BİR ARAÇ SEÇİN"
+
+msgid "infoView/backButton"
+msgstr "GERİ"
+
+msgid "infoView/continueButton"
+msgstr "Devam Et"
+
+msgid "infoView/description"
+msgstr "Kış Baskınında üç özgün araçtan birini seçerek şenlikli eğlenceye dalın! Şenlikli sınamalar ve değerli ödüller {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} - {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close} tarihleri arasındaki aksiyon dolu savaşlarda sizi bekliyor."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Hediye Akçeleri topladıkça kâğıttan tankınız Kış Baskını tahtasında ilerler ve size benzersiz ödüller kazandırır. Ödülleri almayı unutmayın!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Kış Baskını veya Rastgele Savaşlarda oynayarak Hediye Akçeleri kazanın. Günlük Kış Baskını görevleri size en çok Hediye Akçesi kazandırır o yüzden mümkün olduğunca çoğunu tamamlamayı ihmal etmeyin!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Kış Baskını Gelişimini tamamlayarak Destansı Ödülü açın: Her savaşa şenlik büyüsü katacak seçkin 3B özelleştirme ögeleri!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Tahtayı Ele Geçirin"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Hediye Akçeleri Toplayın"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Destansı Ödül"
+
+msgid "infoView/title"
+msgstr "KIŞ BASKINI"
+
+msgid "infoView/toPortal"
+msgstr "Etkinlik Detayları"
+
+msgid "infoView/toWinterRaid"
+msgstr "KIŞ BASKININA GİDİN"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Hediye Akçeleri alındı:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Görev Tamamlandı"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Ödül alındı"
+
+msgid "notification/button/toStyle"
+msgstr "Stile Gidin"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s alındı"
+
+msgid "notification/reward/error"
+msgstr "İşlem geçici olarak yapılamıyor. Daha sonra tekrar deneyin."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Bu jeton belirli bir görevin tamamlanması için kullanılan özel bir ödüldür."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Kış Baskını etkinliğinde ilerlemek için kullanılan özel para birimi. Kış Baskını ve Rastgele Savaşlarda oynayarak ve görevleri tamamlayarak Hediye Akçeleri kazanın."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Kış Baskını Jetonu"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Hediye Akçeleri"

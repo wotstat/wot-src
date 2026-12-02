@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "bonusName/ny_gp"
+msgstr "Hediye Akçeleri"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "{{date}} tarihine kadar her gün kapıları kaynak kullanarak açın ve hediyeler alın. Son kapıyı 31 Aralık tarihinde\nücretsiz açabileceksiniz."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Görevler tamamlayarak, Köyünüzden ve Kankalarınızın Köylerinden günlük toplayarak ya da Büyük Kutuların içinden alarak kaynakları elde edebilirsiniz."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Yeterli Kaynak Yok"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Kalan Şenlik Takvimi kapılarını Şenlik Operasyonu kaynakları karşılığında {{date}} tarihine dek açın."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Hediye Otomatı Jetonu eklendi"
+
+msgid "notification/ny_gp/title"
+msgstr "Hediye Akçeleri Eklendi"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3B eklentiler"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Rastgele ağaç rengi"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Kredi"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Altın"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Seviye VIII-X araç"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Rastgele kaynaklar"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Premium Seviye II-V araç"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Sıcak Kehribar"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Kaya Kristali"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Saf Zümrüt"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Meteor Demiri"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Günlük WoT Premium Hesap"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Rastgele dekorasyon"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "Seviye IX-X araçlar için 3B stiller"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Büyük Yeni Yıl Kutusu"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "HER KUTUDA ŞUNLAR BULUNUR:"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Listedeki ürünlerin çıkma olasılığı: {{@ style (color #FFE4C0)}}%{{probability}}{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Bu hediyeyi almak için {{@ style (color #FFE4C0)}} {{count}} Takvim kapısı daha{{/}} açın."
+msgstr[1] "Bu hediyeyi almak için {{@ style (color #FFE4C0)}} {{count}} Takvim kapısı daha{{/}} açın."
+msgstr[2] "Bu hediyeyi almak için {{@ style (color #FFE4C0)}} {{count}} Takvim kapısı daha{{/}} açın."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Hediye zamanında alınmadı"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Alınmayan"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Açmak için Gelişimin bir önceki hediyesini alın."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Alındı"
+
+msgid "purchaseView/cancel"
+msgstr "İptal"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Görevler tamamlayarak,\nKöyünüzden ve Kankalarınızın Köylerinden günlük toplayarak ya da Büyük Kutuların içinden alarak kaynakları elde edebilirsiniz."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Yeterli Kaynak Yok"
+
+msgid "purchaseView/open"
+msgstr "Açın"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Kutulara Gidin"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Büyük Kutulara gitmek için tıklayın"
+
+msgid "server_error"
+msgstr "Bu işlem teknik nedenler sebebiyle geçici olarak devre dışıdır. Lütfen daha sonra tekrar deneyin."

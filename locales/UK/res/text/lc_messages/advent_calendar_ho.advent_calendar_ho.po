@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "bonusName/ny_gp"
+msgstr "Подарункові монети"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Використовуйте ресурси, щоб щодня відкривати двері й отримувати подарунки, до {{date}}. \nОстанні двері можна буде відкрити 31 грудня задарма."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Ресурси можна отримати за виконання завдань, щоденний збір у своєму містечку й містечках вибраних друзів чи з великих коробок."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Недостатньо ресурсів"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Відкрийте решту дверей святкового календаря за ресурси Новорічного наступу до {{date}}."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Додано жетон для термінала з подарунками"
+
+msgid "notification/ny_gp/title"
+msgstr "Отримано подарункові монети"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D-обвіси"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Випадковий колір дерева"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Кредити"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Золото"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Техніка VIII–X рівня"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Випадкові ресурси"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Преміум машина II–V рівня"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Сонячний бурштин"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Гірський кришталь"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Чистий смарагд"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Метеоритне залізо"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Дні Танкового преміум акаунту"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Випадкова прикраса"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "3D-стилі для техніки IX–X рівнів"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Велика Новорічна коробка"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "КОЖНА КОРОБКА МІСТИТЬ"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Імовірність випадіння предметів із переліку: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Відкрийте {{@ style (color #FFE4C0)}}ще {{count}} календарні двері{{/}}, щоб отримати цей подарунок."
+msgstr[1] "Відкрийте {{@ style (color #FFE4C0)}}ще {{count}} календарних дверей{{/}}, щоб отримати цей подарунок."
+msgstr[2] "Відкрийте {{@ style (color #FFE4C0)}}ще {{count}} календарних дверей{{/}}, щоб отримати цей подарунок."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Ви не забрали подарунок вчасно"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Не отримано"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Для відкриття отримайте попередній подарунок у прогресії."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Отримано"
+
+msgid "purchaseView/cancel"
+msgstr "Скасувати"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Ресурси можна отримати за виконання завдань,\nщоденний збір у своєму містечку й містечках вибраних друзів чи з великих коробок."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Недостатньо ресурсів"
+
+msgid "purchaseView/open"
+msgstr "Відкрити"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "До коробок"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Натисніть, щоб перейти до великих коробок"
+
+msgid "server_error"
+msgstr "Операція тимчасово недоступна з технічних причин. Будь ласка, спробуйте пізніше."

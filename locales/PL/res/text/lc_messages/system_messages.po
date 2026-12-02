@@ -1858,6 +1858,15 @@ msgstr "Udało się dokonać transportu. Przesłano %(res)s surowców przemysło
 msgid "fortification/vacationSet"
 msgstr "Twierdza zachowuje neutralność %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Gromadzenie wolnego doświadczenia jest zatrzymane."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Rezerwa wolnego doświadczenia jest aktualnie niedostępna"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Rezerwa wolnego doświadczenia jest dostępna"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Operacja niedostępna"
 
@@ -3252,6 +3261,9 @@ msgstr "Wydarzenie Zasłużona nagroda zostało chwilowo zawieszone ze względu 
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Błąd odbierania nagród. Operacja jest tymczasowo niedostępna."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Działanie aktualnie niedostępne. Spróbuj ponownie później."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Wystąpił błąd przy odbieraniu nagrody. Skontaktuj się ze Wsparciem gracza."

@@ -178,11 +178,32 @@ msgstr "Upgrade naar\nWoT Premium account"
 msgid "premiumQuests/heading"
 msgstr "Premium missies"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Creditreserve"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Vrije XP-reserve"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Niveau X Premium voertuig vereist"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Goudreserve"
+
+msgid "reserveStock/premiumRequired"
+msgstr "WoT Premium account vereist"
+
+msgid "reserveStock/reserveFull"
+msgstr "Reserve vol"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Tijdelijk onbeschikbaar"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "WoT Plus nodig"
 
 msgid "temporarilyUnavailable"
 msgstr "Tijdelijk niet beschikbaar"

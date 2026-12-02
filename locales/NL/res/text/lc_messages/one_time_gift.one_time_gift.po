@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "added/attachment"
+msgstr "3D-attachments toegevoegd:"
+
+msgid "added/battle_bonus_x5"
+msgstr "x5 XP missies toegevoegd: %(amount)s"
+
+msgid "added/credits"
+msgstr "Credits: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Hertrainingsbevelen toegevoegd: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "x3 Bemannings-XP missies toegevoegd: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Obligaties: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Valuta toegevoegd:"
+
+msgid "added/emblem"
+msgstr "\"%(element_name)s\" embleem toegevoegd"
+
+msgid "added/equipment"
+msgstr "Uitrusting toegevoegd:"
+
+msgid "added/gold"
+msgstr "Goud: %(amount)s"
+
+msgid "added/inscription"
+msgstr "\"%(element_name)s\" leus toegevoegd"
+
+msgid "added/medal"
+msgstr "\"%(element_name)s\" medaille toegevoegd"
+
+msgid "added/pm_token"
+msgstr "Reeks missies toegevoegd"
+
+msgid "added/premium"
+msgstr "Dagen WoT Premium account toegevoegd: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Premium voertuigen toegevoegd:"
+
+msgid "added/projectionDecal"
+msgstr "\"%(element_name)s\" sticker toegevoegd"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (voor %(days)s dagen)"
+
+msgid "added/slots"
+msgstr "Plekken toegevoegd:"
+
+msgid "added/style"
+msgstr "\"%(element_name)s\" 2D-stijl toegevoegd"
+
+msgid "added/universalManual"
+msgstr "Universele handboeken toegevoegd: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Voertuigen toegevoegd:"
+
+msgid "added/vehiclesRented"
+msgstr "Gehuurde Premium voertuigen toegevoegd:"
+
+msgid "addedCollector/badge"
+msgstr "%(element_name)s toegevoegd"
+
+msgid "addedCollector/medal"
+msgstr "\"%(element_name)s\" medaille toegevoegd"
+
+msgid "addedCollector/stripe"
+msgstr "\"%(element_name)s\" banier toegevoegd"
+
+msgid "additionReward/title"
+msgstr "Ook ontvangen:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Medaille: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Banier: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Ook ontvangen:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Begrepen!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Reeks missies"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "BELONINGEN ONTVANGEN!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Meer beloningen!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "BONUSBELONING"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}PREMIUM VOERTUIGEN{gold_Close}&nbsp;ONTVANGEN!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Begrepen!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Meer beloningen!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Meer voertuigen!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Selecteer andere tak"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Naar de winkel"
+
+msgid "awards/branchReward/title"
+msgstr "TAK ONTVANGEN!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Begrepen!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Meer beloningen!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "GEFELICITEERD"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "JE BENT EEN {gold_Open}VERZAMELAAR!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Je hebt elk niveau VI–X voertuig onderzocht en gekocht – een fantastische prestatie. Je toewijding en passie voor het spel zijn prijzenswaardig. Als blijk van waardering schenken we je de Verzamelaar-titel. Draag 'm met trots, je hebt het absoluut verdiend!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "SELECTEER EEN TAK OM TE ONTVANGEN"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Tak:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Selecteer een Technologieboom-tak en ontvang"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Claim beloning"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Alle beschikbare voertuigen van deze natie staan al in je garage."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "CLAIM BELONING"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Klik voor meer informatie over het evenement"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Later selecteren"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Je zult ontvangen:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) voertuig"
+msgstr[1] "%(value) voertuigen"
+msgstr[2] "%(value) voertuigen"
+
+msgid "branchSelection/title"
+msgstr "Je welverdiende gratis tak"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Selecteer andere tak"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "TAK SELECTEREN"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Je hebt alle voertuigen uit deze lijst al"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "SELECTEER EEN TAK OM TE ONTVANGEN"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Uitrustingsset (%(count)s items)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Uitrustingsset:"
+
+msgid "introPage/button/confirm"
+msgstr "Claim beloning"
+
+msgid "introPage/button/youtube"
+msgstr "Over de beloning"
+
+msgid "introPage/content/section1/description"
+msgstr "De niveau VI–X voertuigen van je geselecteerde tak zullen worden onderzocht en aan je account worden toegevoegd, m.u.v. de voertuigen die je al hebt."
+
+msgid "introPage/content/section1/title"
+msgstr "Technologieboom-tak"
+
+msgid "introPage/content/section2/description"
+msgstr "Je zult alle modules van je geselecteerde voertuigen ontvangen, plus een grote voorraad gevechtsmiddelen."
+
+msgid "introPage/content/section2/title"
+msgstr "Gevechtsklaar"
+
+msgid "introPage/content/section3/description"
+msgstr "Als je je na 3 december voor het spel hebt geregistreerd, kun je een extra tak selecteren en ontvangen."
+
+msgid "introPage/content/section3/title"
+msgstr "Tak voor nieuwelingen"
+
+msgid "introPage/deadline"
+msgstr "Claim de beloning uiterlijk %(datetime)"
+
+msgid "introPage/title"
+msgstr "DE WOT 2.0 BELONING IS TERUG!"
+
+msgid "nations/china"
+msgstr "China"
+
+msgid "nations/czech"
+msgstr "Tsjecho-Slowakije"
+
+msgid "nations/france"
+msgstr "Frankrijk"
+
+msgid "nations/germany"
+msgstr "Duitsland"
+
+msgid "nations/italy"
+msgstr "Italië"
+
+msgid "nations/japan"
+msgstr "Japan"
+
+msgid "nations/poland"
+msgstr "Polen"
+
+msgid "nations/sweden"
+msgstr "Zweden"
+
+msgid "nations/uk"
+msgstr "V.K."
+
+msgid "nations/usa"
+msgstr "V.S."
+
+msgid "nations/ussr"
+msgstr "Sovjet-Unie"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Dit voertuig kan tijdens dit evenement niet worden ontvangen"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Niveau: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Onbeschikbaar"
+
+msgid "notification/claimButton/text"
+msgstr "Claim beloning"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Deze feature is onbeschikbaar wanneer je in een peloton, in de wachtrij voor een gevecht, of in een trainingsruimte zit."
+
+msgid "notification/title"
+msgstr "Claim je\nwelverdiende gratis tak!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Begrepen!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Naar de winkel"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Ga naar de winkel om je tokens in te ruilen"
+
+msgid "rewardCompensation/subTitle"
+msgstr "GEFELICITEERD"
+
+msgid "rewardCompensation/text"
+msgstr "Je hebt een ongelooflijke mijlpaal bereikt door alle onderzoekbare niveau VI–X voertuigen te verzamelen. Vanwege je toewijding aan het spel ben je een echte legende van World of Tanks. Bedankt dat je deel uitmaakt van onze community!"
+
+msgid "rewardCompensation/title"
+msgstr "EEN PRACHTIGE PRESTATIE"
+
+msgid "rewardReceived/title"
+msgstr "Beloning ontvangen"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Annuleren"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Claim beloning"
+
+msgid "selectionConfirm/description"
+msgstr "Je kunt je keuze na bevestiging niet meer wijzigen"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "%(count) voertuig van de %(branchName) tak ontvangen?"
+msgstr[1] "%(count) voertuigen van de %(branchName) tak ontvangen?"
+msgstr[2] "%(count) voertuigen van de %(branchName) tak ontvangen?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} staan al in je garage en zullen niet worden toegevoegd of gecompenseerd"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} staat al in je garage en zullen niet worden toegevoegd of gecompenseerd"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Gratis technologieboomtak"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Voeg een hele tak met niveau VI–X voertuigen van een natie naar keuze aan je garage toe, helemaal gratis. Open de weg naar nog sterkere machines zonder elk voorafgaand voertuig te hoeven onderzoeken!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Gratis technologieboomtak"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Missies{whiteSpanish_Close} zijn beschikbaar {whiteSpanish_Open}tot %(day)s %(month)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 persoonlijke reserves"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 dagen WoT Premium account"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 missies voor x3 Bemannings-XP"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 missies voor x5 XP"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Geeft toegang tot een reeks missies met extra beloningen:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Reeks missies"
+
+msgid "tooltips/event_banner/description"
+msgstr "Claim nu de grootste beloning uit de geschiedenis van WoT als je die tijdens update 2.0 gemist hebt! Je kunt gratis nog een tak van de Technologieboom ontvangen als onderdeel van de welverdiende beloning."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Deze feature is onbeschikbaar wanneer je in een peloton, in de wachtrij voor een gevecht of in een trainingsruimte zit, of je voertuig aan het aanpassen bent."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Evenement beschikbaar voor {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "WoT 2.0-beloning"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "De welverdiende beloning van dit jaar bestaat ook uit een volledige niveau VI–X technologieboomtak, beschikbaar tot de volgende spelupdate."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Technologieboomtak kan worden geclaimd: {{timer}}"

@@ -638,10 +638,9 @@ def getSeniorityAwardsBonuses(rewards, excluded=(), sortKey=None):
                 continue
             if rewardType == b'currencies':
                 currencies = {name: value[b'count'] for name, value in rewardValue.items()}
-            else:
-                nonQuestBonuses = getNonQuestBonuses(rewardType, rewardValue)
-                for bonus in nonQuestBonuses:
-                    bonuses.extend(list(zip(packer.pack(bonus), packer.getToolTip(bonus))))
+            nonQuestBonuses = getNonQuestBonuses(rewardType, rewardValue)
+            for bonus in nonQuestBonuses:
+                bonuses.extend(list(zip(packer.pack(bonus), packer.getToolTip(bonus))))
 
     if sortKey:
         bonuses = sorted(bonuses, key=sortKey)

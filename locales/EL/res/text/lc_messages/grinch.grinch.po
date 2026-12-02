@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Δημιουργεί χιονοθύελλα σε μια μικρή περιοχή γύρω από το όχημά σας, προκαλώντας φθορά στα εχθρικά οχήματα και τα απενεργοποιεί για %duration% sec. Οι παγωμένοι στόχοι δεν μπορούν να κινηθούν, να πυροβολήσουν ή να χρησιμοποιήσουν τις δυνατότητές τους στη μάχη."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Παγετός"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Ρίχνει κόλλα που απενεργοποιεί όλες τις δυνατότητες και προκαλεί φθορά για %duration% sec στα εχθρικά οχήματα. Μπορεί αν χρησιμοποιηθεί και σε απόκρυψη."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Κόλλα"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Το όχημά σας πραγματοποιεί άλμα προς την κατεύθυνση της κάμερας χωρίς να χάνει ταχύτητα."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Άλμα"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Ρίχνει τηλεκατευθυνόμενο πύραυλο αφού κλειδώσει τον στόχο για %duration% sec. Ο πύραυλος ακολουθεί το εχθρικό όχημα μέχρι να το πετύχει ή να το χάσει από την ορατότητά του."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Πύραυλος"
+
+msgid "abilityTooltip/rage/body"
+msgstr "Για %duration% sec, το όχημά σας θα έχει αυξημένη ταχυβολία, ταχύτητα περιστροφής του πυργίσκου και ισχύ κινητήρα, αλλά θα δέχεται φθορά κάθε δευτερόλεπτο. Το όχημά σας δεν μπορεί να καταστραφεί όσο η δυνατότητα αυτή είναι ενεργή."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Οργή"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Για %duration% sec, ενεργοποιεί τους αεροπροωθητήρες, μειώνοντας την προσλαμβανόμενη φθορά από εμβολισμό και διακόπτει το κλείδωμα από τον τηλεκατευθυνόμενο πύραυλο."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Υπερτροφοδότηση"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Επισκευάζει τις ερπύστριες του οχήματός σας και αποκαθιστά λίγα από τα HP σας."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Μπάλωμα"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Τυπικό πυροβόλο που ρίχνει HE χάρτινα μπαλάκια χαμηλής ταχύτητας."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Χάρτινη Μπάλα"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Πυροβόλο με αυτόματη γέμιση που ρίχνει AP χάρτινες σφαίρες χαμηλής ταχύτητας."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Χάρτινες Σφαίρες"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Αυτόματο πυροβόλο μεγάλης ταχυβολίας που ρίχνει χάρτινες ακίδες, το οποίο στην αρχή είναι εύστοχο, αλλά γρήγορα χάνει την ευστοχία του."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Χάρτινες Ακίδες"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Σκανάρει μια περιοχή μπροστά από το όχημα, μαρκάροντας τα εχθρικά οχήματα και προκαλώντας φθορά σε αυτά για %duration% sec. Στους μαρκαρισμένους στόχους προκαλείται αυξημένη φθορά, ενώ παραμένουν συνεχώς εντοπισμένοι."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Σκανάρισμα"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Για %duration% sec το όχημά σας γίνεται αόρατο, ενώ η πρώτη βολής σας θα προκαλέσει μεγαλύτερη φθορά."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Απόκρυψη"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Τοποθετεί έναν πυργίσκο που εντοπίζει εχθρικά οχήματα και επιτίθεται σε αυτά. Μόνο 2 πυργίσκοι μπορούν να είναι ενεργοί κάθε φορά—εάν τοποθετήσετε και 3ο πυργίσκο, ο παλιότερος από τους άλλους δύο θα καταργηθεί."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Πυργίσκος"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Ξεπεράστηκε ο μέγιστος χρόνος αναμονής για μάχη. Επιλέξτε άλλον server ή προσπαθήστε αργότερα."
+
+msgid "banner/eventLasts"
+msgstr "Μέχρι %(day)s %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "Η διοργάνωση θα ενεργοποιηθεί σύντομα"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Η διοργάνωση θα ενεργοποιηθεί σύντομα"
+
+msgid "banner/new"
+msgstr "ΝΕΟ ΕΙΔΟΣ ΜΑΧΗΣ"
+
+msgid "banner/pause"
+msgstr "Το Κεφάλαιο %(chapter)s\nθα ξεκινήσει στις %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Οι μάχες της διοργάνωσης τελείωσαν\nΗ πρόοδος είναι διαθέσιμη"
+
+msgid "banner/postmortem_until"
+msgstr "Μέχρι τις %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Ξεκινά σε: %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Γιορτινό είδος μάχης"
+
+msgid "banner/title"
+msgstr "ΧΕΙΜΕΡΙΝΗ ΕΠΙΔΡΟΜΗ"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Ενεργοί παίκτες:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "ΚΑΤΑΛΗΨΗ ΤΗΣ ΝΗΣΟΥ"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Αντίπαλος στη ζώνη κατάληψης"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Καταστρέψτε τους εχθρικούς πυργίσκους"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Κατελήφθη!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Μη Διαθεσιμότητα"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Μαζέψτε δώρα και τα παραδώστε τα στη βάση της ομάδας σας"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Τα δώρα εμφανίζονται σε συγκεκριμένες περιοχές του χάρτη—εσείς και η ομάδα σας πρέπει να είστε εγκαίρως εκεί για να τα μαζέψετε"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Μπορείτε επίσης να κλέψετε δώρα από την βάση της αντίπαλης ομάδας"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Καταστρέψτε εχθρικά οχήματα για να ρίξουν δώρα για σας"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Μαζέψτε δώρα και τα παραδώστε τα στη βάση της ομάδας σας"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Τα δώρα εμφανίζονται σε συγκεκριμένες περιοχές του χάρτη—εσείς και η ομάδα σας πρέπει να είστε εγκαίρως εκεί για να τα μαζέψετε"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Μπορείτε επίσης να κλέψετε δώρα από την βάση της αντίπαλης ομάδας"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Καταστρέψτε εχθρικά οχήματα για να ρίξουν δώρα για σας"
+
+msgid "battle/helpView/title"
+msgstr "Πως να Παίξετε"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Συλλέξτε δώρα για να νικήσετε. Δώρα θα βρείτε διασκορπισμένα μέσα στον χάρτη, στη βάση της αντίπαλης ομάδας ή από κατεστραμμένα εχθρικά οχήματα."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Μαζέψτε τα δώρα!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Μείνετε σε εγρήγορση γιατί και η αντίπαλη ομάδα θα προσπαθήσει να κλέψει δώρα από σας. Εμποδίστε τους και κλέψτε εσείς πρώτοι τα δώρα τους."
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "Χειμερινή Επιδρομή"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Η βάση της ομάδας σας θα αποκαθιστά τα HP σας όσο περνά ο χρόνος, εκτός αν δέχεστε εχθρικά πυρά."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Σπίτι μου, σπιτάκι μου"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Επιλέξτε τον κατάλληλο τύπο οχήματος για να μεγιστοποιήσετε τις επιδόσεις σας. Τα Carriers είναι ύπουλα, τα Defenders εντοπίζουν και εξολοθρεύουν εχθρικά οχήματα, ενώ τα Assaults προκαλούν τεράστια φθορά."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Ποιος είναι ο τύπος σας?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Πυρ"
+
+msgid "battle/settings/disabled"
+msgstr "Δεν μπορείτε να αλλάξετε τις ρυθμίσεις αυτές στο συγκεκριμένο είδος μάχης"
+
+msgid "common/teams/blue"
+msgstr "Μπλε"
+
+msgid "common/teams/magenta"
+msgstr "Μωβ"
+
+msgid "common/teams/yellow"
+msgstr "Κίτρινη"
+
+msgid "entryPointTooltip/complete"
+msgstr "Πρόσθετα έπαθλα"
+
+msgid "entryPointTooltip/description"
+msgstr "Ένα μυστηριώδες κατάστημα, γεμάτο με περίεργα και ασυνήθιστα αντικείμενα, εμφανίστηκε στο Χωριό των Γιορτινών Επιχειρήσεων. Μέσα του, ανάμεσα σε πλήθος παράξενων και υπέροχων πραγμάτων, βρίσκεται ένα ασυνήθιστο επιτραπέζιο παιχνίδι. Μια πιο προσεκτική ματιά αποκαλύπτει έναν μικροσκοπικό χειμερινό κόσμο φτιαγμένο από χαρτί, και... μα κινούνται αυτές οι φιγούρες; Το παιχνίδι σας προσκαλεί σε μια εορταστική πρόκληση για μια αξέχαστη περιπέτεια και σωρούς από δώρα!"
+
+msgid "entryPointTooltip/header"
+msgstr "ΧΕΙΜΕΡΙΝΗ ΕΠΙΔΡΟΜΗ"
+
+msgid "entryPointTooltip/mode"
+msgstr "ΕΙΔΟΣ ΜΑΧΗΣ"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "— αλλαγή σε άλλο είδος μάχης"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Η διοργάνωση θα ενεργοποιηθεί σύντομα"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Οι επιδόσεις του υπολογιστή σας δεν επαρκούν γι αυτήν τη λειτουργία. Θα έχετε προβλήματα με τα γραφικά και με την κίνηση των οχημάτων. Είναι πιθανό να κλείσει εντελώς ο client του παιχνιδιού."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Αυτή η λειτουργία απαιτεί υπολογιστή υψηλών επιδόσεων. Θα έχετε προβλήματα με τη φόρτωση του χάρτη, τα γραφικά και την κίνηση των οχημάτων. Σε περίπτωση ανεπάρκειας, χαμηλώστε την ποιότητα των γραφικών από τις Ρυθμίσεις."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Χαμηλές Επιδόσεις"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Μειωμένη Απόδοση"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Όλες οι μάχες της Χειμερινής Επιδρομής τελείωσαν"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Μάχες Μη Διαθέσιμες"
+
+msgid "npc"
+msgstr "Guardian tank"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Έπαθλα Μάχης"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Συνεισφορά Δυνατότητας"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Υπεράσπιση Βάσης"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Φθορά Σε Αντιπάλους"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Παραδόθηκαν"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Καταστροφές"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Εμβολισμός"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Εντοπισμός / Συνεισφορά"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Μπλε"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Μωβ"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Κίτρινη"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1η"
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2η"
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3η"
+
+msgid "postBattle/captionSubtitle"
+msgstr "Λήξη μάχης: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Χειμερινή Επιδρομή: %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "ΚΛΕΙΣΙΜΟ"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Προσθήκη στη Λίστα Καλών Παιδιών"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Προσθήκη στη Λίστα Άτακτων Παιδιών"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Παίξτε μαζί ξανά"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Αφαίρεση από τη Λίστα Καλών Παιδιών"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Αφαίρεση από τη Λίστα Άτακτων Παιδιών"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Στείλτε τις ευχές σας"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Μητρώο"
+
+msgid "postBattle/continueButton"
+msgstr "Συνέχεια"
+
+msgid "postBattle/place"
+msgstr "Θέση"
+
+msgid "postBattle/placeInTeam"
+msgstr "Θέση στην ομάδα"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Αποτέλεσμα Μάχης"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Σκορ Μάχης"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "Με βάση τη θέση της ομάδας σας και τις προσωπικές σας επιδόσεις, κερδίσατε"
+
+msgid "postBattle/team"
+msgstr "Ομάδα"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Συνολικά έπαθλα"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Gift Coins"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Συνεισφορά Δυνατότητας"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Συνεισφορά Δυνατότητας"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Συνεισφορά Δυνατότητας"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Υπεράσπιση Βάσης"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Φθορά Σε Αντιπάλους"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Προσλαμβανόμενη Φθορά"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Προσλαμβανόμενη Φθορά"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Προσλαμβανόμενη Φθορά"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Φθορά Σε Αντιπάλους"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Φθορά Σε Αντιπάλους"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Προσλαμβανόμενη Φθορά"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Παραδόθηκαν"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Προσλαμβανόμενη Φθορά"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Προσλαμβανόμενη Φθορά"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Φθορά Σε Αντιπάλους"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Φθορά Σε Αντιπάλους"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Καταστροφή Πυργίσκου"

@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Našli jste všechny ukryté střípky krajiny vesničky."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Blahopřejeme!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Chyba při aktivaci slevy: Chyba serveru."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Chyba při aktivaci slevy: Sleva na toto vozidlo je již aktivní."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Chyba při aktivaci slevy: Vozidlo již bylo zakoupeno."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Chyba při aktivaci slevy: Slevu na toto vozidlo nelze najít."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Chyba při aktivaci slevy: Nebyla nalezena žádná sleva."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Aktivovali jste %(discount)s%% slevu na %(vehName)s."
+
+msgid "holidayOps/bought/credits"
+msgstr "Kreditů utraceno: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Zlaťáků utraceno: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Zakoupeno"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Chyba při nákupu: Nedostatek zdrojů."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Chyba: Nákup je dočasně nedostupný."
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Chyba při nákupu: Služba je dočasně nedostupná."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Všechny mise na mistrovství výzvy Sváteční operace splněny."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Splněné mise na mistrovství výzvy Sváteční operace: %(count)s z %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Všechny mise výzvy Sváteční operace splněny."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "%(discount)s%% z ceny zakoupení mistrovské odměny"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Splněné mise výzvy Sváteční operace: %(count)s z %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Přidán velitel %(name)s"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Chyba při aktivaci automatu. Chyba serveru."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Chyba při aktivaci automatu. Počkejte prosím na dokončení předchozí operace."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Chyba při aktivaci automatu. Chyba serveru."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Chyba při aktivaci automatu. Chyba serveru."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Chyba při nákupu žetonů. Nesprávný počet žetonů k nákupu."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Chyba při nákupu žetonů. Nesprávný typ zdrojů pro platbu."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Chyba při nákupu žetonů. Nedostatek zdrojů."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Chyba při aktivaci automatu. Chyba serveru."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Chyba při nákupu žetonů. Nákup je dočasně nedostupný."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Nasbírané zdroje"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Chyba při sbírání zdrojů: Služba je dočasně nedostupná."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Zdroje zkonvertovány.\nUtraceno: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Transakce zdrojů"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Chyba při konverzi zdrojů: Služba je dočasně nedostupná."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Zdroje zkonvertovány.\nZískáno: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Transakce zdrojů"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Chyba při připisování odměn za zvýšení úrovně vaší sváteční atmosféry."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Utraceno: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Zakoupeny žetony do dárkového automatu: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Chyba při zavěšování ozdoby: Chyba serveru."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Zakoupen balíček s odměnami."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Chyba při nákupu balíčku. Nákup je dočasně nedostupný."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Blahopřejeme!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "Mazlíček %(petName)s úspěšně zakoupen."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "3D styl „%(style)s“ úspěšně zakoupen."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "Vozidlo %(vehName)s úspěšně zakoupeno."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Úroveň trhu zvýšena. Současná úroveň: %(level)s. Jste odměněni %(items)s ks nových ozdob trhu."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Úroveň vánočního stromku zvýšena. Současná úroveň: %(level)s. Jste odměněni %(items)s ks nových ozdob vánočního stromku."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Úroveň instalace zvýšena. Současná úroveň: %(level)s. Jste odměněni %(items)s ks nových ozdob instalace."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Chyba při zvyšování úrovně."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Blahopřejeme!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Váš trh dosáhl maximální úrovně."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Váš vánoční stromek dosáhl maximální úrovně."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Vaše instalace dosáhla maximální úrovně."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "Odměna získána"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Odměny za sbírání zdrojů od vašich přátel během Sváteční operace."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Odměny získány"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Chyba při připisování odměn.\nOperace je dočasně nedostupná."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Jantar: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Křišťál: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Smaragd: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Siderit: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "%(setName)s úspěšně zakoupen."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "Nákup je z technických důvodů dočasně nedostupný. Zkuste to později."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Nelze zakoupit"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Vylepšený balíček"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Vynikající balíček"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Úžasný balíček"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Skvělý balíček"

@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Вы нашли все скрытые декорации Ангара."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Поздравляем!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Ошибка применения скидки: серверный сбой."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Ошибка применения скидки: скидка на эту машину уже активирована."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Ошибка применения скидки: машина уже приобретена."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Ошибка применения скидки: скидка на эту машину не найдена."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Ошибка применения скидки: скидок не найдено."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Вы активировали %(discount)s%%-ю скидку на %(vehName)s."
+
+msgid "holidayOps/bought/credits"
+msgstr "Потрачено кредитов: %(count)s"
+
+msgid "holidayOps/bought/gold"
+msgstr "Потрачено золота: %(count)s"
+
+msgid "holidayOps/bought/header"
+msgstr "Приобретено"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Ошибка покупки: недостаточно ресурсов."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Ошибка: покупка временно недоступна."
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Ошибка покупки: операция временно недоступна."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Все задачи новогоднего испытания на мастерство выполнены"
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Выполнено задач новогоднего испытания на мастерство: %(count)s из %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Все задачи новогоднего испытания выполнены"
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "Скидка %(discount)s%% на покупку награды за мастерство"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Выполнено задач новогоднего испытания: %(count)s из %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Добавлен командир %(name)s"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Ошибка запуска терминала: серверный сбой."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Ошибка запуска терминала: дождитесь завершения предыдущей операции."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Ошибка запуска терминала: серверный сбой."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Ошибка запуска терминала: серверный сбой."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Ошибка покупки жетонов: неверное количество жетонов для покупки."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Ошибка покупки жетонов: неподходящий тип ресурсов для оплаты."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Ошибка покупки жетонов: недостаточно ресурсов."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Ошибка запуска терминала: серверный сбой."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Ошибка покупки жетонов: покупка временно недоступна."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Ресурсы собраны"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Ошибка сбора ресурсов: операция временно недоступна."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Ресурсы конвертированы.\nПотрачено: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Операция с ресурсами"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Ошибка конвертации ресурсов: операция временно недоступна."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Ресурсы конвертированы.\nПолучено: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Операция с ресурсами"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Произошла ошибка при получении наград за повышение уровня атмосферы праздника."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Потрачено: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Куплено жетонов для терминала с подарками: %(count)s шт."
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Ошибка размещения украшения: серверный сбой"
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Куплен набор с наградами."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Ошибка покупки: покупка временно невозможна."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Поздравляем!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "Питомец %(petName)s успешно приобретён."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "3D стиль «%(style)s» успешно приобретён."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "Машина %(vehName)s успешно приобретена."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Уровень Ярмарки повышен. Текущий уровень: %(level)s. В награду начислено новых украшений для Ярмарки: %(items)s."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Уровень Ели повышен. Текущий уровень: %(level)s. В награду начислено новых украшений для Ели: %(items)s."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Уровень Инсталляции повышен. Текущий уровень: %(level)s. В награду начислено новых украшений для Инсталляции: %(items)s."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Произошла ошибка при повышении уровня."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Поздравляем!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Ваша Ярмарка достигла максимального уровня."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Ваша Ель достигла максимального уровня."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Ваша Инсталляция достигла максимального уровня."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "Получена награда"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Награды за сбор ресурсов у друзей в рамках «Новогоднего наступления»."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Получены награды"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Ошибка начисления награды:\nначисление временно недоступно."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Солнечный янтарь: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Горный хрусталь: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Чистый изумруд: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Метеоритное железо: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "%(setName)s успешно приобретён."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "По техническим причинам покупка недоступна. Попробуйте позже."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Покупка не удалась"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Большой набор"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Отличный набор"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Великолепный набор"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Потрясающий набор"

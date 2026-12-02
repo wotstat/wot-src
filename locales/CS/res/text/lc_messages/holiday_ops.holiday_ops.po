@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "Host udělá něco s předmětem, který jste přinesli."
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "Krásná ozdoba pro vaši sváteční vesničku."
+
+msgid "activityReward/tooltip/body/story"
+msgstr "Úžasný příběh, o který se s vámi Steve s nadšením podělí."
+
+msgid "activityReward/tooltip/header/action"
+msgstr "Akce"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "Ozdoba vesničky"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "Příběh"
+
+msgid "allTown/defaultHangar"
+msgstr "Použijte zdroje pro zvýšení úrovní vašeho vánočního stromku, trhu a instalace."
+
+msgid "allTown/hello"
+msgstr "Vítejte!"
+
+msgid "allTown/maxLevel"
+msgstr "Vaše vesnička byla vylepšena na maximum. Vychutnejte si čirou nádheru na své obrazovce!"
+
+msgid "applyDiscountWindow/infoText"
+msgstr "Vyberte vozidlo %(level)s. úrovně a uplatněte %(discount)s%% slevu v kreditech. Seznam neobsahuje vozidla, na která už je uplatněna stejná nebo větší sleva."
+
+msgid "applyDiscountWindow/title"
+msgstr "Vyberte vozidlo %(level)s. úrovně"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "NA MISE"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "NA MISE"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "NA NÁDVOŘÍ PŘÍTELE"
+
+msgid "backButton/NyFriendsView"
+msgstr "NA PŘÁTELE"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "NA AUTOMAT"
+
+msgid "backButton/NyGladeView"
+msgstr "NA NÁDVOŘÍ"
+
+msgid "backButton/NyInfoView"
+msgstr "NA AKCI"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "DO OBCHODU"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "NA ODMĚNY"
+
+msgid "backButton/capitalizedLabel"
+msgstr "Zpět"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %(value) %"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než 1 d, ale nápisy vám zůstanou!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než 1 d, ale obtisky vám zůstanou!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "Sada úprav vzhledu pro Chaffeeho bude dostupná méně než 1 d, ale 2D styl vám zůstane!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než 1 d, ale ostatní dobroty vám zůstanou!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než {{daysCount}} den, ale nápisy vám zůstanou!"
+msgstr[1] "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než {{daysCount}} dny, ale nápisy vám zůstanou!"
+msgstr[2] "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než {{daysCount}} dní, ale nápisy vám zůstanou!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než {{daysCount}} den, ale obtisky vám zůstanou!"
+msgstr[1] "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než {{daysCount}} dny, ale obtisky vám zůstanou!"
+msgstr[2] "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než {{daysCount}} dní, ale obtisky vám zůstanou!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než {{daysCount}} den, ale 2D styl vám zůstane!"
+msgstr[1] "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než {{daysCount}} dny, ale 2D styl vám zůstane!"
+msgstr[2] "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než {{daysCount}} dní, ale 2D styl vám zůstane!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než {{daysCount}} den, ale ostatní dobroty vám zůstanou!"
+msgstr[1] "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než {{daysCount}} dny, ale ostatní dobroty vám zůstanou!"
+msgstr[2] "Sada úprav vzhledu pro Ferdinanda bude dostupná méně než {{daysCount}} dní, ale ostatní dobroty vám zůstanou!"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "Sada vylepšených úprav vzhledu a {{amount}}nápisů"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "Sada vynikajících úprav vzhledu a {{amount}}obtisků"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "Sada úžasných úprav vzhledu a 2D styl"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "Sada skvělých úprav vzhledu, sada 3D doplňků, 2D styl a další!"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "Měšec je aktivní."
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "Ze základního měšce vypadne jeden z následujících předmětů:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "Z vylepšeného měšce vypadne jeden z následujících předmětů:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "Z vynikajícího měšce vypadne jeden z následujících předmětů:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "Z úžasného měšce vypadne jeden z následujících předmětů:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "Z každého skvělého měšce vypadne jeden z následujících předmětů:"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "Základní balíček"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "Vylepšený balíček"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "Vynikající balíček"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "Úžasný balíček"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "Skvělý balíček"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "Pro odemčení vynikajícího balíčku si kupte vylepšený balíček."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "Pro odemčení úžasného balíčku si kupte vynikající balíček."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "Pro odemčení skvělého balíčku si kupte úžasný balíček."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "Zakoupit vylepšený balíček"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "Zakoupit vynikající balíček"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "Zakoupit úžasný balíček"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "NA ÚKOLY"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "Koupit"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "Zrušit"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "Koupit předmět %(questId)s?"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "Cena:"
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "Na úkoly"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "Použít"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "Zrušit"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "Uplatnit {{@ style (color $color)}}{{percent}}% slevu v kreditech{{/}} na {{vehicleIcon}} {{vehicleName}}?"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "Uděluje se za dokončení {{@ style (color $color)}}obou{{/}} misí fáze výzvy Sváteční operace."
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "Uděluje se za dokončení {{@ style (color $color)}}jedné{{/}} ze dvou misí výzvy Sváteční operace."
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "Nasbírejte {{missionsAmount}} a ovládněte výzvu Sváteční operace!"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "Sbírejte a postupujte výzvou Sváteční operace."
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "Pečeť mistrovství"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "Pečeť výzvy"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "Potvrzuji!"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "Na styl"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "Odměny získané za sbírání zdrojů od vašich nejlepších kamarádů"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "Odměna získaná za sbírání zdrojů od vašich nejlepších kamarádů %(whiteSpanish_Open)s%(numberOfRewards)s krát%(whiteSpanish_Close)s"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "BLAHOPŘEJEME!"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "NA ODMĚNY"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s zdroj"
+msgstr[1] "%(amount)s zdroje"
+msgstr[2] "%(amount)s zdrojů"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "a"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "Vyžadováno pro {{@ style (color $color)}} {{level}}. úroveň{{/}}: {{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "Dosáhli jste nejvyšší úrovně trhu."
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "Dosáhli jste nejvyšší úrovně vánočního stromku."
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "Dosáhli jste nejvyšší úrovně instalace."
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "Vstupte do ústředí, dokončujte mise a úkoly od Steva a získejte odměny.\n\nZa plnění úkolů od Steva získáte ekonomické bonusy."
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "Vylepšete trh, abyste zvýšili úroveň sváteční atmosféry. Za každou novou úroveň trhu, které dosáhnete, odemknete nové sloty trhu a pro každý z nich získáte ozdoby."
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "Vylepšete vánoční stromek, abyste zvýšili úroveň sváteční atmosféry. Za každou novou úroveň vánočního stromku, které dosáhnete, odemknete nové sloty vánočního stromu a pro každý z nich získáte ozdoby (vyjma slotů pro barvy)."
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "Vylepšete trh, abyste zvýšili úroveň instalace. Za každou novou úroveň instalace, které dosáhnete, odemknete nové sloty instalace a pro každý z nich získáte ozdoby."
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "Použijte zdroje k plnění úkolů, ke zvýšení úrovně vánočního stromku, instalace a trhu a k provádění dalších akcí.{{br}}Jednou za den můžete nasbírat {{@ style (color $color)}} {{collectAmount}} zdrojů {{/}}od každého typu.{{br}}Pokud jeden nebo více dní vynecháte, budete moct sebrat {{@ style (color $color)}} {{collectAmountExtra}} zdrojů{{/}} od každého typu. Zdroje jsou kompenzovány vždy pouze za {{@ style (color $color)}}jeden {{/}}vynechaný den."
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "Nasbírali jste všechny zdroje, které jsou letos ve vesničce dostupné!{{br}}Podívejte se na další způsoby, jak získat více zdrojů."
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "Trh"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "Vánoční stromek"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "Instalace"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "Zdroje"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "Ústředí"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "Stevovo sídlo"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "Úroveň nebyla dosažena."
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "%(currentLvl)s. úroveň z %(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "Dostupné k sebrání"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "Nasbíráno"
+
+msgid "customizations/inscription"
+msgstr "Nápis „%(name)s“"
+
+msgid "customizations/projectionDecal"
+msgstr "Obtisk „%(name)s“"
+
+msgid "customizations/style"
+msgstr "2D styl „%(name)s“"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "Potvrzuji!"
+
+msgid "dailyQuests/info/description"
+msgstr "Během Sváteční operace získáte za dokončení standardní a bonusové denní mise kromě dalších odměn také {{@ style (color $color)}}náhodné {{/}}{{@ style (color $color)}}zdroje {{/}}{{@ style (color $color)}}akce{{/}}. Jedna standardní mise bude fixní a dostupná k dokončení každý den."
+
+msgid "dailyQuests/info/title"
+msgstr "Náhodné zdroje z denních misí"
+
+msgid "decorationTypes/air_balloon"
+msgstr "Horkovzdušné balóny"
+
+msgid "decorationTypes/attraction"
+msgstr "Pouťová atrakce"
+
+msgid "decorationTypes/ball"
+msgstr "Závěsná ozdoba"
+
+msgid "decorationTypes/bridge"
+msgstr "Velkolepý viadukt"
+
+msgid "decorationTypes/castle"
+msgstr "Nebelburg"
+
+msgid "decorationTypes/color_fir"
+msgstr "Barva"
+
+msgid "decorationTypes/exposition"
+msgstr "Věda a technika"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "Ruské kolo"
+
+msgid "decorationTypes/floor"
+msgstr "Dárek"
+
+msgid "decorationTypes/garland_fair"
+msgstr "Girlanda pro vánoční trh"
+
+msgid "decorationTypes/garland_fir"
+msgstr "Girlanda na stromek"
+
+msgid "decorationTypes/garland_installation"
+msgstr "Girlanda pro instalaci"
+
+msgid "decorationTypes/gift"
+msgstr "Podložka pod dárky"
+
+msgid "decorationTypes/ground_light"
+msgstr "Drobná světýlka"
+
+msgid "decorationTypes/hanging"
+msgstr "Závěsná ozdoba"
+
+msgid "decorationTypes/house_decoration"
+msgstr "Dům"
+
+msgid "decorationTypes/house_lamp"
+msgstr "Drobná světýlka"
+
+msgid "decorationTypes/kiosk"
+msgstr "Stánek"
+
+msgid "decorationTypes/kitchen"
+msgstr "Kuchyně"
+
+msgid "decorationTypes/pavilion"
+msgstr "Altán"
+
+msgid "decorationTypes/pyro"
+msgstr "Pyrotechnika"
+
+msgid "decorationTypes/random"
+msgstr "Náhodný typ ozdoby"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "Kočičí miska"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "Kočičí čapka"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "Kočičí pelíšek"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "Kočičí hračka"
+
+msgid "decorationTypes/sculpture"
+msgstr "Socha"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "Osvětlení sochy"
+
+msgid "decorationTypes/snow_item"
+msgstr "Sněhové dílo"
+
+msgid "decorationTypes/snowman"
+msgstr "Sněhulák"
+
+msgid "decorationTypes/street_garland"
+msgstr "Venkovní girlandy"
+
+msgid "decorationTypes/table"
+msgstr "Stůl"
+
+msgid "decorationTypes/top"
+msgstr "Špice na stromek"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "ZÁVĚSNÁ OZDOBA"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "PODLOŽKA POD DÁRKY"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "GIRLANDA"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "DROBNÁ SVĚTÝLKA"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "KUCHYNĚ"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "Náhodná"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "SOCHA"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "OSVĚTLENÍ SOCHY"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "STŮL"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "ŠPICE NA STROMEK"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "VENKOVNÍ GIRLANDA"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "Barvy neovlivní úroveň sváteční atmosféry."
+
+msgid "decorations/tooltip/notaffect"
+msgstr "Ozdoby neovlivní úroveň sváteční atmosféry."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "Pro odemčení tohoto předmětu si kupte vylepšený balíček."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "Pro odemčení tohoto předmětu si kupte vynikající balíček."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "Pro odemčení tohoto předmětu si kupte úžasný balíček."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "Pro odemčení tohoto předmětu si kupte skvělý balíček."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "Tento pronajatý předmět bude dostupný po dobu {{@ style (color $color)}} {{daysCount}} dne{{/}}, poté bude z vašeho účtu bez kompenzace odstraněn."
+msgstr[1] "Tento pronajatý předmět bude dostupný po dobu {{@ style (color $color)}} {{daysCount}} dnů{{/}}, poté bude z vašeho účtu bez kompenzace odstraněn."
+msgstr[2] "Tento pronajatý předmět bude dostupný po dobu {{@ style (color $color)}} {{daysCount}} dní{{/}}, poté bude z vašeho účtu bez kompenzace odstraněn."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "Tento pronajatý předmět bude dostupný {{@ style (color $color)}}méně než 1 den{{/}}, poté bude z vašeho účtu bez kompenzace odstraněn."
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(decorationType)s z %(setName)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "Získána z adventního kalendáře."
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "Získána z velkých krabiček."
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "Získána za vylepšení trhu."
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "Získána za vylepšení vánočního stromku."
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "Získána za vylepšení instalace."
+
+msgid "decorations/tooltip/source/guest"
+msgstr "Získáno za splnění určitých úkolů od Steva."
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "Získána z měšců od Ferdinanda."
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "Lze získat z adventního kalendáře."
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "Lze získat z velkých krabiček a umístit do všech odpovídajících slotů."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "Tuto barvu lze získat z adventního kalendáře."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "Barvy pro váš vánoční stromek lze získat z velkých krabiček."
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "Zvyšte úroveň ozdobné zóny, abyste odemkli nové sloty a získali ozdoby odpovídající skupiny. Pro vylepšení trhu použijte smaragd."
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "Zvyšte úroveň ozdobné zóny, abyste odemkli nové sloty a získali ozdoby odpovídající skupiny, vyjma barev. Pro vylepšení vánočního stromku použijte křišťál."
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "Lze získat za splnění určitých úkolů od Steva."
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "Zvyšte úroveň ozdobné zóny, abyste odemkli nové sloty a získali ozdoby odpovídající skupiny. Pro vylepšení instalace použijte křišťál a smaragd."
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "Lze je získat z Ferdinandových měšců."
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "%(toyName)s je dočasně nedostupná"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "Ozdoba je dočasně nedostupná"
+
+msgid "dialog/purchase/button/buy"
+msgstr "Koupit"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "Získat více kreditů"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "Získat více zlaťáků"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "Nákup je z technických důvodů dočasně nedostupný. Zkuste to později."
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "Nákup je dočasně nedostupný"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "ke kreditům"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "k volným ZK"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "k ZK posádky"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "k bojovým ZK"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "Kontinuální bonus"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "Volitelné bonusy"
+
+msgid "economicBonuswidget/label/default"
+msgstr "NA ÚKOLY"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "Zvyšte úroveň sváteční atmosféry ve své vesničce a získejte cenné odměny."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "Zvyšte úroveň sváteční atmosféry ve své vesničce a získejte cenné odměny."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "Sváteční atmosféra"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "Pokračujte v plnění misí Sváteční operace a získejte ještě více odměn!"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "Maximální sváteční atmosféra"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "Plňte mise Sváteční operace, sbírejte zdroje, zvyšujte sváteční atmosféru své vesničky a získejte cenné odměny, měnu akce a denní bonusy. Zdroje můžete sbírat ve své vesničce a ve vesničkách svých nejlepších kamarádů , získat je v denních misích nebo je získat z velkých krabiček."
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "Akce je dostupná"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "Sváteční operace"
+
+msgid "friends/backLabel"
+msgstr "NA SEZNAM KONTAKTŮ"
+
+msgid "friends/card/collect"
+msgstr "Sebrat zdroje od přítele"
+
+msgid "friends/card/empty/available"
+msgstr "Označte své nejlepší kamarády pomocí hvězdičky."
+
+msgid "friends/card/empty/cooldown"
+msgstr "Jakmile se časomíra zastaví, budete moci přidat přátele mezi své nejlepší kamarády."
+
+msgid "friends/card/empty/promo/description"
+msgstr "Z jejich vesniček můžete každý den nasbírat až %(value)s zdrojů od každého typu."
+
+msgid "friends/card/empty/promo/title"
+msgstr "Přidejte více přátel!"
+
+msgid "friends/card/moveToHangar"
+msgstr "Přejít na vesničku přítele"
+
+msgid "friends/card/resourcesCollected"
+msgstr "Zdroje nasbírané vaším přítelem"
+
+msgid "friends/card/visited"
+msgstr "Počet návštěv ve vaší vesnice"
+
+msgid "friends/failure/message"
+msgstr "Chyba při aktualizaci seznamu vesniček vašich přátel. Zopakujte prosím akci nebo se při přetrvání chyby vraťte později."
+
+msgid "friends/failure/title"
+msgstr "Chyba při aktualizaci seznamu"
+
+msgid "friends/glade/welcomeText"
+msgstr "Vítejte ve vesničce hráče {{@ style (color $color)}}{{friendName}}{{/}}: {{@ style (color $color)}} {{hangarName}} {{/}}"
+
+msgid "friends/header/best"
+msgstr "Nejlepší kamarádi: {{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}} / {{total}}"
+
+msgid "friends/header/friends"
+msgstr "Kamarádi: {{amount}}"
+
+msgid "friends/hint"
+msgstr "Označte své nejlepší kamarády pomocí {{icon}}. Od každého z nich můžete jednou za den nasbírat zdroje, aniž by o ně vaši kamarádi přišli. Seznam nejlepších kamarádů lze měnit."
+
+msgid "friends/info/banner"
+msgstr "Zobrazují se pouze přátelé, kteří si zvolili jméno své vesničky a účastní se akce „Sváteční operace 2027“. Aktualizace vašeho seznamu kontaktů může trvat až 30 minut."
+
+msgid "friends/loading/message"
+msgstr "Aktualizování vašeho seznamu kontaktů..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "Pokud jste si užili s hráčem hru, můžete ho na obrazovce s výsledky bitvy přidat do svého seznamu kontaktů."
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "Podobně smýšlející hráče můžete najít v klanu a přidat si je do svého seznamu přátel."
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "Přátelé vám každý den pomohou nasbírat až %(value)s zdrojů od každého typu."
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "Pokud si užíváte hru v četě s dalším hráčem, můžete ho přidat do svého seznamu přátel, abyste zůstali v kontaktu."
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "Hráče do svého seznamu kontaktů můžete přidat tak, že si ve hře vyhledáte jeho přezdívku. Přezdívky lze najít na sociálních sítích nebo na fórech."
+
+msgid "friends/noFriends/title/battle"
+msgstr "Na obrazovce s výsledky bitvy"
+
+msgid "friends/noFriends/title/clan"
+msgstr "V klanech"
+
+msgid "friends/noFriends/title/common"
+msgstr "Najděte své přátele!"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "V četách"
+
+msgid "friends/noFriends/title/social"
+msgstr "Na sociálních sítích"
+
+msgid "friends/search/backToList"
+msgstr "Zpět na seznam"
+
+msgid "friends/search/found"
+msgstr "Nalezeno: {{count}}"
+
+msgid "friends/search/notFound"
+msgstr "Přítel s tímto jménem nebyl nalezen."
+
+msgid "friends/search/placeholder"
+msgstr "Najít přítele"
+
+msgid "friends/title"
+msgstr "Sbírejte zdroje z vesniček přátel"
+
+msgid "friends/tooltip/clear"
+msgstr "Smazat"
+
+msgid "friends/tooltip/search"
+msgstr "Vyhledat"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "Jednou za den můžete nasbírat dodatečné zdroje od každého ze svých nejlepších kamarádů.\n\nTím se nesníží počet zdrojů, které ve své vesničce můžou vaši kamarádi nasbírat. Svůj seznam nejlepších kamarádů můžete měnit."
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "Vstoupit můžete pouze do vesniček těch přátel, kteří se účastní Sváteční operace.\n\nAby se váš přítel akce účastnil, musí se připojit do hry a zvolit si jméno své vesničky."
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "Nemůžete označit více než {{@ style (color $color)}} {{count}} přátele.{{/}} Pro označení tohoto kamaráda nejprve odeberte označení jinému."
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "Letos jste nasbírali všechny zdroje z vesničky tohoto nejlepšího kamaráda."
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "Označení lze odstranit za {{timer}}"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "Označit přítele jako nejlepšího kamaráda."
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "Odstranit z nejlepších kamarádů."
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "V bitvě"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "Odpojen"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "Připojen"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "Další zdroje z vesničky tohoto přítele můžete nasbírat za {{timer}}"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "Úkoly\nod Steva"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "Výzva\nSváteční operace"
+
+msgid "friendsChallenge/title"
+msgstr "Postup hráče {{@ style (color $color)}} {{friendName}}{{/}} akcí"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "ZÍSKAT\nŽETONY"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "POUŽÍT\nŽETONY"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "Přejít na nákup"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "Existuje mnoho různých typů dárků. Hodně štěstí!"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "ZAKOUPIT ZA"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "VÍCE ŽETONŮ, VÍCE DÁRKŮ!"
+
+msgid "giftMachine/error"
+msgstr "Chyba"
+
+msgid "giftMachine/errorType"
+msgstr "Chyba při zpracování operace."
+
+msgid "giftMachine/hint"
+msgstr "Animaci přeskočíte dvojklikem na červené tlačítko nebo dvojitým stisknutím mezerníku."
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "Získejte dárky"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "Získejte žetony"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "Klikněte na kulaté červené tlačítko"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "NA ÚKOLY"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "Splňte všechny úkoly od Steva"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "Dosáhněte {level}.&nbsp;úrovně sváteční atmosféry"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "PODMÍNKY NÁKUPU ŽETONŮ"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "NA VESNIČKU"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "Žetony můžete získat jako odměnu za plnění misí výzvy Sváteční operace a za zvyšování úrovní sváteční atmosféry své vesničky."
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "ZÍSKEJTE ŽETONY JAKO ODMĚNY"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}}Bitev do konce: {{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}}Dní do konce: {{days}}"
+
+msgid "giftMachine/retry"
+msgstr "Klikněte znovu na kulaté červené tlačítko."
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "Pokračovat"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "Zpět do garáže"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "Ukázat v garáži"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s Nájemní bitvy: %(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s Dny pronájmu: %(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "Za každý {{icon}} {{@ style (color $color)}}žeton{{/}} vám s určitou pravděpodobností může padnout jeden z těchto předmětů:"
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "Žetony použijte k aktivaci dárkového automatu. Za jeden žeton získáte jeden dárek."
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "Žetony můžete získat jako odměnu za plnění misí výzvy Sváteční operace a za zvyšování úrovní sváteční atmosféry své vesničky."
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "Dostupné žetony"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "Žeton do dárkového automatu"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "Koupit"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "Zrušit"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "Nákup je z technických důvodů dočasně nedostupný. Zkuste to později."
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "Nákup je dočasně nedostupný"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "Nákup..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "Chyba při zakoupení. Zkuste to později."
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "Cena: {{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "Koupit {{@ style (color $color)}}{{amount}}{{/}} žeton do dárkového automatu?"
+msgstr[1] "Koupit {{@ style (color $color)}}{{amount}}{{/}} žetony do dárkového automatu?"
+msgstr[2] "Koupit {{@ style (color $color)}}{{amount}}{{/}} žetonů do dárkového automatu?"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "Pořiďte si tyto rekreační potřeby a možná právě tak objevíte svou novou oblíbenou zábavu."
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "Pořiďte si tuto sváteční lanovku a dodejte své vesničce ještě více kouzla."
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "Pořiďte si tento propracovaný vyšívací rámeček, který je ideální pro odpočinek v zimě."
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "Pořiďte si tohoto sněhuláka jako svátečního kamaráda do své vesničky."
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "Pořiďte si tuto sadu vkusných doplňků, které skvěle doplní jakýkoli outfit."
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "Pořiďte si toto klasické autíčko: je to ideální dárek do sváteční ponožky."
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "Pořiďte si tuto sváteční tramvaj a dodejte své vesničce ještě více kouzla."
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "Pořiďte si tyto klasické městské pochoutky, které vám dodají energii na celý den plný akce."
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "Pořiďte si tyto modelovací nástroje a vytvořte si ledově chladná umělecká díla."
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "Pořiďte si tyto sváteční světelné řetězy, které dodají vaší vesničce útulnou atmosféru."
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "Pořiďte si tuto stavebnici a vyrobte si vlastní sváteční miniaturu."
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "Pořiďte si toto ruské kolo a užijte si jedinečný výhled na svou svátečně vyzdobenou vesničku."
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "Pořiďte si tuto videokameru a zachyťte ty nejnezapomenutelnější okamžiky této sezóny."
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "Pořiďte si tuto sadu pro stand-up a začněte trénovat své nejvtipnější hlášky."
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "Pořiďte si tuto sadu akvarelových barev a vstupte do úžasného světa umění."
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "Pořiďte si tyto nezbytné vyšetřovací pomůcky a přijděte na kloub každé záhadě."
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "Pořiďte si tyto retro kousky oblečení a přenosný přehrávač a vydejte se na výlet do minulosti."
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "Pořiďte si tento vláček a přiveďte svou vesničku plnou parou do sváteční atmosféry."
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "Pořiďte si tuto chemickou sadu a připravte se na pár výbušných experimentů."
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "Pořiďte si tuto sadu vkusných doplňků, které skvěle doplní jakýkoli outfit."
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "Úspěch! Váš host získal drahocenný předmět."
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "Předměty pro volný čas"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "Lanovka"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "Vyšívací rámeček"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "Postavte si svého vlastního sněhuláka"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "Doplňky"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "Autíčko"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "Zimní tramvaj"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "Městské pochoutky"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "Sada na vyřezávání z ledu"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "Blikající světýlka"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "Miniaturní budova"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "Ruské kolo"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "Filmová kamera"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "Sada pro stand-up"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "Malířské potřeby"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "Detektivovy nástroje"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "Staromódní věci"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "Vláček"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "Chemická sada"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "Doplňky"
+
+msgid "hangarNameDialog/accept"
+msgstr "Uložit"
+
+msgid "hangarNameDialog/cancel"
+msgstr "Zrušit"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "Později nebudete moct změnit jméno své vesničky. Uložit toto jméno?"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "Později nebudete moct změnit jméno své vesničky. Uložit původní jméno?"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "Náhodně"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "Uložit původní"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "Uložit nové"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "Nezměnili jste jméno své vesničky"
+
+msgid "hangarNameView/title"
+msgstr "Vyberte a uložte nové jméno své vesničky nebo uložte původní jméno. Vybírejte moudře, protože později nebudete moct jméno změnit!"
+
+msgid "hangarNameView/welcome/description"
+msgstr "Toto je jméno vaší vesničky. Později ho můžete změnit."
+
+msgid "hangarNameView/welcome/title"
+msgstr "Vítejte!"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "Nápis „%(name)s“"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "Nápisy"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "Obtisk „%(name)s“"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "Obtisky"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "Medaile „%(name)s“"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "2D styl „%(name)s“"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "3D styl „%(name)s“"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "Plně dokončeno"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "Jedna mise"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "Méně než minuta"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s d %(hours)s h"
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s h %(minutes)s min"
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s min"
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "Všechny odměny získány."
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "A další: {{count}}"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "DALŠÍ ODMĚNY"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "Vyberte vozidlo ke koupi se slevou"
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "DOKONČENÉ\nÚKOLY%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "VŠECHNY ÚKOLY\nJSOU DOKONČOVÁNY POSTUPNĚ"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "SPLŇTE MISE S VOZIDLY IV.–XI. ÚROVNĚ\nV NÁHODNÝCH BITVÁCH"
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "Úkoly"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "Sváteční operace"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "od Steva"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "Výzva"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "Dokončujte úkoly, abyste nasbírali celou sadu předmětů od svých hostů a poslechli si jejich fascinující příběhy!"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "Stevův\núžasný příběh"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "Náš host určitě něco udělá s předmětem, který mu přinesete."
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "Akce"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "Úžasný příběh, o který se s vámi Steve s nadšením podělí."
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "Příběh"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "Kontinuální bonus:"
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}} / {{totalValue}} %"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "Volitelné bonusy:"
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "Nákup je z technických důvodů dočasně nedostupný. Na opravě problému pracujeme. Zkuste to prosím později."
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "ke kreditům"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "k volným ZK"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "k ZK posádky"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "k bojovým ZK"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "Ekonomické bonusy za splnění tohoto úkolu:"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "Bonusy"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "Maximální bonus za splnění %(questsValue)s úkolů od Steva"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "V bitvě fungují pouze dva bonusy: Bonus ke kreditům je aktivní vždy, zatímco druhý bonus k ZK musí být {{@ style (color $color)}}vybrán v garáži{{/}} ručně."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "Vybraný bonus ke ZK se uplatňuje na vozidla stejné úrovně, jako je úroveň sváteční atmosféry, a také na vozidla nižší úrovně. Bonus není uplatněn na nájemní a prémiová vozidla."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "Na X. úrovni sváteční atmosféry budou bonusy uplatněny také na vozidla XI. úrovně."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "Uplatnění bonusu"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "Maximální bonus"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "Nákup je dočasně nedostupný"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "1: Najděte si svou vášeň{{br}}Život je zvláštní věc. Jsme prostě tady, na téhle velké staré skále, která se řítí vesmírem. Nic z toho vlastně nedává smysl, ale očekává se od nás, že v tom šílenství nějaký smysl najdeme.{{br}}Tak co budeme dělat? No, v tom právě spočívá to kouzlo. Děláme, co chceme. Sportujeme. Malujeme. Sbíráme desky. Natáčíme pořady o skutečných zločinech a řídíme virtuální tanky. Děláme hlouposti, na kterých nezáleží. Ale pokud ti něco dává pocit, že žiješ, není to hloupost.{{br}}Najděte to, co vám vykouzlí úsměv na tváři, a věnujte se tomu z celého srdce. A nikdy si nenechte od nikoho namluvit, že to není vaše parketa."
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "7: Žijte v rytmu ročních období{{br}}Někdy jsme tak pohlceni svými vážnými lidskými starostmi, že zapomínáme na svět kolem nás. Místo toho, abychom se přizpůsobovali ročním obdobím, snažíme se jim utéct. Snažíme se dělat milion věcí najednou, aniž bychom se zastavili a nadechli se, i když je venku zima a tma.{{br}}Ale co dělají zvířata v zimě? Zpomalí. Zůstávají doma a šetří energii. Neříká nám to snad něco?{{br}}Nemusíme se vždycky všude honit. Změna tempa vám může prospět. Pusťte si film, u kterého se budete cítit dobře, věnujte se nějakému příjemnému koníčku, zahrajte si trochu Sváteční operace. Některé věci mohou počkat až do jara."
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "8: Zachovejte klid{{br}}Superhrdinové mě moc neberou. Není to můj styl. Ale pokud existuje něco, co bych nazval skutečnou superschopností, pak je to schopnost zachovat klid, když všichni kolem vás panikaří. Chápu to: jsme iracionální bytosti. Někdy nás emoce prostě přemohou. Ale nemusí to tak být vždycky.{{br}}Až příště někdo ztratí hlavu a bude na vás křičet, abyste něco udělali, prostě se zhluboka nadechněte. Nenechte, aby se jeho panika stala i vaší panikou. Dělejte věci svým vlastním tempem. Možná si budou myslet, že jste blázen; nechte je, ať si to myslí. Ve skutečnosti budete ten nejchytřejší v místnosti."
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "9: Vyjádřete se{{br}}Vždycky jsem si vážil lidí, kteří si jdou svou vlastní cestou. Takových lidí, které potkáte na ulici a řeknete si: „Paráda!“{{br}}To, čím jezdíte, by také mělo být odrazem vašeho vnitřního já. Mělo by to něco vypovídat o tom, kdo jste a za čím si stojíte. Ve vaší hlavě se toho odehrává tolik. Buďte blázniví. Buďte nekonvenční. Ozdobte si tank nějakým legračním motivem. Vyjádřete se jakýmkoli způsobem, který vám vyhovuje. Nestyďte se za to, že jste sami sebou.{{br}}Jste plní života, jste jedinečné osobnosti. Byla by škoda to všechno skrývat jen v sobě."
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "10: Nezapomínejte na své kořeny{{br}}V životě si můžete vybrat spoustu věcí. Své přátele, práci, filmy, na které se díváte, a hry, které hrajete. Ale nemáte na výběr, odkud pocházíte. A ať se vám to líbí nebo ne, můžete sice opustit svůj domov, ale on vás nikdy úplně neopustí.{{br}}To místo nosíte v sobě, kamkoli se vydáte. I když budete třeba na druhém konci světa, narazíte na malé, zdánlivě bezvýznamné věci, které vám ho připomenou: vůni čerstvé kávy z obchůdku na rohu, pekárnu, kde prodávají nadýchané koblihy, hromadu novin u novinového stánku na chodníku.{{br}}Ať už skončíte kdekoli, nezapomeňte, odkud pocházíte."
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "11: Utvořte si svou budoucnost{{br}}Kde se vidíte za pět let? Je to hrozná otázka, já vím. Taková, jakou vám možná položí při pohovoru na místo, kterým si ani nejste jistí, jestli ho vůbec chcete. Ale čas od času se s ní musíte vypořádat. Rozhodnutí, která dnes činíme, utvářejí to, kým se v budoucnu staneme.{{br}}Nesnažte se za každou cenu udělat všechno napoprvé správně, jinak se z toho zblázníte. Ale věřte někomu, kdo hrál postavy, které v životě udělaly spoustu diskutabilních rozhodnutí: s tím budoucím já budete muset žít. Tak se radši snažte, aby to byl někdo, s kým budete vycházet."
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "12: Režírujte film svého života{{br}}Máte rádi filmy? Skvělé, právě v jednom hrajete. Jenže v tomhle filmu nemáte žádný scénář, podle kterého byste se měli řídit, a žádného střihače, který by vystřihl scény, jež se vám nelíbí.{{br}}Takže budete muset improvizovat. Nebude to vždycky hezké, ani pohodlné. Nakonec z toho vznikne směsice žánrů: trochu akce tady, špetka komedie tam. Snad i trocha romantiky.{{br}}Ale nezapomeňte, že nad tím máte tvůrčí kontrolu. Začíná být zápletka nudná? Přidejte nějaký zvrat, nasměrujte to jiným směrem. Vy tady rozhodujete. Kamkoli se podíváte, je tu spousta nového materiálu. Stačí se toho jen chytit."
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "2: Jděte do toho naplno{{br}}Hele, jestli se v něčem chcete stát fakt dobrými, musíte být do toho trochu blázni. Musíte tím být posedlí a opravdu se zabývat i těmi nejmenšími detaily. Představujete si sebe jako stand-up komika? Nacvičte si to číslo, dokud ho nebudete umět i ve spánku. Máte rádi tanky? Spusťte si Prohlídku pancíře a ponořte se do úhlů normalizace.{{br}}To myslím jen napůl vážně. Samozřejmě všeho s mírou. Ale právě vaše zájmy z vás dělají vás samotného. Tak proč si je nevychutnat naplno? Čím hrději dáváte najevo své vášně, tím víc z nich budete mít."
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "3: Nezapomeňte na detaily{{br}}Ne každý z nás je předurčen k tomu, aby se stal moderátorem pořadů o skutečných zločinech nebo soukromým detektivem, který se zabývá desítky let starými nevyřešenými případy. Nechci tím říct, abyste si vzali lupu a zápisník a začali se vrhat po hlavě do spleti konspiračních teorií.{{br}}Nikdy však není na škodu zkusit k věcem přistupovat metodicky. Zpomalit a věnovat trochu více pozornosti detailům, které obvykle přehlížíte. Ano, dokonce i v bitvě. Mějte oči otevřené a zvažte všechny důkazy, než vyvodíte příliš mnoho závěrů. Možná budete překvapeni, co všechno objevíte."
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "4: Zůstaňte mladí duchem{{br}}Ať se nám to líbí nebo ne, všichni stárneme. Stárnutí však neznamená, že musíte zestárnout. Věci, které nás bavily jako děti, jsou tak důležitou součástí našeho životního příběhu, že by byla škoda se jich jen tak vzdát. Proč bychom měli ztratit kontakt s naším vnitřním dítětem?{{br}}Myslím, že bychom neměli. Na to, abyste byli sami sebou, neexistuje žádný časový limit. Dělejte to, co máte rádi, oblékejte se, jak chcete. Vraťte se ke svým starým koníčkům a vyzkoušejte si věci, které jste ještě nikdy nezkusili. Nebojte se vypadat trochu směšně.{{br}}Kdokoli se vám bude snažit namluvit, abyste se chovali úměrně svému věku, ať si trhne nohou. Stejně se budete bavit víc než oni."
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "5: Nikdy nepřestávejte experimentovat{{br}}Je to legrační, jak jsme jako děti všichni vědci, že? Ty domácí chemické sady byly ideálním prostředkem, jak uspokojit naši přirozenou zvědavost. Co se stane, když to smíchám s tímhle? Co můžu udělat, aby tahle věc vybuchla?{{br}}Jak stárneme, necháváme ten pocit úžasu a touhu po poznání postupně mizet. Ale co kdybychom to nedělali?{{br}}Neříkám, že se z vás musí stát nějaký šílený vědec a že si máte v garáži zřídit biotechnologickou laboratoř. Stačí, když zůstanete zvídaví a budete mít otevřené srdce. Život je mnohem zábavnější, když začnete vnímat každý den jako příležitost naučit se něco nového."
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "6: Berte své povinnosti vážně{{br}}Dělejte to, co vás baví, a dělejte to co nejvíc. Jen si ale uvědomte, že život bohužel nemůže být pořád jen zábava a hry. Jsou věci, které musíte mít pod kontrolou, a důležitá rozhodnutí, která musíte učinit.{{br}}Zjistíte, že vám v tom pomůže i to, jak vypadáte. Pěkný oblek, kvalitní náramkové hodinky. Květina v klopě pro nádech elegance. To vše vám dodá sebevědomí, které potřebujete, abyste zvládli cokoli, co si na vás život připraví.{{br}}Jen udržujte rovnováhu. Buďte blázniví, hrajte hry, těšte se z jednoduchých věcí. Ale také nezapomínejte na tu chvíli, kdy je potřeba odložit ovladač a začít brát věci vážně."
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "Splňte úkol od Steva a odemkněte příběh."
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "Další odměny:"
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "Každý den bude dostupný nový pár misí."
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "Odměny budou odhaleny po zpřístupnění misí."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "Vyberte vyzkoumatelné vozidlo {{@ style (color $color)}}{{level}}. {{/}}úrovně, na které bude uplatněna sleva {{@ style (color $color)}}{{discount}} {{/}}kreditů."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "Cena vozidla v kreditech byla snížena o {{@ style (color $color)}}{{discount}}{{/}}."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "Vyberte vyzkoumatelné vozidlo {{@ style (color $color)}}{{level}}. {{/}}úrovně, na které bude uplatněna sleva {{@ style (color $color)}}{{discount}} {{/}}kreditů."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "Uplatněná sleva je permanentní."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "Vyberte vozidlo pro uplatnění slevy"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "Sleva uplatněna: {{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "{{discount}} sleva na vozidla {{tier}}. úrovně"
+
+msgid "infoPage/description"
+msgstr "Sváteční herní akce proběhne od {{fromDate}} do {{toDate}}. Sbírejte zdroje, vyzdobte a vylepšete si svou útulnou vesničku, plňte denní mise a úkoly od Steva, získejte spoustu hodnotných odměn, zvyšujte své ekonomické bonusy a navštivte vesničky svých přátel."
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "Každá velká krabička může obsahovat prémiová vozidla, 3D styly, 3D doplňky nebo další hodnotné odměny. Krabičky vám také mohou poskytnout dárek v podobě zlaťáků a zdrojů."
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "Každá velká krabička může obsahovat prémiová vozidla, 3D styly, 3D doplňky nebo další hodnotné odměny. Velké krabičky vám také poskytují jako dárek zdroje a nějaké další užitečné předměty."
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "Získejte zdroje za plnění denních misí nebo je sbírejte ve své vesničce a ve vesničkách svých nejlepších kamarádů. Zdroje mohou padnout také z velkých krabiček."
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "Zdroje lze použít k různým účelům, včetně vylepšení vaší vesničky, plnění úkolů od vašich hostů a získávání ekonomických bonusů."
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "Otevírejte velké krabičky a získávejte hodnotné předměty"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "Zdroje můžete získat různými způsoby"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "Používejte sváteční měnu: zdroje"
+
+msgid "infoPage/toBuy"
+msgstr "Přejít na nákup"
+
+msgid "infoPage/toPortal"
+msgstr "Detaily akce"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "Přejít na akci"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "Na automat"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "Na obchod"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "Na odměny"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "Na kočku"
+
+msgid "levelUpView/additionalRewards"
+msgstr "Získali jste také:"
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "ÚROVEŇ SVÁTEČNÍ ATMOSFÉRY ZVÝŠENA!"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "MAXIMÁLNÍ ÚROVEŇ!"
+
+msgid "levelUpView/level"
+msgstr "%(level)s. ÚROVEŇ"
+
+msgid "levelUpView/okButton/default"
+msgstr "Potvrzuji!"
+
+msgid "levelUpView/okButton/level1"
+msgstr "Do garáže"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "A ještě %(count)s"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "Získáno stání pro vozidla Sváteční operace {level}. úrovně"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "Byl odemčen obchod Sváteční operace!"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "Splňte mise od Ferdinanda a získejte různé odměny. Pro nalezení ještě lepších dobrot a speciálních dárků pro vašeho kočího přítele si kupte Ferdinandovy balíčky."
+
+msgid "levelUpView/rewards/level"
+msgstr "%(level)s. ÚROVEŇ"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "Kocour Ferdinand"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "DÁRKY ZA {{level}}"
+
+msgid "levelUpView/rewards/title"
+msgstr "BLAHOPŘEJEME!"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "Úroveň sváteční atmosféry zvyšujte vylepšováním vánočního stromku, trhu a instalace ve své vesničce. Abyste tak učinili, používejte zdroje, jako jsou křišťál a smaragd."
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "Úroveň sváteční atmosféry nebyla dosažena"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "Rekrut"
+
+msgid "levelsRewards/tankWoman"
+msgstr "Členka posádky"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "Vozidla Sváteční operace"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)s %(quantity)sx"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "%(quantity)sx"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "Speciální status účtu, který vám dává\nvíce kreditů a zkušeností a také vám poskytuje\ndalší možnosti."
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "Dny prémiového účtu WoT: %(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "Zkonvertujte zdroje, které máte, na ty, které potřebujete."
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "Konvertor zdrojů"
+
+msgid "marketplace/banner"
+msgstr "Nákup balíčků není nijak omezen. Projděte si sady z předchozích let a pořiďte si další kopie svých oblíbených prvků na úpravu vzhledu!"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "Koupit „%(name)s“?"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "Koupit"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "Zrušit"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "Celkem:"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "Nákup je z technických důvodů dočasně nedostupný. Zkuste to později."
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "Nákup je dočasně nedostupný"
+
+msgid "marketplace/kit/button/buy"
+msgstr "Koupit"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "Na styl"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "Odměny za zvyšování úrovně sváteční atmosféry v roce %(year)s. Tento balíček může obsahovat styl.\n\nUplatněná sleva na první zakoupení závisí na úrovni sváteční atmosféry dosažené ve Sváteční operaci %(year)s (vyjma I. úrovně)."
+
+msgid "marketplace/kit/description/Bro"
+msgstr "Odměny za sbírání zdrojů ve vesničkách nejlepších kamarádů v roce %(year)s. Tento balíček může obsahovat styl, obtisk a nápisy.\n\nUplatněná sleva na první zakoupení závisí na počtu dříve získaných odměn."
+
+msgid "marketplace/kit/description/Cat"
+msgstr "Odměny za splnění úkolů od Siegfriedovy kočky v roce %(year)s. Tento balíček může obsahovat styly, obtisky a nápisy.\n\nUplatněná sleva na první zakoupení závisí na počtu již získaných odměn."
+
+msgid "marketplace/kit/description/Dog"
+msgstr "Odměny za otevírání měšců od Chaffeeho ve Sváteční operaci %(year)s. Tento balíček může obsahovat 2D styl, obtisk nebo nápis.\n\nUplatněná sleva na první zakoupení závisí na počtu dříve získaných odměn."
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "Odměny za sbírání zdrojů ve vesničkách nejlepších kamarádů v roce %(year)s. Tento balíček může obsahovat styl, obtisk a nápisy.\n\nUplatněná sleva závisí na počtu dříve získaných odměn."
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "Odměny za postup svátečním přáním %(year)s. Tento balíček může obsahovat styly, obtisky a nápisy.\n\nUplatněná sleva na první zakoupení závisí na počtu dříve získaných odměn."
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "Překvapivá odměna ve Sváteční operaci %(year)s. Obsahuje 2D styl."
+
+msgid "marketplace/kit/description/default"
+msgstr "Odměny za dokončení kolekce z roku %(year)s. Tento balíček může obsahovat styly, obtisky, emblémy a nápisy.\n\nUplatněná sleva na první zakoupení závisí na počtu odměn, které jste dříve získali."
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "Balíček se stylem „Krabice ozdob“"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "Balíček se stylem „Bonboniéra“"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "Balíček se stylem „Spousta zábavy se sněhem“"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "Svátky jsou tady"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "Balíček se stylem „Vychování dělá muže“"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "Balíček se stylem „Z hlubin“"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "Herní večer"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "Balíček se stylem „Ležérní tlapkový vzor“"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "Balíček se stylem „Krabice pro kočky“"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "Balíček se stylem „Chundelatá kulička“"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "Tlapschachův test"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "Balíček se stylem „Tvrzené sklo“"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "Balíček se stylem „Perníkový pancíř“"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "Balíček se stylem „G, Fis, E, D, C, H, A, G“"
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "Balíček se stylem „Tepelně izolovaný pancíř“"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "Balíček se stylem „Na stráži“"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "Balíček se stylem „Hodný pejsek“"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "Pytel kostí"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "Balíček se stylem „Těžký dárek“"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "Balíček se stylem „Mandarinkový pancíř“"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "Balíček se stylem „Diagram narození“"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "Balíček se stylem „Robotí kamufláž“"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "Balíček se stylem „Vpřed do dětství“"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "Balíček se stylem „Nezlomné přátelství“"
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "Obtisk „Ozdoba vánočního stromku“"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "Obtisk „Bezuzdná radost“"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "Obtisk „Říše divů“"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "Balíček se stylem „Vánoční hrdina“"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "Balíček se stylem „Požitek z koberce“"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "Balíček se stylem „Zrnitý pancíř“"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "Balíček se stylem „Citrus“"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "Balíček se stylem „Jiskřivá noc“"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "Balíček se stylem „Květy sakury“"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "Balíček se stylem „Pandí magie“"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "Balíček se stylem „Roztomilý pancíř“"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "Balíček se stylem „Vpřed do Vánoc“"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "Balíček se stylem „Sváteční nálada“"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "Dokonale zabaleno"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "Balíček se stylem „Čínský Nový rok“"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "Balíček se stylem „Moderní Vánoce“"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "Balíček se stylem „Sovětský Nový rok“"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "Balíček se stylem „Tradiční Vánoce“"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "ZÍSKÁNA"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "K nákupu je vyžadována {{level}}. úroveň \nsváteční atmosféry"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "METODA NÁKUPU"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "OBSAH BALÍČKU"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "CENA"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "Postup sváteční atmosférou 2023"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "Postup sváteční atmosférou 2024"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "Postup sváteční atmosférou 2025"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "Postup sváteční atmosférou 2026"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "Postup „Nejlepší přátelé 2024“"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "Postup „Nejlepší přátelé 2025“"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "Postup „Nejlepší přátelé 2026“"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "Úkoly od Siegfriedovy kočky 2023"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "Úkoly od Siegfriedovy kočky 2024"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "Úkoly od Siegfriedovy kočky 2025"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "Úkoly od Siegfriedovy kočky 2026"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "Album s vánoční kolekcí 2019"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "Album s vánoční kolekcí 2020"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "Album s vánoční kolekcí 2021"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "Album s vánoční kolekcí 2022"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "Mise od Chaffeeho 2024"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "Mise od Chaffeeho 2025"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "Mise od Chaffeeho 2026"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "Album s magickou kolekcí 2019"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "Album s magickou kolekcí 2020"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "Album s magickou kolekcí 2021"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "Album s magickou kolekcí 2022"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "Postup „Nejlepší přátelé 2023“"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "Systém rozdávání dárků 2022"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "Album s velkými ozdobami 2020"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "Album s velkými ozdobami 2021"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "Album s velkými ozdobami 2022"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "Album s novoroční kolekcí 2019"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "Album s novoroční kolekcí 2020"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "Album s novoroční kolekcí 2021"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "Album s novoroční kolekcí 2022"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "Album s lunární kolekcí 2019"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "Album s lunární kolekcí 2020"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "Album s lunární kolekcí 2021"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "Album s lunární kolekcí 2022"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "Speciální vánoční dárek 2024"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "Speciální vánoční dárek 2025"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "Speciální vánoční dárek 2026"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "Album s kolekcí čínského Nového roku 2018"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "Album s kolekcí moderních Vánoc 2018"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "Album se sovětskou novoroční kolekcí 2018"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "Album s kolekcí tradičních Vánoc 2018"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "Balíček nebyl získán"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "Pro získání přístupu k nákupu dosáhněte {level}. úrovně sváteční atmosféry."
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "Postup sváteční atmosférou"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "Postup „Nejlepší přátelé“"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "Úkoly od Siegfriedovy kočky"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "Album s vánoční kolekcí"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "Mise od Chaffeeho"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "Album s magickou kolekcí"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "Postup „Nejlepší přátelé“"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "Systém rozdávání dárků"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "Album s velkými ozdobami"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "Album s novoroční kolekcí"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "Album s lunární kolekcí"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "Speciální vánoční dárek"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "Album s kolekcí čínského Nového roku"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "Album s kolekcí moderních Vánoc"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "Album se sovětskou novoroční kolekcí"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "Album s kolekcí tradičních Vánoc"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "Úroveň sváteční atmosféry dosažená ve Sváteční operaci {{year}}: {{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "{{collectionName}} {{collectionYear}} získáno odměn: {{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "Toto vozidlo vyžaduje opravy."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "Úprava vzhledu vybraného vozidla není k dispozici."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "Není k dispozici"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "Toto vozidlo je v bitvě."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "Toto vozidlo je v taktické jednotce."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "Žádné vhodné vozidlo."
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "Nedostatek zdrojů"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "Je potřeba:"
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "Zdroje sbírejte ve své vesničce a od svých nejlepších kamarádů, získejte je v bitvě a nebo z velkých krabiček."
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "Odměny za kolekce z roku 2021."
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "Odměny za kolekce a odměny svátečního přání z roku 2022."
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "Odměny za dokončení postupu akcí a za sbírání zdrojů od vašich přátel ve Sváteční operaci 2023."
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "Odměny za dokončení postupu akcí a za sbírání zdrojů od vašich přátel ve Sváteční operaci 2024."
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "Odměny za dokončení postupu akcí a za sbírání zdrojů od vašich přátel ve Sváteční operaci 2025."
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "Odměny za dokončení postupu akcí a za sbírání zdrojů od vašich přátel ve Sváteční operaci 2026."
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "Odměny z kolekcí z let 2018 až 2021."
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "Dostupný hráčům, kteří během akce „Sváteční operace“ dosáhli {level}. úrovně sváteční atmosféry."
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "Zdroje můžete v obchodě Sváteční operace použít k nákupu odměn z předchozích akcí."
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "Speciální předměty v obchodě Sváteční operace."
+
+msgid "masteryProgression/counter/title"
+msgstr "MISTROVSTVÍ"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "Získejte {{tokens}} pečeť mistrovství pro {{discount}}% slevu na mistrovskou odměnu."
+msgstr[1] "Získejte {{tokens}} pečetě mistrovství pro {{discount}}% slevu na mistrovskou odměnu."
+msgstr[2] "Získejte {{tokens}} pečetí mistrovství pro {{discount}}% slevu na mistrovskou odměnu."
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "Získejte {{tokens}} pečeť mistrovství a získejte zdarma mistrovskou odměnu."
+msgstr[1] "Získejte {{tokens}} pečetě mistrovství a získejte zdarma mistrovskou odměnu."
+msgstr[2] "Získejte {{tokens}} pečetí mistrovství a získejte zdarma mistrovskou odměnu."
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "Sleva –{{discount}} %"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "Sleva"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "Podrobnosti"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "Pro odemknutí Chaffeeho jako mazlíčka se musí pejsek nacházet ve vaší vesničce.\n\nVylepšete ve své vesničce vánoční stromek, trh a instalaci a dosáhněte II. úrovně sváteční atmosféry."
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "Chaffee je na cestě"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "Freja"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "Získáno"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "Potvrzuji!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "Zrušit"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "Získat více zlaťáků"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "Prohlédnout v pelíšku"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "Koupit"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "Domácí mazlíčci se k vám v bitvě nepřipojí, ale dodají vaší garáži osobitý charakter a poskytnou užitečné ekonomické bonusy. Husky vám poskytne +10 % k bojovým ZK získaným v každé bitvě, a to až 10krát denně."
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "Nasbírejte {{masterySealsForDiscount}} pečetě mistrovství a získejte slevu na nákup, nebo {{masterySealsCountForFree}} pečetí mistrovství a získejte mazlíčka zdarma. Váš mazlíček zůstane ve vaší garáži navždy, i po skončení akce."
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "Nasbírejte {{masterySealsForDiscount}} pečetí mistrovství a získejte slevu na nákup, nebo {{masterySealsCountForFree}} pečetí mistrovství a získejte styl zdarma."
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "Nasbírejte {{masterySealsForDiscount}} pečetí mistrovství a získejte slevu na nákup, nebo {{masterySealsCountForFree}} pečetí mistrovství a získejte vozidlo zdarma."
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "Husky"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "Sbírejte pečetě mistrovství"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "Mistrovská odměna"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "Nový mazlíček pro vaši garáž"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "Nákup je z technických důvodů dočasně nedostupný. Zkuste to později."
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "Nákup je dočasně nedostupný"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "Zpět na trh"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "Zpět na vánoční stromek"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "Zpět na instalaci"
+
+msgid "maxLevelReached/description"
+msgstr "Jako odměnu jste získali ozdoby pro vaši vesničku. Ty vytváří útulnou atmosféru a ve vaší vesničce zůstanou až do konce akce."
+
+msgid "maxLevelReached/title/Fair"
+msgstr "Úroveň trhu zvýšena na %(level)s. Získali jste %(toysCount)s ozdob a jeden střípek krajiny."
+
+msgid "maxLevelReached/title/Fir"
+msgstr "Úroveň vánočního stromku zvýšena na %(level)s. Získali jste %(toysCount)s ozdob a jeden střípek krajiny."
+
+msgid "maxLevelReached/title/Installation"
+msgstr "Úroveň instalace zvýšena na %(level)s. Získali jste %(toysCount)s ozdob a jeden střípek krajiny."
+
+msgid "menu/backToFriendsList"
+msgstr "NA SEZNAM KONTAKTŮ"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "Kliknutím se vrátíte na seznam kontaktů."
+
+msgid "menu/close"
+msgstr "DO GARÁŽE"
+
+msgid "menu/closeTooltip"
+msgstr "Zpět do garáže"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "Šance na padnutí"
+
+msgid "messages/quotes"
+msgstr "„%(text)s“"
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "Jméno vesničky vašeho přítele."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "Přátelé, kteří vaši vesničku navštíví, uvidí po celou dobu akce její speciální jméno."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "Jméno vaší vesničky"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "Úroveň sváteční atmosféry ve vesničce vašeho přítele."
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "Na vnější vzhled"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "Do garáže"
+
+msgid "notification/attached3D/description"
+msgstr "Prohlédněte si sekci „3D doplňky“ na záložce „Vnější vzhled“."
+
+msgid "notification/attached3D/subtitle"
+msgstr "%(rarity)s 3D DOPLNĚK"
+
+msgid "notification/cityNameChanged"
+msgstr "Jméno vesničky uloženo."
+
+msgid "notification/cityNameChanged/error"
+msgstr "Jméno vesničky nelze uložit. Zkuste to později."
+
+msgid "notification/cityNameChanged/header"
+msgstr "Blahopřejeme!"
+
+msgid "notification/finish"
+msgstr "Sváteční operace skončila. Děkujeme za vaši účast a uvidíme se na bojišti!"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "Zdroje sebrané od %(friendName)s!"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "Chyba při zpracování operace."
+
+msgid "notification/friendService/disabled"
+msgstr "Sekce přátel je z technických důvodů nedostupná."
+
+msgid "notification/friendService/requestError"
+msgstr "Chyba při zpracování operace."
+
+msgid "notification/fullCityName"
+msgstr "%(description)s %(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "Nyní můžete koupit žetony do dárkového automatu."
+
+msgid "notification/giftMachine/available/button"
+msgstr "Na automat"
+
+msgid "notification/giftMachine/available/header"
+msgstr "Blahopřejeme!"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "Dosažena úroveň sváteční atmosféry: %(level)s z %(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "Získány odměny!"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "Operace s krabičkami jsou dočasně pozastaveny."
+
+msgid "notification/lootBox/suspend/header"
+msgstr "Pozor!"
+
+msgid "notification/marketplace/available/body"
+msgstr "Předměty jsou dostupné k zakoupení v obchodě Sváteční operace."
+
+msgid "notification/marketplace/available/button"
+msgstr "Přejít na obchod"
+
+msgid "notification/marketplace/available/header"
+msgstr "Blahopřejeme!"
+
+msgid "notification/piggyBank/button/default"
+msgstr "Potvrzuji!"
+
+msgid "notification/piggyBank/button/style"
+msgstr "Na styl"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "Na přátele"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "Získány odměny pro nejlepší kamarády!"
+
+msgid "notification/piggyBank/title/single"
+msgstr "Odměna %(reward)s získána!"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "Na přátele"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "Sebrat zdroje"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "Na zdroje"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "Přidejte si pár přátel a ti se s vámi o zdroje podělí!"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "Vynechali jste den, proto dnes nezapomeňte sebrat více zdrojů!"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "Chcete každý den získat až {{@ style (color $color)}} {{resourcesCount}} zdrojů{{/}} od každého typu?"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "Seberte {{@ style (color $color)}} {{resourcesCount}} zdrojů{{/}} od každého typu od {{@ style (color $color)}}{{friendName}}!{{/}}"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "Seberte {{@ style (color $color)}}{{resourcesCount}} zdrojů{{/}} od každého typu!"
+
+msgid "notification/resume"
+msgstr "Sváteční operace byla obnovena."
+
+msgid "notification/rewardsReminder"
+msgstr "Máte nevyužité odměny. Nezapomeňte je aktivovat do poloviny března!"
+
+msgid "notification/suspend"
+msgstr "Sváteční operace je dočasně pozastavena."
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "A ještě %(amount)s"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "Přejít na akci"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "Dosažená úroveň sváteční atmosféry: {{@ style (color $color)}}{{level}}{{/}} z {{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "Všechny mise výzvy Sváteční operace splněny"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "Splněné speciální mise Sváteční operace: {{@ style (color $color)}}{{completedAssignments}}{{/}} z {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "%(rarity)s 3D DOPLNĚK"
+
+msgid "notifications/challenge/label/discount"
+msgstr "Sleva na vozidlo %(level)s. úrovně"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "Všechny úkoly od {{guestName}} dokončeny!"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "Steva"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "Dokončené úkoly od {{guestName}}: {{@ style (color $color)}}{{completedAssignments}}{{/}} z {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "Na krabičky"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "Vánoční krabičky získány!"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "Magické krabičky získány!"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "Novoroční krabičky získány!"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "Lunární krabičky získány!"
+
+msgid "notifications/mastery/title"
+msgstr "Mise na mistrovství výzvy Sváteční operace splněny"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "Ferdinandovy mise {{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "Splněno: {{@ style (color $color)}}{{current}}{{/}} / {{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "Užijte si svůj dárek: 3D doplňky a další předměty"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "Užijte si svůj dárek: Získáno %(amount)s nápisů „%(itemName)s“"
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "Užijte si svůj dárek: Získáno %(amount)s obtisků „%(itemName)s“"
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "Užijte si svůj dárek: Získán 2D styl „%(itemName)s“"
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "Na Ferdinanda"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "Kupte si balíčky a získejte vylepšené odměny a dárky pro Ferdinanda."
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "Je tu Ferdinand – a má pro vás překvapení!"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "Dostupné žetony"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "Ve speciálním dárkovém automatu vyměňte žetony za odměny."
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "Žetony získejte za plnění misí výzvy Sváteční operace nebo za dosažení určitých úrovní sváteční atmosféry. Žetony se používají k aktivaci dárkového automatu."
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "Dárkový automat"
+
+msgid "percentageValue/default"
+msgstr "%(value)s %"
+
+msgid "percentageValue/withMinus"
+msgstr "-{{value}} %"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s %"
+
+msgid "petRewardView/buttonAccept"
+msgstr "Potvrzuji!"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "Přejít do pelíšku"
+
+msgid "petRewardView/rewardDescription"
+msgstr "{{petName}} vnáší do vaší garáže trochu života mezi bitvami.\nZískejte další odměny a přístup k jedinečným akcím!"
+
+msgid "petRewardView/title"
+msgstr "{{petName}} je tady – už napořád!"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "VÝZVA SVÁTEČNÍ OPERACE"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "MISE VÝZVY SPLNĚNA"
+
+msgid "progress/default"
+msgstr "{{value}}/{{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "Přejít na výzvu"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "Koupit"
+
+msgid "promoInfo/text"
+msgstr "Splňte mise výzvy Sváteční operace a získejte mazlíčka jménem {{petName}} zdarma jako trvalý přírůstek do své garáže, nebo si ho kupte za zlaťáky. {{petName}} s vámi zůstane i po skončení akce."
+
+msgid "promoInfo/title"
+msgstr "Jak ho získat"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "Žetony použijte k aktivaci dárkového automatu. Za jeden žeton získáte jeden dárek."
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "Ekonomické bonusy"
+
+msgid "randomResourceTooltip/description"
+msgstr "Zdroje použijte k splnění úkolů od vašich hostů, ke zvýšení úrovní vánočního stromku, instalace a trhu a k provádění dalších akcí."
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "{{@ style (color $color)}} {{value}} předměty {{/}} jednoho z následujících zdrojů:"
+
+msgid "randomResourceTooltip/title"
+msgstr "Náhodný zdroj"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "Používá se na celou posádku. Při prostudování poskytuje kniha posádky každému členovi posádky 20 000 ZK. Lze ji získat za dokončování misí a za účast v herních akcích."
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "Směrnice jsou účinné v jedné bitvě. Zlepšují vycvičené schopnosti nebo aktivují ty, které ještě vycvičené nejsou."
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "Používá se na celou posádku. Při prostudování poskytuje kniha posádky každému členovi posádky 100 000 ZK. Lze ji získat za účast v herních akcích."
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "Směrnice v jedné bitvě zlepšují efekt namontovaného vybavení na vozidle."
+
+msgid "randomReward/description/randomHOToy"
+msgstr "Ozdoby neovlivní úroveň sváteční atmosféry. Zůstanou s vámi až do konce akce a postarají se o to, aby vaše vesnička byla hezká a útulná."
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "Získejte náhodnou výcvikovou brožuru pro rychlejší výcvik vašich členů posádky"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "Získejte náhodné směrnice posádky"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "Získejte náhodný průvodce výcvikem pro rychlejší výcvik vašich členů posádky"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "Získejte náhodné směrnice na vybavení"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "Získejte náhodnou ozdobu pro vánoční stromek, trh nebo instalaci"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "Náhodná výcviková brožura"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "Náhodné směrnice posádky"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "Náhodný průvodce výcvikem"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "Náhodné směrnice na vybavení"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "Náhodná ozdoba"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "Jantar"
+
+msgid "resource/type/ny_crystal"
+msgstr "Křišťál"
+
+msgid "resource/type/ny_emerald"
+msgstr "Smaragd"
+
+msgid "resource/type/ny_iron"
+msgstr "Siderit"
+
+msgid "resourceBox/label/multiple"
+msgstr "VYZVEDNOUT ODMĚNY"
+
+msgid "resourceBox/label/single"
+msgstr "VYZVEDNOUT ODMĚNU"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "Všechny odměny získány."
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "Zdroje můžete nasbírat jednou za den od každého z vašich %(friendsCount)s nejlepších kamarádů. Tím se nesníží množství zdrojů, které mohou sami ve svých vesničkách nasbírat."
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "Sbírání zdrojů"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "Kliknutím si prohlédnete odměny"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "Při sbírání zdrojů ve vesničkách vašich nejlepších kamarádů můžete získat odměny."
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "Odměna za sbírání zdrojů od vašich nejlepších kamarádů"
+
+msgid "resourceCollector/button/collect"
+msgstr "Sebrat zdroje"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "Označit jako nejlepšího kamaráda"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "Na přátele"
+
+msgid "resourceCollector/status/Available"
+msgstr "Sesbírejte každý den {{@ style (color $color)}} {{collectAmount}} zdrojů{{/}} od každého typu z vesničky vašeho kamaráda!"
+
+msgid "resourceCollector/status/Finished"
+msgstr "Nasbírali jste všechny zdroje, které jsou letos ve vesničce vašeho nejlepšího kamaráda dostupné! Podívejte se na další způsoby, jak získat zdroje."
+
+msgid "resourceCollector/status/Limit"
+msgstr "Už máte {{@ style (color $color)}}dva nejlepší kamarády{{/}}. Pro sebrání zdrojů od tohoto přítele jej označte ve svém seznamu kontaktů jako nejlepšího kamaráda."
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "Překročili jste limit {{@ style (color $color)}}nejlepších kamarádů{{/}}, od kterých můžete sbírat další zdroje. Změnit výběr nejlepších kamarádů ve svém seznamu přátel můžete za {{icon}} {{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "Pro každodenní sběr {{@ style (color $color)}} {{collectAmount}} zdrojů{{/}} od každého typu označte tohoto kamaráda jako {{@ style (color $color)}}Nejlepšího kamaráda.{{/}}"
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{icon}}{{@ style (color $color)}} {{collectAmount}} zdrojů{{/}} od každého typu z vesničky svého nejlepšího kamaráda můžete sebrat za{{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/available"
+msgstr "Nasbírejte {{@ style (color $color)}} {{collectAmount}} zdrojů {{/}}od každého typu!"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}}Počet vynechaných dní sbírání: {{skippedDays}}. Dnes můžete sebrat svůj denní počet {{@ style (color $color)}} {{collectAmount}} zdrojů {{/}}a dodatečné {{@ style (color $color)}} {{collectAmountExtra}} zdroje {{/}}od každého typu!"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{icon}}{{@ style (color $color)}} {{collectAmount}} zdrojů{{/}} od každého typu můžete sebrat za{{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/finished"
+msgstr "Nasbírali jste všechny zdroje, které jsou letos ve vesničce dostupné! Podívejte se na další způsoby, jak získat další zdroje."
+
+msgid "resourceCollector/status/note"
+msgstr "Tím se nesníží počet zdrojů, které může sebrat váš přítel."
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "Jednou za den můžete sebrat {{@ style (color $color)}} {{collectAmount}} zdrojů{{/}} od každého typu.{{br}}Pokud vynecháte jeden nebo více dní, budete moct příště sebrat {{@ style (color $color)}} {{collectAmountExtra}} zdrojů{{/}} od každého typu.{{br}}Zdroje jsou kompenzovány pouze za {{@ style (color $color)}}jeden{{/}} vynechaný den."
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "Vynechali jste jeden nebo více dní a nesebrali jste zdroje. Dnes můžete nasbírat {{@ style (color $color)}} {{collectAmountExtra}} zdrojů{{/}} od každého typu.{{br}}Běžný počet za den: {{@ style (color $color)}} {{collectAmount}} zdrojů{{/}} od každého typu."
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "Jednou za den můžete sebrat {{@ style (color $color)}} {{collectAmount}} zdrojů{{/}} od každého typu.{{br}}Pokud vynecháte jeden nebo více dní, budete moct příště sebrat {{@ style (color $color)}} {{collectAmountExtra}} zdrojů{{/}} od každého typu.{{br}}Zdroje jsou kompenzovány pouze za {{@ style (color $color)}}jeden{{/}} vynechaný den."
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "Nasbírali jste všechny zdroje, které jsou letos ve vesničce dostupné!{{br}}Podívejte se na jiné způsoby, jak získat další zdroje."
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "Na opravě problému pracujeme. Zkuste to prosím později."
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "Sbírání zdrojů"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "Zdroje za zmeškané dny"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "Zdroje budou dostupné za {{timer}}"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "Sbírání zdrojů"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "Nelze sebrat"
+
+msgid "resourceListTooltip/title"
+msgstr "Hlavní zdroje podle typů krabiček"
+
+msgid "resourceProgression/collectLabel"
+msgstr "Všechny odměny nasbírány"
+
+msgid "resourceProgression/finalLabel"
+msgstr "Všechny odměny získány"
+
+msgid "resourceProgression/label"
+msgstr "Sběr zdrojů od nejlepších kamarádů"
+
+msgid "resourceTooltip/available"
+msgstr "K dispozici"
+
+msgid "resourceTooltip/description"
+msgstr "Sebráno za den"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "Jantar použijte k plnění úkolů."
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "Křišťál použijte pro zvýšení úrovní vašeho vánočního stromku a instalace."
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "Smaragd použijte pro zvýšení úrovní vašeho trhu a instalace."
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "Siderit použijte k plnění úkolů."
+
+msgid "resourceTooltip/forShop/description"
+msgstr "Dočasná herní měna ve Sváteční operaci. Zdroje použijte k plnění úkolů od vašich hostů, ke zvýšení úrovní vánočního stromku, instalace a trhu a k provádění dalších akcí."
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "Každá krabička obsahuje zdroje"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "Pokud zmeškáte jeden nebo více dní, získáte příště více jantaru."
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "Pokud zmeškáte jeden nebo více dní, získáte příště více křišťálu."
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "Pokud zmeškáte jeden nebo více dní, získáte příště více smaragdu."
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "Pokud zmeškáte jeden nebo více dní, získáte příště více sideritu."
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "Na opravě problému pracujeme. Zkuste to prosím později."
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "Údaje jsou nedostupné"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "Konvertovat"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "Zrušit"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "Tato operace je z technických důvodů dočasně nedostupná. Zkuste to prosím později."
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "Nelze konvertovat"
+
+msgid "resourcesConvertDialog/title"
+msgstr "Zkonvertovat {{from}} na {{to}}?"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "Konvertovat"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "Zadali jste vyšší hodnotu zdrojů, než máte ve svém trezoru."
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "Směnný kurz: {{from}} ku {{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "Zadejte hodnotu, která je {{@ style (color $color)}}násobkem {{multiple}} {{/}}a získejte vybrané množství požadovaného zdroje. Hodnoty, které nejsou násobkem {{multiple}}, jsou {{@ style (color $color)}}automaticky{{/}} zaokrouhleny dolů."
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "Zadejte hodnotu, která je {{@ style (color $color)}}násobkem {{multiple}} {{/}}a utraťte vybrané množství požadovaného zdroje. Hodnoty, které nejsou násobkem {{multiple}} jsou {{@ style (color $color)}}automaticky{{/}} zaokrouhleny dolů."
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "Na velké krabičky"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "Na denní mise"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "Zdroje sbírejte ve své vesničce a od svých nejlepších kamarádů, získejte je v bitvě a nebo z velkých krabiček."
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "Nedostatek zdrojů"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "Výchozí zdroj jste si již vybrali."
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "Nedostatek zdrojů k výměně."
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "Konvertovat"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "Na"
+
+msgid "resourcesConvertPopover/title"
+msgstr "Konvertor zdrojů"
+
+msgid "reward/label/premiumDay"
+msgstr "Den prémiového účtu WoT"
+
+msgid "reward/label/premiumDays"
+msgstr "Dny prémiového účtu WoT: %(count)s"
+
+msgid "reward/tmanToken"
+msgstr "Člen posádky „%(name)s“"
+
+msgid "rewardKit/Christmas"
+msgstr "Vánoční"
+
+msgid "rewardKit/Fairytale"
+msgstr "Magická"
+
+msgid "rewardKit/NewYear"
+msgstr "Novoroční"
+
+msgid "rewardKit/Oriental"
+msgstr "Lunární"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "Nakupování a otevírání je dočasně nedostupné"
+
+msgid "rewardKit/buy"
+msgstr "Koupit"
+
+msgid "rewardKit/get"
+msgstr "Získat více"
+
+msgid "rewardKit/name/premium"
+msgstr "Velké krabičky"
+
+msgid "rewardKit/open"
+msgstr "Na krabičky"
+
+msgid "rewardKit/unavailable"
+msgstr "Dočasně nedostupné"
+
+msgid "rewardKit/upper/get"
+msgstr "ZÍSKAT VÍCE"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "Připojí se k vám na {{@ style (color $color)}}II. úrovni sváteční atmosféry{{/}}"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "Za splnění misí od Ferdinanda získáte měšce. Můžete si také zakoupit nové, lepší {{@ style (color $color)}}Ferdinandovy balíčky{{/}} s vylepšenými odměnami."
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "K nalezení ve vašem ústředí"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "Kočičí kamarád"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "Ferdinand"
+
+msgid "sackOwner/backLabel"
+msgstr "NA FERDINANDA"
+
+msgid "sackOwner/empty/button"
+msgstr "Na vesničku"
+
+msgid "sackOwner/empty/description"
+msgstr "Vylepšením vánočního stromku, trhu a instalace ve vesničce dosáhnete II. úrovně sváteční atmosféry. Poté dorazí Ferdinand s misemi, odměnami a prvky na úpravu vzhledu!"
+
+msgid "sackOwner/empty/title"
+msgstr "Ferdinand je na cestě"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "Získejte vylepšený měšec a odemkněte si vylepšený balíček pro Ferdinanda."
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "Získejte vynikající měšec a odemkněte si vynikající balíček pro Ferdinanda."
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "Získejte úžasný měšec a odemkněte si úžasný balíček pro Ferdinanda."
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "Získejte skvělý měšec a odemkněte si skvělý balíček pro Ferdinanda."
+
+msgid "sacksActionButtonWidget/title"
+msgstr "Další odměny za Ferdinandovy mise"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "Misí od Ferdinanda splněno: {{missionsCompleted}} z {{missionsTotal}}.\nPro další mise se vraťte později."
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "Splněno: {{missionsCompleted}} {{@ style (color $color)}}/ {{missionsTotal}} {{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "Ferdinandovy mise {{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr "Za splnění mise od Ferdinanda získáte {{@ style (color $color)}}základní měšec{{/}}.{{br}}Kliknutím na „Koupit“ získáte za dokončení Ferdinandovy mise hodnotnější odměny."
+
+msgid "sacksTooltip/description/level2"
+msgstr "Za splnění mise od Ferdinanda získáte {{@ style (color $color)}}vylepšený měšec{{/}}.{{br}}Kliknutím na „Koupit“ získáte za dokončení Ferdinandovy mise hodnotnější odměny."
+
+msgid "sacksTooltip/description/level3"
+msgstr "Za splnění mise od Ferdinanda získáte {{@ style (color $color)}}vynikající měšec{{/}}.{{br}}Kliknutím na „Koupit“ získáte za dokončení Ferdinandovy mise hodnotnější odměny."
+
+msgid "sacksTooltip/description/level4"
+msgstr "Za splnění mise od Ferdinanda získáte {{@ style (color $color)}}úžasný měšec{{/}}.{{br}}Kliknutím na „Koupit“ získáte za dokončení Ferdinandovy mise hodnotnější odměny."
+
+msgid "sacksTooltip/description/level5"
+msgstr "Za splnění mise od Ferdinanda získáte {{@ style (color $color)}}skvělý měšec{{/}}.{{br}}Tento měšec obsahuje nejhodnotnější odměny za dokončení Ferdinandovy mise. Pro více informací o odměnách klikněte na tlačítko „Informace o měšci“."
+
+msgid "sacksTooltip/title/level1"
+msgstr "Základní měšec"
+
+msgid "sacksTooltip/title/level2"
+msgstr "Vylepšený měšec"
+
+msgid "sacksTooltip/title/level3"
+msgstr "Vynikající měšec"
+
+msgid "sacksTooltip/title/level4"
+msgstr "Úžasný měšec"
+
+msgid "sacksTooltip/title/level5"
+msgstr "Skvělý měšec"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "Žetony můžete získat jako odměnu za plnění misí výzvy Sváteční operace a za zvyšování úrovní sváteční atmosféry své vesničky."
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "Žetony nejsou dostupné"
+
+msgid "settings/Christmas"
+msgstr "Vánoce"
+
+msgid "settings/Fairytale"
+msgstr "Magický Nový rok"
+
+msgid "settings/NewYear"
+msgstr "Nový rok"
+
+msgid "settings/Oriental"
+msgstr "Lunární Nový rok"
+
+msgid "settings/asian"
+msgstr "Čínský Nový rok"
+
+msgid "settings/modernWestern"
+msgstr "Moderní Vánoce"
+
+msgid "settings/soviet"
+msgstr "Sovětský Nový rok"
+
+msgid "settings/traditionalWestern"
+msgstr "Tradiční Vánoce"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "Dnes je dostupný {{@ style (color $color)}} {{count}} {{/}}sváteční balíček"
+msgstr[1] "Dnes jsou dostupné {{@ style (color $color)}} {{count}} {{/}}sváteční balíčky"
+msgstr[2] "Dnes je dostupných {{@ style (color $color)}} {{count}} {{/}}svátečních balíčků"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "Během 24 hodin nemůžete koupit více než %(maxCount)s svátečních balíčků"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "Dnes je poslední den akce – již jste obdrželi všechny dostupné sváteční balíčky."
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "Dnes jste již získali %(maxCount)s svátečních balíčků. Limit se vynuluje za %(hours)s h a %(minutes)s m."
+
+msgid "shopOverlay/tooltip/title"
+msgstr "Nákup svátečních balíčků"
+
+msgid "slotLockedTooltip/caption"
+msgstr "Pro odemčení tohoto slotu vylepšete tuto ozdobnou zónu na {{@ style (color $color)}}{{level}}. úroveň{{/}}."
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "Chyba při získávání balíčku. Operace je dočasně nedostupná."
+
+msgid "surpriseBanner/active/description"
+msgstr "Dárek je připraven k vyzvednutí"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "Dárek se blíží"
+
+msgid "surpriseBanner/title"
+msgstr "Veselé Vánoce, velitelé!"
+
+msgid "surpriseGift/primaryButton"
+msgstr "Ukázat v garáži"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "Získán bonus +%(value)s %% %(bonusName)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "ke kreditům"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "k volným ZK"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "ke ZK posádky"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "k bojovým ZK"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "Steva"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "Pečeť mistrovství přidána"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "Pečetě mistrovství přidány: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "Pečeť výzvy přidána"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "Pečetě výzvy přidány: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "Přidán žeton do dárkového automatu"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "Přidán žeton do dárkového automatu: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "Úkol od %(guest)s dokončen!"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "Kocour Ferdinand dorazil"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "Užijte si svůj dárek!"
+
+msgid "tabBar/Fair"
+msgstr "Trh"
+
+msgid "tabBar/Fir"
+msgstr "Vánoční stromek"
+
+msgid "tabBar/FriendFair"
+msgstr "Trh"
+
+msgid "tabBar/FriendFir"
+msgstr "Vánoční stromek"
+
+msgid "tabBar/FriendInstallation"
+msgstr "Instalace"
+
+msgid "tabBar/FriendResources"
+msgstr "Zdroje"
+
+msgid "tabBar/FriendTown"
+msgstr "Pohled na vesničku"
+
+msgid "tabBar/Installation"
+msgstr "Instalace"
+
+msgid "tabBar/Resources"
+msgstr "Zdroje"
+
+msgid "tabBar/Town"
+msgstr "Pohled na vesničku"
+
+msgid "tabBar/body/Fair"
+msgstr "Vylepšete trh, abyste zvýšili úroveň sváteční atmosféry."
+
+msgid "tabBar/body/Fir"
+msgstr "Vylepšete vánoční stromek, abyste zvýšili úroveň sváteční atmosféry."
+
+msgid "tabBar/body/FriendFair"
+msgstr "Trh vyzdobený vaším přítelem."
+
+msgid "tabBar/body/FriendFir"
+msgstr "Vánoční stromek vyzdobený vaším přítelem."
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "Instalace vyzdobená vaším přítelem."
+
+msgid "tabBar/body/FriendResources"
+msgstr "Nasbírejte ve vesničkách svých nejlepších kamarádů zdroje a získejte další odměny."
+
+msgid "tabBar/body/FriendTown"
+msgstr "Pohled na vyzdobené objekty ve vesničce vašeho přítele."
+
+msgid "tabBar/body/Installation"
+msgstr "Vylepšete instalaci, abyste zvýšili úroveň sváteční atmosféry."
+
+msgid "tabBar/body/Resources"
+msgstr "Sbírejte zdroje a postupujte Sváteční operací."
+
+msgid "tabBar/body/Town"
+msgstr "Vylepšujte objekty ve své vesničce, abyste zvýšili úroveň sváteční atmosféry."
+
+msgid "tabBar/body/guestA"
+msgstr "Splňte úkoly od Steva a získejte odměny včetně ekonomických bonusů."
+
+msgid "tabBar/body/headquarters"
+msgstr "V ústředí najdete všechny hosty a také předměty, které jste jim darovali."
+
+msgid "tabBar/body/sackOwner"
+msgstr "Splňte Ferdinandovy mise a získejte další odměny!"
+
+msgid "tabBar/body/tournament"
+msgstr "Plňte speciální mise a získávejte hodnotné odměny."
+
+msgid "tabBar/guestA"
+msgstr "Úkoly"
+
+msgid "tabBar/headquarters"
+msgstr "Ústředí"
+
+msgid "tabBar/previous"
+msgstr "Dědictví"
+
+msgid "tabBar/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "Úkoly"
+
+msgid "tabBar/title/headquarters"
+msgstr "Ústředí"
+
+msgid "tabBar/title/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/tournament"
+msgstr "Výzva Sváteční operace"
+
+msgid "tabBar/tournament"
+msgstr "Výzva"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value) %"
+
+msgid "tankSlot/tooltip/description"
+msgstr "Na stání si můžete vybrat vozidlo V.–X. úrovně (vyjma prémiových a nájemních vozidel). Úroveň vozidla závisí na úrovni sváteční atmosféry. Pro každé stání s vozidlem se bonus vybírá ručně:"
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "k volným zkušenostem"
+
+msgid "tankSlot/tooltip/header"
+msgstr "Stání pro vozidla Sváteční operace"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "Maximální bonus ke kreditům aktivovaný během akce bude pro vozidla Sváteční operace platit i určitou dobu po skončení akce."
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "ke zkušenostem posádky"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "k bojovým zkušenostem"
+
+msgid "titles/friendHangar"
+msgstr "PŘÍTELOVA VESNIČKA"
+
+msgid "titles/holidayOps"
+msgstr "SVÁTEČNÍ OPERACE"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "Získejte náhodnou ozdobu pro vánoční stromek, trh nebo instalaci.\n\nOzdoby nemají vliv na úroveň sváteční atmosféry. Zůstanou s vámi až do konce akce a udělají vaši vesničku hezkou a útulnou."
+
+msgid "tooltip/randomHOToy/title"
+msgstr "Náhodná ozdoba"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "Získejte náhodnou barvu pro vánoční stromek ve vesničce.\n\nOzdoby nemají vliv na úroveň sváteční atmosféry. Zůstanou s vámi až do konce akce a udělají vaši vesničku hezkou a útulnou."
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "Barvy stromku"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s %%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "ZOBRAZIT VÍCE"
+
+msgid "tournament/arrowButton/opened"
+msgstr "ZOBRAZIT MÉNĚ"
+
+msgid "tournament/backLabel"
+msgstr "NA VÝZVU"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "Úroveň ozdoby"
+
+msgid "triggerHints/DecorationZones"
+msgstr "Zvyšte úroveň\nozdobné zóny!"
+
+msgid "triggerHints/Marketplace"
+msgstr "Ultimátní balček\nLze zakoupit"
+
+msgid "triggerHints/Resources"
+msgstr "Sbírejte zdroje!"
+
+msgid "triggerHints/guestA"
+msgstr "Splňte úkoly!"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "Zvyšte úroveň\nozdobné zóny!"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "Sbírejte zdroje!"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "Splňte úkoly!"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "Splňte mise!"
+
+msgid "triggerHints/tournament"
+msgstr "Splňte mise!"
+
+msgid "upgrade/title/fair"
+msgstr "Zvýšit úroveň trhu na %(level)s. úroveň"
+
+msgid "upgrade/title/fir"
+msgstr "Zvýšit úroveň vánočního stromku na %(level)s. úroveň"
+
+msgid "upgrade/title/installation"
+msgstr "Zvýšit úroveň instalace na %(level)s. úroveň"
+
+msgid "upgrade/title/notEnough"
+msgstr "Nedostatek zdrojů"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "Ukázat/skrýt styl Sváteční operace nanesený přes prvky úpravy vzhledu. Bonusy k maskování se nesčítají."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "Ukázat/skrýt styl Sváteční operace nanesený přes prvky úpravy vzhledu. Bonusy k maskování se nesčítají."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "Styl Sváteční operace"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "Styl Sváteční operace"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "Žádná vhodná vozidla. Už jste získali všechna vyzkoumatelná vozidla {{level}}. úrovně."
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "Národ"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "Typ"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "Zrušit"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "Vybrat"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "Nebyla nalezena žádná vhodná vozidla splňující daná kritéria."
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "Vyberte vozidlo {{level}}. úrovně a uplatněte {{@ style (color $color)}}{{discount}}% slevu v kreditech{{/}}. Seznam neobsahuje vozidla, na která už je uplatněna stejná nebo větší sleva."
+
+msgid "vehicleDiscountPopover/title"
+msgstr "Vyberte vozidlo {{level}}. úrovně"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "Tato linie vozidel vede k vozidlu:"
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s %%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "Bonus pro každé odemčené stání se vybírá ručně."
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "K volným zkušenostem"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "Zvyšte úroveň své sváteční atmosféry, abyste si mohli na stání vybrat vozidla vyšší úrovně."
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "NEBO"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "Ke zkušenostem posádky"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "K bojovým zkušenostem"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s–%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "Ke stání můžete přiřadit vozidlo V.–X. úrovně. Dostupná úroveň vozidla závisí na úrovni sváteční atmosféry."
+
+msgid "vehiclesView/subtitle"
+msgstr "Vyberte jakékoliv vozidlo (s výjimkou prémiových a nájemních) a získávejte v náhodných bitvách dodatečné bonusy k vybraným zkušenostem."
+
+msgid "vehiclesView/title"
+msgstr "Vozidla Sváteční operace"
+
+msgid "widget/description"
+msgstr "Máte tři objekty, které můžete ozdobit. Každý objekt má pět úrovní. Pro vylepšení objektu použijte zdroje {{@class $nowrap}}{{crystalIcon}}křišťál{{/}} a {{@class $nowrap}}{{emeraldIcon}}smaragd{{/}}. Vylepšování objektů zvyšuje úroveň sváteční atmosféry."
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "Trvale aktivní. Lze ho zvýšit plněním úkolů od Steva."
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "Bonus ke kreditům"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "Plněním úkolů od Steva budete hromadit ekonomické bonusy, které zvýší jak množství kreditů, jež získáte v každé bitvě, tak typ zkušeností dle vaší volby."
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "Ekonomické bonusy"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "nebo"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "Zvyšte sváteční atmosféru na {{@ style (color $color)}}{{level}}. úroveň{{/}}"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "Vyberte {{@ style (color $color)}}vozidlo úrovně, která je stejná{{/}} nebo nižší než úroveň sváteční atmosféry."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "Na X. úrovni sváteční atmosféry budou bonusy uplatněny také na vozidla XI. úrovně."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "Bonus k ZK není aktivní"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "Bonus se neuplatňuje na {{@ style (color $color)}}prémiová{{/}} a {{@ style (color $color)}}nájemní vozidla{{/}}."
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "Bonus k jednomu ze tří typů zkušeností dle vaší volby."
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "Aktivní, pokud je úroveň vozidla rovna úrovni sváteční atmosféry nebo je nižší než úroveň sváteční atmosféry. Zvýšit jej lze plněním úkolů od Steva."
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "Na X. úrovni sváteční atmosféry budou bonusy uplatněny také na vozidla XI. úrovně."
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "Bonus ke ZK"
+
+msgid "widget/menu/challenge/body"
+msgstr "Dokončete výzvu Sváteční operace a úkoly od Steva a získejte hodnotné odměny, včetně ekonomických bonusů."
+
+msgid "widget/menu/challenge/header"
+msgstr "Mise"
+
+msgid "widget/menu/challenge/title"
+msgstr "MISE"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "Sledujte postup svých nejlepších kamarádů v úkolech hostů v akci „Sváteční operace“."
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "Přítelovo ústředí"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "PŘÍTELOVO ÚSTŘEDÍ"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "Sbírejte zdroje z vesniček svých nejlepších kamarádů a sledujte jejich postup akcí „Sváteční operace“."
+
+msgid "widget/menu/friendGlade/header"
+msgstr "Přítelova vesnička"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "PŘÍTELOVA VESNIČKA"
+
+msgid "widget/menu/friends/body"
+msgstr "Sbírejte zdroje z vesniček svých nejlepších kamarádů a sledujte jejich postup akcí „Sváteční operace“."
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "Sekce přátel je z technických důvodů momentálně nedostupná."
+
+msgid "widget/menu/friends/header"
+msgstr "Přátelé"
+
+msgid "widget/menu/friends/title"
+msgstr "PŘÁTELÉ"
+
+msgid "widget/menu/gift/title"
+msgstr "AUTOMAT"
+
+msgid "widget/menu/glade/body"
+msgstr "Vylepšujte objekty ve své vesničce, abyste zvýšili úroveň sváteční atmosféry."
+
+msgid "widget/menu/glade/header"
+msgstr "Vesnička"
+
+msgid "widget/menu/glade/title"
+msgstr "VESNIČKA"
+
+msgid "widget/menu/info/body"
+msgstr "Podrobné informace o Sváteční operaci."
+
+msgid "widget/menu/info/header"
+msgstr "O akci"
+
+msgid "widget/menu/marketplace/body"
+msgstr "Zakupte si odměny z minulých akcí „Sváteční operace“."
+
+msgid "widget/menu/marketplace/header"
+msgstr "Obchod Sváteční operace"
+
+msgid "widget/menu/marketplace/title"
+msgstr "OBCHOD"
+
+msgid "widget/menu/rewards/body"
+msgstr "Seznam odměn za zvyšování úrovní sváteční atmosféry."
+
+msgid "widget/menu/rewards/header"
+msgstr "Odměny"
+
+msgid "widget/menu/rewards/title"
+msgstr "ODMĚNY"
+
+msgid "widget/rewardsButton/label"
+msgstr "Odměny za úroveň"
+
+msgid "widget/title"
+msgstr "Sváteční atmosféra"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "PŘEJMENOVAT"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "Můžete si vybrat a uložit nové jméno své vesničky nebo si uložte původní jméno."
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "Měnění jména vaší vesničky"
+
+msgid "widgetTooltip/level"
+msgstr "Úroveň atmosféry"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints}–{finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "Body atmosféry"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "Úroveň sváteční atmosféry"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "Zvyšujte úroveň sváteční atmosféry, abyste získali hodnotné odměny."

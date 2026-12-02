@@ -1,4 +1,4 @@
-import { B as s, Nn as e, R as a } from "./lib.js";
+import { Nn as s, U as e, V as a } from "./lib.js";
 var i = (function (s) {
     return (
       (s.Big = "big"),
@@ -34,8 +34,8 @@ var i = (function (s) {
   d = "randomNationalBrochure",
   v = "randomNationalGuide",
   _ = "randomNationalCrewBook",
-  B = "crewSkins",
-  S = "goodies",
+  S = "crewSkins",
+  B = "goodies",
   f = "groups",
   k = "dossier_badge",
   y = "dossier_achievement",
@@ -82,54 +82,54 @@ var i = (function (s) {
         return s;
     }
   },
-  M = (s, a = "s180x135") => {
-    const { name: i, isRent: M, icon: W, id: D, value: H } = s;
+  M = (e, a = "s180x135") => {
+    const { name: i, isRent: M, icon: U, id: V, value: W } = e;
     switch (i) {
       case u:
         return M
           ? `R.images.gui.maps.icons.quests.bonuses.${a}.vehicles_rent`
-          : W && e.resolve("images").has(`R.images.gui.maps.shop.vehicles.${j(a)}.${W}`)
-            ? `R.images.gui.maps.shop.vehicles.${j(a)}.${W}`
+          : U && s.resolve("images").has(`R.images.gui.maps.shop.vehicles.${j(a)}.${U}`)
+            ? `R.images.gui.maps.shop.vehicles.${j(a)}.${U}`
             : `R.images.gui.maps.icons.quests.bonuses.${a}.vehicles`;
       case n:
-        return e.resolve("images").has(`quests.bonuses.${a}.${W}_${D}`)
-          ? `R.images.gui.maps.icons.quests.bonuses.${a}.${W}_${D}`
-          : `R.images.gui.maps.icons.quests.bonuses.${a}.${W}`;
+        return s.resolve("images").has(`quests.bonuses.${a}.${U}_${V}`)
+          ? `R.images.gui.maps.icons.quests.bonuses.${a}.${U}_${V}`
+          : `R.images.gui.maps.icons.quests.bonuses.${a}.${U}`;
       case c:
-        return e.resolve("images").has(`R.images.gui.maps.vehicles.attachments.${a}.${W}`)
-          ? `R.images.gui.maps.vehicles.attachments.${a}.${W}`
+        return s.resolve("images").has(`R.images.gui.maps.vehicles.attachments.${a}.${U}`)
+          ? `R.images.gui.maps.vehicles.attachments.${a}.${U}`
           : `R.images.gui.maps.icons.quests.bonuses.${a}.${i}`;
       case t:
-        return e.resolve("images").has(`R.images.gui.maps.icons.quests.bonuses.${a}.${W}`)
-          ? `R.images.gui.maps.icons.quests.bonuses.${a}.${W}`
+        return s.resolve("images").has(`R.images.gui.maps.icons.quests.bonuses.${a}.${U}`)
+          ? `R.images.gui.maps.icons.quests.bonuses.${a}.${U}`
           : `R.images.gui.maps.icons.quests.bonuses.${a}.attachmentsSet`;
       case o:
       case r:
       case m:
       case g:
       case $:
-        return `R.images.gui.maps.icons.quests.bonuses.${a}.${W}`;
+        return `R.images.gui.maps.icons.quests.bonuses.${a}.${U}`;
       case l:
       case p:
       case b:
       case x:
-        return `R.images.gui.maps.icons.blueprints.fragment.${a}.${W}`;
+        return `R.images.gui.maps.icons.blueprints.fragment.${a}.${U}`;
       case R:
       case h:
-        return `R.images.gui.maps.icons.quests.bonuses.${a}.${W}`;
+        return `R.images.gui.maps.icons.quests.bonuses.${a}.${U}`;
       case q:
       case d:
       case v:
       case _:
-        return `R.images.gui.maps.icons.crewBooks.books.${a}.${W}`;
-      case B:
+        return `R.images.gui.maps.icons.crewBooks.books.${a}.${U}`;
       case S:
+      case B:
       case f:
-        return `R.images.gui.maps.icons.quests.bonuses.${a}.${W}`;
+        return `R.images.gui.maps.icons.quests.bonuses.${a}.${U}`;
       case k:
-        return `R.images.gui.maps.icons.quests.bonuses.badges.${G(a)}.${W}`;
+        return `R.images.gui.maps.icons.quests.bonuses.badges.${G(a)}.${U}`;
       case y:
-        return `R.images.gui.maps.icons.achievement.${G(a)}.${W}`;
+        return `R.images.gui.maps.icons.achievement.${G(a)}.${U}`;
       case T:
       case w:
         return `R.images.gui.maps.icons.quests.bonuses.${a}.exp`;
@@ -144,39 +144,39 @@ var i = (function (s) {
         return `R.images.gui.maps.icons.quests.bonuses.${a}.freeXP`;
       case X:
       case A:
-        return e.resolve("images").has(`R.images.gui.maps.icons.quests.bonuses.${a}.${W}_${H}`)
-          ? `R.images.gui.maps.icons.quests.bonuses.${a}.${W}_${H}`
-          : `R.images.gui.maps.icons.quests.bonuses.${a}.${W}`;
+        return s.resolve("images").has(`R.images.gui.maps.icons.quests.bonuses.${a}.${U}_${W}`)
+          ? `R.images.gui.maps.icons.quests.bonuses.${a}.${U}_${W}`
+          : `R.images.gui.maps.icons.quests.bonuses.${a}.${U}`;
       case z:
         return `R.images.gui.maps.icons.quests.bonuses.${a}.vehicles`;
       case L:
         return `R.images.gui.maps.icons.quests.bonuses.${a}.style_3d`;
       case C:
-        return e.resolve("images").has(`R.images.gui.maps.icons.quests.bonuses.${a}.${W}`)
-          ? `R.images.gui.maps.icons.quests.bonuses.${a}.${W}`
+        return s.resolve("images").has(`R.images.gui.maps.icons.quests.bonuses.${a}.${U}`)
+          ? `R.images.gui.maps.icons.quests.bonuses.${a}.${U}`
           : `R.images.gui.maps.icons.quests.bonuses.${a}.lootBox_default`;
       case I:
-        return `R.images.gui.maps.icons.collectionItems.${G(a)}.${W}`;
+        return `R.images.gui.maps.icons.collectionItems.${G(a)}.${U}`;
       default:
-        return `R.images.gui.maps.icons.quests.bonuses.${a}.${W}`;
+        return `R.images.gui.maps.icons.quests.bonuses.${a}.${U}`;
     }
   };
-function W({ size: s, name: i, special: u }) {
-  let n = s;
+function U({ size: e, name: i, special: u }) {
+  let n = e;
   return (
-    "s360x270" === s && (n = "s400x300"),
+    "s360x270" === e && (n = "s400x300"),
     i === c
-      ? e.resolve("images").readOrEmpty(`customization.rarity.glowWithSign.${s}.${u}`)
-      : e.resolve("images").readOrEmpty(`quests.bonuses.${n}.${a(u)}_overlay`)
+      ? s.resolve("images").readOrEmpty(`customization.rarity.glowWithSign.${e}.${u}`)
+      : s.resolve("images").readOrEmpty(`quests.bonuses.${n}.${a(u)}_overlay`)
   );
 }
-var D = ["small", "big"],
-  H = (e, a) => {
-    if (void 0 === a || !D.includes(e)) return null;
+var V = ["small", "big"],
+  W = (s, a) => {
+    if (void 0 === a || !V.includes(s)) return null;
     switch (a) {
-      case s.BATTLE_BOOSTER:
-      case s.BATTLE_BOOSTER_REPLACE:
+      case e.BATTLE_BOOSTER:
+      case e.BATTLE_BOOSTER_REPLACE:
         return "battleBooster";
     }
   };
-export { M as i, H as n, W as r, i as t };
+export { M as i, W as n, U as r, i as t };

@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=2; plural=(n != 1);"
 
 msgid "notifications/count"
-msgstr "{count}×"
+msgstr "{{count}}×"
 
 msgid "notifications/manualClaim/button"
 msgstr "Revendică recompense"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Selectare"
 
 msgid "notifications/selectVehicles/title"
-msgstr "Vehicul disponibil pentru anii\nde serviciu"
+msgstr "Vehicul disponibil pentru ani de serviciu"
 
 msgid "notifications/tokens/button"
 msgstr "Spre Magazin"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "Recepționat!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Schimbă jetoane contra recompense în Magazin."
+msgstr "Schimbă jetoane contra recompense în Magazin"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "Vezi în Garaj"
@@ -40,20 +40,17 @@ msgstr "Vezi în Garaj"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "Spre Magazin"
 
-msgid "rewardsView/info"
-msgstr "Mai multe despre grade"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "Mai multe recompense!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "Mai multe recompense! ({count})"
+msgstr "Mai multe recompense! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}} vehicul disponibil pentru ani de serviciu"
 
-msgid "rewardsView/selection/received"
-msgstr "RECOMPENSĂ PRIMITĂ"
+msgid "rewardsView/subTitle/info"
+msgstr "Ai petrecut deja ceva timp pe câmpul de luptă, iar noi ne bucurăm să te avem alături de noi. Pentru a sărbători parcursul tău de până acum, ți-am pregătit câteva recompense, doar pentru tine. Bucură-te de ele și îți urăm parte de multe alte bătălii epice, vehicule puternice și momente captivante de acum înainte. Baftă în lupte!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "Ai primit de asemenea:"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "LEGENDĂ"
 
 msgid "rewardsView/subTitle/text"
-msgstr "GRADUL {rank} ATINS"
+msgstr "GRADUL {{rank}} OBȚINUT"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "BINE AI VENIT ÎN WORLD OF TANKS!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "AN DE SERVICIU"
+msgstr[1] "ANI DE SERVICIU"
+msgstr[2] "ANI DE SERVICIU"
 
 msgid "rewardsView/textButton/select"
 msgstr "Selectare"
@@ -85,8 +91,14 @@ msgstr "Selectare"
 msgid "rewardsView/title"
 msgstr "FELICITĂRI!"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "Spre selecția ramurii!"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "%(count)s×"
+msgstr "{{count}}×"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "Spre recompense!"
 
 msgid "specialItem/body"
 msgstr "Se acordă pentru meritele în luptă. La încheierea evenimentului, toate jetoanele rămase vor fi eliminate."
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10–14 ani"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 ani"
+msgstr "15+ ani"
+
+msgid "tooltip/umg/description/main"
+msgstr "Revendică recompense anuale în funcție de anii de serviciu, inclusiv jetoane, articole valoroase în joc și un antitanc german nou-nouț din generația VII: Jagdpanzer 7 Pfanne."
+
+msgid "tooltip/umg/inactive/text"
+msgstr "Revendicarea este indisponibilă când te afli în pluton, în coada pentru intrarea în luptă, în personalizarea vehiculului sau într-o cameră de antrenament."
+
+msgid "tooltip/umg/title"
+msgstr "Recompensa bine-meritată"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "Un tanc ușor legendar cu manevrabilitate grozavă. Vehiculul provoacă daune decente per minut și are tun cu unghiuri verticale bune, ceea ce îi permite să profite în lupte de neregularitățile terenului."
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "Acest vehicul este înarmat cu un tun de mare calibru și are blindaj bun, însă acest lucru îi afectează dinamica și manevrabilitatea. Tancul este destul de masiv, fiind, astfel, foarte eficient la coliziunea cu vehicule slab blindate."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "Acest tanc mediu cu mobilitate moderată se mândrește cu un tun puternic, care are un unghi maxim de declinație bun și poate penetra blindajul frontal al celor mai puternici adversari."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "Acest tanc ușor agil dispune de o casetă unică cu patru proiectile și reîncărcare rapidă. Mobilitatea sa excepțională și capacitatea a provoca daune mari îl fac perfect pentru tactici de tip lovește-și-fugi."
 
 msgid "vehicle/R160_T_50_2"
 msgstr "Tanc ușor, perfect pentru recunoașterea activă în toate etapele luptei. Silueta sa mică și viteza mare îi permit să evite a fi lovit, lucru de mare importanță, având în vedere puterea sa de foc modestă."

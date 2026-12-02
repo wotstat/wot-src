@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "added/attachment"
+msgstr "3D-Aufsätze hinzugefügt:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Aufträge für 5× EP hinzugefügt: %(amount)s"
+
+msgid "added/credits"
+msgstr "Kreditpunkte: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Umschulungsbefehle hinzugefügt: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Aufträge für 3× Besatzungs-EP hinzugefügt: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Anleihen: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Währungen hinzugefügt:"
+
+msgid "added/emblem"
+msgstr "Wappen „%(element_name)s“ hinzugefügt"
+
+msgid "added/equipment"
+msgstr "Zubehör hinzugefügt:"
+
+msgid "added/gold"
+msgstr "Gold: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Schriftzug „%(element_name)s“ hinzugefügt"
+
+msgid "added/medal"
+msgstr "Medaille „%(element_name)s“ hinzugefügt"
+
+msgid "added/pm_token"
+msgstr "Auftragsreihe hinzugefügt"
+
+msgid "added/premium"
+msgstr "WoT-Premium-Spielzeit hinzugefügt: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Premiumfahrzeuge hinzugefügt:"
+
+msgid "added/projectionDecal"
+msgstr "Dekor „%(element_name)s“ hinzugefügt"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (für %(days)s Tage)"
+
+msgid "added/slots"
+msgstr "Stellplätze hinzugefügt:"
+
+msgid "added/style"
+msgstr "2D-Stil „%(element_name)s“ hinzugefügt:"
+
+msgid "added/universalManual"
+msgstr "Universelle Handbücher hinzugefügt: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Fahrzeuge hinzugefügt:"
+
+msgid "added/vehiclesRented"
+msgstr "Premiumfahrzeuge zur Miete hinzugefügt:"
+
+msgid "addedCollector/badge"
+msgstr "%(element_name)s hinzugefügt"
+
+msgid "addedCollector/medal"
+msgstr "Medaille „%(element_name)s“ hinzugefügt"
+
+msgid "addedCollector/stripe"
+msgstr "Banner „%(element_name)s“ hinzugefügt"
+
+msgid "additionReward/title"
+msgstr "Auch erhalten:"
+
+msgid "awardNameTemplate/badge"
+msgstr "„{name}“"
+
+msgid "awardNameTemplate/medal"
+msgstr "Medaille „{name}“"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Banner „{name}“"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Auch erhalten:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Verstanden!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Auftragsreihe"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "BELOHNUNGEN ERHALTEN!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Mehr Belohnungen!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "BONUSBELOHNUNG"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}PREMIUMFAHRZEUGE{gold_Close}&nbsp;ERHALTEN!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Verstanden!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Mehr Belohnungen!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Mehr Fahrzeuge!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Anderen Zweig wählen"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Zum Nachschub"
+
+msgid "awards/branchReward/title"
+msgstr "ZWEIG ERHALTEN!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Verstanden!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Mehr Belohnungen!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "GLÜCKWUNSCH"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "SIE SIND EIN {gold_Open}SAMMLER{gold_Close}!"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Sie haben alle Fahrzeuge der Stufen VI–X erforscht und gekauft – wirklich eine beeindruckende Leistung. Ihre Leidenschaft und Hingabe zum Spiel sind bemerkenswert. Als Zeichen unserer Anerkennung verleihen wir Ihnen den Titel „Sammler“. Tragen Sie ihn mit Stolz, Sie haben es sich verdient!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "WÄHLEN SIE EINEN ZWEIG, DEN SIE ERHALTEN WOLLEN"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Zweig:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Wählen Sie zum Erhalten einen Zweig des Forschungsbaums"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Belohnung abholen"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Alle verfügbaren Fahrzeuge dieser Nation sind bereits in Ihrer Garage."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "BELOHNUNG ABHOLEN"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Klicken Sie, um mehr über das Event zu erfahren."
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Später auswählen"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Sie erhalten:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) Fahrzeug"
+msgstr[1] "%(value) Fahrzeuge"
+msgstr[2] "%(value) Fahrzeuge"
+
+msgid "branchSelection/title"
+msgstr "Ihr wohlverdienter kostenloser Zweig"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Anderen Zweig wählen"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "AUSWAHL DES ZWEIGS"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Sie besitzen bereits alle Fahrzeuge dieser Liste."
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "WÄHLEN SIE EINEN ZWEIG, DEN SIE ERHALTEN WOLLEN"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Zubehörsatz (%(count)s Teile)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Zubehörsatz:"
+
+msgid "introPage/button/confirm"
+msgstr "Belohnung abholen"
+
+msgid "introPage/button/youtube"
+msgstr "Über die Belohnung"
+
+msgid "introPage/content/section1/description"
+msgstr "Die Fahrzeuge der Stufen VI–X aus dem von Ihnen ausgewählten Zweig werden erforscht und Ihrem Konto gutgeschrieben, ausgenommen der Fahrzeuge, die Sie bereits besitzen."
+
+msgid "introPage/content/section1/title"
+msgstr "Fahrzeugzweig"
+
+msgid "introPage/content/section2/description"
+msgstr "Sie erhalten alle Module für die ausgewählten Fahrzeuge, sowie eine großzügige Menge Gefechtsressourcen."
+
+msgid "introPage/content/section2/title"
+msgstr "Gefechtsbereit"
+
+msgid "introPage/content/section3/description"
+msgstr "Wenn Sie das Spiel nach dem 3. Dezember begonnen haben, können Sie einen zusätzlichen Zweig auswählen."
+
+msgid "introPage/content/section3/title"
+msgstr "Zweig für Neulinge"
+
+msgid "introPage/deadline"
+msgstr "Holen Sie Ihre Belohnung bis zum %(datetime) ab."
+
+msgid "introPage/title"
+msgstr "DIE BELOHNUNG FÜR WOT 2.0 IST WIEDER VERFÜGBAR!"
+
+msgid "nations/china"
+msgstr "China"
+
+msgid "nations/czech"
+msgstr "Tschechoslowakei"
+
+msgid "nations/france"
+msgstr "Frankreich"
+
+msgid "nations/germany"
+msgstr "Deutschland"
+
+msgid "nations/italy"
+msgstr "Italien"
+
+msgid "nations/japan"
+msgstr "Japan"
+
+msgid "nations/poland"
+msgstr "Polen"
+
+msgid "nations/sweden"
+msgstr "Schweden"
+
+msgid "nations/uk"
+msgstr "GB"
+
+msgid "nations/usa"
+msgstr "USA"
+
+msgid "nations/ussr"
+msgstr "UdSSR"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Das Fahrzeug kann in diesem Event nicht erhalten werden."
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Stufe: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Nicht verfügbar"
+
+msgid "notification/claimButton/text"
+msgstr "Belohnung abholen"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Diese Funktion ist nicht verfügbar, wenn Sie in einem Zug, in der Warteschlange für ein Gefecht oder in einem Übungsraum sind."
+
+msgid "notification/title"
+msgstr "Holen Sie sich Ihren\nwohlverdienten kostenlosen Zweig!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Verstanden!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Zum Nachschub"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Tauschen Sie Ihre Marken im Nachschub gegen Belohnungen ein."
+
+msgid "rewardCompensation/subTitle"
+msgstr "GLÜCKWUNSCH"
+
+msgid "rewardCompensation/text"
+msgstr "Sie haben alle erforschbaren Fahrzeuge der Stufen VI–X gesammelt und damit einen unglaublichen Meilenstein erreicht. Ihre Hingabe und Leidenschaft zu diesem Spiel machen Sie zu einer wahren Legende von World of Tanks. Vielen Dank, dass Sie Teil unserer Community sind!"
+
+msgid "rewardCompensation/title"
+msgstr "EIN BEACHTLICHER ERFOLG"
+
+msgid "rewardReceived/title"
+msgstr "Belohnung erhalten"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Abbrechen"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Belohnung abholen"
+
+msgid "selectionConfirm/description"
+msgstr "Nach dem Bestätigen können Sie Ihre Auswahl nicht mehr ändern."
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "%(count) Fahrzeug aus dem Zweig mit dem Spitzenfahrzeug „%(branchName)“ abholen?"
+msgstr[1] "%(count) Fahrzeuge aus dem Zweig mit dem Spitzenfahrzeug „%(branchName)“ abholen?"
+msgstr[2] "%(count) Fahrzeuge aus dem Zweig mit dem Spitzenfahrzeug „%(branchName)“ abholen?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} befinden sich bereits in Ihrer Garage und werden nicht gutgeschrieben oder vergütet."
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} befindet sich bereits in Ihrer Garage und wird nicht gutgeschrieben oder vergütet."
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Kostenloser Zweig des Forschungsbaums"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Fügen Sie Ihrer Garage einen gesamten Zweig von Fahrzeugen der Stufen VI-X von einer Nation Ihrer Wahl hinzu, völlig kostenlos. Genießen Sie Zugang zu mächtigen Maschinen, ohne jedes Fahrzeug auf dem Weg dahin erforschen zu müssen!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Kostenloser Zweig des Forschungsbaums"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Aufträge{whiteSpanish_Close} sind {whiteSpanish_Open}bis zum %(day)s. %(month)s{whiteSpanish_Close} verfügbar"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 persönliche Reserven"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 Tage WoT-Premium-Spielzeit"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 Aufträge für 3× Besatzungs-EP"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 Aufträge für 5× EP"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Verleiht Zugang zu einer Auftragsreihe, die bei Abschluss zusätzliche Belohnungen bringt:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Auftragsreihe"
+
+msgid "tooltips/event_banner/description"
+msgstr "Holen Sie sich das größte Geschenk in der Geschichte von WoT ab, falls Sie es in Update 2.0 verpasst haben! Dazu erhalten Sie im Rahmen der wohlverdienten Belohnung einen zusätzlichen Zweig des Forschungsbaums komplett kostenlos."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Diese Funktion ist nicht verfügbar, wenn Sie in einem Zug, in der Warteschlange für ein Gefecht oder in einem Übungsraum sind."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Verbleibende Eventdauer: {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "Belohnung für WoT 2.0"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Die wohlverdiente Belohnung für dieses Jahr umfasst auch einen Forschungszweig der Stufen VI-X, verfügbar bis zum nächsten Update des Spiels."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Zeit zum Abholen des Forschungszweigs: {{timer}}"

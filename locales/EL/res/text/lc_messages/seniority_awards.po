@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=2; plural=(n != 1);"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "Παραλαβή Επάθλων"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Επιλογή"
 
 msgid "notifications/selectVehicles/title"
-msgstr "Όχημα Για Τα Χρόνια\nΥπηρεσίας Σας"
+msgstr "Διαθέσιμο Όχημα Με Βάση Τα Χρόνια Υπηρεσίας"
 
 msgid "notifications/tokens/button"
 msgstr "Εφοδιασμός"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "Έλαβα Γνώση!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Ανταλλάξτε τα Tokens σας για έπαθλα από τον Εφοδιασμό."
+msgstr "Ανταλλάξτε τα Tokens σας για έπαθλα από τον Εφοδιασμό"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "Προβολή στο Γκαράζ"
@@ -40,20 +40,17 @@ msgstr "Προβολή στο Γκαράζ"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "Εφοδιασμός"
 
-msgid "rewardsView/info"
-msgstr "Περισσότερες πληροφορίες"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "Περισσότερα Έπαθλα!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "Επιπλέον Έπαθλα! ({count})"
+msgstr "Επιπλέον Έπαθλα! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}} διαθέσιμο όχημα με βάση τα έτη υπηρεσίας σας"
 
-msgid "rewardsView/selection/received"
-msgstr "ΤΟ ΕΠΑΘΛΟ ΑΠΟΝΕΜΗΘΗΚΕ"
+msgid "rewardsView/subTitle/info"
+msgstr "Έχετε ήδη περάσει αρκετό χρόνο στο πεδίο της μάχης και χαιρόμαστε που είστε μαζί μας. Για να γιορτάσουμε την πορεία σας μέχρι τώρα, ετοιμάσαμε μερικά έπαθλα αποκλειστικά για εσάς. Αξιοποιήστε τα και ευχόμαστε να ζήσετε ακόμη περισσότερες επικές μάχες, να αποκτήσετε πανίσχυρα οχήματα και να απολαύσετε συναρπαστικές στιγμές στο μέλλον. Καλή τύχη στο πεδίο της μάχης!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "Λάβατε επίσης:"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "ΘΡΥΛΟΣ"
 
 msgid "rewardsView/subTitle/text"
-msgstr "ΕΠΙΤΕΥΞΗ ΤΟΥ ΒΑΘΜΟΥ {rank}"
+msgstr "ΕΠΙΤΕΥΞΗ ΤΟΥ ΒΑΘΜΟΥ {{rank}}"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "ΚΑΛΩΣ ΗΛΘΑΤΕ ΣΤΟ WORLD OF TANKS!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "ΕΤΟΣ ΥΠΗΡΕΣΙΑΣ"
+msgstr[1] "ΕΤΗ ΥΠΗΡΕΣΙΑΣ"
+msgstr[2] "ΕΤΗ ΥΠΗΡΕΣΙΑΣ"
 
 msgid "rewardsView/textButton/select"
 msgstr "Επιλογή"
@@ -85,8 +91,14 @@ msgstr "Επιλογή"
 msgid "rewardsView/title"
 msgstr "ΣΥΓΧΑΡΗΤΗΡΙΑ!"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "Επιλογή Κλάδου Τεχνολογίας!"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "Στα Έπαθλα!"
 
 msgid "specialItem/body"
 msgstr "Απονέμονται ως επιβράβευση για τις μάχες σας. Μόλις λήξει η διοργάνωση, όλα τα εναπομείναντα Tokens θα διαγραφούν."
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10–14 έτη"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 έτη"
+msgstr "15+ έτη"
+
+msgid "tooltip/umg/description/main"
+msgstr "Διεκδικήστε τα ετήσια δώρα σας με βάση τα χρόνια υπηρεσίας σας που περιλαμβάνουν πολύτιμα αγαθά του παιχνιδιού, όπως Tokens και το ολοκαίνουριο Γερμανικό αντιαρματικό Jagdpanzer 7 Pfanne της Βαθμίδας VII."
+
+msgid "tooltip/umg/inactive/text"
+msgstr "Δεν μπορείτε να διεκδικήσετε τα ετήσια δώρα σας όταν είστε μέλος Ουλαμού, στην οθόνη προσαρμογής της εξωτερικής εμφάνισης, σε αναμονή για μάχη ή χώρο εκπαίδευσης."
+
+msgid "tooltip/umg/title"
+msgstr "Ένα Έπαθλο Που Σας Αξίζει"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "Θρυλικό ελαφρύ άρμα με εξαιρετική ευκινησία. Προκαλεί ικανοποιητική φθορά ανά λεπτό, ενώ το πυροβόλου του έχει καλές γωνίας ανόδου/καθόδου για να μπορεί να εκμεταλλεύεται τη μορφολογία του πεδίου της μάχης."
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "Ελαφρύ άρμα μάχης, εξοπλισμένο με πυροβόλο μεγάλου διαμετρήματος και σχετικά καλή θωράκιση, η οποία όμως επηρεάζει αρνητικά την ευκινησία του. Μπορεί να είναι λίγο δυσκίνητο, είναι όμως άκρως αποτελεσματικό όταν διεμβολίζει εχθρικά οχήματα με ελαφριά θωράκιση."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "Αυτό το μέσο άρμα με μέτρια ευκινησία διαθέτει ισχυρό πυροβόλο με μεγάλες γωνίες καθόδου, το οποίο μπορεί να διατρήσει ακόμη και την εμπρόσθια θωράκιση ισχυρότερων αντιπάλων."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "Αυτό το ευκίνητο ελαφρύ άρμα διαθέτει έναν μοναδικό γεμιστήρα τεσσάρων βλημάτων με γρήγορη επαναγέμιση. Η εξαιρετική ευκινησία του και η υψηλή φθορά που προκαλεί το καθιστούν ιδανικό για τακτικές αιφνιδιαστικών επιθέσεων."
 
 msgid "vehicle/R160_T_50_2"
 msgstr "Ελαφρύ άρμα μάχης, ιδανικό για εντοπισμό εχθρικών οχημάτων σε κάθε φάση της μάχης. Το μικρό του μέγεθος και η μεγάλη του ταχύτητα το βοηθούν να αποφεύγει τις εχθρικές βολές και να επιβιώνει στη μάχη."

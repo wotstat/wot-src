@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "added/attachment"
+msgstr "3B ekler eklendi:"
+
+msgid "added/battle_bonus_x5"
+msgstr "x5 DP görevleri eklendi: %(amount)s"
+
+msgid "added/credits"
+msgstr "Kredi: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Yeniden Eğitim Emirleri eklendi: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "x3 Mürettebat DP'si görevleri eklendi: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Tahvil: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Para türleri eklendi:"
+
+msgid "added/emblem"
+msgstr "\"%(element_name)s\" amblemi eklendi"
+
+msgid "added/equipment"
+msgstr "Donanım eklendi:"
+
+msgid "added/gold"
+msgstr "Altın: %(amount)s"
+
+msgid "added/inscription"
+msgstr "\"%(element_name)s\" yazısı eklendi"
+
+msgid "added/medal"
+msgstr "\"%(element_name)s\" madalyası eklendi"
+
+msgid "added/pm_token"
+msgstr "Görev dizisi eklendi"
+
+msgid "added/premium"
+msgstr "WoT Premium Hesap günleri eklendi: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Premium araçlar eklendi:"
+
+msgid "added/projectionDecal"
+msgstr "\"%(element_name)s\" çıkartması eklendi"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (%(days)s günlüğüne)"
+
+msgid "added/slots"
+msgstr "Yuva eklendi:"
+
+msgid "added/style"
+msgstr "\"%(element_name)s\" 2B stil eklendi"
+
+msgid "added/universalManual"
+msgstr "Genel Kılavuzlar eklendi: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Araçlar eklendi:"
+
+msgid "added/vehiclesRented"
+msgstr "Kiralık Premium araçlar eklendi:"
+
+msgid "addedCollector/badge"
+msgstr "%(element_name)s eklendi"
+
+msgid "addedCollector/medal"
+msgstr "\"%(element_name)s\" madalyası eklendi"
+
+msgid "addedCollector/stripe"
+msgstr "\"%(element_name)s\" şeridi eklendi"
+
+msgid "additionReward/title"
+msgstr "Ayrıca alınanlar:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Madalya: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Şerit: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Ayrıca alınanlar:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Olumlu!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Görev Dizisi"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "ÖDÜLLER ALINDI!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Daha Çok Ödül!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "BONUS ÖDÜL"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}PREMİUM ARAÇLAR{gold_Close}&nbsp;ALINDI!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Olumlu!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Daha Çok Ödül!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Daha Çok Araç!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Başka Bir Hat Seçin"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Dükkâna Git"
+
+msgid "awards/branchReward/title"
+msgstr "HAT ALINDI!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Olumlu!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Daha Çok Ödül!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "TEBRİKLER"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "{gold_Open}KOLSEKSİYONCUSUNUZ!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Tüm Seviye VI-X aracı araştırıp satın aldınız. Müthiş bir başarı. Oyuna olan bağlılığınız ve tutkunuz takdiri hak ediyor. Takdirimizin ifadesi olarak size Koleksiyoncu unvanını veriyoruz. Gururla taşıyın, hak ettiniz!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "BİR HAT SEÇEREK ALIN"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Hat:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Bir Teknoloji Ağaç hattı seçerek alın"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Ödülü Alın"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Bu ülkenin alınabilecek tüm araçları zaten Garajınızda bulunuyor."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "ÖDÜLÜ ALIN"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Etkinlik hakkında daha fazla bilgi için tıklayın"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Daha Sonra Seç"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Şunları alacaksınız:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) araç"
+msgstr[1] "%(value) araç"
+msgstr[2] "%(value) araç"
+
+msgid "branchSelection/title"
+msgstr "Hak Ettiğiniz Ücretsiz Hat"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Başka Bir Hat Seçin"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "HAT SEÇİMİ"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Bu listedeki tüm araçlara zaten sahipsiniz"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "BİR HAT SEÇEREK ALIN"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Donanım Seti (%(count)s parça)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Donanım Seti:"
+
+msgid "introPage/button/confirm"
+msgstr "Ödülü Alın"
+
+msgid "introPage/button/youtube"
+msgstr "Ödül Hakkında"
+
+msgid "introPage/content/section1/description"
+msgstr "Seçtiğiniz hatta sahip olduklarınız hariç diğer Seviye VI-X araçlar araştırılıp hesabınıza eklenecek."
+
+msgid "introPage/content/section1/title"
+msgstr "Teknoloji Hattı"
+
+msgid "introPage/content/section2/description"
+msgstr "Seçili araçlarınızın tüm parçalarının yanı sıra zengin savaş kaynakları ikmali alacaksınız."
+
+msgid "introPage/content/section2/title"
+msgstr "Savaşa Hazır"
+
+msgid "introPage/content/section3/description"
+msgstr "Oyuna 3 Aralık'tan sonra katıldıysanız, almak için ek bir hat seçebilirsiniz."
+
+msgid "introPage/content/section3/title"
+msgstr "Yeni Gelenler İçin Hat"
+
+msgid "introPage/deadline"
+msgstr "Ödülü %(datetime) tarihine kadar alın"
+
+msgid "introPage/title"
+msgstr "WOT 2.0 ÖDÜLÜ DÖNDÜ!"
+
+msgid "nations/china"
+msgstr "Çin"
+
+msgid "nations/czech"
+msgstr "Çekoslovakya"
+
+msgid "nations/france"
+msgstr "Fransa"
+
+msgid "nations/germany"
+msgstr "Almanya"
+
+msgid "nations/italy"
+msgstr "İtalya"
+
+msgid "nations/japan"
+msgstr "Japonya"
+
+msgid "nations/poland"
+msgstr "Polonya"
+
+msgid "nations/sweden"
+msgstr "İsveç"
+
+msgid "nations/uk"
+msgstr "İngiltere"
+
+msgid "nations/usa"
+msgstr "ABD"
+
+msgid "nations/ussr"
+msgstr "SSCB"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Bu araç bu etkinlik sırasında alınamaz"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Seviye: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Geçersiz"
+
+msgid "notification/claimButton/text"
+msgstr "Ödülü Alın"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Bu özellik Takımdayken, bir savaşa katılma kuyruğunda iken veya bir eğitim odasındayken geçerli değildir."
+
+msgid "notification/title"
+msgstr "Hak Ettiğiniz\nÜcretsiz Hattınızı Alın!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Olumlu!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Dükkâna Git"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Jetonlarınızı Dükkânda ödüllerle takas edin"
+
+msgid "rewardCompensation/subTitle"
+msgstr "TEBRİKLER"
+
+msgid "rewardCompensation/text"
+msgstr "Araştırılabilir tüm Seviye VI-X aracı toplayarak inanılmaz bir kilometre taşına ulaştınız. Oyuna olan kararlılığınız ve bağlılığınız sizi gerçek bir World of Tanks efsanesine dönüştürüyor. Topluluğumuzun parçası olduğunuz için teşekkür ederiz!"
+
+msgid "rewardCompensation/title"
+msgstr "ŞHANE BİR BAŞARI"
+
+msgid "rewardReceived/title"
+msgstr "Ödül alındı"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "İptal"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Ödülü Alın"
+
+msgid "selectionConfirm/description"
+msgstr "Onayladıktan sonra seçiminizi değiştiremeyeceksiniz"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "%(branchName) hattından %(count) araç alacak mısınız?"
+msgstr[1] "%(branchName) hattından %(count) araç alacak mısınız?"
+msgstr[2] "%(branchName) hattından %(count) araç alacak mısınız?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} zaten Garajınızda bulunuyor, verilmeyecek veya telafi almayacaksınız"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} zaten Garajınızda bulunuyor, verilmeyecek veya telafi almayacaksınız"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Ücretsiz Teknoloji Ağacı Hattı"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Seçtiğiniz bir ülkeye ait Seviye VI-X araçlardan oluşan tam bir hattı Garajınıza tamamen ücretsiz olarak ekleyin. Hat üzerindeki her aracı araştırmak zorunda kalmadan daha da güçlü makinelere giden bir yol açın!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Ücretsiz Teknoloji Ağacı Hattı"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Görevler{whiteSpanish_Close} {whiteSpanish_Open}%(day)s %(month)s tarihine kadar{whiteSpanish_Close} geçerlidir"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 Kişisel Yedek"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 Günlük WoT Premium Hesap"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 Adet x3 Mürettebat DP'si Görevi"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 adet x5 DP Görevi"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Tamamladığınızda ek ödüller veren bir görev dizisine erişim hakkı sağlar."
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Görev Dizisi"
+
+msgid "tooltips/event_banner/description"
+msgstr "WoT tarihinin en büyük ödülünü 2.0 Güncellemesinde kaçırdıysanız şimdi alın! Ayrıca Hak Edilmiş Ödülünüzün parçası olarak ekstra bir Teknoloji Ağacı hattını ücretsiz olarak alabilirsiniz."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Bu özellik Takımdayken, bir savaşa katılma kuyruğunda iken, aracınızı özelleştirirken veya bir eğitim odasındayken geçerli değildir."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Etkinlik {{timer}} daha geçerli"
+
+msgid "tooltips/event_banner/title"
+msgstr "WoT 2.0 Ödülü"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Bu yılki Hak Edilmiş Ödül ayrıca bir sonraki oyun güncellemesine kadar geçerli olacak tam bir Seviye VI-X Teknoloji Ağacı hattı da içeriyor."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Teknoloji Ağacı hattı şu süreyle alınabilir: {{timer}}"

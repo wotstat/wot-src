@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "added/attachment"
+msgstr "Suteikta 3D elementų:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Suteikta x5 patirties misijų: %(amount)s"
+
+msgid "added/credits"
+msgstr "Kreditai: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Suteikta pertreniravimo įsakymų: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Sukeikta x3 įgulos patirties misijų: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Bonai: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Suteikta valiutų:"
+
+msgid "added/emblem"
+msgstr "Suteikta emblema \"%(element_name)s\""
+
+msgid "added/equipment"
+msgstr "Suteikta įrangos:"
+
+msgid "added/gold"
+msgstr "Auksas: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Suteiktas užrašas \"%(element_name)s\""
+
+msgid "added/medal"
+msgstr "Suteiktas medalis \"%(element_name)s\""
+
+msgid "added/pm_token"
+msgstr "Suteikta misijų serija"
+
+msgid "added/premium"
+msgstr "Suteikta WoT Premium paskyros dienų: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Suteikta Premium mašinų:"
+
+msgid "added/projectionDecal"
+msgstr "Suteiktas lipdukas \"%(element_name)s\""
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (%(days)s dienoms)"
+
+msgid "added/slots"
+msgstr "Suteikta vietų:"
+
+msgid "added/style"
+msgstr "Suteiktas 2D stilius \"%(element_name)s\""
+
+msgid "added/universalManual"
+msgstr "Suteikta universalių instrukcijų: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Suteikta mašinų:"
+
+msgid "added/vehiclesRented"
+msgstr "Suteikta Premium mašinų nuomų:"
+
+msgid "addedCollector/badge"
+msgstr "Suteiktas %(element_name)s"
+
+msgid "addedCollector/medal"
+msgstr "Suteiktas medalis \"%(element_name)s\""
+
+msgid "addedCollector/stripe"
+msgstr "Suteiktas dryžius \"%(element_name)s\""
+
+msgid "additionReward/title"
+msgstr "Taip pat gauta:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Medalis: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Juosta: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Taip pat gauta:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Tikrai taip!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Misijų serija"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "APDOVANOJIMAI GAUTI!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Daugiau prizų!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "PAPILDOMAS APDOVANOJIMAS"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "GAUTOS&nbsp;{gold_Open}PREMIUM MAŠINOS!{gold_Close}"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Tikrai taip!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Daugiau prizų!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Daugiau mašinų!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Pasirinkite kitą šaką"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Į parduotuvę"
+
+msgid "awards/branchReward/title"
+msgstr "ŠAKA GAUTA"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Tikrai taip!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Daugiau prizų!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "SVEIKINAME"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "JŪS ESATE {gold_Open}KOLEKCIONIERIUS!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Jūs išradote ir nusipirkote kiekvieną VI–X lygio mašiną — iš ties ypatingas pasiekimas. Mes gerbiame jūsų atsidavimą ir meilę žaidimui. Už tai mes jums suteikiame Kolekcionieriaus titulą. Nešiokite jį su pasididžiavimu — jūs nusipelnėte!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "PASIRINKITE, KURIĄ ŠAKĄ GAUSITE"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Šaka:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Pasirinkite, kurią technologijų medžio šaką norite gauti"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Gauti apdovanojimą"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Visos galimos šios nacijos mašinos jau jūsų garaže."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "GAUTI APDOVANOJIMĄ"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Paspaudę sužinosite daugiau apie renginį"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Pasirinkti vėliau"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Jūs gausite:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) mašiną"
+msgstr[1] "%(value) mašinas"
+msgstr[2] "%(value) mašinų"
+
+msgid "branchSelection/title"
+msgstr "Nemokama ir pelnyta šaka"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Pasirinkite kitą šaką"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "ŠAKOS PASIRINKIMAS"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Jūs jau turite visas mašinas iš šio sąrašo"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "PASIRINKITE, KURIĄ ŠAKĄ GAUSITE"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Įrangos komplektas (%(count)s vnt.)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Įrangos komplektas:"
+
+msgid "introPage/button/confirm"
+msgstr "Gauti apdovanojimą"
+
+msgid "introPage/button/youtube"
+msgstr "Apie apdovanojimą"
+
+msgid "introPage/content/section1/description"
+msgstr "Jūsų pasirinktos šakos VI—X lygio mašinos bus išrastos ir suteiktos jums, išskyrus tas, kurias jau turite."
+
+msgid "introPage/content/section1/title"
+msgstr "Technologijų šaka"
+
+msgid "introPage/content/section2/description"
+msgstr "Jūs gausite visus pasirinktų mašinų modulius ir gausybę kovinių resursų."
+
+msgid "introPage/content/section2/title"
+msgstr "Pasiruošęs mūšiui"
+
+msgid "introPage/content/section3/description"
+msgstr "Jei žaidimą pradėjote žaisti po gruodžio 3 dienos, galite gauti dar vieną šaką."
+
+msgid "introPage/content/section3/title"
+msgstr "Šaka naujokams"
+
+msgid "introPage/deadline"
+msgstr "Atsiimkite apdovanojimą iki %(datetime)"
+
+msgid "introPage/title"
+msgstr "WOT 2.0 APDOVANOJIMAS SUGRĮŽO!"
+
+msgid "nations/china"
+msgstr "Kinija"
+
+msgid "nations/czech"
+msgstr "Čekoslovakija"
+
+msgid "nations/france"
+msgstr "Prancūzija"
+
+msgid "nations/germany"
+msgstr "Vokietija"
+
+msgid "nations/italy"
+msgstr "Italija"
+
+msgid "nations/japan"
+msgstr "Japonija"
+
+msgid "nations/poland"
+msgstr "Lenkija"
+
+msgid "nations/sweden"
+msgstr "Švedija"
+
+msgid "nations/uk"
+msgstr "D. Britanija"
+
+msgid "nations/usa"
+msgstr "JAV"
+
+msgid "nations/ussr"
+msgstr "SSRS"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Šios mašinos negalite gauti šiame renginyje"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Lygis: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Nepasiekiama"
+
+msgid "notification/claimButton/text"
+msgstr "Gauti apdovanojimą"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Ši funkcija neveikia, jei esate būryje, laukiate mūšio pradžios ar esate treniruočių kambaryje."
+
+msgid "notification/title"
+msgstr "Atsiimkite savo\nužtarnautą technologijų šaką!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Tikrai taip!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Į parduotuvę"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Iškeiskite savo žetonus parduotuvėje"
+
+msgid "rewardCompensation/subTitle"
+msgstr "SVEIKINAME"
+
+msgid "rewardCompensation/text"
+msgstr "Jūs pasiekėte tai, kas beveik neįmanoma, ir surinkote visas išrandamas VI–X lygio mašinas. Jūsų atsidavimas žaidimui neįtikėtinas, tad jus galima vadinti tikra World of Tanks legenda. Ačiū, kad esate mūsų bendruomenės dalimi!"
+
+msgid "rewardCompensation/title"
+msgstr "NEĮTIKĖTINAS PASIEKIMAS"
+
+msgid "rewardReceived/title"
+msgstr "Apdovanojimas gautas"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Atšaukti"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Gauti apdovanojimą"
+
+msgid "selectionConfirm/description"
+msgstr "Patvirtinę negalėsite pakeisti pasirinkimo"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Atsiimti %(count) mašiną iš %(branchName) šakos?"
+msgstr[1] "Atsiimti %(count) mašinas iš %(branchName) šakos?"
+msgstr[2] "Atsiimti %(count) mašinų iš %(branchName) šakos?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} jau yra jūsų garaže, už jas negausite kompensacijos"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} jau yra jūsų garaže, už jas negausite kompensacijos"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Nemokama technologijų medžio šaka"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Pasirinkite visą nacijos mašinų šaką nuo VI iki X lygio ir ji atsiras jūsų garaže nemokamai. Atverkite kelią iki dar galingesnių mašinų be ilgos kelionės per visas ankstesnes mašinas!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Nemokama technologijų medžio šaka"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Misijos{whiteSpanish_Close} bus pasiekiamos {whiteSpanish_Open}iki %(month)s %(day)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 asmeninių rezervų"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 WoT Premium paskyros dienų"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 x3 įgulos patirties misijų"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 x5 patirties misijų"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Laidžia jums vykdyti misijų seriją, kurią įvykdę gausite daugiau daiktų:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Misijų serija"
+
+msgid "tooltips/event_banner/description"
+msgstr "Atsiimkite didžiausią prizą WoT istorijoje, jei to nepadarėte išėjus 2.0 atnaujinimui! Galėsite pasiimti dar vieną technologijų medžio šaką nemokamai, kartu su kitais Pelnyto apdovanojimo prizais."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Ši funkcija neveikia, jei esate būryje, laukiate mūšio pradžios, puošiate savo mašiną ar esate treniruočių kambaryje."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Iki renginio pabaigos liko {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "WoT 2.0 apdovanojimas"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Su šių metų užtarnautu apdovanojimu galėsite pasirinkti ir VI–X lygio technologijų medžio šaką, tai galėsite padaryti iki kito žaidimo atnaujinimo."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Technologijų medžio šakai atsiimti likęs laikas: {{timer}}"

@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "bonusName/ny_gp"
+msgstr "Geschenkmünzen"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Verwenden Sie Ressourcen, um bis zum {{date}} jeden Tag Türchen mit Geschenken zu öffnen. \nDas letzte Türchen können Sie am 31. Dezember kostenlos öffnen."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Ressourcen erhalten Sie für den Abschluss von Aufträgen und sie können täglich in Ihrem Dorf und dem Dorf Ihres besten Freundes eingesammelt oder aus großen Schachteln erhalten werden."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Nicht genug Ressourcen"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Öffnen Sie die verbleibenden Türchen des Adventskalenders bis zum {{date}} mit Ressourcen der Feiertags-Ops."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Geschenkautomatenmarke hinzugefügt"
+
+msgid "notification/ny_gp/title"
+msgstr "Geschenkmünzen hinzugefügt"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D-Aufsätze"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Zufällige Baumfarbe"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Kreditpunkte"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Gold"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Fahrzeug der Stufe VIII–X"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Zufällige Ressourcen"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Premiumfahrzeug der Stufen II–V"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Warmer Bernstein"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Bergkristall"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Reiner Smaragd"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Meteoreisen"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "WoT-Premium-Spielzeit"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Zufällige Dekoration"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "3D-Stile für Fahrzeuge der Stufen IX–X"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Große Neujahrsschachtel"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "JEDE SCHACHTEL ENTHÄLT"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Wahrscheinlichkeit auf Gegenstände von der Liste: {{@ style (color #FFE4C0)}}{{probability}} %{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Öffnen Sie {{@ style (color #FFE4C0)}} {{count}} weiteres Kalendertürchen{{/}}, um dieses Geschenk zu erhalten."
+msgstr[1] "Öffnen Sie {{@ style (color #FFE4C0)}} {{count}} weitere Kalendertürchen{{/}}, um dieses Geschenk zu erhalten."
+msgstr[2] "Öffnen Sie {{@ style (color #FFE4C0)}} {{count}} weitere Kalendertürchen{{/}}, um dieses Geschenk zu erhalten."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Geschenk nicht rechtzeitig abgeholt"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Nicht erhalten"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Erhalten Sie zum Freischalten das vorherige Geschenk aus dem Fortschritt."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Erhalten"
+
+msgid "purchaseView/cancel"
+msgstr "Abbrechen"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Ressourcen erhalten Sie für den Abschluss von Aufträgen\nund sie können täglich in Ihrem Dorf und dem Dorf Ihrer besten Freunde eingesammelt oder aus großen Schachteln erhalten werden."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Nicht genug Ressourcen"
+
+msgid "purchaseView/open"
+msgstr "Öffnen"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Zu den Schachteln"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Klicken, um zu den großen Schachteln zu gelangen"
+
+msgid "server_error"
+msgstr "Der Vorgang ist aktuell aus technischen Gründen nicht verfügbar. Bitte versuchen Sie es später erneut."

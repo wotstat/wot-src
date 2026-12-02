@@ -178,11 +178,32 @@ msgstr "Päivitä\nWoT Premium-tiliin"
 msgid "premiumQuests/heading"
 msgstr "Premium-tehtävät"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Krediittivarasto"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Vapaan kokemuksen varasto"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Tarvitaan tason X premium-vaunu"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Kultavarasto"
+
+msgid "reserveStock/premiumRequired"
+msgstr "Tarvitaan WoT Premium-tili"
+
+msgid "reserveStock/reserveFull"
+msgstr "Varasto täynnä"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Väliakaisesti pois käytöstä"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "Tarvitaan WoT Plus"
 
 msgid "temporarilyUnavailable"
 msgstr "Väliaikaisesti ei saatavilla"

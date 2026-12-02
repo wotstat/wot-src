@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=2; plural=(n != 1);"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "Obtener recompensas"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Seleccionar"
 
 msgid "notifications/selectVehicles/title"
-msgstr "Vehículo disponible por tus años\nde servicio"
+msgstr "Vehículo disponible por años de servicio"
 
 msgid "notifications/tokens/button"
 msgstr "A la tienda"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "¡Afirmativo!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Intercambia tus fichas por recompensas en la tienda."
+msgstr "Intercambia tus fichas por recompensas en la tienda"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "Ver en el garaje"
@@ -40,20 +40,17 @@ msgstr "Ver en el garaje"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "A la tienda"
 
-msgid "rewardsView/info"
-msgstr "Más información sobre los rangos"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "¡Más recompensas!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "¡Más recompensas! ({count})"
+msgstr "¡Más recompensas! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}} vehículo disponible por años de servicio"
 
-msgid "rewardsView/selection/received"
-msgstr "RECOMPENSA RECIBIDA"
+msgid "rewardsView/subTitle/info"
+msgstr "Ya has pasado un tiempo en el campo de batalla y nos alegra tenerte con nosotros. Para celebrar tu trayectoria hasta ahora, te hemos preparado varias recompensas. ¡Disfrútalas! Por muchas más batallas épicas, vehículos potentes y momentos emocionantes. ¡Buena suerte ahí fuera!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "También has recibido:"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "LEYENDA"
 
 msgid "rewardsView/subTitle/text"
-msgstr "RANGO «{rank}» ALCANZADO"
+msgstr "RANGO {{rank}} ALCANZADO"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "¡TE DAMOS LA BIENVENIDA A WORLD OF TANKS!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "AÑO DE SERVICIO"
+msgstr[1] "AÑOS DE SERVICIO"
+msgstr[2] "AÑOS DE SERVICIO"
 
 msgid "rewardsView/textButton/select"
 msgstr "Seleccionar"
@@ -85,8 +91,14 @@ msgstr "Seleccionar"
 msgid "rewardsView/title"
 msgstr "¡ENHORABUENA!"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "¡A la selección de rama!"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "¡A las recompensas!"
 
 msgid "specialItem/body"
 msgstr "Otorgadas por tus méritos en combate. Cuando acabe el evento, todas las fichas se eliminarán."
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10 a 14 años"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 años"
+msgstr "Más de 15 años"
+
+msgid "tooltip/umg/description/main"
+msgstr "Recoge tus recompensas anuales en función de tus años de servicio, que incluyen fichas, artículos valiosos del juego y el Jagdpanzer 7 Pfanne, un nuevo cazacarros alemán de nivel VII."
+
+msgid "tooltip/umg/inactive/text"
+msgstr "La recogida no está disponible si estás en un pelotón, en cola para unirte a la batalla, en proceso de personalizar tu vehículo o en una sala de entrenamiento."
+
+msgid "tooltip/umg/title"
+msgstr "Merecida recompensa"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "Un carro ligero legendario con gran maniobrabilidad. El vehículo causa una cantidad de daño por minuto decente y tiene buenos ángulos de elevación y depresión del cañón, que le permiten aprovechar las irregularidades del terreno durante la batalla."
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "Este vehículo está equipado con un cañón de gran calibre y tiene buen blindaje, aunque esto afecta a su dinámica y maniobrabilidad. El blindado es bastante macizo, así que es muy eficaz a la hora de embestir vehículos menos blindados."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "Este carro medio de movilidad moderada cuenta con un cañón potente con un buen ángulo de depresión máxima y puede penetrar el blindaje de incluso los oponentes más poderosos por la vanguardia."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "Este carro ligero de alta agilidad dispone de un cargador exclusivo de cuatro proyectiles de recarga rápida. Su movilidad excepcional y su valor de daño considerable lo hacen perfecto para tácticas de guerrilla."
 
 msgid "vehicle/R160_T_50_2"
 msgstr "Un carro ligero perfecto para el reconocimiento activo en cualquier fase de la batalla. Su pequeña silueta y alta velocidad le permiten evitar los golpes, lo que resulta indispensable en vista de su modesta potencia de fuego."

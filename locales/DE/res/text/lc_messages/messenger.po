@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Kreditpunkte- und Gold-Reserven geöffnet!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Die Reserve ist geöffnet!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Auktion"
 
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Jubiläumsmünzen erhalten"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Freie Erfahrung erhalten"
+msgstr "Freie Erfahrung verdient"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Gold erhalten"
+msgstr "Gold verdient"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Auszeichnung „Held unserer Zeit“"
@@ -2541,6 +2544,9 @@ msgstr "Ihre Festung hat die Neurtralität erklärt.\nAndere Clans können Sie n
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s Einheiten Industrieressource wurden im Lager der Kommandozentrale eingelagert."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Ihre Freie-EP-Reserve ist voll. Sie können keine weiteren Freien EP mehr ansammeln."
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Zum Event gehen"

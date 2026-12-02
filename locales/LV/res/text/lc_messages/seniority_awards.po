@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "Saņemt Balvas"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Izvēlēties"
 
 msgid "notifications/selectVehicles/title"
-msgstr "Tanks pieejams par\nKalpošanas gadiem"
+msgstr "Tanks pieejams par darbības gadiem"
 
 msgid "notifications/tokens/button"
 msgstr "Uz Veikalu"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "Sapratu!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Iemainiet jūsu Tokenus pret balvām Veikalā."
+msgstr "Apmaini savus Tokenus pret balvām veikalā."
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "Skatīt Garāžā"
@@ -40,20 +40,17 @@ msgstr "Skatīt Garāžā"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "Uz Veikalu"
 
-msgid "rewardsView/info"
-msgstr "Vairāk par rangiem"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "Vairāk Balvas!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "Vairāk atlīdzību! ({count})"
+msgstr "Vairāk atlīdzību! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}} tanks pieejams par kalpošanas gadiem"
 
-msgid "rewardsView/selection/received"
-msgstr "BALVA SAŅEMTA"
+msgid "rewardsView/subTitle/info"
+msgstr "Tu jau kādu laiku esi pavadījis kaujas laukā, un mēs priecājamies, ka esi kopā ar mums. Lai atzīmētu tavu līdzšinējo ceļojumu, esam sagatavojuši dažas balvas tieši tev. Izbaudi tās, un lai priekšā vēl daudz episku kauju, jaudīgu tanku un aizraujošu mirkļu. Vēlam veiksmi kaujas laukā!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "Jūs arī saņēmāt:"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "LEĢENDA"
 
 msgid "rewardsView/subTitle/text"
-msgstr "{rank} RANGS IEGŪTS"
+msgstr "{{rank}} RANGS SASNIEGTS"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "LAIPNI LŪGTI WORLD OF TANKS PASAULĒ!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "DIENESTA GADS"
+msgstr[1] "DIENESTA GADS"
+msgstr[2] "DIENESTA GADS"
 
 msgid "rewardsView/textButton/select"
 msgstr "Izvēlēties"
@@ -85,8 +91,14 @@ msgstr "Izvēlēties"
 msgid "rewardsView/title"
 msgstr "APSVEICAM!"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "Uz zara izvēli!"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "Uz atlīdzībām!"
 
 msgid "specialItem/body"
 msgstr "Apbalvots par kaujas nopelniem. Pēc pasākuma beigām, visi atlikušie Tokeni tiks noņemti."
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10-14 gadi"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 gadi"
+msgstr "Vairāk nekā 15 gadi"
+
+msgid "tooltip/umg/description/main"
+msgstr "Saņemiet Ikgadējās balvas, kas balstītas uz jūsu dienesta gadu skaitu, tostarp Tokenus, vērtīgus spēles priekšmetus un pavisam jaunu VII līmeņa vācu Tanku Iznīcinātāju—Jagdpanzer 7 Pfanne."
+
+msgid "tooltip/umg/inactive/text"
+msgstr "Saņemšana nav pieejama, ja atrodaties Vadā, gaidīšanas rindā uz kauju, pielāgojat savu tanku vai atrodaties treniņtelpā."
+
+msgid "tooltip/umg/title"
+msgstr "Labi pelnīta balva"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "Leģendārs vieglais tanks ar lielisku manevrēšanas spēju. Tanks rada pienācīgus bojājumus minūtē, un tam ir labi pazemināšanas un pacelšanas leņķi, kas ļauj cīņā izmantot reljefa nelīdzenumus."
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "Šis tanks ir bruņots ar augsta kalibra ieroci, un tam ir jaukas bruņas, lai gan tas ietekmē tā dinamiku un manevrētspēju. Tanks ir nedaudz neveikls, kas padara to ārkārtīgi efektīvu, taranējot viegli bruņotus tankus."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "Šis vidējais tanks ar vidēju mobilitāti ir aprīkots ar jaudīgu lielgabalu, kam ir labs maksimālais nolieces leņķis un kas spēj caursist pat visspēcīgāko pretinieku frontālās bruņas."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "Šim veiklajam vieglajam tankam ir unikāla četru šāviņu magazīna ar īsu pārlādēšanas laiku. Tā izcilā mobilitāte un iespaidīgā spēja nodarīt bojājumus padara to ideāli piemērotu Sit-un-mūc taktikai."
 
 msgid "vehicle/R160_T_50_2"
 msgstr "Viegls tanks, kas lieliski piemērots aktīvai izlūkošanai visos kaujas posmos. Tā mazais siluets un lielais ātrums ļauj izvairīties no šāvieniem, kas ir ārkārtīgi svarīgi, ņemot vērā tā pieticīgo uguns spēku."

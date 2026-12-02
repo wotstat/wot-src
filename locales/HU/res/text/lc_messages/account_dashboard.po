@@ -178,11 +178,32 @@ msgstr "Válts\nWoT prémium fiókra"
 msgid "premiumQuests/heading"
 msgstr "Prémium küldetések"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Kredit tartalék"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Szabad XP-tartalék"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "X-es szintű prémium jármű szükséges"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Aranytartalék"
+
+msgid "reserveStock/premiumRequired"
+msgstr "WoT prémium fiók szükséges"
+
+msgid "reserveStock/reserveFull"
+msgstr "A tartalék megtelt"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Átmenetileg nem érhető el"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "WoT plusz szükséges"
 
 msgid "temporarilyUnavailable"
 msgstr "Átmenetileg nem elérhető"

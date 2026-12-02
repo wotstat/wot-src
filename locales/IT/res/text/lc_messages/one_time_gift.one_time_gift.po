@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "added/attachment"
+msgstr "Accessori 3D aggiunti:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Missioni Exp x5 aggiunte: %(amount)s"
+
+msgid "added/credits"
+msgstr "Crediti: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Ordini di riaddestramento aggiunti: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Missioni Exp dell'equipaggio x3 aggiunte: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Titoli: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Valute aggiunte:"
+
+msgid "added/emblem"
+msgstr "Emblema \"%(element_name)s\" aggiunto"
+
+msgid "added/equipment"
+msgstr "Equipaggiamento aggiunto:"
+
+msgid "added/gold"
+msgstr "Oro: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Inscrizione \"%(element_name)s\" aggiunta"
+
+msgid "added/medal"
+msgstr "Medaglia \"%(element_name)s\" aggiunta"
+
+msgid "added/pm_token"
+msgstr "Serie di missioni aggiunta"
+
+msgid "added/premium"
+msgstr "Giorni di account Premium WoT aggiunti: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Veicoli Premium aggiunti:"
+
+msgid "added/projectionDecal"
+msgstr "Decalcomania \"%(element_name)s\" aggiunta"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (per %(days)s giorni)"
+
+msgid "added/slots"
+msgstr "Spazi aggiunti:"
+
+msgid "added/style"
+msgstr "Stile 2D \"%(element_name)s\" aggiunto"
+
+msgid "added/universalManual"
+msgstr "Manuali universali aggiunti: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Veicoli aggiunti:"
+
+msgid "added/vehiclesRented"
+msgstr "Veicoli Premium aggiunti in noleggio:"
+
+msgid "addedCollector/badge"
+msgstr "%(element_name)s aggiunto"
+
+msgid "addedCollector/medal"
+msgstr "Medaglia \"%(element_name)s\" aggiunta"
+
+msgid "addedCollector/stripe"
+msgstr "Stendardo \"%(element_name)s\" aggiunto"
+
+msgid "additionReward/title"
+msgstr "Ricevuto anche:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Medaglia: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Stendardo: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Ricevuto anche:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Affermativo!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Serie di missioni"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "RICOMPENSE RICEVUTE!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Più ricompense!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "RICOMPENSA BONUS"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}VEICOLI PREMIUM{gold_Close}&nbsp;RICEVUTI!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Affermativo!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Più ricompense!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Più veicoli!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Seleziona un altro ramo"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Alla Fabbrica"
+
+msgid "awards/branchReward/title"
+msgstr "RAMO RICEVUTO!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Affermativo!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Più ricompense!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "CONGRATULAZIONI"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "SEI UN {gold_Open}COLLEZIONISTA!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Hai ricercato e acquistato tutti i veicoli di livello VI–X, un'impresa davvero notevole! Il tuo entusiasmo e la tua passione verso il gioco sono encomiabili. In segno di riconoscenza, ti conferiamo il titolo di Collezionista. Portalo con orgoglio, te lo sei meritato!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "SELEZIONA IL RAMO DA RICEVERE"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Ramo:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Seleziona un ramo dell'Albero tecnologico da ricevere"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Reclama ricompensa"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Tutti i veicoli disponibili di questa nazione sono già presenti nella tua Officina."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "RECLAMA RICOMPENSA"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Clicca per scoprire di più sull'evento"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Seleziona più tardi"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Riceverai:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) veicolo"
+msgstr[1] "%(value) veicoli"
+msgstr[2] "%(value) veicoli"
+
+msgid "branchSelection/title"
+msgstr "Il tuo ramo gratuito della Meritata ricompensa"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Seleziona un altro ramo"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "SELEZIONE RAMO"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Possiedi già tutti i veicoli di questa lista"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "SELEZIONA IL RAMO DA RICEVERE"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Set di equipaggiamenti (%(count)s articoli)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Set di equipaggiamenti:"
+
+msgid "introPage/button/confirm"
+msgstr "Reclama ricompensa"
+
+msgid "introPage/button/youtube"
+msgstr "Informazioni sulla ricompensa"
+
+msgid "introPage/content/section1/description"
+msgstr "I veicoli di livello VI–X del ramo che hai selezionato saranno ricercati e accreditati sul tuo account, ad eccezione di quelli che già possiedi."
+
+msgid "introPage/content/section1/title"
+msgstr "Ramo tecnologico"
+
+msgid "introPage/content/section2/description"
+msgstr "Riceverai tutti i moduli per i veicoli che hai selezionato, insieme a un generoso rifornimento di risorse di battaglia."
+
+msgid "introPage/content/section2/title"
+msgstr "Pronto per la battaglia"
+
+msgid "introPage/content/section3/description"
+msgstr "Se sei arrivato nel gioco dopo il 3 dicembre, puoi selezione un ramo aggiuntivo da ricevere."
+
+msgid "introPage/content/section3/title"
+msgstr "Ramo per nuovi arrivati"
+
+msgid "introPage/deadline"
+msgstr "Reclama la ricompensa entro %(datetime)"
+
+msgid "introPage/title"
+msgstr "È TORNATA LA RICOMPENSA DI WOT 2.0!"
+
+msgid "nations/china"
+msgstr "Cina"
+
+msgid "nations/czech"
+msgstr "Cecoslovacchia"
+
+msgid "nations/france"
+msgstr "Francia"
+
+msgid "nations/germany"
+msgstr "Germania"
+
+msgid "nations/italy"
+msgstr "Italia"
+
+msgid "nations/japan"
+msgstr "Giappone"
+
+msgid "nations/poland"
+msgstr "Polonia"
+
+msgid "nations/sweden"
+msgstr "Svezia"
+
+msgid "nations/uk"
+msgstr "U.K."
+
+msgid "nations/usa"
+msgstr "U.S.A."
+
+msgid "nations/ussr"
+msgstr "U.R.S.S."
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Questo veicolo non può essere ricevuto durante questo evento"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Livello: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Indisponibile"
+
+msgid "notification/claimButton/text"
+msgstr "Reclama ricompensa"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Questa funzionalità non è disponibile mentre ti trovi in Plotone, in coda per unirti a una battaglia o in una Stanza d'Addestramento."
+
+msgid "notification/title"
+msgstr "Reclama il tuo\nMeritato ramo gratuito!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Affermativo!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Alla Fabbrica"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Scambia i tuoi Gettoni con delle ricompense nella Fabbrica"
+
+msgid "rewardCompensation/subTitle"
+msgstr "CONGRATULAZIONI"
+
+msgid "rewardCompensation/text"
+msgstr "Hai raggiunto un traguardo incredibile collezionando ogni veicolo ricercabile di livello VI–X. Dedizione e impegno nel gioco ti rendono una vera leggenda di World of Tanks. Grazie per essere parte della nostra community!"
+
+msgid "rewardCompensation/title"
+msgstr "UN TRAGUARDO STRAORDINARIO"
+
+msgid "rewardReceived/title"
+msgstr "Ricompensa ricevuta"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Annulla"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Reclama ricompensa"
+
+msgid "selectionConfirm/description"
+msgstr "Dopo la conferma, non potrai più cambiare la tua scelta"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Reclamare %(count) veicolo del ramo %(branchName)?"
+msgstr[1] "Reclamare %(count) veicoli del ramo %(branchName)?"
+msgstr[2] "Reclamare %(count) veicoli del ramo %(branchName)?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} sono già presenti nella tua Officina, pertanto non ti saranno assegnati né compensati"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} è già presente nella tua Officina, pertanto non ti sarà assegnato né compensato"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Ramo dell'Albero tecnologico gratuito"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Aggiungi alla tua Officina un intero ramo di veicoli, dal livello VI al livello X, di una nazione a tua scelta, completamente gratis. Apriti la strada verso corazzati ancora più potenti senza dover ricercare ogni veicolo lungo il percorso!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Ramo dell'Albero tecnologico gratuito"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "Le {whiteSpanish_Open}missioni{whiteSpanish_Close} sono disponibili {whiteSpanish_Open}fino al %(day)s %(month)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 Riserve personali"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 giorni di account Premium WoT"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 missioni Exp dell'equipaggio x3"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 missioni Exp x5"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Garantisce l'accesso a una serie di missioni con ricompense aggiuntive in palio:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Serie di missioni"
+
+msgid "tooltips/event_banner/description"
+msgstr "Se te la sei persa durante l'aggiornamento 2.0, reclama la più grande ricompensa nella storia di WoT! Puoi anche reclamare gratuitamente un altro ramo dell'Albero tecnologico come parte della Meritata ricompensa."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Questa funzionalità non è disponibile mentre ti trovi in Plotone, in coda per unirti a una battaglia, in una Stanza d'Addestramento o stai personalizzando il tuo veicolo."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Evento disponibile per {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "Ricompensa di WoT 2.0"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "La Meritata ricompensa di quest'anno include anche un intero ramo dell'Albero tecnologico, dal livello VI al livello X, disponibile fino al prossimo aggiornamento di gioco."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Il ramo dell'Albero tecnologico può essere reclamato per: {{timer}}"

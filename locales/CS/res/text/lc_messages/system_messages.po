@@ -1858,6 +1858,15 @@ msgstr "Přeprava úspěšně dokončena. %(res)s průmyslových zdrojů bylo p�
 msgid "fortification/vacationSet"
 msgstr "Opevnění udržuje neutralitu %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Hromadění volných zkušeností bylo pozastaveno."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Rezerva volných zkušeností není momentálně dostupná"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Rezerva volných zkušeností je dostupná"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Operace není k dispozici."
 
@@ -3252,6 +3261,9 @@ msgstr "Z důvodu údržby je akce „Zasloužená odměna“ dočasně pozasta
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Chyba při připisování odměn. Operace je dočasně nedostupná."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Akce je dočasně nedostupná. Zkuste to prosím později."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Chyba při získávání odměny. Kontaktujte prosím Podporu pro hráče."

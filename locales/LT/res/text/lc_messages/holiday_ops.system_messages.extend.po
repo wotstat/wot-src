@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Jūs suradote visus paslėptus kaimelio vaizdinius."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Sveikiname!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Klaida aktyvuojant nuolaidą: serverio klaida."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Klaida aktyvuojant nuolaidą: šiai mašinai nuolaida jau aktyvuota."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Klaida aktyvuojant nuolaidą: mašina jau nupirkta."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Klaida aktyvuojant nuolaidą: nerasta nuolaida šiai mašinai."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Klaida aktyvuojant nuolaidą: nerasta nuolaida."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Jūs aktyvavote %(discount)s%% nuolaidą %(vehName)s."
+
+msgid "holidayOps/bought/credits"
+msgstr "Išleista kreditų: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Išleista aukso: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Nupirkta"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Pirkimas nepavyko: nepakankamai resursų."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Klaida: pirkimas laikinai nepasiekiamas."
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Klaida perkant: paslauga laikinai nepasiekiama."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Visos Šventinės operacijos iššūkio misijos dėl meistriškumo įvykdytos."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Įvykdytos Šventinės operacijos iššūkio misijos dėl meistriškumo: %(count)s iš %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Visos Šventinės operacijos iššūkio misijos įvykdytos."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "%(discount)s%% nuolaida perkant meistriškumo apdovanojimą"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Įvykdytos Šventinės operacijos iššūkio misijos: %(count)s iš %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Suteiktas vadas %(name)s"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Klaida aktyvuojant terminalą. Serverio klaida."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Klaida aktyvuojant terminalą. Prašome palaukti kol baigsis ankstesnė operacija."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Klaida aktyvuojant terminalą. Serverio klaida."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Klaida aktyvuojant terminalą. Serverio klaida."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Nepavyko pirkti žetonų. Netinkamas perkamų žetonų skaičius."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Nepavyko pirkti žetonų. Panaudoti netinkamo tipo resursai."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Pirkimas nepavyko žetonų. Nepakankamai resursų."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Klaida aktyvuojant terminalą. Serverio klaida."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Nepavyko pirkti žetonų. Pirkimas laikinai nepasiekiamas."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Surinkti resursai"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Klaida renkant resursus: paslauga laikinai nepasiekiama."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Resursai konvertuoti.\nIšleista: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Resursų sandėris"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Klaida konvertuojant resursus: paslauga laikinai nepasiekiama."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Resursai konvertuoti.\nGauta: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Resursų sandėris"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Nepavyko atsiimti prizų už jūsų Šventinės atmosferos lygį."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Išleista: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Įsigyta dovanų terminalo žetonų: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Klaida dedant papuošimą: serverio klaida."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Rinkinys su apdovanojimais įsigytas."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Rinkinio pirkimas nepavyko. Pirkimas laikinai nepasiekiamas."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Sveikiname!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "Sėkmingai įsigijote %(petName)s."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "Sėkmingai įsigijote 3D stilių %(style)s."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "Sėkmingai įsigijote %(vehName)s."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Atrakcionų lygis padidintas. Dabartinis lygis: %(level)s. Jūs gavote %(items)s naujų atrakcionų papuošimų."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Kalėdinės eglės lygis padidintas. Dabartinis lygis: %(level)s. Jūs gavote %(items)s naujų Kalėdinės eglės papuošimų."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Instaliacijos lygis padidintas. Dabartinis lygis: %(level)s. Jūs gavote %(items)s naujų instaliacijos papuošimų."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Nepavyko pakelti lygio."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Sveikiname!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Jūsų atrakcionai pasiekė maksimalų lygį."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Jūsų kalėdinė eglė pasiekė maksimalų lygį."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Jūsų instaliacija pasiekė maksimalų lygį."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "Gautas apdovanojimas"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Prizai už resursų rinkimą iš draugų Šventinėje operacijoje."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Gauti apdovanojimai"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Nepavyko gauti apdovanojimų.\nOperacija laikinai nepasiekiama."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Šiltas gintaras: %(count)s "
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Kalnų krištolas: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Rafinuotas smaragdas: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Meteoritinė geležis: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "Sėkmingai įsigyta %(setName)s."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "Pirkimas laikinai nepasiekiamas dėl techninių priežasčių. Prašome pabandykite vėliau."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Negalima pirkti"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Pagerintas rinkinys"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Puikus rinkinys"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Nuostabus rinkinys"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Neįtikėtinas rinkinys"

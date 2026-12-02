@@ -139,6 +139,15 @@ msgstr "Azon játékosok jutalma, akik felbecsülhetetlenül sokat tettek a Worl
 msgid "15YearsOfService_descr"
 msgstr "%(regDate)s óta játszol a játékkal"
 
+msgid "16YearsOfService"
+msgstr "16 év szolgálatért"
+
+msgid "16YearsOfService_condition"
+msgstr "Azon játékosok jutalma, akik felbecsülhetetlenül sokat tettek a World of Tanks fejlődéséért."
+
+msgid "16YearsOfService_descr"
+msgstr "%(regDate)s óta játszol a játékkal"
+
 msgid "BPReserveAchievement_4"
 msgstr "BP Tartalékkitüntetés 4."
 
@@ -933,6 +942,21 @@ msgstr "Teljesítetted az összes küldetést a Halloween 2017 eseményen."
 
 msgid "HE17A3_notification"
 msgstr "Teljesítetted az összes küldetést a Halloween 2017 eseményen!"
+
+msgid "HO27_AtmsphrLevel"
+msgstr "Csillogás és ragyogás"
+
+msgid "HO27_AtmsphrLevel_condition"
+msgstr "• Fokozhatod az ünnepi hangulatot, ha növeled a faludban található objektumok szintjét.\n• Minden olyan játékos megkapja jutalmul, aki teljesíti a kapcsolódó feltételt a 2027-es Ünnepi hadművelet során."
+
+msgid "HO27_AtmsphrLevel_descr"
+msgstr "Érd el a X. szintű ünnepi hangulatot a 2027-es Ünnepi hadműveletben való részvétellel."
+
+msgid "HO27_CelebChallenge"
+msgstr "Kultklasszikus"
+
+msgid "HO27_CelebChallenge_descr"
+msgstr "Jutalom Steve kapcsolódó küldetésének teljesítéséért a 2027-es Ünnepi hadművelet során."
 
 msgid "LunarNY2026CN"
 msgstr "Szerencseérme"
@@ -2271,6 +2295,15 @@ msgstr "Azon játékosok jutalma, akik teljesítik a szükséges feltételeket a
 
 msgid "grinch_medal_2026_descr"
 msgstr "Teljesítsd a Téli támadás mód előrehaladását."
+
+msgid "grinch_medal_2027"
+msgstr "Ünnepi őrület"
+
+msgid "grinch_medal_2027_condition"
+msgstr "Azon játékosok jutalma, akik teljesítik a szükséges feltételeket az esemény során."
+
+msgid "grinch_medal_2027_descr"
+msgstr "Teljesítsd a Téli támadás mód előrehaladását a 2027-es Ünnepi hadművelet során."
 
 msgid "guardsman"
 msgstr "Gárdista %(rank)s"

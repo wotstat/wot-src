@@ -1238,13 +1238,13 @@ msgid "crystals/info/tab/earn/events/title"
 msgstr "OBLIGATIONER TIL EVENTS"
 
 msgid "crystals/info/tab/earn/level/description"
-msgstr "Obligationer optjenes i %(level10And11) køretøjer, der kan udforskes, og %(level9) premium køretøjer\nmed en aktiv indikator i den følgende kamptype:"
+msgstr "Obligationer optjenes i %(level10And11) køretøjer, der kan udforskes, og %(level9And10) premium køretøjer\nmed en aktiv indikator i den følgende kamptype:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "niveau X-XI"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "Niveau IX"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "niveau IX–X"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr "Standard\nkamp"
@@ -1283,10 +1283,16 @@ msgid "crystals/info/tab/get/card/win"
 msgstr "Sejr"
 
 msgid "crystals/info/tab/get/description"
-msgstr "Deltag i standard kampe i køretøjer med en aktiv markør for at optjene obligationer. Jo højere placering i kampresultaterne efter optjent base xp, jo flere obligationer modtager du for kampen."
+msgstr "Deltag i %(randomBattles)s i køretøjer med en aktiv markør for at optjene obligationer. Jo højere placering i kampresultaterne efter optjent base xp, jo flere obligationer modtager du for kampen."
 
-msgid "crystals/info/tab/get/random"
-msgstr "STANDARD KAMP"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "standard kampe"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "niveau IX premium og niveau X–XI køretøjer, der kan udforskes"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "niveau X premium køretøjer"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Betingelser for modtagelse"

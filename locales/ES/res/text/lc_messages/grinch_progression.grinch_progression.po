@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Esta ametralladora de disparo rápido, la cima de la ingeniería de origami, lanza una lluvia de puntas de papel. Su valor de penetración no es el más alto, pero ¡la cantidad de papel que dispara es impresionante! Si bien es muy precisa al principio, pierde dicha precisión gradualmente durante el fuego sostenido."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Una pistola con cargador perfectamente doblada que dispara proyectiles lentos pero perforantes. Como está fabricada con la precisión del origami, te permitirá destrozar a tus enemigos con estilo."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Un cañón de papel estándar cuidadosamente construido y equipado con una bola lenta, pero con gran potencial destructivo. Causa un nivel de daño devastador y te ayudará a eliminar a tus enemigos con potencia y elegancia."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Crea una tormenta de nieve de ataque en área a corta distancia en un radio de %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s alrededor de tu vehículo. El efecto causa daño cada segundo y congela a los enemigos durante %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s. Los objetivos congelados no se pueden mover ni usar habilidades."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Dispara una bola de pegamento que atraviesa el blindaje enemigo. El pegamento causa una pequeña cantidad de daño con el tiempo y anula todas las habilidades del objetivo durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. El pegamento se puede disparar desde el estado de sigilo sin revelar tu posición, de modo que es especialmente útil contra enemigos que usan Furia."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Marca a todos los objetivos en un radio de %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Los objetivos marcados reciben más daño, permanecen constantemente detectados a ojos de los demás equipos y los bots los atacan con más frecuencia."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Crea un círculo alrededor de tu vehículo que cura e inspira a todos los aliados en un radio de %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s alrededor de tu vehículo durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Los aliados inspirados recargan y se mueven más rápido."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Cuando necesitas un impulso de potencia para escapar de una situación difícil o lanzarte al fragor de la batalla, tu vehículo da un salto rápido en la dirección de la cámara sin perder velocidad."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Dispara un misil guiado que causa daños masivos y sigue al objetivo hasta que pierde el rastro o choca contra un obstáculo. Los misiles deben fijarse en el blanco durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s antes de dispararse."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "Durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, la velocidad de recarga, el giro de la torreta y la potencia del motor de tu vehículo mejorarán, pero también recibirá daño cada segundo. Tu vehículo no se puede destruir mientras la habilidad está activa. Esta habilidad se puede contrarrestar con las habilidades «Escarcha» del Asaltante y «Pegamento» del Transportista."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Activa un impulso de cohete durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, lo que reduce el daño recibido por embestida e interrumpe el seguimiento de los misiles guiados."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Cuando tu carro de papel recibe un impacto, la cinta de sellado acude al rescate. Esta herramienta tan práctica repara las orugas y los módulos y, a su vez, restaura una pequeña cantidad de PV para que puedas seguir luchando."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Escanea alrededor de la posición designada. Los enemigos ubicados en la zona reciben una pequeña cantidad de daño y quedan marcados durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Los objetivos marcados reciben más daño, permanecen constantemente detectados a ojos de los demás equipos y los bots los atacan con más frecuencia."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Tras un breve retraso, desapareces en una nube de confeti durante %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s y no te pueden detectar activamente. El efecto se anula al disparar y al recibir daño o una marca. El primer disparo al salir de sigilo inflige daño adicional."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Despliega una torreta que detecta y ataca a los enemigos de forma independiente. Puedes llevar hasta dos torretas en tu vehículo y tener hasta dos en el mapa simultáneamente. Cuando se coloca una tercera, se elimina la más antigua."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Pinchos de papel"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Proyectiles de papel"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Bola de papel"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Escarcha"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Pegamento"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Bengala"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Aura sanadora"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Salto"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Misil"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Furia"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Impulso"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Cinta de sellado"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Escaneo"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Sigilo"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Torreta"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Habilidad"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Cañón"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s - %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "También se pueden conseguir monedas de regalo completando misiones especiales diarias en Batallas aleatorias."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Capítulo 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Capítulo 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Capítulo 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Horario de Incursión invernal"
+
+msgid "common/yes"
+msgstr "¡Afirmativo!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} día"
+msgstr[1] "{days} días"
+msgstr[2] "{days} días"
+
+msgid "duration/hours"
+msgstr "{hours} h"
+
+msgid "duration/minutes"
+msgstr "{minutes} min"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "AL GARAJE"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s - %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "Incursión invernal"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "ACERCA DE INCURSIÓN INVERNAL"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "TODOS LOS MODOS"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "INCURSIÓN INVERNAL"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "MISIÓN\nDE ASALTANTE"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "MISIÓN\nDE TRANSPORTISTA"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "MISIÓN\nDE DEFENSOR"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "MISIÓN\nALEATORIA"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "La próxima misión estará disponible en"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Misiones:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Entendido"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Las misiones se deben completar una tras otra"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ASALTANTE"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "TRANSPORTISTA"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "DEFENSOR"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "ALEATORIO"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Vehículos de nivel IV a XI. Batallas aleatorias."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Misiones disponibles"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Ver las misiones disponibles para el modo de juego Incursión invernal"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Misiones de Incursión invernal"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Ver las misiones disponibles para las Batallas aleatorias"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Misiones aleatorias"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Has completado todas las misiones de hoy, vuelve mañana."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "¡Buen trabajo! Has completado todas las misiones."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "¡Haz clic en {T3} para ver las misiones disponibles!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "¡Consulta tus misiones para Batallas aleatorias y obtén monedas de regalo!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Todas las misiones de Batallas aleatorias están disponibles para vehículos de nivel IV a XI."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "R"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "W"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Misión de Asaltante"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Misión de Transportista"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Batallas aleatorias"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Misión de Defensor"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "¡Haz clic en {T1} o {T2} para ver las misiones disponibles!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Monedas de regalo"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Gana monedas de regalo en batallas épicas que se desarrollan en mapas temáticos festivos. Completa misiones tanto en Incursión invernal como en Batallas aleatorias para acelerar tu progreso y desbloquear premios únicos mientras avanzas hacia la recompensa definitiva. Hecho esto, ¡consigue aún más artículos de bonificación con la recompensa recurrente!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "Estilo 2D"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Accesorio 3D épico"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Accesorio 3D raro"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Recoger"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Recompensa"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "¡Recoge todas las recompensas del mapa para desbloquear aún más tesoros con la tarjeta de recompensas!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "¡Todas completadas!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "¡Todas completadas!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "En batalla"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "En unidad táctica"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "No adecuado"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "ATAQUE Y CAPTURA"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "SIGILO Y ROBO"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "DETECCIÓN Y CAZA"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ASALTANTE"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "TRANSPORTISTA"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "DEFENSOR"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "En batalla"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "En unidad táctica"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "LIBRA UNA BATALLA PARA OBTENER MONEDAS DE REGALO"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "USA MONEDAS DE REGALO PARA COMPLETAR MOVIMIENTOS Y GANAR RECOMPENSAS"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "COMPLETA MISIONES PARA CONSEGUIR MÁS MONEDAS"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "TIENES SUFICIENTES MONEDAS DE REGALO PARA MOVERTE Y OBTENER UNA RECOMPENSA"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "ELIGE UN VEHÍCULO PARA PARTICIPAR EN EL EVENTO"
+
+msgid "infoView/backButton"
+msgstr "VOLVER"
+
+msgid "infoView/continueButton"
+msgstr "Continuar"
+
+msgid "infoView/description"
+msgstr "¡Elige uno de los tres vehículos únicos y únete a la diversión festiva con Incursión invernal! Te esperan desafíos festivos y recompensas valiosas en batallas repletas de acción, del {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} al {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Al recoger monedas de regalo, tu carro de papel avanza por el tablero de Incursión invernal y obtiene recompensas únicas. ¡No te olvides de recogerlas!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Obtén monedas de regalo jugando a Incursión invernal o librando Batallas aleatorias. Las misiones diarias de Incursión invernal te recompensarán con la mayor cantidad de monedas de regalo, así que ¡completa tantas como puedas!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Completa la progresión de Incursión invernal para desbloquear la recompensa épica: ¡elementos de personalización 3D exclusivos que aportarán magia festiva a cada batalla!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Conquista el tablero"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Reúne monedas de regalo"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Recompensa épica"
+
+msgid "infoView/title"
+msgstr "INCURSIÓN INVERNAL"
+
+msgid "infoView/toPortal"
+msgstr "Detalles del evento"
+
+msgid "infoView/toWinterRaid"
+msgstr "A LA INCURSIÓN INVERNAL"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Monedas de regalo recibidas:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Misión completada"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Recompensa recibida"
+
+msgid "notification/button/toStyle"
+msgstr "Al estilo"
+
+msgid "notification/header/itemReceived"
+msgstr "Has recibido: %(itemName)s"
+
+msgid "notification/reward/error"
+msgstr "Esta acción no está disponible temporalmente. Inténtalo de nuevo más tarde."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Esta ficha es un artículo de recompensa que se usa para completar una misión específica."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Divisa especial que se usa para progresar en el evento «Incursión invernal». Gana monedas de regalo jugando y completando misiones en Incursión invernal y en Batallas aleatorias."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Ficha de Incursión invernal"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Monedas de regalo"

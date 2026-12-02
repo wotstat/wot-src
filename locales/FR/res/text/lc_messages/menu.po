@@ -1238,13 +1238,13 @@ msgid "crystals/info/tab/earn/events/title"
 msgstr "OBLIGATIONS D'ÉVÈNEMENTS"
 
 msgid "crystals/info/tab/earn/level/description"
-msgstr "Les obligations s'obtiennent à bord des véhicules recherchables de %(level10And11) et de véhicules premium de %(level9)\navec un indicateur actif dans ce mode :"
+msgstr "Les obligations s'obtiennent à bord des véhicules recherchables de %(level10And11) et de véhicules premium de %(level9And10)\navec un indicateur actif dans ce mode :"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "rangs X et XI"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "Rang IX"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "rangs IX–X"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr "Bataille\naléatoire"
@@ -1283,10 +1283,16 @@ msgid "crystals/info/tab/get/card/win"
 msgstr "Victoire"
 
 msgid "crystals/info/tab/get/description"
-msgstr "Disputez des Batailles aléatoires à bord de véhicules avec un indicateur actif pour gagner des obligations. Plus votre position est élevée dans les résultats de la bataille en termes d'EXP. de base obtenue, plus vous recevrez d'obligations pour cette bataille."
+msgstr "Disputez des %(randomBattles)s à bord de véhicules avec un indicateur actif pour gagner des obligations. Plus votre position est élevée dans les résultats de la bataille en termes d'EXP. de base obtenue, plus vous recevrez d'obligations pour cette bataille."
 
-msgid "crystals/info/tab/get/random"
-msgstr "BATAILLE ALÉATOIRE"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Batailles aléatoires"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "Véhicules premium de rang IX et véhicules recherchables de rangs X à XI"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "Véhicules premium de rang X"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Conditions d'obtention"

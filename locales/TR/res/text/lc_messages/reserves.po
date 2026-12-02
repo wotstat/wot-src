@@ -1,0 +1,107 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "currency_reserves/buttonText"
+msgstr "Satın Al"
+
+msgid "currency_reserves/description/credit"
+msgstr "WoT Premium Hesabının Faydaları"
+
+msgid "currency_reserves/description/freeXP"
+msgstr "Premium Seviye X Araç Faydası"
+
+msgid "currency_reserves/description/gold"
+msgstr "WoT Plus'ın Avantajları"
+
+msgid "currency_reserves/header/active"
+msgstr "Yedekler {{@ style (color #EDE6D9E5)}}her 7 günde bir{{/}} aynı zamanda açılır"
+
+msgid "currency_reserves/header/inactive"
+msgstr "Paraların oyuncuya devredilmeden önce geçici olarak saklandıkları bir yer. Yedekler {{@ style (color #EDE6D9E5)}}her 7 günde bir{{/}} aynı zamanda açılır."
+
+msgid "currency_reserves/inactive/common/description/credit"
+msgstr "WoT Premium Hesabı"
+
+msgid "currency_reserves/inactive/common/description/freeXP"
+msgstr "Premium Seviye X Araç"
+
+msgid "currency_reserves/inactive/common/description/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/description/credit"
+msgstr "{{@ style (color #FFE4C0)}}WoT Premium Hesabınızı{{/}} etkinleştirerek her 7 günde bir en fazla {{currency}} alın"
+
+msgid "currency_reserves/inactive/description/freeXP"
+msgstr "{{@ style (color #FFE4C0)}}Premium Seviye X{{/}} araç elde edin ve her 7 günde bir en fazla {{currency}} alın"
+
+msgid "currency_reserves/inactive/description/gold"
+msgstr "{{@ style (color #FFE4C0)}}WoT Plus'ı{{/}} etkinleştirerek her 7 günde bir en fazla {{currency}} alın"
+
+msgid "currency_reserves/inactive/link/credit"
+msgstr "WoT Premium Hesabı"
+
+msgid "currency_reserves/inactive/link/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/text/credit"
+msgstr "Kredi Yedeği ancak aktif bir {{link}} ile tazelenir"
+
+msgid "currency_reserves/inactive/text/freeXP"
+msgstr "Premium Seviye X araç elde edin"
+
+msgid "currency_reserves/inactive/text/gold"
+msgstr "Altın Yedeği ancak aktif bir {{link}} aboneliği ile tazelenir"
+
+msgid "currency_reserves/notifications/freXP_reserve/button"
+msgstr "Yedeğe Git"
+
+msgid "currency_reserves/notifications/freXP_reserve/description"
+msgstr "Para Yedeğinde Serbest Deneyim biriktirme hakkı olan bir araç elde ettiniz."
+
+msgid "currency_reserves/notifications/freXP_reserve/title"
+msgstr "Para Yedeği İçin Serbest DP Kazanın!"
+
+msgid "currency_reserves/title/credit"
+msgstr "Kredi Yedeği"
+
+msgid "currency_reserves/title/freeXP"
+msgstr "Serbest Deneyim Yedeği"
+
+msgid "currency_reserves/title/gold"
+msgstr "Altın Yedeği"
+
+msgid "currency_reserves/tooltips/freeXP/description"
+msgstr "Premium Seviye X araçlarla savaş yaparak Serbest Deneyim kazanın ve bunu Para Yedeğinde saklayın. Haftada bir, biriken tüm Serbest Deneyim otomatik olarak hesabınıza yatırılır."
+
+msgid "currency_reserves/tooltips/freeXP/title"
+msgstr "Tüm Premium Seviye X araçlar, Para Yedeği için Serbest Deneyim kazanır"
+
+msgid "currency_reserves/unavailable"
+msgstr "Geçici olarak devre dışı"
+
+msgid "currency_reserves/zero"
+msgstr "0"
+
+msgid "rewards/footer"
+msgstr "Olumlu!"
+
+msgid "rewards/title"
+msgstr "PARA YEDEĞİ AÇIK!"
+
+msgid "rewards/warning/credits/link"
+msgstr "WoT Premium Hesabı"
+
+msgid "rewards/warning/credits/text"
+msgstr "Kredi birikimi donduruldu. Devam etmek için {{link}} etkinleştirin."
+
+msgid "rewards/warning/freeXP/link"
+msgstr "Premium Seviye X araçlar"
+
+msgid "rewards/warning/freeXP/text"
+msgstr "Daha çok Serbest DP biriktirmek için {{link}}'da savaş yapın."
+
+msgid "rewards/warning/gold/link"
+msgstr "WoT Plus"
+
+msgid "rewards/warning/gold/text"
+msgstr "Altın birikimi donduruldu. Devam etmek için {{link}} etkinleştirin."

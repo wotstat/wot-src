@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Pronašli ste sve skrivene dijelove krajobraza sela."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Čestitamo!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Greška pri aktiviranju popusta: greška servera."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Greška pri aktiviranju popusta: popust na ovo vozilo je već aktivan."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Greška pri aktiviranju popusta: vozilo je već kupljeno."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Greška pri aktiviranju popusta: popust na ovo vozilo nije pronađen."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Greška pri aktiviranju popusta: popust nije pronađen."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Aktivirali ste %(discount)s%% popusta na %(vehName)s."
+
+msgid "holidayOps/bought/credits"
+msgstr "Potrošeno kredita: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Potrošeno zlata: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Kupljeno"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Greška pri kupnji: nedovoljno resursa."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Greška: kupnja privremeno nedostupna. "
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Greška pri kupnji: usluga je privremeno nedostupna."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Svi zadaci Izazova Prazničnih operacija za majstorstvo izvršeni"
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Izvršeno zadataka Izazova Prazničnih operacija za majstorstvo: %(count)s od %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Svi zadaci Izazova Prazničnih operacija izvršeni."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "%(discount)s%% od cijene kupnje nagrade majstorstva"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Izvršeno zadataka Izazova Prazničnih operacija: %(count)s od %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Zapovjenik %(name)s dodan"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Greška pri aktiviranju terminala. Greška servera."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Greška pri aktiviranju terminala. Molim, pričekajte dok se ne izvrši prethodna operacija."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Greška pri aktiviranju terminala. Greška servera."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Greška pri aktiviranju terminala. Greška servera."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Greška pri kupnji tokena. Pogrešan broj tokena za kupnju."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Greška pri kupnji tokena. Pogrešan tip resursa za plaćanje."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Greška pri kupnji tokena. Nedovoljno resursa."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Greška pri aktiviranju terminala. Greška servera."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Greška pri kupnji tokena. Kupnja je privremeno nedostupna."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Skupljeni resursi"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Greška pri skupljanju resursa: usluga je privremeno nedostupna."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Resursi pretvoreni.\nUtrošeno: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Transakcija resursa"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Greška pri pretvorbi resursa: usluga je privremeno nedostupna."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Resursi pretvoreni.\nPrrimljeno: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Transakcija resursa"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Greška pri primitku nagrada za povećanje vaše razine Blagdanske atmosfere."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Utrošeno: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Kupljeno tokena terminala poklona: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Greška pri postavljanju ukrasa: greška servera."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Kupljen je paket s nagradama."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Greška pri kupnji paketa. Kupnja je privremeno nedostupna."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Čestitamo!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "%(petName)s je uspješno kupljen."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "3D stil %(style)s je uspješno kupljen."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "%(vehName)s je uspješno kupljen."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Razina Sajma povećana.Trenutna razina: %(level)s.Nagrađeni ste s %(items)s predmet(a) novih ukrasa Sajma."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Razina Božićnog drvca povećana.Trenutna razina: %(level)s. Nagrađeni ste s %(items)s predmet(a) novih ukrasa Božićnog drvca."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Razina Instalacije povećana.Trenutna razina: %(level)s.Nagrađeni ste s %(items)s predmet(a) novih ukrasa Instalacije."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Greška pri povećanju razine."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Čestitamo!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Vaš Sajam je dosegao najveću razinu."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Vaše Božićno drvce je doseglo najveću razinu."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Vaša Instalacija je dosegla najveću razinu."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "NAGRADA PRIMLJENA"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Nagrade za skupljanje resursa od vaših prijatelja tijekom Prazničnih operacija."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Primljene nagrade"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Greška pri primitku nagrada.\nOperacija je privremeno nedostupna."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Topli jantar: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Kristal iz stijene: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Čisti smaragd: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Meteorsko željezo: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "%(setName)s upješno kupljen."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "Kupnja je privremeno nedostupna zbog tehničkih problema. Molim, pokušajte ponovo kasnije."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Nije moguće kupiti"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Poboljšani paket"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Izvrsni paket"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Nevjerojatan paket"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Sjajni paket"

@@ -1858,6 +1858,15 @@ msgstr "Transport gennemført. %(res)s Industriel ressource transporteret fra by
 msgid "fortification/vacationSet"
 msgstr "Befæstning bibeholder neutraliteten %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Akkumulering af fri xp er blevet suspenderet."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Fri xp-reserve er utilgængelig i øjeblikket"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Fri xp-reserve er tilgængelig"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Operationen er utilgængelig."
 
@@ -3249,6 +3258,9 @@ msgstr "Velfortjent belønning-eventet er midlertidigt afbrudt på grund af vedl
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Fejl ved modtagelse af belønninger. Operationen er midlertidigt utilgængelig."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Handling er midlertidigt utilgængelig. Venligst prøv igen senere."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Fejl i modtagelse af belønningen. Kontakt spillersupport."

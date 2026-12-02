@@ -37,10 +37,10 @@ msgstr "Mutasd meg hűséges társadat a világnak!"
 msgid "bonus/showoff/title"
 msgstr "Bemutató"
 
-msgid "bonus/tankmenXP/description"
-msgstr "Szerezz harci tapasztalat bónuszt, hogy többet keress a csatában!"
+msgid "bonus/tankXP/description"
+msgstr "Szerezz harci tapasztalati bónuszt, hogy többet keress a csatában!"
 
-msgid "bonus/tankmenXP/title"
+msgid "bonus/tankXP/title"
 msgstr "Harci XP"
 
 msgid "breedName/dog_1"
@@ -48,6 +48,9 @@ msgstr "Németjuhász"
 
 msgid "breedName/dog_2"
 msgstr "Labrador"
+
+msgid "breedName/dog_3"
+msgstr "Husky"
 
 msgid "eventView/button"
 msgstr "Értettem"
@@ -87,6 +90,9 @@ msgstr "A németjuhász csendben mozgott a harcmezőn, kifinomult érzékeire ha
 
 msgid "petDescription/dog_2"
 msgstr "Ez az élettel teli, kalandokra mindig kész labrador hűséges társ, aki vidám ugatással reagál az emberi nevetésre, és lelkesen csóválja a farkát, amikor új barátokra talál. A szóbeszéd szerint egyszer már látták két helyen is egyszerre, bár még senki sem jött rá, hogyan lehetséges ez."
+
+msgid "petDescription/dog_3"
+msgstr "Ez az energikus husky hűséges társ, aki mindig készen áll a kalandra… feltéve, hogy az ő feltételei szerint zajlik. Ha elnyered a bizalmát, hűséges barátot szerzel magad mellé. Csak ne feledd: meggyőzni őt arról, hogy engedelmeskedjen a parancsaidnak, már önmagában is egy kaland."
 
 msgid "petEventTooltip/body"
 msgstr "%(petName)s talált valamit, amíg távol voltál! Gyerünk, nézd csak meg!"

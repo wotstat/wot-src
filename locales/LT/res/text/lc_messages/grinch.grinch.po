@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Sukuria pūgą aplink jūsų mašiną, kuri žaloja ir sustingdo priešus %duration% s, kas neleidžia jiems judėti ir naudoti gebėjimų."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Įšalas"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Iššauna klijų, kurie neleidžia naudoti gebėjimų %duration% s ir per tą laiką daro žalą. Galima naudoti po Nepastebimumo."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Klijai"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Pašokdina jūsų mašiną kameros kryptimi nesumažinant greičio."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Šuolis"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Nusitaikius %duration% s iššauna raketą, kuri seka priešą. Jį seka iki smūgio arba kol nebemato taikinio."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Raketa"
+
+msgid "abilityTooltip/rage/body"
+msgstr "%duration% s jūsų mašina greičiau užsitaiso, greičiau suka bokštelį ir įgauna daugiau variklio galios, bet gauna žalos kiekvieną sekundę. Tuo metu jos negalima sunaikinti."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Įniršis"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Aktyvuoja raketinius stiprintuvus %duration% s, sumažina gaunama tarano žalą ir sutrikdo raketų sekiklius."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Traukos padidinimas"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Suremontuoja jūsų mašinos vikšrus ir atstato truputį patvarumo taškų."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Pleistras"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Standartinis pabūklas šaudantis lėtais, bet daug žalos darančiais popieriniais kamuoliukais."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Popieriaus kamuolys"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Kasetinis pabūklas su lėtomis šarvamušėmis popierinėmis kulkomis."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Popierinės kulkos"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Greitai šaudantis automatas, šaudantis popieriniais spygliais. Iš pradžių taiklus, jis greitai netenka taiklumo."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Popieriniai spygliai"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Nuskenuoja teritoriją priešais mašiną, padarydamas žalos ir pažymėdamas priešus %duration% s. Pažymėti priešai lieka pastebėti ir gauna daugiau žalos."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Skenavimas"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Tapkite nepastebimi %duration% s. Pirmas šūvis padaro daugiau žalos."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Nepastebimumas"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Pastato bokštelį, kuris aptinka ir puola priešus. Vienu metu galite turėti tik du bokštelius — kai pastatote trečią, seniausias bokštelis panaikinamas."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Bokštelis"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Baigėsi maksimalus laukimo laikas eilėje. Pasirinkite kitą serverį arba bandykite vėliau."
+
+msgid "banner/eventLasts"
+msgstr "Iki %(month)s %(day)s"
+
+msgid "banner/info/disabled"
+msgstr "Renginys jau greitai prasidės"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Renginys jau greitai prasidės"
+
+msgid "banner/new"
+msgstr "NAUJAS"
+
+msgid "banner/pause"
+msgstr "%(chapter)s skyriaus mūšiai\nprasideda %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Renginio mūšiai pasibaigė\nSeka pasiekiama"
+
+msgid "banner/postmortem_until"
+msgstr "Iki %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Prasideda po %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Šventinis žaidimo režimas"
+
+msgid "banner/title"
+msgstr "ŽIEMIŠKAS PUOLIMAS"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Aktyvių žaidėjų:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "SALA UŽGROBTA"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Priešas užėmimo zonoje"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Sunaikinkite priešų bokštelius"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Užgrobta!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Nepasiekiama"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Griebkite dovanas ir gabenkite jas į savo komandos bazę"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Dovanos atsiranda tam tikrose žemėlapio vietose — kas nors iš komandos privalo jas rinkti"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Jūs taip pat galite vogti dovanas iš priešų bazių"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Sunaikinkite priešų mašinas ir priverskite juos jas pamesti"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Griebkite dovanas ir gabenkite jas į savo komandos bazę"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Dovanos atsiranda tam tikrose žemėlapio vietose — kas nors iš komandos privalo jas rinkti"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Jūs taip pat galite vogti dovanas iš priešų bazių"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Sunaikinkite priešų mašinas ir priverskite juos jas pamesti"
+
+msgid "battle/helpView/title"
+msgstr "Kaip žaisti"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Laimėkite rinkdami dovanas. Jas galite rasti išmėtytas po visą žemėlapį, priešų bazėse arba sunaikinę priešų mašinas."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Gaukite dovanų!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Būkite atidūs, nes priešai bandys iš jūsų pavogti dovanas. Neleiskite jiems to padaryti arba pavokite dovanas pirmiau!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "ŽIEMIŠKAS PUOLIMAS"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Jūsų komandos bazė jums pamažu atstatys patvarumo taškus, nebent į jus šaudo priešai."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Namai namučiai"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Pasirinkite tinkamo tipo mašiną užduočiai. Transporteris yra sunkiai pastebimas, Gynėjas gali aptikti ir sumedžioti priešininkus, o Šturmas daro daugybę žalos."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Kuris geriausiai atitinka jūsų stilių?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Šauti"
+
+msgid "battle/settings/disabled"
+msgstr "Šiame žaidimo režime negalite pakeisti šio nustatymo"
+
+msgid "common/teams/blue"
+msgstr "Mėlyna"
+
+msgid "common/teams/magenta"
+msgstr "Violetinė"
+
+msgid "common/teams/yellow"
+msgstr "Geltona"
+
+msgid "entryPointTooltip/complete"
+msgstr "Papildomi apdovanojimai"
+
+msgid "entryPointTooltip/description"
+msgstr "Šventinės operacijos kaimelyje atsirado paslaptinga žaislų parduotuvė. Joje, kartu su daug keistų ir nuostabių daiktų, yra neįprastas stalo žaidimas. Atidžiau pasižiūrėjus matyti mažas žiemiškas pasaulis, padarytas iš popieriaus, o jame... judančios figūrėlės? Ši lenta kviečia išbandyti šį šventinį iššūkį, pasinerti į nepamirštamą nuotykį ir gauti daugybę dovanų!"
+
+msgid "entryPointTooltip/header"
+msgstr "ŽIEMIŠKAS PUOLIMAS"
+
+msgid "entryPointTooltip/mode"
+msgstr "REŽIMAS"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "— persijungimas į kitą žaidimo režimą"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Renginys jau greitai prasidės"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Jūsų kompiuterio galingumo šiam režimui nepakanka. Jus galite pamatyti grafikos iškraipymus bei patirti nesklandumų judant mašinai. Gali nulūžti žaidimo klientas."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Šis režimas reikalauja daug kompiuterio resursų. Jūs patirsite problemų užkraunant žemėlapį, išvysite grafikos iškraipymus ir patirsite nesklandumų judant mašinai. Jeigu žaidimas veikia lėtai, pabandykite sumažinti grafikos kokybę nustatymuose."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Žema greitaveika"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Sumažinta greitaveika"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Visi Žiemiško puolimo mūšiai baigti"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Mūšiai nepasiekiami"
+
+msgid "npc"
+msgstr "Sergėtojas tankas"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Apdovanojimas už rezultatus mūšyje"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Pagalba gebėjimu"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Apginta bazė"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Padaryta žala"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Nugabenta"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Sunaikinta"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Taranas"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Aptikimai / pagalbinė žala"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Mėlyna"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Violetinė"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Geltona"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "Pirma"
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "Antra"
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "Trečia"
+
+msgid "postBattle/captionSubtitle"
+msgstr "Mūšis baigėsi: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Žiemiškas puolimas %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "UŽDARYTI"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Įtraukti į savo Gerųjų sąrašą"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Įtraukti į savo Blogųjų sąrašą"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Dar kartą žaisti kartu"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Pašalinti iš Gerųjų sąrašo"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Pašalinti iš Blogųjų sąrašo"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Nusiųsti šventinį sveikinimą"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Žaidėjo popieriai"
+
+msgid "postBattle/continueButton"
+msgstr "Pratęsti"
+
+msgid "postBattle/place"
+msgstr "Vieta"
+
+msgid "postBattle/placeInTeam"
+msgstr "Vieta komandoje"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Mūšio rezultatas"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Mūšio rezultatas"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "Už jūsų komandos poziciją ir asmeninius rezultatus jūs uždirbote"
+
+msgid "postBattle/team"
+msgstr "Komanda"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Visas apdovanojimas"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Dovanų monetos"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Pagalba gebėjimu"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Pagalba gebėjimu"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Pagalba gebėjimu"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Apginta bazė"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Padaryta žala"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Gauta žala"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Gauta žala"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Gauta žala"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Padaryta žala"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Padaryta žala"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Gauta žala"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Nugabenta"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Gauta žala"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Gauta žala"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Padaryta žala"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Padaryta žala"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Bokštelis sunaikintas"

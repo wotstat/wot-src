@@ -139,6 +139,15 @@ msgstr "Выдаётся игрокам за их неоценимый вкла�
 msgid "15YearsOfService_descr"
 msgstr "Вы в игре с %(regDate)s"
 
+msgid "16YearsOfService"
+msgstr "За 16 лет в строю"
+
+msgid "16YearsOfService_condition"
+msgstr "Выдаётся игрокам за их неоценимый вклад в развитие World of Tanks."
+
+msgid "16YearsOfService_descr"
+msgstr "Вы в игре с %(regDate)s"
+
 msgid "BPReserveAchievement_4"
 msgstr "Резервное достижение БП 4"
 
@@ -933,6 +942,21 @@ msgstr "Вы завершили все задачи в рамках событи
 
 msgid "HE17A3_notification"
 msgstr "Все задачи события «Вторжение Левиафана» 2017 года завершены!"
+
+msgid "HO27_AtmsphrLevel"
+msgstr "Блеск и сияние"
+
+msgid "HO27_AtmsphrLevel_condition"
+msgstr "• Чем выше уровни объектов в Ангаре, тем ярче атмосфера праздника.\n• Выдавалась всем игрокам, выполнившим необходимое условие в событии «Новогоднее наступление 2027»."
+
+msgid "HO27_AtmsphrLevel_descr"
+msgstr "Получить X уровень атмосферы праздника, приняв участие в событии «Новогоднее наступление 2027»."
+
+msgid "HO27_CelebChallenge"
+msgstr "Культовая классика"
+
+msgid "HO27_CelebChallenge_descr"
+msgstr "Выдаётся за выполнение соответствующей задачи Стива в рамках события «Новогоднее наступление 2027»."
 
 msgid "LunarNY2026CN"
 msgstr "Счастливая монетка"
@@ -2271,6 +2295,15 @@ msgstr "Выдаётся всем игрокам, выполнившим нео�
 
 msgid "grinch_medal_2026_descr"
 msgstr "Завершите прогрессию «Зимнего рейда»"
+
+msgid "grinch_medal_2027"
+msgstr "Праздничная суета"
+
+msgid "grinch_medal_2027_condition"
+msgstr "Выдаётся всем игрокам, выполнившим необходимые условия в течение особого игрового события."
+
+msgid "grinch_medal_2027_descr"
+msgstr "Завершите прогрессию «Зимнего рейда» во время события «Новогоднее наступление 2027»."
 
 msgid "guardsman"
 msgstr "«Гвардеец %(rank)s»"

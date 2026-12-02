@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Atbrīvo sniegputeni ap tavu tanku, nodarot bojājumus un sasaldējot ienaidniekus uz %duration% s, atspējojot viņu pārvietošanos un spējas."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Sarma"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Izšauj līmi, kas atspējo visas spējas uz %duration% s un nodara bojājumus laika gaitā. Var izmantot no slēpņa."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Līme"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Lieks tavam tankam lēkt kameras virzienā, nezaudējot ātrumu."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Lēciens"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Izšauj vadāmu raķeti pēc mērķa nofiksēšanas uz %duration% s. Tā seko mērķim līdz triecienam vai kamēr tiek zaudēta redzamība."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Raķete"
+
+msgid "abilityTooltip/rage/body"
+msgstr "Uz %duration% s tavs tanks iegūst ātrāku pārlādi, torņa griešanās ātrumu un dzinēja jaudu, bet katru sekundi saņem bojājumus. Šajā laikā to nevar iznīcināt."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Niknums"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Aktivizē raķešu paātrinājumu uz %duration% s, samazinot saņemtos taranēšanas bojājumus un izjaucot vadāmo raķešu izsekošanu."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Pastiprinātājs"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Salabo jūsu tanka kāpurķēdes un atjauno nedaudz dzīvības punktus."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Plāksteris"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Standarta ierocis ar lēnām papīra lodēm, kas nodara lielus bojājumus."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Papīra Bumba"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Žurnāla lielgabals ar lēnām bruņusitējām papīra lodēm."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Papīra Lodes"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Ātršāvēja ložmetējs ar papīra smailēm. Sākumā precīzs, bet ātri zaudē precizitāti."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Papīra Radzes"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Noskenē teritoriju tanka priekšā, nodarot bojājumus un atzīmējot ienaidniekus uz %duration% s. Atzīmētie mērķi paliek redzami un saņem papildu bojājumus."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Skenēšana"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Paliec neatklājams uz %duration% s. Pirmais šāviens nodara papildu bojājumus."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Neredzamība"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Izvieto ložmetējtorni, kas atklāj un uzbrūk ienaidniekiem. Vienlaikus var būt aktīvi tikai divi torņi—kad tiek novietots trešais, vecākais tiek noņemts."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Robots"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Ir sasniegts maksimālais gaidīšanas laiks rindā uz kauju. Izvēlieties citu serveri vai mēģiniet vēlāk."
+
+msgid "banner/eventLasts"
+msgstr "Līdz %(day)s %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "Pasākums drīz būs aktīvs"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Pasākums drīz būs aktīvs"
+
+msgid "banner/new"
+msgstr "JAUNS"
+
+msgid "banner/pause"
+msgstr "%(chapter)s Nodaļas kaujas\nsākas %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Pasākuma kaujas ir beigušās\nProgresija ir pieejama"
+
+msgid "banner/postmortem_until"
+msgstr "Līdz %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Sākas pēc %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Svētku spēles režīms"
+
+msgid "banner/title"
+msgstr "ZIEMAS REIDS"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Aktīvie spēlētāji:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "SALA IEŅEMTA"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Ienaidnieks ieņemšanas zonā"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Iznīcini ienaidnieka torņus"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Ieņemts!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Nav pieejams"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Paķeriet dāvanas un nogādājiet tās uz jūsu komandas bāzi"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Dāvanas parādās noteiktās kartes vietās—pārliecinies, ka tava komanda ir tur, lai tās savāktu."
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Jūs arī variet nozagt dāvanas no pretinieku komandas bāzēm"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Iznīciniet pretinieku tankis, lai liktu tiem izmest dāvanas"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Paķeriet dāvanas un nogādājiet tās uz jūsu komandas bāzi"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Dāvanas parādās noteiktās kartes vietās—pārliecinies, ka tava komanda ir tur, lai tās savāktu."
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Jūs arī variet nozagt dāvanas no pretinieku komandas bāzēm"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Iznīciniet pretinieku tankis, lai liktu tiem izmest dāvanas"
+
+msgid "battle/helpView/title"
+msgstr "Kā Spēlēt"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Savāciet dāvanas, lai uzvarētu. Jūs variet atrast tās izmētātas kartē vai pretinieku bāzēs, un pacelt tās pēc pretinieku tanku iznīcināšanas."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Iegūstiet dāvanas!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Esiet modri, jo citas komandas mēģinās nozagt dāvanas no jums. Neļaujiet tām to darīt - vai pirmie nozodziet to dāvanas!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "ZIEMAS REIDS"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Jūsu komandas bāze laika gaitā atjaunos jūsu dzīvības punktus, vien jūs neesiet pakļauts pretinieka ugunij."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Mājas, mīļās mājas"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Izvēlies pareizo tanka tipu, lai maksimāli izmantotu tā iespējas. Pārvadātāji ir ļoti viltīgi, Aizstāvji var atklāt ienaidniekus, bet Uzbrukuma tanki nodara lielus bojājumus."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Kāds ir tavs tips?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Izšaut"
+
+msgid "battle/settings/disabled"
+msgstr "Jūs nevariet mainīt šos iestatījumus šajā spēles režīmā"
+
+msgid "common/teams/blue"
+msgstr "Zila"
+
+msgid "common/teams/magenta"
+msgstr "Violeta"
+
+msgid "common/teams/yellow"
+msgstr "Dzeltena"
+
+msgid "entryPointTooltip/complete"
+msgstr "Papildu balvas, ko nopelnīt"
+
+msgid "entryPointTooltip/description"
+msgstr "Brīvdienu Operācijas ciematā ir parādījies noslēpumains retumu veikaliņš. Tajā starp veselu lērumu dīvainu un brīnumainu lietu atrodas neparasta galda spēle. Aplūkojot to tuvāk, atklājas no papīra veidota miniatūra Ziemas pasaule, un... vai šīs figūriņas kustas? Spēles laukums vilina mesties svētku izaicinājumā, kas sola neaizmirstamu piedzīvojumu un dāvanu kalnus!"
+
+msgid "entryPointTooltip/header"
+msgstr "ZIEMAS REIDS"
+
+msgid "entryPointTooltip/mode"
+msgstr "REŽĪMS"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "— pārslēgšanās uz citu spēles režīmu"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Pasākums drīz būs aktīvs"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Jūsu datora veiktspēja šajā režīmā nav pietiekama. Jums radīsies problēmas ar grafiku un tanku kustību. Iespējama arī spēles klienta avārija."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Šis režīms ir prasīgs pret datorsistēmas veiktspēju. Jūs piedzīvosiet problēmas ar karšu ielādi, grafiku, bruņutehnikas pārvietošanos. Nepietiekamas veiktspējas gadījumā pamēģiniet zemākus grafikas iestatījumus."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Zema Veiktspēja"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Samazināta Veiktspēja"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Visas Ziemas Reida kaujas ir beigušās"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Kaujas nav pieejamas"
+
+msgid "npc"
+msgstr "Aizsarga tanks"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Kaujas rezultāta balva"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Spējas Palīgs"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Bāze Aizsargāta"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Izdarīti Bojājumi"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Nogādāts"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Iznīcināts"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Taranēšana"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Atklāšana / Atbalsts"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Zila"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Violeta"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Dzeltena"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1."
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2."
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3."
+
+msgid "postBattle/captionSubtitle"
+msgstr "Kaujas beidzās: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Ziemas Reids %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "AIZVĒRT"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Pievienojiet savam Labu zēnu sarakstam"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Pievieno savam Slikto zēnu sarakstam"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Spēlējiet atkal kopā"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Izņemt no sava Labu zēnu saraksta"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Izņemt no sava Slikto zēnu saraksta"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Nosūtiet svētku sveicienus"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Spēlētāja dokumenti"
+
+msgid "postBattle/continueButton"
+msgstr "Turpināt"
+
+msgid "postBattle/place"
+msgstr "Pozīcija"
+
+msgid "postBattle/placeInTeam"
+msgstr "Pozīcija komandā"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Kaujas Rezultāti"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Kaujas rezultāts"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "Ņemot vērā tavas komandas ieņemto vietu un tavus personīgos sasniegumus, tu esi nopelnījis"
+
+msgid "postBattle/team"
+msgstr "Komanda"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Tava kopējā balva"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Dāvanu Monētas"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Spējas Palīgs"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Spējas Palīgs"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Spējas Palīgs"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Bāze Aizsargāta"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Izdarīti Bojājumi"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Saņemti Bojājumi"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Saņemti Bojājumi"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Saņemti Bojājumi"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Izdarīti Bojājumi"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Izdarīti Bojājumi"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Saņemti Bojājumi"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Nogādāts"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Saņemti Bojājumi"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Saņemti Bojājumi"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Izdarīti Bojājumi"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Izdarīti Bojājumi"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Robots Iznīcināts"

@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=2; plural=(n > 1);"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "Obtenir les récompenses"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Sélectionner"
 
 msgid "notifications/selectVehicles/title"
-msgstr "Véhicule disponible pour les Années\nde service"
+msgstr "Véhicule disponible selon les années de service"
 
 msgid "notifications/tokens/button"
 msgstr "Vers le Magasin"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "Compris !"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Échangez vos jetons contre des récompenses dans le Magasin."
+msgstr "Échangez vos Jetons contre des récompenses dans le Magasin"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "Voir dans le garage"
@@ -40,20 +40,17 @@ msgstr "Voir dans le garage"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "Vers le Magasin"
 
-msgid "rewardsView/info"
-msgstr "En savoir plus sur les grades"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "Plus de récompenses !"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "Plus de récompenses ! ({count})"
+msgstr "Plus de récompenses ! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}} véhicule disponible pour les années de service"
 
-msgid "rewardsView/selection/received"
-msgstr "RÉCOMPENSE REÇUE"
+msgid "rewardsView/subTitle/info"
+msgstr "Vous avez déjà passé du temps sur le champ de bataille, et nous sommes ravis de vous compter parmi nous. Pour célébrer votre parcours jusqu'à présent, nous avons préparé quelques récompenses spécialement pour vous. Profitez-en ! Nous vous souhaitons encore de nombreuses batailles épiques, de puissants véhicules et des moments palpitants ! Bonne chance sur le champ de bataille !"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "Vous avez également reçu :"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "LÉGENDE"
 
 msgid "rewardsView/subTitle/text"
-msgstr "GRADE {rank} ATTEINT"
+msgstr "GRADE {{rank}} ATTEINT"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "BIENVENUE DANS WORLD OF TANKS !"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "ANNÉE DE SERVICE"
+msgstr[1] "ANNÉES DE SERVICE"
+msgstr[2] "ANNÉES DE SERVICE"
 
 msgid "rewardsView/textButton/select"
 msgstr "Sélectionner"
@@ -85,8 +91,14 @@ msgstr "Sélectionner"
 msgid "rewardsView/title"
 msgstr "FÉLICITATIONS !"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "Choisir une branche !"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "Aux récompenses !"
 
 msgid "specialItem/body"
 msgstr "Décernés pour le mérite au combat. Une fois l'évènement terminé, tous les jetons restants seront retirés."
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10 à 14 ans"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 ans"
+msgstr "15 ans et plus"
+
+msgid "tooltip/umg/description/main"
+msgstr "Réclamez vos récompenses annuelles en fonction de votre ancienneté, avec des Jetons, de précieux objets du jeu et un nouveau chasseur de chars allemand de rang VII : le Jagdpanzer 7 Pfanne."
+
+msgid "tooltip/umg/inactive/text"
+msgstr "Vous ne pouvez pas récupérer vos récompenses lorsque vous êtes en peloton, en file d'attente pour une bataille, en train de personnaliser votre véhicule ou dans une salle d'entraînement."
+
+msgid "tooltip/umg/title"
+msgstr "Récompense bien méritée"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "Un char léger légendaire disposant d'une grande maniabilité. Ce véhicule inflige une bonne quantité de dégâts par minute avec de bons angles de dépression et d'élévation qui permettent d'exploiter les irrégularités du terrain en bataille."
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "Ce véhicule est armé d'un canon de gros calibre et est doté d'un joli blindage, bien que cela affecte son dynamisme et sa mobilité. Ce char est assez massif, il est donc extrêmement efficace pour percuter les véhicules plus faiblement blindés."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "Ce char moyen à la mobilité modérée est doté d'un canon puissant qui dispose d'un bon angle de dépression maximal et peut pénétrer de face le blindage même des adversaires les plus puissants."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "Ce char léger agile possède un barillet unique de quatre obus avec un rechargement rapide. Sa mobilité exceptionnelle et ses bons dégâts en font un véhicule parfait pour les tactiques d'escarmouche."
 
 msgid "vehicle/R160_T_50_2"
 msgstr "Un char léger idéal pour la reconnaissance active à toutes les étapes de la bataille. Sa silhouette basse et sa grande vitesse lui permettent d'esquiver les tirs, ce qui est très important étant donné sa puissance de feu modeste."

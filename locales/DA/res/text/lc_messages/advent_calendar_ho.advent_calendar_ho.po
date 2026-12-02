@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "bonusName/ny_gp"
+msgstr "Gavemønter"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Brug ressourcer til at åbne døre med gaver hver dag til den {{date}}. Du vil kunne åbne\nden sidste dør for den 31. december, helt gratis."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Ressourcer kan fås ved at fuldføre missioner, i daglige indsamlinger fra din landsby og dine Bedste venners landsbyer, eller de kan modtages i store æsker."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Ikke nok ressourcer"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Åbn de resterende adventskalender-låger med Ferie-ops-ressourcer indtil den {{date}}."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Token til gaveterminal tilføjet"
+
+msgid "notification/ny_gp/title"
+msgstr "Gavemønter tilføjet"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D-tilbehør"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Tilfældig træfarve"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Credits"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Guld"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Niveau VIII–X køretøj"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Tilfældige ressourcer"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Niveau II–V premium køretøj"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Mørkt rav"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Klippekrystal"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Ren smaragd"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Meteorjern"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Dage med WoT premium konto"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Tilfældig dekoration"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "3D-stile til niveau IX–X køretøjer"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Stor nytårsæske"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "HVER ÆSKE INDEHOLDER"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Mulighed for drop af ting fra listen: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Åbn yderligere {{@ style (color #FFE4C0)}} {{count}} kalenderlåge{{/}} for at modtage denne gave."
+msgstr[1] "Åbn yderligere {{@ style (color #FFE4C0)}} {{count}} kalenderlåger{{/}} for at modtage denne gave."
+msgstr[2] "Åbn yderligere {{@ style (color #FFE4C0)}} {{count}} kalenderlåger{{/}} for at modtage denne gave."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Gave ikke modtaget i tide"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Ikke modtaget"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Modtag den forrige gave i fremskridtet for at åbne op."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Modtaget"
+
+msgid "purchaseView/cancel"
+msgstr "Afbryd"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Ressourcer kan fås ved at fuldføre missioner,\ni daglige indsamlinger fra din landsby og dine Bedste venners landsbyer, eller de kan modtages i store æsker."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Ikke nok ressourcer"
+
+msgid "purchaseView/open"
+msgstr "Åbn"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Til æsker"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Klik for at gå til store æsker"
+
+msgid "server_error"
+msgstr "Operationen er midlertidigt utilgængelig af tekniske årsager. Prøv igen senere."

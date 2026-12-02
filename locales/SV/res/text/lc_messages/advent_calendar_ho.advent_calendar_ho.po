@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "bonusName/ny_gp"
+msgstr "Presentmynt"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Använd resurser för att öppna luckor och få presenter varje dag fram till {{date}}. Du kan öppna\nden sista dörren den 31 december gratis."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Du kan få resurser från uppdrag, dagligen från din by och din bästa väns by, eller från Stora paket."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Resurser saknas"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Öppna återstående luckor i adventskalendern med Helg-Opsresurser innan {{date}}"
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Presentterminalmarker tillagda"
+
+msgid "notification/ny_gp/title"
+msgstr "Presentmynt tillagda"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D-tillbehör"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Slumpvis trädfärg"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Krediter"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Guld"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Vagn klass VIII–X"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Slumpvis resurser"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Premiumvagn klass II–V"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Varm bärnsten"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Bergkristall"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Klar smaragd"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Meteoritjärn"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "World of Tanks Premiumdagar"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Slumpvis pynt"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "3D-stilar för vagnar klass IX–X"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Stort nyårspaket"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "VARJE PAKET INNEHÅLLER"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Vinstplan: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Öppna ytterligare {{@ style (color #FFE4C0)}}{{count}} lucka i adventskalendern{{/}} för att få den här presenten."
+msgstr[1] "Öppna ytterligare {{@ style (color #FFE4C0)}}{{count}} luckor i adventskalendern{{/}} för att få den här presenten."
+msgstr[2] "Öppna ytterligare {{@ style (color #FFE4C0)}}{{count}} luckor i adventskalendern{{/}} för att få den här presenten."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Presenten togs inte emot i tid"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Ej mottagen"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Ta emot föregående present för att låsa upp."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Mottagen"
+
+msgid "purchaseView/cancel"
+msgstr "Avbryt"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Du kan få resurser från uppdrag,\ndagligen från din by och din bästa väns by, eller från Stora paket."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Resurser saknas"
+
+msgid "purchaseView/open"
+msgstr "Öppna"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Till paket"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Klicka för att gå till Stora paket"
+
+msgid "server_error"
+msgstr "Funktionen är tillfälligt ej tillgänglig på grund av tekniskt fel. Försök igen senare."

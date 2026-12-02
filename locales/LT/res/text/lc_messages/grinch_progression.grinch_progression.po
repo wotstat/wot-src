@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Origami inžinerijos šedevras, šis greitai šaudantis automatinis pabūklas iššauna daugybė popierinių spyglių. Nors jų pramušimas ne pats geriausias, pats popieriaus kiekis stebinantis! Iš pradžių labai taiklus, šaudant pabūklas darosi vis netaiklesnis, iki kol iš viso nustoja šaudyti."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Nepriekaištingai išlankstytas kasetinis pabūklas šaudo lėtus, bet gerai šarvus pramušančius sviedinius. Jo tobuli kampai padės plėšyti priešus stilingai."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Atidžiai sukonstruotas standartinis popierinis pabūklas, šaudantis lėtais, bet daug žalos darančiais kamuoliais. Jis padaro daugybę žalos, kas padės sunaikinti priešus savo galia ir elegancija."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Sukuria %(ffaf5e_Open)s%(radius)s m spindulio%(ffaf5e_Close)s aplink jūsų mašiną žalą darančią pūgą. Efektas daro žalą kiekvieną sekundę ir %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s sustingdo priešus. Sustingusios mašinos negali judėti ar naudoti gebėjimų."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Iššauna šarvų nepaisantį klijų gumulą į nutaikytą poziciją. Klijai daro šiek tiek žalos per laiką ir %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s priešininkui neleidžia naudoti jokių gebėjimų. Klijus galite iššauti naudodami Nepastebimumą neatskleisdami savo pozicijos, kas labai praverčia, kai priešas panaudoja Įniršį."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Pažymi visus priešus %(ffaf5e_Open)s%(radius)s m spinduliu%(ffaf5e_Close)s %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Pažymėti taikiniai gauna daugiau žalos, visuomet išlieka matomi kitoms komandoms ir yra dažniau užpuolami botų."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Aplink jūsų mašiną %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s sukuria %(ffaf5e_Open)s%(radius)s m spindulio%(ffaf5e_Close)s apskritimą, kuriame esančios saviškių mašinos pagydomos ir įkvepiamos. Įkvėptos mašinos gali greičiau judėti ir užsitaisyti."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Kai jums prireiks šiek tiek galios pabėgti iš nepalankios situacijos ar nerti į mūšio įkarštį, jūsų mašina greitai šoks jūsų kameros kryptimi neprarandant greičio."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Iššauna raketą, kuri padaru daug žalos ir seka taikinį iki kol nebegali jo susekti ar kliudo kliūtį. Prieš iššaunant raketą būtina taikytis %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "%(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s bus padidinamas jūsų mašinos užtaisymo greitis, bokštelio sukimosi greitis ir variklio galia, bet kiekvieną sekundę gausite žalos. Gebėjimo veikimo metu jūsų mašinos neįmanoma sunaikinti. Šį gebėjimo veiksmingumą galima sumažinti su Šturmo gebėjimu Įšalas ar Transporterio Klijais."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Aktyvuoja raketinius stiprintuvus %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, sumažina gaunama tarano žalą ir sutrikdo raketų sekiklius."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Kai jūsų puikiai išlankstytas popierinis tankas pažeidžiamas, jums padės Pleistras: Šis puikus įrankis suremontuoja vikšrus, modulius ir atstato šiek tiek patvarumo taškų, kas leidžia kovoti toliau."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Nuskenuoją vietą aplink nutaikytą tašką. Nuskenuoti priešai gauna šiek tiek žalos ir būna pažymimi %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Pažymėti taikiniai gauna daugiau žalos, visą laiką išlieka pastebėti visoms komandoms ir yra dažniau puolami botų."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Po kelių sekundžių jūs %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s pradingsite konfeti debesyje ir jūsų mašinos nebebus galima aptikti. Šis efektas baigiasi iššovus, gavus žalos arba priešui panaudojus skenavimą. Pirmas šūvis esant nematomu daro daugiau žalos."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Pastato bokštelį, kuris savarankiškai puola priešininkus. Mašinoje, kaip ir žemėlapyje, jų negalite turėti daugiau, nei dviejų. Kai pastatote trečią, seniausias bokštelis sunaikinamas."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Popieriniai spygliai"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Popierinės kulkos"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Popieriaus kamuolys"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Įšalas"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Klijai"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Žybsnis"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Gydanti aura"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Šuolis"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Raketa"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Įniršis"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Traukos padidinimas"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Pleistras"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Skenavimas"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Nepastebimumas"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Bokštelis"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Gebėjimas"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Pabūklas"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Jūs taip pat galite uždirbti dovanų monetų vykdydami specialias kasdienes misijas Atsitiktiniuose mūšiuose."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Skyrius 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Skyrius 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Skyrius 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Žiemiško puolimo tvarkaraštis"
+
+msgid "common/yes"
+msgstr "Tikrai taip!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} diena"
+msgstr[1] "{days} dienos"
+msgstr[2] "{days} dienos"
+
+msgid "duration/hours"
+msgstr "{hours} val."
+
+msgid "duration/minutes"
+msgstr "{minutes} min."
+
+msgid "gameBoardView/closeButton/label"
+msgstr "Į GARAŽĄ"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "ŽIEMIŠKAS PUOLIMAS"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "APIE ŽIEMIŠKĄ PUOLIMĄ"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "VISI REŽIMAI"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "ŽIEMIŠKAS PUOLIMAS"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "PUOLĖJO\nMISIJA"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "TRANSPORTERIO\nMISIJA"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "GYNĖJO\nMISIJA"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "ATSITIKTINĖ\nMISIJA"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Iki kitos misijos liko"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Misijos:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Tikrai taip"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Visas misijas būtina vykdyti nuosekliai"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ŠTURMAS"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "TRANSPORTERIS"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "GYNĖJAS"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "ATSITIKTINIS"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "IV–XI lygio mašinos. Atsitiktiniai mūšiai."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Pasiekiamos misijos"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Pamatykite Žiemiškam puolimui skirtas misijas"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Žiemiško puolimo misijos"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Pamatykite misijas Atsitiktiniems mūšiams"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Atsitiktinės misijos"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Jūs užbaigėte visas šiandienos misijas. Grįžkite rytoj."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Puikiai padirbėjote! Užbaigėte visas misijas."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Paspaudę {T3} pamatysite visas galimas misijas!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Patikrinkite misijas Atsitiktiniuose mūšiuose ir uždirbkite Dovanų monetų!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Visos misijos Atsitiktiniuose mūšiuose yra skirtos IV–XI lygio mašinoms."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "A"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "Ž"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Puolėjo misija"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Transporterio misija"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Atsitiktiniai mūšiai"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Gynėjo misija"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Paspaudę {T1} ar {T2} pamatysite visas galimas misijas!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Dovanų monetos"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Uždirbkite dovanų monetų veiksmo pilnose mūšiuose šventiškuose žemėlapiuose. Vykdydami Žiemiško puolimo ir Atsitiktinių mūšių misijas greičiau vykdysite seką ir pakeliui iki galutinio apdovanojimo gausite ir kitų puikių daiktų — o viską užbaigę galėsite užsidirbti papildomai su pakartotiniais apdovanojimais!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2D stilius"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Puikus 3D elementas"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Retas 3D elementas"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Gauti"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Apdovanojimas"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Pasiimkite visu apdovanojimus žemėlapyje ir gaukite dar daugiau su apdovanojimų kortele!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Viskas užbaigta!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Viskas užbaigta!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "Mūšyje"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "Formuotėje"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Netinka"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "PULKITE IR UŽGROBKITE"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "VOKITE NEPASTEBĖTI"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "APTIKITE IR MEDŽIOKITE"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ŠTURMAS"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "TRANSPORTERIS"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "GYNĖJAS"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "Mūšyje"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "Formuotėje"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "ŽAISKITE MŪŠYJE IR UŽDIRBKITE DOVANŲ MONETŲ"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "NAUDODAMI DOVANŲ MONETAS GALITE DARYTI ĖJIMUS IR GAUTI PRIZŲ"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "VYKDYDAMI MISIJAS GAUSITE DAUGIAU MONETŲ"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "JŪS TURITE PAKANKAMAI MONETŲ ĖJIMUI IR PRIZUI"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "RENGINYJE GALITE DALYVAUTI PASIRINKĘ MAŠINĄ"
+
+msgid "infoView/backButton"
+msgstr "ATGAL"
+
+msgid "infoView/continueButton"
+msgstr "Pratęsti"
+
+msgid "infoView/description"
+msgstr "Pasirinkite viena iš trijų unikalių mašinų ir dalyvaukite linksmame Žiemiškame puolime! Šventiniai iššūkiai ir vertingi apdovanojimai laukia veiksmo pilnuose mūšiuose nuo {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} iki {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Rinkdami dovanų monetas vis judate tolyn Žiemiško puolimo lentoje ir gaunate unikalių apdovanojimų — tik nepamirškite jų atsiimti!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Dovanų monetų uždirbkite žaisdami Žiemišką puolimą ir Atsitiktinius mūšius. Kasdienės Žiemiško puolimo misijos suteiks daugiausiai dovanų monetų, tad įvykdykite jų kiek galite daugiau!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Įvykdę Žiemiško puolimo seką gausite puikiausią apdovanojimą — ypatingų 3D pritaikomųjų elementų, kurie kiekvienam mūšiui suteiks šventinės magijos!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Užkariaukite lentą"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Rinkite dovanų monetas"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Epinis apdovanojimas"
+
+msgid "infoView/title"
+msgstr "ŽIEMIŠKAS PUOLIMAS"
+
+msgid "infoView/toPortal"
+msgstr "Renginio informacija"
+
+msgid "infoView/toWinterRaid"
+msgstr "Į ŽIEMIŠKĄ PUOLIMĄ"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Gautos dovanų monetos:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Misija įvykdyta"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Apdovanojimas gautas"
+
+msgid "notification/button/toStyle"
+msgstr "Į stilių"
+
+msgid "notification/header/itemReceived"
+msgstr "Gautas %(itemName)s"
+
+msgid "notification/reward/error"
+msgstr "Veiksmas laikinai negalimas. Pabandykite vėliau."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Šis žetonas yra apdovanojimas, ir jo reikia tam tikroms misijos įvykdyti."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Ypatinga valiuta, skirta vykdyti renginio Žiemiškas puolimas sekai. Uždirbkite dovanų monetų žaisdami ir vykdami misijas Žiemiškame puolime ar Atsitiktiniuose mūšiuose."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Žiemiško puolimo žetonas"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Dovanų monetos"

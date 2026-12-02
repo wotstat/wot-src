@@ -178,11 +178,32 @@ msgstr "Ulepsz do\nkonta premium WoT"
 msgid "premiumQuests/heading"
 msgstr "Misje premium"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Rezerwa kredytów"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Rezerwa wolnych PD"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Wymagany jest pojazd premium X poziomu"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Rezerwa złota"
+
+msgid "reserveStock/premiumRequired"
+msgstr "Wymagane jest konto WoT premium"
+
+msgid "reserveStock/reserveFull"
+msgstr "Rezerwa jest pełna"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Czasowo niedostępne"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "Wymagane jest WoT Plus"
 
 msgid "temporarilyUnavailable"
 msgstr "Czasowo niedostępne"

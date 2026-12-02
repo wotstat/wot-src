@@ -1,0 +1,14 @@
+from __future__ import absolute_import
+from gui.shared.system_factory import registerLobbyTooltipsBuilders, registerLifecycleHandledSubViews, registerScaleformLobbyPackages
+from holiday_ops.gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS as HO_TOOLTIPS
+from holiday_ops.gui.ho_constants import VIEW_ALIAS
+
+def registerHolidayOpsScaleform():
+    registerLobbyTooltipsBuilders([
+     (
+      b'holiday_ops.gui.Scaleform.daapi.view.tooltips.ho_lobby_builders', HO_TOOLTIPS.HO_COMMON_SET),
+     (
+      b'holiday_ops.gui.Scaleform.daapi.view.tooltips.tankman_builders', HO_TOOLTIPS.TANKMAN_SET)])
+    registerScaleformLobbyPackages((b'holiday_ops.gui.impl.lobby', b'holiday_ops.gui.Scaleform.daapi.view.lobby'))
+    registerLifecycleHandledSubViews([VIEW_ALIAS.HOLIDAY_OPS])
+    return

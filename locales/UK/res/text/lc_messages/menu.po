@@ -1238,13 +1238,13 @@ msgid "crystals/info/tab/earn/events/title"
 msgstr "БОНИ ЗА ПОДІЇ"
 
 msgid "crystals/info/tab/earn/level/description"
-msgstr "Бони здобуваються на досліджуваних танках (%(level10And11)) і преміум техніці (%(level9))\nз активним індикатором здобуття бонів у таких режимах:"
+msgstr "Бони здобуваються на досліджуваних танках %(level10And11) і преміум техніці %(level9And10)\nз активним індикатором здобуття бонів у наступному режимі:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "X-XI рівні"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "IX рівня"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "IX–X рівнів"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr "Випадковий\nбій"
@@ -1283,10 +1283,16 @@ msgid "crystals/info/tab/get/card/win"
 msgstr "Перемога"
 
 msgid "crystals/info/tab/get/description"
-msgstr "Грайте у Випадкових боях на машинах з активним індикатором здобуття бонів. Що вище ваше місце в післябойовій статистиці за кількістю здобутого «чистого» досвіду, то більше бонів ви отримаєте за бій."
+msgstr "Грайте %(randomBattles)s на машинах з активним індикатором здобуття бонів. Що вище ваше місце в післябойовій статистиці за кількістю здобутого «чистого» досвіду, то більше бонів ви отримаєте за бій."
 
-msgid "crystals/info/tab/get/random"
-msgstr "ВИПАДКОВИЙ БІЙ"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Випадкові бої"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "Преміум техніка IX рівня та досліджувана техніка X–XI рівнів"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "Преміум техніка X рівня"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Умови додавання"

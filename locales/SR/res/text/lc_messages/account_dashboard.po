@@ -178,11 +178,32 @@ msgstr "Nadogradi na\nWoT Premium nalog"
 msgid "premiumQuests/heading"
 msgstr "Premium misije"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Kreditna rezerva"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Rezerva slobodnog iskustva"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Potrebno je vozilo X nivoa"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Zlatne rezerve"
+
+msgid "reserveStock/premiumRequired"
+msgstr "Potreban je WoT Premium nalog"
+
+msgid "reserveStock/reserveFull"
+msgstr "Rezerva je puna"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Trenutno nedostupno"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "Potreban je WoT Plus"
 
 msgid "temporarilyUnavailable"
 msgstr "Trenutno nedostupno"

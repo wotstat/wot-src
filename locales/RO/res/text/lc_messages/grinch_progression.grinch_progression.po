@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Punctul culminant al ingineriei origami, această mitralieră eliberează o rafală de cornete de hârtie. Penetrarea sa nu este cea mai mare, dar volumul de hârtie tras e impresionant! Extrem de precis la început, tunul își pierde treptat precizia pe măsură ce focul continuă."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Un tun cu casetă împăturit perfect care trage cu proiectile penetrante lente. Construit cu precizia origami, te va ajuta să-ți sfârteci inamicii cu eleganță."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Un tun de hârtie standard, construit cu grijă, echipat cu o bilă lentă, dar extrem de distructivă. Acesta provoacă daune devastatoare pentru a te ajuta să-ți elimini inamicii cu putere și eleganță."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Creează în jurul vehiculului propriu un atac de apropiere sub forma unui viscol, cu o rază de %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s. Efectul provoacă daune în fiecare secundă și îngheață inamicii timp de %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s. Țintele înghețate nu se pot deplasa sau utiliza propriile abilități."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Trage înspre zona-țintă cu o bilă de lipici care ocolește blindajul. Lipiciul provoacă o cantitate mică de daune în timp și dezactivează toate abilitățile țintei timp de %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Lipiciul poate fi tras din camuflare, fără a-ți da de gol poziția, fiind util mai ales împotriva inamicilor care folosesc Furia."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Marchează toate țintele dintr-o suprafață cu %(ffaf5e_Open)sraza de %(radius)s m%(ffaf5e_Close)s timp de %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Țintele marcate suferă daune crescute, rămân mereu descoperite de toate celelalte echipe și sunt atacate mai des de boți."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Vindecă și inspiră aliații %(ffaf5e_Open)spe o rază de %(radius)s m%(ffaf5e_Close)s din jurul vehiculului propriu, timp de %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Aliații inspirați reîncarcă și se deplasează mai rapid."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Când ai nevoie de plus de putere pentru a evada dintr-o situație dificilă sau pentru a te arunca în focul luptei, vehiculul tău face un salt rapid în direcția camerei fără a pierde din viteză."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Trage o rachetă ghidată care provoacă daune masive și își urmărește ținta până când îi pierde urma sau lovește un obstacol. Rachetele trebuie să fie țintite timp de %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s înainte de a putea fi lansate."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "Timp de %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, vehiculul tău va avea viteză de încărcare, rotație a turelei și putere a motorului îmbunătățite, dar va suferi daune în fiecare secundă. Vehiculul tău nu poate fi distrus cât timp abilitatea este activă. Această abilitate poate fi contracarată de abilitățile Îngheț ale lui Assault și Lipici ale lui Carrier."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Activează o racheto-accelerare timp de %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, suferind daune reduse prin coliziune și întrerupând urmărirea de către rachete."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Când tancul tău din hârtie, meșteșugit cu grijă, primește o lovitură, scociul vine în ajutor: acest instrument util repară șenilele și modulele, în timp ce restaurează o mică cantitate de HP pentru a te menține în luptă."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Scanează zona-țintă. Inamicii aflați în zonă suferă o cantitate mică de daune și sunt marcați timp de %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Țintele marcate suferă daune crescute, rămân permanent vizibile tuturor celorlalte echipe și sunt mai frecvent atacate de boți."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "După un timp scurt, dispari într-un nor de confetti timp de %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s și nu poți fi descoperit activ. Efectul este anulat la foc, suferirea de daune sau în urma marcajului. Primul foc tras din această stare provoacă daune bonus."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Amplasează o turelă care descoperă și atacă independent inamicii. Poți transporta un maxim de două turele în vehicul și poți avea maxim două turele amplasate în același timp pe hartă. Atunci când o amplasezi pe a treia, cea mai veche turelă va fi distrusă."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Cornete de hârtie"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Gloanțe de hârtie"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Ghem de hârtie"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Îngheț"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Lipici"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Semnalizare"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Aura vindecătoare"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Salt"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Rachetă"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Furie"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Forțaj"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Scoci"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Scanare"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Camuflare"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Turelă"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Abilitate"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Tun"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Poți de asemenea obține monede cadou finalizând misiuni zilnice speciale în lupte standard."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Capitolul 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Capitolul 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Capitolul 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Calendarul Raidului Iernatic"
+
+msgid "common/yes"
+msgstr "Recepționat!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} zi"
+msgstr[1] "{days} zile"
+msgstr[2] "{days} zile"
+
+msgid "duration/hours"
+msgstr "{hours} h"
+
+msgid "duration/minutes"
+msgstr "{minutes} min"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "SPRE GARAJ"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "RAID IERNATIC"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "DESPRE RAIDUL IERNATIC"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "TOATE MODURILE"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "RAID IERNATIC"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "MISIUNE\nASSAULT"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "MISIUNE\nCARRIER"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "MISIUNE\nDEFENDER"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "MISIUNE\nALEATORIE"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Următoarea misiune va fi disponibilă în"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Misiuni:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Confirmă"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Toate misiunile trebuie finalizate secvențial"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "ALEATORIE"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Vehicule din generațiile IV-XI. Lupte standard."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Misiuni disponibile"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Afișează misiunile disponibile pentru modul de joc Raid Iernatic"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Misiunile Raidului Iernatic"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Afișează misiunile disponibile pentru lupte standard"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Misiuni aleatorii"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Ai finalizat toate misiunile de azi. Revino mâine."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Bună treabă! Ai finalizat toate misiunile."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Click pe {T3} pentru a afișa misiunile disponibile!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Afișează misiunile pentru lupte standard și obține monede cadou!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Toate misiunile din lupte standard sunt pentru vehicule din generațiile IV-XI."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "R"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "W"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Misiune Assault"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Misiune Carrier"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Lupte Standard"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Misiune Defender"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Clic pe {T1} sau {T2} pentru a afișa misiunile disponibile!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Monede cadou"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Câștigă monede cadou în lupte pline de acțiune pe hărți tematice festive. Finalizează misiuni atât în Raid Iernatic, cât și în lupte standard pentru a-ți accelera progresul și a debloca premii unice pe măsură ce avansezi către recompensa epică finală, colectează apoi și mai multe articole bonus cu recompensa recurentă!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "Stil 2D"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Atașament 3D epic"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Atașament 3D rar"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Revendică"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Recompensă"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Revendică toate recompensele de pe hartă pentru a debloca și mai multe comori cu Cardul de recompense!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Toate sunt finalizate!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Toate sunt finalizate!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "În luptă"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "În unitatea tactică"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Incompatibil"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "ATACĂ & CAPTUREAZĂ"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "STRECOARĂ-TE ȘI FURĂ"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "OBSERVĂ ȘI VÂNEAZĂ"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "În luptă"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "În unitatea tactică"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "PARTICIPĂ LA O LUPTĂ PENTRU A OBȚINE MONEDE CADOU"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "UTILIZEAZĂ MONEDELE CADOU PENTRU A MUTA ȘI A STRÂNGE RECOMPENSE"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "FINALIZEAZĂ MISIUNI PENTRU MONEDE SUPLIMENTARE"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "DEȚII SUFICIENTE MONEDE CADOU PENTRU O MUTARE ȘI O RECOMPENSĂ"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "SELECTEAZĂ UN VEHICUL PENTRU A PARTICIPA LA EVENIMENT"
+
+msgid "infoView/backButton"
+msgstr "ÎNAPOI"
+
+msgid "infoView/continueButton"
+msgstr "Continuare"
+
+msgid "infoView/description"
+msgstr "Alege unul dintre cele trei vehicule unice și intră în distracția festivă din Raidul Iernatic! Te așteaptă provocări festive și recompense valoroase în lupte pline de acțiune între {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} și {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Strângerea de monede cadou îți deplasează tancul de hârtie pe tabla de joc din Raidul Iernatic și îți aduce recompense unice; nu uita să le revendici!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Obține monede cadou jucând în Raid Iernatic sau lupte standard. Misiunile zilnice ale Raidului Iernatic te vor recompensa cu cele mai multe monede cadou, asigură-te că finalizezi cât mai multe dintre ele!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Finalizează progresul Raidului Iernatic pentru a debloca recompensa epică: elemente de personalizare 3D exclusive care vor aduce magia festivă în fiecare luptă!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Cucerește tabla de joc"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Strânge monede cadou"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Recompensa epică"
+
+msgid "infoView/title"
+msgstr "RAID IERNATIC"
+
+msgid "infoView/toPortal"
+msgstr "Detaliile evenimentului"
+
+msgid "infoView/toWinterRaid"
+msgstr "SPRE RAIDUL IERNATIC"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Monede cadou primite:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Misiune finalizată"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Recompensă primită"
+
+msgid "notification/button/toStyle"
+msgstr "Spre stil"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s obținut"
+
+msgid "notification/reward/error"
+msgstr "Acțiunea momentan indisponibilă. Încearcă mai târziu."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Acest jeton este un articol recompensă, folosit pentru finalizarea unei anumite misiuni."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Monedă specială, utilizată pentru a avansa în evenimentul Raid Iernatic. Obține monede cadou jucând și finalizând misiuni în Raid Iernatic și lupte standard."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Jeton Raid Iernatic"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Monede cadou"

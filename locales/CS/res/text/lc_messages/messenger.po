@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Kreditní a zlaťáková rezerva otevřeny!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Měnová rezerva je otevřená!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Aukce"
 
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Získány narozeninové mince"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Volných zkušeností obdrženo"
+msgstr "Volných zkušeností získáno"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Získáno zlaťáků"
+msgstr "Zlaťáků získáno"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Ocenění „Hrdina naší doby“"
@@ -2541,6 +2544,9 @@ msgstr "Vaše opevnění vyhlásilo neutralitu.\nOstatní klany vás nyní nemoh
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s jednotek průmyslových zdrojů bylo přidáno do skladiště ve velitelském centru."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Vaše rezerva volných zkušeností je plná. Nebudete již získávat žádné volné zkušenosti"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Přejít na akci"

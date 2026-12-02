@@ -1858,6 +1858,15 @@ msgstr "Η μεταφορά ολοκληρώθηκε επιτυχώς. %(res)s �
 msgid "fortification/vacationSet"
 msgstr "Ουδετερότητα του Οχυρού %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Η αποταμίευση των Free XP έχει ανασταλεί."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Το Ταμιευτήριο των Free XP είναι προσωρινά μη διαθέσιμο"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Το Ταμιευτήριο των Free XP είναι διαθέσιμο"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Λειτουργία μη διαθέσιμη."
 
@@ -3252,6 +3261,9 @@ msgstr "Η διοργάνωση «Ένα Έπαθλο Που Σας Αξίζει
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Σφάλμα στην απονομή επάθλων. Η λειτουργία αυτή είναι προσωρινά μη διαθέσιμη."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Προσωρινά μη διαθέσιμη ενέργεια. Προσπαθήστε ξανά αργότερα."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Σφάλμα στην απονομή του επάθλου. Επικοινωνήστε με την Υποστήριξη Παικτών."

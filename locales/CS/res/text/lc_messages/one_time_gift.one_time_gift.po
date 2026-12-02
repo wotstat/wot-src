@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;"
+
+msgid "added/attachment"
+msgstr "Přidané 3D doplňky:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Přidáno misí na 5× ZK: %(amount)s"
+
+msgid "added/credits"
+msgstr "Kredity: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Přidáno příkazů k přeškolení: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Přidáno misí na 3× ZK posádky: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Bony: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Přidáno měn:"
+
+msgid "added/emblem"
+msgstr "Přidán emblém „%(element_name)s“"
+
+msgid "added/equipment"
+msgstr "Přidáno vybavení:"
+
+msgid "added/gold"
+msgstr "Zlaťáky: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Přidán nápis „%(element_name)s“"
+
+msgid "added/medal"
+msgstr "Přidána medaile „%(element_name)s“"
+
+msgid "added/pm_token"
+msgstr "Přidána série misí"
+
+msgid "added/premium"
+msgstr "Přidáno dní prémiového účtu WoT: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Přidána prémiová vozidla:"
+
+msgid "added/projectionDecal"
+msgstr "Přidán obtisk „%(element_name)s“"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (na %(days)s dní)"
+
+msgid "added/slots"
+msgstr "Přidáno stání:"
+
+msgid "added/style"
+msgstr "Přidán 2D styl „%(element_name)s“"
+
+msgid "added/universalManual"
+msgstr "Přidáno univerzálních manuálů: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Přidána vozidla:"
+
+msgid "added/vehiclesRented"
+msgstr "Přidána prémiová vozidla k pronájmu:"
+
+msgid "addedCollector/badge"
+msgstr "Přidán odznak „%(element_name)s“"
+
+msgid "addedCollector/medal"
+msgstr "Přidána medaile „%(element_name)s“"
+
+msgid "addedCollector/stripe"
+msgstr "Přidána korouhev „%(element_name)s“"
+
+msgid "additionReward/title"
+msgstr "Také získáno:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Medaile: „{name}“"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Korouhev: „{name}“"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Také získáno:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Potvrzuji!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Série misí"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "ODMĚNY ZÍSKÁNY!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Více odměn!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "BONUSOVÁ ODMĚNA"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "ZÍSKÁNA&nbsp;{gold_Open}PRÉMIOVÁ VOZIDLA{gold_Close}!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Potvrzuji!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Více odměn!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Další vozidla!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Vybrat jinou větev"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Do obchodu"
+
+msgid "awards/branchReward/title"
+msgstr "VĚTEV ZÍSKÁNA!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Potvrzuji!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Více odměn!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "BLAHOPŘEJEME"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "JSTE {gold_Open}SBĚRATEL!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Vyzkoumali a zakoupili jste všechna vozidla VI.–X. úrovně, což je opravdu pozoruhodný výkon. Vaše oddanost a vášeň pro hru jsou obdivuhodné. Jako projev našeho uznání vám udělujeme titul „Sběratel“. Noste jej s hrdostí – zasloužili jste si ho!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "VYBRAT VĚTEV K ZÍSKÁNÍ"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Větev:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Vyberte větev stromu, kterou chcete obdržet"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Vyzvednout odměnu"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Všechna dostupná vozidla tohoto národa jsou již ve vaší garáži."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "VYZVEDNOUT ODMĚNU"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Kliknutím se dozvíte víc o akci"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Vybrat později"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Obdržíte:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) vozidlo"
+msgstr[1] "%(value) vozidla"
+msgstr[2] "%(value) vozidel"
+
+msgid "branchSelection/title"
+msgstr "Vaše zasloužená větev zdarma"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Vybrat jinou větev"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "VÝBĚR VĚTVE"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Již vlastníte všechna vozidla z tohoto seznamu"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "VYBRAT VĚTEV K ZÍSKÁNÍ"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Sada vybavení (%(count)s kusů)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Sada vybavení:"
+
+msgid "introPage/button/confirm"
+msgstr "Vyzvednout odměnu"
+
+msgid "introPage/button/youtube"
+msgstr "O odměně"
+
+msgid "introPage/content/section1/description"
+msgstr "Vozidla VI.–X. úrovně z vámi vybrané větve budou vyzkoumána a připsána na váš účet, vyjma těch, která již vlastníte."
+
+msgid "introPage/content/section1/title"
+msgstr "Větev výzkumu"
+
+msgid "introPage/content/section2/description"
+msgstr "Získáte všechny moduly pro vámi vybraná vozidla a také bohatou zásobu zdrojů do bitvy."
+
+msgid "introPage/content/section2/title"
+msgstr "Připraven k boji"
+
+msgid "introPage/content/section3/description"
+msgstr "Pokud jste se do hry zapojili po 3. prosinci, můžete si vybrat a získat další větev."
+
+msgid "introPage/content/section3/title"
+msgstr "Větev pro nováčky"
+
+msgid "introPage/deadline"
+msgstr "Vyzvedněte si odměnu do %(datetime)"
+
+msgid "introPage/title"
+msgstr "ODMĚNA WOT 2.0 JE ZPÁTKY!"
+
+msgid "nations/china"
+msgstr "Čína"
+
+msgid "nations/czech"
+msgstr "Československo"
+
+msgid "nations/france"
+msgstr "Francie"
+
+msgid "nations/germany"
+msgstr "Německo"
+
+msgid "nations/italy"
+msgstr "Itálie"
+
+msgid "nations/japan"
+msgstr "Japonsko"
+
+msgid "nations/poland"
+msgstr "Polsko"
+
+msgid "nations/sweden"
+msgstr "Švédsko"
+
+msgid "nations/uk"
+msgstr "Británie"
+
+msgid "nations/usa"
+msgstr "USA"
+
+msgid "nations/ussr"
+msgstr "SSSR"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Toto vozidlo nelze během této akce získat"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Úroveň: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Není k dispozici"
+
+msgid "notification/claimButton/text"
+msgstr "Vyzvednout odměnu"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Tento prvek není dostupný, protože jste v četě, ve frontě pro připojení do bitvy, nebo ve výcvikové místnosti."
+
+msgid "notification/title"
+msgstr "Získejte svou\nzaslouženou větev výzkumu zdarma!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Potvrzuji!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Do obchodu"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Vyměňte v obchodě své žetony za odměny"
+
+msgid "rewardCompensation/subTitle"
+msgstr "BLAHOPŘEJEME"
+
+msgid "rewardCompensation/text"
+msgstr "Dosáhli jste neuvěřitelného milníku, když jste nasbírali všechna vyzkoumatelná vozidla VI–X. úrovně. Vaše oddanost a odhodlání ve hře z vás dělají skutečnou legendu World of Tanks. Děkujeme, že jste součástí naší komunity!"
+
+msgid "rewardCompensation/title"
+msgstr "POZORUHODNÝ ÚSPĚCH!"
+
+msgid "rewardReceived/title"
+msgstr "Odměna získána"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Zrušit"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Vyzvednout odměnu"
+
+msgid "selectionConfirm/description"
+msgstr "Po potvrzení nebudete moct změnit svůj výběr"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Vyzvednout %(count) vozidlo z větve národa %(branchName)?"
+msgstr[1] "Vyzvednout %(count) vozidla z větve národa %(branchName)?"
+msgstr[2] "Vyzvednout %(count) vozidel z větve národa %(branchName)?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "Vozidla {{vehiclesList}} jsou již ve vaší garáži a nebudou připsána nebo kompenzována"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "Vozidlo {{vehiclesList}} je již ve vaší garáži a nebude připsáno nebo kompenzováno"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Větev výzkumu zdarma"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Přidejte si úplně zdarma do své garáže celou větev vozidel VI.–X. úrovně jednoho národa podle své volby. Otevřete si cestu k ještě silnějším strojům, aniž byste museli vyzkoumat všechna vozidla ve větvi!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Větev výzkumu zdarma"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Mise{whiteSpanish_Close} jsou dostupné {whiteSpanish_Open}do %(day)s. %(month)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 osobních záloh"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 dní prémiového účtu WoT"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 misí na 3× ZK posádky"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 misí na 5× ZK"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Poskytuje přístup k sérii misí s dalšími odměnami za jejich splnění:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Série misí"
+
+msgid "tooltips/event_banner/description"
+msgstr "Získejte největší odměnu v historii WoT, pokud jste ji zmeškali během aktualizace 2.0! Jako součást zasloužené odměny můžete také zdarma získat další větev výzkumu."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Tento prvek není dostupný, protože jste v četě, ve frontě pro připojení do bitvy, upravujete vzhled svého vozidla, nebo jste ve výcvikové místnosti."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Akce je dostupná ještě {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "Odměna WoT 2.0"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Letošní zasloužená odměna obsahuje také celou větev výzkumu vozidel VI.–X. úrovně, která bude dostupná až do další aktualizace hry."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Větev výzkumu lze vyzvednout ještě: {{timer}}"

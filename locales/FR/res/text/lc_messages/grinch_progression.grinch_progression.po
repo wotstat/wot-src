@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n > 1);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Le summum de la construction d'origami, cette mitrailleuse à tir rapide crache une volée de pointes en papier. Sa pénétration n'est pas formidable, mais la quantité de papier envoyée est impressionnante ! Très précise au début, la mitrailleuse perd progressivement en précision à force de tirer."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Un canon à barillet parfaitement plié qui tire des obus lents, mais perforants. Fabriqué avec une précision semblable à celle nécessaire pour les origamis, il vous aidera à déchiqueter vos ennemis avec style."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Un canon à papier standard soigneusement conçu et équipé de boules lentes, mais destructrices. Il inflige des dégâts dévastateurs pour vous aider à éliminer vos ennemis avec puissance et élégance."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Crée une zone d'attaque de tempête de neige dans un %(ffaf5e_Open)srayon de %(radius)s m%(ffaf5e_Close)s autour de votre véhicule. L'effet inflige des dégâts chaque seconde et gèle les ennemis pendant %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s. Les cibles gelées ne peuvent pas se déplacer ni utiliser de capacités."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Tire une boule de colle qui transperce le blindage à l'endroit ciblé. Cette colle inflige une petite quantité de dégâts sur la durée et désactive toutes les capacités de la cible pendant %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. La colle peut être tirée en étant furtif sans révéler votre position, ce qui est particulièrement utile contre les ennemis utilisant Rage."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Marque toutes les cibles dans un %(ffaf5e_Open)srayon de %(radius)s m%(ffaf5e_Close)s pendant %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Les cibles marquées subissent davantage de dégâts, restent constamment repérées pour toutes les autres équipes et sont plus fréquemment engagées par les bots."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Soigne et inspire tous les alliés dans un %(ffaf5e_Open)srayon de %(radius)s m%(ffaf5e_Close)s autour de votre véhicule pendant %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Les alliés inspirés rechargent plus vite et ont une vitesse de déplacement plus élevée."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Lorsque vous avez besoin d'une poussée de puissance pour vous tirer d'une situation délicate ou pour vous rendre au cœur de la bataille, votre véhicule effectue un saut rapide dans la direction de la caméra sans perdre de vitesse."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Tire un missile guidé qui inflige d'énormes dégâts et qui traque sa cible, à moins qu'il ne la perde de vue ou qu'il touche un obstacle. Les missiles nécessitent un verrouillage qui dure %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s avant de pouvoir être tirés."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "Pendant %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, votre véhicule aura une vitesse de rechargement, une vitesse de rotation de la tourelle et une puissance du moteur améliorées, mais il subira également des dégâts chaque seconde. Votre véhicule ne peut pas être détruit tant que la capacité est active. Cette capacité peut être contrée par le Gel de l'Assaillant et la Colle du Transporteur."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Active un propulseur pendant %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s qui réduit les dégâts subis lors des collisions et qui brouille le suivi des missiles guidés."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Lorsque votre char en papier soigneusement plié subit un tir, un Sparadrap peut être fort utile : cet outil pratique répare les chenilles et les éléments tout en rétablissant une petite quantité de PS pour vous permettre de rester dans le combat."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Lance un scan autour de la position cible. Les ennemis situés dans cette zone subissent une petite quantité de dégâts et sont marqués pendant %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Les cibles marquées subissent davantage de dégâts, restent constamment visibles pour les autres équipes et sont plus souvent attaquées par les bots."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Après un court délai, vous disparaissez pendant %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s dans un nuage de confettis et ne pouvez pas être activement repéré. L'effet est annulé lorsque vous tirez, subissez des dégâts ou êtes marqué. Le premier tir en furtivité inflige des dégâts bonus."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Déploie une tourelle qui repère et attaque les ennemis de façon autonome. Vous pouvez en transporter deux au maximum dans votre véhicule et en placer jusqu'à deux sur la carte en même temps. En placer une troisième détruira la tourelle la plus ancienne."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Pointes en papier"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Balles en papier"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Boule en papier"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Gel"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Colle"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Fusée éclairante"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Aura de soin"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Saut"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Missile"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Rage"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Amplificateur"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Sparadrap"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Scan"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Furtivité"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Tourelle"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Capacité"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Canon"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Vous pouvez également gagner des Pièces de cadeaux en accomplissant des missions quotidiennes spéciales en Batailles aléatoires."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Chapitre 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Chapitre 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Chapitre 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Calendrier de Raid hivernal"
+
+msgid "common/yes"
+msgstr "Affirmatif !"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} jour"
+msgstr[1] "{days} jours"
+msgstr[2] "{days} jours"
+
+msgid "duration/hours"
+msgstr "{hours} h"
+
+msgid "duration/minutes"
+msgstr "{minutes} min"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "AU GARAGE"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "Raid hivernal"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "À PROPOS DE RAID HIVERNAL"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "TOUS LES MODES"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "RAID HIVERNAL"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "MISSION D'\nASSAILLANT"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "MISSION DE\nTRANSPORTEUR"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "MISSION DE\nDÉFENSEUR"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "MISSION\nALÉATOIRE"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "La prochaine mission sera disponible dans"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Missions :"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Accepter"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ÉCHAP"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Toutes les missions doivent être accomplies l'une après l'autre"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ASSAILLANT"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "DE TRANSPORTEUR"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "DÉFENSEUR"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "ALÉATOIRE"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Véhicules de rangs IV à XI. Batailles aléatoires."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Missions disponibles"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Voir les missions disponibles pour le mode de jeu Raid hivernal"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Missions de Raid hivernal"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Voir les missions disponibles en Batailles aléatoires"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Missions aléatoires"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Vous avez accompli toutes les missions pour aujourd'hui. Revenez demain."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Excellent travail ! Vous avez accompli toutes les missions."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Cliquez sur {T3} pour voir les missions disponibles !"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Consultez vos missions pour les Batailles aléatoires et recevez des Pièces de cadeaux !"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Toutes les missions en Batailles aléatoires sont à accomplir à bord de véhicules de rangs IV à XI."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "A"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "H"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Mission d'Assaillant"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Mission de Transporteur"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Batailles aléatoires"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Mission de Défenseur"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Cliquez sur {T1} ou {T2} pour voir les missions disponibles !"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Pièces de cadeaux"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Gagnez des Pièces de cadeaux lors de batailles riches en action à travers des cartes sur le thème des fêtes. Accomplissez des missions dans Raid hivernal et en Batailles aléatoires pour accélérer votre progression et débloquez des récompenses uniques en progressant vers la Récompense épique, puis récupérez encore plus d'objets bonus grâce à la Récompense récurrente !"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "Style 2D"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Accessoire 3D épique"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Accessoire 3D rare"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Obtenir"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Récompense"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Obtenez toutes les récompenses sur la carte pour débloquer encore plus de trésors grâce à la Carte récompense !"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Tout a été accompli !"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Tout a été accompli !"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "En bataille"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "Dans une unité tactique"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Inapproprié"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "ATTAQUEZ ET CAPTUREZ"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "FAUFILEZ-VOUS ET VOLEZ"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "REPÉREZ ET TRAQUEZ"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ASSAILLANT"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "DE TRANSPORTEUR"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "DÉFENSEUR"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "En bataille"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "Dans une unité tactique"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "JOUEZ UNE BATAILLE POUR GAGNER DES PIÈCES DE CADEAUX"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "UTILISEZ DES PIÈCES DE CADEAUX POUR VOUS DÉPLACER ET COLLECTER DES RÉCOMPENSES"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "ACCOMPLISSEZ DES MISSIONS POUR DES PIÈCES SUPPLÉMENTAIRES"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "VOUS AVEZ ASSEZ DE PIÈCES DE CADEAUX POUR VOUS DÉPLACER ET COLLECTER UNE RÉCOMPENSE"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "SÉLECTIONNEZ UN VÉHICULE POUR PARTICIPER À L'ÉVÈNEMENT"
+
+msgid "infoView/backButton"
+msgstr "RETOUR"
+
+msgid "infoView/continueButton"
+msgstr "Continuer"
+
+msgid "infoView/description"
+msgstr "Choisissez l'un des trois véhicules uniques et prenez part aux festivités dans Raid hivernal ! Défis festifs, nouvelles capacités et récompenses précieuses vous attendent dans ces batailles riches en action du {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} au {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Collecter des Pièces de cadeaux permet de déplacer votre char en papier sur le plateau de Raid hivernal et vous rapporte des récompenses uniques, n'oubliez pas de les récupérer !"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Gagnez des Pièces de cadeaux en jouant à Raid hivernal ou à des Batailles aléatoires. Les missions quotidiennes de Raid hivernal vous rapporteront la plus grande quantité de Pièces de cadeaux, alors assurez-vous d'en accomplir autant que possible !"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Terminez la Progression de Raid hivernal pour débloquer la Récompense épique : des éléments de personnalisation 3D exclusifs qui vous plongeront dans la magie des fêtes à chaque bataille !"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "À la conquête du plateau"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Collectez des Pièces de cadeaux"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Récompense épique"
+
+msgid "infoView/title"
+msgstr "RAID HIVERNAL"
+
+msgid "infoView/toPortal"
+msgstr "Détails de l'évènement"
+
+msgid "infoView/toWinterRaid"
+msgstr "VERS RAID HIVERNAL"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Pièces de cadeaux reçues :"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Mission accomplie"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Récompense récupérée"
+
+msgid "notification/button/toStyle"
+msgstr "Au style"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s reçu"
+
+msgid "notification/reward/error"
+msgstr "Action temporairement indisponible. Réessayez plus tard."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Ce Jeton est un objet de récompense utilisé pour accomplir une certaine mission."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Devise spéciale utilisée pour progresser dans l'évènement Raid hivernal. Gagnez des Pièces de cadeaux en jouant et en accomplissant des missions dans Raid hivernal et en Batailles aléatoires."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Jeton du Raid hivernal"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Pièces de cadeaux"

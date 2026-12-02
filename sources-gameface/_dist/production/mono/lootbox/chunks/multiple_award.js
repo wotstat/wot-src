@@ -350,10 +350,10 @@ var Ue = { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
         const e = (e) => {
           switch (e.name) {
             case Oe(je, a, s).name:
-              v.current?.play();
+              (t.sound(c.compensationAppear), v.current?.play());
               break;
             case Oe(Ne, a, s).name:
-              (t.sound(c.compensationAppear), h.start(ea()));
+              h.start(ea());
           }
         };
         return (

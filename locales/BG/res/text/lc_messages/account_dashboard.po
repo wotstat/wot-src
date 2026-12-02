@@ -178,11 +178,32 @@ msgstr "Надградете до\nТанков премиум акаунт"
 msgid "premiumQuests/heading"
 msgstr "Премиум мисии"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Хранилище за кредити"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Резерв свободен опит"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Изисква се Премиум машина ниво X"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Златен резерв"
+
+msgid "reserveStock/premiumRequired"
+msgstr "Нужен е Танков премиум акаунт"
+
+msgid "reserveStock/reserveFull"
+msgstr "Резервът е пълен"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Временно недостъпно"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "Изисква се WoT Плюс"
 
 msgid "temporarilyUnavailable"
 msgstr "Временно недостъпен"

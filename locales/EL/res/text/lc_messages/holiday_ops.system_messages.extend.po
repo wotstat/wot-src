@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Βρήκατε όλα τα κρυμμένα σκηνικά του Χωριού."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Συγχαρητήρια!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Σφάλμα στην ενεργοποίηση της έκπτωσης: Σφάλμα του server."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Σφάλμα στην ενεργοποίηση της έκπτωσης: Η έκπτωση γι αυτό το όχημα έχει ήδη ενεργοποιηθεί."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Σφάλμα στην ενεργοποίηση της έκπτωσης: Το όχημα έχει ήδη αγορασθεί."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Σφάλμα στην ενεργοποίηση της έκπτωσης: Δεν βρέθηκε έκπτωση γι αυτό το όχημα."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Σφάλμα στην ενεργοποίηση της έκπτωσης: Δεν βρέθηκε έκπτωση."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Ενεργοποιήσατε έκπτωση %(discount)s%% για το %(vehName)s."
+
+msgid "holidayOps/bought/credits"
+msgstr "Κόστος σε credits: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Κόστος σε gold: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Αγοράστηκε"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Σφάλμα στην αγορά: Ανεπαρκείς πόροι."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Σφάλμα: Αγορές προσωρινά μη διαθέσιμες."
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Σφάλμα στην αγορά του αντικειμένου: Η υπηρεσία αυτή είναι προσωρινά μη διαθέσιμη."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Όλες Οι Αποστολές Μαεστρίας Των Γιορτινών Προκλήσεων Ολοκληρώθηκαν"
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Ολοκληρωμένες Αποστολές Μαεστρίας Των Γιορτινών Προκλήσεων: %(count)s από %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Όλες Οι Αποστολές Των Γιορτινών Προκλήσεων Ολοκληρώθηκαν"
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "Έκπτωση %(discount)s%% στην αγορά του Επάθλου Μαεστρίας"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Ολοκληρωμένες Αποστολές Των Γιορτινών Προκλήσεων: %(count)s από %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Αρχηγός %(name)s στις διαταγές σας"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Σφάλμα στην ενεργοποίηση του Τερματικού: Σφάλμα του server."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Σφάλμα στην ενεργοποίηση του Τερματικού: Περιμένετε να ολοκληρωθεί η προηγούμενη λειτουργία."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Σφάλμα στην ενεργοποίηση του Τερματικού: Σφάλμα του server."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Σφάλμα στην ενεργοποίηση του Τερματικού: Σφάλμα του server."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Σφάλμα στην αγορά Tokens. Εσφαλμένο πλήθος Tokens για αγορά."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Σφάλμα στην αγορά Tokens. Λάθος πόροι για την πληρωμή."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Σφάλμα στην αγορά Tokens. Ανεπαρκείς πόροι."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Σφάλμα στην ενεργοποίηση του Τερματικού: Σφάλμα του server."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Σφάλμα στην αγορά Tokens. Οι αγορές είναι προσωρινά μη διαθέσιμες."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Συλλογή Πολύτιμων Υλικών"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Σφάλμα στη συλλογή πολύτιμων υλικών: Η λειτουργία αυτή είναι προσωρινά μη διαθέσιμη."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Μετατροπή πολύτιμων υλικών.\nΚόστος: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Συναλλαγή Πολύτιμων Υλικών"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Σφάλμα στη μετατροπή πολύτιμων υλικών: Η υπηρεσία αυτή είναι προσωρινά μη διαθέσιμη."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Μετατροπή πολύτιμων υλικών.\nΛάβατε: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Συναλλαγή Πολύτιμων Υλικών"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Σφάλμα στην απονομή των επάθλων από το νέο Επίπεδο Γιορτινής Ατμόσφαιρας."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Κόστος: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Αγοράσατε Token Τερματικού Δώρων: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Σφάλμα στην τοποθέτηση του στολιδιού: σφάλμα του server."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Αγοράσατε πακέτο με δώρα."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Σφάλμα στην αγορά πακέτου. Οι αγορές είναι προσωρινά μη διαθέσιμες."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Συγχαρητήρια!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "Το κατοικίδιο %(petName)s αγοράστηκε επιτυχώς."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "Η 3D τεχνοτροπία %(style)s αγοράστηκε επιτυχώς."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "Το %(vehName)s αγοράστηκε επιτυχώς."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Το Επίπεδο Εκθεσιακού Χώρου αυξήθηκε. Τρέχον Επίπεδο: %(level)s. Σας απονεμήθηκαν %(items)s νέα στολίδια Εκθεσιακού Χώρου."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Το Επίπεδο Χριστουγεννιάτικου Δέντρου αυξήθηκε. Τρέχον Επίπεδο: %(level)s. Σας απονεμήθηκαν %(items)s νέα στολίδια Χριστουγεννιάτικου Δέντρου."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Το Επίπεδο Εγκατάστασης αυξήθηκε. Τρέχον Επίπεδο: %(level)s. Σας απονεμήθηκαν %(items)s νέα στολίδια Εγκατάστασης."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Σφάλμα στην αύξηση του Επιπέδου."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Συγχαρητήρια!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Το Επίπεδο Εκθεσιακού Χώρου αυξήθηκε στο μέγιστο."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Το Επίπεδο Χριστουγεννιάτικου Δέντρου αυξήθηκε στο μέγιστο."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Το Επίπεδο Εγκατάστασης αυξήθηκε στο μέγιστο."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "Το Έπαθλο Απονεμήθηκε"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Έπαθλα συλλογής πολύτιμων υλικών από φίλους στις Γιορτινές Επιχειρήσεις."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Παραλαβή Επάθλων"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Σφάλμα στην απονομή επάθλων.\nΗ λειτουργία αυτή είναι προσωρινά μη διαθέσιμη."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Κίτρινο Κεχριμπάρι: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Κρυσταλλικός Χαλαζίας: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Καθαρά Σμαράγδια: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Μετεωρικός Σίδηρος: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "Το %(setName)s αγοράσθηκε επιτυχώς."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "Η δυνατότητα αγοράς δεν είναι διαθέσιμη προσωρινά για τεχνικούς λόγους. Προσπαθήστε ξανά αργότερα."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Αδύνατη Η Αγορά"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Αναβαθμισμένο Πακέτο"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Εξαιρετικό Πακέτο"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Καταπληκτικό Πακέτο"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Εκθαμβωτικό Πακέτο"

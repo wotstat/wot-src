@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "A kredit- és aranytartalék kinyílt!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Megnyílt a fizetőeszköz-tartalék!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Aukció"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Tokenek megszerezve"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Szerzett kredit"
+msgstr "Megszerzett kredit"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Megszerzett kötvények"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Évfordulós érméket kaptál"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Szerzett szabad tapasztalati pont"
+msgstr "Megszerzett szabad tapasztalat"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Érkezett arany"
+msgstr "Megszerzett arany"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Korunk hőse kitüntetés"
@@ -2541,6 +2544,9 @@ msgstr "Az erőd semleges állapotba lépett.\nA többi klán nem tud most megt�
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s egységnyi ipari nyersanyag hozzáadva a parancsnoki központ raktárához."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "A szabad XP-tartalékod megtelt. Nem gyűjthetsz több szabad XP-t"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Az eseményhez"

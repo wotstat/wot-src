@@ -178,11 +178,32 @@ msgstr "Passer en\ncompte premium WoT"
 msgid "premiumQuests/heading"
 msgstr "Missions premium"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Réserve de crédits"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Réserve d'EXP. libre"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Véhicule premium de rang X requis"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Réserve de pièces d'or"
+
+msgid "reserveStock/premiumRequired"
+msgstr "Compte premium WoT requis"
+
+msgid "reserveStock/reserveFull"
+msgstr "Réserve pleine"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Temporairement indisponible"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "WoT Plus requis"
 
 msgid "temporarilyUnavailable"
 msgstr "Temporairement indisponible"

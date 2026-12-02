@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=2; plural=(n != 1);"
 
 msgid "notifications/count"
-msgstr "{count} st"
+msgstr "{{count}} st"
 
 msgid "notifications/manualClaim/button"
 msgstr "Ta emot belöningar"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Välj"
 
 msgid "notifications/selectVehicles/title"
-msgstr "Vagnar tillgängliga för trogen\ntjänstgöring"
+msgstr "Vagnar tillgängliga för trogen tjänstgöring"
 
 msgid "notifications/tokens/button"
 msgstr "Till affären"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "Uppfattat!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Växla in dina marker mot belöningar i affären."
+msgstr "Växla in dina marker mot belöningar i affären"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "Visa i garaget"
@@ -40,20 +40,17 @@ msgstr "Visa i garaget"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "Till affären"
 
-msgid "rewardsView/info"
-msgstr "Information om grader"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "Fler belöningar!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "Fler belöningar! ({count})"
+msgstr "Fler belöningar! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}} vagn tillgänglig för trogen tjänstgöring"
 
-msgid "rewardsView/selection/received"
-msgstr "BELÖNING MOTTAGEN"
+msgid "rewardsView/subTitle/info"
+msgstr "Du har redan spenderat tid på slagfältet och vi är glada att ha dig med oss. För att fira resan du redan gjort har vi några presenter till dig. Varsågod och vi önskar dig många episka strider, mäktiga vagnar och spännande ögonblick framöver. Lycka till på slagfältet!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "Du har även fått:"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "LEGEND"
 
 msgid "rewardsView/subTitle/text"
-msgstr "GRAD {rank} UPPNÅDD"
+msgstr "GRAD {{rank}} UPPNÅDD"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "VÄLKOMMEN TILL WORLD OF TANKS!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "ÅRS TROGEN TJÄNSTGÖRING"
+msgstr[1] "ÅRS TROGEN TJÄNSTGÖRING"
+msgstr[2] "ÅRS TROGEN TJÄNSTGÖRING"
 
 msgid "rewardsView/textButton/select"
 msgstr "Välj"
@@ -85,8 +91,14 @@ msgstr "Välj"
 msgid "rewardsView/title"
 msgstr "GRATTIS!"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "Välj gren!"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "{{count}} st"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "Till belöningar!"
 
 msgid "specialItem/body"
 msgstr "Delas ut för förtjänstfulla insatser. När evenemanget avslutas tas alla återstående marker bort."
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10–14 år"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 år"
+msgstr "15+ år"
+
+msgid "tooltip/umg/description/main"
+msgstr "Ta emot belöningar baserat på din tjänstgöringstid, bland annat marker, värdefullt spelinnehåll och Jagdpanzer 7 Pfanne, en helt ny tysk pansarvärnskanonvagn."
+
+msgid "tooltip/umg/inactive/text"
+msgstr "Den här funktionen är inte tillgänglig när du är i en pluton, i kö för att gå med i strid, anpassar vagnens utseende, eller i ett träningsrum."
+
+msgid "tooltip/umg/title"
+msgstr "Välförtjänt belöning"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "En legendarisk lätt stridsvagn med fantastisk manöverförmåga. Vagnen gör hyfsad skada per minut och har bra dumpning/eleveringsförmåga, vilket låter den utnyttja terrängen till sin fördel."
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "Vagnen har en grovkalibrig kanon och kraftigt pansar, vilket tyvärr påverkar dess rörlighet och dynamiska egenskaper. Vikten är dock en fördel när den rammar lättare vagnar."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "Den här medeltunga stridsvagnen har hyfsad manöverförmåga, men en kraftfull kanon med bra kanondumpning och genomslagsförmåga nog för att slå igenom även de kraftigast bepansrade motståndarna i fronten."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "Den här smidiga lätta stridsvagnen har ett unikt fyrskottsmagasin med snabb omladdning. Dess exceptionella rörlighet och skadepotential gör den perfekt för snabba räder."
 
 msgid "vehicle/R160_T_50_2"
 msgstr "En lätt stridsvagn som är perfekt för aktiv spaning under alla stridsmoment. Dess låga profil och höga hastighet ger ett visst skydd, något som är extra viktigt med tanke på dess klena bestyckning."

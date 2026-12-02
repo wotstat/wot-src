@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Dezlănțuie un viscol în jurul vehiculului tău, provocând daune și înghețându-i pe inamici timp de %duration% s, dezactivându-le deplasarea și abilitățile."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Îngheț"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Trage cu lipici care dezactivează toate abilitățile timp de %duration% s și provoacă daune în timp. Poate fi utilizat din camuflaj."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Lipici"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Face ca vehiculul tău să sară în direcția camerei fără a pierde din viteză."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Salt"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Trage o rachetă ghidată după blocarea asupra țintei timp de %duration% s. Urmărește ținta până la impact sau până când linia vizuală este întreruptă."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Rachetă"
+
+msgid "abilityTooltip/rage/body"
+msgstr "Timp de %duration% s, vehiculul tău obține viteză mai mare de reîncărcare, rotație a turelei și putere crescută a motorului, dar suferă daune în fiecare secundă. Nu poate fi distrus în această perioadă."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Furie"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Activează o racheto-accelerare timp de %duration% s, suferind daune reduse prin coliziune și întrerupând urmărirea de către rachete."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Forțaj"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Repară șenilele vehiculului propriu și reface o mică cantitate de HP."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Scoci"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Tun standard cu gheme de hârtie lente, cu daune mari."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Ghem de hârtie"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Tun cu casetă, cu gloanțe penetrante de hârtie."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Gloanțe de hârtie"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Mitralieră rapidă cu cornete de hârtie. Precisă inițial, pierde rapid din precizie."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Cornete de hârtie"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Scanează o zonă în fața vehiculului, avariind și marcând inamicii timp de %duration% s. Țintele marcate rămân vizibile și suferă daune suplimentare."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Scanare"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Devii imposibil de descoperit timp de %duration% s. Prima lovitură provoacă daune suplimentare."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Camuflare"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Amplasează o turelă care descoperă și atacă inamicii. Doar două turele pot fi active în același timp; la amplasarea celei de-a treia, cea mai veche este eliminată."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Turelă"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Timpul maxim de așteptare în coada pentru luptă a expirat. Selectează alt server sau încearcă mai târziu."
+
+msgid "banner/eventLasts"
+msgstr "Până pe %(day)s %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "Evenimentul va fi activ în curând"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Evenimentul va fi activ în curând"
+
+msgid "banner/new"
+msgstr "NOU"
+
+msgid "banner/pause"
+msgstr "Luptele capitolului %(chapter)s\nîncep pe %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Luptele evenimentului s-au încheiat\nProgresul este disponibil"
+
+msgid "banner/postmortem_until"
+msgstr "Până pe %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Începe în %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Mod de joc festiv"
+
+msgid "banner/title"
+msgstr "RAID IERNATIC"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Jucători activi:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "INSULĂ CAPTURATĂ"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Inamic în zona de capturare"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Distruge turele inamici"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Capturare!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Indisponibile"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Adună cadouri și livrează-le la baza echipei proprii"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Cadourile apar în anumite zone de pe hartă; asigură-te că echipa ta se află acolo, pentru a le strânge"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Poți fura cadouri din bazele echipelor inamice"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Distruge vehicule inamice pentru a le face să scape cadourile"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Adună cadouri și livrează-le la baza echipei proprii"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Cadourile apar în anumite zone de pe hartă; asigură-te că echipa ta se află acolo, pentru a le strânge"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Poți fura cadouri din bazele echipelor inamice"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Distruge vehicule inamice pentru a le face să scape cadourile"
+
+msgid "battle/helpView/title"
+msgstr "Cum se joacă"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Strânge cadouri pentru a învinge. le poți găsi împrăștiate pe hartă sau în bazele inamice și le poți culege după distrugerea vehiculelor inamice."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Pune mâna pe cadouri!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Menține-te în alertă, deoarece alte echipe vor încerca să-ți fure cadourile. Nu le lăsa, sau fură-le tu cadourile primul!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "RAID IERNATIC"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Baza echipei tale îți va restaura în timp HP-ul, dacă nu ești sub foc inamic."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Casă, dulce casă"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Alege tipul potrivit de vehicul pentru a-ți maximiza performanța. Carrier-ii sunt bine camuflați, Defenders pot descoperi și vâna inamicii, iar Assaults provoacă daune masive."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Care este tipul tău?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Trage"
+
+msgid "battle/settings/disabled"
+msgstr "Nu poți schimba aceste setări în acest mod de joc"
+
+msgid "common/teams/blue"
+msgstr "Albastră"
+
+msgid "common/teams/magenta"
+msgstr "Violet"
+
+msgid "common/teams/yellow"
+msgstr "Galbenă"
+
+msgid "entryPointTooltip/complete"
+msgstr "Recompense suplimentare de obținut"
+
+msgid "entryPointTooltip/description"
+msgstr "Un magazin misterios, plin cu curiozități, a apărut în Satul Operațiunii de Sărbători. În interiorul acestuia, printre multe alte obiecte ciudate și minunate, se află un joc de societate neobișnuit. O privire atentă descoperă o lume miniaturală alcătuită din hârtie, iar... aceste figurine se mișcă? Jocul te atrage într-o încercare festivă cu aventuri de neuitat și o mulțime de cadouri!"
+
+msgid "entryPointTooltip/header"
+msgstr "RAID IERNATIC"
+
+msgid "entryPointTooltip/mode"
+msgstr "MOD"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr ": se schimbă către alt mod de joc"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Evenimentul va fi activ în curând"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Performanțele computerului tău sunt insuficiente pentru acest mod. Vei avea probleme de grafică și cu mișcarea vehiculului. Sunt posibile și erori ale clientului de joc."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Acest mod cere un computer foarte performant. Vei avea probleme cu încărcarea hărții, grafica și mișcarea vehiculului. Dacă performanța e insuficientă, poți încerca să reduci calitatea grafică în Setări."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Performanță scăzută"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Performanță redusă"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Toate luptele Raidului Iernatic s-au încheiat"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Lupte indisponibile"
+
+msgid "npc"
+msgstr "Guardian tank"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Recompensa pentru scorul din luptă"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Asistență prin abilitate"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Bază apărată"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Daune provocate"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Livrate"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Distruși"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Coliziune"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Descoperire / Asistență"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Albastră"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Violet"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Galbenă"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "Primul"
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "Al doilea"
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "Al treilea"
+
+msgid "postBattle/captionSubtitle"
+msgstr "Lupta s-a încheiat: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Raid Iernatic %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "ÎNCHIDE"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Adaugă în Lista cuminților"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Adaugă în Lista răilor"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Jucați din nou împreună"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Elimină din Lista cuminților"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Elimină din Lista răilor"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Trimite distracție de Sărbători"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Documentele jucătorului"
+
+msgid "postBattle/continueButton"
+msgstr "Continuare"
+
+msgid "postBattle/place"
+msgstr "Poziție"
+
+msgid "postBattle/placeInTeam"
+msgstr "Poziția în echipă"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Rezultatele luptei"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Scorul luptei"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "În funcție de clasarea echipei tale și de performanța personală, ai obținut"
+
+msgid "postBattle/team"
+msgstr "Echipă"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Recompensa totală"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Monede cadou"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Asistență prin abilitate"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Asistență prin abilitate"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Asistență prin abilitate"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Bază apărată"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Daune provocate"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Daune suferite"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Daune suferite"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Daune suferite"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Daune provocate"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Daune provocate"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Daune suferite"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Livrate"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Daune suferite"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Daune suferite"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Daune provocate"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Daune provocate"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Turelă distrusă"

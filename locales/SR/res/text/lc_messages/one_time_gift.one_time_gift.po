@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "added/attachment"
+msgstr "3D dodataka dodato:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Misija za x5 iskustva dodato: %(amount)s"
+
+msgid "added/credits"
+msgstr "Krediti: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Retrening naređenja: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Misija za x3 iskustva posade dodato: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Bonovi: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Valuta dodato:"
+
+msgid "added/emblem"
+msgstr "\"%(element_name)s\" amblem dodat"
+
+msgid "added/equipment"
+msgstr "Oprema dodata:"
+
+msgid "added/gold"
+msgstr "Zlato: %(amount)s"
+
+msgid "added/inscription"
+msgstr "\"%(element_name)s\" natpis dodat"
+
+msgid "added/medal"
+msgstr "\"%(element_name)s\" medalja dodata"
+
+msgid "added/pm_token"
+msgstr "Serija misija dodata"
+
+msgid "added/premium"
+msgstr "Dana WoT Premium naloga dodato: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Premium vozila dodato:"
+
+msgid "added/projectionDecal"
+msgstr "\"%(element_name)s\" dekal dodat"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (za %(days)s dana)"
+
+msgid "added/slots"
+msgstr "Slotova dodato:"
+
+msgid "added/style"
+msgstr "\"%(element_name)s\" 2D stil dodat"
+
+msgid "added/universalManual"
+msgstr "Univerzalnih priručnika dodato: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Vozila dodato:"
+
+msgid "added/vehiclesRented"
+msgstr "Premium vozila dodatih za rentu:"
+
+msgid "addedCollector/badge"
+msgstr "%(element_name)s dodata"
+
+msgid "addedCollector/medal"
+msgstr "\"%(element_name)s\" medalja dodata"
+
+msgid "addedCollector/stripe"
+msgstr "\"%(element_name)s\" traka dodata"
+
+msgid "additionReward/title"
+msgstr "Takođe primljeno:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Medalja: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Traka: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Takođe primljeno:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Razumem!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Serije misija"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "NAGRADE PRIMLJENE!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Više nagrada!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "BONUS NAGRADA"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}PREMIUM VOZILA{gold_Close}&nbsp;PRIMLJENA!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Razumem!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Više nagrada!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Još vozila!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Izaberi drugu granu"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Na prodavnicu"
+
+msgid "awards/branchReward/title"
+msgstr "GRANA PRIMLJENA!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Razumem!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Više nagrada!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "ČESTITAMO"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "TI SI {gold_Open}KOLEKTOR!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Istražio si i kupio svako vozilo nivoa VI - X, zaista jedinstven poduhvat. Tvoja posvećenost i strast za igru su za pohvalu. Kao znak naše pažnje, dodeljujemo ti titulu Kolektora. Nosi je ponosno - zaradio si!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "IZABERI GRANU DA DOBIJEŠ"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Grana:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Izaberi granu razvojnog stabla za prijem"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Preuzmi nagradu"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Sva dostupna vozila ove nacije su već u garaži."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "PREUZMI NAGRADU"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Klikni da saznaš više o događaju."
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Izaberi kasnije"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Dobićeš:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) vozilo"
+msgstr[1] "%(value) vozila"
+msgstr[2] "%(value) vozila"
+
+msgid "branchSelection/title"
+msgstr "Svoju besplatnu granu Dobro zaslužene nagrade"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Izaberi drugu granu"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "IZBOR GRANE"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Već poseduješ sva vozila sa ove liste"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "IZABERI GRANU DA DOBIJEŠ"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Set opreme (%(count)s kom.)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Set opreme:"
+
+msgid "introPage/button/confirm"
+msgstr "Preuzmi nagradu"
+
+msgid "introPage/button/youtube"
+msgstr "O nagradi"
+
+msgid "introPage/content/section1/description"
+msgstr "Vozila nivoa VI - X sa tvoje izabrane grane biće istražena i dodeljena na tvoj nalog, osim onih koje već imaš."
+
+msgid "introPage/content/section1/title"
+msgstr "Razvojna grana"
+
+msgid "introPage/content/section2/description"
+msgstr "Dobićeš sve module za izabrana vozila, kao i zahvalnu količinu borbenih resursa."
+
+msgid "introPage/content/section2/title"
+msgstr "Spreman za borbu"
+
+msgid "introPage/content/section3/description"
+msgstr "Ako si se pridružio igri nakon 3. decembra, možeš izabrati dodatnu granu za prijem."
+
+msgid "introPage/content/section3/title"
+msgstr "Grane za nove pridošlice"
+
+msgid "introPage/deadline"
+msgstr "Preuzmi nagradu do %(datetime)"
+
+msgid "introPage/title"
+msgstr "WOT 2.0 NAGRADE SU OPET TU!"
+
+msgid "nations/china"
+msgstr "Kina"
+
+msgid "nations/czech"
+msgstr "Čehoslovačka"
+
+msgid "nations/france"
+msgstr "Francuska"
+
+msgid "nations/germany"
+msgstr "Nemačka"
+
+msgid "nations/italy"
+msgstr "Italija"
+
+msgid "nations/japan"
+msgstr "Japan"
+
+msgid "nations/poland"
+msgstr "Poljska"
+
+msgid "nations/sweden"
+msgstr "Švedska"
+
+msgid "nations/uk"
+msgstr "Velika Britanija"
+
+msgid "nations/usa"
+msgstr "SAD"
+
+msgid "nations/ussr"
+msgstr "SSSR"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Ovo vozilo se ne može dobiti tokom ovog događaja"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Nivo: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Nedostupno"
+
+msgid "notification/claimButton/text"
+msgstr "Preuzmi nagradu"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Ova opcija je nedostupna kada si u vodu, u redu za borbu ili u trening sobi."
+
+msgid "notification/title"
+msgstr "Preuzmi svoju\ndobro zasluženu slobodnu granu!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Razumem!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Na prodavnicu"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Razmeni tokene za nagrade u Prodavnici"
+
+msgid "rewardCompensation/subTitle"
+msgstr "ČESTITAMO"
+
+msgid "rewardCompensation/text"
+msgstr "Dostigao si neverovatnu prekretnicu sakupljanjem svakog istraživog vozila nivoa VI – X. Tvoja posvećenost igri čini te pravom legendom World of Tanks. Hvala ti što si deo naše zajednice!"
+
+msgid "rewardCompensation/title"
+msgstr "IZUZETNO DOSTIGNUĆE"
+
+msgid "rewardReceived/title"
+msgstr "Primljena nagrada"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Otkaži"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Preuzmi nagradu"
+
+msgid "selectionConfirm/description"
+msgstr "Nećeš moći da promeneš svoj izbor nakon potvrde"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Preuzmi %(count) vozilo sa %(branchName) grane?"
+msgstr[1] "Preuzmi %(count) vozila sa %(branchName) grane?"
+msgstr[2] "Preuzmi %(count) vozila sa %(branchName) grane?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} su već u tvojoj garaži i neće biti dodeljena niti kompenzovana"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} je već u tvojoj garaži i neće biti dodeljeno niti kompenzovano"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Slobodna grana tehnološkog stabla"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Dodaj kompletnu granu vozila VI-X nivoa nacije po tvom izboru u svoju garažu, sasvim besplatno. Otvori stazu ka još jačim mašinama bez potrebe da izučavaš sva vozila usput!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Slobodna grana tehnološkog stabla"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Misije{whiteSpanish_Close} su dostupne {whiteSpanish_Open}do %(month)s %(day)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 ličnih rezervi"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 dana WoT Premium naloga"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 misija a x3 iskustva posade"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 misija za x5 iskustva"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Pruža pristup seriji misija sa dodatnim nagradama po završetku:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Serije misija"
+
+msgid "tooltips/event_banner/description"
+msgstr "Preuzmi najveću nagradu u istoriji WoT ako si je propustio pre nadogradnje 2.0! Takođe možeš uzeti ekstra grane razvojnog stabla besplatno kao deo Dobro zaslužene nagrade."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Ova opcija je nedostupna kada si u vodu, u redu za borbu, prilagođavaš svoje vozilo ili u trening sobi."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Događaj dostupan tokom {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "WoT 2.0 nagrada"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Ovogodišnja dobro zaslužena nagrada uključuje puno tehnološko stablo VI - X nivoa, dostupno do sledeće nadogradnje igre."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Tehnološka grana može biti preuzeta za: {{timer}}"

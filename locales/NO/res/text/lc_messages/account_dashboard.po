@@ -178,11 +178,32 @@ msgstr "Oppgradér til\nWoT premium konto"
 msgid "premiumQuests/heading"
 msgstr "Premiumoppdrag"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Creditreserve"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Reserve med fri erfaring"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Premiumkjøretøy på nivå 10 påkrevet"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Gullreserve"
+
+msgid "reserveStock/premiumRequired"
+msgstr "WoT premium konto påkrevet"
+
+msgid "reserveStock/reserveFull"
+msgstr "Reserven er full"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Midlertidig utilgjengelig"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "WoT Plus påkrevet"
 
 msgid "temporarilyUnavailable"
 msgstr "Midlertidig utilgjengelig"

@@ -1,0 +1,52 @@
+from __future__ import absolute_import
+import typing, BigWorld, CGF, Triggers
+from cgf_script.registration import registerComponent, ComponentProperty
+if typing.TYPE_CHECKING:
+    from typing import List, Optional
+
+@registerComponent
+class GrinchHealZoneTriggerComponent(object):
+    category = b'Grinch'
+    editorTitle = b'GrinchHealZoneTriggerComponent'
+    domain = CGF.Domain.All
+    trigger = ComponentProperty(type=CGF.PropertyType.Link, editorName=b'AreaTrigger', value=Triggers.AreaTriggerComponent)
+
+    def __init__(self):
+        self.enterReactionId = None
+        self.exitReactionId = None
+        self._affectedVehicles = []
+        return
+
+    def affectedVehicles(self):
+        for vehicleID in self._affectedVehicles:
+            vehicle = BigWorld.entities.get(vehicleID)
+            if vehicle:
+                yield vehicle
+
+        return
+
+    def addAffectedVehicle(self, vehicleID):
+        self._affectedVehicles.append(vehicleID)
+        return
+
+    def removeAffectedVehicle(self, vehicleID):
+        if vehicleID in self._affectedVehicles:
+            self._affectedVehicles.remove(vehicleID)
+        return
+
+
+@registerComponent
+class GrinchHealZoneConfigComponent(object):
+    category = b'Grinch'
+    editorTitle = b'Grinch Heal Config Component'
+    domain = CGF.Domain.All
+    team = ComponentProperty(type=CGF.PropertyType.Int, editorName=b'team', value=-1)
+    ownerID = ComponentProperty(type=CGF.PropertyType.Int, editorName=b'ownerID', value=-1)
+    healAmount = ComponentProperty(type=CGF.PropertyType.Int, editorName=b'healAmount', value=-1)
+    blockers = ComponentProperty(type=CGF.PropertyType.StringList, editorName=b'blockers', value=[])
+    factorNames = ComponentProperty(type=CGF.PropertyType.StringList, editorName=b'factorNames', value=[])
+    factorOperations = ComponentProperty(type=CGF.PropertyType.StringList, editorName=b'factorOperations', value=[])
+    factorValues = ComponentProperty(type=CGF.PropertyType.FloatList, editorName=b'factorValues', value=[])
+
+    def getFactors(self):
+        return list(zip(self.factorNames, self.factorOperations, self.factorValues))

@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "Svečias kažką padarys su jam atneštu daiktu."
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "Gražus papuošimas jūsų šventiniam kaimeliui."
+
+msgid "activityReward/tooltip/body/story"
+msgstr "Steve nori su jumis pasidalinti nuostabia istorija."
+
+msgid "activityReward/tooltip/header/action"
+msgstr "Veiksmas"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "Kaimelio dekoracijos"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "Istorija"
+
+msgid "allTown/defaultHangar"
+msgstr "Pasinaudokite resursais ir pakelkite savo kalėdinės eglės, atrakcionų ir instaliacijos lygius."
+
+msgid "allTown/hello"
+msgstr "Sveiki atvykę!"
+
+msgid "allTown/maxLevel"
+msgstr "Jūsų kaimelis patobulintas iki aukščiausio lygio. Mėgaukitės šiuo grožiu savo ekrane."
+
+msgid "applyDiscountWindow/infoText"
+msgstr "Pasirinkite %(level)s lygio mašiną, kuriai pritaikysite %(discount)s%% nuolaidą kreditams. Sąraše nerodomos mašinos, kurioms jau taikoma tokia pati ar didesnė nuolaida."
+
+msgid "applyDiscountWindow/title"
+msgstr "Pasirinkite %(level)s lygio mašiną"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "Į MISIJAS"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "Į MISIJAS"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "JŪSŲ DRAUGO AIKŠTĖ"
+
+msgid "backButton/NyFriendsView"
+msgstr "PAS DRAUGĄ"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "Į TERMINALĄ"
+
+msgid "backButton/NyGladeView"
+msgstr "Į AIKŠTĘ"
+
+msgid "backButton/NyInfoView"
+msgstr "Į RENGINĮ"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "Į PARDUOTUVĘ"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "Į APDOVANOJIMUS"
+
+msgid "backButton/capitalizedLabel"
+msgstr "Atgal"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %(value)%"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "Ferdinando papuošimų rinkinys bus pasiekiamas trumpiau nei 1 d., bet užrašus galėsite pasilikti visam laikui!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "Ferdinando papuošimų rinkinys bus pasiekiamas mažiau, nei 1 d, bet lipdukus galėsite pasilikti visam laikui!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "Chaffee papuošimų rinkinys bus pasiekiamas mažiau, nei 1 d, bet 2D stilių pasilikti galėsite visam laikui!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "Ferdinando papuošimų rinkinys bus pasiekiamas trumpiau nei 1 d., bet kitus daiktus galėsite pasilikti visam laikui!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "Ferdinando papuošimų rinkinys bus pasiekiamas {{daysCount}} dieną, bet užrašus galėsite pasilikti visam laikui!"
+msgstr[1] "Ferdinando papuošimų rinkinys bus pasiekiamas {{daysCount}} dienas, bet užrašus galėsite pasilikti visam laikui!"
+msgstr[2] "Ferdinando papuošimų rinkinys bus pasiekiamas {{daysCount}} dienų, bet užrašus galėsite pasilikti visam laikui!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "Ferdinando papuošimų rinkinys bus pasiekiamas {{daysCount}} dieną, bet lipdukus galėsite pasilikti visam laikui!"
+msgstr[1] "Ferdinando papuošimų rinkinys bus pasiekiamas {{daysCount}} dienas, bet lipdukus galėsite pasilikti visam laikui!"
+msgstr[2] "Ferdinando papuošimų rinkinys bus pasiekiamas {{daysCount}} dienų, bet lipdukus galėsite pasilikti visam laikui!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "Ferdinando papuošimų rinkinys bus pasiekiamas {{daysCount}} dieną, bet 2D stilių galėsite pasilikti visam laikui!"
+msgstr[1] "Ferdinando papuošimų rinkinys bus pasiekiamas {{daysCount}} dienas, bet 2D stilių galėsite pasilikti visam laikui!"
+msgstr[2] "Ferdinando papuošimų rinkinys bus pasiekiamas {{daysCount}} dienų, bet 2D stilių galėsite pasilikti visam laikui!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "Ferdinando papuošimų rinkinys bus pasiekiamas {{daysCount}} dieną, bet kitus daiktus galėsite pasilikti visam laikui!"
+msgstr[1] "Ferdinando papuošimų rinkinys bus pasiekiamas {{daysCount}} dienas, bet kitus daiktus galėsite pasilikti visam laikui!"
+msgstr[2] "Ferdinando papuošimų rinkinys bus pasiekiamas {{daysCount}} dienų, bet kitus daiktus galėsite pasilikti visam laikui!"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "Pagerintas papuošimų rinkinys ir {{amount}} užrašai"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "Puikus papuošimų rinkinys ir {{amount}} lipdukai"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "Nuostabus papuošimų rinkinys ir 2D stilius"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "Neįtikėtinas papuošimų rinkinys, 3D elementų komplektas, 2D stilius ir daugiau!"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "Maišas aktyvuotas."
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "Paprastame maiše bus vienas iš šių daiktų:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "Kiekviename pagerintame maiše gali būti vienas iš šių daiktų:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "Kiekviename puikiame maiše gali būti vienas iš šių daiktų:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "Kiekviename nuostabiame maiše gali būti vienas iš šių daiktų:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "Kiekviename neįtikėtiname maiše gali būti vienas iš šių daiktų:"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "Paprastas rinkinys"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "Pagerintas rinkinys"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "Puikus rinkinys"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "Nuostabus rinkinys"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "Neįtikėtinas rinkinys"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "Nusipirkite pagerintą rinkinį ir atrakinkite puikų rinkinį."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "Nusipirkite puikų rinkinį ir atrakinkite nuostabų rinkinį."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "Nusipirkite nuostabų rinkinį ir atrakinkite neįtikėtiną rinkinį."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "Nusipirkite pagerintą rinkinį"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "Nusipirkite puikų rinkinį"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "Nusipirkti nuostabų rinkinį"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "Į UŽDUOTIS"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "Pirkti"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "Atšaukti"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "Pirkti %(questId)s?"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "Kaina:"
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "Į užduotis"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "Panaudoti"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "Atšaukti"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "Pritaikyti {{@ style (color $color)}}{{percent}} % nuolaidą kreditams{{/}} perkant {{vehicleIcon}} {{vehicleName}}?"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "Suteikiamas įvykdžiusiems {{@ style (color $color)}}abi{{/}} misijas Šventinės operacijos iššūkių etape."
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "Suteikiamas įvykdžiusiems {{@ style (color $color)}}vieną{{/}} misiją Šventinės operacijos iššūkių etape."
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "Šventinio iššūkio iššūkį įvykdysite surinkę {{missionsAmount}}!"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "Rinkdami vykdysite Šventinės operacijos 2026 iššūkį."
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "Meistriškumo ženklelis"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "Iššūkio ženklelis"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "Tikrai taip!"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "Į stilių"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "Gauti prizai už resursų rinkimą iš geriausių draugų"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "Gautas prizas už resursų rinkimą iš geriausių draugų %(whiteSpanish_Open)s%(numberOfRewards)s kartų%(whiteSpanish_Close)s"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "SVEIKINAME!"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "Į APDOVANOJIMUS"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s resursas"
+msgstr[1] "%(amount)s resursai"
+msgstr[2] "%(amount)s resursų"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "ir"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "Reikalavimai {{@ style (color $color)}}{{level}} lygiui{{/}}: {{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "Jūs pasiekėte aukščiausią atrakcionų lygį."
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "Jūs pasiekėte aukščiausią kalėdinės eglės lygį."
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "Jūs pasiekėte aukščiausią instaliacijos lygį."
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "Įeikite į bazę, vykdykite misijas ir Stevo užduotis bei gaukite prizų.\n\nĮvykdę Stevo užduotis gausite ekonominių bonusų."
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "Pagerinkite atrakcionus ir pakelkite Šventinės atmosferos lygį. Su kiekvienu atrakcionų lygiu atrakinsite naujų papuošimų vietų ir gausite joms papuošimų."
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "Pagerinkite kalėdinę eglutę ir pakelkite Šventinės atmosferos lygį. Su kiekvienu kalėdinės eglutės lygiu atrakinsite naujų papuošimų vietų ir gausite joms papuošimų (išskyrus spalvos vietas)."
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "Pagerinkite instaliaciją ir pakelkite Šventinės atmosferos lygį. Su kiekvienu instaliacijos lygiu atrakinsite naujų papuošimų vietų ir gausite joms papuošimų."
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "Naudodami resursus vykdykite užduotis, padidinkite kalėdinės eglės, instaliacijos ir atrakcionų lygius ir atlikite kitus veiksmus.{{br}}Per dieną galite surinkti po {{@ style (color $color)}} {{collectAmount}} kiekvieno resurso{{/}}.{{br}}Nei praleisite bent vieną, kitą dieną galėsite surinkti po {{@ style (color $color)}} {{collectAmountExtra}} kiekvieno resurso{{/}}. Resursai kompensuojami tik už {{@ style (color $color)}}vieną{{/}} praleistą dieną."
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "Jūs iš savo kaimelio surinkote visus šiemet pasiekiamus resursus!{{br}}Peržiūrėkite kitus būdus gauti resursus."
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "Atrakcionai"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "Kalėdinė eglutė"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "Instaliacija"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "Resursai"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "Štabas"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "Stevo rezidencija"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "Lygis nepasiektas."
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "%(currentLvl)s lygis iš %(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "Galima surinkti"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "Surinkta"
+
+msgid "customizations/inscription"
+msgstr "Užrašas %(name)s"
+
+msgid "customizations/projectionDecal"
+msgstr "%(name)s lipdukas"
+
+msgid "customizations/style"
+msgstr "2D stilius %(name)s"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "Tikrai taip!"
+
+msgid "dailyQuests/info/description"
+msgstr "Šventinės operacijos metu kartu su kitais prizais vykdydami standartines ir papildomas kasdienes misijas jūs gausite {{@ style (color $color)}}atsitiktinių {{/}}{{@ style (color $color)}}renginio {{/}}{{@ style (color $color)}}resursų{{/}}. Viena standartinė misija nesikeis ir ją galėsite įvykdyti kas dieną."
+
+msgid "dailyQuests/info/title"
+msgstr "Atsitiktiniai resursai už kasdienes misijas"
+
+msgid "decorationTypes/air_balloon"
+msgstr "Karšto oro balionas"
+
+msgid "decorationTypes/attraction"
+msgstr "Atrakcionas"
+
+msgid "decorationTypes/ball"
+msgstr "Pakabinamas žaisliukas"
+
+msgid "decorationTypes/bridge"
+msgstr "Didysis viadukas"
+
+msgid "decorationTypes/castle"
+msgstr "Nebelburgas"
+
+msgid "decorationTypes/color_fir"
+msgstr "Spalva"
+
+msgid "decorationTypes/exposition"
+msgstr "Mokslas ir technika"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "Apžvalgos ratas"
+
+msgid "decorationTypes/floor"
+msgstr "Dovana"
+
+msgid "decorationTypes/garland_fair"
+msgstr "Girlianda: Atrakcionai"
+
+msgid "decorationTypes/garland_fir"
+msgstr "Girlianda: Kalėdinė eglutė"
+
+msgid "decorationTypes/garland_installation"
+msgstr "Girlianda: Instaliacija"
+
+msgid "decorationTypes/gift"
+msgstr "Eglutės sijonas"
+
+msgid "decorationTypes/ground_light"
+msgstr "Mažas apšvietimas"
+
+msgid "decorationTypes/hanging"
+msgstr "Pakabinamas žaisliukas"
+
+msgid "decorationTypes/house_decoration"
+msgstr "Namas"
+
+msgid "decorationTypes/house_lamp"
+msgstr "Mažas apšvietimas"
+
+msgid "decorationTypes/kiosk"
+msgstr "Kioskas"
+
+msgid "decorationTypes/kitchen"
+msgstr "Virtuvė"
+
+msgid "decorationTypes/pavilion"
+msgstr "Pavėsinė"
+
+msgid "decorationTypes/pyro"
+msgstr "Pirotechnika"
+
+msgid "decorationTypes/random"
+msgstr "Atsitiktinis papuošimo tipas"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "Katino indelis"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "Katino kepurė"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "Katino guolis"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "Katino žaisliukas"
+
+msgid "decorationTypes/sculpture"
+msgstr "Skulptūra"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "Skulptūros apšvietimas"
+
+msgid "decorationTypes/snow_item"
+msgstr "Sniego skulptūros"
+
+msgid "decorationTypes/snowman"
+msgstr "Besmegenis"
+
+msgid "decorationTypes/street_garland"
+msgstr "Lauko girliandos"
+
+msgid "decorationTypes/table"
+msgstr "Stalas"
+
+msgid "decorationTypes/top"
+msgstr "Viršūnės papuošimas"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "PAKABINAMAS ŽAISLIUKAS"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "EGLUTĖS SIJONAS"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "GIRLIANDA"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "MAŽAS APŠVIETIMAS"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "VIRTUVĖ"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "Atsitiktinis"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "SKULPTŪRA"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "SKULPTŪROS APŠVIETIMAS"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "STALAS"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "VIRŠŪNĖ"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "LAUKO GIRLIANDA"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "Spalvos nekeičia Šventinės atmosferos lygio."
+
+msgid "decorations/tooltip/notaffect"
+msgstr "Dekoracijos nekeičia Šventinės atmosferos lygio."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "Šį daiktą atrakinsite nusipirkę pagerintą rinkinį."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "Šį daiktą atrakinsite nusipirkę puikų rinkinį."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "Šį daiktą atrakinsite nusipirkę nuostabų rinkinį."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "Šį daiktą atrakinsite nusipirkę neįtikėtiną rinkinį."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "Šis išnuomotas daiktas bus pasiekiamas {{@ style (color $color)}} {{daysCount}} d{{/}}, po šio laiko jis bus pašalintas iš jūsų paskyros be jokios kompensacijos."
+msgstr[1] "Šis išnuomotas daiktas bus pasiekiamas {{@ style (color $color)}} {{daysCount}} d{{/}}, po šio laiko jis bus pašalintas iš jūsų paskyros be jokios kompensacijos."
+msgstr[2] "Šis išnuomotas daiktas bus pasiekiamas {{@ style (color $color)}} {{daysCount}} d{{/}}, po šio laiko jis bus pašalintas iš jūsų paskyros be jokios kompensacijos."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "Šis išnuomotas daiktas bus pasiekiamas {{@ style (color $color)}}mažiau nei 1 d{{/}}, po šio laiko jis bus pašalintas iš jūsų paskyros be jokios kompensacijos."
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(decorationType)s iš %(setName)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "Gautas iš Advento kalendoriaus."
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "Gautas iš Didėlės dėžės."
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "Gaunamas patobulinus atrakcionus."
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "Gaunamas patobulinus kalėdinę eglutę."
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "Gaunamas patobulinus instaliaciją."
+
+msgid "decorations/tooltip/source/guest"
+msgstr "Gaunamas įvykdžius tam tikras Stevo užduotis."
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "Gaunamas iš Ferdinando maišų."
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "Gaunamas iš Advento kalendoriaus."
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "Galima gauti iš didelių dėžių ir padėti į jiems skirtas vietas."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "Šią spalvą galite gauti iš Advento kalendoriaus."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "Naujas kalėdinė eglės spalvas galite gauti iš didelių dėžių."
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "Padidinę dekoracijų zonos lygį atrakinsite naujų papuošimų vietų ir gausite papuošimų atitinkamai zonai. Atrakcionus pagerinkite su rafinuotais smaragdais."
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "Padidinę dekoracijų zonos lygį atrakinsite naujų papuošimų vietų ir gausite papuošimų atitinkamai zonai, išskyrus spalvas. Kalėdinę eglutę pagerinkite su kalnų krištolu."
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "Galite gauti įvykdę tam tikras Stevo užduotis."
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "Padidinę dekoracijų zonos lygį atrakinsite naujų papuošimų vietų ir gausite papuošimų atitinkamai zonai. Instaliaciją pagerinkite su rafinuotais smaragdais ir kalnų krištolu."
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "Galima gauti iš Ferdinando maišų."
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "%(toyName)s šiuo metu nepasiekiama"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "Dekoracijos laikinai nepasiekiamos"
+
+msgid "dialog/purchase/button/buy"
+msgstr "Pirkti"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "Gauti daugiau kreditų"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "Gauti daugiau aukso"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "Pirkimas laikinai nepasiekiamas dėl techninių priežasčių. Prašome pabandykite vėliau."
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "Pirkimas laikinai nepasiekiamas"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "kreditams"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "laisvajai patirčiai"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "įgulos patirčiai"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "kovinei patirčiai"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "Nuolatinis bonusas"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "Pasirenkami bonusai"
+
+msgid "economicBonuswidget/label/default"
+msgstr "Į UŽDUOTIS"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "Padidinę savo kaimelio šventinės atmosferos lygį gausite vertingų apdovanojimų."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "Padidinę savo kaimelio šventinės atmosferos lygį gausite vertingų apdovanojimų."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "Šventinė atmosfera"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "Toliau vykdydami Šventinės operacijos misijas gausite dar daugiau apdovanojimų!"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "Maksimali šventinė atmosfera"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "Vykdykite Šventinės operacijos misijas, rinkite resursus, didinkite savo kaimelio šventinės atmosferos lygį ir už tai gaukite vertingų apdovanojimų, renginio valiutų ir kasdienių bonusų. Jūs galite rinkti resursus iš savo ir iš geriausių draugų kaimelių, uždirbti vykdydami kasdienes misijas ar gauti iš didelių dėžių."
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "Iki renginio pabaigos liko"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "Šventinė operacija"
+
+msgid "friends/backLabel"
+msgstr "Į DRAUGŲ SĄRAŠĄ"
+
+msgid "friends/card/collect"
+msgstr "Gaukite resursų iš draugo"
+
+msgid "friends/card/empty/available"
+msgstr "Pažymėkite savo geriausią draugą žvaigždute."
+
+msgid "friends/card/empty/cooldown"
+msgstr "Pasibaigus laikmačiui galėsite pridėti draugus prie geriausių draugų."
+
+msgid "friends/card/empty/promo/description"
+msgstr "Iš jų kaimelio per dieną galite pasiimti iki %(value)s kiekvieno tipo resursų."
+
+msgid "friends/card/empty/promo/title"
+msgstr "Susiraskite daugiau draugų!"
+
+msgid "friends/card/moveToHangar"
+msgstr "Eiti į draugo kaimelį"
+
+msgid "friends/card/resourcesCollected"
+msgstr "Jūsų draugo surinkti resursai"
+
+msgid "friends/card/visited"
+msgstr "Draugo apsilankymų jūsų kaimelyje skaičius"
+
+msgid "friends/failure/message"
+msgstr "Nepavyko atnaujinti jūsų draugų kaimelių. Prašome perkrauti šį langą arba grįžkite čia vėliau."
+
+msgid "friends/failure/title"
+msgstr "Klaida atnaujinant sąrašą"
+
+msgid "friends/glade/welcomeText"
+msgstr "Sveiki atvykę į {{@ style (color $color)}} {{friendName}}{{/}} kaimelį: {{@ style (color $color)}} {{hangarName}} {{/}}"
+
+msgid "friends/header/best"
+msgstr "Geriausi draugai: {{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}} / {{total}}"
+
+msgid "friends/header/friends"
+msgstr "Draugai: {{amount}}"
+
+msgid "friends/hint"
+msgstr "Pažymėkite savo geriausius draugus su {{icon}}. Iš kiekvieno jų galite surinkti resursus kartą per dieną ir tas draugas nepraras nieko. Geriausių draugų sąrašas gali būti pakeistas."
+
+msgid "friends/info/banner"
+msgstr "Rodomi tik tie draugai, kurie pasirinko savo kaimelio pavadinimą ir dalyvauja 2027 metų Šventinėje operacijoje. Draugų sąrašo atnaujinimas gali užtrukti iki 30 minučių."
+
+msgid "friends/loading/message"
+msgstr "Atnaujinamas draugų sąrašas..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "Jei jums patinka žaisti kartu su žaidėjais, galite pridėti juos į savo geriausių draugų sąrašą mūšio rezultatų lange."
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "Taip pat galite surasti bendraminčius žaidėjus klane ir pridėti juos prie draugų."
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "Draugai padės jums kas dieną gauti iki %(value)s kiekvieno tipo resursų."
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "Jei mėgstate žaisti būryje su kitais žaidėjais, galite pridėti juos prie draugų ir paprasčiau susisiekti."
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "Jūs galite pridėti žaidėją prie draugų surasdami to žaidėjo vardą žaidime. Žaidėjų vardai gali būti randami socialiuose tinkluose ar forumuose."
+
+msgid "friends/noFriends/title/battle"
+msgstr "Mūšio rezultatų lange"
+
+msgid "friends/noFriends/title/clan"
+msgstr "Klanuose"
+
+msgid "friends/noFriends/title/common"
+msgstr "Raskite savo draugus!"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "Būriuose"
+
+msgid "friends/noFriends/title/social"
+msgstr "Socialiniuose tinkluose"
+
+msgid "friends/search/backToList"
+msgstr "Atgal į sąrašą"
+
+msgid "friends/search/found"
+msgstr "Surasta: {{count}}"
+
+msgid "friends/search/notFound"
+msgstr "Nerastas draugas su tokiu vardu."
+
+msgid "friends/search/placeholder"
+msgstr "Ieškoti draugo"
+
+msgid "friends/title"
+msgstr "Surinkti resursus iš draugų kaimelių"
+
+msgid "friends/tooltip/clear"
+msgstr "Išvalyti"
+
+msgid "friends/tooltip/search"
+msgstr "Ieškoti"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "Iš kiekvieno geriausio draugo galite gauti daugiau resursų.\n\nTai nesumažins jūsų draugų galimų surinkti resursų kiekio. Geriausių draugų sąrašą galite keisti."
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "Jūs galite įeiti tik į Šventinėje operacijoje dalyvaujančių draugų kaimelius.\n\nNorėdami dalyvauti renginyje, jūsų draugai turi prisijungti prie žaidimo ir pasirinkti kaimelio pavadinimą."
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "Jūs negalite pažymėti daugiau, nei {{@ style (color $color)}} {{count}} draugų.{{/}} Jei norite pažymėti šį, turite atžymėti kitą."
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "Jūs iš geriausių draugų kaimelių šiais metais surinkote visus resursus."
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "Žymė gali būti nuimta už {{timer}}"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "Pažymėti kaip geriausią draugą."
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "Išmesti iš geriausių draugų."
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "Mūšyje"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "Neprisijungęs"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "Prisijungęs"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "Jūs galite paimti resursų iš šio draugo kaimelio už {{timer}}"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "Stevo\nužduotys"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "Šventinės operacijos\niššūkis"
+
+msgid "friendsChallenge/title"
+msgstr "{{@ style (color $color)}} {{friendName}}{{/}} pasiekimai renginyje"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "GAUTI\nŽETONUS"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "PANAUDOTI\nŽETONUS"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "Pereiti į pirkimą"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "Yra daug skirtingų tipų dovanų. Sėkmės!"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "NUSIPIRKTI UŽ"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "DAUGIAU ŽETONŲ, DAUGIAU DOVANŲ!"
+
+msgid "giftMachine/error"
+msgstr "Klaida"
+
+msgid "giftMachine/errorType"
+msgstr "Klaida vykdant operaciją."
+
+msgid "giftMachine/hint"
+msgstr "Du kartus paspaudę raudoną mygtuką arba SPACE klavišą praleisite animaciją."
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "Gauti dovanas"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "Gauti žetonus"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "Paspauskite apvalų raudoną mygtuką"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "Į UŽDUOTIS"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "Įvykdykite visas Stevo užduotis"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "Pasiekite&nbsp;{level} Šventinės atmosferos lygį"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "ŽETONŲ PRIKIMO SĄLYGOS"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "Į KAIMELĮ"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "Jūs galite gauti žetonus už įvykdytas Šventinės operacijos iššūkių misijas ir kaimelyje pasiektus šventinės atmosferos lygius."
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "GAUTI PRIZINIŲ ŽETONŲ"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}} Mūšiai su nuoma: {{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}} Nuomos dienos: {{days}}"
+
+msgid "giftMachine/retry"
+msgstr "Paspauskite apvalų raudoną mygtuką dar kartą."
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "Tęsti"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "Atgal į Garažą"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "Peržiūrėti garaže"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s Nuomos mūšiai: %(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s Nuomos dienos: %(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "Kas {{icon}} {{@ style (color $color)}}žetonų{{/}} galite gauti šių daiktų su tam tikra tikimybe:"
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "Naudokite žetonus ir aktyvuokite dovanų terminalą. Jūs gausite po vieną dovaną už žetoną."
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "Jūs galite gauti žetonus už įvykdytas Šventinės operacijos iššūkių misijas ir kaimelyje pasiektus šventinės atmosferos lygius."
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "Turimi žetonai"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "Dovanų terminalo žetonas"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "Pirkti"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "Atšaukti"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "Pirkimas laikinai nepasiekiamas dėl techninių priežasčių. Prašome pabandykite vėliau."
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "Pirkimas laikinai nepasiekiamas"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "Pirkimas..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "Klaida perkant. Pabandykite vėliau."
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "Kaina: {{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "Nusipirkti {{@ style (color $color)}}{{amount}}{{/}} dovanų terminalo žetoną?"
+msgstr[1] "Nusipirkti {{@ style (color $color)}}{{amount}}{{/}} dovanų terminalo žetonus?"
+msgstr[2] "Nusipirkti {{@ style (color $color)}}{{amount}}{{/}} dovanų terminalo žetonų?"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "Nusipirkite šiuos laisvalaikio daiktus ir gal atrasite naują laisvalaikio užsiėmimą."
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "Nusipirkite šį šventinį lyninį keltuvą, kuris padarys jūsų kaimelį stebuklingu."
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "Nusipirkite šį prašmatnų siuvinėjimo rėmelį, kuris puikiai tinka ramiam žiemos vakarui."
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "Nusipirkite šį žaislinį besmegenį, kuris kaimelyje taps jūsų draugu."
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "Nusipirkite šią skoningų detalių dėžutę ir patobulinkite savo kostiumą."
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "Nusipirkite šią klasikinę žaislinę mašinėlę: ji puikiai telpa į kojinę."
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "Nusipirkite šį šventinį tramvajų ir papildykite savo miestelį magija."
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "Nusipirkite šiuos klasikinius miestiečių užkandžius, kurie padės šiandien nesustoti."
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "Nusipirkite šiuos skaptavimo įrankius ir sukurkite ledinių papuošimų."
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "Nusipirkite šias šventines lemputes ir apšvieskite kaimelį ramia šviesa."
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "Nusipirkite šį konstruktoriaus rinkinį ir susistatykite šventinę miniatiūrą."
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "Nusipirkite šį apžvalgos ratą ir pamatykite savo kaimelį iš viršaus."
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "Nusipirkite šią kino kamerą, su kuria galėsite nufilmuoti brangiausias švenčių akimirkas."
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "Nusipirkite šį stendapo komplektą ir praktikuokitės geriausius savo juokelius."
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "Nusipirkite šį vandeninių dažų rinkinį ir pasinerkite į stulbinantį meno pasaulį."
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "Nusipirkite šiuos detektyvo reikmenis ir atskleiskite kiekvieną paslaptį."
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "Nusipirkite šiuos vintažinius drabužius ir muzikos grotuvą ir sugrįžkite į praeitį."
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "Nusipirkite šį žaislinį traukinį, kuris atveš šventes į jūsų kaimelį."
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "Nusipirkite šį chemijos rinkinį ir paruoškite ką nors, kas sprogsta."
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "Nusipirkite šią skoningų detalių dėžutę ir patobulinkite savo kostiumą."
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "Pavyko! Jūsų svečias gavo vertingąjį daiktą."
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "Hobių daiktai"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "Lyninis keltuvas"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "Siuvinėjimo rėmelis"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "Užsiaugink savo besmegenį"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "Paskutinės detalės"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "Žaislinė mašina"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "Žiemos tramvajus"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "Miestiečių užkandžiai"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "Ledo skulptoriaus įrankiai"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "Šventinės lemputės"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "Miniatiūrinis pastatas"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "Apžvalgos ratas"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "Kino kamera"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "Stendapo rinkinys"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "Dažymo reikmenys"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "Detektyvo įrankiai"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "Nostalgiški daiktai"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "Žaislinis traukinys"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "Cheminiai reikmenys"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "Paskutinės detalės"
+
+msgid "hangarNameDialog/accept"
+msgstr "Išsaugoti"
+
+msgid "hangarNameDialog/cancel"
+msgstr "Atšaukti"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "Jūs vėliau nebegalėsite pakeisti kaimelio pavadinimo. Išsaugoti šį pavadinimą?"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "Jūs vėliau nebegalėsite pakeisti kaimelio pavadinimo. Išsaugoti originalų pavadinimą?"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "Parinkti atsitiktinai"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "Išsaugoti originalą"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "Išsaugoti naują"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "Jūs dar nepakeitėte savo kaimelio pavadinimo"
+
+msgid "hangarNameView/title"
+msgstr "Pasirinkite ir išsaugokite naują savo kaimelio pavadinimą arba išsaugokite originalų. Vėliau negalėsite pakeisti pavadinimo, tad rinkitės atsakingai!"
+
+msgid "hangarNameView/welcome/description"
+msgstr "Tai jūsų kaimelio pavadini. Jį galėsite pakeisti vėliau."
+
+msgid "hangarNameView/welcome/title"
+msgstr "Sveiki atvykę!"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "Užrašas %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "Užrašai"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "%(name)s lipdukas"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "Lipdukai"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "%(name)s medalis"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "2D stilius %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "3D stilius %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "Visos misijos"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "Viena misijas"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "Mažiau nei minutė"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s d. %(hours)s val."
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s val. %(minutes)s min."
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s min."
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "Gauti visi apdovanojimai."
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "Ir dar {{count}}"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "KITI PRIZAI"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "Pasirinkite kuriai mašinai norite pritaikyti nuolaidą."
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "UŽDUOTYS\nĮVYKDYTOS%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "VISOS UŽDUOTYS\nVYKDOMOS NUOSEKLIAI"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "VYKDYKITE MISIJAS SU IV–XI LYGIO MAŠINOMIS\nATSITIKTINIUOSE MŪŠIUOSE."
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "Stevo"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "Šventinės operacijos"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "užduotys"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "Iššūkis"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "Vykdykite užduotis ir surinkite visus daiktų rinkinius savo svečiams, taip išgirsdami fantastiškas istorijas!"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "Nuostabi\nStevo istorija"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "Mūsų svečiai tikrai kažką padarys su jiems atneštu daiktu."
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "Veiksmas"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "Stevas nori su jumis pasidalinti neįtikėtinomis istorijomis."
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "Istorija"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "Nuolatiniai bonusai:"
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}} / {{totalValue}}%"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "Pasirenkami bonusai:"
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "Pirkimai laikinai negalimi dėl techninių priežasčių. Mes šiuo metu šią problemą sprendžiame. Pabandykite sugrįžti vėliau."
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "kreditams"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "laisvajai patirčiai"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "įgulos patirčiai"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "kovinei patirčiai"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "Ekonominiai bonusai už šios užduoties įvykdymą:"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "Bonusai"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "Didžiausias bonusas įvykdžius %(questsValue)s Stevo užduočių"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "Mūšiuose taikomi tik du bonusai: kreditų bonusas taikomas visada, o antrąjį bonusą patirčiai žaidėjas turi pats {{@ style (color $color)}}pasirinkti garaže{{/}}."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "Pasirinktas bonusas patirčiai suteikiamas tokio pačio lygio mašinoms, ne didesnio lygio nei yra jūsų Šventinės atmosferos lygis. Bonusas nesuteikiamas nuomotoms ir Premium mašinoms."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "Pasiekus X šventinės atmosferos lygį bonusas taip pat bus taikomas ir XI lygio mašinoms."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "Bonuso pridėjimas"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "Maksimalus bonusas"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "Pirkimas laikinai nepasiekiamas"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "#1: Atraskite, kas jus veža{{br}}Gyvenimas gana juokingas. Mes tiesiog gyvename ant didelio, visatoje skraidančio akmens. Dauguma dalykų yra nesąmoningi, bet iš mūsų tikimasi šioje beprotybėje atrasti prasmę.{{br}}Tai ką daryti? Na, čia visas gražumas. Galime daryti tai, ką norime. Todėl mes sportuojame. Mes tapome. Mes kolekcionuojame. Mes žiūrime kriminalinius serialus ir valdoma virtualius tankus. Mes užsiimame kvailomis veiklomis, kurios nieko nereiškia. Bet jei tą darydami jaučiamės gyvi, tai nėra kvaila.{{br}}Atraskite tai, kas jus pralinksmina, ir darykite tai iš visos širdies. Visada elkitės taip, lyg pasaulis jūsų."
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "#7: Keiskitės su metų laikais{{br}}Kartais taip pasineriame į savo rimtus žmogiškus reikalus, kad pamirštame apie mus supantį pasaulį. Vietoj to, kad gyventume pagal metų laikus, bandome juos aplenkti. Bandome daryti milijoną dalykų vienu metu, nesustodami net atsikvėpti, net kai lauke šalta ir tamsu.{{br}}Bet ką gyvūnai daro žiemą? Jie sulėtina tempą. Jie lieka namuose ir taupo energiją. Ar mums tai nesvarbu?{{br}}Mums ne visada reikia skubėti visur. Sulėtėjimas gali išeiti į naudą. Pažiūrėkite gerą nuotaiką keliančią filmą, imkitės jaukaus pomėgio, šiek tiek pažaiskite Šventinėje operacijoje. Kai kurie dalykai gali palaukti iki pavasario."
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "#8: Išlikite ramūs{{br}}Aš nelabai mėgstu super herojus. Tai ne mano stilius. Bet jei yra kažkas, ką pavadinčiau tikra super galia, tai gebėjimas išlaikyti šaltą protą, kai visi aplink tave puola į paniką. Suprantu: mes esame iracionalūs padarai. Kartais mūsų emocijos mus nugali. Bet taip neturi būti visada.{{br}}Kitą kartą, kai kas nors praranda savitvardą ir rėkia ant tavęs, kad kažką darytum, tiesiog giliai įkvėpk. Neleisk, kad jų panika taptų tavo. Veik savo tempu. Jiems gali atrodyti, kad išsikraustei iš proto – tegul. Tiesa yra ta, kad tu būsi protingiausias kambaryje."
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "#9: Parodyk save{{br}}Visada gerbiau žmones, kurie gyvena pagal savo taisykles. Tokius, kuriuos pamatęs gatvėje pagalvoji: \"O taip, būtent!\"{{br}}Tavo automobilis taip pat turėtų tai atspindėti. Tavo vidinį \"aš\". Jis turėtų pasakyti kažką apie tai, kas tu esi ir už ką pasisakai. Tavo galvoje vyksta tiek daug dalykų. Būk ekscentriškas. Būk neįprastas. Papuošk savo tanką juokingu stiliumi. Išreikšk save bet kokiu įmanomu būdu. Nesigailėk, kad esi toks, koks esi.{{br}}Tu trykšti gyvybe, asmenybe ir individualumu. Būtų gaila visa tai laikyti paslėpta savyje."
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "#10: Nepamirškite savo šaknų{{br}}Gyvenime tenka rinktis daug dalykų. Draugus, darbą, filmus, kuriuos žiūri, ir žaidimus, kuriuos žaidi. Bet negali pasirinkti, iš kur esi kilęs. Ir patinka tau tai ar ne, gali palikti savo namus, bet tavo namai niekada visiškai tavęs nepalieka.{{br}}Tą vietą nešiojiesi su savimi, kur tik eini. Būdamas kitoje pasaulio pusėje, pastebėsi smulkius dalykus, kurie tau juos primins: šviežios kavos kvapą iš kampinės delikatesų parduotuvėlės, kepyklą, kurioje parduodamos glazūruotos spurgos, laikraščių krūvą prie gatvės kiosko.{{br}}Kur bebūtum, nepamiršk, iš kur esi kilęs."
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "#11: Kurkite savo ateitį{{br}}Kur įsivaizduoji save po penkerių metų? Žinau, tai baisus klausimas. Toks, kokį gali išgirsti per darbo pokalbį dėl darbo, kurio net nežinai, ar nori. Bet kartais tiesiog tenka su juo susidurti. Sprendimai, kuriuos priimame šiandien, lemia, kuo tapsime ateityje.{{br}}Nesistenk visko padaryti teisingai iš pirmo karto, nes gali išprotėti. Bet patikėk žmogumi, kuris yra vaidinęs personažus, padariusius daugybę abejotinų gyvenimo pasirinkimų: tau teks gyventi su savo ateities \"aš\". Todėl geriau pabandyk padaryti jį tokiu, su kokiu galėtum sutarti."
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "#12: Režisuok savo gyvenimo filmą{{br}}Patinka filmai? Gerai, tu dabar viename jų. Tačiau šiame filme nėra parašyto siužeto ir joks montuotojas neiškirps tau nepatinkančių scenų.{{br}}Turi improvizuoti. Tai ne visada bus gražu ar smagu. Tu įsivelsi į begalę žanrų: šiek tiek veiksmo čia, žiupsnelis komedijos ten. Gal net pasiseks įterpti romantikos.{{br}}Tačiau niekada nepamiršk, kad visus kūrybinius sprendimus priimi tu. Siužetas darosi nuobodus? Laikas pakreipti istoriją kitur ar imtis ko nors naujo. Viskas priklauso nuo tavęs. Tavęs visada laukia kokia nors nauja istorija. Tau tereikia jos nepabijoti."
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "#2: Tik nestabdykite{{br}}Klausyk, jei nori ką nors labai gerai išmokti, turi būti dėl to būti šiek tiek išprotėjęs. Tai turi apimti didelę tavo gyvenimo dalį iki kol tau svarbi kiekviena detalė. Norite būti stendaperiu? Tuomet praktikuokitės savo programą iki kol pasakosite ją per miegus. Mėgstate tankus? Tuomet atsidarykite šarvų apžiūrą ir išsibandykite kiekvieną sviedinį kiekvienu kampu.{{br}}Na, aš šiek tiek juokauju. Viskam reikia saiko. Tačiau jus formuoja jūsų pomėgiai. Gal geriau jiems visiškai atsiduoti? Kuo ryškiau pasauliui rodysite savo pomėgius, tuo labiau jais mėgausitės patys."
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "#3: Nepraleiskite detalių{{br}}Ne visiems mums lemta tapti laidų apie nusikaltimus vedėjais ar privačiais tyrėjais, nagrinėjančiais dešimtmečių senumo neišspręstas bylas. Aš nesakau, kad turėtumėte pasiimti didinamąjį stiklą ir užrašų knygelę ir pradėti nerti galva į priekį į sąmokslo teorijų gilumas.{{br}}Tačiau niekada nėra bloga idėja pabandyti į viską pažvelgti metodiškiau. Sulėtinti tempą ir skirti šiek tiek daugiau dėmesio detalėms, kurias paprastai praleidžiate. Taip, net ir mūšio lauke. Būkite budrūs ir įvertinkite visus įrodymus, prieš darydami pernelyg skubotas išvadas. Galbūt būsite nustebinti to, ką atrasite."
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "#4: Išlikite jaunos širdies{{br}}Kad ir kaip nenorime, mes visi senstame. Tačiau, nors ir senstame, neprivalome pasenti. Tai, ką mėgome daryti jaunystėje, yra labai svarbi mūsų gyvenimo dalis, todėl net gaila visa tai pamiršti ar apleisti. Kodėl mes turėtume palikti savo vidinį vaiką praeity?{{br}}Aš manau, kad negalime jo pamiršti. Būti savimi niekada nevėlu. Darykite tai, ką mylite, renkitės taip, kaip norite. Sugrįžkite prie senų hobių ir išbandykite tai, ko nesate darę anksčiau. Nebijokite pasirodyti keistai.{{br}}Tie, kas jums aiškins, kad jūsų amžiuje nedera taip elgtis, gali eiti toli. Jums vis tiek smagiau, nei jiems."
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "#5: Nenustokite eksperimentuoti{{br}}Ar ne juokinga, kad vaikystėje mes visi būname mokslininkai? Tie namų chemijos rinkiniai buvo puiki priemonė mūsų natūraliam smalsumui sužadinti. Kas atsitiks, jei sumaišysiu tai su tuo? Ką galiu padaryti, kad šis daiktas sprogtų?{{br}}Augdami, mes leidžiame sau prarasti tą nuostabos jausmą ir žinių troškimą. Bet kas būtų, jei jį išsaugotume?{{br}}Nesakau, kad turite tapti bepročiais mokslininkais ir savo garaže įkurti biotechnologijų laboratoriją. Tiesiog išsaugokite smalsumą ir atvirą širdį. Gyvenimas tampa daug smagesnis, kai kiekvieną dieną pradedate vertinti kaip galimybę išmokti kažką naujo."
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "#6: Nepamirškite savo pareigų{{br}}Darykite tai, ką mylite, ir darykite tai dažnai. Tačiau nepamirškite, kad, deja, gyvenimas negali būti vien linksmybės ir žaidimai. Yra dalykų, kurių negalite pamiršti, svarbių sprendimų, kuriuos turite priimti.{{br}}Pamatysite, kad tą padaryti padeda atitinkama išvaizda. Gražus kostiumas, patikimas rankinis laikrodis. Gėlytė ant apykaklės, suteikianti elegancijos. Visa tai suteiks jums pasitikėjimo, kurio reikia, kad galėtumėte susidoroti su viskuo, ką gyvenimas jums mestų.{{br}}Tiesiog išlaikykite pusiausvyrą. Būkite linksmi, žaiskite žaidimus, džiaukitės paprastais dalykais. Bet žinokite, kada reikia padėti žaidimų pultą ir imtis rimtų reikalų."
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "Vykdę Stevo užduotis atrakinsite istoriją."
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "Kiti apdovanojimai:"
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "Pora naujų misijų kiekvieną dieną."
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "Apdovanojimai parodomi tik įvykdžius misiją."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "Pasirinkite išrandamą {{@ style (color $color)}}{{level}} {{/}}lygio mašiną, kuriai pritaikysite {{@ style (color $color)}}{{discount}} {{/}}kreditų nuolaidą."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "Mašinos kaina sumažėjo {{@ style (color $color)}}{{discount}}{{/}}."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "Pasirinkite išrandamą {{@ style (color $color)}}{{level}} {{/}}lygio mašiną, kuriai pritaikysite {{@ style (color $color)}}{{discount}} {{/}}kreditų nuolaidą."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "Pritaikyta nuolaida galios visada."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "Pasirinkite, kuriai mašinai pritaikysite nuolaidą"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "Pritaikyta nuolaida: {{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "{{discount}} nuolaida {{tier}} lygio mašinoms"
+
+msgid "infoPage/description"
+msgstr "Šventinis žaidimo renginys vyks nuo {{fromDate}} iki {{toDate}}. Rinkite resursus, su kuriais galėsite papuošti savo jaukų kaimelį, vykdykite kasdienes misijas ir Stevo užduotis dėl vertingų prizų, pagerinkite savo ekonominius bonusus ir aplankykite draugų kaimelius."
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "Kiekvienoje didelėje dėžėje gali būti Premium mašinų, 3D stilių, 3D elementų ir kitų vertingų prizų. Ji taip pat suteikia aukso ir resursų dovanų."
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "Kiekvienoje didelėje dėžėje gali būti Premium mašinos, 3D stiliai, 3D elementai ir kiti vertingi daiktai. Iš didelių dėžių gausite resursų ir kitų naudingų daiktų."
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "Rinkite resursus vykdydami kasdienes misijas arba gaukite juos iš savo arba geriausių draugų kaimelių. Resursus taip pat galima gauti iš didelių dėžių."
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "Resursus galima panaudoti daug kam, pavyzdžiui tobulinant savo kaimelį, vykdant svečių užduotis, ar gaunant ekonominius bonusus."
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "Atidarykite dideles dėžes ir gaukite vertingų daiktų"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "Gaukite resursų iš skirtingų šaltinių"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "Naudokite šventišką valiutą: resursus"
+
+msgid "infoPage/toBuy"
+msgstr "Pereiti į pirkimą"
+
+msgid "infoPage/toPortal"
+msgstr "Renginio informacija"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "Keliauti į renginį"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "Į terminalą"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "Į parduotuvę"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "Į apdovanojimus"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "Pas katiną"
+
+msgid "levelUpView/additionalRewards"
+msgstr "Jūs dar gavote:"
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "ŠVENTINĖS ATMOSFEROS LYGIS PADIDINTAS!"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "MAKSIMALUS LYGIS!"
+
+msgid "levelUpView/level"
+msgstr "%(level)s LYGIS"
+
+msgid "levelUpView/okButton/default"
+msgstr "Tikrai taip!"
+
+msgid "levelUpView/okButton/level1"
+msgstr "Į garažą"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "Ir dar %(count)s"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "Gauta {level} lygio Šventinės operacijos mašinos vieta"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "Šventinės operacijos parduotuvė atrakinta!"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "Vykdydami Ferdinando misijas gausite įvairių prizų, o nusipirkę Ferdinando rinkinius gausite dar daugiau gėrybių ir dovanų jūsų keturkojam draugui."
+
+msgid "levelUpView/rewards/level"
+msgstr "%(level)s LYGIS"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "Katinas Ferdinandas"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "DOVANOS, SKIRTOS {{level}}"
+
+msgid "levelUpView/rewards/title"
+msgstr "SVEIKINAME!"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "Padidinkite Šventinės atmosferos lygį tobulindami kaimelio Kalėdinę eglę, atrakcionus ir instaliaciją. Tam padaryti jums reikės tokių resursų kaip kalnų krištolas ar rafinuotas smaragdas."
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "Šventinės atmosferos lygis nepasiektas"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "Pasamdyti"
+
+msgid "levelsRewards/tankWoman"
+msgstr "Mergina tankistė"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "Šventinės operacijos mašinos"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)sx%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "x%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "Specialus paskyros statusas, kuris suteikia\ndaugiau kreditų ir patirties bei duoda\npapildomų galimybių."
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "WoT Premium paskyros dienos: %(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "Paverskite turimus resursus į norimus resursus."
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "Resursų konvertavimas"
+
+msgid "marketplace/banner"
+msgstr "Rinkinių galite nusipirkti kiek norite. Pamatykite rinkinius iš ankstesnių metų ir pasiimkite daugiau mėgstamų papuošimų kopijų!"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "Nusipirkti \"%(name)s\"?"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "Pirkti"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "Atšaukti"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "Viso:"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "Pirkimas laikinai nepasiekiamas dėl techninių priežasčių. Prašome pabandykite vėliau."
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "Pirkimas laikinai nepasiekiamas"
+
+msgid "marketplace/kit/button/buy"
+msgstr "Pirkti"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "Į stilių"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "Prizai už pasiektą Šventinės atmosferos lygį %(year)s metais. Šiame rinkinyje gali būti stilius.\n\nPritaikoma pirmojo pirkimo nuolaida priklauso nuo Šventinė operacijos %(year)s metu pasiekto Šventinės atmosferos lygio (išskyrus I lygį)."
+
+msgid "marketplace/kit/description/Bro"
+msgstr "Prizai už surinktus resursus iš geriausių draugų kaimelių %(year)s metais. Rinkinyje gali būti stilius, lipdukas ar užrašai.\n\nPritaikoma pirmojo pirkimo nuolaida priklauso nuo jau anksčiau gautų prizų skaičiaus."
+
+msgid "marketplace/kit/description/Cat"
+msgstr "Prizai už įvykdytas Redširo katino užduotis %(year)s metais. Šiame rinkinyje gali būti stilių, lipdukų ir užrašų.\n\nPritaikoma pirmojo pirkimo nuolaida priklauso nuo jau gautų prizų skaičiaus."
+
+msgid "marketplace/kit/description/Dog"
+msgstr "Prizai atidarius Chaffee maišus Šventinėje operacijoje %(year)s. Šiame rinkinyje gali būti 2D stilius, lipdukas ar užrašas.\n\nPritaikoma pirmojo pirkimo nuolaida priklauso nuo anksčiau gautų prizų skaičiaus."
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "Prizai už surinktus resursus iš geriausių draugų kaimelių %(year)s metais. Rinkinyje gali būti stilius, lipdukas ar užrašai.\n\nPritaikyta nuolaida priklauso nuo jau anksčiau gautų prizų skaičiaus."
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "Prizai už Šventinio pašto %(year)s progresiją. Šiame rinkinyje gali būti stiliai, lipdukai ir užrašai.\n\nPritaikoma pirmojo pirkimo nuolaida priklauso nuo anksčiau gautų prizų skaičiaus."
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "Šventinės operacijos %(year)s siurprizas. Jame yra 2D stilius."
+
+msgid "marketplace/kit/description/default"
+msgstr "Prizai už įvykdytą kolekciją iš %(year)s. Šiame rinkinyje gali būti stiliai, lipdukai ir užrašai.\n\nPritaikoma pirmojo pirkimo nuolaida priklauso nuo anksčiau gautų prizų skaičiaus."
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "Stiliaus Papuošimų dėžutė rinkinys"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "Stiliaus Šokoladinė dovana rinkinys"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "Stiliaus Linksmybės sniege rinkinys"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "Šventės jau čia"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "Stiliaus Vyrą parodo stilius rinkinys"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "Stiliaus Iš gilumų rinkinys"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "Žaidimų naktis"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "Stiliaus Letenos antspaudas rinkinys"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "Stiliaus Dėžė kačių rinkinys"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "Stiliaus Pūkų kamuoliukas rinkinys"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "Letenų testas"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "Stiliaus Grūdintas stiklas rinkinys"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "Stiliaus Meduoliniai šarvai rinkinys"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "Stiliaus \"G, FIS, E, D, C, H, A, G\" rinkinys"
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "Stiliaus Šilumą izoliuojantys šarvai rinkinys"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "Stiliaus Budrus rinkinys"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "Stiliaus Geras berniukas rinkinys"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "Kaulų maišas"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "Stiliaus Sunki dovana rinkinys"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "Stiliaus Mandarinai rinkinys"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "Stiliaus Gimimo datos diagrama rinkinys"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "Stiliaus Roboto maskuotė rinkinys"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "Stiliaus Pirmyn į vaikystę rinkinys"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "Stiliaus Draugeliai rinkinys"
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "Lipdukas Kalėdinės eglutės papuošimas"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "Lipdukas Nevaldomas šėlsmas"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "Lipdukas Stebuklų šalis"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "Stiliaus Kažkoks tankų asas rinkinys"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "Stiliaus Kiliminė danga rinkinys"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "Stiliaus Grūdėti šarvai rinkinys"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "Stiliaus Citrusas rinkinys"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "Stiliaus Žaižaruojanti naktis rinkinys"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "Stiliaus Žydinčios sakuros rinkinys"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "Stiliaus Pandamagija rinkinys"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "Stiliaus Meilumo šarvai rinkinys"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "Stiliaus Kalėdos atrieda rinkinys"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "Stiliaus Šventinis šypsnis rinkinys"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "Tobulai supakuota"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "Stiliaus Kinų Naujieji metai rinkinys"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "Stiliaus Modernios Kalėdos rinkinys"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "Stiliaus Sovietų Naujieji metai rinkinys"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "Stiliaus Tradicinės Kalėdos rinkinys"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "GAUTA"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "Pirkimui reikalingas {{level}} \nŠventinės atmosferos lygis"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "PIRKIMO BŪDAS"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "RINKINIO TURINYS"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "KAINA"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "Šventinės atmosferos pasiekimai 2023"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "Šventinės atmosferos pasiekimai 2024"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "Šventinės atmosferos pasiekimai 2025"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "Šventinės atmosferos pasiekimai 2026"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "Geriausių draugų pasiekimai 2024"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "Geriausių draugų pasiekimai 2025"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "Geriausių draugų pasiekimai 2026"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "Redširo katino užduotys 2023"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "Redširo katino užduotys 2024"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "Redširo katino užduotys 2025"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "Redširo katino užduotys 2026"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "Kalėdų kolekcijos albumas 2019"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "Kalėdų kolekcijos albumas 2020"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "Kalėdų kolekcijos albumas 2021"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "Kalėdų kolekcijos albumas 2022"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "Chaffee misijos 2024"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "Chaffee misijos 2025"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "Chaffee misijos 2026"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "Magijos kolekcijos albumas 2019"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "Magijos kolekcijos albumas 2020"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "Magijos kolekcijos albumas 2021"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "Magijos kolekcijos albumas 2022"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "Geriausių draugų pasiekimai 2023"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "Dovanų dalijimosi sistema 2022"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "Didelių dekoracijų albumas 2020"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "Didelių dekoracijų albumas 2021"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "Didelių dekoracijų albumas 2022"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "Naujų metų kolekcijos albumas 2019"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "Naujų metų kolekcijos albumas 2020"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "Naujų metų kolekcijos albumas 2021"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "Naujų metų kolekcijos albumas 2022"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "Mėnulio kolekcijos albumas 2019"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "Mėnulio kolekcijos albumas 2020"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "Mėnulio kolekcijos albumas 2021"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "Mėnulio kolekcijos albumas 2022"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "Speciali Kalėdinė dovana 2024"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "Speciali Kalėdinė dovana 2025"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "Speciali Kalėdinė dovana 2026"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "Kinų naujųjų metų kolekcijos albumas 2018"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "Modernių Kalėdų kolekcijos albumas 2018"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "Sovietų naujųjų metų kolekcijos albumas 2018"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "Tradicinių Kalėdų kolekcijos albumas 2018"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "Rinkinys negautas"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "Norėdami pirkti, turite pasiekti {level} Šventinės atmosferos lygį."
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "Šventinės atmosferos pasiekimai"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "Geriausių draugų pasiekimai"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "Redširo katino užduotys"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "Kalėdų kolekcijos albumas"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "Chaffee misijos"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "Magijos kolekcijos albumas"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "Geriausių draugų pasiekimai"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "Dovanų dalijimosi sistema"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "Didelių dekoracijų albumas"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "Naujų metų kolekcijos albumas"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "Mėnulio kolekcijos albumas"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "Speciali Kalėdinė dovana"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "Kinų naujųjų metų kolekcijos albumas"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "Modernių Kalėdų kolekcijos albumas"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "Sovietų naujųjų metų kolekcijos albumas"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "Tradicinių Kalėdų kolekcijos albumas"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "Šventinės atmosferos lygis, pasiektas Šventinėje operacijoje {{year}}: {{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "{{collectionName}} {{collectionYear}} gauta apdovanojimų: {{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "Mašiną reikia suremontuoti."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "Šios mašinos išorinio vaizdo keisti negalima."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "Nepasiekiama"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "Mašina yra mūšyje."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "Mašina yra formuotėje."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "Nėra tinkamų mašinų."
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "Nepakankamai resursų"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "Reikalinga:"
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "Rinkite resursus savo ar geriausių draugų kaimeliuose, uždirbkite mūšiuose ar gaukite iš didelių dėžių."
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "Prizai už 2021 metų kolekcijas."
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "Apdovanojimai už 2022 metų kolekcijas ir šventinį paštą."
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "Apdovanojimai už įvykdytą renginio seką ir surinktus resursus iš draugų Šventinės operacijos 2023 metu."
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "Apdovanojimai už įvykdytą renginio seką ir surinktus resursus iš draugų Šventinės operacijos 2024 metu."
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "Apdovanojimai už įvykdytą renginio seką ir surinktus resursus iš draugų Šventinės operacijos 2025 metu."
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "Apdovanojimai už įvykdytą renginio seką ir surinktus resursus iš draugų Šventinės operacijos 2026 metu."
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "Apdovanojimai už kolekcijas 2018–2021."
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "Pasiekiamas žaidėjams, pasiekusiems {level} Šventinės atmosferos lygį Šventinės operacijos metu."
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "Jūs galite už resursus įsigyti prizus iš ankstesnių renginių Šventinės operacijos parduotuvėje."
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "Specialūs daiktai Šventinės operacijos parduotuvėje"
+
+msgid "masteryProgression/counter/title"
+msgstr "MEISTRIŠKUMAS"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "Surinkite {{tokens}} meistriškumo ženklelį dėl {{discount}}% nuolaidos meistriškumo apdovanojimui."
+msgstr[1] "Surinkite {{tokens}} meistriškumo ženklelius dėl {{discount}}% nuolaidos meistriškumo apdovanojimui."
+msgstr[2] "Surinkite {{tokens}} meistriškumo ženklelių dėl {{discount}}% nuolaidos meistriškumo apdovanojimui."
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "Surinkite {{tokens}} meistriškumo ženklelį ir gaukite meistriškumo apdovanojimą nemokamai."
+msgstr[1] "Surinkite {{tokens}} meistriškumo ženklelius ir gaukite meistriškumo apdovanojimą nemokamai."
+msgstr[2] "Surinkite {{tokens}} meistriškumo ženklelių ir gaukite meistriškumo apdovanojimą nemokamai."
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "-{{discount}}% nuolaida"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "Nuolaida"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "Detaliau"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "Chaffee atrakinti kaip augintinį galėsite tik kai jis bus jūsų kaimelyje.\n\nPatobulinę Kalėdinę eglutę, Atrakcionus ir Instaliaciją pasieksite II šventinės atmosferos lygį."
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "Chaffee jau pakeliui"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "Sniega"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "Turima"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "Tikrai taip!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "Atšaukti"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "Gauti daugiau aukso"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "Pamatyti irštvoje"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "Pirkti"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "Augintiniai kartu su jumis į kovą nevažiuoja, tačiau jie suteikia jūsų garažui asmeniškumo ir naudingų ekonominių bonusų. Haskis suteikia +10% kovinės patirties mūšyje iki 10 kartų per dieną."
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "Rinkite {{masterySealsForDiscount}} Meistriškumo ženklelius, kurie suteikia nuolaidą pirkimui arba už {{masterySealsCountForFree}} Meistriškumo ženklelių augintinį gaukite visiškai nemokamai. Jūsų augintinis garaže liks visam laikui, net ir pasibaigus renginiui."
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "Rinkite {{masterySealsForDiscount}} Meistriškumo ženklelius, kurie suteikia nuolaidą perkant arba už {{masterySealsCountForFree}} Meistriškumo ženklelius stilių gaukite visiškai nemokamai."
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "Rinkite {{masterySealsForDiscount}} Meistriškumo ženklelius, kurie suteikia nuolaidą perkant arba už {{masterySealsCountForFree}} Meistriškumo ženklelius mašiną gaukite visiškai nemokamai."
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "Haskis"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "Rinkite Meistriškumo ženklelius"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "Meistriškumo apdovanojimas"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "Naujas augintinis jūsų garažui"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "Pirkimas laikinai nepasiekiamas dėl techninių priežasčių. Prašome pabandykite vėliau."
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "Pirkimas laikinai nepasiekiamas"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "Atgal į atrakcionus"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "Atgal iki kalėdinės eglės"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "Atgal iki instaliacijos"
+
+msgid "maxLevelReached/description"
+msgstr "Dovanų gavote papuošimų savo kaimeliui. Jie sukuria jaukią atmosferą ir išlieka jūsų kaimelyje iki renginio pabaigos."
+
+msgid "maxLevelReached/title/Fair"
+msgstr "Atrakcionai pasiekė %(level)s lygį. Jūs gavote %(toysCount)s dekoracijų ir vieną vaizdinį."
+
+msgid "maxLevelReached/title/Fir"
+msgstr "Kalėdinė eglė pasiekė %(level)s lygį. Jūs gavote %(toysCount)s dekoracijų ir vieną vaizdinį."
+
+msgid "maxLevelReached/title/Installation"
+msgstr "Instaliacija pasiekė %(level)s lygį. Jūs gavote %(toysCount)s dekoracijų ir vieną vaizdinį."
+
+msgid "menu/backToFriendsList"
+msgstr "Į DRAUGŲ SĄRAŠĄ"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "Paspauskite norėdami grįžti į draugų sąrašą."
+
+msgid "menu/close"
+msgstr "Į GARAŽĄ"
+
+msgid "menu/closeTooltip"
+msgstr "Atgal į Garažą"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "Daiktų tikimybės"
+
+msgid "messages/quotes"
+msgstr "\"%(text)s\""
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "Draugo kaimelio pavadinimas."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "Visi kaimelyje apsilankę draugiai galės matyti jo unikalų pavadinimą viso renginio metu."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "Suteikite kaimeliui pavadinimą"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "Šventinės atmosferos lygis draugo kaimelyje."
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "Į išorinį vaizdą"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "Į garažą"
+
+msgid "notification/attached3D/description"
+msgstr "Apsilankykite 3D elementų skiltyje Išoriniame vaizde."
+
+msgid "notification/attached3D/subtitle"
+msgstr "%(rarity)s 3D ELEMENTAS"
+
+msgid "notification/cityNameChanged"
+msgstr "Kaimelio pavadinimas išsaugotas."
+
+msgid "notification/cityNameChanged/error"
+msgstr "Nepavyko išsaugoti kaimelio pavadinimo. Pabandykite vėliau."
+
+msgid "notification/cityNameChanged/header"
+msgstr "Sveikiname!"
+
+msgid "notification/finish"
+msgstr "Šventinė operacija baigėsi. Ačiū už dalyvavimą ir iki susitikimo mūšio lauke!"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "Gauti resursai iš %(friendName)s!"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "Klaida vykdant operaciją."
+
+msgid "notification/friendService/disabled"
+msgstr "Draugų sekcija nepasiekiama dėl techninių nesklandumų."
+
+msgid "notification/friendService/requestError"
+msgstr "Klaida vykdant operaciją."
+
+msgid "notification/fullCityName"
+msgstr "%(description)s %(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "Jūs galite pirkti dovanų terminalo žetonus."
+
+msgid "notification/giftMachine/available/button"
+msgstr "Į terminalą"
+
+msgid "notification/giftMachine/available/header"
+msgstr "Sveikiname!"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "Pasiektas Šventinės atmosferos lygis: %(level)s iš %(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "Gauti apdovanojimai!"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "Operacijos dėžės laikinai nepasiekiamos."
+
+msgid "notification/lootBox/suspend/header"
+msgstr "Dėmesio!"
+
+msgid "notification/marketplace/available/body"
+msgstr "Daiktai pasiekiami pirkimui Šventinės operacijos parduotuvėje."
+
+msgid "notification/marketplace/available/button"
+msgstr "Pereiti į parduotuvę"
+
+msgid "notification/marketplace/available/header"
+msgstr "Sveikiname!"
+
+msgid "notification/piggyBank/button/default"
+msgstr "Tikrai taip!"
+
+msgid "notification/piggyBank/button/style"
+msgstr "Į stilių"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "Į draugus"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "Gauti prizai už geriausius draugus!"
+
+msgid "notification/piggyBank/title/single"
+msgstr "Gauta %(reward)s!"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "Į draugus"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "Rinkite resursus"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "Į resursus"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "Susiraskite draugų, kurie su jumis pasidalins resursais!"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "Jūs praleidote vieną dieną, tad šiandien surinkite daugiau resursų!"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "Norite gauti iki {{@ style (color $color)}} {{resourcesCount}} kiekvieno resurso{{/}} kas dieną?"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "Surinkite po {{@ style (color $color)}} {{resourcesCount}} kiekvieno resurso{{/}} iš {{@ style (color $color)}}{{friendName}}!{{/}}"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "Surinkite po {{@ style (color $color)}} {{resourcesCount}} kiekvieno tipo resurso{{/}}!"
+
+msgid "notification/resume"
+msgstr "Šventinė operacija tęsiasi toliau."
+
+msgid "notification/rewardsReminder"
+msgstr "Jūs turite nepanaudotų prizų. Nepamirškite jų aktyvuoti iki kovo vidurio!"
+
+msgid "notification/suspend"
+msgstr "Šventinė operacija laikinai pristabdyta."
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "Ir dar %(amount)s"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "Pareiti į renginį"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "Pasiektas šventinės atmosferos lygis: {{@ style (color $color)}}{{level}}{{/}} iš {{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "Visos Šventinės operacijos iššūkio misijos įvykdytos"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "Įvykdytos Šventinės operacijos iššūkio misijos: {{@ style (color $color)}}{{completedAssignments}}{{/}} iš {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "%(rarity)s 3D ELEMENTAS"
+
+msgid "notifications/challenge/label/discount"
+msgstr "Nuolaida %(level)s lygio mašinai"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "Visos {{guestName}} užduotys įvykdytos"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "Stevo"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "Įvykdytos {{guestName}} užduotys: {{@ style (color $color)}}{{completedAssignments}}{{/}} iš {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "Į dėžes"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "Gauta Kalėdinių dėžių!"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "Gauta Magiškų dėžių!"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "Gauta Naujametinių dėžių!"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "Gauta Mėnulio dėžių!"
+
+msgid "notifications/mastery/title"
+msgstr "Šventinės operacijos misija dėl meistriškumo įvykdyta."
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "{{completed}} Ferdinando misijos"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "Įvykdyta: {{@ style (color $color)}}{{current}}{{/}} / {{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "Mėgaukitės dovanomis: 3D elementai ir daugiau"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "Mėgaukitės dovana: gauti %(amount)s užrašai \"%(itemName)s\""
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "Mėgaukitės dovana: gauti %(amount)s lipdukai \"%(itemName)s\""
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "Mėgaukitės dovana: gautas 2D stilius \"%(itemName)s\""
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "Pas Ferdinandą"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "Nusipirkite rinkinius ir gaukite geresnių daiktų iš Ferdinando."
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "Ferdinandas jau čia, jis paruošė jums staigmeną!"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "Turimi žetonai"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "Iškeiskite žetonus į prizus specialiame dovanų terminale."
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "Rinkite žetonus vykdydami Šventinės operacijos iššūkio misijas arba pasiekdami specifinius Šventinės atmosferos lygius. Žetonai naudojami dovanų terminalui aktyvuoti."
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "Dovanų terminalas"
+
+msgid "percentageValue/default"
+msgstr "%(value)s%"
+
+msgid "percentageValue/withMinus"
+msgstr "-{{value}}%"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s%"
+
+msgid "petRewardView/buttonAccept"
+msgstr "Tikrai taip!"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "Į augintinio irštvą"
+
+msgid "petRewardView/rewardDescription"
+msgstr "{{petName}} suteiks jūsų garažui gyvybės tarp mūšių.\nGaukite daugiau apdovanojimų ir dalyvaukite unikaliuose renginiuose!"
+
+msgid "petRewardView/title"
+msgstr "{{petName}} atvyko ilgam!"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "ŠVENTINĖS OPERACIJOS IŠŠŪKIS"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "IŠŠŪKIO MISIJA ĮVYKDYTA"
+
+msgid "progress/default"
+msgstr "{{value}} / {{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "Į iššūkį"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "Pirkti"
+
+msgid "promoInfo/text"
+msgstr "Vykdydami Šventinės operacijos iššūkį galėsite nemokamai arba už auksą visam laikui į savo garažą pasikviesti keturkojį draugą {{petName}}. {{petName}} liks su jumis net ir pasibaigus renginiui."
+
+msgid "promoInfo/title"
+msgstr "Kaip gauti"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "Naudokite žetonus ir aktyvuokite dovanų terminalą. Jūs gausite po vieną dovaną už žetoną."
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "Ekonominiai bonusai"
+
+msgid "randomResourceTooltip/description"
+msgstr "Naudokite resursus ir vykdykite svečių užduotis, gerinkite kalėdinės eglės, instaliacijos ir atrakcionų lygius, bei atlikite kitus veiksmus."
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "{{@ style (color $color)}} {{value}}{{/}} šio resurso vienetų:"
+
+msgid "randomResourceTooltip/title"
+msgstr "Atsitiktiniai resursai"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "Suteikiama visai įgulai. Išmokta įgulos knyga kiekvienam įgulos nariui suteikia po 20 000 patirties. Jų galite gauti vykdydami misijas ir dalyvaudami žaidimo renginiuose."
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "Instrukcijos veikia tik viename mūšyje. Jos pagerina ištreniruotus įgūdžius arba aktyvuoja dar neišmoktus."
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "Suteikiama visai įgulai. Išmokta įgulos knyga kiekvienam įgulos nariui suteikia po 100 000 patirties. Jų galite gauti dalyvaudami žaidimo renginiuose."
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "Instrukcijos padidina mašinos įrangos efektyvumą vienam mūšiui."
+
+msgid "randomReward/description/randomHOToy"
+msgstr "Dekoracijos nekeičia Šventinės atmosferos lygio. Jos liks jūsų iki renginio pabaigos ir padarys jūsų kaimelį gražia ir jaukia vieta."
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "Gaukite treniruočių lankstinuką ir treniruokite įgulas greičiau"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "Gaukite atsitiktinių įgulos instrukcijų"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "Gaukite atsitiktinį treniruočių gidą ir treniruokite įgulas greičiau."
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "Gaukite atsitiktinių įrangos instrukcijų"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "Gaukite atsitiktinę dekoraciją kalėdinei eglei, atrakcionams ar instaliacijai"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "Atsitiktinis treniruočių lankstinukas"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "Atsitiktinė įgulos instrukcija"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "Atsitiktinis treniruočių gidas"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "Atsitiktinės įrangos instrukcijos"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "Atsitiktinis papuošimas"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "Šiltas gintaras"
+
+msgid "resource/type/ny_crystal"
+msgstr "Kalnų krištolas"
+
+msgid "resource/type/ny_emerald"
+msgstr "Rafinuotas smaragdas"
+
+msgid "resource/type/ny_iron"
+msgstr "Meteoritinė geležis"
+
+msgid "resourceBox/label/multiple"
+msgstr "GAUTI PRIZĄ"
+
+msgid "resourceBox/label/single"
+msgstr "GAUTI APDOVANOJIMĄ"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "Gauti visi apdovanojimai."
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "Jūs galite rinkit resursus iš %(friendsCount)s geriausių draugų po kartą per dieną. Tai nepaveiks jų pačių galimybės susirinkti savo kaimelių resursus."
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "Resursų rinkimas"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "Paspaudę pamatysite apdovanojimus"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "Jūs galite gauti prizus rinkdami resursus iš geriausių draugų kaimelių."
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "Gauti prizai už resursų rinkimą iš geriausių draugų"
+
+msgid "resourceCollector/button/collect"
+msgstr "Rinkite resursus"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "Pažymėti kaip geriausią draugą"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "Į draugus"
+
+msgid "resourceCollector/status/Available"
+msgstr "Surinkite po {{@ style (color $color)}} {{collectAmount}} kiekvieno resurso{{/}} iš draugo kaimelio kas dieną!"
+
+msgid "resourceCollector/status/Finished"
+msgstr "Jūs iš geriausio draugo kaimelio surinkote visus šiemet pasiekiamus resursus! Pabandykite kitus būdus gauti resursų."
+
+msgid "resourceCollector/status/Limit"
+msgstr "Jūs jau turite {{@ style (color $color)}}du geriausius draugus{{/}}. Jei norite gauti resursų iš šio draugo, pažymėkite juos kaip savo geriausią draugą draugų sąraše."
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "Jūs viršijote {{@ style (color $color)}}geriausių draugų{{/}}, iš kurių galite rinkti resursus, limitą. Jūs galite pakeisti savo pasirinkimą draugų sąraše už {{icon}} {{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "Jei norite kas dieną iš šio draugo gauti po {{@ style (color $color)}} {{collectAmount}} kiekvieno resurso{{/}}, suteikite jam {{@ style (color $color)}}geriausio draugo{{/}} ženklelį."
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{icon}} Jūs galite surinkti {{@ style (color $color)}}po {{collectAmount}} kiekvieno resurso{{/}} iš kiekvieno savo geriausio draugo kaimelio po {{@ style (color $color)}}{{timer}}.{{/}}"
+
+msgid "resourceCollector/status/available"
+msgstr "Surinkite po {{@ style (color $color)}} {{collectAmount}} kiekvieno resurso{{/}}!"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}} Praleidote dienų, kai galėjote gauti resursų: {{skippedDays}}. Dėl to šiandien galite surinkti ne tik po {{@ style (color $color)}} {{collectAmount}} kiekvieno resurso{{/}}, bet ir dar po {{@ style (color $color)}} {{collectAmountExtra}} resursų{{/}}!"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{icon}} Jūs galėsite surinkti po {{@ style (color $color)}} {{collectAmount}} kiekvieno resurso{{/}} po{{@ style (color $color)}} {{timer}}{{/}}."
+
+msgid "resourceCollector/status/finished"
+msgstr "Jūs iš savo kaimelio surinkote visus šiemet pasiekiamus resursus! Peržiūrėkite kitus būdus gauti resursus."
+
+msgid "resourceCollector/status/note"
+msgstr "Tai nesumažins jūsų draugų galimų gauti resursų."
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "Per dieną galite surinkti po {{@ style (color $color)}}{{collectAmount}} kiekvieno resurso{{/}}.{{br}}Jei praleisite bent vieną, kitą dieną galėsite surinkti po {{@ style (color $color)}} {{collectAmountExtra}} kiekvieno resurso{{/}}.{{br}}Resursai kompensuojami tik už {{@ style (color $color)}}vieną{{/}} praleistą dieną."
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "Jūs vieną ar daugiau dienų nesusirinkote resursų. Šiandien galite surinkti po {{@ style (color $color)}} {{collectAmountExtra}} kiekvieno resurso{{/}}.{{br}}Įprastas dienos limitas: po {{@ style (color $color)}} {{collectAmount}} kiekvieno resurso{{/}}."
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "Per dieną galite surinkti po {{@ style (color $color)}}{{collectAmount}} kiekvieno resurso{{/}}.{{br}}Jei praleisite bent vieną, kitą dieną galėsite surinkti po {{@ style (color $color)}} {{collectAmountExtra}} kiekvieno resurso{{/}}.{{br}}Resursai kompensuojami tik už {{@ style (color $color)}}vieną{{/}} praleistą dieną."
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "Jūs iš savo kaimelio surinkote visus šiemet pasiekiamus resursus!{{br}}Peržiūrėkite kitus būdus gauti resursus."
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "Mes sprendžiame problemą. Pabandykite vėliau."
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "Resursų rinkimas"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "Resursai už praleistas dienas"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "Resursus vėl galėsite rinkti po {{timer}}"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "Resursų rinkimas"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "Negalima surinkti"
+
+msgid "resourceListTooltip/title"
+msgstr "Pagrindiniai dėžių tipų resursai"
+
+msgid "resourceProgression/collectLabel"
+msgstr "Surinkti visi apdovanojimai"
+
+msgid "resourceProgression/finalLabel"
+msgstr "Gauti visi apdovanojimai"
+
+msgid "resourceProgression/label"
+msgstr "Resursų rinkimas iš geriausių draugų"
+
+msgid "resourceTooltip/available"
+msgstr "Turimi"
+
+msgid "resourceTooltip/description"
+msgstr "Surenkama per dieną"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "Naudodami šiltą gintarą vykdykite užduotis."
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "Naudodami kalnų krištolą padidinkite kalėdinės eglės ir instaliacijos lygius."
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "Naudodami rafinuotą smaragdą padidinkite atrakcionų ir instaliacijos lygius."
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "Naudodami meteoritinę geležį vykdykite užduotis."
+
+msgid "resourceTooltip/forShop/description"
+msgstr "Laikina žaidimo valiuta Šventinės operacijos renginyje. Naudokite resursus ir vykdykite svečių užduotis, gerinkite kalėdinės eglės, instaliacijos ir atrakcionų lygius, bei atlikite kitus veiksmus."
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "Kiekvienoje dėžėje yra resursų"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "Jei praleisite vieną ar daugiau dienų, kitą kartą gausite daugiau šilto gintaro."
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "Jei praleisite vieną ar daugiau dienų, kitą kartą gausite daugiau kalnų krištolo."
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "Jei praleisite vieną ar daugiau dienų, kitą kartą gausite daugiau rafinuoto smaragdo."
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "Jei praleisite vieną ar daugiau dienų, kitą kartą gausite daugiau meteoritinės geležies."
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "Mes sprendžiame problemą. Pabandykite vėliau."
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "Duomenys nepasiekiami"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "Konvertuoti"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "Atšaukti"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "Ši operacija laikinai nepasiekiama dėl techninių priežasčių. Prašome pabandykite vėliau."
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "Negalima konvertuoti"
+
+msgid "resourcesConvertDialog/title"
+msgstr "Konvertuoti {{from}} į {{to}}?"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "Konvertuoti"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "Jūs nurodėte didesnę vertę, nei turite resursų savo saugykloje."
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "Keitimo kursas: {{from}} į {{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "Nurodykite vertę, kuri {{@ style (color $color)}}dalijasi iš {{multiple}}{{/}} ir gausite sveiką reikiamo resurso skaičių. Vertės, kurios nesidalija iš {{multiple}} yra {{@ style (color $color)}}automatiškai{{/}} suapvalinamos žemyn."
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "Nurodykite vertę, kuri {{@ style (color $color)}}dalijasi iš {{multiple}}{{/}} ir išleisite sveiką reikiamo resurso skaičių. Vertės, kurios nesidalija iš {{multiple}} yra {{@ style (color $color)}}automatiškai{{/}} suapvalinamos žemyn."
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "Į dideles dėžes"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "Į kasdienes misijas"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "Rinkite resursus savo ar geriausių draugų kaimeliuose, uždirbkite mūšiuose ar gaukite iš didelių dėžių."
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "Nepakankamai resursų"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "Jūs jau pasirinkote pradinį resursą."
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "Nepakankamai resursų keitimui."
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "Iš"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "Į"
+
+msgid "resourcesConvertPopover/title"
+msgstr "Resursų konvertavimas"
+
+msgid "reward/label/premiumDay"
+msgstr "WoT Premium paskyros diena"
+
+msgid "reward/label/premiumDays"
+msgstr "WoT Premium paskyros dienos: %(count)s"
+
+msgid "reward/tmanToken"
+msgstr "Įgulos narys \"%(name)s\""
+
+msgid "rewardKit/Christmas"
+msgstr "Kalėdinė"
+
+msgid "rewardKit/Fairytale"
+msgstr "Magiška"
+
+msgid "rewardKit/NewYear"
+msgstr "Naujametinė"
+
+msgid "rewardKit/Oriental"
+msgstr "Mėnulio"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "Pirkimas ir atidarymas laikinai negalimi"
+
+msgid "rewardKit/buy"
+msgstr "Pirkti"
+
+msgid "rewardKit/get"
+msgstr "Gauti daugiau"
+
+msgid "rewardKit/name/premium"
+msgstr "Didelės dėžės"
+
+msgid "rewardKit/open"
+msgstr "Į dėžes"
+
+msgid "rewardKit/unavailable"
+msgstr "Laikinai nepasiekiama"
+
+msgid "rewardKit/upper/get"
+msgstr "GAUTI DAUGIAU"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "Prisijungia prie jūsų pasiekus {{@ style (color $color)}}II šventinės atmosferos lygį{{/}}"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "Ferdinandas atneš jums maišų už įvykdytas jo misijas. Jūs taip pat galite nusipirkti naujų, pagerintų {{@ style (color $color)}}Ferdinando rinkinių{{/}} dėl geresnių prizų."
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "Galima surasti būstinėje"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "Draugas katinas"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "Ferdinandas"
+
+msgid "sackOwner/backLabel"
+msgstr "PAS FERDINANDĄ"
+
+msgid "sackOwner/empty/button"
+msgstr "Į kaimelį"
+
+msgid "sackOwner/empty/description"
+msgstr "Pasiekti Šventinės atmosferos lygį II patobulinus kaimelio kalėdinę eglę, atrakcionus ir instaliaciją. Tuomet Ferdinandas atvyks su misijomis, prizais ir pritaikomaisiais elementais!"
+
+msgid "sackOwner/empty/title"
+msgstr "Ferdinandas jau pakeliui"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "Gaukite pagerintą maišą ir atrakinkite pagerintą Ferdinando rinkinį."
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "Gaukite puikų maišą ir atrakinkite puikų Ferdinando rinkinį."
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "Gaukite nuostabų maišą ir atrakinkite nuostabų Ferdinando rinkinį."
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "Gaukite neįtikėtiną maišą ir atrakinkite neįtikėtiną Ferdinando rinkinį."
+
+msgid "sacksActionButtonWidget/title"
+msgstr "Gaukite daugiau daiktų iš Ferdinando misijų"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "Įvykdėte {{missionsCompleted}} iš {{missionsTotal}} Ferdinando misijų.\nGrįžę vėliau rasite daugiau."
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "Įvykdyta: {{missionsCompleted}} /{{@ style (color $color)}} {{missionsTotal}} {{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "{{completed}} Ferdinando misijos"
+
+msgid "sacksTooltip/description/level1"
+msgstr "Įvykdę Ferdinando misiją gausite {{@ style (color $color)}}paprastą maišą{{/}}.{{br}}Paspaudę Pirkti įvykdę Ferdinando misiją galėsite gauti vertingesnių daiktų."
+
+msgid "sacksTooltip/description/level2"
+msgstr "Įvykdę Ferdinando misiją gausite {{@ style (color $color)}}pagerintą maišą{{/}}.{{br}}Paspaudę Pirkti įvykdę Ferdinando misiją galėsite gauti vertingesnių daiktų."
+
+msgid "sacksTooltip/description/level3"
+msgstr "Įvykdę Ferdinando misiją gausite {{@ style (color $color)}}puikų maišą{{/}}.{{br}}Paspaudę Pirkti įvykdę Ferdinando misiją galėsite gauti vertingesnių daiktų."
+
+msgid "sacksTooltip/description/level4"
+msgstr "Įvykdę Ferdinando misiją gausite {{@ style (color $color)}}nuostabų maišą{{/}}.{{br}}Paspaudę Pirkti įvykdę Ferdinando misiją galėsite gauti vertingesnių daiktų."
+
+msgid "sacksTooltip/description/level5"
+msgstr "Įvykdę Ferdinando misiją gausite {{@ style (color $color)}}neįtikėtiną maišą{{/}}.{{br}}Šiame maiše rasite vertingiausių už Ferdinando misijas suteikiamų apdovanojimų. Apie juos daugiau sužinosite paspaudę maišo informacijos mygtuką."
+
+msgid "sacksTooltip/title/level1"
+msgstr "Paprastas maišas"
+
+msgid "sacksTooltip/title/level2"
+msgstr "Pagerintas maišas"
+
+msgid "sacksTooltip/title/level3"
+msgstr "Puikus maišas"
+
+msgid "sacksTooltip/title/level4"
+msgstr "Nuostabus maišas"
+
+msgid "sacksTooltip/title/level5"
+msgstr "Neįtikėtinas maišas"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "Jūs galite gauti žetonus už įvykdytas Šventinės operacijos iššūkių misijas ir kaimelyje pasiektus šventinės atmosferos lygius."
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "Nėra žetonų"
+
+msgid "settings/Christmas"
+msgstr "Kalėdos"
+
+msgid "settings/Fairytale"
+msgstr "Magiški Naujieji metai"
+
+msgid "settings/NewYear"
+msgstr "Naujieji metai"
+
+msgid "settings/Oriental"
+msgstr "Mėnulio Naujieji metai"
+
+msgid "settings/asian"
+msgstr "Kinų Naujieji metai"
+
+msgid "settings/modernWestern"
+msgstr "Modernios Kalėdos"
+
+msgid "settings/soviet"
+msgstr "Sovietų Naujieji metai"
+
+msgid "settings/traditionalWestern"
+msgstr "Tradicinės Kalėdos"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "Šiandien galite įsigyti{{@ style (color $color)}} {{count}} {{/}}šventinį rinkinį"
+msgstr[1] "Šiandien galite įsigyti{{@ style (color $color)}} {{count}} {{/}}šventinius rinkinius"
+msgstr[2] "Šiandien galite įsigyti{{@ style (color $color)}} {{count}} {{/}}šventinių rinkinių"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "Jūs negalite pirkti daugiau, nei %(maxCount)s šventinių rinkinių per 24 valandas"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "Šiandien yra paskutinė renginio diena – jūs jau gavote visus pasiekiamus šventinius rinkinius."
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "Jūs jau gavote %(maxCount)s šventinius rinkinius. Limitas atsistatys po %(hours)s val. ir %(minutes)s min"
+
+msgid "shopOverlay/tooltip/title"
+msgstr "Šventinių rinkinių pirkimas"
+
+msgid "slotLockedTooltip/caption"
+msgstr "Šią vietą atrakinsite patobulinę dekoracijų zoną iki {{@ style (color $color)}}{{level}} lygio{{/}}."
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "Nepavyko atsiimti dovanos. Operacija laikinai nepasiekiama."
+
+msgid "surpriseBanner/active/description"
+msgstr "Galite atsiimti dovaną"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "Dovana jau greitai"
+
+msgid "surpriseBanner/title"
+msgstr "Ho, ho, ho, vadai!"
+
+msgid "surpriseGift/primaryButton"
+msgstr "Peržiūrėti garaže"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "+%(value)s%% bonusas %(bonusName)s pridėtas"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "kreditams"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "laisvajai patirčiai"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "įgulos patirčiai"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "kovinei patirčiai"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "Stevo"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "Gautas Meistriškumo ženklelis"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "Gauta Meistriškumo ženklelių %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "Gautas Iššūkio ženklelis"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "Gauta Iššūkio ženklelių %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "Pridėtas dovanų terminalo žetonas"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "Pridėta dovanų terminalo žetonų: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "%(guest)s užduotis įvykdyta"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "Katinas Ferdinandas atvyko"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "Mėgaukitės dovana!"
+
+msgid "tabBar/Fair"
+msgstr "Atrakcionai"
+
+msgid "tabBar/Fir"
+msgstr "Kalėdinė eglutė"
+
+msgid "tabBar/FriendFair"
+msgstr "Atrakcionai"
+
+msgid "tabBar/FriendFir"
+msgstr "Kalėdinė eglutė"
+
+msgid "tabBar/FriendInstallation"
+msgstr "Instaliacija"
+
+msgid "tabBar/FriendResources"
+msgstr "Resursai"
+
+msgid "tabBar/FriendTown"
+msgstr "Kaimelio apžvalga"
+
+msgid "tabBar/Installation"
+msgstr "Instaliacija"
+
+msgid "tabBar/Resources"
+msgstr "Resursai"
+
+msgid "tabBar/Town"
+msgstr "Kaimelio apžvalga"
+
+msgid "tabBar/body/Fair"
+msgstr "Pagerinkite savo atrakcionus norėdami pakelti Šventinės atmosferos lygį."
+
+msgid "tabBar/body/Fir"
+msgstr "Pagerinkite savo kalėdinę eglę norėdami pakelti Šventinės atmosferos lygį."
+
+msgid "tabBar/body/FriendFair"
+msgstr "Jūsų draugo papuošti atrakcionai."
+
+msgid "tabBar/body/FriendFir"
+msgstr "Jūsų draugo papuošta kalėdinė eglė."
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "Jūsų draugo papuošta instaliacija."
+
+msgid "tabBar/body/FriendResources"
+msgstr "Rinkite resursus iš savo geriausių draugų kaimelių ir gaukite daugiau prizų."
+
+msgid "tabBar/body/FriendTown"
+msgstr "Papuošimų apžvalga draugo kaimelyje."
+
+msgid "tabBar/body/Installation"
+msgstr "Pagerinkite savo instaliaciją norėdami pakelti Šventinės atmosferos lygį."
+
+msgid "tabBar/body/Resources"
+msgstr "Rinkite resursus ir vykdykite Šventinės operacijos seką."
+
+msgid "tabBar/body/Town"
+msgstr "Pagerinkite objektus savo kaimelyje norėdami pakelti Šventinės atmosferos lygį."
+
+msgid "tabBar/body/guestA"
+msgstr "Vykdykite Stevo užduotis ir gaukite prizų, tarp kurių ekonominiai bonusai."
+
+msgid "tabBar/body/headquarters"
+msgstr "Bazėje rasite visus svečius, bei jiems padovanotus daiktus."
+
+msgid "tabBar/body/sackOwner"
+msgstr "Vykdydami Ferdinando misijas gausite daugiau prizų."
+
+msgid "tabBar/body/tournament"
+msgstr "Vykdykite specialias misijas ir gaukite vertingus prizus."
+
+msgid "tabBar/guestA"
+msgstr "Užduotys"
+
+msgid "tabBar/headquarters"
+msgstr "Štabas"
+
+msgid "tabBar/previous"
+msgstr "Ankstesni"
+
+msgid "tabBar/sackOwner"
+msgstr "Ferdinandas"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "Užduotys"
+
+msgid "tabBar/title/headquarters"
+msgstr "Bazė"
+
+msgid "tabBar/title/sackOwner"
+msgstr "Ferdinandas"
+
+msgid "tabBar/title/tournament"
+msgstr "Šventinės operacijos iššūkis"
+
+msgid "tabBar/tournament"
+msgstr "Iššūkis"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value)%"
+
+msgid "tankSlot/tooltip/description"
+msgstr "Šioje vietoje galite pasirinkti V–X lygio mašiną (išskyrus Premium ir nuomotas mašinas). Pasirenkamos mašinos lygis priklauso nuo Šventinės atmosferos lygio. Kiekvienai vietai su mašina, bonusas pasirenkamas rankiniu būdu:"
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "laisvajai patirčiai"
+
+msgid "tankSlot/tooltip/header"
+msgstr "Šventinės operacijos vieta"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "Maksimalus bonusas kreditams, aktyvuotas renginio metu, bus taikomas Šventinės operacijos mašinoms tam tikrą laiką ir pasibaigus renginiui."
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "įgulos patirčiai"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "kovinei patirčiai"
+
+msgid "titles/friendHangar"
+msgstr "DRAUGO KAIMELIS"
+
+msgid "titles/holidayOps"
+msgstr "ŠVENTINĖ OPERACIJA"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "Gaukite atsitiktinį papuošimą Kalėdinei eglutei, Atrakcionams ar Instaliacijai.\n\nPapuošimai nepakeičia šventinės atmosferos lygio. Juos turėsite iki renginio pabaigos ir jie suteiks jūsų kaimeliui jaukumo."
+
+msgid "tooltip/randomHOToy/title"
+msgstr "Atsitiktinis papuošimas"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "Gaukite atsitiktinę spalvą Kalėdinei eglutei savo kaimelyje.\n\nPapuošimai nepakeičia šventinės atmosferos lygio. Juos turėsite iki renginio pabaigos ir jie suteiks jūsų kaimeliui jaukumo."
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "Eglutės spalvos"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s%%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "RODYTI DAUGIAU"
+
+msgid "tournament/arrowButton/opened"
+msgstr "RODYTI MAŽIAU"
+
+msgid "tournament/backLabel"
+msgstr "Į IŠŠŪKĮ"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "Papuošimo lygis"
+
+msgid "triggerHints/DecorationZones"
+msgstr "Pakelkite papuošimų\nzonos lygį!"
+
+msgid "triggerHints/Marketplace"
+msgstr "Neribotas rinkinys\ngalima pirkti"
+
+msgid "triggerHints/Resources"
+msgstr "Rinkite resursus!"
+
+msgid "triggerHints/guestA"
+msgstr "Vykdykite užduotis!"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "Pakelkite papuošimų\nzonos lygį!"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "Rinkite resursus!"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "Vykdykite užduotis!"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "Vykdykite misijas!"
+
+msgid "triggerHints/tournament"
+msgstr "Vykdykite misijas!"
+
+msgid "upgrade/title/fair"
+msgstr "Pakelti atrakcionus į %(level)s lygį"
+
+msgid "upgrade/title/fir"
+msgstr "Pakelti Kalėdinę eglę į %(level)s lygį"
+
+msgid "upgrade/title/installation"
+msgstr "Pakelti instaliaciją į %(level)s lygį"
+
+msgid "upgrade/title/notEnough"
+msgstr "Nepakankamai resursų"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "Rodyti/slėpti Šventinės operacijos stilių virš jau uždėtų pritaikomų elementų. Bonusai maskuotei nesumuojami."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "Rodyti/slėpti Šventinės operacijos stilių virš jau uždėtų pritaikomų elementų. Bonusai maskuotei nesumuojami."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "Šventinės operacijos stilius"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "Šventinės operacijos stilius"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "Nėra tinkamų mašinų. Visos {{level}} lygio išrandamos mašinos jau gautos."
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "Nacija"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "Tipas"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "Atšaukti"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "Pasirinkti"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "Nėra jūsų kriterijus atitinkančių mašinų."
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "Pasirinkite {{level}} lygio mašiną, kuriai pritaikysite {{@ style (color $color)}}{{discount}}% nuolaidą{{/}} kreditams. Sąraše nerodomos mašinos, kurioms jau taikoma tokia pati ar didesnė nuolaida."
+
+msgid "vehicleDiscountPopover/title"
+msgstr "Pasirinkite {{level}} lygio mašiną"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "Ši mašinų linija veda iki:"
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s%%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "Bonusas už kiekvieną atrakintą vietą pasirenkamas rankiniu būdu."
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "Laisvajai patirčiai"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "Pakelkite Šventinės atmosferos lygį norėdami pasirinkti aukštesnio lygio mašinas specialiose vietose."
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "ARBA"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "Įgulos patirčiai"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "Kovinei patirčiai"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s–%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "Šioje vietoje galite pasirinkti V–X lygio mašiną. Pasirinkti leidžiamos technikos lygis priklauso nuo Šventinės atmosferos lygio."
+
+msgid "vehiclesView/subtitle"
+msgstr "Pasirinkite bet kurią (išskyrus Premium ir nuomotą) mašiną ir gaukite papildomus bonusus pasirinktai patirčiai Atsitiktiniuose mūšiuose."
+
+msgid "vehiclesView/title"
+msgstr "Šventinės operacijos mašinos"
+
+msgid "widget/description"
+msgstr "Jūs galite puošti tris objektus. Kiekvienas objektas turi penkis lygius. Pagerinti objektus galite su {{@class $nowrap}}{{crystalIcon}} kalnų{{/}} krištolu ir {{@class $nowrap}}{{emeraldIcon}} rafinuotu{{/}} smaragdu. Tobulindami objektus didinsite šventinės atmosferos lygį."
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "Visada aktyvuotas. Gali būti padidintas, vykdant Stevo užduotis."
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "Bonusas kreditams"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "Jei vykdysite Stevo užduotis, gausite ekonominių bonusų, kurie padidins uždirbamų kreditų, ir pasirinktos patirties kiekį mūšiuose."
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "Ekonominiai bonusai"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "arba"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "Padidinkite šventinės atmosferos lygį iki {{@ style (color $color)}}{{level}}{{/}}"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "Pasirinkite žemesnio arba {{@ style (color $color)}}to paties lygio mašiną{{/}}, nei Šventinės atmosferos lygis."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "Pasiekus X šventinės atmosferos lygį bonusas taip pat bus taikomas ir XI lygio mašinoms."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "Patirties bonusas neaktyvuotas"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "Šis bonusas netaikomas {{@ style (color $color)}}Premium{{/}} ir {{@ style (color $color)}}nuomotoms mašinoms{{/}}."
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "Bonusas vienam iš trijų pasirinktų patirties tipų."
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "Aktyvus, jei mašinos lygis toks pat arba žemesnis nei Šventinės atmosferos lygis. Jis gali būti padidintas vykdant Stevo užduotis."
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "Pasiekus X šventinės atmosferos lygį bonusas taip pat bus taikomas ir XI lygio mašinoms."
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "Bonusas patirčiai"
+
+msgid "widget/menu/challenge/body"
+msgstr "Vykdykite Šventinės operacijos misijas ir Stevo užduotis dėl vertingų prizų ir ekonominių bonusų."
+
+msgid "widget/menu/challenge/header"
+msgstr "Misijos"
+
+msgid "widget/menu/challenge/title"
+msgstr "MISIJOS"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "Sekite savo draugo progresą su svečių užduotimis Šventinės operacijos renginyje."
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "Draugo štabas"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "DRAUGO ŠTABAS"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "Rinkite resursus iš geriausių draugų kaimelių ir stebėkite, kaip jiems sekasi Šventinės operacijos renginyje."
+
+msgid "widget/menu/friendGlade/header"
+msgstr "Draugo kaimelis"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "DRAUGO KAIMELIS"
+
+msgid "widget/menu/friends/body"
+msgstr "Rinkite resursus iš geriausių draugų kaimelių ir stebėkite, kaip jiems sekasi Šventinės operacijos renginyje."
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "Draugų skiltis nepasiekiama dėl techninių nesklandumų."
+
+msgid "widget/menu/friends/header"
+msgstr "Draugai"
+
+msgid "widget/menu/friends/title"
+msgstr "DRAUGAI"
+
+msgid "widget/menu/gift/title"
+msgstr "TERMINALAS"
+
+msgid "widget/menu/glade/body"
+msgstr "Pagerinkite objektus savo kaimelyje norėdami pakelti Šventinės atmosferos lygį."
+
+msgid "widget/menu/glade/header"
+msgstr "Kaimelis"
+
+msgid "widget/menu/glade/title"
+msgstr "KAIMELIS"
+
+msgid "widget/menu/info/body"
+msgstr "Detali informacija apie Šventinę operaciją."
+
+msgid "widget/menu/info/header"
+msgstr "Apie renginį"
+
+msgid "widget/menu/marketplace/body"
+msgstr "Nusipirkite ankstesnių Šventinių operacijų prizus."
+
+msgid "widget/menu/marketplace/header"
+msgstr "Šventinės operacijos parduotuvė"
+
+msgid "widget/menu/marketplace/title"
+msgstr "PARDUOTUVĖ"
+
+msgid "widget/menu/rewards/body"
+msgstr "Šventinės atmosferos lygių prizų sąrašas."
+
+msgid "widget/menu/rewards/header"
+msgstr "Apdovanojimai"
+
+msgid "widget/menu/rewards/title"
+msgstr "APDOVANOJIMAI"
+
+msgid "widget/rewardsButton/label"
+msgstr "Lygių apdovanojimai"
+
+msgid "widget/title"
+msgstr "Šventinė atmosfera"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "PERVADINTI"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "Jūs galite pasirinkti ir išsaugoti naują kaimelio pavadinimą, arba pasilikti originalų."
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "Keičiamas jūsų kaimelio pavadinimas"
+
+msgid "widgetTooltip/level"
+msgstr "Atmosferos lygis"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints} – {finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "Atmosferos taškai"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "Šventinės atmosferos lygis"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "Gaukite vertingų daiktų padidindami Šventinės atmosferos lygį."

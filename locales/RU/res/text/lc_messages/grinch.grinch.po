@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Создаёт снежную бурю вокруг машины игрока, которая наносит урон технике противника и замораживает её на %duration% с. Замороженные цели не могут двигаться или использовать способности."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Метель"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Стреляет клеем, который отключает все способности цели и наносит урон в течение %duration% с. Можно использовать в режиме невидимости."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Клей"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Ваша машина подпрыгивает в направлении камеры без потери скорости."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Прыжок"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Наводится на цель в течение %duration% с и запускает самонаводящуюся ракету, которая следует за целью до столкновения или пока она не скроется с линии видимости."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Ракета"
+
+msgid "abilityTooltip/rage/body"
+msgstr "На %duration% c повышает скорость перезарядки орудия и вращения башни, а также увеличивает мощность двигателя, однако наносит урон технике игрока каждую секунду. Во время действия способности машину игрока уничтожить нельзя."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Ярость"
+
+msgid "abilityTooltip/ram/body"
+msgstr "На %duration% с активирует ракетный ускоритель, который снижает урон от тарана и сбивает наведение ракеты."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Рывок"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Чинит гусеницы машины игрока и восстанавливает небольшое количество очков прочности."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Клейкая лента"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Стандартное орудие, стреляющее медленными бумажными шариками, наносящими большой урон."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Бумажный шарик"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Орудие с магазином заряжания, стреляющее медленными бумажными снарядами, которые пробивают броню противника."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Бумажные снаряды"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Скорострельный пулемёт, который атакует противника быстрыми бумажными шипами. В процессе стрельбы разброс быстро увеличивается."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Бумажные шипы"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Сканирует область перед вашей машиной, помечает врагов и наносит им урон в течение %duration% с. Отмеченные цели дольше остаются обнаруженными и получают больше урона."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Сканирование"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Вашу машину невозможно обнаружить в течение %duration% с. Первый выстрел наносит дополнительный урон."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Невидимость"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Устанавливает турель, которая автоматически обнаруживает и атакует технику противника. Одновременно можно установить только две турели. При установке третьей турели первая исчезает."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Турель"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Время ожидания боя истекло, попробуйте сменить сервер или зайти позже."
+
+msgid "banner/eventLasts"
+msgstr "До %(day)s %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "Событие скоро начнётся"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Событие скоро начнётся"
+
+msgid "banner/new"
+msgstr "НОВОЕ"
+
+msgid "banner/pause"
+msgstr "Бои главы %(chapter)s\nначинаются %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Бои события окончены\nДоступна прогрессия"
+
+msgid "banner/postmortem_until"
+msgstr "До %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Начало в %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Праздничный режим игры"
+
+msgid "banner/title"
+msgstr "ЗИМНИЙ РЕЙД"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Игроков на захвате:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "ОСТРОВ ЗАХВАЧЕН"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Противник в зоне захвата"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Уничтожьте турели противника"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Захвачено!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Недоступно"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Хватайте подарки и доставляйте их на свою базу"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Подарки появляются в разных местах на карте — помогите своей команде забрать их"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Подарки можно украсть на базах противника"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Уничтожайте технику противника и подбирайте выпавшие подарки"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Хватайте подарки и доставляйте их на свою базу"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Подарки появляются в разных местах на карте — помогите своей команде забрать их"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Подарки можно украсть на базах противника"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Уничтожайте технику противника и подбирайте выпавшие подарки"
+
+msgid "battle/helpView/title"
+msgstr "Как играть"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Для победы собирайте подарки. Они разбросаны по карте и спрятаны на базах противника. Кроме того, подарки выпадают из уничтоженных соперников."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Хватайте подарки!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Будьте начеку! Другие команды непременно попробуют украсть ваши подарки. Не дайте им этого сделать, а лучше сами заберите их подарки!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "Зимний рейд"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Ваша база постепенно восстанавливает запас прочности вашей машины, если она не находится под огнём противника."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Дом, милый дом"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Выбирайте машину в зависимости от своих предпочтений и задач. Ловкачи быстрые и незаметные, Защитник обнаруживает соперников и охотится за ними, а Штурмовик наносит огромный урон."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Выбирайте, что больше по душе!"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Стреляйте"
+
+msgid "battle/settings/disabled"
+msgstr "Эти настройки нельзя изменить в этом режиме."
+
+msgid "common/teams/blue"
+msgstr "Синие"
+
+msgid "common/teams/magenta"
+msgstr "Фиолетовые"
+
+msgid "common/teams/yellow"
+msgstr "Жёлтые"
+
+msgid "entryPointTooltip/complete"
+msgstr "Ещё больше наград"
+
+msgid "entryPointTooltip/description"
+msgstr "В новогоднем городке появилась необычный магазин. Он доверху набит разными диковинками, и среди них лежит необычная настольная игра. Это миниатюрный зимний мир, выполненный из бумаги и... ого, эти фигурки двигаются? Окунитесь в праздничное соревнование, полное незабываемых приключений и приятных подарков!"
+
+msgid "entryPointTooltip/header"
+msgstr "ЗИМНИЙ РЕЙД"
+
+msgid "entryPointTooltip/mode"
+msgstr "РЕЖИМ"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "— переход в другой режим"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Событие скоро начнётся"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Производительности вашего компьютера недостаточно для этого режима. Будут наблюдаться проблемы с графикой и перемещением техники, возможно также аварийное закрытие клиента игры."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Режим требователен к компьютеру. Карта может долго загружаться, возможны проблемы с графикой и перемещением техники в бою. При недостаточной производительности попробуйте понизить настройки графики."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Низкая производительность"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Снижение производительности"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Все бои события «Зимний рейд» окончены"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Бои недоступны"
+
+msgid "npc"
+msgstr "Танк-защитник"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Награда за боевой результат"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Помощь способностью"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "База защищена"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Нанесённый урон"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Доставлено"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Уничтожено"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Таран"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Обнаружение/содействие"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Синие"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Фиолетовые"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Жёлтые"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1-е"
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2-е"
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3-е"
+
+msgid "postBattle/captionSubtitle"
+msgstr "Бой окончен: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Зимний рейд %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "ЗАКРЫТЬ"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Добавить в список послушных"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Добавить в список непослушных"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Играйте вместе снова"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Удалить из списка послушных"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Удалить из списка непослушных"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Отправить праздничное поздравление"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Достижения игрока"
+
+msgid "postBattle/continueButton"
+msgstr "Продолжить"
+
+msgid "postBattle/place"
+msgstr "Место"
+
+msgid "postBattle/placeInTeam"
+msgstr "Место в команде"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Результаты боя"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Панель счёта"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "С учётом места команды и личной эффективности вы заработали"
+
+msgid "postBattle/team"
+msgstr "Команда"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Ваша общая награда"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Подарочные монеты"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Помощь способностью"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Помощь способностью"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Помощь способностью"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "База защищена"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Нанесённый урон"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Полученный урон"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Полученный урон"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Полученный урон"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Нанесённый урон"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Нанесённый урон"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Полученный урон"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Доставлено"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Полученный урон"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Полученный урон"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Нанесённый урон"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Нанесённый урон"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Турель уничтожена"

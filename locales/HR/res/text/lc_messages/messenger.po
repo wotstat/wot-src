@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Otvorene su pričuve kredita i zlata!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Otvorena je pričuva valute!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Nadmetanje"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Primljeno tokena"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Dobijeno kredita"
+msgstr "Zarađeno kredita"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Primljeno obveznica"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Primljeni novčići obljetnice"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Primljeno slobodno iskustvo"
+msgstr "Zarađeno slobodnog iskustva"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Zlato primljeno"
+msgstr "Zarađeno zlato"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Nagrada Junak našeg doba"
@@ -2541,6 +2544,9 @@ msgstr "Vaše Utvrđenje je proglasilo neutralnost.\nOstali klanovi vas sad ne m
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s jedinica Industrijskih Resursa dodanih skladištu Zapovjednog centra."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Vaša pričuva slobodnog iskustva je puna. Ne možete više akumulirati slobodno iskustvo."
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Idite na akciju"

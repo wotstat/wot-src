@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "added/attachment"
+msgstr "Добавлены 3D-объекты:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Добавлены задачи на ×5 опыта: %(amount)s"
+
+msgid "added/credits"
+msgstr "Кредиты: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Добавлены бланки переподготовки: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Добавлены задачи на ×3 опыта экипажа: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Боны: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Добавлены валюты:"
+
+msgid "added/emblem"
+msgstr "Добавлена эмблема «%(element_name)s»"
+
+msgid "added/equipment"
+msgstr "Добавлено оборудование:"
+
+msgid "added/gold"
+msgstr "Золото: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Добавлена надпись «%(element_name)s»"
+
+msgid "added/medal"
+msgstr "Добавлена медаль «%(element_name)s»"
+
+msgid "added/pm_token"
+msgstr "Добавлена цепочка задач"
+
+msgid "added/premium"
+msgstr "Добавлены дни Танкового премиум аккаунта: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Добавлена премиум техника:"
+
+msgid "added/projectionDecal"
+msgstr "Добавлена декаль «%(element_name)s»"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (на %(days)s д)"
+
+msgid "added/slots"
+msgstr "Добавлены слоты:"
+
+msgid "added/style"
+msgstr "Добавлен стиль «%(element_name)s»"
+
+msgid "added/universalManual"
+msgstr "Добавлены универсальные пособия: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Добавлена техника:"
+
+msgid "added/vehiclesRented"
+msgstr "Добавлена премиум техника в аренду:"
+
+msgid "addedCollector/badge"
+msgstr "Добавлено: %(element_name)s"
+
+msgid "addedCollector/medal"
+msgstr "Добавлена медаль «%(element_name)s»"
+
+msgid "addedCollector/stripe"
+msgstr "Добавлена отметка «%(element_name)s»"
+
+msgid "additionReward/title"
+msgstr "Также получено:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Медаль «{name}»"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Отметка «{name}»"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Также получено:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Так точно!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Цепочка задач"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "ПОЛУЧЕНЫ НАГРАДЫ!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Больше наград!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "БОНУСНАЯ НАГРАДА"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "ПОЛУЧЕНА&nbsp;{gold_Open}ПРЕМИУМ ТЕХНИКА{gold_Close}!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Так точно!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Больше наград!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Больше техники!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Выбрать другую ветку"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "В Магазин"
+
+msgid "awards/branchReward/title"
+msgstr "ПОЛУЧЕНА ВЕТКА!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Так точно!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Больше наград!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "ПОЗДРАВЛЯЕМ"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "ВЫ СТАЛИ {gold_Open}КОЛЛЕКЦИОНЕРОМ!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Вы исследовали и приобрели всю технику VI–X уровня — это повод для гордости! Ваше упорство и увлечённость достойны восхищения. В знак признания ваших заслуг вам присваивается титул «Коллекционер». Носите его с гордостью — вы как никто другой этого заслуживаете!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "ВЫБЕРИТЕ ВЕТКУ ДЛЯ ПОЛУЧЕНИЯ"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Ветка:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Выберите ветку техники для получения"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Получить награду"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Вся доступная техника этой нации уже у вас в Ангаре."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "ЗАБРАТЬ НАГРАДУ"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Нажмите, чтобы узнать подробности события."
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Выбрать позже"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Вы получите:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) машину"
+msgstr[1] "%(value) машины"
+msgstr[2] "%(value) машин"
+
+msgid "branchSelection/title"
+msgstr "Ваша заслуженная бесплатная ветка исследования"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Выбрать другую ветку"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "ВЫБОР ВЕТКИ"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "У вас уже есть вся техника из списка"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "ВЫБЕРИТЕ ВЕТКУ ДЛЯ ПОЛУЧЕНИЯ"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Набор оборудования (%(count)s ед.)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Набор оборудования:"
+
+msgid "introPage/button/confirm"
+msgstr "Получить награду"
+
+msgid "introPage/button/youtube"
+msgstr "О награде"
+
+msgid "introPage/content/section1/description"
+msgstr "Техника VI–X уровня из выбранной ветки будет исследована и начислена на аккаунт, за исключением машин, которые уже есть в вашем Ангаре."
+
+msgid "introPage/content/section1/title"
+msgstr "Ветка техники"
+
+msgid "introPage/content/section2/description"
+msgstr "Вы автоматически получите все модули для выбранной техники, а также запас полезных ресурсов."
+
+msgid "introPage/content/section2/title"
+msgstr "К бою готов"
+
+msgid "introPage/content/section3/description"
+msgstr "Если вы присоединились к игре после 3 декабря, можете выбрать дополнительную ветку исследования для получения."
+
+msgid "introPage/content/section3/title"
+msgstr "Ветка для новичков"
+
+msgid "introPage/deadline"
+msgstr "Заберите награду до %(datetime)"
+
+msgid "introPage/title"
+msgstr "НАГРАДА WOT 2.0 ВОЗВРАЩАЕТСЯ!"
+
+msgid "nations/china"
+msgstr "Китай"
+
+msgid "nations/czech"
+msgstr "Чехословакия"
+
+msgid "nations/france"
+msgstr "Франция"
+
+msgid "nations/germany"
+msgstr "Германия"
+
+msgid "nations/italy"
+msgstr "Италия"
+
+msgid "nations/japan"
+msgstr "Япония"
+
+msgid "nations/poland"
+msgstr "Польша"
+
+msgid "nations/sweden"
+msgstr "Швеция"
+
+msgid "nations/uk"
+msgstr "Великобритания"
+
+msgid "nations/usa"
+msgstr "США"
+
+msgid "nations/ussr"
+msgstr "СССР"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Данную машину нельзя получить в течение этого события"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Уровень: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Недоступно"
+
+msgid "notification/claimButton/text"
+msgstr "Получить награду"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Функциональность недоступна при игре во взводе, в очереди перед боем и в тренировочной комнате."
+
+msgid "notification/title"
+msgstr "Получите заслуженную\nбесплатную ветку!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Так точно!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "В Магазин"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Обменивайте жетоны на награды в Магазине"
+
+msgid "rewardCompensation/subTitle"
+msgstr "ПОЗДРАВЛЯЕМ"
+
+msgid "rewardCompensation/text"
+msgstr "Вы совершили невероятное достижение, собрав все исследуемые машины VI–X уровней. Ваше усердие и интерес к игре делают вас настоящей легендой World of Tanks. Спасибо, что остаётесь частью нашего сообщества!"
+
+msgid "rewardCompensation/title"
+msgstr "БЛЕСТЯЩЕЕ ДОСТИЖЕНИЕ!"
+
+msgid "rewardReceived/title"
+msgstr "Награда получена"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Отменить"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Получить награду"
+
+msgid "selectionConfirm/description"
+msgstr "После подтверждения вы не сможете изменить свой выбор."
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Получить %(count) машину из ветки %(branchName)?"
+msgstr[1] "Получить %(count) машины из ветки %(branchName)?"
+msgstr[2] "Получить %(count) машин из ветки %(branchName)?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "Машины {{vehiclesList}} уже есть в вашем Ангаре. Они не будут начислены или компенсированы."
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "Машина {{vehiclesList}} уже есть в вашем Ангаре. Она не будет начислена или компенсирована."
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Бесплатная ветка техники"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Добавьте в свой Ангар целую ветку техники VI–X уровней выбранной нации совершенно бесплатно. Откройте путь к ещё более мощным машинам без необходимости исследовать каждую из них!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Бесплатная ветка техники"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Боевые задачи{whiteSpanish_Close} доступны {whiteSpanish_Open}до %(day)s %(month)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 личных резервов"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 дней Танкового премиум аккаунта"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 задач на ×3 опыта экипажа"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 задач на ×5 опыта"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Даёт доступ к цепочке задач, за выполнение которых вы получите уникальные награды:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Цепочка задач"
+
+msgid "tooltips/event_banner/description"
+msgstr "Получите самую большую награду в истории WoT, если вы пропустили её во время выхода обновления 2.0! Вы также можете бесплатно получить дополнительную ветку исследования в рамках Заслуженной награды."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Функциональность недоступна при игре во взводе, в очереди перед боем, в разделе «Внешний вид» и в тренировочной комнате."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Событие доступно {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "Награда WoT 2.0"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "В этом году Заслуженная награда также включает целую ветку техники VI–X уровней, которая будет доступна до следующего обновления игры."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Получить ветку техники можно в течение {{timer}}"

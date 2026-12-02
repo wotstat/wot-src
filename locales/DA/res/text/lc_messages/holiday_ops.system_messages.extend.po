@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Du har fundet alt det skjulte sceneri i landsbyen."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Tillykke!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Fejl i aktivering af rabat: Serverfejl."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Fejl i aktivering af rabat: Rabat på dette køretøj er allerede aktiv."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Fejl i aktivering af rabat: Køretøj allerede købt."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Fejl i aktivering af rabat: Rabat på dette køretøj ikke fundet."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Fejl i aktivering af rabat: Ingen rabatter fundet."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Du aktiverede en %(discount)s%% rabat på %(vehName)s."
+
+msgid "holidayOps/bought/credits"
+msgstr "Credits brugt: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Guld brugt: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Købt"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Fejl ved køb: Ikke nok ressourcer."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Fejl: Køb er midlertidigt utilgængelig. "
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Fejl ved køb: Tjenesten er midlertidigt utilgængelig."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Alle Ferie-ops-udfordringsmissioner for bemestring fuldført."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Ferie-ops-udfordringsmissioner for bemestring fuldført: %(count)s af %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Alle Ferie-ops-udfordringsmissioner fuldført."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "%(discount)s%% rabat på købspris ved mester-belønningen"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Ferie-ops-udfordringsmissioner fuldført: %(count)s af %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Kommandør %(name)s tilføjet"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Fejl i aktivering af terminalen: Serverfejl."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Fejl i aktivering af terminalen: Vent venligst indtil den foregående operation er fuldført."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Fejl i aktivering af terminalen: Serverfejl."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Fejl i aktivering af terminalen: Serverfejl."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Fejl ved køb af tokens. Forkert antal tokens at købe."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Fejl ved køb af tokens. Forkert type ressourcer til betaling."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Fejl ved køb af tokens. Ikke nok ressourcer."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Fejl i aktivering af terminalen: Serverfejl."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Fejl ved køb af tokens. Køb er midlertidigt utilgængelig."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Ressourcer indsamlet"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Fejl ved indsamling af ressourcer: Tjenesten er midlertidigt utilgængelig."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Ressourcer konverteret.\nBrugt: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Ressource-transaktion"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Fejl ved konvertering af ressourcer: Tjenesten er midlertidigt utilgængelig."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Ressourcer konverteret.\nModtaget: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Ressource-transaktion"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Fejl i modtagelse af belønninger for at øge dit festlige atmosfæreniveau."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Brugt: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Tokens til gaveterminal købt: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Fejl i placering af dekoration: Serverfejl."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Pakke med belønninger købt."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Fejl ved køb af pakke. Køb er midlertidigt utilgængelig."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Tillykke!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "%(petName)s købt."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "%(style)s 3D-stil blev købt."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "%(vehName)s blev købt."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Niveau på tivoli forøget. Nuværende niveau: %(level)s. Du belønnes med %(items)s ting med nye dekorationer til tivoliet."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Niveau på juletræ forøget. Nuværende niveau: %(level)s. Du belønnes med %(items)s ting med nye dekorationer til juletræet."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Niveau på installation forøget. Nuværende niveau: %(level)s. Du belønnes med %(items)s ting med nye dekorationer til installationen."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Fejl ved forøgelse af niveauet."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Tillykke!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Dit tivoli nåede det maksimale niveau."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Dit juletræ nåede det maksimale niveau."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Din installation nåede det maksimale niveau."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "Belønning modtaget"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Belønninger for at modtage ressourcer fra dine venner under Ferie-ops."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Belønninger modtaget"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Fejl ved modtagelse af belønninger.\nOperationen er midlertidigt utilgængelig."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Mørkt rav: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Klippekrystal: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Ren smaragd: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Meteorjern: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "%(setName)s købt."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "Køb er midlertidigt utilgængelig af tekniske årsager. Prøv igen senere."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Kan ikke købe"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Forbedret pakke"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Fremragende pakke"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Forrygende pakke"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Fantastisk pakke"

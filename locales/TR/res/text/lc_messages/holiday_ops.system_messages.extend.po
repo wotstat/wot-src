@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Tüm gizli Köy manzarası parçalarını buldunuz."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Tebrikler!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "İndirim etkinleştirilirken hata: Sunucu hatası."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "İndirim etkinleştirilirken hata: Bu araçtaki indirim zaten etkin."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "İndirim etkinleştirilirken hata: Araç zaten satın alındı."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "İndirim etkinleştirilirken hata: Bu araçta indirim bulunamadı."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "İndirim etkinleştirirken hata: Herhangi bir indirim bulunamadı."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "%(vehName)s için %%%(discount)s indirim etkinleştirdiniz."
+
+msgid "holidayOps/bought/credits"
+msgstr "Harcanan kredi: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Harcanan altın: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Satın alındı"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Satın alırken hata: Yetersiz kaynak."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Hata: Alışveriş geçici olarak devre dışı."
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Satın alırken hata: Servis geçici olarak devre dışı."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Tüm Şenlik Operasyonları Sınaması Ustalık Görevleri Tamamlandı."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Şenlik Operasyonları Sınaması Ustalık Görevleri Tamamlandı: %(count)s / %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Tüm Şenlik Operasyonları Sınama Görevleri Tamamlandı."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "Ustalık Ödülü satın alma fiyatında %%%(discount)s indirim"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Şenlik Operasyonları Sınama Görevleri Tamamlandı: %(count)s / %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Komutan %(name)s eklendi"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Otomatı çalıştırırken hata. Sunucu hatası."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Otomatı çalıştırırken hata. Lütfen önceki işlemin bitmesini bekleyin."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Otomatı çalıştırırken hata. Sunucu hatası."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Otomatı çalıştırırken hata. Sunucu hatası."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Jeton satın alırken hata. Satın almak için hatalı Jeton miktarı."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Jeton satın alırken hata. Ödeme için yanlış kaynak türü."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Jeton satın alırken hata. Yetersiz kaynak."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Otomatı çalıştırırken hata. Sunucu hatası."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Jeton satın alırken hata. Satın alma geçici olarak devre dışı."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Kaynaklar Toplandı"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Kaynak toplarken hata: Servis geçici olarak devre dışı."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Kaynaklar dönüştürüldü.\nHarcanan: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Kaynak İşlemi"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Kaynak dönüştürürken hata: Servis geçici olarak devre dışı."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Kaynaklar dönüştürüldü:\nAlınan: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Kaynak İşlemi"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Şenlik Havası Seviyenizi artırma ödüllerini alırken hata."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Harcanan: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Hediye Otomatı Jetonu satın alındı: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Dekorasyon yerleştirirken hata: Sunucu hatası."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Ödüllü paket satın alındı."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Paketi satın alırken hata. Satın alma geçici olarak devre dışı."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Tebrikler!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "%(petName)s başarıyla satın alındı."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "%(style)s 3B stili başarıyla satın alındı."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "%(vehName)s başarıyla satın alındı."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Panayır Seviyesi yükseldi. Mevcut Seviye: %(level)s. %(items)s parça yeni Panayır dekorasyonu ile ödüllendirildiniz."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Noel Ağacı Seviyesi yükseldi. Mevcut Seviye: %(level)s. %(items)s parça yeni Noel Ağacı dekorasyonu ile ödüllendirildiniz."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Tertibat Seviyesi yükseldi. Mevcut Seviye: %(level)s. %(items)s parça yeni Tertibat dekorasyonu ile ödüllendirildiniz."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Seviye yükseltirken hata."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Tebrikler!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Panayırınız maksimum seviyeye ulaştı."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Noel Ağacınız maksimum seviyeye ulaştı."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Tertibatınız maksimum seviyeye ulaştı."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "Ödül Alındı"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Şenlik Operasyonları sırasında arkadaşlarınızdan kaynak toplama ödülleri."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Ödüller Alındı"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Ödülleri alırken hata.\nİşlem geçici olarak devre dışı."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Sıcak Kehribar: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Kaya Kristali: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Saf Zümrüt: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Meteor Demiri: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "%(setName)s başarıyla satın alındı."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "Teknik nedenlerden dolayı alışveriş geçici olarak devre dışı. Daha sonra tekrar deneyin."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Satın Alınamıyor"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Gelişmiş Paket"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Mükemmel Paket"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Muhteşem Paket"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Harika Paket"

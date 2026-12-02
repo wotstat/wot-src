@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "Misafir, getirdiğiniz ürünle bir şey yapacak."
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "Şenlik Köyünüz için güzel bir dekorasyon."
+
+msgid "activityReward/tooltip/body/story"
+msgstr "Steve'in sizle paylaşmak için can attığı harika bir hikâye."
+
+msgid "activityReward/tooltip/header/action"
+msgstr "İşlem"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "Köy Dekorasyonu"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "Hikâye"
+
+msgid "allTown/defaultHangar"
+msgstr "Noel Ağacınızın, Panayırınızın ve Tertibatınızın Seviyelerini artırmak için kaynakları kullanın."
+
+msgid "allTown/hello"
+msgstr "Hoş geldiniz!"
+
+msgid "allTown/maxLevel"
+msgstr "Köyünüz en üst seviyeye yükseltildi. Ekranınızdaki saf güzelliğin tadını çıkarın!"
+
+msgid "applyDiscountWindow/infoText"
+msgstr "Bir Seviye %(level)s araç seçerek %%%(discount)s kredi indirimi uygulayın. Liste zaten aynı veya daha büyük bir indirim uygulanmış araçları göstermez."
+
+msgid "applyDiscountWindow/title"
+msgstr "Seviye %(level)s Bir Araç Seçin"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "GÖREVLERE GİT"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "GÖREVLERE GİT"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "KANKANIN MEYDANINA GİT"
+
+msgid "backButton/NyFriendsView"
+msgstr "ARKADAŞLARA GİT"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "OTOMATA GİT"
+
+msgid "backButton/NyGladeView"
+msgstr "MEYDANA GİT"
+
+msgid "backButton/NyInfoView"
+msgstr "ETKİNLİĞE GİT"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "DÜKKÂNA GİT"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "ÖDÜLLERE GİT"
+
+msgid "backButton/capitalizedLabel"
+msgstr "Geri Dön"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %%(value)"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "Ferdinand için özelleştirme seti sadece 1 günden kısa süre geçerli olacak ama yazılar sizde kalacak!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "Ferdinand için özelleştirme seti sadece 1 günden kısa süre geçerli olacak ama çıkartmalar sizde kalacak!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "Chaffee için özelleştirme seti sadece 1 günden kısa süre geçerli olacak ama 2B stil sizde kalacak!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "Ferdinand için özelleştirme seti sadece 1 günden kısa süre geçerli olacak ama diğer ürünler sizde kalacak!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "Ferdinand için özelleştirme seti sadece {{daysCount}} gün geçerli olacak ama yazılar sizde kalacak!"
+msgstr[1] "Ferdinand için özelleştirme seti sadece {{daysCount}} gün geçerli olacak ama yazılar sizde kalacak!"
+msgstr[2] "Ferdinand için özelleştirme seti sadece {{daysCount}} gün geçerli olacak ama yazılar sizde kalacak!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "Ferdinand için özelleştirme seti sadece {{daysCount}} gün geçerli olacak ama çıkartmalar sizde kalacak!"
+msgstr[1] "Ferdinand için özelleştirme seti sadece {{daysCount}} gün geçerli olacak ama çıkartmalar sizde kalacak!"
+msgstr[2] "Ferdinand için özelleştirme seti sadece {{daysCount}} gün geçerli olacak ama çıkartmalar sizde kalacak!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "Ferdinand için özelleştirme seti sadece {{daysCount}} gün geçerli olacak ama 2B stil sizde kalacak!"
+msgstr[1] "Ferdinand için özelleştirme seti sadece {{daysCount}} gün geçerli olacak ama 2B stil sizde kalacak!"
+msgstr[2] "Ferdinand için özelleştirme seti sadece {{daysCount}} gün geçerli olacak ama 2B stil sizde kalacak!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "Ferdinand için özelleştirme seti sadece {{daysCount}} gün geçerli olacak ama diğer ürünler sizde kalacak!"
+msgstr[1] "Ferdinand için özelleştirme seti sadece {{daysCount}} gün geçerli olacak ama diğer ürünler sizde kalacak!"
+msgstr[2] "Ferdinand için özelleştirme seti sadece {{daysCount}} gün geçerli olacak ama diğer ürünler sizde kalacak!"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "Gelişmiş özelleştirme seti ve {{amount}} yazı"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "Mükemmel özelleştirme seti ve {{amount}} çıkartma"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "Muhteşem özelleştirme seti ve 2B stil"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "Harika özelleştirme seti, 3B eklenti seti, 2B stil ve daha fazlası!"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "Bu Heybe aktif."
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "Temel Heybeden şu ürünlerden biri çıkacak:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "Her Gelişmiş Heybeden şu ürünlerden biri çıkacak:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "Her Mükemmel Heybeden şu ürünlerden biri çıkacak:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "Her Muhteşem Heybeden şu ürünlerden biri çıkacak:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "Her Harika Heybeden şu ürünlerden biri çıkacak:"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "Temel Paket"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "Gelişmiş Paket"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "Mükemmel Paket"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "Muhteşem Paket"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "Harika Paket"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "Mükemmel Paketi açmak için Gelişmiş Paketi satın alın."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "Muhteşem Paketi açmak için Mükemmel Paketi satın alın."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "Harika Paketi açmak için Muhteşem Paketi satın alın."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "Gelişmiş Paket Satın Alın"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "Mükemmel Paket Satın Alın"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "Muhteşem Paket Satın Alın"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "VAZİFELERE GİT"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "Satın Al"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "İptal"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "%(questId)s ürünü satın alınsın mı?"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "Fiyatı:"
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "Vazifelere Git"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "Uygula"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "İptal"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "{{vehicleIcon}} {{vehicleName}} için {{@ style (color $color)}} %{{percent}} kredi indirimi{{/}} uygulansın mı?"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "Bir Şenlik Operasyonları Sınama Aşamasında {{@ style (color $color)}}iki görevi birden{{/}} tamamlama karşılığında ödül olarak verilir."
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "Bir Şenlik Operasyonları Sınama Aşamasında iki görevden {{@ style (color $color)}}birini{{/}} tamamlama karşılığında ödül olarak verilir."
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "Şenlik Operasyonları Sınamasında başarılı olmak için {{missionsAmount}} toplayın!"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "Şenlik Operasyonları Sınamasında ilerlemek için toplayın."
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "Ustalık Mührü"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "Sınama Mührü"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "Anlaşıldı!"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "Stile Git"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "Kankalardan kaynak toplama karşılığı alınan ödüller"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "Kankalardan %(whiteSpanish_Open)s%(numberOfRewards)s kez%(whiteSpanish_Close)s kaynak toplama karşılığı alınan ödül"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "TEBRİKLER!"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "ÖDÜLLERE GİT"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s kaynak"
+msgstr[1] "%(amount)s kaynak"
+msgstr[2] "%(amount)s kaynak"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "ve"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "{{@ style (color $color)}}Seviye {{level}}{{/}} için gerekli: {{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "En yüksek Panayır Seviyesine ulaştınız."
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "En yüksek Noel Ağacı Seviyesine ulaştınız."
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "En yüksek Tertibat Seviyesine ulaştınız."
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "Karargâha girin, görevleri ve Steve'den Vazifeleri tamamlayın, ödüller alın.\n\nSteve'den Vazifeleri tamamlama karşılığında ekonomik bonuslar alacaksınız."
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "Şenlik Havası Seviyesini artırmak için Panayırı iyileştirin. Ulaştığınız her yeni Panayır Seviyesi karşılığında yeni Panayır yuvaları açacak ve her biri için dekorasyonlar alacaksınız."
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "Şenlik Havası Seviyesini artırmak için Noel Ağacını iyileştirin. Ulaştığınız her yeni Noel Ağacı Seviyesi karşılığında yeni Noel Ağacı yuvaları açacak ve her bir için dekorasyonlar alacaksınız (Renk yuvaları hariç)."
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "Şenlik Havası Seviyesini artırmak için Tertibatı iyileştirin. Ulaştığınız her yeni Tertibat Seviyesi karşılığında yeni Tertibat yuvaları açacak ve her biri için dekorasyonlar alacaksınız."
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "Vazifeleri tamamlamak, Noel Ağacı, Tertibat ve Panayır seviyelerini artırmak ve başka işlemler için kaynakları kullanın.{{br}}Günde bir kere her türden {{@ style (color $color)}} {{collectAmount}} kaynak{{/}} toplayabilirsiniz.{{br}}Bir veya daha fazla gün kaçırırsanız, bir dahaki sefere her türden {{@ style (color $color)}} {{collectAmountExtra}} kaynak{{/}} toplayabileceksiniz. Kaçırdığınız sadece {{@ style (color $color)}}bir{{/}} gün için kaynak telafisi yapılır."
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "Bu yıl Köyden alabileceğiniz tüm kaynakları topladınız!{{br}}Daha çok kaynak edinmenin diğer yollarına bakın."
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "Panayır"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "Noel Ağacı"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "Tertibat"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "Kaynaklar"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "Karargâh"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "Steve'in konutu"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "Seviyeye erişilmedi."
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "Seviye %(currentLvl)s / %(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "Toplanabilir"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "Biriktirilen"
+
+msgid "customizations/inscription"
+msgstr "%(name)s yazısı"
+
+msgid "customizations/projectionDecal"
+msgstr "%(name)s çıkartması"
+
+msgid "customizations/style"
+msgstr "%(name)s 2B stili"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "Olumlu!"
+
+msgid "dailyQuests/info/description"
+msgstr "Şenlik Operasyonları sırasında standart ve bonus günlük görevleri tamamlama karşılığında {{@ style (color $color)}}rastgele {{/}}{{@ style (color $color)}}etkinlik {{/}}{{@ style (color $color)}}kaynaklarının{{/}} yanı sıra başka ödüller alacaksınız. Bir standart görev sabit olacak ve her gün tamamlanabilecek."
+
+msgid "dailyQuests/info/title"
+msgstr "Günlük Görevlerden Rastgele Kaynaklar"
+
+msgid "decorationTypes/air_balloon"
+msgstr "Sıcak Hava Balonları"
+
+msgid "decorationTypes/attraction"
+msgstr "Oyuncak"
+
+msgid "decorationTypes/ball"
+msgstr "Askı"
+
+msgid "decorationTypes/bridge"
+msgstr "Büyük Viyadük"
+
+msgid "decorationTypes/castle"
+msgstr "Nebelburg"
+
+msgid "decorationTypes/color_fir"
+msgstr "Renk"
+
+msgid "decorationTypes/exposition"
+msgstr "Bilim ve Teknoloji"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "Dönme Dolap"
+
+msgid "decorationTypes/floor"
+msgstr "Hediye"
+
+msgid "decorationTypes/garland_fair"
+msgstr "Çelenk: Panayır"
+
+msgid "decorationTypes/garland_fir"
+msgstr "Çelenk: Noel Ağacı"
+
+msgid "decorationTypes/garland_installation"
+msgstr "Çelenk: Tertibat"
+
+msgid "decorationTypes/gift"
+msgstr "Ağaç Eteği"
+
+msgid "decorationTypes/ground_light"
+msgstr "Küçük Işıklandırma"
+
+msgid "decorationTypes/hanging"
+msgstr "Askı"
+
+msgid "decorationTypes/house_decoration"
+msgstr "Ev"
+
+msgid "decorationTypes/house_lamp"
+msgstr "Küçük Işıklandırma"
+
+msgid "decorationTypes/kiosk"
+msgstr "Stant"
+
+msgid "decorationTypes/kitchen"
+msgstr "Mutfak"
+
+msgid "decorationTypes/pavilion"
+msgstr "Çardak"
+
+msgid "decorationTypes/pyro"
+msgstr "Piroteknik"
+
+msgid "decorationTypes/random"
+msgstr "Rastgele Dekorasyon Türü"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "Kedi Kasesi"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "Kedi Şapkası"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "Kedi Yatağı"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "Kedi Oyuncağı"
+
+msgid "decorationTypes/sculpture"
+msgstr "Heykel"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "Heykel Işıklandırması"
+
+msgid "decorationTypes/snow_item"
+msgstr "Kardan Oyma"
+
+msgid "decorationTypes/snowman"
+msgstr "Kardan Adam"
+
+msgid "decorationTypes/street_garland"
+msgstr "Dış Çelenkler"
+
+msgid "decorationTypes/table"
+msgstr "Masa"
+
+msgid "decorationTypes/top"
+msgstr "Tepe Süsü"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "ASKI"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "AĞAÇ ETEĞİ"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "ÇELENK"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "KÜÇÜK IŞIKLANDIRMA"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "MUTFAK"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "Rastgele"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "HEYKEL"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "HEYKEL IŞIKLANDIRMASI"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "MASA"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "TEPE SÜSÜ"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "DIŞ ÇELENK"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "Renkler Şenlik Havası Seviyesini etkilemez."
+
+msgid "decorations/tooltip/notaffect"
+msgstr "Dekorasyonlar Şenlik Havası Seviyesini etkilemez."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "Bu ürünü açmak için Gelişmiş Paketi satın alın."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "Bu ürünü açmak için Mükemmel Paketi satın alın."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "Bu ürünü açmak için Muhteşem Paketi satın alın."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "Bu ürünü açmak için Harika Paketi satın alın."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "Kiralanan bu ürün {{@ style (color $color)}}{{daysCount}} gün{{/}} boyunca açık olacak, bu süre sonunda telafi verilmeden hesabınızdan kaldırılacak."
+msgstr[1] "Kiralanan bu ürün {{@ style (color $color)}}{{daysCount}} gün{{/}} boyunca açık olacak, bu süre sonunda telafi verilmeden hesabınızdan kaldırılacak."
+msgstr[2] "Kiralanan bu ürün {{@ style (color $color)}}{{daysCount}} gün{{/}} boyunca açık olacak, bu süre sonunda telafi verilmeden hesabınızdan kaldırılacak."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "Kiralanan bu ürün {{@ style (color $color)}}1 günden kısa süre{{/}} boyunca açık olacak, bu süre sonunda telafi verilmeden hesabınızdan kaldırılacak."
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(setName)s içinden %(decorationType)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "Şenlik Takviminden alınır."
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "Büyük Kutulardan alınır."
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "Panayırı yükseltme karşılığında alınır."
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "Noel Ağacını yükseltme karşılığında alınır."
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "Tertibatı yükseltme karşılığında alınır."
+
+msgid "decorations/tooltip/source/guest"
+msgstr "Belirli Steve'den Vazifeleri tamamlama karşılığında alınır."
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "Ferdinand'ın Heybelerinden alınır."
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "Şenlik Takviminden alınabilir."
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "Büyük Kutulardan elde edilebilir ve ilgili tüm yuvalara yerleştirilebilir."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "Bu renk, Şenlik Takviminden alınabilir."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "Noel Ağacınız için Renkler, Büyük Kutulardan alınabilir."
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "Dekorasyon Alanı Seviyesini artırarak yeni yuvalar açın ve ilgili gruptan yeni dekorasyonlar alın. Panayırı iyileştirmek için Saf Zümrüt kullanın."
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "Dekorasyon Alanı Seviyesini artırarak yeni yuvalar açın ve ilgili gruptan Renkler hariç yeni dekorasyonlar alın. Noel Ağacını iyileştirmek için Kaya Kristali kullanın."
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "Steve'den Vazifelerin bazılarını tamamlama karşılığında alınabilir."
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "Dekorasyon Alanı Seviyesini artırarak yeni yuvalar açın ve ilgili gruptan yeni dekorasyonlar alın. Tertibatı iyileştirmek için Kaya Kristali ve Saf Zümrüt kullanın."
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "Ferdinand'ın Heybelerinden alınabilir."
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "%(toyName)s Şu Anda Mevcut Değil"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "Dekorasyon Şu Anda Mevcut Değil"
+
+msgid "dialog/purchase/button/buy"
+msgstr "Satın Al"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "Daha Çok Kredi Al"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "Daha Çok Altın Al"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "Teknik nedenlerden dolayı alışveriş geçici olarak devre dışı. Daha sonra tekrar deneyin."
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "Alışveriş Geçici Olarak Devre Dışı"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "krediye"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "Serbest DP'ye"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "Mürettebat DP'sine"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "Savaş DP'sine"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "Sürekli Bonus"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "Seçilebilir Bonuslar"
+
+msgid "economicBonuswidget/label/default"
+msgstr "VAZİFELERE GİDİN"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "Köyünüzün Şenlik Havası Seviyesini artırarak değerli ödüller kazanın."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "Köyünüzün Şenlik Havası Seviyesini artırarak değerli ödüller kazanın."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "Şenlik Havası"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "Daha da fazla ödül kazanmak için Şenlik Operasyonları görevlerini tamamlamaya devam edin!"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "Maksimum Şenlik Havası"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "Değerli ödüller, etkinlik parası ve günlük bonuslar almak için Şenlik Operasyonları görevlerini tamamlayın, kaynak toplayın ve Köyünüzün Şenlik Havası Seviyesini artırın. Kaynakları kendi Köyünüzden ve Kankalarınızın Köylerinden toplayabilir, günlük görevlerden kazanabilir veya Büyük Kutulardan alabilirsiniz."
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "Etkinliğin geçerliliği:"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "Şenlik Operasyonları"
+
+msgid "friends/backLabel"
+msgstr "ARKADAŞLAR LİSTESİNE GİT"
+
+msgid "friends/card/collect"
+msgstr "Arkadaştan Kaynak toplayın"
+
+msgid "friends/card/empty/available"
+msgstr "Kankanızı yıldızla işaretleyin."
+
+msgid "friends/card/empty/cooldown"
+msgstr "Sayaç durduğunda arkadaşlarınızı Kankalarınıza ekleyebileceksiniz."
+
+msgid "friends/card/empty/promo/description"
+msgstr "Her gün onların Köylerinden her türden %(value)s adede kadar kaynak toplayabilirsiniz."
+
+msgid "friends/card/empty/promo/title"
+msgstr "Daha Çok Arkadaş Ekleyin!"
+
+msgid "friends/card/moveToHangar"
+msgstr "Arkadaşın Köyüne Git"
+
+msgid "friends/card/resourcesCollected"
+msgstr "Arkadaşınızın topladığı kaynaklar"
+
+msgid "friends/card/visited"
+msgstr "Köyünüzü ziyaretlerinin sayısı"
+
+msgid "friends/failure/message"
+msgstr "Arkadaşlarınızın Köylerinin listesi güncellenirken hata oluştu. Lütfen bu bölüme tekrar girin veya hata devam ederse daha sonra bakmayı deneyin."
+
+msgid "friends/failure/title"
+msgstr "Liste Güncellenirken Hata"
+
+msgid "friends/glade/welcomeText"
+msgstr "{{@ style (color $color)}}{{friendName}}'nin{{/}} Köyüne hoş geldiniz: {{@ style (color $color)}} {{hangarName}}{{/}}"
+
+msgid "friends/header/best"
+msgstr "Kankalar: {{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}} / {{total}}"
+
+msgid "friends/header/friends"
+msgstr "Arkadaşlar: {{amount}}"
+
+msgid "friends/hint"
+msgstr "Kankalarınızı {{icon}} ile işaretleyin. Onların her birinden günde bir defa kaynak toplayabilirsiniz. Arkadaşınız herhangi bir şey kaybetmeyecek. Kankalar listesi değiştirilebilir."
+
+msgid "friends/info/banner"
+msgstr "Sadece Köy Adlarını seçmiş ve Şenlik Operasyonları 2027 etkinliğine katılan arkadaşlarınız gösterilir. Arkadaşlar listenizin güncellenmesi 30 dakikaya kadar sürebilir."
+
+msgid "friends/loading/message"
+msgstr "Arkadaşlar listeniz güncelleniyor..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "Bir oyuncuyla oynamaktan keyif aldıysanız onu Savaş Sonuçları ekranından Arkadaşlar listenize ekleyebilirsiniz."
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "Klanda sizinle aynı kafada oyuncular bularak Arkadaşlar listenize ekleyebilirsiniz."
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "Arkadaşlar, her gün her türden %(value)s adede kadar kaynak toplamanıza yardımcı olur."
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "Başka bir oyuncuyla bir Takımda oynamayı seviyorsanız irtibatınızı devam ettirmek için onu Arkadaşlar listenize ekleyebilirsiniz."
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "Bir oyuncuyu Arkadaşlar listenize, rumuzunu oyunda arayarak ekleyebilirsiniz. Rumuzları sosyal ağlarda veya forumlarda bulabilirsiniz."
+
+msgid "friends/noFriends/title/battle"
+msgstr "Savaş Sonuçları Ekranında"
+
+msgid "friends/noFriends/title/clan"
+msgstr "Klanlarda"
+
+msgid "friends/noFriends/title/common"
+msgstr "Arkadaşlarınızı Bulun!"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "Takımlarda"
+
+msgid "friends/noFriends/title/social"
+msgstr "Sosyal Ağlardan"
+
+msgid "friends/search/backToList"
+msgstr "Listeye Geri Dön"
+
+msgid "friends/search/found"
+msgstr "Bulunan: {{count}}"
+
+msgid "friends/search/notFound"
+msgstr "Bu isimde bir arkadaş bulunamadı."
+
+msgid "friends/search/placeholder"
+msgstr "Arkadaş arayın"
+
+msgid "friends/title"
+msgstr "Arkadaşlarınızın Köylerinden Kaynak Toplayın"
+
+msgid "friends/tooltip/clear"
+msgstr "Temizle"
+
+msgid "friends/tooltip/search"
+msgstr "Ara"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "Günde bir kere Kankalarınızın her birinden ek kaynaklar toplayabilirsiniz.\n\nBu işlem, arkadaşlarınızın toplayabileceğini kaynak miktarını azaltmaz. Kankalar listeniz değiştirilebilir."
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "Sadece Şenlik Operasyonları etkinliğine katılan arkadaşlarınızın Köylerine girebilirsiniz.\n\nEtkinliğe katılmak için arkadaşınızın oyuna giriş yapması ve Köyünün adını belirlemesi gerekiyor."
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "{{@ style (color $color)}}{{count}} arkadaştan{{/}} fazlasını işaretleyemezsiniz. Bu arkadaşınızı işaretlemek için başka birinden işareti kaldırın."
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "Bu yıl bu Kankanızın Köyünden tüm kaynakları topladınız."
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "İşaret {{timer}} içinde kaldırılabilir"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "Bir arkadaşınızı Kanka olarak işaretleyin."
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "Kankalardan çıkar."
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "Savaşta"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "Çevrim dışı"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "Çevrim içi"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "Bu arkadaşınızın Köyünden {{timer}} içinde ek kaynak toplayabilirsiniz"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "Steve'den\nVazifeleri"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "Şenlik Operasyonları\nSınaması"
+
+msgid "friendsChallenge/title"
+msgstr "{{@ style (color $color)}}{{friendName}}'nin{{/}} Etkinlikteki Gelişimi"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "JETON\nALIN"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "JETON\nKULLANIN"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "Satın Almaya Git"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "Bir sürü farklı hediye türü var. Bol şans!"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "ŞU KAYNAKLA SATIN ALIN"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "DAHA ÇOK JETON, DAHA ÇOK HEDİYE!"
+
+msgid "giftMachine/error"
+msgstr "Hata"
+
+msgid "giftMachine/errorType"
+msgstr "İşlem tamamlanırken hata."
+
+msgid "giftMachine/hint"
+msgstr "Animasyonu atlamak için kırmızı tuşa çift tıklayın veya BOŞLUK tuşuna iki kez basın."
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "Hediye Alın"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "Jeton Kazanın"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "Yuvarlak Kırmızı Tuşa Tıklayın"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "VAZİFELERE GİT"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "Steve'den Vazifelerin tümünü tamamlayın"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "Şenlik Havası {level}&nbsp;Seviyesine ulaşın"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "JETON SATIN ALMA KOŞULLARI"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "KÖYE GİT"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "Jetonları, Şenlik Operasyonları Sınama görevlerini tamamlama ödülü olarak ve Köyünüzün Şenlik Havası Seviyesini artırarak alabilirsiniz."
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "ÖDÜL OLARAK JETON ALIN"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}} Kiralık savaş sayısı: {{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}} Kiralık gün sayısı: {{days}}"
+
+msgid "giftMachine/retry"
+msgstr "Yuvarlak kırmızı tuşa tekrar tıklayın."
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "Devam edin"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "Garaja Geri Git"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "Garajda Bak"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s Kiralık savaşlar: %(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s Kiralama günü: %(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "Her {{icon}} {{@ style (color $color)}}Jeton{{/}} size şu olasılıkla bu ürünlerden birini verebilir:"
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "Jetonları kullanarak Hediye Otomatını çalıştırın. Jeton başına bir hediye alacaksınız."
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "Jetonları, Şenlik Operasyonları Sınaması görevlerini tamamlama ödülü olarak ve Köyünüzün Şenlik Havası Seviyesini artırarak alabilirsiniz."
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "Kullanılabilir Jeton"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "Hediye Otomatı Jetonu"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "Satın Al"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "İptal"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "Teknik nedenlerden dolayı alışveriş geçici olarak devre dışı. Daha sonra tekrar deneyin."
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "Alışveriş Geçici Olarak Devre Dışı"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "Satın alınıyor..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "Satın alma hatası. Daha sonra tekrar deneyin."
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "Fiyatı: {{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "{{@ style (color $color)}}{{amount}}{{/}} Hediye Otomatı Jetonu satın alınsın mı?"
+msgstr[1] "{{@ style (color $color)}}{{amount}}{{/}} Hediye Otomatı Jetonu satın alınsın mı?"
+msgstr[2] "{{@ style (color $color)}}{{amount}}{{/}} Hediye Otomatı Jetonu satın alınsın mı?"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "Bu eğlence ürünlerini satın alın ve yeni favori hobinizi keşfedin."
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "Köyünüzü daha da büyülü yapmak için bu şenlikli teleferiği satın alın."
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "Bu kış dinlenmek için mükemmel olan bu karmaşık nakış kasnağını satın alın."
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "Köyünüz için şenlikli bir dost olarak bu oyuncak kardan adamı satın alın."
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "Her kıyafeti tamamlayacak bu zevkli detaylar kutusunu satın alın."
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "Mükemmel bir şenlik çorabı hediyesi olan bu klasik oyuncak arabayı satın alın."
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "Köyünüzü daha da sihirli hale getirmek için bu şenlikli tramvayı satın alın."
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "Aralıksız aksiyon dolu bir güne enerji katmak için bu klasik şehir atıştırmalıklarını satın alın."
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "Buzdan sanat eserleri oluşturmak için bu heykeltraş aletlerini satın alın."
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "Köyünüze sıcacık bir parlaklık vermek için bu şenlikli ışık selini satın alın."
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "Kendi şenlikli minyatürünüzü yapmak için bu maket setini satın alın."
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "Şenlikli Köyünüzün eşsiz manzaraları için bu dönme dolabı satın alın."
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "Sezonun en unutulmaz anlarını yakalamak için bu film kamerasını satın alın."
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "Bu stand-up setini satın alın ve en zekice esprilerinizin pratiğini yapmaya başlayın."
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "Bu sulu boya setini satın alarak sanatın şahane dünyasına adım atın."
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "Her gizemi aydınlatmak için bu temel araştırma malzemelerini satın alın."
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "Bu klasik kıyafetleri ve kişisel müzik setini satın alarak anılarda bir gezintiye çıkın."
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "Köyünüzü şenliklere tam yol ileri taşımak için bu oyuncak treni satın alın."
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "Bu kimya setini satın alın ve patlayıcı deneylere hazırlanın."
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "Her kıyafeti tamamlayacak bu zevkli detaylar kutusunu satın alın."
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "Başardınız! Misafiriniz değerli ürünü aldı."
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "Hobi Eşyaları"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "Teleferik"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "Nakış Kasnağı"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "Kendi Kardan Adamınızı Büyütün"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "Son Dokunuşlar"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "Oyuncak Araba"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "Kış Tramvayı"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "Şehir Atıştırmalıkları"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "Buz Heykeli Yontma Seti"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "Işık Seli"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "Minyatür Bina"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "Dönme Dolap"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "Film Kamerası"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "Stand-Up Seti"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "Boya Malzemeleri"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "Dedektifin Eşyaları"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "Eski Usul Şeyler"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "Oyuncak Tren"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "Kimya Seti"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "Son Dokunuşlar"
+
+msgid "hangarNameDialog/accept"
+msgstr "Kaydet"
+
+msgid "hangarNameDialog/cancel"
+msgstr "İptal"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "Köyünüzün adını daha sonra değiştiremeyeceksiniz. Bu isim kaydedilsin mi?"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "Köyünüzün adını daha sonra değiştiremeyeceksiniz. Orijinal isim kaydedilsin mi?"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "Rastgele Karıştır"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "Orijinali Kaydet"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "Yenisini Kaydet"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "Köyünüzün adını değiştirmediniz"
+
+msgid "hangarNameView/title"
+msgstr "Köyünüz için yeni bir ad seçip kaydedin veya orijinal adını kaydedin. Adı daha sonra değiştiremezsiniz o yüzden dikkatli seçin!"
+
+msgid "hangarNameView/welcome/description"
+msgstr "Bu, Köyünüzün adı. Daha sonra değiştirebilirsiniz."
+
+msgid "hangarNameView/welcome/title"
+msgstr "Hoş geldiniz!"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "%(name)s yazısı"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "Yazılar"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "%(name)s çıkartması"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "Çıkartmalar"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "%(name)s madalyası"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "%(name)s 2B stili"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "%(name)s 3B stili"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "Tam tamamlama"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "Bir görev"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "Bir dakikadan az"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s gün %(hours)s sa."
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s sa. %(minutes)s dk."
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s dk."
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "Tüm ödüller alındı."
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "Ve {{count}} daha"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "DİĞER ÖDÜLLER"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "İndirimli olarak satın alacağınız aracı seçin."
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "VAZİFE\nTAMAMLANDI%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "TÜM VAZİFELER\nSIRAYLA TAMAMLANIR"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "GÖREVLERİ RASTGELE SAVAŞLARDA\nSEVİYE IV-XI ARAÇLARLA TAMAMLAYIN."
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "Steve'den"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "Şenlik Operasyonları"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "Vazifeler"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "Sınaması"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "Vazifeleri tamamlayarak Misafirleriniz için tam ürün setleri toplayın ve büyüleyici hikâyelerini dinleyin!"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "Steve'in\nHarika Hikayesi"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "Misafirimiz kendisine getirilen nesneyle mutlaka bir şey yapacak."
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "İşlem"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "Steve'in sizle paylaşmak için can attığı harika hikâyeler."
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "Hikâye"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "Sürekli bonus:"
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "%{{currentValue}} / {{totalValue}}"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "Seçilebilir bonuslar:"
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "Alışveriş teknik nedenlerle geçici olarak yapılamamaktadır. Sorunu düzeltmek için çalışıyoruz. Daha sonra tekrar deneyin."
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "krediye"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "Serbest DP'ye"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "Mürettebat DP'sine"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "Savaş DP'sine"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "Bu Vazifeyi tamamlama karşılığında ekonomik bonuslar:"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "Bonuslar"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "%(questsValue)s Steve'den Vazife tamamlama karşılığında maksimum bonus"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "Savaşta sadece iki bonus işler: Kredi bonusu her zaman etkindir. DP'ye gelen ikinci bonus elle {{@ style (color $color)}}Garajdan seçilmelidir{{/}}."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "Seçili DP bonusu Şenlik Havası Seviyesi ile aynı seviyedeki araçların yanı sıra daha düşük seviyedeki tüm araçlar için geçerlidir. Bonus, kiralık ve Premium araçlar için geçerli değildir."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "Şenlik Havası Seviye X'da bonuslar Seviye XI araçlara da uygulanacak."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "Bonus Uygulaması"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "Maksimum Bonus"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "Alışveriş Geçici Olarak Devre Dışı"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "#1: Tutkunuzu Bulun{{br}}Hayat garip bir şey. Bu koca yaşlı kayanın üzerinde uzayda savrulup duruyoruz. Hiçbir şeyin bir anlamı yok ama bu deliliğin içinde bir anlam bulmamız bekleniyor.{{br}}Peki ne yapıyoruz? İşte işin güzel yanı da bu. İstediğimiz her şeyi yapıyoruz. Spor yapıyoruz. Resim yapıyoruz. Plak topluyoruz. Gerçek suç programları başlatıyor ve sanal tanklar sürüyoruz. Önemi olmayan aptalca şeyler yapıyoruz. İyi de bir şey size yaşadığınızı hissettiriyorsa aptalca değildir.{{br}}Yüzünüzü güldüren şeyi bulun ve onu tüm kalbinizle yapın. Ha, bir de kimsenin size \"bu iş sana göre değil\" demesine izin vermeyin."
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "#7: Mevsimlerle Birlikte Hareket Edin{{br}}Bazen ciddi insani kaygılarımıza o kadar kapılırız ki etrafımızdaki dünyayı unuturuz. Mevsimlere ayak uydurmak yerine onlarla yarışmaya çalışırız. Hava soğuk ve karanlıkken bile soluklanmadan aynı anda milyonlarca şey yapmaya çalışırız.{{br}}Peki hayvanlar kışın ne yapar? Yavaşlarlar. Evde kalıp enerjilerini korurlar. Bu bize bir şey anlatmıyor mu?{{br}}Her zaman her yere koşturmak zorunda değiliz. Bir tempo değişikliği size iyi gelebilir. İçinizi ısıtacak bir film açın, sıcak bir hobi edinin, biraz Şenlik Operasyonları oynayın. Bazı şeyler bahara kadar bekleyebilir."
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "#8: Soğukkanlılığınızı Koruyun{{br}}Süper kahramanlara pek meraklı değilimdir. Tarzım değil. Ama gerçek hayatta süper güç diyebileceğim bir şey varsa o da etrafınızdaki herkes çıldırırken sizin soğukkanlılığınızı koruyabilmenizdir. Anlıyorum, mantıksız yaratıklarız. Bazen duygularımız bizi ele geçirir. Ama her zaman böyle olmak zorunda değil.{{br}}Bir dahaki sefere biri aklını kaçırıp size bir şey yapmanız için bağırdığında derin bir nefes alın. Onların paniğinin size bulaşmasına izin vermeyin. İşleri kendi hızınızda yapın. Deli olduğunuzu düşünebilirler, bırakın düşünsünler. Gerçek şu ki odadaki en akıllı kişi siz olacaksınız."
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "#9: Kendinizi İfade Edin{{br}}Kendi tarzı olan insanlara her zaman saygı duymuşumdur. Hani yolda yürürken görüp \"Helal olsun be\" dediğiniz türden insanlar.{{br}}Sürdüğünüz araç da bunun bir yansıması olmalı. İç dünyanızın. Kim olduğunuz ve neyi savunduğunuz hakkında bir şeyler söylemeli. O beyninizin içinde o kadar çok şey oluyor ki. Çılgın olun. Sıra dışı olun. Tankınıza saçma bir stil uygulayın. Kendinizi elinizden gelen her şekilde ifade edin. Kendiniz olduğunuz için özür dilemeyin.{{br}}Hayat, kişilik ve özgünlükle dolup taşıyorsunuz. Tüm bunları içinizde saklı tutmak israf olurdu."
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "#10: Köklerinizi Unutmayın{{br}}Hayatta pek çok şeyi seçebilirsiniz. Arkadaşlarınızı, işinizi, izlediğiniz filmleri ve oynadığınız oyunları. Ama nereli olduğunuzu seçemezsiniz. İsteseniz de istemeseniz de, evinizi terk edebilirsiniz ama eviniz sizi asla tam olarak terk etmez.{{br}}Gittiğiniz her yere o yeri de yanınızda götürürsünüz. Dünyanın öbür ucunda olsanız bile size orayı hatırlatan aptalca küçük şeyler bulursunuz: Köşedeki şarküteriden gelen taze kahve kokusu, sırlı çörekler satan bir fırın, kaldırımdaki bir gazete bayisinin yanındaki gazete yığını.{{br}}Nereye giderseniz gidin, nereden geldiğinizi unutmayın."
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "#11: Geleceğinizi Şekillendirin{{br}}Beş yıl sonra kendinizi nerede görüyorsunuz? Berbat bir soru, biliyorum. İsteyip istemediğinizden bile emin olmadığınız bir iş görüşmesinde sorulabilecek türden. Ama zaman zaman bu soruyla yüzleşmeniz gerekir. Bugün verdiğimiz kararlar ileride kim olacağımızı şekillendirir.{{br}}Her şeyi ilk seferde doğru yapmaya takılıp kalmayın, kendinizi çıldırtırsınız. Ama bunu bir sürü tartışılır hayat seçimi yapmış karakterleri oynamış birinden duyun: Gelecekteki kendinizle yaşamak zorunda kalacaksınız. Bari onu anlaşabileceğiniz biri yapmaya çalışın."
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "#12: Hayat Filminizin Yönetmeni Olun{{br}}Filmleri sever misiniz? Güzel, çünkü bir tanesinin içindesiniz. Yalnızca bu filmde takip edeceğiniz bir senaryo ve sevmediğiniz kısımları kesen bir kurgucu yok.{{br}}Yani doğaçlama yapmanız gerekiyor. Her zaman güzel ya da rahat olmayacak. Sonunda ortaya karışık türlerden bir şey çıkacak: Biraz aksiyon, bir tutam komedi. Umarım biraz da romantizm olur.{{br}}Ama bu işte yaratıcı kontrolün sizde olduğunu unutmayın. Konu sıkıcılaşmaya mı başladı? Bir sürpriz ekleyin, farklı bir yöne çekin. Burada ipler sizin elinizde. Baktığınız her yerde yeni malzeme var. Tek yapmanız gereken bu fırsatı değerlendirmek."
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "#2: Kendinizi Tamamen Verin{{br}}Bakın, bir şeyde gerçekten iyi olmak istiyorsanız o konuda biraz kafayı kırmanız gerekir. Onu takıntı haline getirmeli ve küçük ayrıntılara gerçekten kafa yormalısınız. Kendinizi bir stand-up komedyeni olarak mı görüyorsunuz? O rutinin provasını uykunuzda bile yapacak kadar tekrarlayın. Tankları mı seviyorsunuz? Zırh İnceleme'ye girin ve normalizasyon açıları hakkında uzmanlaşın.{{br}}Kısmen şaka yapıyorum. Tabii her şey kararında olmalı. Ama ilgi alanlarınız sizi siz yapan şeylerdir. Öyleyse neden onları sonuna kadar benimsemiyorsunuz? Tutkularınızı ne kadar gururla sergilerseniz onlardan o kadar çok verim alırsınız."
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "#3: Detayları Kaçırmayın{{br}}Hepimizin kaderinde gerçek suç programı sunucusu ya da onlarca yıllık faili meçhul davalar üzerinde çalışan özel dedektifler olmak yok. Size bir büyüteç ve defter alıp komplo teorilerinin kör kuyularına balıklama dalmanızı söylemiyorum.{{br}}Ama olaylara daha metodik bir yaklaşım sergilemek asla kötü bir fikir değildir. Yavaşlamak ve normalde atladığınız ayrıntılara biraz daha dikkat etmek. Evet, savaşta bile. Gözlerinizi açık tutun ve çok fazla sonuca varmadan önce tüm kanıtları tartın. Keşfettiklerinize şaşırabilirsiniz."
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "#4: Kalben Genç Kalın{{br}}İstesek de istemesek de hepimiz yaşlanıyoruz. Ama yaş almak yaşlanmak zorunda olduğunuz anlamına gelmez. Çocukken keyif aldığımız şeyler hayat hikayemizin o kadar önemli bir parçası ki onları öylece terk etmek çok yazık. İçimizdeki çocukla bağımızı neden koparalım ki?{{br}}Bence koparmamalıyız. Kendiniz olmanın bir zaman sınırı yoktur. Sevdiğiniz şeyi yapın, istediğiniz gibi giyinin. Eski hobilerinize geri dönün ve daha önce hiç denemediğiniz şeyleri deneyin. Biraz aptal görünmekten korkmayın.{{br}}Size yaşınıza göre davranmanızı söyleyen herkes gitsin kendi işine baksın. Zaten siz onlardan daha çok eğleniyor olacaksınız."
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "#5: Deney Yapmaktan Asla Vazgeçmeyin{{br}}Çocukken hepimizin birer bilim insanı olması komik, değil mi? O ev kimya setleri, doğal merakımız için mükemmel bir çıkış noktasıydı. Bunu şununla karıştırırsam ne olur? Bu şeyi patlatmak için ne yapabilirim?{{br}}Yaşlandıkça o merak duygusunu ve bilgiye olan açlığımızı kaybetmemize izin veririz. Peki ya izin vermeseydik?{{br}}Çılgın bir bilim insanı olup garajınızda bir biyoteknoloji laboratuvarı kurmanız gerektiğini söylemiyorum. Sadece zihninizi meraklı ve kalbinizi açık tutun. Her günü yeni bir şeyler öğrenme şansı olarak görmeye başladığınızda hayat çok daha eğlenceli hale gelir."
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "#6: Sorumluluklarınıza Saygı Duyun{{br}}Sevdiğiniz şeyi yapın ve bolca yapın. Ama unutmayın ki maalesef hayat her zaman eğlence ve oyundan ibaret olamaz. Üstesinden gelmeniz gereken şeyler, vermeniz gereken önemli kararlar var.{{br}}Duruma uygun görünmenin buna yardımcı olduğunu göreceksiniz. Şık bir takım elbise, sağlam bir kol saati. Şıklık katması için yakada bir çiçek. Tüm bunlar size hayatın karşınıza çıkardığı her şeyle başa çıkmak için ihtiyacınız olan güveni verecektir.{{br}}Sadece dengeyi koruyun. Şapşal olun, oyunlar oynayın, basit şeylerden zevk alın. Ama oyun kumandasını ne zaman bırakıp ciddileşeceğinizi de bilin."
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "Steve'den Vazifeyi tamamlayarak hikayesini açın."
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "Sonraki ödüller:"
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "Her gün yeni bir çift görev açılacak."
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "Ödüller, görevler açıldığında açıklanacaktır."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "{{@ style (color $color)}}{{discount}} {{/}}kredi indirimini uygulamak istediğiniz bir araştırılabilir Seviye {{@ style (color $color)}}{{level}} {{/}}araç seçin"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "Aracın kredi cinsinden fiyatı {{@ style (color $color)}}{{discount}}{{/}} azaltıldı."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "{{@ style (color $color)}}{{discount}} {{/}}kredi indirimini uygulamak istediğiniz bir araştırılabilir Seviye {{@ style (color $color)}}{{level}} {{/}}araç seçin"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "Uygulanan indirim kalıcıdır."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "İndirim İçin Araç Seçin"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "İndirim Uygulandı: {{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "Seviye {{tier}} Araçlarda {{discount}} İndirim"
+
+msgid "infoPage/description"
+msgstr "Şenlikli oyun etkinliği {{fromDate}} ila {{toDate}} arasında gerçekleşecek. Kaynak toplayarak sıcacık Köyünüzü süsleyip yükseltin, günlük görevleri ve Steve'den Vazifeleri tamamlayarak çeşitli değerli ödüller alın, ekonomik bonuslarınızı artırın ve arkadaşlarınızın Köylerini ziyaret edin."
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "Her Büyük Kutu içinde Premium araçlar, 3B stiller, 3B ekler ya da başka değerli ödüller bulunabilir. Size hediye olarak altın ve kaynaklar da sağlar."
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "Her Büyük Kutu içinde Premium araçlar, 3B stiller, 3B ekler ya da başka değerli ödüller bulunabilir. Büyük Kutular, size hediye olarak kaynak ve başka faydalı ürünler de sağlar."
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "Günlük görevleri tamamlama karşılığında kaynak kazanın veya Köyünüzden ve Kankalarınızın Köylerinden toplayın. Kaynaklar ayrıca Büyük Kutulardan da çıkabilir."
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "Kaynaklar, Köyünüzü yükseltmek, misafirlerinizden Vazifeleri tamamlamak ve ekonomik bonuslar almak gibi çeşitli amaçlarla kullanılabilir."
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "Büyük Kutular Açın, Değerli Ürünler Alın"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "Farklı Unsurlardan Kaynaklar Alın"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "Şenlik Parası Kullanın: Kaynaklar"
+
+msgid "infoPage/toBuy"
+msgstr "Satın Almaya Git"
+
+msgid "infoPage/toPortal"
+msgstr "Etkinlik Detayları"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "Etkinliğe Git"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "Otomata Git"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "Mağazaya"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "Ödüllere Git"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "Kediye"
+
+msgid "levelUpView/additionalRewards"
+msgstr "Ayrıca şunları aldınız:"
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "ŞENLİK HAVASI SEVİYESİ ARTTI!"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "MAKSİMUM SEVİYE!"
+
+msgid "levelUpView/level"
+msgstr "SEVİYE %(level)s"
+
+msgid "levelUpView/okButton/default"
+msgstr "Anlaşıldı!"
+
+msgid "levelUpView/okButton/level1"
+msgstr "Garaja Git"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "Ve %(count)s tane daha"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "Seviye {level} Şenlik Operasyonları aracı yuvası alındı"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "Şenlik Operasyonları Mağazası açıldı!"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "Ferdinand'dan Görevleri tamamlayarak çeşitli ödüller kazanın, daha da iyi ödüller almak ve kedi dostunuza özel hediyeler elde etmek için Ferdinand'ın Paketlerini satın alın."
+
+msgid "levelUpView/rewards/level"
+msgstr "SEVİYE %(level)s"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "Kedi Ferdinand"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "{{level}} İÇİN HEDİYELER"
+
+msgid "levelUpView/rewards/title"
+msgstr "TEBRİKLER!"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "Şenlik Havası Seviyesini; Köyünüzdeki Noel Ağacını, Panayırı ve Tertibatı yükselterek artırın. Bunu yapmak için Kaya Kristali ve Saf Zümrüt gibi kaynakları kullanın."
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "Şenlik Havası Seviyesine Erişilmedi"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "Üye Al"
+
+msgid "levelsRewards/tankWoman"
+msgstr "Kadın Mürettebat Üyesi"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "Şenlik Operasyonları Araçları"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)sx%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "x%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "Size daha çok kredi ve deneyim\nvermenin yanı sıra ek seçenekler \nsunan özel bir hesap statüsüdür."
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "WoT Premium Hesap Günleri: %(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "Sahip olduğunuz kaynakları ihtiyacınız olanlara dönüştürün."
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "Kaynak Dönüştürücü"
+
+msgid "marketplace/banner"
+msgstr "Paket alımlarında sınır yok. Önceki yılların setlerine geri dönün ve en sevdiğiniz özelleştirme ögelerinden ekstra kopyalar edinin!"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "%(name)s satın alınsın mı?"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "Satın Al"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "İptal"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "Toplam:"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "Teknik nedenlerden dolayı alışveriş geçici olarak devre dışı. Daha sonra tekrar deneyin."
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "Alışveriş Geçici Olarak Devre Dışı"
+
+msgid "marketplace/kit/button/buy"
+msgstr "Satın Al"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "Stile Gidin"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "%(year)s için Şenlik Havası Seviyesini artırma ödülleri. Bu pakette bir stil bulunabilir.\n\nUygulanan ilk defa alış indirimi, Şenlik Operasyonları %(year)s için ulaşılan Şenlik Havası Seviyesine bağlıdır (Seviye I hariç)."
+
+msgid "marketplace/kit/description/Bro"
+msgstr "%(year)s için Kankaların Köylerinden kaynak toplama ödülleri. Bu pakette bir stil, çıkartma ve yazılar olabilir.\n\nUygulanan ilk defa alış indirimi, daha önce alınan ödüllerin sayısına bağlıdır."
+
+msgid "marketplace/kit/description/Cat"
+msgstr "%(year)s yılında Redshire Kedisinden Vazifeleri tamamlama ödülleri. Bu pakette stiller, çıkartmalar ve yazılar olabilir.\n\nUygulanan ilk defa alış indirimi, şimdiye kadar alınmış olan ödül sayısına bağlıdır."
+
+msgid "marketplace/kit/description/Dog"
+msgstr "Şenlik Operasyonları %(year)s kapsamında Chaffee'nin Heybelerini açma ödülleri. Bu pakette bir 2B stil, çıkartma veya yazı bulunabilir.\n\nUygulanan ilk defa alış indirimi, daha önce alınan ödüllerin sayısına bağlıdır."
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "%(year)s için Kankaların Köylerinden kaynak toplama ödülleri. Bu pakette bir stil, çıkartma ve yazılar olabilir.\n\nUygulanan indirim, daha önce alınan ödüllerin sayısına bağlıdır."
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "Tatil Kartı %(year)s gelişimi için ödüller. Bu pakette stiller, çıkartmalar ve yazılar bulunabilir.\n\nUygulanan ilk defa alış indirimi, daha önce aldığınız ödül sayısına bağlıdır."
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "Şenlik Operasyonları %(year)s için sürpriz ödül. Bir 2B stil içerir."
+
+msgid "marketplace/kit/description/default"
+msgstr "%(year)s yılından bir Koleksiyon tamamlama karşılığı verilen ödüller. Bu pakette stiller, çıkartmalar, amblemler ve yazılar bulunabilir.\n\nUygulanan ilk defa alış indirimi, daha önce alınan ödüllerin sayısına bağlıdır."
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "Dekorasyon Kutusu Stil Paketi"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "Çikolata Hediyesi Stil Paketi"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "Kar Ne Eğlenceli Stil Paketi"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "Şenlik Dönemi Geldi"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "Adamı Adam Yapan Adabıdır Stil Paketi"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "Derinliklerden Stil Paketi"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "Oyun Gecesi"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "Öylesine Pati İzi Stil Paketi"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "Kutu Dolusu Kedi Stil Paketi"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "Pofutop Stil Paketi"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "Pati-schach Testi"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "Tavlanmış Cam Stil Paketi"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "Zencefilli Kurabiye Zırhı Stil Paketi"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "\"G, FIS, E, D, C, H, A, G\" Stil Paketi"
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "Isı Yalıtımlı Zırh Stil Paketi"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "Nöbette Stil Paketi"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "Uslu Çocuk Stil Paketi"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "Kemik Torbası"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "Ağır Hediye Stil Paketi"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "Mandaligedan Stil Paketi"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "Doğum Haritası Stil Paketi"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "Robot Kamuflajı Stil Paketi"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "Çocukluğa Yürüyüş Stil Paketi"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "\"Eğilmez, Dostsuz Olmaz\" Stil Paketi"
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "Noel Ağacı Dekorasyonu Çıkartması"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "Sınırsız Coşku Çıkartması"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "Harikalar Diyarı Çıkartması"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "Kötü As Tankçı Stil Paketi"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "Halıyı Yaşa Stil Paketi"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "Tanecikli Zırh Stil Paketi"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "Narenciye Stil Paketi"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "Işıltılı Gece Stil Paketi"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "Kiraz Çiçeği Stil Paketi"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "Panda Büyüsü Stil Paketi"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "Tapınzırh Stil Paketi"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "Noele Giriş Stil Paketi"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "Şenlik Neşesi Stil Paketi"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "Mükemmel Paketlenmiş"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "Çin Yeni Yılı Stil Paketi"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "Modern Noel Stil Paketi"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "Sovyet Yeni Yılı Stil Paketi"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "Geleneksel Noel Stil Paketi"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "ALINDI"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "Satın almak için Şenlik Havası Seviye {{level}} \ngerekiyor"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "SATIN ALMA YÖNTEMİ"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "PAKET İÇERİĞİ"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "FİYAT"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "Şenlik Havası Gelişimi 2023"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "Şenlik Havası Gelişimi 2024"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "Şenlik Havası Gelişimi 2025"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "Şenlik Havası Gelişimi 2026"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "Kankalar Gelişimi 2024"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "Kankalar Gelişimi 2025"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "Kankalar Gelişimi 2026"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "Redshire Kedisinin Vazifeleri 2023"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "Redshire Kedisinin Vazifeleri 2024"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "Redshire Kedisinin Vazifeleri 2025"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "Redshire Kedisinin Vazifeleri 2026"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "Noel Koleksiyonu Albümü 2019"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "Noel Koleksiyonu Albümü 2020"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "Noel Koleksiyonu Albümü 2021"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "Noel Koleksiyonu Albümü 2022"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "Chaffee'den Görevler 2024"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "Chaffee'den Görevler 2025"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "Chaffee'den Görevler 2026"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "Büyü Koleksiyonu Albümü 2019"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "Büyü Koleksiyonu Albümü 2020"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "Büyü Koleksiyonu Albümü 2021"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "Büyü Koleksiyonu Albümü 2022"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "Kankalar Gelişimi 2023"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "Hediye Verme Sistemi 2022"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "Büyük Dekorasyonlar Albümü 2020"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "Büyük Dekorasyonlar Albümü 2021"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "Büyük Dekorasyonlar Albümü 2022"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "Yeni Yıl Koleksiyonu Albümü 2019"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "Yeni Yıl Koleksiyonu Albümü 2020"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "Yeni Yıl Koleksiyonu Albümü 2021"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "Yeni Yıl Koleksiyonu Albümü 2022"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "Ay Koleksiyonu Albümü 2019"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "Ay Koleksiyonu Albümü 2020"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "Ay Koleksiyonu Albümü 2021"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "Ay Koleksiyonu Albümü 2022"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "Noel Özel Hediyesi 2024"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "Noel Özel Hediyesi 2025"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "Noel Özel Hediyesi 2026"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "Çin Yeni Yılı Koleksiyonu Albümü 2018"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "Modern Noel Koleksiyonu Albümü 2018"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "Sovyet Yeni Yılı Koleksiyonu Albümü 2018"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "Geleneksel Noel Koleksiyonu Albümü 2018"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "Paket alınmadı"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "Alışveriş hakkı elde etmek için Şenlik Havası Seviye {level}'a ulaşın."
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "Şenlik Havası Gelişimi"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "Kankalar Gelişimi"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "Redshire Kedisinin Vazifeleri"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "Noel Koleksiyonu Albümü"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "Chaffee'den Görevler"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "Büyü Koleksiyonu Albümü"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "Kankalar Gelişimi"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "Hediye Verme Sistemi"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "Büyük Dekorasyonlar Albümü"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "Yeni Yıl Koleksiyonu Albümü"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "Ay Koleksiyonu Albümü"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "Noel Özel Hediyesi"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "Çin Yeni Yılı Koleksiyonu Albümü"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "Modern Noel Koleksiyonu Albümü"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "Sovyet Yeni Yılı Koleksiyonu Albümü"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "Geleneksel Noel Koleksiyonu Albümü"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "Şenlik Operasyonları {{year}} içinde ulaşılan Şenlik Havası Seviyesi: {{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "Alınan {{collectionName}} {{collectionYear}} ödülleri: {{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "Bu aracın onarılması gerekiyor."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "Seçili araç için özelleştirme geçerli değildir."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "Geçersiz"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "Bu araç savaşta."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "Bu araç bir taktik birimde."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "Uygun araç yok."
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "Yeterli Kaynak Yok"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "Gerekli:"
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "Kaynakları Köyünüzden ve Kankalarınızdan toplayabilir, savaşta kazanabilir ve Büyük Kutulardan alabilirsiniz."
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "2021'in Koleksiyonları için Ödüller."
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "2022'den Koleksiyonlar ve Tatil Kartı ödülleri."
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "Şenlik Operasyonları 2023'te etkinlik gelişimlerini tamamlama ve arkadaşlarınızdan kaynak toplama ödülleri."
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "Şenlik Operasyonları 2024'te etkinlik gelişimlerini tamamlama ve arkadaşlarınızdan kaynak toplama ödülleri."
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "Şenlik Operasyonları 2025'te etkinlik gelişimlerini tamamlama ve arkadaşlarınızdan kaynak toplama ödülleri."
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "Şenlik Operasyonları 2026'te etkinlik gelişimlerini tamamlama ve arkadaşlarınızdan kaynak toplama ödülleri."
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "2018-2021'dan Koleksiyonlar için ödüller."
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "Şenlik Operasyonları etkinliği sırasında Şenlik Havası {level}. Seviyesine ulaşan oyunculara açılır."
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "Kaynakları Şenlik Operasyonları Mağazasından önceki etkinliklerin ödüllerini satın almada kullanabilirsiniz."
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "Şenlik Operasyonları Mağazasında Özel Ürünler"
+
+msgid "masteryProgression/counter/title"
+msgstr "USTALIK"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "Ustalık ödülünde %{{discount}} indirim için {{tokens}} Ustalık Mührü toplayın."
+msgstr[1] "Ustalık ödülünde %{{discount}} indirim için {{tokens}} Ustalık Mührü toplayın."
+msgstr[2] "Ustalık ödülünde %{{discount}} indirim için {{tokens}} Ustalık Mührü toplayın."
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "Ustalık ödülünü ücretsiz olarak almak için {{tokens}} Ustalık Mührü toplayın."
+msgstr[1] "Ustalık ödülünü ücretsiz olarak almak için {{tokens}} Ustalık Mührü toplayın."
+msgstr[2] "Ustalık ödülünü ücretsiz olarak almak için {{tokens}} Ustalık Mührü toplayın."
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "-%{{discount}} İndirim"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "İndirim"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "Detaylar"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "Chaffee'nin evcil hayvan olarak açılabilmesi için önce Köyünüzde yer alması gerekiyor.\n\nKöyünüzdeki Noel Ağacı, Panayır ve Tertibatı yükseltin ve Şenlik Havası II. Seviyesine ulaşın."
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "Chaffee Yolda"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "Freya"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "Sahipsiniz"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "Olumlu!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "İptal"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "Daha Çok Altın Al"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "Yuvada Ön İzleme"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "Satın Al"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "Evcil hayvanlar savaşta size eşlik etmez, ancak Garajınıza kişilik katar ve faydalı ekonomik bonuslar sağlar. Husky, her savaşta kazanılan Savaş DP'sine +%10 bonus sağlar ve bu bonus günde 10 defaya kadar kullanılabilir."
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "Alışverişinizde indirim için {{masterySealsForDiscount}} Ustalık Mührü veya evcil hayvanı tamamen ücretsiz almak için {{masterySealsCountForFree}} Ustalık Mührü toplayın. Evcil hayvanınız etkinlik sona erdikten sonra bile sonsuza kadar Garajınızda kalacak."
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "Alışverişinizde indirim için {{masterySealsForDiscount}} Ustalık Mührü veya stili tamamen ücretsiz almak için {{masterySealsCountForFree}} Ustalık Mührü toplayın."
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "Alışverişinizde indirim için {{masterySealsForDiscount}} Ustalık Mührü veya aracı tamamen ücretsiz almak için {{masterySealsCountForFree}} Ustalık Mührü toplayın."
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "Husky"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "Ustalık Mühürleri Toplayın"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "Ustalık Ödülü"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "Garajınız İçin Yeni Bir Evcil Hayvan"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "Teknik nedenlerden dolayı alışveriş geçici olarak devre dışı. Daha sonra tekrar deneyin."
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "Alışveriş Geçici Olarak Devre Dışı"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "Panayıra Geri Dön"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "Noel Ağacına Geri Dön"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "Tertibata Geri Dön"
+
+msgid "maxLevelReached/description"
+msgstr "Ödül olarak Köyünüz için dekorasyonlar aldınız. Bunlar sıcacık bir hava oluşturur ve etkinliğin sonuna kadar Köyünüzde kalır."
+
+msgid "maxLevelReached/title/Fair"
+msgstr "Panayır Seviyesi artarak %(level)s oldu. %(toysCount)s adet dekorasyon ve bir manzara parçası aldınız."
+
+msgid "maxLevelReached/title/Fir"
+msgstr "Noel Ağacı Seviyesi artarak %(level)s oldu. %(toysCount)s adet dekorasyon ve bir manzara parçası aldınız."
+
+msgid "maxLevelReached/title/Installation"
+msgstr "Tertibat Seviyesi artarak %(level)s oldu. %(toysCount)s adet dekorasyon ve bir manzara parçası aldınız."
+
+msgid "menu/backToFriendsList"
+msgstr "ARKADAŞLAR LİSTESİNE GİT"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "Arkadaşlar listenize dönmek için tıklayın."
+
+msgid "menu/close"
+msgstr "GARAJA GİT"
+
+msgid "menu/closeTooltip"
+msgstr "Garaja Geri Git"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "Çıkma Olasılıkları"
+
+msgid "messages/quotes"
+msgstr "%(text)s"
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "Arkadaşınızın Köyünün adı."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "Köyünüzü ziyaret eden arkadaşlarınız tüm etkinlik boyunca köyün özgün adını görecek."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "Köyünüzün Adı"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "Arkadaşınızın Köyündeki Şenlik Havası Seviyesi."
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "Dış Görünüşe Git"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "Garaja Git"
+
+msgid "notification/attached3D/description"
+msgstr "Dış Görünüşün 3B Eklentiler bölümünü inceleyin."
+
+msgid "notification/attached3D/subtitle"
+msgstr "%(rarity)s 3B EK"
+
+msgid "notification/cityNameChanged"
+msgstr "Köy adı kaydedildi."
+
+msgid "notification/cityNameChanged/error"
+msgstr "Köy adı kaydedilemiyor. Daha sonra tekrar deneyin."
+
+msgid "notification/cityNameChanged/header"
+msgstr "Tebrikler!"
+
+msgid "notification/finish"
+msgstr "Şenlik Operasyonları bitti. Katılımınız için teşekkür ederiz, savaş alanında görüşmek üzere!"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "%(friendName)s Arkadaşınızdan Topladığınız Kaynaklar!"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "İşlem tamamlanırken hata."
+
+msgid "notification/friendService/disabled"
+msgstr "Arkadaşlar bölümü teknik nedenlerle devre dışı."
+
+msgid "notification/friendService/requestError"
+msgstr "İşlem tamamlanırken hata."
+
+msgid "notification/fullCityName"
+msgstr "%(description)s %(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "Artık Hediye Otomatı Jetonları satın alabilirsiniz."
+
+msgid "notification/giftMachine/available/button"
+msgstr "Otomata Git"
+
+msgid "notification/giftMachine/available/header"
+msgstr "Tebrikler!"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "Şenlik Havası Seviyesine Ulaşıldı: %(level)s/%(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "Ödüller Alındı!"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "Kutularla ilgili işlemler geçici olarak donduruldu."
+
+msgid "notification/lootBox/suspend/header"
+msgstr "Dikkat!"
+
+msgid "notification/marketplace/available/body"
+msgstr "Ürünler, Şenlik Operasyonları Mağazası'nda alışverişe açıldı."
+
+msgid "notification/marketplace/available/button"
+msgstr "Mağazaya Git"
+
+msgid "notification/marketplace/available/header"
+msgstr "Tebrikler!"
+
+msgid "notification/piggyBank/button/default"
+msgstr "Anlaşıldı!"
+
+msgid "notification/piggyBank/button/style"
+msgstr "Stile Git"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "Arkadaşlara Git"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "Kankalar için ödüller alındı!"
+
+msgid "notification/piggyBank/title/single"
+msgstr "%(reward)s alındı!"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "Arkadaşlara Git"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "Kaynak Toplayın"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "Kaynaklara Git"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "Arkadaş ekleyin, kaynaklarını sizinle paylaşacaklar!"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "Bir gün kaçırdınız o yüzden bugün daha fazla kaynak toplamayı ihmal etmeyin!"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "Her gün her türden {{@ style (color $color)}} {{resourcesCount}} adede kadar kaynak{{/}} almak ister misiniz?"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "{{@ style (color $color)}} {{friendName}}{{/}}'den her türden {{@ style (color $color)}} {{resourcesCount}} kaynak{{/}} toplayın!"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "Her türden {{@ style (color $color)}} {{resourcesCount}} kaynak{{/}} toplayın!"
+
+msgid "notification/resume"
+msgstr "Şenlik Operasyonları tekrar başladı."
+
+msgid "notification/rewardsReminder"
+msgstr "Kullanılmamış bazı ödülleriniz var. Mart'ın ortasına kadar etkinleştirmeyi unutmayın!"
+
+msgid "notification/suspend"
+msgstr "Şenlik Operasyonları geçici olarak durduruldu."
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "Ve %(amount)s Daha"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "Etkinliğe Git"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "UIaşılan Şenlik Havası Seviyesi: {{@ style (color $color)}}{{level}}{{/}}/{{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "Tüm Şenlik Operasyonları Sınama Görevleri Tamamlandı"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "Tamamlanan Şenlik Operasyonları Sınama Görevleri: {{@ style (color $color)}}{{completedAssignments}}{{/}}/{{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "%(rarity)s 3B EK"
+
+msgid "notifications/challenge/label/discount"
+msgstr "Seviye %(level)s araçta indirim"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "Tüm {{guestName}} Vazifeler Tamamlandı!"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "Steve'den"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "Tamamlanan {{guestName}} Vazifeler: {{@ style (color $color)}}{{completedAssignments}}{{/}}/{{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "Kutulara Gidin"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "Noel Kutuları Alındı!"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "Büyü Kutuları Alındı!"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "Yeni Yıl Kutuları Alındı!"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "Ay Kutuları Alındı!"
+
+msgid "notifications/mastery/title"
+msgstr "Şenlik Operasyonları Sınaması Ustalık İçin Tamamlandı"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "Ferdinand'ın Görevleri {{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "Tamamlandı: {{@ style (color $color)}}{{current}}{{/}} / {{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "Hediyenizin tadını çıkarın: 3B eklentiler ve daha fazlası"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "Hediyenizin tadını çıkarın: %(amount)s \"%(itemName)s\" yazısı alındı"
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "Hediyenizin tadını çıkarın: %(amount)s \"%(itemName)s\" çıkartması alındı"
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "Hediyenizin tadını çıkarın: \"%(itemName)s\" 2B stili alındı"
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "Ferdinand'a"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "Ferdinand'a iyileştirilmiş ödüller ve ürünler almak için Paketler satın alın."
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "Ferdinand Geldi - Size Sürprizi Var!"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "Kullanılabilir Jeton"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "Jetonları özel Hediye Otomatından hediyelerle takas edin."
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "Jetonları Şenlik Operasyonları Sınama görevlerini tamamlayarak veya belirli Şenlik Havası Seviyelerine ulaşarak kazanabilirsiniz. Jetonlar, Hediye Otomatını çalıştırmada kullanılır."
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "Hediye Otomatı"
+
+msgid "percentageValue/default"
+msgstr "%%(value)s"
+
+msgid "percentageValue/withMinus"
+msgstr "-%{{value}}"
+
+msgid "percentageValue/withPlus"
+msgstr "+%%(value)s"
+
+msgid "petRewardView/buttonAccept"
+msgstr "Olumlu!"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "Yuvaya Gidin"
+
+msgid "petRewardView/rewardDescription"
+msgstr "{{petName}}, savaşlar arasında garajınıza biraz can katacak.\nEk ödüller alın ve özgün etkinliklere erişim açın!"
+
+msgid "petRewardView/title"
+msgstr "{{petName}} artık burada kalacak!"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "ŞENLİK OPERASYONLARI SINAMASI"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "SINAMA GÖREVİ TAMAMLANDI"
+
+msgid "progress/default"
+msgstr "{{value}} / {{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "Sınamaya Gidin"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "Satın Al"
+
+msgid "promoInfo/text"
+msgstr "{{petName}}'ı Garajınıza kalıcı olarak eklemek için Şenlik Operasyonları Sınama görevlerini tamamlayarak ücretsiz kazanın veya bu dört ayaklı arkadaşı altın ile satın alın. {{petName}} etkinlik bittikten sonra bile sizinle kalacak."
+
+msgid "promoInfo/title"
+msgstr "Nasıl Alınır"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "Jetonları kullanarak Hediye Otomatını çalıştırın. Jeton başına bir hediye alacaksınız."
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "Ekonomik Bonuslar"
+
+msgid "randomResourceTooltip/description"
+msgstr "Kaynakları kullanarak misafirlerinizden vazifeleri tamamlayın; Noel Ağacı, Tertibat ve Panayır Seviyelerini yükseltin ve başka işlemler gerçekleştirin."
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "Şu kaynaklardan birinden {{@ style (color $color)}}{{value}} ürün{{/}}:"
+
+msgid "randomResourceTooltip/title"
+msgstr "Rastgele Kaynak"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "Tüm mürettebata uygulanır. Mürettebat Kitabı çalışıldığında her mürettebat üyesine 20.000 DP sağlar. Görevleri tamamlama ve oyun etkinliklerine katılma karşılığında kazanılabilir."
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "Yönergeler bir savaş boyunca etkindir. Eğitilmiş yetenekleri iyileştirir veya henüz eğitilmemiş olanları etkin hâle getirir."
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "Tüm mürettebata uygulanır. Mürettebat Kitabı çalışıldığında her mürettebat üyesine 100.000 DP sağlar. Oyun etkinliklerine katılma karşılığında kazanılabilir."
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "Yönergeler bir savaş boyunca araca takılı donanımın etkisini iyileştirir."
+
+msgid "randomReward/description/randomHOToy"
+msgstr "Dekorasyonlar Şenlik Havası Seviyesini etkilemez. Etkinlik sona erene kadar sizde kalır ve Köyünüzün tatlı ve sıcacık olmasını sağlarlar."
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "Mürettebat üyelerinizi daha hızlı eğitmek için rastgele bir Eğitim Broşürü alın"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "Rastgele mürettebat yönergeleri alın"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "Mürettebat üyelerinizi daha hızlı eğitmek için rastgele bir Eğitim El Kitabı alın"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "Rastgele donanım yönergeleri alın"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "Noel Ağacı, Panayır veya Tertibat için rastgele bir dekorasyon alın"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "Rastgele Eğitim Broşürü"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "Rastgele Mürettebat Yönergeleri"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "Rastgele Eğitim El Kitabı"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "Rastgele Donanım Yönergeleri"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "Rastgele Dekorasyon"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "Sıcak Kehribar"
+
+msgid "resource/type/ny_crystal"
+msgstr "Kaya Kristali"
+
+msgid "resource/type/ny_emerald"
+msgstr "Saf Zümrüt"
+
+msgid "resource/type/ny_iron"
+msgstr "Meteor Demiri"
+
+msgid "resourceBox/label/multiple"
+msgstr "ÖDÜLLERİ ALIN"
+
+msgid "resourceBox/label/single"
+msgstr "ÖDÜLÜ ALIN"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "Tüm ödüller alındı."
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "Kaynakları %(friendsCount)s Kankanızın her birinden günde bir kere toplayabilirsiniz. Bu işlem onların kendi Köylerinden toplayabilecekleri kaynak miktarını azaltmaz."
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "Kaynak Toplama"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "Ödülleri Görmek İçin Tıklayın"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "Kankalarınızın Köylerinden kaynak toplarken ödüller alabilirsiniz."
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "Kankalardan Kaynak Toplama Ödülü"
+
+msgid "resourceCollector/button/collect"
+msgstr "Kaynak Toplayın"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "Kanka Olarak İşaretle"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "Arkadaşlara Git"
+
+msgid "resourceCollector/status/Available"
+msgstr "Her gün arkadaşınızın Köyünden, her türden {{@ style (color $color)}} {{collectAmount}} kaynak{{/}} toplayın!"
+
+msgid "resourceCollector/status/Finished"
+msgstr "Bu yıl bu Kankanızın Köyünden alabileceğiniz tüm kaynakları topladınız! Daha çok kaynak edinmenin diğer yollarına bakın."
+
+msgid "resourceCollector/status/Limit"
+msgstr "Zaten {{@ style (color $color)}}iki Kankanız{{/}} var. Bu arkadaştan kaynak toplamak için onu Arkadaşlar listenizden Kanka olarak işaretleyin."
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "Ek kaynak toplayabileceğiniz {{@ style (color $color)}}Kanka{{/}} sınırını aştınız. Seçiminizi {{icon}}{{@ style (color $color)}}{{timer}}{{/}} içinde Arkadaşlar listenizden değiştirebilirsiniz."
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "Bu arkadaşınızın Köyünden her gün her türden {{@ style (color $color)}} {{collectAmount}} kaynak{{/}} toplamak için onu {{@ style (color $color)}}Kanka{{/}} olarak belirleyin."
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{icon}} Kankanızın Köyünden {{@ style (color $color)}}{{timer}}{{/}} içinde her türden {{@ style (color $color)}} {{collectAmount}} kaynak{{/}} toplayabilirsiniz."
+
+msgid "resourceCollector/status/available"
+msgstr "Her türden {{@ style (color $color)}} {{collectAmount}} kaynak{{/}} toplayın!"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}} Kaçırılan toplama günleri: {{skippedDays}}. Bugün her türden günlük {{@ style (color $color)}} {{collectAmount}} kaynağın{{/}} yanı sıra ek {{@ style (color $color)}} {{collectAmountExtra}} kaynak{{/}} toplayabilirsiniz!"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{icon}} {{@ style (color $color)}}{{timer}}{{/}} içinde her türden {{@ style (color $color)}} {{collectAmount}} kaynak{{/}} toplayabilirsiniz."
+
+msgid "resourceCollector/status/finished"
+msgstr "Bu yıl Köyden alabileceğiniz tüm kaynakları topladınız! Daha çok kaynak edinmenin diğer yollarına bakın."
+
+msgid "resourceCollector/status/note"
+msgstr "Bu, arkadaşınızın toplayabileceği kaynak miktarını azaltmaz."
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "Günde bir kere her türden {{@ style (color $color)}} {{collectAmount}} kaynak{{/}} toplayabilirsiniz.{{br}}Bir veya daha fazla gün kaçırırsanız, bir dahaki sefere her türden {{@ style (color $color)}} {{collectAmountExtra}} kaynak{{/}} toplayabileceksiniz.{{br}}Kaynaklar sadece kaçırdığınız {{@ style (color $color)}}bir{{/}} gün için telafi edilir."
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "Bir veya daha fazla gün kaçırdınız ve kaynak toplamadınız. Bugün her türden {{@ style (color $color)}}{{collectAmountExtra}} kaynak{{/}} toplayabilirsiniz.{{br}}Günlük normal miktar: Her türden {{@ style (color $color)}} {{collectAmount}} kaynak{{/}}."
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "Günde bir kere her türden {{@ style (color $color)}} {{collectAmount}} kaynak{{/}} toplayabilirsiniz.{{br}}Bir veya daha fazla gün kaçırırsanız, bir dahaki sefere her türden {{@ style (color $color)}} {{collectAmountExtra}} kaynak{{/}} toplayabileceksiniz.{{br}}Kaynaklar sadece kaçırdığınız {{@ style (color $color)}}bir{{/}} gün için telafi edilir."
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "Bu yıl Köyden alabileceğiniz tüm kaynakları topladınız!{{br}}Daha çok kaynak edinmenin diğer yollarına bakın."
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "Sorunu düzeltmek için çalışıyoruz. Lütfen daha sonra tekrar deneyin."
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "Kaynak Toplama"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "Kaçırılan Günler İçin Kaynak"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "Kaynaklar {{timer}} içinde açılacak"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "Kaynak Toplama"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "Toplanamıyor"
+
+msgid "resourceListTooltip/title"
+msgstr "Kutu Türlerine Göre Ana Kaynaklar"
+
+msgid "resourceProgression/collectLabel"
+msgstr "Tüm ödüller toplandı"
+
+msgid "resourceProgression/finalLabel"
+msgstr "Tüm ödüller alındı"
+
+msgid "resourceProgression/label"
+msgstr "Kankalardan Kaynak Toplama"
+
+msgid "resourceTooltip/available"
+msgstr "Mevcut"
+
+msgid "resourceTooltip/description"
+msgstr "Günde toplanan"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "Sıcak Kehribarı Vazifeleri tamamlamak için kullanın."
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "Kaya Kristalini Noel Ağacı ve Tertibat Seviyelerinizi artırmak için kullanın."
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "Saf Zümrütü Panayır ve Tertibat Seviyelerinizi artırmak için kullanın."
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "Meteor Demirini Vazifeleri tamamlamak için kullanın."
+
+msgid "resourceTooltip/forShop/description"
+msgstr "Şenlik Operasyonları için geçici bir oyun içi para türü. Kaynakları kullanarak misafirlerinizden vazifeleri tamamlayın; Noel Ağacı, Tertibat ve Panayır seviyelerini artırın ve başka işlemleri gerçekleştirin."
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "Her kutuda kaynak bulunmaktadır"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "Bir veya daha fazla gün kaçırırsanız bir dahaki sefere daha çok Sıcak Kehribar alacaksınız."
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "Bir veya daha fazla gün kaçırırsanız bir dahaki sefere daha çok Kaya Kristali alacaksınız."
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "Bir veya daha fazla gün kaçırırsanız bir dahaki sefere daha çok Saf Zümrüt alacaksınız."
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "Bir veya daha fazla gün kaçırırsanız bir dahaki sefere daha çok Meteor Demiri alacaksınız."
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "Sorunu düzeltmek için çalışıyoruz. Lütfen daha sonra tekrar deneyin."
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "Veri Yok"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "Dönüştür"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "İptal"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "İşlem teknik nedenler sebebiyle geçici olarak yapılamamakta. Lütfen daha sonra tekrar deneyin."
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "Dönüştürülemiyor"
+
+msgid "resourcesConvertDialog/title"
+msgstr "{{from}}, {{to}}'a dönüştürülsün mü?"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "Dönüştür"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "Kasanızda olandan daha yüksek bir kaynak değeri belirttiniz."
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "Takas oranı: {{from}}:{{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "İstediğiniz kaynaktan tam miktarı almak için {{@ style (color $color)}}{{multiple}} katları{{/}} olan bir değer belirtin. {{multiple}} katları olmayan değerler {{@ style (color $color)}}otomatik olarak{{/}} aşağı yuvarlanır."
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "İstediğiniz kaynaktan tam miktar harcamak için {{@ style (color $color)}}{{multiple}} katları{{/}} olan bir değer belirtin. {{multiple}} katları olmayan değerler {{@ style (color $color)}}otomatik olarak{{/}} aşağı yuvarlanır."
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "Büyük Kutulara Git"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "Günlük Görevlere Git"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "Kaynakları Köyünüzden ve Kankalarınızdan toplayabilir, savaşta kazanabilir ve Büyük Kutulardan alabilirsiniz."
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "Yeterli Kaynak Yok"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "İlk kaynağı zaten seçtiniz."
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "Dönüştürme için yeterli kaynak yok."
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "Bu kaynaktan"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "Şuna"
+
+msgid "resourcesConvertPopover/title"
+msgstr "Kaynak Dönüştürücü"
+
+msgid "reward/label/premiumDay"
+msgstr "WoT Premium Hesap günü"
+
+msgid "reward/label/premiumDays"
+msgstr "WoT Premium Hesap günü: %(count)s"
+
+msgid "reward/tmanToken"
+msgstr "Mürettebat üyesi \"%(name)s\""
+
+msgid "rewardKit/Christmas"
+msgstr "Noel"
+
+msgid "rewardKit/Fairytale"
+msgstr "Büyü"
+
+msgid "rewardKit/NewYear"
+msgstr "Yeni Yıl"
+
+msgid "rewardKit/Oriental"
+msgstr "Ay"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "Satın alma ve açma geçici olarak devre dışı"
+
+msgid "rewardKit/buy"
+msgstr "Satın Al"
+
+msgid "rewardKit/get"
+msgstr "Daha Al"
+
+msgid "rewardKit/name/premium"
+msgstr "Büyük Kutular"
+
+msgid "rewardKit/open"
+msgstr "Kutulara Git"
+
+msgid "rewardKit/unavailable"
+msgstr "Geçici olarak kullanılamaz"
+
+msgid "rewardKit/upper/get"
+msgstr "DAHA ÇOK AL"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "{{@ style (color $color)}}Şenlik Havası II. Seviyesinde{{/}} size katılır"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "Ferdinand, Görevlerini tamamlama karşılığında size Heybeler getirir. Ayrıca iyileştirilmiş ödülleri olan yeni ve gelişmiş {{@ style (color $color)}}Ferdinand'ın Paketlerini{{/}} de satın alabilirsiniz."
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "Karargâhınızda bulunur"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "Kedi dost"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "Ferdinand"
+
+msgid "sackOwner/backLabel"
+msgstr "FERDINAND'A"
+
+msgid "sackOwner/empty/button"
+msgstr "Köye Git"
+
+msgid "sackOwner/empty/description"
+msgstr "Köyünüzdeki Noel Ağacını, Panayırı ve Tertibatı yükselterek Şenlik Havası II. Seviyeye ulaşın. Bundan sonra Ferdinand; görevler, ödüller ve özelleştirme ögeleri ile gelecek."
+
+msgid "sackOwner/empty/title"
+msgstr "Ferdinand Yolda"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "Bir Gelişmiş Heybe alın ve Ferdinand için Gelişmiş Paketi açın."
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "Bir Mükemmel Heybe alın ve Ferdinand için Mükemmel Paketi açın."
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "Bir Muhteşem Heybe alın ve Ferdinand için Muhteşem Paketi açın."
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "Bir Harika Heybe alın ve Ferdinand için Harika Paketi açın."
+
+msgid "sacksActionButtonWidget/title"
+msgstr "Ferdinand'dan Görevler İçin Daha Çok Ödül"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "Ferdinand'dan Görevlerden {{missionsCompleted}}/{{missionsTotal}} bitti.\nDiğerleri için daha sonra tekrar bakın."
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "Tamamlanan: {{missionsCompleted}} {{@ style (color $color)}}/{{missionsTotal}} {{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "Ferdinand'dan Görevler {{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr "Ferdinand'dan Görev tamamlama karşılığında bir {{@ style (color $color)}}Temel Heybe{{/}} alacaksınız.{{br}}Ferdinand'dan Görev tamamlama karşılığında daha değerli ödüller almak için Satın Al tuşuna tıklayın."
+
+msgid "sacksTooltip/description/level2"
+msgstr "Ferdinand'dan Görev tamamlama karşılığında bir {{@ style (color $color)}}Gelişmiş Heybe{{/}} alacaksınız.{{br}}Ferdinand'dan Görev tamamlama karşılığında daha değerli ödüller almak için Satın Al tuşuna tıklayın."
+
+msgid "sacksTooltip/description/level3"
+msgstr "Ferdinand'dan Görev tamamlama karşılığında bir {{@ style (color $color)}}Mükemmel Heybe{{/}} alacaksınız.{{br}}Ferdinand'dan Görev tamamlama karşılığında daha değerli ödüller almak için Satın Al tuşuna tıklayın."
+
+msgid "sacksTooltip/description/level4"
+msgstr "Ferdinand'dan Görev tamamlama karşılığında bir {{@ style (color $color)}}Muhteşem Heybe{{/}} alacaksınız.{{br}}Ferdinand'dan Görev tamamlama karşılığında daha değerli ödüller almak için Satın Al tuşuna tıklayın."
+
+msgid "sacksTooltip/description/level5"
+msgstr "Ferdinand'dan Görev tamamlama karşılığında bir {{@ style (color $color)}}Harika Heybe{{/}} alacaksınız.{{br}}Bu Heybede bir Ferdinand'dan Görev tamamlama karşılığında alabileceğiniz en değerli ödüller bulunur. Daha fazla bilgi almak için Heybenin bilgi tuşuna tıklayın."
+
+msgid "sacksTooltip/title/level1"
+msgstr "Temel Heybe"
+
+msgid "sacksTooltip/title/level2"
+msgstr "Gelişmiş Heybe"
+
+msgid "sacksTooltip/title/level3"
+msgstr "Mükemmel Heybe"
+
+msgid "sacksTooltip/title/level4"
+msgstr "Muhteşem Heybe"
+
+msgid "sacksTooltip/title/level5"
+msgstr "Harika Heybe"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "Jetonları, Şenlik Operasyonları Sınama görevlerini tamamlama ödülü olarak ve Köyünüzün Şenlik Havası Seviyesini artırarak alabilirsiniz."
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "Kullanılabilir Jeton Yok"
+
+msgid "settings/Christmas"
+msgstr "Noel"
+
+msgid "settings/Fairytale"
+msgstr "Büyülü Yeni Yıl"
+
+msgid "settings/NewYear"
+msgstr "Yeni Yıl"
+
+msgid "settings/Oriental"
+msgstr "Ay Yeni Yılı"
+
+msgid "settings/asian"
+msgstr "Çin Yeni Yılı"
+
+msgid "settings/modernWestern"
+msgstr "Modern Noel"
+
+msgid "settings/soviet"
+msgstr "Sovyet Yeni Yılı"
+
+msgid "settings/traditionalWestern"
+msgstr "Geleneksel Noel"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "Bugün {{@ style (color $color)}}{{count}}{{/}} şenlik paketi var"
+msgstr[1] "Bugün {{@ style (color $color)}}{{count}}{{/}} şenlik paketi var"
+msgstr[2] "Bugün {{@ style (color $color)}}{{count}}{{/}} şenlik paketi var"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "24 saat içinde %(maxCount)s şenlik paketinden fazlasını satın alamazsınız"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "Bugün etkinliğin son günü. Alınabilecek tüm şenlik paketlerini zaten aldınız."
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "Bugün zaten %(maxCount)s şenlik paketi aldınız. Sınırlama %(hours)s sa. %(minutes)s dk. içinde sıfırlanacak."
+
+msgid "shopOverlay/tooltip/title"
+msgstr "Şenlik Paketleri Alışverişi"
+
+msgid "slotLockedTooltip/caption"
+msgstr "Bu yuvayı açmak için bu Dekorasyon alanını {{@ style (color $color)}}{{level}}. Seviyeye{{/}} yükseltin."
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "Hediyeyi alırken hata. İşlem geçici olarak devre dışı."
+
+msgid "surpriseBanner/active/description"
+msgstr "Alınmaya hazır bir hediye var"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "Yakında bir hediye geliyor"
+
+msgid "surpriseBanner/title"
+msgstr "Ho, ho, ho, Komutanlar!"
+
+msgid "surpriseGift/primaryButton"
+msgstr "Garajda Bak"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "+%%%(value)s %(bonusName)s bonusu eklendi"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "krediye"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "Serbest DP'ye"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "Mürettebat DP'sine"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "Savaş DP'sine"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "Steve'den"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "Ustalık Mührü eklendi"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "Ustalık Mühürleri eklendi %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "Sınama Mührü eklendi"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "Sınama Mühürleri eklendi %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "Hediye Otomatı Jetonu eklendi"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "Hediye Otomatı Jetonu eklendi: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "%(guest)s Vazife Tamamlandı!"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "Kedi Ferdinand geldi"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "Hediyenizin tadını çıkarın!"
+
+msgid "tabBar/Fair"
+msgstr "Panayır"
+
+msgid "tabBar/Fir"
+msgstr "Noel Ağacı"
+
+msgid "tabBar/FriendFair"
+msgstr "Panayır"
+
+msgid "tabBar/FriendFir"
+msgstr "Noel Ağacı"
+
+msgid "tabBar/FriendInstallation"
+msgstr "Tertibat"
+
+msgid "tabBar/FriendResources"
+msgstr "Kaynaklar"
+
+msgid "tabBar/FriendTown"
+msgstr "Köyün Görünüşü"
+
+msgid "tabBar/Installation"
+msgstr "Tertibat"
+
+msgid "tabBar/Resources"
+msgstr "Kaynaklar"
+
+msgid "tabBar/Town"
+msgstr "Köyün Görünüşü"
+
+msgid "tabBar/body/Fair"
+msgstr "Şenlik Havası Seviyesini artırmak için Panayırı iyileştirin."
+
+msgid "tabBar/body/Fir"
+msgstr "Şenlik Havası Seviyesini artırmak için Noel Ağacını iyileştirin."
+
+msgid "tabBar/body/FriendFair"
+msgstr "Panayır arkadaşınız tarafından süslendi."
+
+msgid "tabBar/body/FriendFir"
+msgstr "Noel Ağacı arkadaşınız tarafından süslendi."
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "Tertibat arkadaşınız tarafından süslendi."
+
+msgid "tabBar/body/FriendResources"
+msgstr "Kankalarınızın Köylerinden kaynaklar toplayın ve ödüller kazanın."
+
+msgid "tabBar/body/FriendTown"
+msgstr "Arkadaşınızın Köyünde süslenmiş nesnelerin görüntüsü."
+
+msgid "tabBar/body/Installation"
+msgstr "Şenlik Havası Seviyesini artırmak için Tertibatı iyileştirin."
+
+msgid "tabBar/body/Resources"
+msgstr "Şenlik Operasyonları Gelişiminde ilerlemek için kaynaklar toplayın."
+
+msgid "tabBar/body/Town"
+msgstr "Şenlik Havası Seviyesini artırmak için Köyünüzdeki nesneleri iyileştirin."
+
+msgid "tabBar/body/guestA"
+msgstr "Steve'den Vazifeleri tamamlayarak ekonomik bonuslar gibi ödüller alın."
+
+msgid "tabBar/body/headquarters"
+msgstr "Karargâhta tüm misafirlerin yanı sıra onlara verilen ürünleri bulacaksınız."
+
+msgid "tabBar/body/sackOwner"
+msgstr "Ferdinand'dan Görevleri tamamlayarak daha çok ödül alın."
+
+msgid "tabBar/body/tournament"
+msgstr "Özel görevleri tamamlayarak değerli ödüller alın."
+
+msgid "tabBar/guestA"
+msgstr "Vazifeler"
+
+msgid "tabBar/headquarters"
+msgstr "Karargâh"
+
+msgid "tabBar/previous"
+msgstr "Miras"
+
+msgid "tabBar/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "Vazifeler"
+
+msgid "tabBar/title/headquarters"
+msgstr "Karargah"
+
+msgid "tabBar/title/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/tournament"
+msgstr "Şenlik Operasyonları Sınaması"
+
+msgid "tabBar/tournament"
+msgstr "Sınama"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%%(value)"
+
+msgid "tankSlot/tooltip/description"
+msgstr "Yuva için Premium ve kiralık araçlar dışında bir Seviye V-X araç seçebilirsiniz. Aracın seviyesi Şenlik Havası Seviyesine bağlıdır. Aracı olan her yuvanın bonusu elle seçilir:"
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "Serbest Deneyime"
+
+msgid "tankSlot/tooltip/header"
+msgstr "Şenlik Operasyonları Yuvası"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "Etkinlik sırasında etkinleştirilen maksimum bonus etkinliğin sonundan itibaren belirli bir süre daha Şenlik Operasyonları araçlarına uygulanacaktır."
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "Mürettebat Deneyimi"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "Savaş Deneyimine"
+
+msgid "titles/friendHangar"
+msgstr "ARKADAŞ KÖYÜ"
+
+msgid "titles/holidayOps"
+msgstr "ŞENLİK OPERASYONLARI"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "Noel Ağacı, Panayır veya Tertibatı için rastgele bir dekorasyon alın.\n\nDekorasyonlar, Şenlik Havası Seviyesini etkilemez. Etkinlik bitene kadar sizde kalır, Köyünüzü güzel ve sıcacık hale getirirler."
+
+msgid "tooltip/randomHOToy/title"
+msgstr "Rastgele Dekorasyon"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "Köyünüzdeki Noel Ağacı için rastgele bir dekorasyon alın.\n\nDekorasyonlar, Şenlik Havası Seviyesini etkilemez. Etkinlik bitene kadar sizde kalır, Köyünüzü güzel ve sıcacık hale getirirler."
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "Ağaç Renkleri"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%%%(value)s"
+
+msgid "tournament/arrowButton/closed"
+msgstr "DAHA FAZLA"
+
+msgid "tournament/arrowButton/opened"
+msgstr "DAHA AZ"
+
+msgid "tournament/backLabel"
+msgstr "SINAMAYA GİT"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "Dekorasyon Seviyesi"
+
+msgid "triggerHints/DecorationZones"
+msgstr "Dekorasyon Alanı\nSeviyesini Artırın!"
+
+msgid "triggerHints/Marketplace"
+msgstr "Sınırsız Paket\nSatın Almak Mümkün"
+
+msgid "triggerHints/Resources"
+msgstr "Kaynak toplayın!"
+
+msgid "triggerHints/guestA"
+msgstr "Vazifeleri tamamlayın!"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "Dekorasyon Alanı\nSeviyesini Artırın!"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "Kaynak toplayın!"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "Vazifeleri tamamlayın!"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "Görevleri tamamlayın!"
+
+msgid "triggerHints/tournament"
+msgstr "Görevleri tamamlayın!"
+
+msgid "upgrade/title/fair"
+msgstr "Panayırı %(level)s Seviyesine yükseltin"
+
+msgid "upgrade/title/fir"
+msgstr "Noel Ağacını %(level)s Seviyesine yükseltin"
+
+msgid "upgrade/title/installation"
+msgstr "Tertibatı %(level)s Seviyesine yükseltin"
+
+msgid "upgrade/title/notEnough"
+msgstr "Yeterli Kaynak Yok"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "Şenlik Operasyonları stilini, uygulanmış özelleştirme ögelerinin üzerinde göster/gizle. Gizliliğe olan bonuslar toplanmaz."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "Şenlik Operasyonları stilini, uygulanmış özelleştirme ögelerinin üzerinde göster/gizle. Gizliliğe olan bonuslar toplanmaz."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "Şenlik Operasyonları stili"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "Şenlik Operasyonları stili"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "Uygun araç yok. Tüm araştırılabilir Seviye {{level}} araçlar elde edildi."
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "Ülke"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "Tür"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "İptal"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "Seç"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "Kriterlere uygun hiç araç bulunamadı."
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "Bir Seviye {{level}} araç seçerek {{@ style (color $color)}}%{{discount}} kredi indirimi{{/}} uygulayın. Liste zaten aynı veya daha büyük bir indirim uygulanmış araçları göstermez."
+
+msgid "vehicleDiscountPopover/title"
+msgstr "Seviye {{level}} Araç Seçin"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "Bu araç hattı şuna ulaşıyor:"
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%%%(bonus)s"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "Açılan her yuvanın bonusu elle seçilir."
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "Serbest Deneyime"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "Yuvalara daha yüksek seviyeli araçlar seçmek için Şenlik Havası Seviyenizi artırın."
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "VEYA"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "Mürettebat Deneyimine"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "Savaş Deneyimine"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s–%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "Yuva için Seviye V-X bir araç seçebilirsiniz. Araç seviyesi Şenlik Havası Seviyesine bağlıdır."
+
+msgid "vehiclesView/subtitle"
+msgstr "Premium ve kiralık araçlar dışında herhangi bir araç seçin ve Rastgele Savaşlarda seçilen deneyime ek bonuslar alın."
+
+msgid "vehiclesView/title"
+msgstr "Şenlik Operasyonları Araçları"
+
+msgid "widget/description"
+msgstr "Süsleyebileceğiniz üç nesneniz var. Her nesnenin beş seviyesi bulunuyor. Bir nesneyi iyileştirmek için {{@class $nowrap}}{{crystalIcon}} Kaya{{/}} Kristali ve {{@class $nowrap}}{{emeraldIcon}} Saf{{/}} Zümrüt kaynaklarını kullanın. Nesneleri iyileştirmek Şenlik Havası Seviyesini artırır."
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "Her zaman etkin. Steve'den Vazifeleri tamamlayarak artırılabilir."
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "Kredi Bonusu"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "Steve'den Vazifeleri tamamlarken hem her savaşta kazanacağınız krediye hem de seçeceğiniz deneyim türüne ekonomik bonuslar biriktireceksiniz."
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "Ekonomik Bonuslar"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "ya da"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "Şenlik Havasını {{@ style (color $color)}}{{level}}. Seviyeye{{/}} artırın"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "Şenlik Havası Seviyesine {{@ style (color $color)}}eşit veya altında seviyede bir araç{{/}} seçin."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "Şenlik Havası Seviye X'da bonuslar Seviye XI araçlara da uygulanacak."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "DP Bonusu Aktif Değil"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "Bonus {{@ style (color $color)}}Premium{{/}} ve {{@ style (color $color)}}kiralık araçlar{{/}} için geçerli değildir."
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "Üç deneyim türünden seçeceğiniz birine bonus."
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "Aracın seviyesi, Şenlik Havası Seviyesine eşit veya bundan daha küçükse etkindir. Steve'den Vazifeleri tamamlayarak artırılabilir."
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "Şenlik Havası Seviye X'da bonuslar Seviye XI araçlara da uygulanacak."
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "DP'ye Bonus"
+
+msgid "widget/menu/challenge/body"
+msgstr "Şenlik Operasyonları Sınamasını ve Steve'den Vazifeleri tamamlayarak aralarında ekonomik bonuslar da olan değerli ödüller alın."
+
+msgid "widget/menu/challenge/header"
+msgstr "Görevler"
+
+msgid "widget/menu/challenge/title"
+msgstr "GÖREVLER"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "Şenlik Operasyonları etkinliğinde Kankalarınızın, Misafirlerin Vazifelerinde kaydettikleri gelişmelerini takip edin."
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "Arkadaşın Karargâhı"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "ARKADAŞIN KARARGÂHI"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "Kankalarınızın Köylerinden kaynaklar toplayın ve onların Şenlik Operasyonları etkinliğindeki gelişimlerini takip edin."
+
+msgid "widget/menu/friendGlade/header"
+msgstr "Arkadaş Köyü"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "ARKADAŞ KÖYÜ"
+
+msgid "widget/menu/friends/body"
+msgstr "Kankalarınızın Köylerinden kaynaklar toplayın ve onların Şenlik Operasyonları etkinliğindeki gelişimlerini takip edin."
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "Arkadaşlar bölümü teknik nedenlerle şu anda devre dışı."
+
+msgid "widget/menu/friends/header"
+msgstr "Arkadaşlar"
+
+msgid "widget/menu/friends/title"
+msgstr "ARKADAŞLAR"
+
+msgid "widget/menu/gift/title"
+msgstr "OTOMAT"
+
+msgid "widget/menu/glade/body"
+msgstr "Şenlik Havası Seviyesini artırmak için Köyünüzdeki nesneleri iyileştirin."
+
+msgid "widget/menu/glade/header"
+msgstr "Köy"
+
+msgid "widget/menu/glade/title"
+msgstr "KÖY"
+
+msgid "widget/menu/info/body"
+msgstr "Şenlik Operasyonları hakkında detaylı bilgi."
+
+msgid "widget/menu/info/header"
+msgstr "Etkinlik Hakkında"
+
+msgid "widget/menu/marketplace/body"
+msgstr "Geçmiş Şenlik Operasyonları etkinliklerinin ödüllerini satın alın."
+
+msgid "widget/menu/marketplace/header"
+msgstr "Şenlik Operasyonları Mağazası"
+
+msgid "widget/menu/marketplace/title"
+msgstr "MAĞAZA"
+
+msgid "widget/menu/rewards/body"
+msgstr "Şenlik Havası Seviyesini artırma ödüllerinin listesi."
+
+msgid "widget/menu/rewards/header"
+msgstr "Ödüller"
+
+msgid "widget/menu/rewards/title"
+msgstr "ÖDÜLLER"
+
+msgid "widget/rewardsButton/label"
+msgstr "Seviye Ödülleri"
+
+msgid "widget/title"
+msgstr "Şenlik Havası"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "AD DEĞİŞTİR"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "Köyünüz için yeni bir ad seçip kaydedebilir veya orijinal adı kaydedebilirsiniz."
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "Köyünüzün Adını Değiştirme"
+
+msgid "widgetTooltip/level"
+msgstr "Hava Seviyesi"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints} - {finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "Hava Puanı"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "Şenlik Havası Seviyesi"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "Şenlik Havası Seviyesini artırarak değerli ödüller alın."

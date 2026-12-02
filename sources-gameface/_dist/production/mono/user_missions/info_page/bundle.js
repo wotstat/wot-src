@@ -2,17 +2,17 @@ import { r as e } from "../chunks/rolldown-runtime.js";
 import {
   Dn as s,
   En as a,
-  K as t,
-  Lt as n,
+  G as n,
+  Lt as t,
   Nn as r,
   St as o,
-  Y as i,
+  W as i,
   _n as l,
-  ct as c,
-  dt as d,
-  ft as _,
-  it as m,
-  lt as p,
+  _t as c,
+  at as d,
+  it as _,
+  lt as m,
+  nt as p,
   ot as u,
   q as f,
   qt as h,
@@ -38,26 +38,26 @@ var v = e(s(), 1),
   $ = v.memo(function ({
     titlePath: e,
     descriptionPath: s,
-    iconPath: t,
-    type: n,
+    iconPath: n,
+    type: t,
     reversed: r,
     rerollInterval: o = 0,
   }) {
-    const [i, d] = l(j(o), ["h", "m"]);
+    const [i, c] = l(j(o), ["h", "m"]);
     return (0, P.jsxs)("div", {
-      className: a(g.base, g[`base__${n}`], r && g.base__reversed),
+      className: a(g.base, g[`base__${t}`], r && g.base__reversed),
       children: [
         (0, P.jsxs)("div", {
           className: g.textBlock,
           children: [
-            (0, P.jsx)(p, { path: e, className: g.title }),
-            (0, P.jsx)(p, {
+            (0, P.jsx)(x, { path: e, className: g.title }),
+            (0, P.jsx)(x, {
               path: s,
               split: !0,
               params: {
-                time: (0, P.jsx)(p, {
-                  path: `user_missions.common.duration.${N(Number(i), Number(d))}`,
-                  params: { hours: i, minutes: d },
+                time: (0, P.jsx)(x, {
+                  path: `user_missions.common.duration.${N(Number(i), Number(c))}`,
+                  params: { hours: i, minutes: c },
                 }),
               },
               className: g.description,
@@ -66,7 +66,7 @@ var v = e(s(), 1),
         }),
         (0, P.jsx)("div", {
           className: g.iconWrapper,
-          children: (0, P.jsx)(c, { path: t, className: g.icon }),
+          children: (0, P.jsx)(u, { path: n, className: g.icon }),
         }),
       ],
     });
@@ -78,10 +78,10 @@ var v = e(s(), 1),
   W = [k, "premium", y],
   C = ["conditions", "bonus", "reward", "reroll"];
 function M({ src: e }) {
-  const s = x(e);
+  const s = d(e);
   if ("failure" === s.status || "loading" === s.status) return null;
   const a = s.result.component;
-  return u(a)
+  return _(a)
     ? (0, P.jsx)(a, {})
     : (console.error(`Plugin result is not a React component. Source: ${e}`), null);
 }
@@ -93,25 +93,25 @@ var [S, q] = o()(
   E = "InfoPage_closeButton_23a55aae",
   D = "InfoPage_wrapper_f38244dc",
   F = "InfoPage_content_4cbf7ee4",
-  K = "InfoPage_verticalBar_a70fa964",
+  G = "InfoPage_verticalBar_a70fa964",
   L = "InfoPage_header_47fea8de",
   O = "InfoPage_separator_86a318ea",
   R = r.resolve("strings"),
-  Y = (e, s) => `user_missions.info_page.${e}.${s}.title`,
-  z = (e, s) => `user_missions.info_page.${e}.${s}.description`,
-  G = (e) => `userMissions.info_page.${e}`,
-  H = b(function () {
+  z = (e, s) => `user_missions.info_page.${e}.${s}.title`,
+  H = (e, s) => `user_missions.info_page.${e}.${s}.description`,
+  J = (e) => `userMissions.info_page.${e}`,
+  K = c(function () {
     const { model: e, controls: s } = q(),
       { isWeeklySectionAvailable: a, rerollInterval: r, standardBlockPlugin: o } = e.get();
     return (
-      n(s.close),
+      t(s.close),
       (0, P.jsxs)("div", {
         className: A,
         children: [
-          (0, P.jsx)(m, { className: E, onClose: s.close }),
-          (0, P.jsxs)(t, {
+          (0, P.jsx)(p, { className: E, onClose: s.close }),
+          (0, P.jsxs)(i, {
             children: [
-              (0, P.jsxs)(f, {
+              (0, P.jsxs)(n, {
                 classNames: { wrapper: D, content: F },
                 children: [
                   (0, P.jsx)("div", {
@@ -131,9 +131,9 @@ var [S, q] = o()(
                             {
                               type: w,
                               reversed: s % 2 != 0,
-                              titlePath: Y(w, e),
-                              descriptionPath: z(w, e),
-                              iconPath: G(e),
+                              titlePath: z(w, e),
+                              descriptionPath: H(w, e),
+                              iconPath: J(e),
                             },
                             `index_${s}`,
                           )
@@ -146,9 +146,9 @@ var [S, q] = o()(
                       {
                         type: B,
                         reversed: !0,
-                        titlePath: Y(B, e),
-                        descriptionPath: z(B, e),
-                        iconPath: G(e),
+                        titlePath: z(B, e),
+                        descriptionPath: H(B, e),
+                        iconPath: J(e),
                         rerollInterval: r,
                       },
                       `index_${s}`,
@@ -156,11 +156,11 @@ var [S, q] = o()(
                   ),
                 ],
               }),
-              (0, P.jsx)(i, { classNames: { base: K } }),
+              (0, P.jsx)(f, { classNames: { base: G } }),
             ],
           }),
         ],
       })
     );
   });
-(_(), I((0, P.jsx)(d, { children: (0, P.jsx)(S, { children: (0, P.jsx)(H, {}) }) })));
+(m(), I((0, P.jsx)(b, { children: (0, P.jsx)(S, { children: (0, P.jsx)(K, {}) }) })));

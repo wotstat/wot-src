@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Dette hurtigskytende maskingeværet er høydepunktet innen origami-ingeniørkunst og slipper løs en salve av papirspidd. Penetrasjonen er ikke den høyeste, men mengden papir er imponerende! Våpenet er svært nøyaktig i begynnelsen, men mister gradvis presisjon jo lenger det skyter."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "En feilfritt brettet magasinkanon som skyter langsomme, men panserbrytende runder. Laget med origami-lignende presisjon vil det hjelpe deg å rive fiendene dine i stykker med stil."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "En nøye konstruert standard papirkanon utstyrt med en veldig treg, men svært ødeleggende eksplosiv ball. Den leverer ødeleggende skade for å hjelpe deg med å eliminere fiendene dine med både kraft og eleganse."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Skaper en områdesnøstorm på %(ffaf5e_Open)s%(radius)s m radius%(ffaf5e_Close)s rundt kjøretøyet ditt. Effekten forårsaker skade hvert sekund og fryser fiender i %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s. Fryste mål kan ikke bevege seg eller bruke evner."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Skyter en pansringsignorerende limball mot målposisjonen. Limet forårsaker en liten mengde skade over tid og deaktiverer alle målets evner i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Lim kan skytes fra skjul uten at den avslører posisjonen din, noe som gjør det spesielt nyttig mot fiender som bruker Raseri."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Markerer alle målene innenfor en %(ffaf5e_Open)sradius på %(radius)s m%(ffaf5e_Close)s i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Markerte mål får mer skade, forblir konstant synlige for alle andre lag og blir oftere engasjert av bots."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Helbreder og inspirerer alle allierte innenfor en %(ffaf5e_Open)sradius på %(radius)s m%(ffaf5e_Close)s rundt ditt kjøretøy i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Inspirerte allierte lader raskere og får større fart."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Når du trenger ekstra kraft for å komme deg ut av en vanskelig situasjon eller kaste deg inn i kampens hete, gjør kjøretøyet ditt et raskt hopp i kameraretningen uten å miste fart."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Avfyrer et styrt missil som gjør massiv skade og følger målet til det mister sporingen eller treffer en hindring. Missiler være låst på i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s før de kan avfyres."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "Så lenge evnen varer får kjøretøyet ditt raskere lading, raskere tårnrotasjon og økt motorkraft i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, men det tar også skade hvert sekund. Kjøretøyet ditt kan ikke bli bekjempet så lenge evnen er aktiv. Denne evnen kan motvirkes av angrepsklassens frost evne og transportørklassens lim evne."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Aktiverer en rakettboost i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, reduserer kollisjonsskade og forstyrrer sporingen for styrte missiler."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Når din fint utformede papirtanks tar en smell, er det gaffatape som redder dagen: Dette hendige verktøyet reparerer belter og moduler, samtidig som det gjenoppretter en liten mengde helsepoeng for å holde deg inne i kampen."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Skanner rundt den målposisjonen. Fiender i området får en liten mengde skade og blir merket i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Merkede mål får økt skade, blir konstant oppdaget av alle andre lag og blir oftere angrepet av roboter."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Etter en kort forsinkelse forsvinner du i en sky av konfetti i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s og kan ikke oppdages aktivt. Effekten avbrytes dersom du avfyrer skudd, tar skade eller blir markert av et bluss. Det første skuddet ut fra skjul gir bonus på skade."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Utplasserer et tårn som oppdager og angriper fiender uavhengig. Du kan ha opptil to i kjøretøyet ditt, og opptil to på kartet samtidig. Når du plasserer et tredje, blir det eldste tårnet ødelagt."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Papirspidd"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Papirgranater"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Papirball"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Frost"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Lim"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Bluss"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Helbredsaura"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Hopp"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Missil"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Raseri"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Boost"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Gaffatape"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Skann"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Usynlig"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Tårn"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Evne"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Kanon"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s–%(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Du kan også tjene gavemynter ved å fullføre spesielle daglige oppdrag i tilfeldige kamper."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "1. kapittel"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "2. kapittel"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "3. kapittel"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Winter Raid tidsskjema"
+
+msgid "common/yes"
+msgstr "Bekreftet!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} dag"
+msgstr[1] "{days} dager"
+msgstr[2] "{days} dager"
+
+msgid "duration/hours"
+msgstr "{hours} t"
+
+msgid "duration/minutes"
+msgstr "{minutes} min"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "TIL GARASJEN"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s–%(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "WINTER RAID"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "OM WINTER RAID"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "ALLE MODI"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "WINTER RAID"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "ANGREPS\nOPPDRAG"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "TRANSPORTØR\nOPPDRAG"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "FORSVAR\nOPPDRAG"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "TILFELDIG\nOPPDRAG"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Det neste oppdraget blir tilgjengelig om"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Oppdrag:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Bekreft"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Alle oppdragene må fullføres i tur og orden"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ANGREP"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "TRANSPORTØR"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "FORSVARER"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "TILFELDIG"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Kjøretøy på nivå 4–11. Tilfeldige kamper."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Oppdrag tilgjengelig"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Se tilgjengelige oppdrag for spillmodusen Winter Raid"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Winter Raid oppdrag"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Se oppdrag som er tilgjengelige for tilfeldige kamper"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Tilfeldige oppdrag"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Du har fullført alle dagens oppdrag. Kom tilbake i morgen."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Bra jobba! Du har fullført alle oppdragene."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Klikk {T3} for å se tilgjengelige oppdrag!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Se oppdragene dine for tilfeldige kamper og få gavemynter!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Alle oppdrag i tilfeldige kamper er for kjøretøy på nivåene 4–11."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "R"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "W"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Angrepsoppdrag"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Transportøroppdrag"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Tilfeldige kamper"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Forsvarsoppdrag"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Klikk {T1} eller {T2} for å se tilgjengelige oppdrag!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Gavemynter"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Tjen gavemynter i actionfylte kamper på tvers av morsomme tematiske kart. Fullfør oppdrag i både Winter Raid og tilfeldige kamper for å få raskere fremgang og låse opp unike premier mens du avanserer til den endelige episke belønningen—deretter kan du samle enda flere bonusenheter med den gjentakende belønningen!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2D stil"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Episk 3D vedheng"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Sjeldent 3D vedheng"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Hent"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Belønning"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Hent alle belønningene på kartet for å åpne enda flere skatter med belønningskortet!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Alle fullført!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Alle fullført!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "I kamp"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "I taktisk enhet"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Passer ikke"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "ANGRIP & EROBRE"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "SNIK & STJEL"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "OPPDAG & JAKT"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ANGREP"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "TRANSPORTØR"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "FORSVARER"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "I kamp"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "I taktisk enhet"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "SPILL EN KAMP FOR Å TJENE GAVEMYNTER"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "BRUK GAVEMYNTER TIL Å UTFØRE TREKK & SAMLE BELØNNINGER"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "FULLFØR OPPDRAG FOR Å FÅ FLERE MYNTER"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "DU HAR NOK GAVEMYNTER TIL Å UTFØRE ET TREKK SÅ DU FÅR EN BELØNNING"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "VELG ET KJØRETØY TIL Å DELTA I EVENTET MED"
+
+msgid "infoView/backButton"
+msgstr "TILBAKE"
+
+msgid "infoView/continueButton"
+msgstr "Fortsett"
+
+msgid "infoView/description"
+msgstr "Velg ett av tre unike kjøretøy og bli med på moroa i Winter Raid! Høytidsutfordringer og verdifulle belønninger venter i actionfylte kamper fra {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} til {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Ved å samle gavemynter flytter du papirtanksen din på Winter Raid brettet og tjener unike belønninger—bare ikke glem å hente dem!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Tjen gavemynter ved å spille Winter Raid eller tilfeldige kamper. Daglige Winter Raid oppdrag vil belønne deg med flest gavemynter, så sørg for å fullføre så mange du kan!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Fullfør Winter Raid fremgangen for å låse opp den episke belønningen—eksklusive 3D tilpasningselementer som vil bringe festlig magi til hver kamp!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Erobre brettet"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Samle gavemynter"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Episk belønning"
+
+msgid "infoView/title"
+msgstr "WINTER RAID"
+
+msgid "infoView/toPortal"
+msgstr "Detaljer om eventet"
+
+msgid "infoView/toWinterRaid"
+msgstr "TIL WINTER RAID"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Gavemynter mottatt:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Oppdrag utført"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Belønning hentet"
+
+msgid "notification/button/toStyle"
+msgstr "Til stil"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s mottatt"
+
+msgid "notification/reward/error"
+msgstr "Handlingen er midertidig utilgjengelig. Prøv igjen senere."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Denne polletten er en belønning som brukes til å fullføre et bestemt oppdrag."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Spesiell valuta som brukes til å komme videre i Winter Raid eventet. Tjen gavemynter ved å spille og fullføre oppdrag i Winter Raid og i tilfeldige kamper."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Winter Raid pollett"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Gavemynter"

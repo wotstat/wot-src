@@ -41,6 +41,10 @@ class ConditionsFormatter(object):
     def hasFormatter(self, conditionName):
         return conditionName in self.__formatters
 
+    def addFormatter(self, formatters):
+        self.__formatters.update(formatters)
+        return
+
     def _packCondition(self, *args, **kwargs):
         raise NotImplementedError
         return

@@ -139,6 +139,15 @@ msgstr "Verliehen an Spieler für ihren unbezahlbaren Beitrag zur Weiterentwickl
 msgid "15YearsOfService_descr"
 msgstr "Sie sind seit dem %(regDate)s im Spiel."
 
+msgid "16YearsOfService"
+msgstr "Für 16 Dienstjahre"
+
+msgid "16YearsOfService_condition"
+msgstr "Verliehen an Spieler für ihren unbezahlbaren Beitrag zur Weiterentwicklung von World of Tanks."
+
+msgid "16YearsOfService_descr"
+msgstr "Sie sind seit %(regDate)s im Spiel."
+
 msgid "BPReserveAchievement_4"
 msgstr "BP-Reserve-Erfolg 4"
 
@@ -933,6 +942,21 @@ msgstr "Sie haben alle Aufträge des Halloween-Events 2017 abgeschlossen."
 
 msgid "HE17A3_notification"
 msgstr "Sie haben Aufträge des Halloween-Events 2017 abgeschlossen."
+
+msgid "HO27_AtmsphrLevel"
+msgstr "Glitzern und Funkeln"
+
+msgid "HO27_AtmsphrLevel_condition"
+msgstr "• Sie können die festliche Atmosphäre steigern, indem Sie die Stufen der Objekte in Ihrem Dorf steigern.\n• Verliehen an alle Spieler, die die entsprechenden Bedingungen während der Feiertags-Ops 2027 erfüllt haben."
+
+msgid "HO27_AtmsphrLevel_descr"
+msgstr "Erreichen Sie Stufe X der festlichen Atmosphäre, indem Sie an den Feiertags-Ops 2027 teilnehmen."
+
+msgid "HO27_CelebChallenge"
+msgstr "Kult-Klassiker"
+
+msgid "HO27_CelebChallenge_descr"
+msgstr "Verliehen für den Abschluss des entsprechenden Auftrags von Steve während der Feiertags-Ops 2027."
 
 msgid "LunarNY2026CN"
 msgstr "Verheißungsvolle Münze"
@@ -2271,6 +2295,15 @@ msgstr "Verliehen an alle Spieler, welche die entsprechenden Bedingungen währen
 
 msgid "grinch_medal_2026_descr"
 msgstr "Schließen Sie den Fortschritt des Modus „Winterüberfall“ ab."
+
+msgid "grinch_medal_2027"
+msgstr "Festlicher Wahnsinn"
+
+msgid "grinch_medal_2027_condition"
+msgstr "Verliehen an alle Spieler, welche die entsprechenden Bedingungen während des Spezialevents erfüllt haben."
+
+msgid "grinch_medal_2027_descr"
+msgstr "Schließen Sie den Fortschritt im Modus „Winterüberfall“ während der Feiertags-Ops 2027 ab."
 
 msgid "guardsman"
 msgstr "Wachmann %(rank)s"

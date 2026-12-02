@@ -178,11 +178,32 @@ msgstr "Přejděte na\nprémiový účet WoT"
 msgid "premiumQuests/heading"
 msgstr "Prémiové mise"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s/%(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Kreditní rezerva"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Rezerva volných ZK"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Je vyžadováno prémiové vozidlo X. úrovně"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Zlaťáková rezerva"
+
+msgid "reserveStock/premiumRequired"
+msgstr "Je vyžadován prémiový účet WoT"
+
+msgid "reserveStock/reserveFull"
+msgstr "Rezerva je plná"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Dočasně nedostupné"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "Je vyžadováno WoT Plus"
 
 msgid "temporarilyUnavailable"
 msgstr "Dočasně nedostupné"

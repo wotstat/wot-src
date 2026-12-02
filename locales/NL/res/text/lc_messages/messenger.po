@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Credit- en goudreserve geopend!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "De valutareserve is geopend!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Veiling"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Tokens ontvangen"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Credits ontvangen"
+msgstr "Credits verdiend"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Obligaties ontvangen"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Verjaardagsmunten ontvangen"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Vrije ervaring ontvangen"
+msgstr "Vrije ervaring verdiend"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Goud ontvangen"
+msgstr "Goud verdiend"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "\"Held van deze tijd\" onderscheiding"
@@ -2541,6 +2544,9 @@ msgstr "Jouw Vesting heeft neutraliteit verklaard.\nAndere clans kunnen je nu ni
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s eenheden industriële grondstoffen aan de voorraad van het commandocentrum toegevoegd."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Je Vrije XP-reserve zit vol. Je kunt geen Vrije XP meer verzamelen."
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Naar het evenement"

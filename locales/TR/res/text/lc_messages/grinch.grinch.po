@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Aracınızın etrafında bir kar fırtınası oluşturur, %duration% sn. boyunca düşmanlara hasar verir ve dondurur, hareket etmelerini ve yetenek kullanmalarını engeller."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Ayaz"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Tüm yetenekleri %duration% sn. boyunca devre dışı bırakan ve zamanla hasar veren tutkal ateş eder. Gizli olarak kullanılabilir."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Tutkal"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Aracınızın hız kaybetmeden kamera yönünde atlamasını sağlar."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Atlama"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "%duration% sn. boyunca kilitlendikten sonra güdümlü bir füze fırlatır. İsabet edene kadar veya görüş kaybolana kadar hedefi takip eder."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Füze"
+
+msgid "abilityTooltip/rage/body"
+msgstr "%duration% sn. boyunca aracınız daha hızlı yükleme, kule dönüşü ve daha yüksek motor gücüne kavuşur ancak her saniye hasar alır. Bu sırada yok edilemez."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Öfke"
+
+msgid "abilityTooltip/ram/body"
+msgstr "%duration% sn. boyunca roket takviye etkinleştirir, alınan çarpma hasarını azaltır, güdümlü füze takibini bozar."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Takviye"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Aracınızın paletlerini onarır ve az miktarda CP geri kazandırır."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Yama Bandı"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Yavaş, yüksek hasar veren patlayıcı kâğıttan toplar atan standart silah."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Kâğıttan Top"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Yavaş, zırh delici kâğıttan mermiler atan magazinli silah."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Kâğıttan Mermiler"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Kâğıttan çivi yüklü hızlı ateş eden makineli tüfek. Önce isabetlidir ama hızla isabetliliğini kaybeder."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Kâğıttan Çiviler"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Aracın önündeki alanı tarar, düşmanlara %duration% sn. süreyle hasar verir ve işaretler. İşaretlenen hedefler görünür kalır ve ekstra hasar alır."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Tarama"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "%duration% sn. boyunca tespit edilemez hale gelin. İlk atış bonus hasar verir."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Gizlilik"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Düşmanları tespit edip saldıran bir kule konuşlandırır. Aynı anda sadece iki kule aktif olabilir. Üçüncüsü yerleştirildiğinde en eskisi kaldırılır."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Kule"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Savaş kuyruğunda maksimum süre doldu. Başka bir sunucu seçin veya tekrar deneyin."
+
+msgid "banner/eventLasts"
+msgstr "%(day)s %(month)s tarihine kadar"
+
+msgid "banner/info/disabled"
+msgstr "Etkinlik yakında aktif hâle geçecek"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Etkinlik yakında aktif hâle geçecek"
+
+msgid "banner/new"
+msgstr "YENİ"
+
+msgid "banner/pause"
+msgstr "%(chapter)s. Bölüm savaşları\n %(date)s tarihinde başlıyor"
+
+msgid "banner/postmortem"
+msgstr "Etkinlik savaşları sona erdi\nGelişim açık"
+
+msgid "banner/postmortem_until"
+msgstr "%(date)s tarihine kadar"
+
+msgid "banner/startsIn"
+msgstr "%(start)s tarihinde başlıyor"
+
+msgid "banner/subtitle"
+msgstr "Şenlikli Oyun Kipi"
+
+msgid "banner/title"
+msgstr "KIŞ BASKINI"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Aktif oyuncular:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "ADA ELE GEÇİRİLDİ"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Düşman ele geçirme alanında"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Düşman kulelerini yok edin"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Ele geçirildi!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Geçersiz"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Hediyeleri kapın ve ekibinizin üssüne götürün"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Hediyeler haritanın belirli bölgelerinde ortaya çıkar. Ekibinizin toplamak için orada olduğundan emin olun"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Düşman ekiplerinin üslerinden hediye de çalabilirsiniz"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Düşman araçlarını yok ederek hediye düşürmelerini sağlayın"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Hediyeleri kapın ve ekibinizin üssüne götürün"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Hediyeler haritanın belirli bölgelerinde ortaya çıkar. Ekibinizin toplamak için orada olduğundan emin olun"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Düşman ekiplerinin üslerinden hediye de çalabilirsiniz"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Düşman araçlarını yok ederek hediye düşürmelerini sağlayın"
+
+msgid "battle/helpView/title"
+msgstr "Nasıl Oynanır"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Kazanmak için hediye toplayın. Bunları haritaya dağılmış olarak veya düşman üslerinde bulabilirsiniz, düşman araçlarını yok ettikten sonra toplayabilirsiniz."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Hediyeleri alın!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Tetikte olun çünkü diğer ekipler de sizden hediye çalmaya çalışacak. Bunu yapmalarını engelleyin ya da siz önce onların hediyelerini çalın!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "Kış Baskını"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Ekibinizin üssü, düşman ateşi altında değilseniz zamanla CP'nizi geri kazandıracak."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Evim güzel evim"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Performansınızı en üst seviyeye çıkarmak için doğru araç türünü seçin. Kuryeler süper sinsidir. Savunmacılar düşmanları tespit edip avlayabilir, Taarruzcular devasa hasar verebilir."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Sizin tarzınız hangisi?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Ateş Et"
+
+msgid "battle/settings/disabled"
+msgstr "Bu oyun kipinde bu seçenekleri değiştiremezsiniz"
+
+msgid "common/teams/blue"
+msgstr "Mavi"
+
+msgid "common/teams/magenta"
+msgstr "Mor"
+
+msgid "common/teams/yellow"
+msgstr "Sarı"
+
+msgid "entryPointTooltip/complete"
+msgstr "Kazanılacak ek ödüller"
+
+msgid "entryPointTooltip/description"
+msgstr "Şenlik Operasyonları Köyü'nde gizemli bir dükkân ortaya çıktı. İçinde, bir dizi tuhaf ve harika şeyin arasında, alışılmadık bir masa oyunu yatıyor. Daha yakından bakıldığında kâğıttan yapılmış minyatür bir kış dünyası ortaya çıkıyor ve... bu figürler hareket mi ediyor? Oyun tahtası, unutulmaz bir macera ve yığınla hediye için şenlikli bir mücadeleye dalmaya çağırıyor!"
+
+msgid "entryPointTooltip/header"
+msgstr "KIŞ BASKINI"
+
+msgid "entryPointTooltip/mode"
+msgstr "KİP"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "- başka bir oyun kipine geçiliyor"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Etkinlik yakında aktif hâle geçecek"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Bilgisayarınızın performansı bu kip için yeterli değil. Grafikler ve araç hareketi ile ilgili sorunlar yaşayacaksınız. Oyun istemcisinin çökmesi de olasıdır."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Bu kip yüksek bilgisayar performansına ihtiyaç duyar. Harita yüklenmesi, grafikler ve araç hareketi ile ilgili sorunlar yaşayacaksınız. Yetersiz performans durumunda Ayarlar'dan daha düşük grafik kalitesi kullanmayı deneyin."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Düşük Performans"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Düşürülmüş Performans"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Tüm Kış Baskını savaşları sona erdi"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Savaşlar devre dışı"
+
+msgid "npc"
+msgstr "Muhafız tank"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Savaş Skoru Ödülü"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Yetenekle Destek"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Üs Savunma"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Hasar Verme"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Teslim Etme"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Yok Etme"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Çarpma"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Tespit / Destek"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Mavi"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Mor"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Sarı"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1."
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2."
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3."
+
+msgid "postBattle/captionSubtitle"
+msgstr "Savaş sona erdi: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Kış Baskını %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "KAPAT"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "İyi Çocuk Listenize Ekleyin"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Yaramazlar Listenize Ekleyin"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Tekrar birlikte oynayın"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "İyi Çocuk Listesinizden Çıkarın"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Yaramazlar Listenizden Çıkarın"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Bayram neşesi gönderin"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Oyuncu Belgeleri"
+
+msgid "postBattle/continueButton"
+msgstr "Devam Et"
+
+msgid "postBattle/place"
+msgstr "Konum"
+
+msgid "postBattle/placeInTeam"
+msgstr "Ekipteki konum"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Savaş Sonucu"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Savaş Skoru"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "Takım sıralamanıza ve kişisel performansınıza göre kazandıklarınız"
+
+msgid "postBattle/team"
+msgstr "Ekip"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Toplam ödülünüz"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Hediye Akçeleri"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Yetenekle Destek"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Yetenekle Destek"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Yetenekle Destek"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Üs Savunma"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Hasar Verme"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Alınan Hasar"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Alınan Hasar"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Alınan Hasar"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Hasar Verme"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Hasar Verme"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Alınan Hasar"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Teslim Etme"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Alınan Hasar"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Alınan Hasar"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Hasar Verme"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Hasar Verme"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Kule Yok etme"

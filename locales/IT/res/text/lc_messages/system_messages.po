@@ -1858,6 +1858,15 @@ msgstr "Trasporto completato con successo. %(res)s Risorse industriali trasporta
 msgid "fortification/vacationSet"
 msgstr "La Fortezza mantiene la Neutralità %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "L'accumulo di Esperienza tecnica è stato speso."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "La Riserva di Esperienza tecnica non è al momento disponibile"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "La Riserva di Esperienza tecnica è disponibile"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Operazione non disponibile."
 
@@ -3252,6 +3261,9 @@ msgstr "L'evento Meritata ricompensa è temporaneamente sospeso per manutenzione
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Errore nel ricevimento delle ricompense. L'operazione è temporaneamente indisponibile."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Azione al momento non disponibile. Riprova più tardi."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Errore durante il ricevimento della ricompensa. Contatta il Supporto al Giocatore."

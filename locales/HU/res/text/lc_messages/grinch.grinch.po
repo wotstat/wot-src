@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Létrehoz egy hóvihart a járműved körül, amely %duration% másodpercen át sebzi és lefagyasztja az ellenfeleket. A megfagyott ellenfelek nem tudnak mozogni vagy képességeket használni."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Fagy"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Ragasztót lő ki, amely %duration% másodpercen át megakadályozza a képességek használatát, és idővel sebzést okoz. Lopakodás közben is használható."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Ragasztó"
+
+msgid "abilityTooltip/jump/body"
+msgstr "A járműved ugrik egyet a kamera irányába, anélkül, hogy csökkenne a sebessége."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Ugrás"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "%duration% másodperces célzást követően egy nyomkövető rakétát lő ki. A rakéta a becsapódásig követi a célt, vagy, amíg elveszti a célpontot."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Rakéta"
+
+msgid "abilityTooltip/rage/body"
+msgstr "%duration% másodpercen át a járműved gyorsabban tölt újra, nő a toronyforgási sebessége és a motorteljesítménye, de minden másodpercben sebződik. Ez idő alatt nem lehet megsemmisíteni."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Tombolás"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Aktivál egy rakétagyorsítót %duration% másodpercre, csökkentve az ütközésből eredő sebzést és megzavarva a nyomkövető rakéták működését."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Gyorsító"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Megjavítja a járműved lánctalpait, és visszaállít egy kis mennyiségű életerőt."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Ragasztószalag"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Egy szabványos löveg, lassú, nagy sebzést okozó papírgolyókkal."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Papírgolyó"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Táras löveg, lassú páncéltörő papírlövedékekkel."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Papírlövedékek"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Gyorstüzelő géppuska, papírtüskékkel töltve. Eleinte pontos, de gyorsan elveszíti pontosságát."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Papírtüskék"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Letapogatja a jármű előtti területet, és sebzést okoz a megjelölt járműveknek %duration% másodpercen át. A megjelölt célpontok felderítve maradnak és extra sebzést szenvednek el."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Szkenner"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Megakadályozza, hogy felderítsenek %duration% másodpercig. Az első lövés bónuszsebzést okoz."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Lopakodás"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Lerak egy lövegtornyot, amely felderíti és megtámadja az ellenségeket. Egyszerre csak két torony lehet aktív – amikor egy harmadikat raksz le, a legrégebbi eltűnik."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Torony"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "A sorban állásra megszabott maximális idő lejárt. Válassz másik szervert, vagy próbálkozz újra később."
+
+msgid "banner/eventLasts"
+msgstr "Eddig: %(month)s %(day)s."
+
+msgid "banner/info/disabled"
+msgstr "Az esemény hamarosan aktiválódik"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Az esemény hamarosan aktiválódik"
+
+msgid "banner/new"
+msgstr "ÚJ"
+
+msgid "banner/pause"
+msgstr "%(chapter)s. fejezet csatái\nekkor kezdődnek: %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Az esemény csatái véget értek\nAz előrehaladás elérhető"
+
+msgid "banner/postmortem_until"
+msgstr "Eddig: %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Kezdésig: %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Ünnepi játékmód"
+
+msgid "banner/title"
+msgstr "TÉLI TÁMADÁS"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Aktív játékosok:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "SZIGET ELFOGLALVA"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Ellenség a foglalózónában"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Semmisíts meg ellenséges lövegtornyokat"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Elfoglalva!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Nem érhető el"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Ragadd meg az ajándékokat, és vidd őket a csapatod bázisára"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Az ajándékok a pálya bizonyos területein jelennek meg – gondoskodj róla, hogy a csapatod ott legyen, hogy begyűjtse őket"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Az ellenséges csapatok bázisairól is ellophatsz ajándékokat"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Pusztíts el ellenséges járműveket, hogy eldobják az ajándékokat"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Ragadd meg az ajándékokat, és vidd őket a csapatod bázisára"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Az ajándékok a pálya bizonyos területein jelennek meg – gondoskodj róla, hogy a csapatod ott legyen, hogy begyűjtse őket"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Az ellenséges csapatok bázisairól is ellophatsz ajándékokat"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Pusztíts el ellenséges járműveket, hogy eldobják az ajándékokat"
+
+msgid "battle/helpView/title"
+msgstr "Így játssz vele"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "A győzelemhez ajándékokat kell gyűjtened. Ezeket a pályán vagy az ellenséges bázisokon szétszórva találod, és az ellenséges járművek elpusztítása után gyűjtheted be őket."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Szerezd meg az ajándékokat!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Légy résen, mert a többi csapat megpróbálja majd ellopni tőled az ajándékokat. Akadályozd meg őket ebben – vagy előbb lopd el te az ő ajándékaikat!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "TÉLI TÁMADÁS"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "A csapatod bázisán idővel visszatöltődik az életerőd, kivéve, ha az ellenség tüzel rád."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Otthon, édes otthon"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Válaszd a megfelelő járműtípust, hogy minél hatékonyabban teljesíts a csatában. A Szállítók rendkívül sunyik, a Védők felderítik és levadásszák az ellenfeleket, a Támadók pedig hatalmas sebzést okoznak."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Te melyikhez tartozol?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Tűz"
+
+msgid "battle/settings/disabled"
+msgstr "Ebben a játékmódban nem módosíthatod ezeket a beállításokat"
+
+msgid "common/teams/blue"
+msgstr "Kék"
+
+msgid "common/teams/magenta"
+msgstr "Lila"
+
+msgid "common/teams/yellow"
+msgstr "Sárga"
+
+msgid "entryPointTooltip/complete"
+msgstr "További megszerezhető jutalmak"
+
+msgid "entryPointTooltip/description"
+msgstr "Az Ünnepi hadművelet falujában egy titokzatos bolt jelent meg. Egy csomó furcsa és csodálatos dolog mellett egy szokatlan társasjáték is lapul benne. Ha közelebbről megnézzük, egy papírból készült miniatűr téli világot fedezhetünk fel, amelyben... a figurák mozognak? A játéktábla hív, hogy vesd bele magad egy ünnepi kihívásba, ahol felejthetetlen kalandban lehet részed, és egy halom ajándékot is szerezhetsz!"
+
+msgid "entryPointTooltip/header"
+msgstr "TÉLI TÁMADÁS"
+
+msgid "entryPointTooltip/mode"
+msgstr "MÓD"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "– váltás egy másik játékmódra"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Az esemény hamarosan aktiválódik"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "A számítógéped teljesítménye nem elégséges ehhez a módhoz. Problémákat fogsz tapasztalni a grafikában és a jármű mozgásában. Előfordulhat, hogy a játék kliens összeomlik."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Ez a játékmód nagy teljesítményű számítógépet igényel. Problémákat tapasztalhatsz a pálya betöltésekor, a grafikában és a jármű mozgásában. Ha nem megfelelő a teljesítmény, próbáld meg csökkenteni a grafika minőségét a beállításokban!"
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Alacsony teljesítmény"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Csökkentett teljesítmény"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "A Téli támadás összes csatája véget ért"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "A csaták nem érhetők el"
+
+msgid "npc"
+msgstr "Őrtank"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Csatapontszám jutalom"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Közreműködés képességgel"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Bázisvédelem"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Okozott sebzés"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Leszállítva"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Megsemmisítve"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Ütközés"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Felderítés / Közreműködés"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Kék"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Lila"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Sárga"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1."
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2."
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3."
+
+msgid "postBattle/captionSubtitle"
+msgstr "A csata véget ért: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Téli támadás %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "BEZÁRÁS"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Hozzáadás a jók listájához"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Hozzáadás a rosszcsontok listájához"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Játsszatok újra együtt!"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Eltávolítás a jók listájáról"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Eltávolítás a rosszcsontok listájáról"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Küldj ünnepi jókívánságokat!"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "A játékos iratai"
+
+msgid "postBattle/continueButton"
+msgstr "Folytatás"
+
+msgid "postBattle/place"
+msgstr "Helyezés"
+
+msgid "postBattle/placeInTeam"
+msgstr "Helyezés a csapatban"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Csataeredmény"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Csatapontszám"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "A csapatodban elért helyezésed és a személyes teljesítményed alapján a jutalmad:"
+
+msgid "postBattle/team"
+msgstr "Csapat"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Az összes jutalmad"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Ajándékérmék"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Közreműködés képességgel"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Közreműködés képességgel"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Közreműködés képességgel"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Bázisvédelem"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Okozott sebzés"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Elszenvedett sebzés"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Elszenvedett sebzés"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Elszenvedett sebzés"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Okozott sebzés"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Okozott sebzés"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Elszenvedett sebzés"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Leszállítva"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Elszenvedett sebzés"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Elszenvedett sebzés"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Okozott sebzés"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Okozott sebzés"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Megsemmisített torony"

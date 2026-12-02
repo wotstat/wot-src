@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Kredītu un Zelta Rezerves Atvērtas!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Valūtas rezerve ir atvērta!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Izsole"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Tokeni saņemti"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Saņemti kredīti"
+msgstr "Nopelnīti kredīti"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Saņemtas bonas"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Gadadienas Monētas saņemtas"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Saņemta brīvā pieredze"
+msgstr "Nopelnīta brīvā pieredze"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Saņemts zelts"
+msgstr "Nopelnīts zelts"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Mūsu Laika Varonis Balva"
@@ -2541,6 +2544,9 @@ msgstr "Jūsu cietoksnis ievēro neitralitāti.\nCiti klani pašlaik jums nevar 
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "Komandcentra krātuvē pievienotas %(defResCount)s industriālo resursu vienības."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Jūsu brīvās pieredzes rezerve ir pilna. Jūs vairs nevarat uzkrāt brīvo pieredzi."
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Iet uz Pasākumu"

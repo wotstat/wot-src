@@ -139,6 +139,15 @@ msgstr "Myönnetään pelaajille heidän korvaamattomasta panoksestaan World of 
 msgid "15YearsOfService_descr"
 msgstr "Olet ollut pelissä %(regDate)s alkaen"
 
+msgid "16YearsOfService"
+msgstr "16 vuoden palveluksesta"
+
+msgid "16YearsOfService_condition"
+msgstr "Myönnetään pelaajille heidän korvaamattomasta panoksestaan World of Tanksin polulla."
+
+msgid "16YearsOfService_descr"
+msgstr "Olet ollut pelissä %(regDate)s alkaen"
+
 msgid "BPReserveAchievement_4"
 msgstr "TP:n reservisaavutus 4"
 
@@ -933,6 +942,21 @@ msgstr "Suoritit kaikki viikottaiset ja koko tapahtuman mittaiset tehtävät Hal
 
 msgid "HE17A3_notification"
 msgstr "Suoritit kaikki viikottaiset ja koko tapahtuman mittaiset tehtävät Halloween 2017 -tapahtuman aikana!"
+
+msgid "HO27_AtmsphrLevel"
+msgstr "Kimmellys ja hohde"
+
+msgid "HO27_AtmsphrLevel_condition"
+msgstr "• Voit kohottaa juhlatunnelmaa parantamalla kyläsi koristeiden tasoa.\n• Myönnetään kaikille pelaajille, jotka täyttävät tähän liittyvän ehdon Lomaoperaation 2027 aikana."
+
+msgid "HO27_AtmsphrLevel_descr"
+msgstr "Saavuta juhlatunnelman taso X osallistumalla Lomaoperaatioon 2027."
+
+msgid "HO27_CelebChallenge"
+msgstr "Kulttiklassikko"
+
+msgid "HO27_CelebChallenge_descr"
+msgstr "Myönnetään vastaavan Steven tehtävän suorittamisesta Lomaoperaation 2027 aikana."
 
 msgid "LunarNY2026CN"
 msgstr "Hyvää enteilevä kolikko"
@@ -2271,6 +2295,15 @@ msgstr "Myönnetään kaikille pelaajille, jotka täyttävät vaaditut ehdot eri
 
 msgid "grinch_medal_2026_descr"
 msgstr "Suorita \"Talviretki\" -pelimuodon edistyminen."
+
+msgid "grinch_medal_2027"
+msgstr "Juhlavimma"
+
+msgid "grinch_medal_2027_condition"
+msgstr "Myönnetään kaikille pelaajille, jotka täyttävät vaaditut ehdot erikoistapahtuman aikana."
+
+msgid "grinch_medal_2027_descr"
+msgstr "Suorita \"Talviretki\" -pelimuodon edistyminen Lomaoperaation 2027 aikana."
 
 msgid "guardsman"
 msgstr "Vartiomies %(rank)s"

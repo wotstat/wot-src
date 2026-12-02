@@ -1858,6 +1858,15 @@ msgstr "Transportul a fost realizat. %(res)s de resurse industriale au fost tran
 msgid "fortification/vacationSet"
 msgstr "Fortul îşi menţine Neutralitatea %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Acumularea de experiență liberă a fost suspendată."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Rezerva de experiență liberă este momentan indisponibilă"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Rezerva de experiență liberă e disponibilă"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Operaţiunea nu este disponibilă."
 
@@ -3252,6 +3261,9 @@ msgstr "Recompensa bine-meritată este temporar suspendată din motive de menten
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Eroare la primirea recompenselor. Operațiunea este momentan indisponibilă."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Acțiunea este momentan indisponibilă. Încearcă din nou mai târziu."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Eroare la primirea recompensei. Contactează Asistența Jucători."

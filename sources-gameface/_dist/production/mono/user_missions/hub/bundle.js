@@ -11,17 +11,17 @@ const __vite__mapDeps = (
 import { r as e } from "../chunks/rolldown-runtime.js";
 import {
   Dn as s,
-  G as t,
-  Gt as u,
-  St as a,
-  Tt as n,
-  W as _,
-  Xt as r,
-  an as l,
-  bt as o,
-  dt as i,
+  Gt as t,
+  St as u,
+  Tt as a,
+  Xt as n,
+  _t as _,
+  an as r,
+  bt as l,
+  gt as o,
+  ht as i,
   ln as h,
-  pt as m,
+  mt as m,
   qt as b,
   vt as c,
   yt as g,
@@ -36,17 +36,17 @@ import "../chunks/_wg-global-styles.js";
     umg_hub_quest_reroll: "umg_hub_quest_reroll",
   },
   p = {
-    [d.umg_hub_quest_progress]: n(d.umg_hub_quest_progress),
-    [d.umg_hub_quest_complete]: n(d.umg_hub_quest_complete),
-    [d.umg_hub_highlight]: n(d.umg_hub_highlight),
-    [d.umg_hub_unlock_bonus]: n(d.umg_hub_unlock_bonus),
-    [d.umg_hub_unlock_premium]: n(d.umg_hub_unlock_premium),
-    [d.umg_hub_quest_reroll]: n(d.umg_hub_quest_reroll),
+    [d.umg_hub_quest_progress]: a(d.umg_hub_quest_progress),
+    [d.umg_hub_quest_complete]: a(d.umg_hub_quest_complete),
+    [d.umg_hub_highlight]: a(d.umg_hub_highlight),
+    [d.umg_hub_unlock_bonus]: a(d.umg_hub_unlock_bonus),
+    [d.umg_hub_unlock_premium]: a(d.umg_hub_unlock_premium),
+    [d.umg_hub_quest_reroll]: a(d.umg_hub_quest_reroll),
   },
   k = "basic",
   C = "challenges",
   f = e(s(), 1),
-  [v, j] = a()(
+  [v, j] = u()(
     ({ observableModel: e }) => ({
       ...e.primitives(["currentTabId"]),
       tabsList: e.arrayClone("tabsList"),
@@ -72,15 +72,15 @@ import "../chunks/_wg-global-styles.js";
       m(() => import("../chunks/challenge_missions.js"), __vite__mapDeps([0, 2]), import.meta.url),
     ),
   },
-  w = c(() => {
+  w = _(() => {
     const { controls: e, model: s } = j(),
-      a = s.currentTabId.get(),
-      n = (0, f.useRef)(null),
-      o = (0, f.useCallback)(() => {
-        r(() =>
-          r(() => {
-            if (n.current) {
-              const s = n.current.getBoundingClientRect(),
+      u = s.currentTabId.get(),
+      a = (0, f.useRef)(null),
+      _ = (0, f.useCallback)(() => {
+        n(() =>
+          n(() => {
+            if (a.current) {
+              const s = a.current.getBoundingClientRect(),
                 t = viewEnv.getScale();
               e.onContentLayoutChanged(Math.floor(s.y / t), Math.floor(s.height / t));
             }
@@ -89,49 +89,49 @@ import "../chunks/_wg-global-styles.js";
       }, [e]);
     ((0, f.useEffect)(
       () => (
-        window.addEventListener("resize", o),
-        engine.on("clientResized", o),
+        window.addEventListener("resize", _),
+        engine.on("clientResized", _),
         () => {
-          (window.removeEventListener("resize", o), engine.off("clientResized", o));
+          (window.removeEventListener("resize", _), engine.off("clientResized", _));
         }
       ),
-      [o],
+      [_],
     ),
       (0, f.useEffect)(() => {
-        o();
-      }, [n, o]));
-    const i = u({ tabSize: t.small }, { large: { tabSize: t.medium } });
+        _();
+      }, [a, _]));
+    const l = t({ tabSize: o.small }, { large: { tabSize: o.medium } });
     return (0, E.jsxs)("div", {
       className: q,
       children: [
-        (0, E.jsx)(_, {
-          active: a,
+        (0, E.jsx)(i, {
+          active: u,
           theme: "primary",
-          size: i.tabSize,
+          size: l.tabSize,
           onActiveChange: e.onTabChange,
-          children: (0, E.jsx)(_.Switcher, {
+          children: (0, E.jsx)(i.Switcher, {
             classNames: { base: y },
-            children: l(s.tabsList.get(), (e) =>
-              (0, E.jsx)(_.Tab, { tabId: e.id, className: x, children: e.title }, `tab_${e.id}`),
+            children: r(s.tabsList.get(), (e) =>
+              (0, E.jsx)(i.Tab, { tabId: e.id, className: x, children: e.title }, `tab_${e.id}`),
             ),
           }),
         }),
         (0, E.jsx)("div", {
           className: z,
-          ref: n,
+          ref: a,
           children:
-            L[a] &&
+            L[u] &&
             (0, E.jsx)(f.Suspense, {
               fallback: (0, E.jsx)("div", {}),
-              children: f.createElement(L[a]),
+              children: f.createElement(L[u]),
             }),
         }),
       ],
     });
   });
 g(
-  new o()
-    .addWithProps(i, { soundsOverrides: p })
+  new l()
+    .addWithProps(c, { soundsOverrides: p })
     .add(v)
     .render((0, E.jsx)(w, {})),
 ).then(h);

@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Origami-insinöörityön huippu, nopeasti ampuva konetykki, joka ampuu koko tuliannoksen paperipiikkejä. Sen läpäisy ei ole paras mahdollinen, mutta silkka paperin määrä on vaikuttavaa! Ensin sangen tarkka tykki menettää tarkkuuttaan tasaisesti mitä pidempään se ampuu."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Virheetön taiteltu lipastykki, joka ampuu hitaita, mutta panssarin läpäiseviä ammuksia. Origamin kaltaisella tarkkuudella tehty tykki auttaa sinua pilkkomaan vihollisesi tyylillä."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Taidokkaasti rakennettu tavanomainen paperitykki hitailla, mutta samalla erittäin tuhoisilla palloilla. Tekee musertavaa vahinkoa, joka auttaa sinua eliminoimaan vihollisesi niin voimalla kuin tyylillä."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Luo aluehyökkäyksenä lumimyrskyn %(ffaf5e_Open)s%(radius)s m säteelle%(ffaf5e_Close)s vaunusi ympärille. Vaikutus aiheuttaa vahinkoa joka sekuntti ja jäädyttää viholliset %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s ajaksi. Jäätyneet kohteet eivät voi liikkua tai käyttää kykyjä."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Ampuu panssarin ohittavan liimapallon osoitettuun asemaan. Liima aiheuttaa ajan kuluessa pienen märään vahinkoa ja poistaa kohteen kyvyt käytöstä %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s ajaksi. Liiman voi ampua näkymättömistä omaa asemaa paljastamatta, joten se on erityisen tehokas Raivoa käyttäviä vihollisia vastaan."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Merkitsee kaikki kohteet %(ffaf5e_Open)s%(radius)s m säteellä%(ffaf5e_Close)s %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s ajaksi. Merkityt kohteet kärsivät enemmän vahinkoa, pysyvät jatkuvasti muiden joukkueiden havaitsemina ja joutuvat useammin bottien hyökkäysten kohteeksi."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Parantaa ja innostaa liittolaisia %(ffaf5e_Open)s%(radius)s m säteellä%(ffaf5e_Close)s vaunusi ympärillä %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s ajan. Innostuneet liittolaiset lataavat ja liikkuvat nopeammin."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Kun tarvitset sykäyksen tehoa paetaksesi tiukasta paikasta tai rynnätäksesi taistelun polttopisteeseen, vaunusi tekee nopean loikan kameran suuntaan menettämättä vauhtia."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Ampuu hakeutuvan ohjuksen, joka tekee massiivista vahinkoa ja seuraa kohdetta, kunnes se menettää lukituksen tai osuu esteeseen. Ohjuksien tulee olla lukittuna %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s ajan kohteeseen ennen kuin ne voidaan ampua."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "%(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s ajan vaunullasi on parempi latausnopeus, tornin kääntönopeus ja moottoriteho, mutta se myös kärsii vahinkoa joka sekunti. Vaunusi ei voi tuhoutua tämän kyvyn ollessa aktiivinen. Tämän kyvyn voi poistaa Rynnäköijän \"Pakkanen\" ja Kantajan \"Liima\" -kyvyillä."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Aktivoi rakettitehostimen %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s ajaksi vähentäen itse kärsittyä törmäysvahinkoa ja häiriten hakeutuvien ohjusten jäljitystä."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Kun hienosti taiteltu paperivaunusi ottaa osuman, sen paikkausteipille tulee tarvetta: tämä kätevä työkalu korjaa telat ja moduulit palauttaen samalla pienen määrän kestopisteitä pitääkseen sinut taistelussa."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Lähettää skannauksen kohdeaseman ympärille. Alueella olevat viholliset kärsivät pienen määrän vahinkoa ja merkitään %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s ajaksi. Merkityt viholliset kärsivät enemmän vahinkoa, pysyvät jatkuvasti näkyvissä kaikille muille joukkueille ja botit käyvät useammin niiden kimppuun."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Lyhyen viiveen jälkeen katoat konfettipilveen %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s ajaksi, eikä sinua voi aktiivisesti havaita. Vaikutus päättyy ampumiseen, vahingon kärsimiseen tai merkityksi tulemiseen. Ensimmäinen näkymättömistä ammuttu laukaus aiheuttaa lisävahinkoa."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Sijoittaa tykkitornin, joka havaitsee vihollisia ja käy niiden kimppuun itsenäisesti. Voit kantaa korkeintaan kahta sellaista mukanasi ja niitä voi olla kaksi kerralla kartalla. Sijoittaessasi kolmannen tuhoutuu vanhin tykkitorneista."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Paperipiikit"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Paperiluodit"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Paperipallo"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Pakkanen"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Liima"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Loiste"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Parannusaura"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Hyppy"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Ohjus"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Raivo"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Tehostin"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Paikkausteippi"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Skannaus"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Näkymättömyys"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Tykkitorni"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Kyky"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Tykki"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Voit myös ansaita lahjakolikoita suorittamalla erityisiä päivittäisiä tehtäviä satunnaistaisteluissa."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Luku 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Luku 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Luku 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Talviretken aikataulu"
+
+msgid "common/yes"
+msgstr "Selvä!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} päivä"
+msgstr[1] "{days} päivää"
+msgstr[2] "{days} päivää"
+
+msgid "duration/hours"
+msgstr "{hours} t"
+
+msgid "duration/minutes"
+msgstr "{minutes} min"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "TALLIIN"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "TALVIRETKI"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "TALVIRETKESTÄ"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "KAIKKI PELIMUODOT"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "TALVIRETKI"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "RYNNÄKÖIJÄN\nTEHTÄVÄ"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "KANTAJAN\nTEHTÄVÄ"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "PUOLUSTAJAN\nTEHTÄVÄ"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "SATUNNAINEN\nTEHTÄVÄ"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Seuraavan tehtävän saataville tulemiseen"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Tehtävät:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Selvä"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Kaikki tehtävät tulee suorittaa perätysten"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "RYNNÄKÖIJÄ"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "KANTAJA"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "PUOLUSTAJA"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "SATUNNAINEN"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Tasojen IV–XI vaunut: Satunnaistaistelut."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Tehtäviä saatavilla"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Näytä \"Talviretki\" -pelimuodossa saatavilla olevat tehtävät"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Talviretken tehtävät"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Näytä satunnaistaisteluissa saatavilla olevat tehtävät"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Satunnaistehtävät"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Olet suorittanut kaikki tämän päivän tehtävät. Palaa huomenna."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Mahtavaa työtä! Olet suorittanut kaikki tehtävät."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Klikkaa {T3} nähdäksesi kaikki saatavilla olevat tehtävät!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Katso satunnaistaisteluiden tehtäväsi ja hanki lahjakolikoita!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Kaikki tehtävät satunnaistaisteluissa ovat tasojen IV–XI vaunuille."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "S"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "V"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Rynnäköijän tehtävät"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Kantajan tehtävät"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Satunnaistaistelut"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Puolustajan tehtävät"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Klikkaa {T1} tai {T2} nähdäksesi kaikki saatavilla olevat tehtävät!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Lahjakolikot"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Ansaitse lahjakolikoita toiminnantäyteisissä taisteluissa juhlan teemaan tehdyillä kartoilla. Suorita tehtäviä sekä Talviretken taisteluissa että satunnaistaisteluissa nopeuttaaksesi edistymistäsi ja avataksesi ainutlaatuisia palkintoja edetessäsi kohti lopun eeppistä palkintoa. Vielä senkin jälkeen voit kerätä lisää bonustavaroita toistuvista palkinnoista!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "Kaksiulotteinen tyyli"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Eeppinen kolmiulotteinen lisävaruste"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Harvinainen kolmiulotteinen lisävaruste"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Ota vastaan"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Palkinto"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Lunasta kaikki palkinnot kartalta avataksesi vielä lisää aarteita palkintokortilla!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Kaikki suoritettu!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Kaikki suoritettu!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "Taistelussa"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "Taktisessa osastossa"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Ei sopiva"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "HYÖKKÄÄ & VALTAA"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "HIIVI & VARASTA"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "HAVAITSE & METSÄSTÄ"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "RYNNÄKÖIJÄ"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "KANTAJA"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "PUOLUSTAJA"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "Taistelussa"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "Taktisessa osastossa"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "PELAA TAISTELU ANSAITAKSESI LAHJAKOLIKOITA"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "KÄYTÄ LAHJAKOLIKOITA TEHDÄKSESI SIIRTOJA & KERÄTÄKSESI PALKINTOJA"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "SUORITA TEHTÄVIÄ SAADAKSESI LISÄÄ KOLIKOITA"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "SINULLA ON RIITTÄVÄSTI KOLIKOITA SIIRRON TEKEMISEEN JA PALKINNON KERÄÄMISEEN"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "VALITSE VAUNU OSALLISTUAKSESI TAPAHTUMAAN"
+
+msgid "infoView/backButton"
+msgstr "PALAA"
+
+msgid "infoView/continueButton"
+msgstr "Jatka"
+
+msgid "infoView/description"
+msgstr "Valitse yksi kolmesta ainutlaatuisesta vaunusta ja lähde Talviretken juhlavaan hauskanpitoon! Juhlahaasteet ja arvokkaat palkinnot odottavat toiminnantäyteisissä taisteluissa {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} alkaen aina {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close} asti."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Lahjakolikoiden kerääminen liikuttaa paperivaunuasi Talviretken pelilaudalla ja tuo sinulle ainutlaatuisia palkintoja – älä vain unohda lunastaa niitä!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Ansaitset lahjakolikoita pelaamalla Talviretkessä tai satunnaistaisteluita. Päivittäiset Talviretken tehtävät palkitsevat sinut suurimmalla määrällä lahjakolikoita, joten pidä huoli, että suoritat niitä niin monta kuin pystyt!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Suorita Talviretken edistyminen avataksesi eeppisen palkinnon – eksklusiivisia kolmiulotteisia muokkauselementtejä, jotka tuovat juhlan taikaa joka taisteluun!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Valloita pelilauta"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Kerää lahjakolikoita"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Eeppinen palkinto"
+
+msgid "infoView/title"
+msgstr "TALVIRETKI"
+
+msgid "infoView/toPortal"
+msgstr "Tapahtuman tiedot"
+
+msgid "infoView/toWinterRaid"
+msgstr "TALVIRETKEEN"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Lahjakolikoita saatu:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Tehtävä suoritettu"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Palkinto otettu vastaan"
+
+msgid "notification/button/toStyle"
+msgstr "Tyyliin"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s saatu"
+
+msgid "notification/reward/error"
+msgstr "Toiminto ei ole väliaikaisesti saatavilla. Yritä myöhemmin uudelleen."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Tämä poletti on palkintoesine, joka käytetään tietyn tehtävän suorittamiseen."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Erikoisvaluuttaa, jota käytetään etenemään \"Talviretki\" -tapahtumassa. Ansaitse lahjakolikoita pelaamalla ja suorittamalla tehtäviä Talviretkessä ja satunnaistaisteluissa."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Talviretken poletti"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Lahjakolikot"

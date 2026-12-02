@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "Musafirul se va ocupa de articolul pe care l-ai adus."
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "O decorațiune frumoasă pentru Satul tău festiv."
+
+msgid "activityReward/tooltip/body/story"
+msgstr "O poveste uimitoare pe care Steve de-abia așteaptă să ți-o spună."
+
+msgid "activityReward/tooltip/header/action"
+msgstr "Acțiune"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "Decorațiune pentru sat"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "Poveste"
+
+msgid "allTown/defaultHangar"
+msgstr "Utilizează resurse pentru a crește nivelurile Pomului de crăciun, Târgului și Instalației."
+
+msgid "allTown/hello"
+msgstr "Bine ai venit!"
+
+msgid "allTown/maxLevel"
+msgstr "Satul tău are îmbunătățirile maxime. Bucură-te de frumusețea pură de pe ecran!"
+
+msgid "applyDiscountWindow/infoText"
+msgstr "Alege un vehicul din generația %(level)s pentru a-i aplica o reducere în credite de %(discount)s%%. Lista nu afișează vehiculele care au deja o reducere aplicată identică sau mai mare."
+
+msgid "applyDiscountWindow/title"
+msgstr "Alege un vehicul de generația %(level)s"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "SPRE MISIUNI"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "SPRE MISIUNI"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "SPRE PIAȚA PRIETENULUI"
+
+msgid "backButton/NyFriendsView"
+msgstr "SPRE PRIETENI"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "SPRE TERMINAL"
+
+msgid "backButton/NyGladeView"
+msgstr "SPRE PIAȚĂ"
+
+msgid "backButton/NyInfoView"
+msgstr "SPRE EVENIMENT"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "SPRE MAGAZIN"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "SPRE RECOMPENSE"
+
+msgid "backButton/capitalizedLabel"
+msgstr "Înapoi"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %(value)%"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "Setul de personalizări pentru Ferdinand va fi disponibil timp de mai puțin de o zi, însă poți păstra inscripțiile!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "Setul de personalizări pentru Ferdinand va fi disponibil timp de mai puțin de o zi, însă poți păstra autocolantele!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "Setul de personalizări pentru Chaffee va fi disponibil timp de mai puțin de o zi, însă poți păstra stilul 2D!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "Setul de personalizări pentru Ferdinand va fi disponibil timp de mai puțin de o zi, însă poți păstra celelalte bunuri!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "Setul de personalizări pentru Ferdinand va fi disponibil doar timp de {{daysCount}} zi, însă poți păstra inscripțiile!"
+msgstr[1] "Setul de personalizări pentru Ferdinand va fi disponibil doar timp de {{daysCount}} zile, însă poți păstra inscripțiile!"
+msgstr[2] "Setul de personalizări pentru Ferdinand va fi disponibil doar timp de {{daysCount}} zile, însă poți păstra inscripțiile!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "Setul de personalizări pentru Ferdinand va fi disponibil doar timp de {{daysCount}} zi, însă poți păstra autocolantele!"
+msgstr[1] "Setul de personalizări pentru Ferdinand va fi disponibil doar timp de {{daysCount}} zile, însă poți păstra autocolantele!"
+msgstr[2] "Setul de personalizări pentru Ferdinand va fi disponibil doar timp de {{daysCount}} zile, însă poți păstra autocolantele!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "Setul de personalizări pentru Ferdinand va fi disponibil doar timp de {{daysCount}} zi, însă poți păstra stilul 2D!"
+msgstr[1] "Setul de personalizări pentru Ferdinand va fi disponibil doar timp de {{daysCount}} zile, însă poți păstra stilul 2D!"
+msgstr[2] "Setul de personalizări pentru Ferdinand va fi disponibil doar timp de {{daysCount}} zile, însă poți păstra stilul 2D!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "Setul de personalizări pentru Ferdinand va fi disponibil doar timp de {{daysCount}} zi, însă poți păstra celelalte bunuri!"
+msgstr[1] "Setul de personalizări pentru Ferdinand va fi disponibil doar timp de {{daysCount}} zile, însă poți păstra celelalte bunuri!"
+msgstr[2] "Setul de personalizări pentru Ferdinand va fi disponibil doar timp de {{daysCount}} zile, însă poți păstra celelalte bunuri!"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "Set îmbunătățit de personalizări și {{amount}} inscripții"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "Set excelent de personalizări și {{amount}} autocolante"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "Set uimitor de personalizări și un stil 2D"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "Set minunat de personalizări, un set de atașamente 3D, un stil 2D și multe altele!"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "Acest sac este activ."
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "Din Sacul de bază va apărea unul din următoarele articole:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "Din fiecare Sac îmbunătățit va apărea unul din următoarele articole:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "Din fiecare Sac excelent va apărea unul din următoarele articole:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "Din fiecare Sac uimitor va apărea unul din următoarele articole:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "Din fiecare Sac minunat va apărea unul din următoarele articole:"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "Pachet de bază"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "Pachet îmbunătățit"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "Pachet excelent"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "Pachet uimitor"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "Pachetul minunat"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "Cumpără pachetul îmbunătățit pentru a debloca pachetul excelent."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "Cumpără pachetul excelent pentru a debloca pachetul uimitor."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "Cumpără pachetul uimitor pentru a debloca pachetul minunat."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "Cumpără pachetul îmbunătățit"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "Cumpără pachetul excelent"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "Cumpără pachetul uimitor"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "SPRE ÎNSĂRCINĂRI"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "Cumpără"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "Anulează"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "Cumperi articolul %(questId)s?"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "Cost:"
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "Spre însărcinări"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "Aplică"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "Anulează"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "Aplici {{@ style (color $color)}}reducerea în credite de {{percent}}%{{/}} pentru {{vehicleIcon}}{{vehicleName}}?"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "Se acordă pentru finalizarea {{@ style (color $color)}}ambelor{{/}} misiuni dintr-o etapă de provocări al Operațiunii de Sărbători."
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "Se acordă pentru finalizarea {{@ style (color $color)}}uneia{{/}} dintre cele două misiuni din provocarea Operațiunii de Sărbători."
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "Colecționează {{missionsAmount}} pentru a stăpâni provocarea Operațiunii de Sărbători!"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "Colecționează pentru a înainta în provocarea Operațiunii de Sărbători."
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "Sigiliu de merit"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "Sigiliul provocării"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "Recepționat!"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "Spre stil"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "Recompense obținute pentru strângerea resurselor de la cei mai buni prieteni."
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "Recompensă obținută pentru strângerea resurselor de la cei mai buni prieteni de %(whiteSpanish_Open)s%(numberOfRewards)s ori%(whiteSpanish_Close)s."
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "FELICITĂRI!"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "SPRE RECOMPENSE"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s resursă"
+msgstr[1] "%(amount)s resurse"
+msgstr[2] "%(amount)s resurse"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "și"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "Necesar pentru {{@ style (color $color)}} Nivelul {{level}}{{/}}: {{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "Ai ajuns la nivelul maxim al târgului."
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "Ai ajuns la nivelul maxim al Pomului de Crăciun."
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "Ai ajuns la nivelul maxim al Instalației."
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "Intră în Cartierul General, finalizează misiuni și însărcinările lui Steve și obține recompense.\n\nVei primi bonusuri economice finalizând însărcinări de la Steve."
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "Îmbunătățește Târgul pentru a crește nivelul Atmosferei Festive. Pentru fiecare nivel nou obținut al Târgului, vei debloca locașuri noi pentru Târg și vei primi decorațiuni noi în fiecare dintre acestea."
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "Îmbunătățește Pomul de Crăciun pentru a crește nivelul Atmosferei Festive. Pentru fiecare nivel nou obținut al Pomului de Crăciun, vei debloca locașuri noi pentru Pomul de Crăciun și vei primi decorațiuni noi în fiecare dintre acestea (cu excepția locașurilor de culoare)."
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "Îmbunătățește Instalația pentru a crește nivelul Atmosferei Festive. Pentru fiecare nivel nou obținut al Instalației, vei debloca locașuri noi pentru Instalație și vei primi decorațiuni noi în fiecare dintre acestea."
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "Utilizează resurse pentru a finaliza însărcinări, crește nivelurile Pomului de Crăciun, Instalației și Târgului și efectuează alte activități.{{br}}Poți strânge zilnic {{@ style (color $color)}} {{collectAmount}}resurse{{/}} din fiecare tip.{{br}}Dacă ratezi una sau mai multe zile, vei putea strânge {{@ style (color $color)}} {{collectAmountExtra}} resurse{{/}} din fiecare tip. Resursele se compensează doar pentru {{@ style (color $color)}}o{{/}} singură zi ratată."
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "Ai strâns toate resursele disponibile din sat în acest an!{{br}}Cercetează alte metode de a obține mai multe resurse."
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "Târg"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "Brad de Crăciun"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "Instalație"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "Resurse"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "HQ"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "Locuința lui Steve"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "Nivelul nu a fost atins."
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "Nivelul %(currentLvl)sdin %(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "Disponibil pentru colecție"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "Colectate"
+
+msgid "customizations/inscription"
+msgstr "inscripția „%(name)s”"
+
+msgid "customizations/projectionDecal"
+msgstr "Autocolantul „%(name)s”"
+
+msgid "customizations/style"
+msgstr "Stilul 2D „%(name)s”"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "Recepționat!"
+
+msgid "dailyQuests/info/description"
+msgstr "Pe perioada Operațiunii de Sărbători, vei primi {{@ style (color $color)}}resurse{{/}} {{@ style (color $color)}}aleatorii{{/}} de {{@ style (color $color)}}eveniment{{/}} în urma finalizării misiunilor zilnice standard și bonus, pe lângă celelalte recompense. O misiune standard va fi aceeași și disponibilă zilnic pentru finalizare."
+
+msgid "dailyQuests/info/title"
+msgstr "Resurse aleatorii pentru misiunile zilnice"
+
+msgid "decorationTypes/air_balloon"
+msgstr "Baloane cu aer cald"
+
+msgid "decorationTypes/attraction"
+msgstr "Carusel"
+
+msgid "decorationTypes/ball"
+msgstr "Pandantiv"
+
+msgid "decorationTypes/bridge"
+msgstr "Viaduct mare"
+
+msgid "decorationTypes/castle"
+msgstr "Nebelburg"
+
+msgid "decorationTypes/color_fir"
+msgstr "Culoare"
+
+msgid "decorationTypes/exposition"
+msgstr "Știință și tehnologie"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "Roată Ferris"
+
+msgid "decorationTypes/floor"
+msgstr "Cadou"
+
+msgid "decorationTypes/garland_fair"
+msgstr "Ghirlandă: Târg"
+
+msgid "decorationTypes/garland_fir"
+msgstr "Ghirlandă: Brad de Crăciun"
+
+msgid "decorationTypes/garland_installation"
+msgstr "Ghirlandă: Instalație"
+
+msgid "decorationTypes/gift"
+msgstr "Poala bradului"
+
+msgid "decorationTypes/ground_light"
+msgstr "Luminițe"
+
+msgid "decorationTypes/hanging"
+msgstr "Pandantiv"
+
+msgid "decorationTypes/house_decoration"
+msgstr "Casă"
+
+msgid "decorationTypes/house_lamp"
+msgstr "Luminițe"
+
+msgid "decorationTypes/kiosk"
+msgstr "Stand"
+
+msgid "decorationTypes/kitchen"
+msgstr "Bucătărie"
+
+msgid "decorationTypes/pavilion"
+msgstr "Foișor"
+
+msgid "decorationTypes/pyro"
+msgstr "Pirotehnice"
+
+msgid "decorationTypes/random"
+msgstr "Tip aleatoriu de decorațiune"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "Bolul pisicii"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "Pălăria pisicii"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "Patul pisicii"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "Jucăria pisicii"
+
+msgid "decorationTypes/sculpture"
+msgstr "Sculptură"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "Lumini pentru sculptură"
+
+msgid "decorationTypes/snow_item"
+msgstr "Sculptură în zăpadă"
+
+msgid "decorationTypes/snowman"
+msgstr "Om de zăpadă"
+
+msgid "decorationTypes/street_garland"
+msgstr "Coronițe de exterior"
+
+msgid "decorationTypes/table"
+msgstr "Masă"
+
+msgid "decorationTypes/top"
+msgstr "Vârf de brad"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "PANDANTIV"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "POALA BRADULUI"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "GHIRLANDĂ"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "LUMINIȚE"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "BUCĂTĂRIE"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "Standard"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "SCULPTURĂ"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "LUMINĂ PENTRU SCULPTURĂ"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "MASĂ"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "VÂRF DE BRAD"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "CORONIȚĂ DE EXTERIOR"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "Culorile nu modifică nivelul Atmosferei festive."
+
+msgid "decorations/tooltip/notaffect"
+msgstr "Decorațiunile nu modifică nivelul Atmosferei Festive."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "Pentru a debloca acest articol, cumpără pachetul îmbunătățit."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "Pentru a debloca acest articol, cumpără pachetul excelent."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "Pentru a debloca acest articol, cumpără pachetul uimitor."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "Pentru a debloca acest articol, cumpără pachetul minunat."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "Acest articol închiriat va fi disponibil timp de {{@ style (color $color)}}{{daysCount}}z{{/}}, după care va fi eliminat din cont fără compensație."
+msgstr[1] "Acest articol închiriat va fi disponibil timp de {{@ style (color $color)}}{{daysCount}}z{{/}}, după care va fi eliminat din cont fără compensație."
+msgstr[2] "Acest articol închiriat va fi disponibil timp de {{@ style (color $color)}}{{daysCount}}z{{/}}, după care va fi eliminat din cont fără compensație."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "Acest articol închiriat va fi disponibil timp de {{@ style (color $color)}}mai puțin de 1 z{{/}}, după care va fi eliminat din cont fără compensație."
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(decorationType)s din %(setName)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "Obținut din Calendarul de Sărbători."
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "Obținut din Cutii mari."
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "Obținut din îmbunătățirea Târgului."
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "Obținut din îmbunătățirea Pomului de Crăciun."
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "Obținut din îmbunătățirea Instalației."
+
+msgid "decorations/tooltip/source/guest"
+msgstr "Obținut prin finalizarea anumitor însărcinări ale lui Steve."
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "Obținut din Sacii lui Ferdinand."
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "Se poate obține din Calendarul de Sărbători."
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "Se poate obține din Cutii mari și se poate amplasa în locașurile corespunzătoare."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "Această culoare se poate obține din Calendarul de Sărbători."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "Se pot obține din cutii mari culori pentru Pomul de Crăciun."
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "Crește nivelul zonei cu decorațiuni pentru a debloca locașuri noi și a primi decorațiuni noi din grupul respectiv. Utilizează Smarald pur pentru a îmbunătăți Târgul."
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "Crește nivelul zonei cu decorațiuni pentru a debloca locașuri noi și a primi decorațiuni noi din grupul respectiv, cu excepția culorilor. Utilizează Cristal de stâncă pentru a îmbunătăți Pomul de Crăciun."
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "Se poate obține prin finalizarea anumitor însărcinări ale lui Steve."
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "Crește nivelul zonei cu decorațiuni pentru a debloca locașuri noi și a primi decorațiuni noi din grupul respectiv. Utilizează Cristal de Stâncă și Smarald pur pentru a îmbunătăți Instalația."
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "Se poate obține din Sacii lui Ferdinand."
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "%(toyName)s indisponibil(ă) momentan"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "Decorațiune indisponibilă momentan"
+
+msgid "dialog/purchase/button/buy"
+msgstr "Cumpărare"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "Obține mai multe credite"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "Obține mai mult aur"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "Cumpărarea este indisponibilă temporar din motive tehnice. Încearcă mai târziu."
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "Cumpărarea temporar indisponibilă"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "la credite"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "la EXP liberă"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "la EXP de echipaj"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "la EXP de luptă"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "Bonus continuu"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "Bonusuri selectabile"
+
+msgid "economicBonuswidget/label/default"
+msgstr "SPRE ÎNSĂRCINĂRI"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "Crește nivelul Atmosferei festive a Satului pentru recompense valoroase."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "Crește nivelul Atmosferei festive a Satului pentru recompense valoroase."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "Atmosfera festivă"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "Continuă să finalizezi misiuni din Operațiunea de Sărbători pentru și mai multe recompense!"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "Maximul Atmosferei Festive"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "Finalizează misiuni ale Operațiunii de Sărbători, strânge resurse și crește nivelul Atmosferei festive pentru a obține recompense valoroase, monede de eveniment și bonusuri zilnice. Poți strânge resurse din Satul tău și ale celor mai buni prieteni, le poți obține din misiuni zilnice sau din Cutii mari."
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "Eveniment disponibil timp de"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "Operațiunea de Sărbători"
+
+msgid "friends/backLabel"
+msgstr "SPRE LISTA DE PRIETENI"
+
+msgid "friends/card/collect"
+msgstr "Strânge resurse de la Prieten"
+
+msgid "friends/card/empty/available"
+msgstr "Marchează-l pe cel mai bun prieten cu o stea."
+
+msgid "friends/card/empty/cooldown"
+msgstr "La oprirea numărătorii, vei putea să adaugi prieteni la Cei mai buni prieteni."
+
+msgid "friends/card/empty/promo/description"
+msgstr "Poți strânge zilnic până la %(value)s resurse din fiecare tip din Satele lor."
+
+msgid "friends/card/empty/promo/title"
+msgstr "Adaugă mai mulți prieteni!"
+
+msgid "friends/card/moveToHangar"
+msgstr "Mergi la Satul prietenului"
+
+msgid "friends/card/resourcesCollected"
+msgstr "Resurse strânse de prietenul tău"
+
+msgid "friends/card/visited"
+msgstr "De câte ori ți-a vizitat Satul"
+
+msgid "friends/failure/message"
+msgstr "Eroare la actualizarea listei de Sate ale prietenilor. Intră din nou în această secțiune sau revino mai târziu dacă eroarea persistă."
+
+msgid "friends/failure/title"
+msgstr "Eroare la actualizarea listei"
+
+msgid "friends/glade/welcomeText"
+msgstr "Bun venit în {{@ style (color $color)}}Satul lui {{friendName}}:{{/}} {{@ style (color $color)}}{{hangarName}}{{/}}"
+
+msgid "friends/header/best"
+msgstr "Cei mai buni prieteni: {{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}} / {{total}}"
+
+msgid "friends/header/friends"
+msgstr "Prieteni: {{amount}}"
+
+msgid "friends/hint"
+msgstr "Marchează-ți cei mai buni prieteni cu {{icon}}. Poți strânge resurse de la fiecare o dată pe zi, iar prietenul nu va pierde nimic. Lista cu cei mai buni prieteni poate fi schimbată."
+
+msgid "friends/info/banner"
+msgstr "Sunt afișați doar prietenii care și-au ales numele Satului și participă la evenimentul Operațiunea de Sărbători 2027. Actualizarea listei de prieteni poate dura până la 30 de minute."
+
+msgid "friends/loading/message"
+msgstr "Se actualizează lista de prieteni..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "Dacă ți-a plăcut jocul alături de alt jucător, în poți adăuga în lista de prieteni în ecranul cu rezultatele luptei."
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "Poți găsi jucători asemănători ție în clan și îi poți adăuga la lista de prieteni."
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "Prietenii te vor ajuta să strângi zilnic până la %(value)s resurse din fiecare tip."
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "Dacă îți place să joci în pluton cu alt jucător, îl poți adăuga în lista de prieteni pentru a menține contactul cu acesta."
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "Poți adăuga un jucător la lista de prieteni căutându-i porecla în joc. Poreclele pot fi găsite pe rețelele sociale sau forumuri."
+
+msgid "friends/noFriends/title/battle"
+msgstr "Din ecranul cu rezultatele luptei"
+
+msgid "friends/noFriends/title/clan"
+msgstr "În clanuri"
+
+msgid "friends/noFriends/title/common"
+msgstr "Găsește-ți prietenii!"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "În plutoane"
+
+msgid "friends/noFriends/title/social"
+msgstr "Din rețelele sociale"
+
+msgid "friends/search/backToList"
+msgstr "Înapoi la listă"
+
+msgid "friends/search/found"
+msgstr "Găsiți: {{count}}"
+
+msgid "friends/search/notFound"
+msgstr "Nu a fost găsit niciun prieten cu acest nume."
+
+msgid "friends/search/placeholder"
+msgstr "Caută după un prieten"
+
+msgid "friends/title"
+msgstr "Strânge resurse din Satele prietenilor"
+
+msgid "friends/tooltip/clear"
+msgstr "Goleşte"
+
+msgid "friends/tooltip/search"
+msgstr "Căutare"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "Poți strânge zilnic resurse suplimentare de la fiecare dintre cei mai buni prieteni.\n\nAcest lucru nu va reduce numărul de resurse pe care le pot strânge prietenii. Lista celor mai buni prieteni poate fi modificată."
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "Poți intra doar în satele prietenilor care participă la Operațiunea de Sărbători.\n\nPentru a participa la eveniment, prietenul va trebui să se conecteze în joc și să aleagă numele Satului."
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "Nu poți marca peste {{@ style (color $color)}}{{count}} prieteni.{{/}} Deselectează unul dintre prieteni pentru a-l marca pe acesta."
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "Ai strâns în acest an toate resursele din Satul celui mai bun prieten."
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "Marcarea poate fi eliminată în {{timer}}"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "Marchează un jucător drept ca cel mai bun prieten."
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "Elimină din cei mai buni prieteni."
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "În luptă"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "Deconectat"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "Online"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "Poți strânge mai multe resurse din Satul prietenului în {{timer}}"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "Însărcinările\nlui Steve"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "Provocarea\nOperațiunii de Sărbători"
+
+msgid "friendsChallenge/title"
+msgstr "Progresul lui {{@ style (color $color)}}{{friendName}}{{/}} în eveniment"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "IA\nJETOANE"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "UTILIZEAZĂ\nJETOANE"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "Mergi la achiziție"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "Sunt o mulțime de tipuri de cadouri. Succes!"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "CUMPĂRĂ CONTRA"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "MAI MULTE JETOANE, MAI MULTE CADOURI!"
+
+msgid "giftMachine/error"
+msgstr "Eroare"
+
+msgid "giftMachine/errorType"
+msgstr "Eroare la încheierea operațiunii."
+
+msgid "giftMachine/hint"
+msgstr "Dublu clic pe butonul roșu sau apasă SPACE de două ori pentru a sări peste animație."
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "Primește cadouri"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "Obține jetoane"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "Dă clic pe butonul roșu rotund"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "SPRE ÎNSĂRCINĂRI"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "Finalizează toate însărcinările lui Steve"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "Atinge nivelul&nbsp;{level} al Atmosferei Festive"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "CONDIȚII PENTRU CUMPĂRAREA DE JETOANE"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "SPRE SAT"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "Poți primi jetoane drept recompensă pentru finalizarea misiunilor de încercări ale Operațiunii de Sărbători și creșterea nivelului Atmosferei festive din Sat."
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "PRIMEȘTE JETOANE DREPT RECOMPENSE"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}} Lupte cu închiriere: {{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}}Zile de închiriere: {{days}}"
+
+msgid "giftMachine/retry"
+msgstr "Dă clic din nou pe butonul roșu rotund."
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "Continuare"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "Înapoi la Garaj"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "Vezi în Garaj"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s Lupte cu închiriere: %(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)sZile de închiriere: %(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "Fiecare {{icon}}{{@ style (color $color)}}jeton{{/}} îți poate conferi unul dintre aceste articole, cu următoarea probabilitate:"
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "Utilizează jetoane pentru a activa Terminalul cu cadouri. Vei primi un cadou per jeton."
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "Poți primi jetoane drept recompensă pentru finalizarea misiunilor de încercări ale Operațiunii de Sărbători și creșterea nivelului Atmosferei festive din Sat."
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "Jetoane disponibile"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "Jeton al Terminalului cu cadouri"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "Cumpără"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "Anulează"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "Cumpărarea este indisponibilă temporar din motive tehnice. Încearcă mai târziu."
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "Cumpărarea temporar indisponibilă"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "Se achiziționează..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "Eroare la cumpărare. Încearcă mai târziu."
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "Preț: {{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "Cumperi {{@ style (color $color)}}{{amount}}{{/}} Jeton al Terminalului cu cadouri?"
+msgstr[1] "Cumperi {{@ style (color $color)}}{{amount}}{{/}} Jetoane ale Terminalului cu cadouri?"
+msgstr[2] "Cumperi {{@ style (color $color)}}{{amount}}{{/}} Jetoane ale Terminalului cu cadouri?"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "Cumpără aceste articole de recreere și poți afla cum să-ți petreci timpul liber."
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "Cumpără acest tramvai festiv pentru a crește magia Satului tău."
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "Cumpără acest cerc brodat, perfect pentru relaxare în această iarnă."
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "Cumpără acest om de zăpadă de jucărie drept prieten festiv al Satului tău."
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "Cumpără această cutie cu decorațiuni elegante pentru orice costum."
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "Cumpără această mașinuță clasică: bună pentru umplut o șosetă de Sărbători."
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "Cumpără acest tramvai festiv pentru a crește magia Satului tău."
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "Cumpără aceste snackuri clasice, bune pentru o zi de acțiune non-stop."
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "Cumpără aceste unelte se sculptat pentru a crea sculpturi artistice din gheață."
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "Cumpără aceste luminițe festive pentru a-ți ilumina Satul."
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "Cumpără acest kit de construcții pentru a-ți crea propria machetă festivă."
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "Cumpără această roată Ferris pentru a-ți vedea de sus Satul festiv."
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "Cumpără această cameră video pentru a captura momentele memorabile ale sezonului."
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "Cumpără acest set de stand-up și repetă-ți poantele cele mai tari."
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "Cumpără acest set de acuarele și intră în minunata lume a artei."
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "Cumpără aceste articole de detectiv pentru a dezvălui orice mister."
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "Cumpără aceste haine vintage cu casetofon pentru a-ți retrăi amintirile."
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "Cumpără acest trenuleț de jucărie pentru a-ți duce Satul cu toată viteza în sezonul sărbătorilor."
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "Cumpără acest set de chimist și pregătește-te pentru experimente explozive."
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "Cumpără această cutie cu decorațiuni elegante pentru orice costum."
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "Succes! Musafirul a primit articolul valoros."
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "Articole pentru hobby"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "Tramvai"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "Cerc brodat"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "Crește-ți propriul om de zăpadă"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "Decorațiuni pentru costum"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "Mașinuță de jucărie"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "Tramvai iernatic"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "Snackuri"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "Kit de sculptat în gheață"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "Lumini decorative"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "Machetă de clădire"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "Roată Ferris"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "Cameră video"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "Set de stand-up"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "Unelte pentru pictat"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "Set pentru detectivi"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "Chestii din trecut"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "Trenuleț de jucărie"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "Set de chimist"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "Decorațiuni pentru costum"
+
+msgid "hangarNameDialog/accept"
+msgstr "Salvează"
+
+msgid "hangarNameDialog/cancel"
+msgstr "Anulează"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "Nu vei putea să îți schimbi mai târziu numele satului. Salvezi acest nume?"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "Nu vei putea să îți schimbi mai târziu numele satului. Salvezi numele original?"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "Amestecă"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "Salvează originalul"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "Salvează numele nou"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "Nu ai schimbat numele satului"
+
+msgid "hangarNameView/title"
+msgstr "Selectează și salvează un nume nou pentru satul tău, sau salvează-l pe cel original. Alege înțelept, fiindcă nu vei mai putea schimba numele satului!"
+
+msgid "hangarNameView/welcome/description"
+msgstr "Acesta e numele satului tău. Îl poți schimba mai târziu."
+
+msgid "hangarNameView/welcome/title"
+msgstr "Bine ai venit!"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "inscripția „%(name)s”"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "Inscripții"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "Autocolantul „%(name)s”"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "Autocolante"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "Medalie %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "Stilul 2D „%(name)s”"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "Stilul 3D %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "Finalizare completă"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "O misiune"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "Mai puțin de un minut"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s z %(hours)s h"
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s h %(minutes)s min"
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s min"
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "S-au primit toate recompensele."
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "Și încă {{count}}"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "ALTE RECOMPENSE"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "Alege un vehicul pe care să îl cumperi la reducere."
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "ÎNSĂRCINĂRI\nFINALIZATE%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "TOATE ÎNSĂRCINĂRILE\nSUNT FINALIZATE SECVENȚIAL"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "FINALIZEAZĂ MISIUNI CU VEHICULELE DIN GENERAȚIILE IV-XI\nÎN LUPTE STANDARD"
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "Însărcinările"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "Operațiunea de Sărbători"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "lui Steve"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "Încercarea"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "Finalizează însărcinări pentru a strânge setul complet de articole pentru musafiri și a le asculta poveștile fascinante!"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "Povestea uimitoare\na lui Steve"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "Musafirul nostru va face cu siguranță ceva cu articolul adus."
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "Acțiune"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "Povești uimitoare pe care Steve de-abia așteaptă să ți le spună."
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "Poveste"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "Bonus continuu:"
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}} / {{totalValue}}%"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "Bonusuri selectabile:"
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "Cumpărarea este temporar indisponibilă din motive tehnice. Lucrăm pentru a remedia problema. Reîncearcă mai târziu."
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "la credite"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "la EXP liberă"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "la EXP de echipaj"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "la EXP de luptă"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "Bonusuri economice pentru finalizarea acestei însărcinări:"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "Bonusuri"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "Bonusul maxim pentru finalizarea de %(questsValue)s însărcinări de la Steve"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "Doar două bonusuri sunt active în lupte: Bonusul la credite este activ permanent, în timp ce al doilea bonus la EXP trebuie {{@ style (color $color)}}selectat manual în Garaj{{/}}."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "Bonusul la EXP selectat se aplică vehiculelor de aceeași generația ca nivelul Atmosferei Festive, precum și tuturor vehiculelor de generație mai mică. Bonusul nu se aplică vehiculelor închiriate și premium."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "La nivelul X al Atmosferei Festive, bonusurile se vor aplica și vehiculelor din generația XI."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "Aplicarea bonusului"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "Bonusul maxim"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "Cumpărarea temporar indisponibilă"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "#1: Găsește-ți pasiunea{{br}}Viața e un lucru ciudat. Suntem pur și simplu aici, pe această stâncă uriașă și străveche, gonind prin spațiu. Nimic nu are cu adevărat vreun sens, dar este de așteptat să găsim un sens în această nebunie.{{br}}Așa că ce facem? Ei bine, asta e frumusețea. Facem orice vrem. Practicăm sporturi. Pictăm. Colecționăm discuri. Începem emisiuni despre crime reale și conducem tancuri virtuale. Facem lucruri stupide care nu contează. Dar dacă ceva te face să te simți viu, nu e deloc stupid.{{br}}Găsește ceea ce îți aduce un zâmbet pe buze și fă acel lucru din toată inima. Ah, și nu-i permite cuiva să-ți spună că nu e ceva normal."
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "#7: Fii în pas cu anotimpurile{{br}}Uneori ne lăsăm atât de prinși de preocupările noastre serioase de zi cu zi, încât uităm de lumea din jurul nostru. În loc să sincronizăm cu anotimpurile, încercăm să le depășim. Încercăm să facem un milion de lucruri deodată fără să ne oprim ca să ne tragem sufletul, chiar și atunci când afară este frig și întuneric.{{br}}Dar ce fac animalele iarna? Încetinesc. Stau acasă și își păstrează energia. Nu ne spune asta ceva?{{br}}Nu trebuie să ne grăbim tot timpul. O schimbare de ritm îți poate face bine. Pune un film care te binedispune, apucă-te de un hobby confortabil, participă puțin la Operațiunea de sărbători. Unele lucruri pot aștepta până la primăvară."
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "#8: Păstrează-ți calmul{{br}}Nu sunt un mare fan al super-eroilor. Nu e stilul meu. Dar dacă există un lucru pe care l-aș numi o superputere din viața reală, acela este să fii capabil să-ți păstrezi calmul când toți cei din jurul tău intră în panică. Înțeleg: suntem creaturi iraționale. Uneori emoțiile ne vor copleși. Dar nu trebuie să o facem mereu.{{br}}Data viitoare când cineva își pierde capul și țipă la tine să faci ceva, pur și simplu respiră adânc. Nu lăsa panica lor să devină a ta. Fă lucrurile în ritmul tău. S-ar putea să creadă că pari nebun; lasă-i. Realitatea este că tu vei fi cel mai deștept din încăpere."
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "#9: Exprimă-te{{br}}I-am respectat întotdeauna pe oamenii care își văd de treaba lor în felul lor. Genul de oameni pe care îi vezi mergând pe stradă și te gândești: „La naiba, da.”{{br}}Și ceea ce faci ar trebui să fie o reflectare a acestui lucru. A sinelui tău interior. Ar trebui să spună ceva despre cine ești și ce reprezinți. Se petrec atât de multe în mintea ta. Fii trăsnit. Fii nonconformist. Pune un stil caraghios pe tancul tău. Exprimă-te în orice fel poți. Nu-ți cere scuze pentru că ești tu însuți.{{br}}Debordezi de viață, personalitate și individualitate. Ar fi păcat să ții totul ascuns în interiorul tău."
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "#10: Nu-ți uita originile{{br}}Poți alege o mulțime de lucruri în viață. Prietenii, locul de muncă, filmele la care te uiți și jocurile pe care le joci. Dar nu poți alege de unde vii. Și, fie că-ți place sau nu, poți să-ți părăsești casa, dar casa ta nu te părăsește niciodată pe deplin.{{br}}Porți acel loc cu tine oriunde mergi. Vei fi de cealaltă parte a lumii și vei găsi lucruri mărunte și stupide care îți amintesc de el: mirosul de cafea proaspătă de la o băcănie de la colț, o brutărie care vinde gogoși glazurate, un teanc de ziare lângă un chioșc de pe trotuar.{{br}}Oriunde ajungi, nu uita de unde ai plecat."
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "#11: Modelează-ți viitorul{{br}}Unde te vezi peste cinci ani? Știu, e o întrebare groaznică. Genul de întrebare pe care s-ar putea să o primești la un interviu pentru un loc de muncă pe care nici măcar nu ești sigur că îl vrei. Dar trebuie să te confrunți cu ea din când în când. Deciziile pe care le luăm astăzi modelează cine devenim mai târziu.{{br}}Nu te bloca în ideea de a face totul perfect din prima, o să înnebunești. Dar crede-mă pe cuvânt, de la cineva care a interpretat personaje ce au făcut o mulțime de alegeri discutabile în viață: va trebui să trăiești cu versiunea ta din viitor. Așa că mai bine încerci să o modelezi în cineva cu care te înțelegi bine."
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "#12: Regizează filmul propriei vieți{{br}}Îți plac filmele? Bine, joci într-unul. Doar că, în acest film, nu există niciun scenariu pe care să-l urmezi și niciun editor care să taie părțile care nu-ți plac.{{br}}Așa că trebuie să improvizezi. Nu va fi întotdeauna frumos sau confortabil. Va fi un amestec de genuri: puțină acțiune aici, un pic de comedie acolo. Chiar și puțină dragoste, dacă se poate.{{br}}Dar nu uita că tu ai control creativ asupra acestui film. Intriga începe să devină banală? Adaugă o întorsătură, du-o într-o altă direcție. Tu iei deciziile aici. Există material nou oriunde te uiți. Tot ce trebuie să faci este să îl urmezi."
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "#2: Mergi până la capăt{{br}}Uite, dacă vrei să devii cu adevărat foarte bun la ceva, trebuie să fii puțin obsedat de acel lucru. Trebuie să fii obsedat de el și să transpiri cu adevărat pentru detaliile mărunte. Te crezi un comediant de stand-up? Repetă acel număr până îl livrezi și în somn. Îți plac tancurile? Intră în Inspectorul de blindaj și entuziasmează-te privind unghiurile de normalizare.{{br}}Glumesc doar pe jumătate. Totul cu măsură, desigur. Dar pasiunile tale sunt cele care te fac să fii tu. Așa că de ce să nu le îmbrățișezi pe deplin? Cu cât îți expui mai mult pasiunile, cu atât vei obține mai mult de la ele."
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "#3: Nu rata detaliile{{br}}Nu suntem cu toții meniți să fim gazde de podcasturi despre crime sau detectivi particulari care lucrează la cazuri nerezolvate vechi de zeci de ani. Nu-ți spun să iei o lupă și un carnețel și să te arunci cu capul înainte în vizuini ale teoriilor conspirației.{{br}}Dar nu e niciodată o idee rea să încerci să abordezi lucrurile mai metodic. Să încetinești și să acorzi puțin mai multă atenție detaliilor pe care în mod normal le treci cu vederea. Da, chiar și în luptă. Ține-ți ochii deschiși și cântărește toate dovezile înainte să tragi prea multe concluzii. S-ar putea să fii surprins de ceea ce descoperi."
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "#4: Rămâi cu sufletul tânăr{{br}}Fie că ne place sau nu, cu toții îmbătrânim. Dar faptul că îmbătrânești nu înseamnă că trebuie să devii bătrân. Lucrurile care ne plăceau când eram copii sunt o parte atât de importantă din povestea vieții noastre, încât pare păcat să le abandonăm pur și simplu. De ce ar trebui să pierdem legătura cu copilul din noi?{{br}}Eu nu cred că ar trebui. Nu există o limită de timp pentru a fi tu însuți. Fă ceea ce iubești, îmbracă-te cum vrei. Reia-ți vechile hobby-uri și încearcă lucruri pe care nu le-ai încercat niciodată înainte. Nu te teme să arăți puțin caraghios.{{br}}Oricine încearcă să-ți spună să te porți conform vârstei tale poate să-și vadă de drum. Oricum te vei distra mai mult decât ei."
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "#5: Experimentează mereu{{br}}E amuzant cum suntem cu toții oameni de știință atunci când suntem copii, nu-i așa? Trusele acelea de chimie pentru acasă erau modul perfect de a ne exprima curiozitatea naturală. Ce se va întâmpla dacă amestec asta cu aia? Ce pot face ca să fac chestia asta să explodeze?{{br}}Pe măsură ce îmbătrânim, ne lăsăm să pierdem acel sentiment de uimire și setea de cunoaștere. Dar dacă n-am face-o?{{br}}Nu spun că trebuie să o iei razna ca un savant nebun și să începi un laborator de biotehnologie în garajul tău. Doar păstrează-ți mintea curioasă și inima deschisă. Viața devine mult mai distractivă când începi să vezi fiecare zi ca pe o șansă de a învăța ceva nou."
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "#6: Respectă-ți responsabilitățile{{br}}Fă ceea ce iubești și fă asta din plin. Dar amintește-ți că, din păcate, viața nu poate fi numai distracție și jocuri tot timpul. Sunt lucruri de care trebuie să te ocupi, decizii importante pe care trebuie să le iei.{{br}}Vei descoperi că ajută să arăți cum trebuie. Un costum frumos, un ceas de mână bun. O floare la rever pentru un pic de stil. Toate acestea îți vor da încrederea de care ai nevoie ca să faci față la orice îți aruncă viața în cale.{{br}}Doar păstrează lucrurile în echilibru. Fii caraghios, joacă-te, bucură-te de lucrurile simple. Dar să știi și când să lași controllerul din mână și să devii serios."
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "Finalizează însărcinările lui Steve pentru a debloca povestea."
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "Următoarele recompense:"
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "O nouă pereche de misiuni va fi disponibilă în fiecare zi."
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "Recompensele vor fi dezvăluite atunci când misiunile sunt disponibile."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "Alege un vehicul cercetabil din generația {{@ style (color $color)}} {{level}}{{/}}pentru a-i aplica o reducere în credite de {{@ style (color $color)}}{{discount}}{{/}}."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "Prețul vehiculului în credite a scăzut cu {{@ style (color $color)}}{{discount}}{{/}}."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "Alege un vehicul cercetabil din generația {{@ style (color $color)}} {{level}}{{/}}pentru a-i aplica o reducere în credite de {{@ style (color $color)}}{{discount}}{{/}}."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "Reducerea aplicată e permanentă."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "Alege vehiculul pentru reducere"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "Reducerea aplicată: {{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "Reducere de {{discount}} la vehicule din generația {{tier}}"
+
+msgid "infoPage/description"
+msgstr "Evenimentul festiv din joc va avea loc între {{fromDate}} și {{toDate}}. Strânge resurse pentru a-ți decora și îmbunătăți Satul confortabil, finalizează misiuni zilnice și însărcinări de la Steve pentru a primi un număr de recompense valoroase, crește-ți bonusurile economice și vizitează Satele prietenilor."
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "Fiecare cutie mare poate conține vehicule premium, stiluri 3D, atașamente 3D sau alte recompense valoroase. Îți mai conferă aur și resurse cadou."
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "Fiecare Cutie mare poate conține vehicule premium, stiluri 3D, atașamente 3D sau alte recompense valoroase. Cutiile mari îți mai aduc resurse cadou și alte articole utile."
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "Obține resurse prin finalizarea de misiuni zilnice sau strânge-le din Satul tău și ale celor mai buni prieteni. resursele mai pot apărea din Cutii mari."
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "Resursele pot fi utilizate într-o varietate de scopuri, precum îmbunătățirea satului, finalizarea de însărcinări de la musafiri și obținerea de bonusuri economice."
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "Deschide Cutii mari și obține articole valoroase"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "Obține resurse din diferite surse"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "Utilizează moneda festivă: resurse"
+
+msgid "infoPage/toBuy"
+msgstr "Mergi la achiziție"
+
+msgid "infoPage/toPortal"
+msgstr "Detaliile evenimentului"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "Spre eveniment"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "Spre Terminal"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "Spre Magazin"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "Spre recompense"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "Spre pisică"
+
+msgid "levelUpView/additionalRewards"
+msgstr "Ai primit de asemenea:"
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "NIVELUL ATMOSFEREI FESTIVE A CRESCUT!"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "NIVEL MAXIM!"
+
+msgid "levelUpView/level"
+msgstr "NIVELUL %(level)s"
+
+msgid "levelUpView/okButton/default"
+msgstr "Recepționat!"
+
+msgid "levelUpView/okButton/level1"
+msgstr "Spre Garaj"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "Și încă %(count)s"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "Loc de vehicul de sărbători de generația {level} obținut"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "Magazinul Operațiunii de Sărbători a fost deblocat!"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "Finalizează misiunile lui Ferdinand pentru a obține diferite recompense și cumpără pachetele lui Ferdinand pentru bunuri mai interesante și cadouri speciale pentru prietenul tău felină."
+
+msgid "levelUpView/rewards/level"
+msgstr "NIVELUL %(level)s"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "Pisica Ferdinand"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "CADOURI PENTRU {{level}}"
+
+msgid "levelUpView/rewards/title"
+msgstr "FELICITĂRI!"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "Crește-ți nivelul Atmosferei festive îmbunătățind Pomul de Crăciun, Târgul și Instalația din Sat. Pentru aceasta, utilizează resurse precum Cristal de Stâncă și Smarald pur."
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "Nivel de Atmosferă festivă insuficient"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "Recrut"
+
+msgid "levelsRewards/tankWoman"
+msgstr "Membru feminin de echipaj"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "Vehiculele Operațiunii de Sărbători"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(quantity)sx%(name)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "%(quantity)sx"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "O stare specială a contului care îți aduce\nmai multe credite și experiență, precum și\nopțiuni suplimentare."
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "Zile de cont premium WoT: %(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "Convertește resursele pe care le deții în cele de care ai nevoie."
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "Convertorul de resurse"
+
+msgid "marketplace/banner"
+msgstr "Nu există limite pentru achizițiile de pachete. Revizitează seturi din anii anteriori și obține copii suplimentare ale elementelor de personalizare preferate!"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "Cumperi «%(name)s»?"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "Cumpără"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "Anulează"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "Total:"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "Cumpărarea este indisponibilă temporar din motive tehnice. Încearcă mai târziu."
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "Cumpărarea temporar indisponibilă"
+
+msgid "marketplace/kit/button/buy"
+msgstr "Cumpără"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "Spre stil"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "Recompense pentru creșterea nivelului Atmosferei festive în %(year)s. Acest pachet poate conține un stil.\n\nReducerea aplicată pentru prima achiziție depinde de nivelul Atmosferei festive atins în Operațiunea de Sărbători %(year)s (cu excepția nivelului I)."
+
+msgid "marketplace/kit/description/Bro"
+msgstr "Recompense pentru strângerea de resurse din Satele prietenilor în %(year)s. Pachetul poate conține un stil autocolant sau inscripții.\n\nReducerea aplicată pentru prima achiziție depinde de numărul de recompense obținute anterior."
+
+msgid "marketplace/kit/description/Cat"
+msgstr "Recompense pentru finalizarea însărcinărilor Pisicii de Redshire în %(year)s. Pachetul poate conține stiluri, inscripții sau autocolante.\n\nReducerea aplicată pentru prima achiziție depinde de numărul de recompense obținute deja."
+
+msgid "marketplace/kit/description/Dog"
+msgstr "Recompense pentru deschiderea Sacilor lui Chaffee în Operațiunea de Sărbători %(year)s. Pachetul poate conține un stil 2D, autocolant sau inscripție.\n\nReducerea aplicată pentru prima achiziție depinde de numărul de recompense obținute anterior."
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "Recompense pentru strângerea de resurse din Satele prietenilor în %(year)s. Pachetul poate conține un stil autocolant sau inscripții.\n\nReducerea aplicată depinde de numărul de recompense obținute anterior."
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "Recompense pentru progresul Poștei de Sărbători %(year)s. Acest pachet poate conține stiluri, autocolante și inscripții.\n\nReducerea aplicată pentru prima achiziție depinde de numărul de recompense obținute anterior."
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "Recompensă surpriză în Operațiunea de Sărbători %(year)s. Conține un stil 2D."
+
+msgid "marketplace/kit/description/default"
+msgstr "Recompense pentru finalizarea unei Colecții din %(year)s. Acest pachet poate conține stiluri, autocolante și inscripții.\n\nReducerea aplicată pentru prima achiziție depinde de numărul de recompense primite anterior."
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "Pachet cu stilul „Cutie cu decorațiuni”"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "Pachet cu stilul „Cadou ciocolată”"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "Pachet cu stilul „Distracție în zăpadă”"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "Sărbătorile au sosit"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "Pachet cu stilul „Maniere de gentleman”"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "Pachet cu stilul „Din adâncuri”"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "Noaptea jocurilor"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "Pachet cu stilul „Urmă calmă de lăbuță”"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "Pachet cu stilul „Box O'Cats”"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "Pachet cu stilul „Fluffball”"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "Test Paw-schach"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "Pachet cu stilul „Geam securizat”"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "Pachet cu stilul „Blindaj de Turtă Dulce”"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "Pachet cu stilul „G, Fis, E, D, C, H, A, G”"
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "Pachet cu stilul „Blindaj izolant”"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "Pachet cu stilul „On Guard”"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "Pachet cu stilul „Cățel”"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "Pungă cu oase"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "Pachet cu stilul „Cadou Greu”"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "Pachetul cu stil Tangerhino"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "Pachet cu stilul „Scena Nașterii”"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "Pachet cu stilul „Camuflaj Robot”"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "Pachet cu stilul „Înainte, spre copilărie”"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "Pachet cu stilul „Cel mai bun prieten”"
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "Pachet cu stilul „Decorațiune pentru Pomul de Crăciun”"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "Pachet cu stilul „Bucurie dezlănțuită”"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "Autocolant „Țara Minunilor”"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "Pachet cu stilul „Asul Răilor”"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "Pachet cu stilul „Carpet Diem”"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "Pachet cu stilul „Blindaj granulat”"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "Pachet cu stilul „Citric”"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "Pachet cu stilul „Noapte strălucitoare”"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "Pachet cu stilul „Mugur de Sakura”"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "Pachet cu stilul „Pendamagic”"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "Pachet cu stilul „Adorarmor”"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "Pachet cu stilul „Către Crăciun”"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "Pachet cu stilul „Urale festive”"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "Perfect împachetat"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "Pachet cu stilul „Anul Nou Chinezesc”"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "Pachet cu stilul „Crăciun modern”"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "Pachet cu stilul „Anul Nou Sovietic”"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "Pachet cu stilul „Crăciun Tradițional”"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "OBȚINUT"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "Nivelul {{level}} al Atmosferei festive \nnecesar pentru cumpărare"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "METODA DE CUMPĂRARE"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "CONȚINUTUL PACHETULUI"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "PREȚ"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "Progresul atmosferei festive 2023"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "Progresul atmosferei festive 2024"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "Progresul atmosferei festive 2025"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "Progresul atmosferei festive 2026"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "Progresul Cei mai buni prieteni 2024"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "Progresul Cei mai buni prieteni 2025"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "Progresul Cei mai buni prieteni 2026"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "Însărcinările Pisicii de Redshire 2023"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "Însărcinările Pisicii de Redshire 2024"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "Însărcinările Pisicii de Redshire 2025"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "Însărcinările Pisicii de Redshire 2026"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "Albumul Colecției de Crăciun 2019"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "Albumul Colecției de Crăciun 2020"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "Albumul Colecției de Crăciun 2021"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "Albumul Colecției de Crăciun 2022"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "Misiunile lui Chaffee 2024"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "Misiunile lui Chaffee 2025"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "Misiunile lui Chaffee 2026"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "Albumul Colecției Magice 2019"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "Albumul Colecției Magice 2020"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "Albumul Colecției Magice 2021"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "Albumul Colecției Magice 2022"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "Progresul Cei mai buni prieteni 2023"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "Sistemul de cadouri 2022"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "Albumul cu decorațiuni mari 2020"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "Albumul cu decorațiuni mari 2021"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "Albumul cu decorațiuni mari 2022"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "Albumul colecției Noului An 2019"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "Albumul colecției Noului An 2020"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "Albumul colecției Noului An 2021"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "Albumul colecției Noului An 2022"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "Albumul colecției Selenare 2019"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "Albumul colecției Selenare 2020"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "Albumul colecției Selenare 2021"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "Albumul colecției Selenare 2022"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "Cadou special de Crăciun 2024"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "Cadou special de Crăciun 2025"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "Cadou special de Crăciun 2026"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "Albumul colecției Noului An Chinezesc 2018"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "Albumul colecției Crăciunului Modern 2018"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "Albumul colecției Noului An Sovietic 2018"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "Albumul colecției Crăciunului Tradițional 2018"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "Pachetul nu a fost primit"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "Atinge nivelul {level} al Atmosferei Festive pentru a obține acces la cumpărare."
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "Progresul atmosferei festive"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "Progresul Cei mai buni prieteni"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "Însărcinările Pisicii de Redshire"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "Albumul Colecției de Crăciun"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "Misiunile lui Chaffee"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "Albumul Colecției Magice"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "Progresul Cei mai buni prieteni"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "Sistemul de cadouri"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "Albumul cu decorațiuni mari"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "Albumul colecției Noului An"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "Albumul colecției Selenare"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "Cadou special de Crăciun"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "Albumul colecției Noului An Chinezesc"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "Albumul colecției Crăciunului Modern"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "Albumul colecției Noului An Sovietic"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "Albumul colecției Crăciunului Tradițional"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "N1ivelul Atmosferei festive atins în Operațiunea de Sărbători {{year}}: {{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "Recompensele din {{collectionName}} {{collectionYear}} obținute: {{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "Acest vehicul necesită reparații."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "Personalizarea vehiculului selectat este indisponibilă."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "Indisponibil"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "Acest vehicul este în luptă."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "Acest vehicul este într-o unitate tactică."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "Nici un vehicul potrivit."
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "Insuficiente resurse"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "Necesare:"
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "Strânge resurse din Sat și de la cei mai buni prieteni, obține-le în lupte sau din Cutii mari."
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "Recompense pentru colecțiile din 2021."
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "Recompense pentru cele ale colecțiilor și Poștei de Sărbători din 2022."
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "Recompense pentru finalizarea de progres al evenimentelor și strângerea de resurse de la prieteni în Operațiunea de Sărbători 2023."
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "Recompense pentru finalizarea de progres al evenimentelor și strângerea de resurse de la prieteni în Operațiunea de Sărbători 2024."
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "Recompense pentru finalizarea de progres al evenimentelor și strângerea de resurse de la prieteni în Operațiunea de Sărbători 2025."
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "Recompense pentru finalizarea de progres al evenimentelor și strângerea de resurse de la prieteni în Operațiunea de Sărbători 2026."
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "Recompense pentru colecțiile din 2018-2021."
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "Disponibilă jucătorilor care ating nivelul {level} al Atmosferei Festive pe parcursul evenimentului Operațiunea de Sărbători."
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "Poți utiliza resurse pentru a cumpăra recompense din evenimentele anterioare din Magazinul Operațiunii de Sărbători."
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "Articole speciale în Magazinul Operațiunii de Sărbători"
+
+msgid "masteryProgression/counter/title"
+msgstr "MERIT"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "Strânge {{tokens}} Sigiliu de măiestrie pentru o reducere de {{discount}}% pentru Recompensa de măiestrie."
+msgstr[1] "Strânge {{tokens}} Sigilii de măiestrie pentru o reducere de {{discount}}% pentru Recompensa de măiestrie."
+msgstr[2] "Strânge {{tokens}} Sigilii de măiestrie pentru o reducere de {{discount}}% pentru Recompensa de măiestrie."
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "Strânge {{tokens}} Sigiliu de măiestrie pentru a obține gratuit Recompensa de măiestrie."
+msgstr[1] "Strânge {{tokens}} Sigilii de măiestrie pentru a obține gratuit Recompensa de măiestrie."
+msgstr[2] "Strânge {{tokens}} Sigilii de măiestrie pentru a obține gratuit Recompensa de măiestrie."
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "Reducere de -{{discount}}%"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "Reducere"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "Detalii"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "Chaffee trebuie să fie prezent în Satul tău înainte de a-l putea debloca drept animal de companie.\n\nÎmbunătățește Pomul de Crăciun, Târgul și Instalația din Satul tău și atinge nivelul II al atmosferei festive."
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "Chaffee e pe drum"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "Freya"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "Deținut"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "Recepționat!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "Anulează"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "Obține mai mult aur"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "Previzualizează în Culcuș"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "Cumpără"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "Animalele de companie nu intră cu tine în lupte, dar adaugă un pic de personalitate Garajului tău și îți aduc bonusuri economice utile. Câinele Husky îți aduce +10% la EXP de luptă obținută din fiecare luptă, de până la 10 ori pe zi."
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "Strânge {{masterySealsForDiscount}} Sigilii de măiestrie pentru o reducere la achiziție, sau {{masterySealsCountForFree}} Sigilii de măiestrie pentru a obține complet gratuit animalul de companie. Acesta va rămâne permanent în Garajul tău, chiar și după încheierea evenimentului."
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "Strânge {{masterySealsForDiscount}} Sigilii de măiestrie pentru o reducere la achiziție, sau {{masterySealsCountForFree}}Sigilii de măiestrie pentru a obține stilul complet gratuit."
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "Strânge {{masterySealsForDiscount}} Sigilii de măiestrie pentru o reducere la achiziție, sau {{masterySealsCountForFree}}Sigilii de măiestrie pentru a obține vehiculul complet gratuit."
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "Husky"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "Strânge Sigilii de măiestrie"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "Recompensa de măiestrie"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "Un nou animal de companie pentru Garajul tău"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "Cumpărarea este indisponibilă temporar din motive tehnice. Încearcă mai târziu."
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "Cumpărarea temporar indisponibilă"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "Înapoi la Târg"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "Înapoi la Pomul de Crăciun"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "Înapoi la Instalație"
+
+msgid "maxLevelReached/description"
+msgstr "Drept recompensă, ai primit decorațiuni pentru Sat. Acestea creează o atmosferă confortabilă și vor rămâne în Satul tău până la încheierea evenimentului."
+
+msgid "maxLevelReached/title/Fair"
+msgstr "Nivelul Târgului crescut la %(level)s. Ai primit %(toysCount)s decorațiuni și o piesă de scenă."
+
+msgid "maxLevelReached/title/Fir"
+msgstr "Nivelul Pomului de Crăciun crescut la %(level)s. Ai primit %(toysCount)s decorațiuni și o piesă de scenă."
+
+msgid "maxLevelReached/title/Installation"
+msgstr "Nivelul Instalației crescut la %(level)s. Ai primit %(toysCount)s decorațiuni și o piesă de scenă."
+
+msgid "menu/backToFriendsList"
+msgstr "SPRE LISTA DE PRIETENI"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "Clic pentru a reveni la lista de prieteni."
+
+msgid "menu/close"
+msgstr "SPRE GARAJ"
+
+msgid "menu/closeTooltip"
+msgstr "Înapoi la Garaj"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "Șansele de apariții"
+
+msgid "messages/quotes"
+msgstr "„%(text)s”"
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "Numele Satului prietenului."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "Prietenii care îți vizitează Satul vor vedea numele său unic pe întreaga perioadă a evenimentului."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "Denumește-ți Satul"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "Nivelul Atmosferei festive din Satul prietenului."
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "Spre exterior"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "Spre Garaj"
+
+msgid "notification/attached3D/description"
+msgstr "Verifică secțiunea „Atașamente 3D” din Exterior."
+
+msgid "notification/attached3D/subtitle"
+msgstr "ATAȘAMENT 3D %(rarity)s"
+
+msgid "notification/cityNameChanged"
+msgstr "Numele satului a fost salvat."
+
+msgid "notification/cityNameChanged/error"
+msgstr "Nu pot salva numele satului. Reîncearcă mai târziu."
+
+msgid "notification/cityNameChanged/header"
+msgstr "Felicitări!"
+
+msgid "notification/finish"
+msgstr "Operațiunea de sărbători s-a încheiat. Îți mulțumim pentru participare, ne vedem pe câmpul de luptă!"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "Resurse strânse de la %(friendName)s!"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "Eroare la încheierea operațiunii."
+
+msgid "notification/friendService/disabled"
+msgstr "Secțiunea Prieteni este indisponibilă din motive tehnice."
+
+msgid "notification/friendService/requestError"
+msgstr "Eroare la încheierea operațiunii."
+
+msgid "notification/fullCityName"
+msgstr "%(description)s %(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "Poți cumpăra acum Jetoane ale Terminalului cu cadouri."
+
+msgid "notification/giftMachine/available/button"
+msgstr "Spre Terminal"
+
+msgid "notification/giftMachine/available/header"
+msgstr "Felicitări!"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "Nivelul Atmosferei festive atins: %(level)s din %(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "Recompense obținute!"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "Operațiunile cu cutii sunt suspendate momentan."
+
+msgid "notification/lootBox/suspend/header"
+msgstr "Atenție!"
+
+msgid "notification/marketplace/available/body"
+msgstr "Există articole disponibile pentru cumpărare din Magazinul Operațiunii de Sărbători."
+
+msgid "notification/marketplace/available/button"
+msgstr "Mergi la Magazin"
+
+msgid "notification/marketplace/available/header"
+msgstr "Felicitări!"
+
+msgid "notification/piggyBank/button/default"
+msgstr "Recepționat!"
+
+msgid "notification/piggyBank/button/style"
+msgstr "Spre stil"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "Spre Prieteni"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "Recompensele pentru cei mai buni prieteni au fost obținute!"
+
+msgid "notification/piggyBank/title/single"
+msgstr "S-a obținut %(reward)s!"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "Spre Prieteni"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "Strânge resurse"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "Spre resurse"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "Adaugă prieteni, iar aceștia vor împărtăși resurse cu tine!"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "Ai ratat o zi, asigură-te că ai strâns mai multe resurse azi!"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "Vrei să obții zilnic până la {{@ style (color $color)}} {{resourcesCount}} resurse{{/}} din fiecare tip?"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "Strânge {{@ style (color $color)}} {{resourcesCount}} resurse{{/}} din fiecare tip de la {{@ style (color $color)}}{{friendName}}!{{/}}"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "Strânge {{@ style (color $color)}} {{resourcesCount}}resurse{{/}} din fiecare tip!"
+
+msgid "notification/resume"
+msgstr "Operațiunea de Sărbători a fost reluată."
+
+msgid "notification/rewardsReminder"
+msgstr "Ai câteva recompense nefolosite. Nu uita să le activezi înainte de mijlocul lunii martie!"
+
+msgid "notification/suspend"
+msgstr "Operațiunea de sărbători e temporar suspendată."
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "Și încă %(amount)s"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "Spre eveniment"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "Nivelul Atmosferei festive atins: {{@ style (color $color)}}{{level}}{{/}} din {{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "Toate misiunile de încercare ale Operațiunii de Sărbători au fost finalizate"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "Misiuni de încercare finalizate ale Operațiunii de Sărbători: {{@ style (color $color)}}{{completedAssignments}}{{/}} din {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "ATAȘAMENT 3D %(rarity)s"
+
+msgid "notifications/challenge/label/discount"
+msgstr "Reducere la vehicul de generația %(level)s"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "Toate însărcinările lui {{guestName}} finalizate!"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "Steve"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "Însărcinări ale lui {{guestName}} finalizate: {{@ style (color $color)}}{{completedAssignments}}{{/}} din {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "Spre cutii"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "Cutii de Crăciun obținute!"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "Cutii magice obținute!"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "Cutii de Anul Nou obținute!"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "Cutii selenare obținute!"
+
+msgid "notifications/mastery/title"
+msgstr "Provocarea Operațiunii de Sărbători pentru măiestrie, finalizată"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "Misiunile lui Ferdinand {{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "Finalizate: {{@ style (color $color)}}{{current}}{{/}} / {{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "Bucură-te de cadou: Atașamente 3D și multe altele"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "Bucură-te de cadou: ai primit %(amount)s inscripții „%(itemName)s”"
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "Bucură-te de cadou: ai primit %(amount)s autocolante „%(itemName)s”"
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "Bucură-te de cadou: ai primit stilul 2D „%(itemName)s”"
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "Spre Ferdinand"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "Cumpără pachete pentru a obține recompense îmbunătățite și articole pentru Ferdinand."
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "Ferdinand a sosit cu o surpriză pentru tine!"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "Jetoane disponibile"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "Schimbă jetoane contra recompense în Terminalul de cadouri special."
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "Obține jetoane finalizând misiuni de încercare ale Operațiunii de Sărbători sau prin atingerea numitor niveluri ale Operațiunii de Sărbători. Jetoanele se utilizează în Terminalul de cadouri."
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "Terminalul de cadouri"
+
+msgid "percentageValue/default"
+msgstr "%(value)s%"
+
+msgid "percentageValue/withMinus"
+msgstr "-{{value}}%"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s%"
+
+msgid "petRewardView/buttonAccept"
+msgstr "Recepționat!"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "Spre Culcuș"
+
+msgid "petRewardView/rewardDescription"
+msgstr "{{petName}} îți va înviora Garajul între lupte.\nObține recompense suplimentare și accesează evenimente unice!"
+
+msgid "petRewardView/title"
+msgstr "{{petName}} va rămâne cu tine!"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "PROVOCAREA OPERAȚIUNII DE SĂRBĂTORI"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "MISIUNEA DE PROVOCARE FINALIZATĂ"
+
+msgid "progress/default"
+msgstr "{{value}} / {{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "Spre provocare"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "Cumpără"
+
+msgid "promoInfo/text"
+msgstr "Finalizează misiuni de provocare ale Operațiunii de Sărbători pentru a-l obține pe {{petName}} și a-l adăuga permanent în Garaj, gratuit, sau cumpără-l contra aur pe acest prieten patruped. {{petName}} va rămâne alături de tine chiar și după încheierea evenimentului."
+
+msgid "promoInfo/title"
+msgstr "Modalitate de obţinere"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "Utilizează jetoane pentru a activa Terminalul cu cadouri. Vei primi un cadou per jeton."
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "Bonusurile economice"
+
+msgid "randomResourceTooltip/description"
+msgstr "Utilizează resurse pentru a finaliza însărcinări de la musafiri, pentru a crește nivelurile la Pomul de Crăciun, Instalație și Târg și pentru alte activități."
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "{{@ style (color $color)}} {{value}}articole{{/}} ale uneia dintre următoarele resurse:"
+
+msgid "randomResourceTooltip/title"
+msgstr "Resursă aleatorie"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "Se aplică întregului echipaj. După studiere, cartea de echipaj îi conferă fiecărui membru de echipaj 20.000 EXP. Se poate obține prin finalizarea de misiuni și participarea la evenimente în joc."
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "Directivele au efect timp de o singură luptă. Acestea îmbunătățesc talente antrenate sau le activează pe cele neantrenate."
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "Se aplică întregului echipaj. După studiere, cartea de echipaj îi conferă fiecărui membru de echipaj 100.000 EXP. Se poate obține prin participarea la evenimente în joc."
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "Directivele îmbunătățesc efectul echipamentului instalat pe vehicul timp de o luptă."
+
+msgid "randomReward/description/randomHOToy"
+msgstr "Decorațiunile nu schimbă nivelul Atmosferei festive. Acestea vor rămâne alături de tine până la încheierea evenimentului și îți vor face Satul frumos și confortabil."
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "Ia o broșură de antrenament aleatorie pentru a-ți antrena mai rapid membrii de echipaj"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "Ia directive pentru echipaj aleatorii"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "Ia un ghid de antrenament aleatoriu pentru a-ți antrena mai rapid membrii de echipaj"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "Ia directive pentru echipament aleatorii"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "Ia o decorațiune aleatorie pentru Pomul de Crăciun, Târg sau Instalație."
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "Broșură de antrenament aleatorie"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "Directive ale echipajului aleatorii"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "Ghid de antrenament aleatoriu"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "Directive ale echipamentului aleatorii"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "Decorațiune aleatorie"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "Ambră caldă"
+
+msgid "resource/type/ny_crystal"
+msgstr "Cristal de Stâncă"
+
+msgid "resource/type/ny_emerald"
+msgstr "Smarald pur"
+
+msgid "resource/type/ny_iron"
+msgstr "Fier de meteorit"
+
+msgid "resourceBox/label/multiple"
+msgstr "REVENDICĂ RECOMPENSELE"
+
+msgid "resourceBox/label/single"
+msgstr "REVENDICĂ RECOMPENSA"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "S-au primit toate recompensele."
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "Poți strânge resurse zilnic de la fiecare dintre %(friendsCount)s cei mai buni prieteni. Acest lucru nu reduce numărul de resurse pe care aceștia le pot strânge din Satele lor."
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "Strângerea resurselor"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "Clic pentru a afișa recompensele"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "Poți primi recompense atunci când strângi resurse în Satele celor mai buni prieteni."
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "Recompensă pentru strângerea de resurse de la cei mai buni prieteni"
+
+msgid "resourceCollector/button/collect"
+msgstr "Strânge resurse"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "Marchează ca cel mai bun prieten"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "Spre Prieteni"
+
+msgid "resourceCollector/status/Available"
+msgstr "Strânge zilnic {{@ style (color $color)}} {{collectAmount}} resurse{{/}} din fiecare tip de la Satul prietenului tău!"
+
+msgid "resourceCollector/status/Finished"
+msgstr "Ai strâns toate resursele disponibile din Satele celor mai buni prieteni în acest an! Cercetează alte metode de a obține mai multe resurse."
+
+msgid "resourceCollector/status/Limit"
+msgstr "Ai deja {{@ style (color $color)}}doi cei mai buni prieteni{{/}}. Pentru a strânge resurse de la acest prieten, marchează-l ca cel mai bun prieten în lista ta de prieteni."
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "Ai depășit limita de {{@ style (color $color)}}cei mai buni prieteni{{/}} de la care poți strânge resurse suplimentare. Îți poți schimba selecția listei de prieteni în {{icon}}{{@ style (color $color)}}{{timer}}.{{/}}"
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "Pentru a strânge zilnic {{@ style (color $color)}} {{collectAmount}} resurse{{/}} din fiecare tip din Satul celui mai bun prieten, marchează-l drept {{@ style (color $color)}}Cel mai bun prieten.{{/}}"
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{icon}} Poți strânge {{@ style (color $color)}} {{collectAmount}} resurse{{/}} din fiecare tip din Satul celui mai bun prieten în {{@ style (color $color)}}{{timer}}.{{/}}"
+
+msgid "resourceCollector/status/available"
+msgstr "Strânge {{@ style (color $color)}} {{collectAmount}} resurse{{/}} din fiecare tip!"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}} Zile de strângere ratate: {{skippedDays}}. Poți strânge azi cantitatea zilnică de {{@ style (color $color)}} {{collectAmount}} resurse{{/}} și încă {{@ style (color $color)}} {{collectAmountExtra}} resurse{{/}} din fiecare tip!"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{icon}} Poți strânge {{@ style (color $color)}} {{collectAmount}} resurse{{/}} din fiecare tip în {{@ style (color $color)}}{{timer}}.{{/}}"
+
+msgid "resourceCollector/status/finished"
+msgstr "Ai strâns toate resursele disponibile din sat în acest an! Cercetează alte metode de a obține mai multe resurse."
+
+msgid "resourceCollector/status/note"
+msgstr "Acest lucru nu va reduce numărul de resurse pe care prietenul le poate strânge."
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "Poți strânge zilnic {{@ style (color $color)}}{{collectAmount}} resurse{{/}} din fiecare tip.{{br}}Dacă ratezi una sau mai multe zile, data viitoare vei putea strânge {{@ style (color $color)}}{{collectAmountExtra}} resurse{{/}} din fiecare tip.{{br}}Resursele se compensează doar pentru {{@ style (color $color)}}o{{/}} singură zi ratată."
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "Ai ratat una sau mai multe zile și nu ai strâns resurse. Poți strânge azi {{@ style (color $color)}} {{collectAmountExtra}} resurse{{/}} din fiecare tip.{{br}}Cantitatea standard zilnică: {{@ style (color $color)}} {{collectAmount}} resurse{{/}} din fiecare tip."
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "Poți strânge zilnic {{@ style (color $color)}}{{collectAmount}} resurse{{/}} din fiecare tip.{{br}}Dacă ratezi una sau mai multe zile, data viitoare vei putea strânge {{@ style (color $color)}}{{collectAmountExtra}} resurse{{/}} din fiecare tip.{{br}}Resursele se compensează doar pentru {{@ style (color $color)}}o{{/}} singură zi ratată."
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "Ai strâns toate resursele disponibile din sat în acest an!{{br}}Cercetează alte metode de a obține mai multe resurse."
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "Lucrăm la rezolvarea problemei. Te rugăm să încerci mai târziu."
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "Strângerea resurselor"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "Resurse pentru zile ratate"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "Resursele vor fi disponibile în {{timer}}"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "Strângerea resurselor"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "Nu pot strânge"
+
+msgid "resourceListTooltip/title"
+msgstr "Resursele principale după tipul cutiilor"
+
+msgid "resourceProgression/collectLabel"
+msgstr "S-au strâns toate recompensele"
+
+msgid "resourceProgression/finalLabel"
+msgstr "S-au primit toate recompensele"
+
+msgid "resourceProgression/label"
+msgstr "Strângerea de resurse de la cei mai buni prieteni"
+
+msgid "resourceTooltip/available"
+msgstr "Disponibil"
+
+msgid "resourceTooltip/description"
+msgstr "Strânse zilnic"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "Utilizează Ambră caldă pentru a finaliza însărcinările."
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "Utilizează Cristal de stâncă pentru a crește nivelurile Pomului de Crăciun și Instalației."
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "Utilizează Smarald pur pentru a crește nivelurile Târgului și Instalației."
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "Utilizează Fier de meteorit pentru a finaliza însărcinări."
+
+msgid "resourceTooltip/forShop/description"
+msgstr "Monedă temporară în joc din Operațiunea de Sărbători. Utilizează resurse pentru a finaliza însărcinări de la musafiri, a crește nivelurile de la Pomul de Crăciun, Instalație și Târg, precum și pentru alte acțiuni."
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "Fiecare cutie conține resurse"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "Dacă ratezi una sau mai multe zile, vei primi mai multă Ambră caldă data viitoare."
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "Dacă ratezi una sau mai multe zile, vei primi mai mult Cristal de stâncă data viitoare."
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "Dacă ratezi una sau mai multe zile, vei primi mai mult Smarald pur data viitoare."
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "Dacă ratezi una sau mai multe zile, vei primi mai mult Fier de meteorit data viitoare."
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "Lucrăm la rezolvarea problemei. Te rugăm să încerci mai târziu."
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "Date indisponibile"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "Conversie"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "Anulează"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "Operațiunea este indisponibilă temporar din motive tehnice. Încearcă mai târziu."
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "Nu pot converti"
+
+msgid "resourcesConvertDialog/title"
+msgstr "Transformi {{from}} în {{to}}?"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "Conversie"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "Ai specificat o cantitate de resurse mai mare decât cea din seif."
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "Rata de schimb: {{from}} pentru {{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "Specifică o valoare care este un {{@ style (color $color)}}multiplu de {{multiple}} {{/}}pentru a obține un număr întreg din resursa necesară. Valorile care nu sunt multiplii de {{multiple}}sunt {{@ style (color $color)}}automat{{/}} rotunjite în jos."
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "Specifică o valoare care este un {{@ style (color $color)}}multiplu de {{multiple}} {{/}}pentru a cheltui un număr întreg din resursa necesară. Valorile care nu sunt multiplii de {{multiple}}sunt {{@ style (color $color)}}automat{{/}} rotunjite în jos."
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "Cutiile mari"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "Misiunile zilnice"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "Strânge resurse din Sat și de la cei mai buni prieteni, obține-le în lupte sau din Cutii mari."
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "Insuficiente resurse"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "Ai selectat deja resursa inițială."
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "Insuficiente resurse pentru schimb."
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "Din"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "Către"
+
+msgid "resourcesConvertPopover/title"
+msgstr "Convertorul de resurse"
+
+msgid "reward/label/premiumDay"
+msgstr "Zi de cont premium WoT"
+
+msgid "reward/label/premiumDays"
+msgstr "Zile de cont premium WoT:%(count)s"
+
+msgid "reward/tmanToken"
+msgstr "Membru de echipaj „%(name)s”"
+
+msgid "rewardKit/Christmas"
+msgstr "Crăciun"
+
+msgid "rewardKit/Fairytale"
+msgstr "Magic"
+
+msgid "rewardKit/NewYear"
+msgstr "Anul nou"
+
+msgid "rewardKit/Oriental"
+msgstr "Selenar"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "Cumpărarea și deschiderea sunt momentan indisponibile"
+
+msgid "rewardKit/buy"
+msgstr "Cumpără"
+
+msgid "rewardKit/get"
+msgstr "Mai ia"
+
+msgid "rewardKit/name/premium"
+msgstr "Cutii mari"
+
+msgid "rewardKit/open"
+msgstr "Spre cutii"
+
+msgid "rewardKit/unavailable"
+msgstr "Indisponibil temporar"
+
+msgid "rewardKit/upper/get"
+msgstr "IA MAI MULTE"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "Ți se alătură la {{@ style (color $color)}}nivelul II al Atmosferei festive{{/}}"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "Ferdinand îți va aduce saci pentru finalizarea misiunilor sale. Mai poți cumpăra {{@ style (color $color)}}pachete ale lui Ferdinand{{/}} noi și îmbunătățite, cu recompense mai bune."
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "Se regăsește în Cartierul General"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "Pietenul felină"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "Ferdinand"
+
+msgid "sackOwner/backLabel"
+msgstr "SPRE FERDINAND"
+
+msgid "sackOwner/empty/button"
+msgstr "Spre Sat"
+
+msgid "sackOwner/empty/description"
+msgstr "Atinge nivelul II al Atmosferei Festive îmbunătățind Pomul de Crăciun, Târgul și Instalația din satul tău. Apoi va sosi Ferdinand cu misiuni, recompense și elemente de personalizare!"
+
+msgid "sackOwner/empty/title"
+msgstr "Ferdinand e pe drum"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "Ia un sac îmbunătățit și deblochează pachetul îmbunătățit pentru Ferdinand."
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "Ia un sac excelent și deblochează pachetul excelent pentru Ferdinand."
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "Ia un sac uimitor și deblochează pachetul uimitor pentru Ferdinand."
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "Ia un sac minunat și deblochează pachetul minunat pentru Ferdinand."
+
+msgid "sacksActionButtonWidget/title"
+msgstr "Mai multe recompense pentru misiunile lui Ferdinand"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "{{missionsCompleted}} din {{missionsTotal}} misiuni ale lui Ferdinand finalizate.\nRevino mai târziu pentru mai multe."
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "Finalizate: {{missionsCompleted}} {{@ style (color $color)}}/ {{missionsTotal}} {{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "Misiunile lui Ferdinand {{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr "Vei obține un {{@ style (color $color)}}sac de bază{{/}} pentru finalizarea unei misiuni ale lui Ferdinand.{{br}}Clic pe „Cumpără” pentru a obține recompense mai valoroase pentru finalizarea unei misiuni ale lui Ferdinand."
+
+msgid "sacksTooltip/description/level2"
+msgstr "Vei obține un {{@ style (color $color)}}sac îmbunătățit{{/}} pentru finalizarea unei misiuni ale lui Ferdinand.{{br}}Clic pe „Cumpără” pentru a obține recompense mai valoroase pentru finalizarea unei misiuni ale lui Ferdinand."
+
+msgid "sacksTooltip/description/level3"
+msgstr "Vei obține un {{@ style (color $color)}}sac excelent{{/}} pentru finalizarea unei misiuni ale lui Ferdinand.{{br}}Clic pe „Cumpără” pentru a obține recompense mai valoroase pentru finalizarea unei misiuni ale lui Ferdinand."
+
+msgid "sacksTooltip/description/level4"
+msgstr "Vei obține un {{@ style (color $color)}}sac uimitor{{/}} pentru finalizarea unei misiuni ale lui Ferdinand.{{br}}Clic pe „Cumpără” pentru a obține recompense mai valoroase pentru finalizarea unei misiuni ale lui Ferdinand."
+
+msgid "sacksTooltip/description/level5"
+msgstr "Vei obține un {{@ style (color $color)}}sac minunat{{/}} pentru finalizarea unei misiuni de la Ferdinand.{{br}}Acest sac conține cele mai valoroase recompense pentru finalizarea unei misiuni de la Ferdinand. Pentru a afla mai multe despre acestea, apasă pe butonul de informații despre sac."
+
+msgid "sacksTooltip/title/level1"
+msgstr "Sac de bază"
+
+msgid "sacksTooltip/title/level2"
+msgstr "Sacul îmbunătățit"
+
+msgid "sacksTooltip/title/level3"
+msgstr "Sacul excelent"
+
+msgid "sacksTooltip/title/level4"
+msgstr "Sacul uimitor"
+
+msgid "sacksTooltip/title/level5"
+msgstr "Sac minunat"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "Poți primi jetoane drept recompensă pentru finalizarea misiunilor de încercări ale Operațiunii de Sărbători și creșterea nivelului Atmosferei festive din Sat."
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "Nu sunt jetoane disponibile"
+
+msgid "settings/Christmas"
+msgstr "Crăciun"
+
+msgid "settings/Fairytale"
+msgstr "Anul Nou Magic"
+
+msgid "settings/NewYear"
+msgstr "Anul Nou"
+
+msgid "settings/Oriental"
+msgstr "Anul Nou Selenar"
+
+msgid "settings/asian"
+msgstr "Anul Nou chinezesc"
+
+msgid "settings/modernWestern"
+msgstr "Crăciun modern"
+
+msgid "settings/soviet"
+msgstr "Anul Nou sovietic"
+
+msgid "settings/traditionalWestern"
+msgstr "Crăciun tradițional"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "{{@ style (color $color)}} {{count}} {{/}}pachet festiv disponibil azi"
+msgstr[1] "{{@ style (color $color)}} {{count}} {{/}}pachete festive disponibile azi"
+msgstr[2] "{{@ style (color $color)}} {{count}} {{/}}pachete festive disponibile azi"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "Nu poți cumpăra mai mult de %(maxCount)s pachete festive în 24 de ore"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "Azi e ultima zi a evenimentului: ai primit deja toate pachetele festive disponibile."
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "Ai primit deja astăzi %(maxCount)s pachete festive. Limita se va reseta în %(hours)s :%(minutes)s min"
+
+msgid "shopOverlay/tooltip/title"
+msgstr "Cumpărare de pachete festive"
+
+msgid "slotLockedTooltip/caption"
+msgstr "Îmbunătățește această zonă cu decorațiuni la {{@ style (color $color)}}nivelul {{level}}{{/}} pentru a debloca acest locaș."
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "Eroare la revendicarea cadourilor. Operațiunea este momentan indisponibilă."
+
+msgid "surpriseBanner/active/description"
+msgstr "Un cadou poate fi revendicat"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "Un cadou vine în curând"
+
+msgid "surpriseBanner/title"
+msgstr "Ho, ho, ho, Comandanți!"
+
+msgid "surpriseGift/primaryButton"
+msgstr "Afișează în Garaj"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "S-a adăugat un bonus de +%(value)s%% %(bonusName)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "la credite"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "la EXP liberă"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "la EXP de echipaj"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "la EXP de luptă"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "Steve"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "Sigiliu de măiestrie adăugat"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "%(count)s Sigilii de măiestrie adăugate"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "Sigiliul provocării adăugat "
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "%(count)s Sigilii ale provocării adăugate"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "Jeton al Terminalului cu cadouri adăugat"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "Jeton al Terminalului cu cadouri adăugat: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "%(guest)s: Însărcinare finalizată!"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "Pisica Ferdinand a sosit"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "Bucură-te de cadou!"
+
+msgid "tabBar/Fair"
+msgstr "Târg"
+
+msgid "tabBar/Fir"
+msgstr "Brad de Crăciun"
+
+msgid "tabBar/FriendFair"
+msgstr "Târg"
+
+msgid "tabBar/FriendFir"
+msgstr "Brad de Crăciun"
+
+msgid "tabBar/FriendInstallation"
+msgstr "Instalație"
+
+msgid "tabBar/FriendResources"
+msgstr "Resurse"
+
+msgid "tabBar/FriendTown"
+msgstr "Imaginea Satului"
+
+msgid "tabBar/Installation"
+msgstr "Instalație"
+
+msgid "tabBar/Resources"
+msgstr "Resurse"
+
+msgid "tabBar/Town"
+msgstr "Imaginea Satului"
+
+msgid "tabBar/body/Fair"
+msgstr "Îmbunătățește Târgul pentru a crește nivelul Atmosferei festive."
+
+msgid "tabBar/body/Fir"
+msgstr "Îmbunătățește Pomul de Crăciun pentru a crește nivelul Atmosferei festive."
+
+msgid "tabBar/body/FriendFair"
+msgstr "Târgul decorat de prietenul tău."
+
+msgid "tabBar/body/FriendFir"
+msgstr "Pomul de Crăciun decorat de prietenul tău."
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "Instalația decorată de prietenul tău."
+
+msgid "tabBar/body/FriendResources"
+msgstr "Strânge resurse din satele celor mai buni prieteni și obține recompense."
+
+msgid "tabBar/body/FriendTown"
+msgstr "O imagine a obiectelor decorate din Satul prietenului."
+
+msgid "tabBar/body/Installation"
+msgstr "Îmbunătățește Instalația pentru a crește nivelul Atmosferei festive."
+
+msgid "tabBar/body/Resources"
+msgstr "Strânge resurse pentru a înainta în progresul Operațiunii de Sărbători."
+
+msgid "tabBar/body/Town"
+msgstr "Îmbunătățește obiectele din Sat pentru a crește nivelul Atmosferei festive."
+
+msgid "tabBar/body/guestA"
+msgstr "Finalizează însărcinările lui Steve pentru a primi recompense, inclusiv bonusuri economice."
+
+msgid "tabBar/body/headquarters"
+msgstr "Vei găsi musafirii în Cartierul General, precum și articolele pe care le-ai făcut cadou acestora."
+
+msgid "tabBar/body/sackOwner"
+msgstr "Finalizează misiunile lui Ferdinand pentru și mai multe recompense."
+
+msgid "tabBar/body/tournament"
+msgstr "Finalizează misiuni speciale și obține recompense valoroase."
+
+msgid "tabBar/guestA"
+msgstr "Încercările"
+
+msgid "tabBar/headquarters"
+msgstr "HQ"
+
+msgid "tabBar/previous"
+msgstr "Anterioare"
+
+msgid "tabBar/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "Încercările"
+
+msgid "tabBar/title/headquarters"
+msgstr "Cartierul General"
+
+msgid "tabBar/title/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/tournament"
+msgstr "Încercarea Operațiunii de Sărbători"
+
+msgid "tabBar/tournament"
+msgstr "Încercare"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value)%"
+
+msgid "tankSlot/tooltip/description"
+msgstr "Poți alege pentru locaș un vehicul din generațiile V-X (exceptând vehiculele premium și de închiriat). Generația vehiculului depinde de nivelul Atmosferei festive. Bonusul fiecărui locaș cu un vehicul este selectat manual:"
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "la experienţa liberă"
+
+msgid "tankSlot/tooltip/header"
+msgstr "Locașul Operațiunii de Sărbători"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "Bonusul maxim la credite activat pe perioada evenimentului va fi aplicat vehiculelor Operațiunii de Sărbători o perioadă de timp după încheierea evenimentului."
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "la experiența echipajului"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "la experienţa de luptă"
+
+msgid "titles/friendHangar"
+msgstr "SATUL PRIETENULUI"
+
+msgid "titles/holidayOps"
+msgstr "OPERAȚIUNEA DE SĂRBĂTORI"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "Obține o decorațiune aleatorie pentru Pomul de Crăciun, Târg sau Instalație.\n\nDecorațiunile nu afectează nivelul Atmosferei festive. Acestea te vor însoți până la încheierea evenimentului și îți for împodobi Satul."
+
+msgid "tooltip/randomHOToy/title"
+msgstr "Decorațiune aleatorie"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "Obține o culoare aleatorie pentru Pomul de Crăciun din Sat.\n\nDecorațiunile nu afectează nivelul Atmosferei festive. Acestea te vor însoți până la încheierea evenimentului și îți for împodobi Satul."
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "Culorile pomului"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s%%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "AFIȘEAZĂ MAI MULTE"
+
+msgid "tournament/arrowButton/opened"
+msgstr "AFIȘEAZĂ MAI PUȚINE"
+
+msgid "tournament/backLabel"
+msgstr "SPRE ÎNCERCARE"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "Nivel decorațiune"
+
+msgid "triggerHints/DecorationZones"
+msgstr "Crește nivelul\nzonei cu decorațiuni!"
+
+msgid "triggerHints/Marketplace"
+msgstr "Achiziție nelimitată\nde pachete disponibilă"
+
+msgid "triggerHints/Resources"
+msgstr "Strânge resurse!"
+
+msgid "triggerHints/guestA"
+msgstr "Finalizează însărcinări!"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "Crește nivelul\nzonei cu decorațiuni!"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "Strânge resurse!"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "Finalizează însărcinări!"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "Finalizează misiuni!"
+
+msgid "triggerHints/tournament"
+msgstr "Finalizează misiuni!"
+
+msgid "upgrade/title/fair"
+msgstr "Crește nivelului Târgului la %(level)s"
+
+msgid "upgrade/title/fir"
+msgstr "Crește nivelului Pomului de Crăciun la %(level)s"
+
+msgid "upgrade/title/installation"
+msgstr "Crește nivelului Instalației la %(level)s"
+
+msgid "upgrade/title/notEnough"
+msgstr "Insuficiente resurse"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "Afișează/ascunde stilul Operațiunilor de Sărbători deasupra elementelor de personalizare aplicate. Bonusurile la camuflaj nu se însumează."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "Afișează/ascunde stilul Operațiunilor de Sărbători deasupra elementelor de personalizare aplicate. Bonusurile la camuflaj nu se însumează."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "Stilul Operațiunea de Sărbători"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "Stilul Operațiunea de Sărbători"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "Nu există vehicule potrivite. Toate vehiculele cercetabile din generația {{level}} au fost obținute."
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "Națiune"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "Tip"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "Anulează"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "Selectare"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "Nu s-au găsit vehicule potrivite criteriului."
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "Alege un vehicul din generația {{level}} pentru a-i aplica o {{@ style (color $color)}}reducere în credite de {{discount}}{{/}}. Lista nu afișează vehiculele care au deja o reducere aplicată identică sau mai mare."
+
+msgid "vehicleDiscountPopover/title"
+msgstr "Alege un vehicul din generația {{level}}"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "Această linie de vehicule conduce către:"
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s%%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "Bonusul fiecărui locaș deblocat se selectează manual."
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "La experiența liberă"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "Crește-ți nivelul Atmosferei festive pentru a selecta vehicule de generație mai mare pentru locașuri."
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "SAU"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "La experiența echipajului"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "La experiența de luptă"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s–%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "Poți alege un vehicul de generațiile V-X pentru locaș. Generația vehiculului depinde de nivelul Atmosferei Festive."
+
+msgid "vehiclesView/subtitle"
+msgstr "Selectează orice vehicul (cu excepția vehiculelor premium și de închiriat) și primește bonusuri adiționale la experiența aleasă în lupte standard."
+
+msgid "vehiclesView/title"
+msgstr "Vehiculele Operațiunii de Sărbători"
+
+msgid "widget/description"
+msgstr "Ai trei obiecte care pot fi decorate. Fiecare obiect are cinci niveluri. Pentru a îmbunătăți un obiect, utilizează {{@class $nowrap}}{{crystalIcon}}Cristal{{/}} de stâncă și {{@class $nowrap}}{{emeraldIcon}}Smarald{{/}} pur. Îmbunătățirea obiectelor crește nivelul Atmosferei Festive."
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "Permanent activ. Poate fi crescut prin finalizarea de însărcinări ale lui Steve."
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "Bonusul la credite"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "Prin finalizarea însărcinărilor de la Steve, acumulezi bonusuri economice care cresc cantitatea de credite obținute în lupte și tipul de experiență la alegere."
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "Bonusurile economice"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "sau"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "Crește atmosfera festivă la {{@ style (color $color)}}nivelul{{level}}{{/}}"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "Selectează {{@ style (color $color)}}un vehicul de o generație egală{{/}} sau mai mică decât nivelul Atmosferei festive."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "La nivelul X al Atmosferei Festive, bonusurile se vor aplica și vehiculelor din generația XI."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "Bonus la EXP: inactiv"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "Bonusul nu se aplică {{@ style (color $color)}}vehiculelor premium{{/}} sau {{@ style (color $color)}}de închiriat{{/}}."
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "Un bonus la unul sau trei tipuri de experiență la alegere."
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "Activ dacă generația vehiculului este egală sau mai mică decât nivelul Atmosferei festive. Poate fi crescut prin finalizarea de însărcinări de la Steve."
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "La nivelul X al Atmosferei Festive, bonusurile se vor aplica și vehiculelor din generația XI."
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "Bonus la EXP"
+
+msgid "widget/menu/challenge/body"
+msgstr "Finalizează încercarea Operațiunii de Sărbători și însărcinările de la Steve pentru a obține recompense valoroase, inclusiv bonusuri economice."
+
+msgid "widget/menu/challenge/header"
+msgstr "Misiuni"
+
+msgid "widget/menu/challenge/title"
+msgstr "MISIUNILE"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "Urmărește progresul celor mai buni prieteni la însărcinările musafirilor în evenimentul Operațiunii de Sărbători."
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "HQ-ul prietenului"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "HQ-UL PRIETENULUI"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "Strânge resurse din Satele celor mai buni prieteni și urmărește-le progresul din evenimentul Operațiunii de Sărbători."
+
+msgid "widget/menu/friendGlade/header"
+msgstr "Satul prietenului"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "SATUL PRIETENULUI"
+
+msgid "widget/menu/friends/body"
+msgstr "Strânge resurse din Satele celor mai buni prieteni și urmărește-le progresul din evenimentul Operațiunii de Sărbători."
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "Secțiunea Prieteni este momentan indisponibilă din motive tehnice."
+
+msgid "widget/menu/friends/header"
+msgstr "Prieteni"
+
+msgid "widget/menu/friends/title"
+msgstr "PRIETENI"
+
+msgid "widget/menu/gift/title"
+msgstr "TERMINAL"
+
+msgid "widget/menu/glade/body"
+msgstr "Îmbunătățește obiectele din Sat pentru a crește nivelul Atmosferei festive."
+
+msgid "widget/menu/glade/header"
+msgstr "Sat"
+
+msgid "widget/menu/glade/title"
+msgstr "SAT"
+
+msgid "widget/menu/info/body"
+msgstr "Informații detaliate despre Operațiunea de Sărbători."
+
+msgid "widget/menu/info/header"
+msgstr "Despre eveniment"
+
+msgid "widget/menu/marketplace/body"
+msgstr "Cumpără recompensele din evenimentele din trecut ale Operațiunii de Sărbători."
+
+msgid "widget/menu/marketplace/header"
+msgstr "Magazinul Operațiunii de Sărbători"
+
+msgid "widget/menu/marketplace/title"
+msgstr "MAGAZIN"
+
+msgid "widget/menu/rewards/body"
+msgstr "Lista de recompense pentru creșterea nivelurilor Atmosferei festive."
+
+msgid "widget/menu/rewards/header"
+msgstr "Recompensele"
+
+msgid "widget/menu/rewards/title"
+msgstr "RECOMPENSELE"
+
+msgid "widget/rewardsButton/label"
+msgstr "Recompense de nivel"
+
+msgid "widget/title"
+msgstr "Atmosfera festivă"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "REDENUMEȘTE"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "Poți selecta și salva un nou nume pentru satul tău, sau poți salva numele original."
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "Schimbarea numelui satului tău"
+
+msgid "widgetTooltip/level"
+msgstr "Nivelul atmosferei"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints} – {finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "Puncte de atmosferă"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "Nivelul Atmosferei Festive"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "Crește nivelul Atmosferei festive pentru a obține recompense valoroase."

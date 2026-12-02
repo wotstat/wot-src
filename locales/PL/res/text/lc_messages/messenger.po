@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Otwarto rezerwy kredytów i złota!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Rezerwa waluty została otwarta!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Aukcja"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Otrzymane żetony"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Kredytów"
+msgstr "Zdobyte kredyty"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Otrzymano obligacje"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Otrzymano jubileuszowe monety"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Otrzymujesz darmowe doświadczenie"
+msgstr "Zdobyte wolne doświadczenie"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Uzyskano złota"
+msgstr "Zdobyte złoto"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Nagroda „Bohater naszych czasów”"
@@ -2541,6 +2544,9 @@ msgstr "Twoja Twierdza zadeklarowała neutralność.\nInne klany nie mogą Cię 
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s jednostek surowców przemysłowych dodano do magazynu centrum dowodzenia."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Twoja rezerwa wolnego doświadczenia jest pełna. Nie możesz zebrać więcej wolnego doświadczenia"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Przejdź do wydarzenia"

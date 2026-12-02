@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "Ο επίτιμος καλεσμένος θα αξιοποιήσει το αντικείμενο που φέρατε."
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "Μία όμορφη διακόσμηση για το γιορτινό Χωριό σας."
+
+msgid "activityReward/tooltip/body/story"
+msgstr "Μία καταπληκτική ιστορία, την οποία ο Steve θέλει να μοιραστεί μαζί σας."
+
+msgid "activityReward/tooltip/header/action"
+msgstr "Δράση"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "Διακόσμηση Χωριού"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "Ιστορία"
+
+msgid "allTown/defaultHangar"
+msgstr "Χρησιμοποιήστε πολύτιμα υλικά για να αυξήσετε τα Επίπεδα του Χριστουγεννιάτικου Δέντρου, του Εκθεσιακού Χώρου και της Εγκατάστασης."
+
+msgid "allTown/hello"
+msgstr "Καλώς Ήλθατε!"
+
+msgid "allTown/maxLevel"
+msgstr "Το Χωριό σας αναβαθμίστηκε στον μέγιστο βαθμό. Απολαύστε την ομορφιά του στην οθόνη σας!"
+
+msgid "applyDiscountWindow/infoText"
+msgstr "Επιλέξτε ένα όχημα της Βαθμίδας %(level)s για να εφαρμόσετε την έκπτωση %(discount)s%% στην αγορά του με credits. Στη λίστα δεν εμφανίζονται τα οχήματα που έχουν ήδη την ίδια ή μεγαλύτερη έκπτωση."
+
+msgid "applyDiscountWindow/title"
+msgstr "Επιλέξτε Όχημα Βαθμίδας %(level)s"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "ΣΤΙΣ ΑΠΟΣΤΟΛΕΣ"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "ΣΤΙΣ ΑΠΟΣΤΟΛΕΣ"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "ΣΤΗΝ ΠΛΑΤΕΙΑ ΤΟΥ ΦΙΛΟΥ ΣΑΣ"
+
+msgid "backButton/NyFriendsView"
+msgstr "ΣΤΟΥΣ ΦΙΛΟΥΣ"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "ΣΤΟ ΤΕΡΜΑΤΙΚΟ"
+
+msgid "backButton/NyGladeView"
+msgstr "ΣΤΗΝ ΠΛΑΤΕΙΑ"
+
+msgid "backButton/NyInfoView"
+msgstr "ΣΤΗ ΔΙΟΡΓΑΝΩΣΗ"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "ΣΤΟΝ ΕΦΟΔΙΑΣΜΟ"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "ΣΤΑ ΕΠΑΘΛΑ"
+
+msgid "backButton/capitalizedLabel"
+msgstr "Πίσω"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %(value)%"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για λιγότερο από 24 ώρες, αλλά μπορείτε να κρατήσετε για πάντα τις επιγραφές!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για λιγότερο από 24 ώρες, αλλά μπορείτε να κρατήσετε για πάντα τις χαλκομανίες!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "Το σετ στοιχείων προσαρμογής του Chaffee θα είναι διαθέσιμο για λιγότερο από 24 ώρες, αλλά μπορείτε να κρατήσετε για πάντα την τεχνοτροπία 2D!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για λιγότερο από 24 ώρες, αλλά μπορείτε να κρατήσετε για πάντα τα υπόλοιπα αντικείμενα!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για {{daysCount}} ημέρα, αλλά μπορείτε να κρατήσετε για πάντα τις επιγραφές!"
+msgstr[1] "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για {{daysCount}} ημέρες, αλλά μπορείτε να κρατήσετε για πάντα τις επιγραφές!"
+msgstr[2] "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για {{daysCount}} ημέρες, αλλά μπορείτε να κρατήσετε για πάντα τις επιγραφές!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για {{daysCount}} ημέρα, αλλά μπορείτε να κρατήσετε για πάντα τις χαλκομανίες!"
+msgstr[1] "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για {{daysCount}} ημέρες, αλλά μπορείτε να κρατήσετε για πάντα τις χαλκομανίες!"
+msgstr[2] "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για {{daysCount}} ημέρες, αλλά μπορείτε να κρατήσετε για πάντα τις χαλκομανίες!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για {{daysCount}} ημέρα, αλλά μπορείτε να κρατήσετε για πάντα την τεχνοτροπία 2D!"
+msgstr[1] "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για {{daysCount}} ημέρες, αλλά μπορείτε να κρατήσετε για πάντα την τεχνοτροπία 2D!"
+msgstr[2] "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για {{daysCount}} ημέρες, αλλά μπορείτε να κρατήσετε για πάντα την τεχνοτροπία 2D!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για {{daysCount}} ημέρα, αλλά μπορείτε να κρατήσετε για πάντα τα υπόλοιπα αντικείμενα!"
+msgstr[1] "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για {{daysCount}} ημέρες, αλλά μπορείτε να κρατήσετε για πάντα τα υπόλοιπα αντικείμενα!"
+msgstr[2] "Το σετ στοιχείων προσαρμογής του Ferdinand θα είναι διαθέσιμο για {{daysCount}} ημέρες, αλλά μπορείτε να κρατήσετε για πάντα τα υπόλοιπα αντικείμενα!"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "Ένα αναβαθμισμένο σετ στοιχείων προσαρμογής και {{amount}} επιγραφές"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "Ένα εξαιρετικό σετ στοιχείων προσαρμογής και {{amount}} χαλκομανίες"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "Ένα καταπληκτικό σετ στοιχείων προσαρμογής και μία τεχνοτροπία 2D."
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "Εκθαμβωτικά στοιχεία προσαρμογής, προσαρτήματα 3D, μία τεχνοτροπία 2D και άλλα πολλά!"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "Ο Σάκος αυτός είναι ενεργός."
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "Σε κάθε Βασικό Σάκο θα βρείτε κάποιο από τα ακόλουθα αντικείμενα:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "Σε κάθε Αναβαθμισμένο Σάκο θα βρείτε κάποιο από τα ακόλουθα αντικείμενα:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "Σε κάθε Εξαιρετικό Σάκο θα βρείτε κάποιο από τα ακόλουθα αντικείμενα:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "Σε κάθε Καταπληκτικό Σάκο θα βρείτε κάποιο από τα ακόλουθα αντικείμενα:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "Σε κάθε Εκθαμβωτικό Σάκο θα βρείτε κάποιο από τα ακόλουθα αντικείμενα:"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "Βασικό Πακέτο"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "Αναβαθμισμένο Πακέτο"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "Εξαιρετικό Πακέτο"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "Καταπληκτικό Πακέτο"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "Εκθαμβωτικό Πακέτο"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "Αγοράστε ένα Αναβαθμισμένο Πακέτο για να ξεκλειδώσετε το Εξαιρετικό Πακέτο."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "Αγοράστε ένα Εξαιρετικό Πακέτο για να ξεκλειδώσετε το Καταπληκτικό Πακέτο."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "Αγοράστε ένα Καταπληκτικό Πακέτο για να ξεκλειδώσετε το Εκθαμβωτικό Πακέτο."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "Αγορά Αναβαθμισμένου Πακέτου"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "Αγορά Εξαιρετικού Πακέτου"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "Αγοράστε Το Καταπληκτικό Πακέτο"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "ΣΤΙΣ ΕΙΔΙΚΕΣ ΑΠΟΣΤΟΛΕΣ"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "Αγορά"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "Άκυρο"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "Αγορά του στοιχείου %(questId)s?"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "Κόστος:"
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "Ειδικές Αποστολές"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "Χρήση"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "Άκυρο"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "Εφαρμογή {{@ style (color $color)}}έκπτωσης {{percent}}% στην αγορά με credits{{/}} του {{vehicleIcon}}{{vehicleName}}?"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "Απονέμεται για την ολοκλήρωση {{@ style (color $color)}}και των 2{{/}} αποστολών μίας Πρόκλησης των Γιορτινών Επιχειρήσεων."
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "Απονέμεται για την ολοκλήρωση {{@ style (color $color)}}μίας{{/}} εκ των δύο αποστολών μίας Πρόκλησης των Γιορτινών Επιχειρήσεων."
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "Συλλέξτε {{missionsAmount}} για να ολοκληρώσετε μία Πρόκληση των Γιορτινών Επιχειρήσεων!"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "Συλλέξτε για να προοδεύσετε στις Προκλήσεις των Γιορτινών Επιχειρήσεων."
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "Mastery Seal"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "Challenge Seal"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "Έλαβα Γνώση!"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "Στην Τεχνοτροπία"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "Κερδίσατε έπαθλα για τη συλλογή πολύτιμων υλικών από τους Καλύτερους Φίλους"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "Κερδίσατε έπαθλα για τη συλλογή πολύτιμων υλικών από τους Καλύτερους Φίλους %(whiteSpanish_Open)s%(numberOfRewards)s φορές%(whiteSpanish_Close)s"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "ΣΥΓΧΑΡΗΤΗΡΙΑ!"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "ΣΤΑ ΕΠΑΘΛΑ"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s τεμάχιο"
+msgstr[1] "%(amount)s τεμάχια"
+msgstr[2] "%(amount)s τεμάχια"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "και"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "Για το {{@ style (color $color)}} Επίπεδο {{level}}{{/}}: {{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "Φτάσατε τον Εκθεσιακό Χώρο στο υψηλότερο Επίπεδο."
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "Φτάσατε το Χριστουγεννιάτικο Δέντρο στο υψηλότερο Επίπεδο."
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "Φτάσατε την Εγκατάσταση στο υψηλότερο Επίπεδο."
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "Επισκεφτείτε το Αρχηγείο, ολοκληρώστε τις Ειδικές Αποστολές Του Steve και κερδίστε πολύτιμα έπαθλα.\n\nΑπό την ολοκλήρωση των Ειδικών Αποστολών Του Steve θα λάβετε μπόνους στα κέρδη σας από τις μάχες."
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "Αναβαθμίστε τον Εκθεσιακό Χώρο για να αυξήσετε το Επίπεδο Γιορτινής Ατμόσφαιρας. Σε κάθε νέο Επίπεδο Εκθεσιακού Χώρου θα ξεκλειδώνετε νέες θέσεις διακόσμησης και θα λαμβάνετε νέα στολίδια για κάθε θέση του Εκθεσιακού Χώρου."
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "Αναβαθμίστε το Χριστουγεννιάτικο Δέντρο για να αυξήσετε το Επίπεδο Γιορτινής Ατμόσφαιρας. Σε κάθε νέο Επίπεδο Χριστουγεννιάτικου Δέντρου θα ξεκλειδώνετε νέες θέσεις διακόσμησης και θα λαμβάνετε νέα στολίδια για κάθε θέση του Χριστουγεννιάτικου Δέντρου (εκτός από τις θέσεις των Χρωμάτων)."
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "Αναβαθμίστε την Εγκατάσταση για να αυξήσετε το Επίπεδο Γιορτινής Ατμόσφαιρας. Σε κάθε νέο Επίπεδο Εγκατάστασης θα ξεκλειδώνετε νέες θέσεις διακόσμησης και θα λαμβάνετε νέα στολίδια για κάθε θέση της Εγκατάστασης."
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "Χρησιμοποιήστε πολύτιμα υλικά για να ολοκληρώστε Ειδικές Αποστολές, να αναβαθμίσετε το Χριστουγεννιάτικο Δέντρο, την Εγκατάσταση, τον Εκθεσιακό Χώρο, και για λοιπές ενέργειες.{{br}}Μπορείτε να συλλέξετε καθημερινά {{@ style (color $color)}} {{collectAmount}}{{/}} τεμάχια από τον κάθε τύπο πολύτιμου υλικού.{{br}}Εάν χάσετε μία ή περισσότερες ημέρες, θα μπορείτε να συλλέξετε {{@ style (color $color)}} {{collectAmountExtra}}{{/}} τεμάχια από τον κάθε τύπο πολύτιμου υλικού. Αντιστάθμισμα δίνεται μόνο για {{@ style (color $color)}}μία{{/}} χαμένη ημέρα."
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "Έχετε συλλέξει όλα τα διαθέσιμα πολύτιμα υλικά από το Χωριό σας γι αυτήν τη χρονιά!{{br}}Δείτε και τους άλλους τρόπους συλλογής πολύτιμων υλικών."
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "Εκθεσιακός Χώρος"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "Χριστουγεννιάτικο Δέντρο"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "Εγκατάσταση"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "Πολύτιμα Υλικά"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "Αρχηγείο"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "Έδρα Του Steve"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "Δεν έχετε φτάσει σε αυτό το Επίπεδο."
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "Επίπεδο %(currentLvl)s από %(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "Διαθέσιμα για συλλογή"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "Συλλέχθηκε"
+
+msgid "customizations/inscription"
+msgstr "Επιγραφή %(name)s"
+
+msgid "customizations/projectionDecal"
+msgstr "Χαλκομανία %(name)s"
+
+msgid "customizations/style"
+msgstr "2D τεχνοτροπία %(name)s"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "Θετικόν!"
+
+msgid "dailyQuests/info/description"
+msgstr "Κατά τη διάρκεια των Γιορτινών Επιχειρήσεων, η ολοκλήρωση κάθε ημερήσιας αποστολής (Κανονικής ή Πρόσθετης) αποφέρει {{@ style (color $color)}}τυχαία{{/}} {{@ style (color $color)}}πολύτιμα υλικά{{/}} {{@ style (color $color)}}της διοργάνωσης{{/}}, μαζί με τα υπόλοιπα έπαθλα. Μία κανονική αποστολή θα είναι σταθερά διαθέσιμη κάθε ημέρα."
+
+msgid "dailyQuests/info/title"
+msgstr "Τυχαία Πολύτιμα Υλικά Ημερήσιων Αποστολών"
+
+msgid "decorationTypes/air_balloon"
+msgstr "Αερόστατα"
+
+msgid "decorationTypes/attraction"
+msgstr "Κούνιες"
+
+msgid "decorationTypes/ball"
+msgstr "Κρεμαστό"
+
+msgid "decorationTypes/bridge"
+msgstr "Μεγάλη Επίστυλος Γέφυρα"
+
+msgid "decorationTypes/castle"
+msgstr "Κάστρο"
+
+msgid "decorationTypes/color_fir"
+msgstr "Χρώμα"
+
+msgid "decorationTypes/exposition"
+msgstr "Επιστήμη & Τεχνολογία"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "Εκθεσιακοί Τροχοί"
+
+msgid "decorationTypes/floor"
+msgstr "Δώρο"
+
+msgid "decorationTypes/garland_fair"
+msgstr "Εκθεσιακές Γιρλάντες"
+
+msgid "decorationTypes/garland_fir"
+msgstr "Γιρλάντες Χριστουγεννιάτικου Δέντρου"
+
+msgid "decorationTypes/garland_installation"
+msgstr "Γιρλάντες Εγκατάστασης"
+
+msgid "decorationTypes/gift"
+msgstr "Κλαδιά Δέντρου"
+
+msgid "decorationTypes/ground_light"
+msgstr "Μικρά Φώτα"
+
+msgid "decorationTypes/hanging"
+msgstr "Κρεμαστό"
+
+msgid "decorationTypes/house_decoration"
+msgstr "Σπίτι"
+
+msgid "decorationTypes/house_lamp"
+msgstr "Μικρά Φώτα"
+
+msgid "decorationTypes/kiosk"
+msgstr "Περίπτερα"
+
+msgid "decorationTypes/kitchen"
+msgstr "Μαγειρείο"
+
+msgid "decorationTypes/pavilion"
+msgstr "Κιόσκια"
+
+msgid "decorationTypes/pyro"
+msgstr "Πυροτεχνήματα"
+
+msgid "decorationTypes/random"
+msgstr "Τυχαίος Τύπος Στολιδιών"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "Μπολ Γάτας"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "Καπέλο Γάτας"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "Κρεβάτι Γάτας"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "Παιχνίδι Γάτας"
+
+msgid "decorationTypes/sculpture"
+msgstr "Γλυπτό"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "Φωτισμός Γλυπτού"
+
+msgid "decorationTypes/snow_item"
+msgstr "Γλυπτά Στο Χιόνι"
+
+msgid "decorationTypes/snowman"
+msgstr "Χιονάνθρωπος"
+
+msgid "decorationTypes/street_garland"
+msgstr "Εξωτερικές Γιρλάντες"
+
+msgid "decorationTypes/table"
+msgstr "Τραπέζι"
+
+msgid "decorationTypes/top"
+msgstr "Κορυφή Δέντρου"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "ΚΡΕΜΑΣΤΟ"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "ΚΛΑΔΙΑ ΔΕΝΤΡΟΥ"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "ΓΙΡΛΑΝΤΑ"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "ΜΙΚΡΟΣ ΦΩΤΙΣΜΟΣ"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "ΜΑΓΕΙΡΕΙΟ"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "Τυχαίο"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "ΓΛΥΠΤΟ"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "ΦΩΤΙΣΜΟΣ ΓΛΥΠΤΟΥ"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "ΤΡΑΠΕΖΙ"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "ΚΟΡΥΦΗ ΔΕΝΤΡΟΥ"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "ΕΞΩΤΕΡΙΚΗ ΓΙΡΛΑΝΤΑ"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "Τα Χρώματα δεν επηρεάζουν το Επίπεδο Γιορτινής Ατμόσφαιρας."
+
+msgid "decorations/tooltip/notaffect"
+msgstr "Τα συγκεκριμένα διακοσμητικά στοιχεία δεν επηρεάζουν το Επίπεδο Γιορτινής Ατμόσφαιρας."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "Για να ξεκλειδώσετε το συγκεκριμένο αντικείμενο, αγοράστε το Αναβαθμισμένο Πακέτο."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "Για να ξεκλειδώσετε το συγκεκριμένο αντικείμενο, αγοράστε το Εξαιρετικό Πακέτο."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "Για να ξεκλειδώσετε το συγκεκριμένο αντικείμενο, αγοράστε το Καταπληκτικό Πακέτο."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "Για να ξεκλειδώσετε το συγκεκριμένο αντικείμενο, αγοράστε το Εκθαμβωτικό Πακέτο."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "Το αντικείμενο που μισθώσατε θα είναι διαθέσιμο για {{@ style (color $color)}}{{daysCount}} ημέρα{{/}}. Μετά τη λήξη της μίσθωσης, θα αφαιρεθεί από τον λογαριασμό σας, χωρίς να λάβετε κάποιο άλλο αντιστάθμισμα."
+msgstr[1] "Το αντικείμενο που μισθώσατε θα είναι διαθέσιμο για {{@ style (color $color)}}{{daysCount}} ημέρες{{/}}. Μετά τη λήξη της μίσθωσης, θα αφαιρεθεί από τον λογαριασμό σας, χωρίς να λάβετε κάποιο άλλο αντιστάθμισμα."
+msgstr[2] "Το αντικείμενο που μισθώσατε θα είναι διαθέσιμο για {{@ style (color $color)}}{{daysCount}} ημέρες{{/}}. Μετά τη λήξη της μίσθωσης, θα αφαιρεθεί από τον λογαριασμό σας, χωρίς να λάβετε κάποιο άλλο αντιστάθμισμα."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "Το αντικείμενο που μισθώσατε θα είναι διαθέσιμο για {{@ style (color $color)}}λιγότερο από 1 ημέρα{{/}}. Μετά τη λήξη της μίσθωσης, θα αφαιρεθεί από τον λογαριασμό σας, χωρίς να λάβετε κάποιο άλλο αντιστάθμισμα."
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(decorationType)s από %(setName)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "Παρελήφθη από το Γιορτινό Ημερολόγιο."
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "Βρέθηκε στα Μεγάλα Κοντέινερ."
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "Απονεμήθηκε από την αναβάθμιση του Εκθεσιακού Χώρου."
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "Απονεμήθηκε από την αναβάθμιση του Χριστουγεννιάτικου Δέντρου."
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "Απονεμήθηκε από την αναβάθμιση της Εγκατάστασης."
+
+msgid "decorations/tooltip/source/guest"
+msgstr "Απονεμήθηκε από Ειδική Αποστολή Του Steve."
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "Βρέθηκε σε Σάκο Του Ferdinand."
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "Μπορεί να παραληφθεί από το Γιορτινό Ημερολόγιο."
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "Μπορείτε να βρεθεί στα Μεγάλα Κοντέινερ και να τοποθετηθεί σε όλες τις αντίστοιχες θέσεις."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "Το χρώμα αυτό μπορεί να παραληφθεί από το Γιορτινό Ημερολόγιο."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "Νέα χρώματα του Χριστουγεννιάτικου Δέντρου μπορείτε να βρείτε στα Μεγάλα Κοντέινερ."
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "Αυξήστε το Επίπεδο Διακόσμησης για να ξεκλειδώσετε νέες θέσεις διακόσμησης και να λάβετε νέα στολίδια για κάθε θέση του αντίστοιχου γκρουπ. Αναβαθμίστε τον Εκθεσιακό Χώρο χρησιμοποιώντας Καθαρό Σμαράγδι."
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "Αυξήστε το Επίπεδο Διακόσμησης για να ξεκλειδώσετε νέες θέσεις διακόσμησης και να λάβετε νέα στολίδια για κάθε θέση του αντίστοιχου γκρουπ (εκτός των Χρωμάτων). Αναβαθμίστε το Χριστουγεννιάτικο Δέντρο χρησιμοποιώντας Κρυσταλλικό Χαλαζία."
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "Μπορείτε να το κερδίσετε από την ολοκλήρωση συγκεκριμένων Ειδικών Αποστολών Του Steve."
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "Αυξήστε το Επίπεδο Διακόσμησης για να ξεκλειδώσετε νέες θέσεις διακόσμησης και να λάβετε νέα στολίδια για κάθε θέση του αντίστοιχου γκρουπ. Αναβαθμίστε την Εγκατάσταση χρησιμοποιώντας Καθαρό Σμαράγδι και Κρυσταλλικό Χαλαζία."
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "Μπορείτε να το βρείτε στους Σάκους Του Ferdinand."
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "Τώρα Διαθέσιμο %(toyName)s"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "Διακόσμηση Προσωρινά Μη Διαθέσιμη"
+
+msgid "dialog/purchase/button/buy"
+msgstr "Αγορά"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "Περισσότερα Credits"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "Περισσότερο Gold"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "Η δυνατότητα αγοράς δεν είναι διαθέσιμη προσωρινά για τεχνικούς λόγους. Προσπαθήστε ξανά αργότερα."
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "Αγορές Προσωρινά Μη Διαθέσιμες"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "στα credits"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "στα Free XP"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "στα Crew XP"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "στα Combat XP"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "Μόνιμο Μπόνους"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "Επιλέξιμα Μπόνους"
+
+msgid "economicBonuswidget/label/default"
+msgstr "ΣΤΙΣ ΕΙΔΙΚΕΣ ΑΠΟΣΤΟΛΕΣ"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "Αναβαθμίστε το Επίπεδο της Γιορτινής Ατμόσφαιρας στο Χωριό σας για να κερδίσετε πολύτιμα έπαθλα!"
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "Αναβαθμίστε το Επίπεδο της Γιορτινής Ατμόσφαιρας στο Χωριό σας για να κερδίσετε πολύτιμα έπαθλα!"
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "Γιορτινή Ατμόσφαιρα"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "Συνεχίστε να ολοκληρώνετε αποστολές των Γιορτινών Επιχειρήσεων για ακόμη περισσότερα έπαθλα!"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "Μέγιστο Επίπεδο Γιορτινής Ατμόσφαιρας"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "Ολοκληρώστε αποστολές των Γιορτινών Επιχειρήσεων, μαζέψτε πολύτιμα υλικά και Αναβαθμίστε το Επίπεδο της Γιορτινής Ατμόσφαιρας για να κερδίσετε πολύτιμα έπαθλα, ειδικά νομίσματα της διοργάνωσης και ημερήσια μπόνους. Μαζέψτε πολύτιμα υλικά από το Χωριό σας και από τα Χωριά των Καλύτερων Φίλων σας, κερδίστε τα από ημερήσιες αποστολές ή βρείτε τα στα Μεγάλα Κοντέινερ."
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "Διοργάνωση διαθέσιμη για"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "Γιορτινές Επιχειρήσεις"
+
+msgid "friends/backLabel"
+msgstr "ΣΤΙΣ ΕΠΑΦΕΣ"
+
+msgid "friends/card/collect"
+msgstr "Συλλέξτε Πολύτιμα Υλικά Από τους Φίλους Σας"
+
+msgid "friends/card/empty/available"
+msgstr "Δώστε σήμανση αστεριού στον Καλύτερο Φίλο σας."
+
+msgid "friends/card/empty/cooldown"
+msgstr "Μόλις σταματήσει το χρονόμετρο, θα μπορείτε να προσθέσετε άτομα στους Καλύτερους Φίλους."
+
+msgid "friends/card/empty/promo/description"
+msgstr "Μπορείτε να συλλέξετε καθημερινά %(value)s τεμάχια από τον κάθε τύπο πολύτιμου υλικού από τα Χωριά των φίλων σας."
+
+msgid "friends/card/empty/promo/title"
+msgstr "Προσθέστε Περισσότερους Φίλους!"
+
+msgid "friends/card/moveToHangar"
+msgstr "Στο Χωριό Του Φίλου Σας"
+
+msgid "friends/card/resourcesCollected"
+msgstr "Πολύτιμα υλικά από τους φίλους σας"
+
+msgid "friends/card/visited"
+msgstr "Επισκέψεις των φίλων σας στο Χωριό σας"
+
+msgid "friends/failure/message"
+msgstr "Σφάλμα στην ενημέρωση της λίστας με τα Χωριά των φίλων σας. Προσπαθήστε ξανά αργότερα αν το σφάλμα παραμένει."
+
+msgid "friends/failure/title"
+msgstr "Σφάλμα Ενημέρωσης Λίστας"
+
+msgid "friends/glade/welcomeText"
+msgstr "Καλώς ήλθατε Στο Γιορτινό Χωριό του {{@ style (color $color)}}{{friendName}}{{/}}: {{@ style (color $color)}}{{hangarName}}{{/}}"
+
+msgid "friends/header/best"
+msgstr "Καλύτεροι Φίλοι: {{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}} / {{total}}"
+
+msgid "friends/header/friends"
+msgstr "Επαφές: {{amount}}"
+
+msgid "friends/hint"
+msgstr "Οι Καλύτεροι Φίλοι θα έχουν τη σήμανση {{icon}}. Μπορείτε να συλλέξετε πολύτιμα υλικά από τον καθένα από αυτούς 1 φορά ανά ημέρα, ενώ οι φίλοι σας δεν θα χάσουν κάτι. Μπορείτε να τροποποιήσετε τη λίστα με τους Καλύτερους Φίλους ανά πάσα στιγμή."
+
+msgid "friends/info/banner"
+msgstr "Εμφανίζονται μόνο οι επαφές σας που έχουν επιλέξει όνομα για το Χωριό τους και συμμετέχουν στις Γιορτινές Επιχειρήσεις 2027. Μπορεί να χρειαστούν έως και 30 λεπτά για την ενημέρωση της λίστας."
+
+msgid "friends/loading/message"
+msgstr "Ενημέρωση λίστας..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "Εάν διασκεδάζετε παίζοντας μαζί με κάποιον συγκεκριμένο παίκτη, μπορείτε να τον προσθέσετε στις Επαφές σας από την οθόνη με τα Αποτελέσματα Μάχης."
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "Μπορείτε να βρείτε άλλους παίκτες για να τους κάνετε φίλους σας μέσα από το clan σας."
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "Οι φίλοι σας θα σας βοηθήσουν να μαζεύετε καθημερινά μέχρι και %(value)s τεμάχια από το κάθε πολύτιμο υλικό."
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "Εάν σας αρέσει να παίζετε μαζί με κάποιον άλλον παίκτη σε Ουλαμό, προσθέστε τον στις Επαφές σας για να τον βρίσκετε εύκολα."
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "Μπορείτε να βρείτε κάποιον παίκτη αναζητώντας τον με βάση το όνομά του στο παιχνίδι. Τα ονόματα των παικτών στο παιχνίδι είναι διαθέσιμα στα μέσα κοινωνικής δικτύωσης και στα φόρουμ του παιχνιδιού."
+
+msgid "friends/noFriends/title/battle"
+msgstr "Στα Αποτελέσματα Μάχης"
+
+msgid "friends/noFriends/title/clan"
+msgstr "Στα Clans"
+
+msgid "friends/noFriends/title/common"
+msgstr "Βρείτε Τους Φίλους Σας!"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "Σε Ουλαμούς"
+
+msgid "friends/noFriends/title/social"
+msgstr "Από Μέσα Κοινωνικής Δικτύωσης"
+
+msgid "friends/search/backToList"
+msgstr "Πίσω στη Λίστα"
+
+msgid "friends/search/found"
+msgstr "Βρέθηκαν: {{count}}"
+
+msgid "friends/search/notFound"
+msgstr "Δεν βρέθηκε φίλος με αυτό το όνομα."
+
+msgid "friends/search/placeholder"
+msgstr "Αναζήτηση επαφής"
+
+msgid "friends/title"
+msgstr "Συλλέξτε Πολύτιμα Υλικά Από Τους Φίλους Σας"
+
+msgid "friends/tooltip/clear"
+msgstr "Εκκαθάριση"
+
+msgid "friends/tooltip/search"
+msgstr "Αναζήτηση"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "Μπορείτε να συλλέξετε πολύτιμα υλικά από τον καθένα από τους Καλύτερους Φίλους σας, 1 φορά ανά ημέρα.\n\nΗ ενέργεια αυτή δεν θα επηρεάσει τη δυνατότητα των φίλων σας να συλλέξουν πολύτιμα υλικά από τα δικά τους Χωριά. Η λίστα των Καλύτερων Φίλων μπορεί να τροποποιηθεί."
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "Μπορείτε να επισκεφτείτε μόνο τα Χωριά των φίλων σας που συμμετέχουν στις Γιορτινές Επιχειρήσεις.\n\nΓια να λάβει κάποιος μέρος στη διοργάνωση θα πρέπει να συνδεθεί στο παιχνίδι και να επιλέξει όνομα για το Χωριό του."
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "Δεν μπορείτε να βάλετε σήμανση σε πάνω από {{@ style (color $color)}}{{count}}{{/}} επαφές. Βγάλτε τη σήμανση από μία επαφή σας για να βάλετε σε αυτήν."
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "Έχετε συλλέξει όλα τα διαθέσιμα πολύτιμα υλικά από το Χωριό του συγκεκριμένου Καλύτερου Φίλου για τη φετινή διοργάνωση."
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "Η σήμανση μπορεί να αφαιρεθεί σε {{timer}}"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "Βάλτε μία επαφή στους Καλύτερους Φίλους σας."
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "Αφαίρεση από τους Καλύτερους Φίλους."
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "Στη μάχη"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "Εκτός σύνδεσης"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "Σε σύνδεση"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "Μπορείτε να μαζέψετε επιπλέον πολύτιμα υλικά από το Χωριό αυτού του φίλου σας σε {{timer}}"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "Ειδικές Αποστολές\nΤου Steve"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "Προκλήσεις\nΓιορτινών Επιχειρήσεων"
+
+msgid "friendsChallenge/title"
+msgstr "Πρόοδος στη διοργάνωση του {{@ style (color $color)}}{{friendName}}{{/}}"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "ΑΠΟΚΤΗΣΤΕ\nTOKENS"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "ΧΡΗΣΗ\nTOKENS"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "Αγορά"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "Υπάρχουν πολλών διαφορετικών ειδών δώρα. Καλή τύχη!"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "ΑΓΟΡΑ ΜΕ"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "ΠΕΡΙΣΣΟΤΕΡΑ TOKENS, ΠΕΡΙΣΣΟΤΕΡΑ ΔΩΡΑ!"
+
+msgid "giftMachine/error"
+msgstr "Σφάλμα"
+
+msgid "giftMachine/errorType"
+msgstr "Σφάλμα στην ολοκλήρωση της λειτουργίας."
+
+msgid "giftMachine/hint"
+msgstr "Κάντε διπλό κλικ στο κόκκινο κουμπί ή πατήστε δύο φορές το SPACE για να παραλείψετε την κινούμενη προβολή."
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "Παραλάβετε Δώρα"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "Κερδίστε Tokens"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "Κάντε κλικ στο Στρογγυλό Κόκκινο Κουμπί"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "ΣΤΙΣ ΕΙΔΙΚΕΣ ΑΠΟΣΤΟΛΕΣ"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "Ολοκληρώστε όλες τις Ειδικές Αποστολές Του Steve"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "Φτάστε Σε Επίπεδο Γιορτινής Ατμόσφαιρας&nbsp;{level}"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "ΠΡΟΫΠΟΘΕΣΕΙΣ ΑΓΟΡΑΣ TOKENS"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "ΣΤΟ ΧΩΡΙΟ"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "Μπορείτε να κερδίσετε Tokens ως έπαθλα από τις Προκλήσεις των Γιορτινών Επιχειρήσεων και από τα Επίπεδα Γιορτινής Ατμόσφαιρας."
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "TOKENS ΩΣ ΕΠΑΘΛΑ"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}} Μάχες με μισθωμένο όχημα: {{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}} Ημέρες μίσθωσης: {{days}}"
+
+msgid "giftMachine/retry"
+msgstr "Κάντε κλικ ξανά στο στρογγυλό κόκκινο κουμπί."
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "Συνέχεια"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "Πίσω στο Γκαράζ"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "Προβολή στο Γκαράζ"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s Μάχες μίσθωσης: %(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s Ημέρες μίσθωσης: %(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "Κάθε {{icon}} {{@ style (color $color)}}Token{{/}} μπορεί να σας αποφέρει κάποιο από αυτά τα αντικείμενα, με βάση τις ακόλουθες πιθανότητες:"
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "Χρησιμοποιήστε Tokens για να ενεργοποιήσετε το Τερματικό Δώρων. Θα λάβετε ένα δώρο ανά Token."
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "Μπορείτε να κερδίσετε Tokens ως έπαθλα από τις Προκλήσεις των Γιορτινών Επιχειρήσεων και από τα Επίπεδα Γιορτινής Ατμόσφαιρας."
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "Διαθέσιμα Tokens"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "Token Τερματικού Δώρων"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "Αγορά"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "Άκυρο"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "Η δυνατότητα αγοράς δεν είναι διαθέσιμη προσωρινά για τεχνικούς λόγους. Προσπαθήστε ξανά αργότερα."
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "Αγορές Προσωρινά Μη Διαθέσιμες"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "Αγορά..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "Σφάλμα στην αγορά. Προσπαθήστε ξανά αργότερα."
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "Κόστος: {{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "Αγορά {{@ style (color $color)}}{{amount}}{{/}} Token Τερματικού Δώρων?"
+msgstr[1] "Αγορά {{@ style (color $color)}}{{amount}}{{/}} Tokens Τερματικού Δώρων?"
+msgstr[2] "Αγορά {{@ style (color $color)}}{{amount}}{{/}} Tokens Τερματικού Δώρων?"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "Αγοράστε αυτά τα αντικείμενα αναψυχής και ίσως βρείτε τη νέα αγαπημένη σας ενασχόληση."
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "Αγοράστε αυτό το γιορτινό τελεφερίκ για να κάνετε το Χωριό σας ακόμα πιο μαγικό."
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "Αγοράστε αυτό το περίτεχνο τελάρο κεντήματος, ιδανικό για να χαλαρώσετε αυτόν τον χειμώνα."
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "Αγοράστε αυτόν τον χιονάνθρωπο ως γιορτινό φίλο για το Χωριό σας."
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "Αγοράστε αυτό το κουτί με κομψές λεπτομέρειες για να ολοκληρώσετε κάθε εμφάνιση."
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "Αγοράστε αυτό το κλασικό αυτοκινητάκι, το ιδανικό δώρο για να μπει στη χριστουγεννιάτικη κάλτσα."
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "Αγοράστε αυτό το γιορτινό τραμ για να κάνετε το Χωριό σας ακόμα πιο μαγικό."
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "Αγοράστε αυτά τα κλασικά σνακ πόλης για να πάρετε δυνάμεις για μια μέρα ασταμάτητης δράσης."
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "Αγοράστε αυτά τα εργαλεία γλυπτικής για να δημιουργήσετε έργα τέχνης από πάγο."
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "Αγοράστε αυτά τα φωτάκια διακόσμησης για να χαρίσετε στο Χωριό σας μια ζεστή λάμψη."
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "Αγοράστε αυτό το σετ κατασκευών για να φτιάξετε τη δική σας γιορτινή μινιατούρα."
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "Αγοράστε αυτήν τη ρόδα λούνα παρκ για να απολαύσετε την απαράμιλλη θέα από το γιορτινό σας Χωριό."
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "Αγοράστε αυτήν την κινηματογραφική κάμερα για να απαθανατίσετε τις πιο αξέχαστες στιγμές του έτους."
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "Αγοράστε αυτό το σετ stand-up comedy και αρχίστε να εξασκείστε στις πιο ευφυείς ατάκες σας."
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "Αγοράστε αυτό το σετ με τις νερομπογιές και μπείτε στον πανέμορφο κόσμο της τέχνης."
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "Αγοράστε αυτά τα απαραίτητα εργαλεία έρευνας για να διαλευκάνετε κάθε μυστήριο."
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "Αγοράστε αυτά τα vintage ρούχα και το φορητό στερεοφωνικό για ένα νοσταλγικό ταξίδι στο παρελθόν."
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "Αγοράστε αυτό το τρενάκι για να οδηγήσετε το Χωριό σας ολοταχώς προς τις γιορτές."
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "Αγοράστε αυτό το σετ χημείας και ετοιμαστείτε για εκρηκτικά πειράματα."
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "Αγοράστε αυτό το κουτί με κομψές λεπτομέρειες για να ολοκληρώσετε κάθε εμφάνιση."
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "Επιτυχία! Ο επισκέπτης σας έλαβε το πολύτιμο αντικείμενο."
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "Αντικείμενα Αναψυχής"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "Τελεφερίκ"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "Τελάρο Κεντήματος"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "Ο Δικός Σας Χιονάνθρωπος"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "Κομψές Λεπτομέρειες"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "Αυτοκινητάκι"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "Γιορτινό Τραμ"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "Κλασικά Σνακ"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "Εργαλεία Γλυπτικής Πάγου"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "Φώτα Διακόσμησης"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "Σετ Κατασκευών"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "Ρόδα Λούνα Παρκ"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "Κινηματογραφική Κάμερα"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "Σετ Stand-Up Comedy"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "Σετ Ζωγραφικής"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "Εργαλεία Έρευνας"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "Ρετρό Αντικείμενα"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "Τρενάκι"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "Σετ Χημείας"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "Κομψές Λεπτομέρειες"
+
+msgid "hangarNameDialog/accept"
+msgstr "Αποθήκευση"
+
+msgid "hangarNameDialog/cancel"
+msgstr "Άκυρο"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "Δεν θα μπορείτε να αλλάξετε το όνομα του Χωριού σας αργότερα! Αποθήκευση αυτού του ονόματος?"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "Δεν θα μπορείτε να αλλάξετε το όνομα του Χωριού σας αργότερα! Αποθήκευση του αρχικού ονόματος?"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "Τυχαία"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "Αποθήκευση Αρχικού"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "Αποθήκευση Νέου"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "Δεν αλλάξατε το όνομα του Χωριού σας"
+
+msgid "hangarNameView/title"
+msgstr "Επιλέξτε και αποθηκεύστε ένα νέο όνομα για το Χωριό σας ή αποθηκεύστε το αρχικό όνομα. Δεν θα μπορείτε να αλλάξετε το όνομα αργότερα, οπότε επιλέξτε με σύνεση!"
+
+msgid "hangarNameView/welcome/description"
+msgstr "Αυτό είναι το όνομα του Χωριού σας. Μπορείτε να το αλλάξετε αργότερα."
+
+msgid "hangarNameView/welcome/title"
+msgstr "Καλώς Ήλθατε!"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "Επιγραφή %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "Επιγραφές"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "Χαλκομανία %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "Χαλκομανίες"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "Μετάλλιο %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "2D τεχνοτροπία %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "3D Τεχνοτροπία %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "Όλες οι αποστολές"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "Μία αποστολή"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "Λιγότερο από λεπτό"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s d %(hours)s h"
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s h %(minutes)s min"
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s min"
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "Απονεμήθηκαν όλα τα έπαθλα."
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "Και ακόμη {{count}}"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "ΛΟΙΠΑ ΕΠΑΘΛΑ"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "Επιλέξτε ένα όχημα για να το αγοράσετε με έκπτωση."
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "ΟΙ ΕΙΔΙΚΕΣ ΑΠΟΣΤΟΛΕΣ\nΟΛΟΚΛΗΡΩΘΗΚΑΝ%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "ΟΛΕΣ ΟΙ ΕΙΔΙΚΕΣ ΑΠΟΣΤΟΛΕΣ\nΟΛΟΚΛΗΡΩΘΗΚΑΝ ΚΑΤΑ ΣΕΙΡΑ"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "ΟΛΟΚΛΗΡΩΣΤΕ ΑΠΟΣΤΟΛΕΣ ΜΕ ΟΧΗΜΑΤΑ ΒΑΘΜΙΔΑΣ IV–XI\nΣΕ ΤΥΧΑΙΕΣ ΜΑΧΕΣ."
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "Ειδικές Αποστολές"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "Γιορτινές Επιχειρήσεις"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "Του Steve"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "Προκλήσεις"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "Ολοκληρώστε όλες τις Ειδικές Αποστολές για να συλλέξετε ολόκληρο το σετ αντικειμένων των επισκεπτών σας και να ακούσετε συναρπαστικές ιστορίες!"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "Η Καταπληκτική Ιστορία\nΤου Steve"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "Οι επισκέπτες σίγουρα θα αξιοποιήσουν τα αντικείμενα που παρέλαβαν."
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "Δράση"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "Καταπληκτικές ιστορίες, τις οποίες ο Steve θέλει να μοιραστεί μαζί σας."
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "Ιστορία"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "Μόνιμο Μπόνους:"
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}} / {{totalValue}}%"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "Επιλέξιμα Μπόνους:"
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "Η αγορά είναι προσωρινά μη διαθέσιμη για τεχνικούς λόγους. Εργαζόμαστε για την επίλυση του προβλήματος. Προσπαθήστε ξανά αργότερα."
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "στα credits"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "στα Free XP"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "στα Crew XP"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "στα Combat XP"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "Μπόνους οικονομίας από την ολοκλήρωση αυτής της Ειδικής Αποστολής:"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "Μπόνους"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "Το μέγιστο μπόνους από την ολοκλήρωση %(questsValue)s Ειδικών Αποστολών Του Steve"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "Μόνο 2 μπόνους είναι ενεργά στη μάχη: Το μπόνους των credits είναι μόνιμα ενεργό, ενώ το 2ο μπόνους των XP το {{@ style (color $color)}}επιλέγετε εσείς{{/}}."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "Το επιλεγμένο μπόνους στα κερδισμένα XP ισχύει για οχήματα που η βαθμίδα τους είναι ίση ή μικρότερη από το Επίπεδο Γιορτινής Ατμόσφαιρας. Το μπόνους αυτό δεν ισχύει για Μισθωμένα και Προνομιακά Οχήματα."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "Στο Επίπεδο X της Γιορτινής Ατμόσφαιρας, τα μπόνους ισχύουν και για τα οχήματα της Βαθμίδας XI."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "Εφαρμογή Μπόνους"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "Μέγιστο Μπόνους"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "Αγορές Προσωρινά Μη Διαθέσιμες"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "#1: Βρείτε αυτό που σας παθιάζει{{br}}Η ζωή είναι ένα παράξενο πράγμα. Βρισκόμαστε πάνω σε αυτόν τον τεράστιο βράχο που διασχίζει το διάστημα με ιλιγγιώδη ταχύτητα. Τίποτα δεν βγάζει πραγματικά νόημα, κι όμως περιμένουν από εμάς να βρούμε κάποιο νόημα μέσα σε όλη αυτήν την τρέλα.{{br}}Τι κάνουμε, λοιπόν; Εδώ βρίσκεται όλη η μαγεία. Κάνουμε ό,τι θέλουμε. Ασχολούμαστε με τον αθλητισμό. Ζωγραφίζουμε. Συλλέγουμε δίσκους. Ξεκινάμε εκπομπές για αληθινά εγκλήματα και οδηγούμε εικονικά άρματα μάχης. Κάνουμε ένα σωρό χαζά πράγματα που δεν έχουν καμία σημασία. Αλλά αν κάτι μας κάνει να νιώθουμε ζωντανοί, τότε δεν είναι χαζό.{{br}}Βρείτε αυτό που σας κάνει να χαμογελάτε και αφοσιωθείτε σε αυτό με όλη σας την καρδιά. Α, και μην αφήσετε ποτέ κανέναν να σας πει ότι βρίσκεστε έξω από τα νερά σας."
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "#7: Ακολουθήστε Τον Ρυθμό Των Εποχών{{br}}Μερικές φορές, απορροφόμαστε τόσο πολύ από τις σοβαρές ανθρώπινες έγνοιες μας, που ξεχνάμε τον κόσμο γύρω μας. Αντί να ακολουθούμε τον ρυθμό των εποχών, προσπαθούμε να τις προσπεράσουμε. Προσπαθούμε να κάνουμε ένα εκατομμύριο πράγματα ταυτόχρονα, χωρίς να σταματάμε ούτε για να πάρουμε μια ανάσα, ακόμα κι όταν έξω κάνει κρύο και είναι σκοτεινά.{{br}}Τι κάνουν όμως τα ζώα τον χειμώνα; Κατεβάζουν ρυθμούς. Μένουν στη φωλιά τους και εξοικονομούν ενέργεια. Δεν μας λέει αυτό κάτι;{{br}}Δεν χρειάζεται να τρέχουμε παντού, συνέχεια. Μια αλλαγή ρυθμού μπορεί να μας κάνει καλό. Βάλτε μια ευχάριστη ταινία, ασχοληθείτε με ένα χαλαρωτικό χόμπι ή λάβετε μέρος στις Γιορτινές Επιχειρήσεις. Κάποια πράγματα μπορούν να περιμένουν μέχρι την άνοιξη."
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "#8: Διατηρήστε Την Ψυχραιμία Σας{{br}}Δεν είμαι και μεγάλος θαυμαστής των υπερηρώων. Δεν είναι του γούστου μου. Αλλά αν υπάρχει κάτι που θα αποκαλούσα πραγματική υπερδύναμη στην καθημερινή ζωή, αυτό είναι η ικανότητα να διατηρείς την ψυχραιμία σου όταν όλοι γύρω σου έχουν χάσει τον έλεγχο. Καταλαβαίνω: είμαστε παράλογα πλάσματα. Μερικές φορές, τα συναισθήματά μας θα μας παρασύρουν. Αλλά δεν χρειάζεται να γίνεται πάντα αυτό.{{br}}Την επόμενη φορά που κάποιος θα χάσει την ψυχραιμία του και θα σας ουρλιάζει να κάνετε κάτι, απλώς πάρτε μια βαθιά ανάσα. Μην αφήσετε τον πανικό του να γίνει και δικός σας. Κάντε τα πράγματα με τον δικό σας ρυθμό. Μπορεί να νομίζει ότι είστε τρελοί. Αφήστε τον. Στην πραγματικότητα, εσείς θα είστε ο πιο έξυπνος άνθρωπος στο πεδίο της μάχης."
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "#9: Εκφραστείτε Ελεύθερα{{br}}Πάντα εκτιμούσα τους ανθρώπους που έχουν το δικό τους στιλ. Εκείνους που βλέπεις να περπατούν στον δρόμο και σκέφτεσαι: «Έτσι μπράβο!»{{br}}Το ίδιο πρέπει να ισχύει και για το όχημα που οδηγείτε. Πρέπει να αντικατοπτρίζει τον εσωτερικό σας κόσμο. Να λέει κάτι για το ποιοι είστε και για όσα πρεσβεύετε. Τόσα πολλά συμβαίνουν μέσα στο μυαλό σας. Γίνετε εκκεντρικοί. Ξεφύγετε από τα συνηθισμένα. Βάλτε μια τρελή τεχνοτροπία στο άρμα σας. Εκφραστείτε με όποιον τρόπο μπορείτε. Μη ζητάτε συγγνώμη επειδή είστε ο εαυτός σας.{{br}}Ξεχειλίζετε από ζωντάνια, προσωπικότητα και μοναδικότητα. Θα ήταν κρίμα να τα κρατάτε όλα κρυμμένα μέσα σας."
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "#10: Μην Ξεχνάτε Τις Ρίζες Σας{{br}}Στη ζωή, έχετε τη δυνατότητα να επιλέξετε πολλά πράγματα. Τους φίλους σας, τη δουλειά σας, τις ταινίες που βλέπετε και τα παιχνίδια που παίζετε. Αλλά δεν μπορείτε να επιλέξετε από πού κατάγεστε. Και είτε σας αρέσει είτε όχι, μπορείτε να φύγετε από τον τόπο σας, αλλά εκείνος δεν φεύγει ποτέ εντελώς από μέσα σας.{{br}}Κουβαλάτε αυτόν τον τόπο μαζί σας όπου κι αν πάτε. Μπορεί να βρίσκεστε στην άλλη άκρη του κόσμου και να συναντήσετε μικροπράγματα που σας τον θυμίζουν: τη μυρωδιά του φρεσκοκομμένου καφέ από ένα μικρό μαγαζί στη γωνία, έναν φούρνο που πουλάει ντόνατς με γλάσο, μια στοίβα εφημερίδων σε ένα περίπτερο στο πεζοδρόμιο.{{br}}Όπου κι αν σας βγάλει η ζωή, μην ξεχάσετε ποτέ από πού ξεκινήσατε."
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "#11: Διαμορφώστε Το Μέλλον Σας{{br}}Πού βλέπετε τον εαυτό σας σε πέντε χρόνια από τώρα; Ξέρω, είναι απαίσια ερώτηση. Από αυτές που μπορεί να σας κάνουν σε μια συνέντευξη για μια δουλειά που δεν είστε καν σίγουροι ότι θέλετε. Αλλά πρέπει να έρχεστε αντιμέτωποι με αυτήν πού και πού. Οι αποφάσεις που παίρνουμε σήμερα διαμορφώνουν αυτό που θα γίνουμε στο μέλλον.{{br}}Μην προσπαθείτε να τα κάνετε όλα σωστά με την πρώτη, γιατί θα τρελαθείτε. Αλλά ακούστε και κάποιον που έχει υποδυθεί χαρακτήρες οι οποίοι πήραν ένα σωρό αμφιλεγόμενες αποφάσεις στη ζωή τους: θα πρέπει να ζήσετε με τον μελλοντικό εαυτό σας. Οπότε, καλό θα ήταν να προσπαθήσετε να τον κάνετε κάποιον με τον οποίο θα τα πάτε καλά."
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "#12: Σκηνοθετήστε Την Ταινία Της Ζωής Σας{{br}}Σας αρέσουν οι ταινίες; Ωραία, τότε πρωταγωνιστείτε σε μία. Μόνο που σε αυτήν την ταινία δεν υπάρχει σενάριο που πρέπει να ακολουθήσετε, ούτε μοντάζ που κόβει τις σκηνές που δεν σας αρέσουν.{{br}}Γι' αυτό πρέπει να αυτοσχεδιάζετε. Δεν θα είναι πάντα όλα όμορφα ή άνετα. Θα καταλήξετε με ένα μείγμα από διάφορα είδη: λίγη δράση από εδώ, μια δόση κωμωδίας από εκεί. Και, ελπίζουμε, λίγο ρομάντζο επίσης.{{br}}Μην ξεχνάτε όμως, ότι εσείς έχετε τον δημιουργικό έλεγχο αυτής της ταινίας. Βαλτώνει η πλοκή; Βάλτε μια ανατροπή, οδηγήστε την προς μια διαφορετική κατεύθυνση. Εσείς παίρνετε τις αποφάσεις εδώ. Νέο υλικό υπάρχει παντού γύρω σας. Το μόνο που έχετε να κάνετε είναι να το αξιοποιήσετε."
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "#2: Δώστε τα όλα{{br}}Αν θέλετε να γίνετε πραγματικά καλοί σε κάτι, πρέπει να έχετε ένα μικρό κόλλημα μαζί του. Πρέπει να σας γίνει εμμονή και να δίνετε σημασία ακόμα και στην παραμικρή λεπτομέρεια. Φαντάζεστε τον εαυτό σας ως κωμικό του stand-up; Κάντε πρόβα το πρόγραμμά σας μέχρι να μπορείτε να το εκτελείτε ακόμα και στον ύπνο σας. Σας αρέσουν τα άρματα; Ανοίξτε την Προεπισκόπηση Θωράκισης και μελετήστε με τις ώρες τις γωνίες εξοστρακισμού.{{br}}Αστειεύομαι, βέβαια. Όλα χρειάζονται μέτρο. Αλλά τα ενδιαφέροντά σας είναι αυτά που σας κάνουν μοναδικούς. Γιατί, λοιπόν, να μην τα αγκαλιάσετε στο έπακρο; Όσο πιο περήφανα δείχνετε το πάθος σας, τόσο περισσότερα θα αποκομίζετε από αυτό."
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "#3: Μη Χάσετε Τις Λεπτομέρειες{{br}}Δεν είμαστε όλοι προορισμένοι να παρουσιάζουμε εκπομπές αληθινών εγκλημάτων ή να είμαστε ιδιωτικοί ερευνητές που ασχολούνται με ανεξιχνίαστες υποθέσεις δεκαετιών. Δεν σας λέω να πάρετε έναν μεγεθυντικό φακό και ένα σημειωματάριο για να αρχίσετε να βουτάτε με τα μούτρα σε θεωρίες συνωμοσίας.{{br}}Ωστόσο, δεν είναι ποτέ κακή ιδέα να προσπαθείτε να προσεγγίζετε τα πράγματα πιο μεθοδικά. Να επιβραδύνετε και να δίνετε λίγη περισσότερη προσοχή στις λεπτομέρειες που συνήθως προσπερνάτε. Ναι, ακόμα και στη μάχη. Έχετε τα μάτια σας ανοιχτά και αξιολογήστε όλα τα στοιχεία πριν βγάλετε βιαστικά συμπεράσματα. Μπορεί να εκπλαγείτε με όσα ανακαλύψετε."
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "#4: Κρατήστε ζωντανό το παιδί μέσα σας{{br}}Είτε μας αρέσει είτε όχι, όλοι μεγαλώνουμε. Αλλά το ότι μεγαλώνουμε δεν σημαίνει πως πρέπει να γεράσουμε. Τα πράγματα που απολαμβάναμε ως παιδιά αποτελούν τόσο σημαντικό κομμάτι της ιστορίας της ζωής μας, που είναι κρίμα να τα εγκαταλείψουμε έτσι απλά. Γιατί να χάσουμε την επαφή με το παιδί που κρύβουμε μέσα μας;{{br}}Δεν πρέπει να το κάνουμε. Δεν υπάρχει χρονικό όριο στο να είσαι ο εαυτός σου. Κάντε αυτό που αγαπάτε και ντυθείτε όπως θέλετε. Ξαναπιάστε παλιά χόμπι και δοκιμάστε πράγματα που δεν έχετε δοκιμάσει ποτέ. Μη φοβάστε να φανείτε λίγο αστείοι.{{br}}Όποιος προσπαθήσει να σας πει να φέρεστε ανάλογα με την ηλικία σας, στείλτε τον στον αγύριστο. Εσείς, έτσι κι αλλιώς, θα περνάτε πολύ καλύτερα από εκείνον."
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "#5: Μην Σταματήσετε Ποτέ Να Πειραματίζεστε{{br}}Δεν είναι αστείο που όλοι μας γινόμαστε επιστήμονες όταν είμαστε παιδιά; Εκείνα τα σετ χημείας για το σπίτι ήταν ο τέλειος τρόπος να ικανοποιούμε τη φυσική μας περιέργεια. Τι θα συμβεί αν αναμείξω αυτό με εκείνο; Τι μπορώ να κάνω για να προκαλέσω μια έκρηξη;{{br}}Καθώς μεγαλώνουμε, αφήνουμε αυτήν την αίσθηση του θαυμασμού και τη δίψα για γνώση να χαθούν. Τι θα γινόταν, όμως, αν δεν το κάναμε;{{br}}Δεν λέω να μεταμορφωθείτε σε τρελούς επιστήμονες και να αρχίσετε να στήνετε ένα εργαστήριο βιοτεχνολογίας στο γκαράζ σας. Απλώς κρατήστε στο μυαλό σας την περιέργεια και την καρδιά σας ανοιχτή. Η ζωή γίνεται πολύ πιο διασκεδαστική όταν αρχίζετε να βλέπετε κάθε μέρα ως μια ευκαιρία να μάθετε κάτι καινούργιο."
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "#6: Αναλάβετε Τις Ευθύνες Σας{{br}}Κάντε αυτό που αγαπάτε και κάντε το συχνά. Αλλά να θυμάστε ότι, δυστυχώς, η ζωή δεν μπορεί να είναι συνέχεια παιχνίδι και διασκέδαση. Υπάρχουν πράγματα που πρέπει να φροντίζετε και σημαντικές αποφάσεις που πρέπει να παίρνετε.{{br}}Θα διαπιστώσετε ότι το να ντύνεστε ανάλογα με την περίσταση βοηθάει. Ένα ωραίο κοστούμι, ένα στιβαρό ρολόι χειρός. Ένα λουλούδι στο πέτο για μια πινελιά κομψότητας. Όλα αυτά θα σας δώσουν την αυτοπεποίθηση που χρειάζεστε για να αντιμετωπίσετε οτιδήποτε σας φέρει η ζωή.{{br}}Απλώς φροντίστε να διατηρείτε τις ισορροπίες. Κάντε χαζομάρες, παίξτε παιχνίδια, απολαύστε τα απλά πράγματα. Αλλά να ξέρετε και πότε πρέπει να αφήσετε το χειριστήριο για να σοβαρευτείτε."
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "Ολοκληρώστε την Ειδική Αποστολή Του Steve για να ακούσετε μία ιστορία."
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "Επόμενα έπαθλα:"
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "Ένα νέο ζεύγος αποστολών θα είναι διαθέσιμο καθημερινά."
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "Τα έπαθλα θα αποκαλυφθούν αφότου γίνουν διαθέσιμες οι αποστολές."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "Επιλέξτε κάποιο κανονικό όχημα της Βαθμίδας {{@ style (color $color)}}{{level}}{{/}} για να εφαρμόσετε σε αυτό έκπτωση {{@ style (color $color)}}{{discount}}{{/}} στην αγορά του με credits."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "Το κόστος αγοράς του οχήματος με credits μειώθηκε κατά {{@ style (color $color)}}{{discount}}{{/}}."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "Επιλέξτε κάποιο κανονικό όχημα της Βαθμίδας {{@ style (color $color)}}{{level}}{{/}} για να εφαρμόσετε σε αυτό έκπτωση {{@ style (color $color)}}{{discount}}{{/}} στην αγορά του με credits."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "Η έκπτωση είναι μόνιμη."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "Επιλέξτε Όχημα Για Αγορά Με Έκπτωση"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "Έκπτωση: {{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "Έκπτωση {{discount}} Για Οχήματα Της Βαθμίδας {{tier}}"
+
+msgid "infoPage/description"
+msgstr "Η γιορτινή διοργάνωση θα διεξαχθεί από {{fromDate}} έως {{toDate}}. Συλλέξτε πολύτιμα υλικά και αναβαθμίστε το Χωριό σας, ολοκληρώστε ημερήσιες αποστολές και Eιδικές Aποστολές Του Steve για να κερδίσετε πολύτιμα έπαθλα, αυξήστε τα κέρδη σας από τις μάχες και επισκεφτείτε τα Χωριά των φίλων σας."
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "Κάθε Μεγάλο Κοντέινερ μπορεί να περιέχει Προνομιακά οχήματα, τεχνοτροπίες 3D, προσαρτήματα 3D, καθώς και άλλα πολύτιμα αγαθά του παιχνιδιού. Περιέχει σίγουρα gold και πολύτιμα υλικά ως δώρο."
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "Κάθε Μεγάλο Κοντέινερ μπορεί να περιέχει Προνομιακά οχήματα, τεχνοτροπίες 3D, προσαρτήματα 3D, καθώς και άλλα πολύτιμα δώρα. Περιέχει σίγουρα πολύτιμα υλικά ως δώρο και άλλα αγαθά του παιχνιδιού."
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "Κερδίστε πολύτιμα υλικά ολοκληρώνοντας ημερήσιες αποστολές ή συλλέξτε τα από το Χωριό σας ή από τα Χωριά των Καλύτερων Φίλων σας. Πολύτιμα υλικά μπορείτε ακόμη να βρείτε στα Μεγάλα Κουτιά."
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "Τα πολύτιμα υλικά μπορούν να χρησιμοποιηθούν με πολλούς τρόπους, όπως να αναβαθμίστε το Χωριό σας, να ολοκληρώσετε τις Ειδικές Αποστολές των επισκεπτών σας και για να αυξήσετε τα κέρδη σας από τις μάχες."
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "Ανοίξτε Μεγάλα Κουτιά, Κερδίστε Πολύτιμα Αντικείμενα"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "Αποκτήστε Πολύτιμα Υλικά Με Διαφορετικούς Τρόπους"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "Αξιοποιήστε Το Νόμισμα Της Γιορτινής Διοργάνωσης: τα Πολύτιμα Υλικά"
+
+msgid "infoPage/toBuy"
+msgstr "Αγορά"
+
+msgid "infoPage/toPortal"
+msgstr "Λεπτομέρειες Διοργάνωσης"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "Στη Διοργάνωση"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "Στο Τερματικό"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "Στον Εφοδιασμό"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "Στα Έπαθλα"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "Στη Γάτα"
+
+msgid "levelUpView/additionalRewards"
+msgstr "Λάβατε επίσης:"
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "ΤΟ ΕΠΙΠΕΔΟ ΓΙΟΡΤΙΝΗΣ ΑΤΜΟΣΦΑΙΡΑΣ ΑΥΞΗΘΗΚΕ!"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "ΜΕΓΙΣΤΟ ΕΠΙΠΕΔΟ!"
+
+msgid "levelUpView/level"
+msgstr "ΕΠΙΠΕΔΟ %(level)s"
+
+msgid "levelUpView/okButton/default"
+msgstr "Έλαβα Γνώση!"
+
+msgid "levelUpView/okButton/level1"
+msgstr "Στο Γκαράζ"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "Και %(count)s ακόμη"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "Θέση Για Όχημα Γιορτινών Επιχειρήσεων Βαθμίδας {level}"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "Ξεκλειδώσατε τον Εφοδιασμό των Γιορτινών Επιχειρήσεων!"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "Ολοκληρώστε τις Αποστολές Του Ferdinand για να κερδίσετε διάφορα έπαθλα. Αγοράστε τα Πακέτα Του Ferdinand για να αποκτήσετε ακόμη περισσότερα έπαθλα και ειδικά δωράκια για τον φίλο σας."
+
+msgid "levelUpView/rewards/level"
+msgstr "ΕΠΙΠΕΔΟ %(level)s"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "Ferdinand Ο Γάτος"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "ΔΩΡΑ ΑΠΟ ΤΟ {{level}}"
+
+msgid "levelUpView/rewards/title"
+msgstr "ΣΥΓΧΑΡΗΤΗΡΙΑ!"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "Για να αυξήστε το Επίπεδο Γιορτινής Ατμόσφαιρας θα πρέπει να αναβαθμίσετε το Χριστουγεννιάτικο Δέντρο, την Εγκατάσταση και τον Εκθεσιακό Χώρο χρησιμοποιώντας πολύτιμα υλικά όπως Χαλαζία και Σμαράγδια."
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "Δεν Επετεύχθη Το Επίπεδο Γιορτινής Ατμόσφαιρας"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "Στρατολόγηση"
+
+msgid "levelsRewards/tankWoman"
+msgstr "Γυναικείο Μέλος Πληρώματος"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "Οχήματα Γιορτινών Επιχειρήσεων"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)sx%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "x%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "Μία ειδική μορφή λογαριασμού που σας παρέχει\nπερισσότερα credits και experience, καθώς και\nπερισσότερες επιλογές."
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "Ημέρες Προνομιακού Λογαριασμού WoT: %(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "Μετατρέψτε τα πολύτιμα υλικά που έχετε σε πολύτιμα υλικά που χρειάζεστε."
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "Μετατροπή Υλικών"
+
+msgid "marketplace/banner"
+msgstr "Δεν υπάρχει όριο στην αγορά πακέτων. Αγοράστε όσες φορές θέλετε σετ από προηγούμενες διοργανώσεις για να αποκτήσετε περισσότερα αντίτυπα των αγαπημένων σας στοιχείων προσαρμογής!"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "Αγορά του στοιχείου «%(name)s»?"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "Αγορά"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "Άκυρο"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "Σύνολο:"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "Η δυνατότητα αγοράς δεν είναι διαθέσιμη προσωρινά για τεχνικούς λόγους. Προσπαθήστε ξανά αργότερα."
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "Αγορές Προσωρινά Μη Διαθέσιμες"
+
+msgid "marketplace/kit/button/buy"
+msgstr "Αγορά"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "Στην Τεχνοτροπία"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "Έπαθλα από την αύξηση του Επιπέδου Γιορτινής Ατμόσφαιρας στη διοργάνωση του %(year)s. Το πακέτο αυτό ενδέχεται να περιλαμβάνει και μία τεχνοτροπία.\n\nΗ έκπτωση που λαμβάνετε για την πρώτη αγορά εξαρτάται από το Επίπεδο Γιορτινής Ατμόσφαιρας που φτάσατε στις Γιορτινές Επιχειρήσεις %(year)s (εξαιρουμένου του Επιπέδου I)."
+
+msgid "marketplace/kit/description/Bro"
+msgstr "Έπαθλα από την συλλογή πολύτιμων υλικών από τα Χωριά των Καλύτερων Φίλων στη διοργάνωση του %(year)s. Το πακέτο αυτό μπορεί να περιλαμβάνει μία τεχνοτροπία, μία χαλκομανία και επιγραφές.\n\nΗ έκπτωση που λαμβάνετε για την πρώτη αγορά εξαρτάται από το πλήθος των επάθλων που έχετε ήδη κερδίσει."
+
+msgid "marketplace/kit/description/Cat"
+msgstr "Έπαθλα από την ολοκλήρωση των Ειδικών Αποστολών της Redshire Cat στη διοργάνωση του %(year)s. Το πακέτο αυτό μπορεί να περιέχει τεχνοτροπίες καμουφλάζ, επιγραφές και χαλκομανίες.\n\nΗ έκπτωση που λαμβάνετε για την πρώτη αγορά εξαρτάται από το πλήθος των επάθλων που έχετε ήδη κερδίσει."
+
+msgid "marketplace/kit/description/Dog"
+msgstr "Έπαθλα από τους Σάκους του Chaffee κατά τη διάρκεια των Γιορτινών Επιχειρήσεων %(year)s. Το πακέτο αυτό μπορεί να περιλαμβάνει μία τεχνοτροπία 2D, μία χαλκομανία ή μία επιγραφές.\n\nΗ έκπτωση που λαμβάνετε για την πρώτη αγορά εξαρτάται από το πλήθος των επάθλων που έχετε ήδη κερδίσει."
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "Έπαθλα από την συλλογή πολύτιμων υλικών από τα Χωριά των Καλύτερων Φίλων στη διοργάνωση του %(year)s. Το πακέτο αυτό μπορεί να περιλαμβάνει μία τεχνοτροπία, μία χαλκομανία και επιγραφές.\n\nΗ έκπτωση που λαμβάνετε εξαρτάται από το πλήθος των επάθλων που έχετε ήδη κερδίσει."
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "Έπαθλα Γιορτινού Ταχυδρομείου %(year)s. Το πακέτο μπορεί να περιλαμβάνει τεχνοτροπίες, χαλκομανίες και επιγραφές.\n\nΗ έκπτωση που λαμβάνετε για την πρώτη αγορά εξαρτάται από τα αντικείμενα του πακέτου που έχετε ήδη στην κατοχή σας."
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "Έπαθλο-έκπληξη των Γιορτινών Επιχειρήσεων %(year)s. Περιλαμβάνει μία τεχνοτροπία 2D."
+
+msgid "marketplace/kit/description/default"
+msgstr "Έπαθλα από την ολοκλήρωση μιας Συλλογής του %(year)s. Το πακέτο μπορεί να περιλαμβάνει τεχνοτροπίες, χαλκομανίες, εμβλήματα και επιγραφές.\n\nΗ έκπτωση που λαμβάνετε για την πρώτη αγορά εξαρτάται από τα αντικείμενα που έχετε ήδη στην κατοχή σας."
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "Πακέτο Τεχνοτροπίας «Κουτί Με Στολίδια»"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "Πακέτο Τεχνοτροπίας «Σοκολατένιο Δώρο»"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "Πακέτο Τεχνοτροπίας «Διασκέδαση Στο Χιόνι»"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "Οι Γιορτές Έφτασαν"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "Πακέτο Τεχνοτροπίας «Οι Τρόποι Κάνουν Τον Άνθρωπο»"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "Πακέτο Τεχνοτροπίας «Από Τα Βάθη»"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "Νύχτα Παιχνιδιού"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "Πακέτο Τεχνοτροπίας «Συνηθισμένες Πατούσες»"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "Πακέτο Τεχνοτροπίας «Κουτιά & Γάτες»"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "Πακέτο Τεχνοτροπίας «Χνουδωτή Μπάλα»"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "Τεστ Ιχνηλάτησης"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "Πακέτο Τεχνοτροπίας «Κρύσταλλο»"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "Πακέτο Τεχνοτροπίας «Ψωμί από Τζίντζερ»"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "Πακέτο Τεχνοτροπίας «G, FIS, E, D, C, H, A, G»"
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "Πακέτο Τεχνοτροπίας «Θερμομονωτική Θωράκιση»"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "Πακέτο Τεχνοτροπίας «Σε Επιφυλακή»"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "Πακέτο Τεχνοτροπίας «Καλό Αγόρι»"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "Τσάντα Με Κόκαλα"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "Πακέτο Τεχνοτροπίας «Βαρύ Δώρο»"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "Πακέτο Τεχνοτροπίας «Μανταρίνια»"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "Πακέτο Τεχνοτροπίας «Αστρολογικός Χάρτης»"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "Πακέτο Τεχνοτροπίας «Ρομποτικό Καμουφλάζ»"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "Πακέτο Τεχνοτροπίας «Η Παιδική Μας Ηλικία»"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "Πακέτο Τεχνοτροπίας «Unbent, UnBROken»"
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "Χαλκομανία «Χριστουγεννιάτικο Στολίδι»"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "Χαλκομανία «Απίστευτη Χαρά»"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "Χαλκομανία «Η Χώρα Των Θαυμάτων»"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "Πακέτο Τεχνοτροπίας «Ζόρικος Άσσος»"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "Πακέτο Τεχνοτροπίας «Γιορτινό Χαλί»"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "Πακέτο Τεχνοτροπίας «Θωράκιση Δημητριακών»"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "Πακέτο Τεχνοτροπίας «Κίτρος»"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "Πακέτο Τεχνοτροπίας «Νύχτα Με Αστέρια»"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "Πακέτο Τεχνοτροπίας «Άνθος Κερασιάς»"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "Πακέτο Τεχνοτροπίας «Μαγικά Πάντα»"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "Πακέτο Τεχνοτροπίας «Χαριτωμένη Θωράκιση»"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "Πακέτο Τεχνοτροπίας «Έρχονται Τα Χριστούγεννα»"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "Πακέτο Τεχνοτροπίας «Γιορτινή Χαρά»"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "Τυλιγμένο Στην Εντέλεια"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "Πακέτο Τεχνοτροπίας «Κινεζικό Νέο Έτος»"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "Πακέτο Τεχνοτροπίας «Μοντέρνα Χριστούγεννα»"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "Πακέτο Τεχνοτροπίας «Σοβιετικό Νέο Έτος»"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "Πακέτο Τεχνοτροπίας «Παραδοσιακά Χριστούγεννα»"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "ΑΠΟΚΤΗΘΗΚΕ"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "Για την αγορά απαιτείται\nΕπίπεδο Γιορτινής Ατμόσφαιρας {{level}}"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "ΜΕΘΟΔΟΣ ΑΓΟΡΑΣ"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "ΠΕΡΙΕΧΟΜΕΝΟ ΠΑΚΕΤΟΥ"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "ΚΟΣΤΟΣ"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "Πρόοδος Γιορτινής Ατμόσφαιρας 2023"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "Πρόοδος Γιορτινής Ατμόσφαιρας 2024"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "Πρόοδος Γιορτινής Ατμόσφαιρας 2025"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "Πρόοδος Γιορτινής Ατμόσφαιρας 2026"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "Πρόοδος Καλύτερων Φίλων 2024"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "Πρόοδος Καλύτερων Φίλων 2025"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "Πρόοδος Καλύτερων Φίλων 2026"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "Πρόοδος Ειδικών Αποστολών Redshire Cat 2023"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "Πρόοδος Ειδικών Αποστολών Redshire Cat 2024"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "Πρόοδος Ειδικών Αποστολών Redshire Cat 2025"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "Πρόοδος Ειδικών Αποστολών Redshire Cat 2026"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "Χριστουγεννιάτικη Συλλογή 2019"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "Χριστουγεννιάτικη Συλλογή 2020"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "Χριστουγεννιάτικη Συλλογή 2021"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "Χριστουγεννιάτικη Συλλογή 2022"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "Αποστολές Του Chaffee 2024"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "Αποστολές Του Chaffee 2025"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "Πρόοδος Αποστολών Του Chaffee 2026"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "Μαγική Συλλογή 2019"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "Μαγική Συλλογή 2020"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "Μαγική Συλλογή 2021"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "Μαγική Συλλογή 2022"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "Πρόοδος Καλύτερων Φίλων 2023"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "Σύστημα Δώρων 2022"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "Μεγάλα Στολίδια 2020"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "Μεγάλα Στολίδια 2021"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "Μεγάλα Στολίδια 2022"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "Συλλογή Νέου Έτους 2019"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "Συλλογή Νέου Έτους 2020"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "Συλλογή Νέου Έτους 2021"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "Συλλογή Νέου Έτους 2022"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "Σεληνιακή Συλλογή 2019"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "Σεληνιακή Συλλογή 2020"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "Σεληνιακή Συλλογή 2021"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "Σεληνιακή Συλλογή 2022"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "Ειδικό Χριστουγεννιάτικο Δώρο 2024"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "Ειδικό Χριστουγεννιάτικο Δώρο 2025"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "Ειδικό Χριστουγεννιάτικο Δώρο 2026"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "Συλλογή Κινεζικού Νέου Έτους 2018"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "Συλλογή Μοντέρνων Χριστουγέννων 2018"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "Συλλογή Σοβιετικού Νέου Έτους 2018"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "Συλλογή Παραδοσιακών Χριστουγέννων 2018"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "Το πακέτο δεν παρελήφθη"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "Φτάστε σε Επίπεδο Γιορτινής Ατμόσφαιρας {level} για να αποκτήσετε πρόσβαση στις αγορές."
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "Πρόοδος Γιορτινής Ατμόσφαιρας"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "Πρόοδος Καλύτερων Φίλων"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "Ειδικές Αποστολές Της Redshire Cat"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "Χριστουγεννιάτικη Συλλογή"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "Αποστολές Του Chaffee"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "Μαγική Συλλογή"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "Πρόοδος Καλύτερων Φίλων"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "Σύστημα Δώρων"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "Μεγάλα Στολίδια"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "Συλλογή Νέου Έτους"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "Σεληνιακή Συλλογή"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "Ειδικό Χριστουγεννιάτικο Δώρο"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "Συλλογή Κινεζικού Νέου Έτους"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "Συλλογή Μοντέρνων Χριστουγέννων"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "Συλλογή Σοβιετικού Νέου Έτους"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "Συλλογή Παραδοσιακών Χριστουγέννων"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "Επίπεδο Γιορτινής Ατμόσφαιρας στις Γιορτινές Επιχειρήσεις {{year}}: {{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "Κερδισμένα έπαθλα από {{collectionName}} {{collectionYear}}: {{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "Απαιτείται επισκευή του οχήματος."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "Η προσαρμογή του επιλεγμένου οχήματος δεν είναι διαθέσιμη."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "Μη διαθέσιμη"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "Το όχημα είναι σε μάχη."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "Το όχημα είναι σε επιχειρησιακή μονάδα."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "Κανένα κατάλληλο όχημα."
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "Όχι Αρκετά Πολύτιμα Αγαθά"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "Απαιτούνται:"
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "Συλλέξτε πολύτιμα υλικά από το Χωριό σας και τα Χωριά των Καλύτερων Φίλων σας, κερδίστε τα από τις μάχες ή βρείτε τα στα Μεγάλα Κοντέινερ."
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "Έπαθλα Συλλογών 2021."
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "Έπαθλα Συλλογών και Γιορτινού Ταχυδρομείου 2022."
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "Έπαθλα από την πρόοδό σας και τη συλλογή πολύτιμων υλικών από τους φίλους σας, στις Γιορτινές Επιχειρήσεις 2023."
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "Έπαθλα από την πρόοδό σας και τη συλλογή πολύτιμων υλικών από τους φίλους σας, στις Γιορτινές Επιχειρήσεις 2024."
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "Έπαθλα από την πρόοδό σας και τη συλλογή πολύτιμων υλικών από τους φίλους σας, στις Γιορτινές Επιχειρήσεις 2025."
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "Έπαθλα από την πρόοδό σας και τη συλλογή πολύτιμων υλικών από τους φίλους σας, στις Γιορτινές Επιχειρήσεις 2026."
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "Έπαθλα Συλλογών 2018–2021"
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "Για όσους φτάσουν σε Γιορτινή Ατμόσφαιρα Επιπέδου {level} στη διοργάνωση Γιορτινές Επιχειρήσεις."
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "Μπορείτε με πολύτιμα υλικά να αγοράσετε έπαθλα των προηγούμενων Γιορτινών Επιχειρήσεων από τον αντίστοιχο τομέα του Εφοδιασμού."
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "Ειδικά Αντικείμενα Στον Εφοδιασμό Των Γιορτινών Επιχειρήσεων"
+
+msgid "masteryProgression/counter/title"
+msgstr "ΜΑΕΣΤΡΙΑ"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "Συλλέξτε {{tokens}} Mastery Seal για να κερδίσετε έκπτωση {{discount}}% στην αγορά του Επάθλου Μαεστρίας."
+msgstr[1] "Συλλέξτε {{tokens}} Mastery Seals για να κερδίσετε έκπτωση {{discount}}% στην αγορά του Επάθλου Μαεστρίας."
+msgstr[2] "Συλλέξτε {{tokens}} Mastery Seals για να κερδίσετε έκπτωση {{discount}}% στην αγορά του Επάθλου Μαεστρίας."
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "Συλλέξτε {{tokens}} Mastery Seal για να αποκτήσετε δωρεάν το Έπαθλο Μαεστρίας."
+msgstr[1] "Συλλέξτε {{tokens}} Mastery Seals για να αποκτήσετε δωρεάν το Έπαθλο Μαεστρίας."
+msgstr[2] "Συλλέξτε {{tokens}} Mastery Seals για να αποκτήσετε δωρεάν το Έπαθλο Μαεστρίας."
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "Έκπτωση -{{discount}}%"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "Έκπτωση"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "Λεπτομέρειες"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "Ο Chaffee πρέπει να βρίσκεται στο Χωριό σας πριν τον διεκδικήσετε ως κατοικίδιο.\n\nΑναβαθμίστε το Χριστουγεννιάτικο Δέντρο, την Εγκατάσταση και τον Εκθεσιακό Χώρο για να φτάσετε σε Γιορτινή Ατμόσφαιρα Επιπέδου II."
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "Ο Chaffee Είναι Καθ' Οδόν"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "Freya"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "Αποκτήθηκε"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "Θετικόν!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "Άκυρο"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "Περισσότερο Gold"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "Προβολή Στην Φωλιά"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "Αγορά"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "Τα κατοικίδια δεν σας συνοδεύουν στη μάχη, αλλά προσδίδουν μία προσωπική πινελιά στο Γκαράζ σας και σας παρέχουν πολύτιμα μπόνους. Το Χάσκυ σας παρέχει μπόνους +10% στα κερδισμένα Combat XP ανά μάχη, έως και 10 φορές ανά ημέρα."
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "Συλλέξτε {{masterySealsForDiscount}} Mastery Seals για να κερδίσετε έκπτωση στην αγορά του κατοικίδιου, ή {{masterySealsCountForFree}} Mastery Seals για να το αποκτήσετε δωρεάν. Το κατοικίδιο θα παραμείνει στο Γκαράζ σας για πάντα, ακόμη και μετά τη λήξη της διοργάνωσης."
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "Συλλέξτε {{masterySealsForDiscount}} Mastery Seals για να κερδίσετε έκπτωση στην αγορά της τεχνοτροπίας, ή {{masterySealsCountForFree}} Mastery Seals για να την αποκτήσετε δωρεάν."
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "Συλλέξτε {{masterySealsForDiscount}} Mastery Seals για να κερδίσετε έκπτωση στην αγορά του οχήματος, ή {{masterySealsCountForFree}} Mastery Seals για να το αποκτήσετε δωρεάν."
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "Χάσκυ"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "Συλλέξτε Mastery Seals"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "Έπαθλο Μαεστρίας"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "Ένα Νέο Κατοικίδιο Για Το Γκαράζ Σας"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "Η δυνατότητα αγοράς δεν είναι διαθέσιμη προσωρινά για τεχνικούς λόγους. Προσπαθήστε ξανά αργότερα."
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "Αγορές Προσωρινά Μη Διαθέσιμες"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "Πίσω στην Έκθεση"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "Πίσω στο Δέντρο"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "Πίσω στην Εγκατάσταση"
+
+msgid "maxLevelReached/description"
+msgstr "Ως έπαθλο λάβατε στοιχεία διακόσμησης για το Χωριό σας. Δημιουργούν γιορτινό περιβάλλον και θα παραμείνουν στο Χωριό σας μέχρι τη λήξη της διοργάνωσης."
+
+msgid "maxLevelReached/title/Fair"
+msgstr "Το επίπεδο του Εκθεσιακού Χώρου αυξήθηκε σε %(level)s. Κερδίσατε %(toysCount)s στολίδια και ένα σκηνικό."
+
+msgid "maxLevelReached/title/Fir"
+msgstr "Το επίπεδο του Χριστουγεννιάτικου Δέντρου αυξήθηκε σε %(level)s. Κερδίσατε %(toysCount)s στολίδια και ένα σκηνικό."
+
+msgid "maxLevelReached/title/Installation"
+msgstr "Το επίπεδο της Εγκατάστασης αυξήθηκε σε %(level)s. Κερδίσατε %(toysCount)s στολίδια και ένα σκηνικό."
+
+msgid "menu/backToFriendsList"
+msgstr "ΣΤΙΣ ΕΠΑΦΕΣ"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "Κλικ για να επιστρέψετε στις Επαφές."
+
+msgid "menu/close"
+msgstr "ΣΤΟ ΓΚΑΡΑΖ"
+
+msgid "menu/closeTooltip"
+msgstr "Πίσω στο Γκαράζ"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "Πιθανότητες Αντικειμένων"
+
+msgid "messages/quotes"
+msgstr "«%(text)s»"
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "Το όνομα του Χωριού του φίλου σας."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "Οι φίλοι σας που θα επισκεφτούν το Χωριό σας θα βλέπουν τη μοναδική του ονομασία καθ' όλη τη διάρκεια της διοργάνωσης."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "Το Όνομα Του Χωριού Σας"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "Επίπεδο Γιορτινής Ατμόσφαιρας στο Χωριό του φίλου σας."
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "Εξωτερική Όψη"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "Στο Γκαράζ"
+
+msgid "notification/attached3D/description"
+msgstr "Δείτε τα Προσαρτήματα 3D στον τομέα Εξωτερική Όψη."
+
+msgid "notification/attached3D/subtitle"
+msgstr "%(rarity)s ΠΡΟΣΑΡΤΗΜΑ 3D"
+
+msgid "notification/cityNameChanged"
+msgstr "Το όνομα του Χωριού αποθηκεύτηκε."
+
+msgid "notification/cityNameChanged/error"
+msgstr "Αδύνατη η αποθήκευση του ονόματος του Χωριού. Προσπαθήστε ξανά αργότερα."
+
+msgid "notification/cityNameChanged/header"
+msgstr "Συγχαρητήρια!"
+
+msgid "notification/finish"
+msgstr "Οι Γιορτινές Επιχειρήσεις τελείωσαν. Σας ευχαριστούμε για τη συμμετοχή. Θα τα πούμε στο πεδίο της μάχης!"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "Πολύτιμα Υλικά Από Τον %(friendName)s!"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "Σφάλμα στην ολοκλήρωση της λειτουργίας."
+
+msgid "notification/friendService/disabled"
+msgstr "Οι Επαφές είναι μη διαθέσιμες εξαιτίας τεχνικών προβλημάτων."
+
+msgid "notification/friendService/requestError"
+msgstr "Σφάλμα στην ολοκλήρωση της λειτουργίας."
+
+msgid "notification/fullCityName"
+msgstr "%(description)s %(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "Πως θα αγοράσετε Tokens Τερματικού Δώρων."
+
+msgid "notification/giftMachine/available/button"
+msgstr "Στο Τερματικό"
+
+msgid "notification/giftMachine/available/header"
+msgstr "Συγχαρητήρια!"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "Επίπεδο Γιορτινής Ατμόσφαιρας: %(level)s από %(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "Το Έπαθλα Απονεμήθηκαν!"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "Η λειτουργία των κουτιών είναι προσωρινά μη διαθέσιμη."
+
+msgid "notification/lootBox/suspend/header"
+msgstr "Προσοχή!"
+
+msgid "notification/marketplace/available/body"
+msgstr "Τα αντικείμενα των Γιορτινών Επιχειρήσεων στον Εφοδιασμό είναι διαθέσιμα."
+
+msgid "notification/marketplace/available/button"
+msgstr "Εφοδιασμός"
+
+msgid "notification/marketplace/available/header"
+msgstr "Συγχαρητήρια!"
+
+msgid "notification/piggyBank/button/default"
+msgstr "Έλαβα Γνώση!"
+
+msgid "notification/piggyBank/button/style"
+msgstr "Στην Τεχνοτροπία"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "Στους Φίλους"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "Σας απονεμήθηκε το έπαθλο των Καλύτερων Φίλων!"
+
+msgid "notification/piggyBank/title/single"
+msgstr "Το έπαθλο %(reward)s παρελήφθη!"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "Στους Φίλους"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "Συλλογή Πολύτιμων Υλικών"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "Πολύτιμα Υλικά"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "Κάντε φίλους για να μοιραζόσαστε πολύτιμα υλικά!"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "Χάσατε μία μέρα, γι αυτό μην ξεχάσετε να συλλέξετε περισσότερα πολύτιμα υλικά για σήμερα!"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "Θέλετε να συλλέξετε καθημερινά {{@ style (color $color)}} {{resourcesCount}}{{/}} πολύτιμα υλικά από τον κάθε τύπο?"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "Συλλέξτε {{@ style (color $color)}} {{resourcesCount}} πολύτιμα υλικά{{/}} από τον κάθε τύπο, από τον φίλο σας {{@ style (color $color)}}{{friendName}}{{/}}!"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "Συλλέξτε {{@ style (color $color)}}{{resourcesCount}} πολύτιμα υλικά{{/}} από τον κάθε τύπο!"
+
+msgid "notification/resume"
+msgstr "Οι Γιορτινές Επιχειρήσεις συνεχίζονται."
+
+msgid "notification/rewardsReminder"
+msgstr "Έχετε μερικά έπαθλα που δεν έχετε αξιοποιήσει. Μην ξεχάσετε να το κάνετε μέχρι τα μέσα Μαρτίου!"
+
+msgid "notification/suspend"
+msgstr "Οι Γιορτινές Επιχειρήσεις είναι προσωρινά μη διαθέσιμες."
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "Και %(amount)s Ακόμη"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "Στη Διοργάνωση"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "Επίπεδο Γιορτινής Ατμόσφαιρας: {{@ style (color $color)}}{{level}}{{/}} από {{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "Όλες Οι Αποστολές Των Γιορτινών Προκλήσεων Ολοκληρώθηκαν"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "Ολοκληρωμένες Αποστολές Των Γιορτινών Προκλήσεων: {{@ style (color $color)}}{{completedAssignments}}{{/}} από {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "%(rarity)s ΠΡΟΣΑΡΤΗΜΑ 3D"
+
+msgid "notifications/challenge/label/discount"
+msgstr "Έκπτωση σε Όχημα της Βαθμίδας %(level)s"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "Όλες Οι Ειδικές Αποστολές Του {{guestName}} Ολοκληρώθηκαν!"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "Steve"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "Ολοκληρωμένες Ειδικές Αποστολές Του {{guestName}}: {{@ style (color $color)}}{{completedAssignments}}{{/}} από {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "Στα Κουτιά"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "Παραλάβατε Χριστουγεννιάτικα Κουτιά!"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "Παραλάβατε Μαγικά Κουτιά!"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "Παραλάβατε Κουτιά Νέου Έτους!"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "Παραλάβατε Σεληνιακά Κουτιά!"
+
+msgid "notifications/mastery/title"
+msgstr "Ολοκληρωμένες Αποστολές Μαεστρίας Των Γιορτινών Προκλήσεων"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "Ολοκληρωμένες Αποστολές Του Ferdinand: {{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "Ολοκληρώθηκαν: {{@ style (color $color)}}{{current}}{{/}} / {{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "Τα δώρα σας: προσαρτήματα 3D, κλπ"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "Το δώρο σας: %(amount)s επιγραφές «%(itemName)s»"
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "Το δώρο σας: %(amount)s χαλκομανίες «%(itemName)s»"
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "Το δώρο σας: 2D τενχοτροπία «%(itemName)s»"
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "Στον Ferdinand"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "Αγοράστε τα Πακέτα Του Ferdinand για να αποκτήσετε ακόμη περισσότερα έπαθλα και ειδικά δωράκια για τον Ferdinand."
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "Ο Ferdinand Είναι Εδώ—Με Μία Έκπληξη Για Σας!"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "Διαθέσιμα Tokens"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "Ανταλλάξτε τα Tokens σας με αντικείμενα από το Τερματικό Δώρων."
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "Μπορείτε να κερδίσετε Tokens ως έπαθλα από τις Προκλήσεις των Γιορτινών Επιχειρήσεων και από τα Επίπεδα Γιορτινής Ατμόσφαιρας. Τα Tokens χρειάζονται για την ενεργοποίηση του Τερματικού Δώρων."
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "Τερματικό Δώρων"
+
+msgid "percentageValue/default"
+msgstr "%(value)s%"
+
+msgid "percentageValue/withMinus"
+msgstr "-{{value}}%"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s%"
+
+msgid "petRewardView/buttonAccept"
+msgstr "Θετικόν!"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "Στην Αποθήκη"
+
+msgid "petRewardView/rewardDescription"
+msgstr "Το κατοικίδιο {{petName}} θα αναζωογονήσει το Γκαράζ σας.\nΚερδίστε πρόσθετα έπαθλα και αποκτήστε πρόσβαση σε μοναδικά αντικείμενα!"
+
+msgid "petRewardView/title"
+msgstr "Το κατοικίδιο {{petName}} ήρθε για να μείνει!"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "ΠΡΟΚΛΗΣΗ ΓΙΟΡΤΙΝΩΝ ΕΠΙΧΕΙΡΗΣΕΩΝ"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "ΟΛΟΚΛΗΡΩΣΗ ΠΡΟΚΛΗΣΗΣ ΓΙΟΡΤΙΝΩΝ ΕΠΙΧΕΙΡΗΣΕΩΝ"
+
+msgid "progress/default"
+msgstr "{{value}} / {{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "Στις Προκλήσεις"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "Αγορά"
+
+msgid "promoInfo/text"
+msgstr "Ολοκληρώστε τις αποστολές των Γιορτινών Προκλήσεων για να κερδίσετε ως έπαθλο τον {{petName}} ως μόνιμο κατοικίδιο στο Γκαράζ σας, ή αγοράστε τον πληρώνοντας με gold. Ο {{petName}} θα παραμείνει στο Γκαράζ σας για πάντα, ακόμη και μετά τη λήξη της διοργάνωσης."
+
+msgid "promoInfo/title"
+msgstr "Πως Να Το Αποκτήσετε"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "Χρησιμοποιήστε Tokens για να ενεργοποιήσετε το Τερματικό Δώρων. Θα λάβετε ένα δώρο ανά Token."
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "Μπόνους Στα Κέρδη"
+
+msgid "randomResourceTooltip/description"
+msgstr "Χρησιμοποιήστε πολύτιμα υλικά για να ολοκληρώστε ειδικές αποστολές από τους καλεσμένους, να αναβαθμίσετε το Χριστουγεννιάτικο Δέντρο, την Εγκατάσταση και τον Εκθεσιακό Χώρο, κλπ."
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "{{@ style (color $color)}}{{value}} τεμάχια{{/}} από ένα εκ των ακόλουθων πολύτιμων υλικών:"
+
+msgid "randomResourceTooltip/title"
+msgstr "Τυχαίο Πολύτιμο Υλικό"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "Εφαρμογή σε ολόκληρο το πλήρωμα. Όταν μελετηθεί, ο συγκεκριμένος Τόμος Πληρώματος παρέχει σε κάθε μέλος του πληρώματος 20.000 XP. Απονέμεται από την ολοκλήρωση αποστολών και τη συμμετοχή σε διοργανώσεις του παιχνιδιού."
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "Οι οδηγίες επιδρούν κατά τη διάρκεια μιας μάχης. Βελτιώνουν την επίδραση του τοποθετημένου εξοπλισμού και των εκπαιδευμένων ικανοτήτων του πληρώματος ή ενεργοποιούν μη εκπαιδευμένες ικανότητες."
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "Εφαρμογή σε ολόκληρο το πλήρωμα. Όταν μελετηθεί, ο συγκεκριμένος Τόμος Πληρώματος παρέχει σε κάθε μέλος του πληρώματος 100.000 XP. Απονέμεται από τη συμμετοχή σε διοργανώσεις του παιχνιδιού."
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "Οι οδηγίες αυτές αυξάνουν το μπόνους στο όχημά σας από τον αντίστοιχο τοποθετημένο εξοπλισμό, για 1 μάχη."
+
+msgid "randomReward/description/randomHOToy"
+msgstr "Τα συγκεκριμένα διακοσμητικά στοιχεία δεν επηρεάζουν το Επίπεδο Γιορτινής Ατμόσφαιρας. Θα παραμείνουν στο Χωριό σας μέχρι τη λήξη της διοργάνωσης για να δημιουργήσουν ένα γιορτινό περιβάλλον."
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "Λάβετε ένα τυχαίο Φυλλάδιο Εκπαίδευσης για να επιταχύνετε την εκπαίδευση των πληρωμάτων σας"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "Λάβετε τυχαίες οδηγίες πληρώματος"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "Λάβετε έναν τυχαίο Οδηγό Εκπαίδευσης για να επιταχύνετε την εκπαίδευση των πληρωμάτων σας"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "Λάβετε τυχαίες οδηγίες εξοπλισμού"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "Λάβετε ένα τυχαίο στολίδι για το Χριστουγεννιάτικο Δέντρο, τον Εκθεσιακό Χώρο ή την Εγκατάσταση"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "Τυχαίο Φυλλάδιο Εκπαίδευσης"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "Τυχαίες Οδηγίες Πληρώματος"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "Τυχαίος Οδηγός Εκπαίδευσης"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "Τυχαίες Οδηγίες Εξοπλισμού"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "Τυχαίο Στολίδι"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "Κίτρινο Κεχριμπάρι"
+
+msgid "resource/type/ny_crystal"
+msgstr "Κρυσταλλικός Χαλαζίας"
+
+msgid "resource/type/ny_emerald"
+msgstr "Καθαρό Σμαράγδι"
+
+msgid "resource/type/ny_iron"
+msgstr "Μετεωρικός Σίδηρος"
+
+msgid "resourceBox/label/multiple"
+msgstr "ΠΑΡΑΛΑΒΗ ΕΠΑΘΛΩΝ"
+
+msgid "resourceBox/label/single"
+msgstr "ΠΑΡΑΛΑΒΗ ΕΠΑΘΛΟΥ"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "Απονεμήθηκαν όλα τα έπαθλα."
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "Μπορείτε να συλλέξετε πολύτιμα υλικά από τον καθένα από τους %(friendsCount)s Καλύτερους Φίλους σας, 1 φορά ανά ημέρα. Η ενέργεια αυτή δεν θα επηρεάσει τη δυνατότητα των φίλων σας να συλλέξουν πολύτιμα υλικά από τα δικά τους Χωριά."
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "Συλλογή Πολύτιμων Υλικών"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "Κλικ για προβολή των επάθλων"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "Μπορεί να κερδίσετε έπαθλα συλλέγοντας πολύτιμα υλικά από τα Χωριά των Καλύτερων Φίλων σας."
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "Έπαθλα Από Τη Συλλογή Πολύτιμων Υλικών Από Τους Καλύτερους Φίλους"
+
+msgid "resourceCollector/button/collect"
+msgstr "Συλλογή Πολύτιμων Υλικών"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "Προσθήκη Στους Καλύτερους Φίλους"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "Στους Φίλους"
+
+msgid "resourceCollector/status/Available"
+msgstr "Συλλέξτε {{@ style (color $color)}} {{collectAmount}}{{/}} τεμάχια από τον κάθε τύπο πολύτιμων υλικών από το Χωριό του φίλου σας ανά ημέρα!"
+
+msgid "resourceCollector/status/Finished"
+msgstr "Έχετε συλλέξει όλα τα διαθέσιμα πολύτιμα υλικά από το Χωριό του συγκεκριμένου Καλύτερου Φίλου γι αυτήν τη χρονιά! Τσεκάρετε και τους άλλους τρόπους συλλογής πολύτιμων υλικών."
+
+msgid "resourceCollector/status/Limit"
+msgstr "Έχετε ήδη ορίσει τους {{@ style (color $color)}}2 Καλύτερους Φίλους{{/}}. Για να συλλέξετε πολύτιμα υλικά από το Χωριό του συγκεκριμένου φίλου σας προσθέστε τον στους Καλύτερους Φίλους."
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "Έχετε φτάσει στο ανώτατο όριο {{@ style (color $color)}}Καλύτερων Φίλων{{/}}, από τους οποίους μπορείτε να συλλέξετε πολύτιμα υλικά. Μπορείτε να κάνετε κάποια αλλαγή στη λίστα των Επαφών σας σε {{icon}} {{@ style (color $color)}}{{timer}}{{/}}."
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "Αν θέλετε να συλλέγετε {{@ style (color $color)}} {{collectAmount}}{{/}} τεμάχια από τον κάθε τύπο πολύτιμων υλικών ανά ημέρα, προσθέστε τους στους {{@ style (color $color)}}Καλύτερους Φίλους{{/}}."
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{icon}} Συλλέξτε {{@ style (color $color)}} {{collectAmount}}{{/}} από τον κάθε τύπο πολύτιμων υλικών από το Χωριό του Καλύτερου Φίλου σας σε {{@ style (color $color)}}{{timer}}{{/}}."
+
+msgid "resourceCollector/status/available"
+msgstr "Συλλέξτε {{@ style (color $color)}} {{collectAmount}}{{/}} πολύτιμα υλικά από τον κάθε τύπο!"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}} Ημέρες συλλογής που χάθηκαν: {{skippedDays}}. Σήμερα μπορείτε να συλλέξετε {{@ style (color $color)}} {{collectAmount}}{{/}} και επιπλέον {{@ style (color $color)}} {{collectAmountExtra}}{{/}} τεμάχια πολύτιμων υλικών από τον κάθε τύπο!"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{icon}} Συλλέξτε {{@ style (color $color)}} {{collectAmount}}{{/}} από τον κάθε τύπο πολύτιμων υλικών σε {{@ style (color $color)}}{{timer}}{{/}}."
+
+msgid "resourceCollector/status/finished"
+msgstr "Έχετε συλλέξει όλα τα διαθέσιμα πολύτιμα υλικά από το Χωριό σας γι αυτήν τη χρονιά! Δείτε και τους άλλους τρόπους συλλογής πολύτιμων υλικών."
+
+msgid "resourceCollector/status/note"
+msgstr "Δεν θα επηρεαστεί η ποσότητα πολύτιμων υλικών που ο φίλο σας μπορεί να συλλέξει."
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "Μπορείτε να συλλέξετε καθημερινά {{@ style (color $color)}}{{collectAmount}}{{/}} τεμάχια από τον κάθε τύπο πολύτιμου υλικού.{{br}}Εάν χάσετε μία ή περισσότερες ημέρες, θα μπορείτε να συλλέξετε {{@ style (color $color)}}{{collectAmountExtra}}{{/}} τεμάχια από τον κάθε τύπο πολύτιμου υλικού.{{br}}Αντιστάθμισμα δίνεται μόνο για {{@ style (color $color)}}μία{{/}} χαμένη ημέρα."
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "Έχετε χάσει μία ή περισσότερες ημέρες συλλογής πολύτιμων υλικών. Σήμερα μπορείτε να συλλέξετε {{@ style (color $color)}} {{collectAmountExtra}}{{/}} τεμάχια από τον κάθε τύπο πολύτιμου υλικού. Καθημερινά μπορείτε να συλλέγετε {{@ style (color $color)}} {{collectAmount}}{{/}} τεμάχια από τον κάθε τύπο πολύτιμου υλικού."
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "Μπορείτε να συλλέξετε καθημερινά {{@ style (color $color)}}{{collectAmount}}{{/}} τεμάχια από τον κάθε τύπο πολύτιμου υλικού.{{br}}Εάν χάσετε μία ή περισσότερες ημέρες, θα μπορείτε να συλλέξετε {{@ style (color $color)}}{{collectAmountExtra}}{{/}} τεμάχια από τον κάθε τύπο πολύτιμου υλικού.{{br}}Αντιστάθμισμα δίνεται μόνο για {{@ style (color $color)}}μία{{/}} χαμένη ημέρα."
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "Έχετε συλλέξει όλα τα διαθέσιμα πολύτιμα υλικά από το Χωριό σας γι αυτήν τη χρονιά!{{br}}Δείτε και τους άλλους τρόπους συλλογής πολύτιμων υλικών."
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "Εργαζόμαστε για την επίλυση του προβλήματος. Προσπαθήστε και πάλι αργότερα."
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "Συλλογή Πολύτιμων Υλικών"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "Αντιστάθμισμα Πολύτιμων Υλικών"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "Διαθεσιμότητα πολύτιμων υλικών σε {{timer}}"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "Συλλογή Πολύτιμων Υλικών"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "Αδύνατη Η Συλλογή Υλικών"
+
+msgid "resourceListTooltip/title"
+msgstr "Πολύτιμα Υλικά ανά Τύπο Κουτιού"
+
+msgid "resourceProgression/collectLabel"
+msgstr "Παραλάβατε όλα τα έπαθλα"
+
+msgid "resourceProgression/finalLabel"
+msgstr "Απονεμήθηκαν όλα τα έπαθλα"
+
+msgid "resourceProgression/label"
+msgstr "Πολύτιμα Υλικά Από Τους Καλύτερους Φίλους"
+
+msgid "resourceTooltip/available"
+msgstr "Διαθέσιμο"
+
+msgid "resourceTooltip/description"
+msgstr "Συλλογή ανά ημέρα"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "Χρησιμοποιήστε Κίτρινο Κεχριμπάρι για να ολοκληρώσετε τις Ειδικές Αποστολές."
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "Χρησιμοποιήστε Κρυσταλλικό Χαλαζία για να αυξήσετε τα Επίπεδα του Χριστουγεννιάτικου Δέντρου και της Εγκατάστασης."
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "Χρησιμοποιήστε Καθαρό Σμαράγδι για να αυξήσετε τα Επίπεδα του Εκθεσιακού Χώρου και της Εγκατάστασης."
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "Χρησιμοποιήστε Μετεωρικό Σίδηρο για να ολοκληρώσετε τις Ειδικές Αποστολές."
+
+msgid "resourceTooltip/forShop/description"
+msgstr "Ένα προσωρινό νόμισμα του παιχνιδιού για τη διοργάνωση Γιορτινές Επιχειρήσεις. Χρησιμοποιήστε πολύτιμα υλικά για να ολοκληρώστε ειδικές αποστολές από τους επισκέπτες, να αναβαθμίσετε το Χριστουγεννιάτικο Δέντρο, την Εγκατάσταση και τον Εκθεσιακό Χώρο, κλπ."
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "Το κάθε κουτί περιέχει πολύτιμα υλικά"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "Εάν χάσετε μία ή περισσότερες ημέρες, θα μπορείτε να συλλέξετε περισσότερο Κίτρινο Κεχριμπάρι την επόμενη φορά."
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "Εάν χάσετε μία ή περισσότερες ημέρες, θα μπορείτε να συλλέξετε περισσότερο Κρυσταλλικό Χαλαζία την επόμενη φορά."
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "Εάν χάσετε μία ή περισσότερες ημέρες, θα μπορείτε να συλλέξετε περισσότερα Καθαρά Σμαράγδια την επόμενη φορά."
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "Εάν χάσετε μία ή περισσότερες ημέρες, θα μπορείτε να συλλέξετε περισσότερο Μετεωρικό Σίδηρο την επόμενη φορά."
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "Εργαζόμαστε για την επίλυση του προβλήματος. Προσπαθήστε και πάλι αργότερα."
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "Δεδομένα Μη Διαθέσιμα"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "Μετατροπή"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "Άκυρο"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "Η λειτουργία αυτή δεν είναι διαθέσιμη προσωρινά για τεχνικούς λόγους. Προσπαθήστε ξανά αργότερα."
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "Αδύνατη Η Μετατροπή"
+
+msgid "resourcesConvertDialog/title"
+msgstr "Μετατροπή {{from}} σε {{to}}?"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "Μετατροπή"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "Έχετε ορίσει μεγαλύτερη ποσότητα υλικών από αυτήν που έχετε στη διάθεσή σας."
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "Αναλογία μετατροπής: {{from}} σε {{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "Καθορίστε μία τιμή που είναι {{@ style (color $color)}}πολλαπλάσια του {{multiple}}{{/}} για να λάβετε όλα τα απαιτούμενα πολύτιμα υλικά. Όταν η καθορισμένη τιμή δεν είναι πολλαπλάσιο του {{multiple}} τότε {{@ style (color $color)}}αυτόματα{{/}} γίνεται στρογγυλοποίηση προς τα κάτω."
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "Καθορίστε μία τιμή που είναι {{@ style (color $color)}}πολλαπλάσια του {{multiple}}{{/}} για να καταναλωθούν όλα τα απαιτούμενα πολύτιμα υλικά. Όταν η καθορισμένη τιμή δεν είναι πολλαπλάσιο του {{multiple}} τότε {{@ style (color $color)}}αυτόματα{{/}} γίνεται στρογγυλοποίηση προς τα κάτω."
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "Μεγάλα Κουτιά"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "Ημερήσιες Αποστολές"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "Συλλέξτε πολύτιμα υλικά από το Χωριό σας και τα Χωριά των Καλύτερων Φίλων σας, κερδίστε τα από τις μάχες ή βρείτε τα στα Μεγάλα Κοντέινερ."
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "Όχι Αρκετά Πολύτιμα Αγαθά"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "Έχετε ήδη επιλέξει το αρχικό πολύτιμο υλικό."
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "Όχι αρκετά πολύτιμα υλικά για ανταλλαγή."
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "Από"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "Σε"
+
+msgid "resourcesConvertPopover/title"
+msgstr "Μετατροπή Υλικών"
+
+msgid "reward/label/premiumDay"
+msgstr "1 Ημέρα Προνομιακού Λογαριασμού WoT"
+
+msgid "reward/label/premiumDays"
+msgstr "Ημέρες Προνομιακού Λογαριασμού WoT: %(count)s"
+
+msgid "reward/tmanToken"
+msgstr "Μέλος πληρώματος: %(name)s"
+
+msgid "rewardKit/Christmas"
+msgstr "Χριστουγέννων"
+
+msgid "rewardKit/Fairytale"
+msgstr "Μαγικά"
+
+msgid "rewardKit/NewYear"
+msgstr "Νέου Έτους"
+
+msgid "rewardKit/Oriental"
+msgstr "Σεληνιακά"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "Αγορά και άνοιγμα προσωρινά μη διαθέσιμα"
+
+msgid "rewardKit/buy"
+msgstr "Αγορά"
+
+msgid "rewardKit/get"
+msgstr "Περισσότερα"
+
+msgid "rewardKit/name/premium"
+msgstr "Μεγάλα Κουτιά"
+
+msgid "rewardKit/open"
+msgstr "Άνοιγμα Κουτιών"
+
+msgid "rewardKit/unavailable"
+msgstr "Προσωρινά μη διαθέσιμα"
+
+msgid "rewardKit/upper/get"
+msgstr "ΠΕΡΙΣΣΟΤΕΡΑ"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "Στο {{@ style (color $color)}}Επίπεδο II της Γιορτινής Ατμόσφαιρας{{/}}"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "Ολοκληρώστε τις Αποστολές Του Ferdinand για να κερδίσετε διάφορα έπαθλα. Αγοράστε τα νέα αναβαθμισμένα {{@ style (color $color)}}Πακέτα Του Ferdinand{{/}} για να λάβετε ακόμη πιο πολύτιμα έπαθλα."
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "Θα τον βρείτε στο Αρχηγείο"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "Ο αίλουρος φίλος σας"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "Ferdinand"
+
+msgid "sackOwner/backLabel"
+msgstr "ΣΤΟΝ FERDINAND"
+
+msgid "sackOwner/empty/button"
+msgstr "Στο Χωριό"
+
+msgid "sackOwner/empty/description"
+msgstr "Φτάστε σε Επίπεδο Γιορτινής Ατμόσφαιρας II αναβαθμίζοντας το Χριστουγεννιάτικο Δέντρο, την Εγκατάσταση και τον Εκθεσιακό Χώρο του Χωριού σας. Στη συνέχεια, θα σας επισκεφτεί ο Ferdinand φέρνοντας ειδικές αποστολές, πολλά έπαθλα και μοναδικά στοιχεία προσαρμογής."
+
+msgid "sackOwner/empty/title"
+msgstr "Ο Ferdinand Είναι Καθ' Οδόν"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "Αποκτήστε έναν Αναβαθμισμένο Σάκο και ξεκλειδώστε το Αναβαθμισμένο Πακέτο του Ferdinand."
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "Αποκτήστε έναν Εξαιρετικό Σάκο και ξεκλειδώστε το Εξαιρετικό Πακέτο του Ferdinand."
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "Αποκτήστε έναν Καταπληκτικό Σάκο και ξεκλειδώστε το Καταπληκτικό Πακέτο του Ferdinand."
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "Αποκτήστε έναν Εκθαμβωτικό Σάκο και ξεκλειδώστε το Εκθαμβωτικό Πακέτο του Ferdinand."
+
+msgid "sacksActionButtonWidget/title"
+msgstr "Κερδίστε Περισσότερα Έπαθλα Από Τις Αποστολές Του Ferdinand"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "Ολοκληρωμένες Αποστολές Του Ferdinand: {{missionsCompleted}} από {{missionsTotal}}.\nΤσεκάρετε και πάλι αργότερα για περισσότερες αποστολές."
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "Ολοκληρώθηκαν: {{missionsCompleted}} {{@ style (color $color)}}/ {{missionsTotal}} {{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "Ολοκληρωμένες Αποστολές Του Ferdinand: {{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr "Θα λάβετε έναν {{@ style (color $color)}}Βασικό Σάκο{{/}} από την ολοκλήρωση μιας Αποστολής Του Ferdinand.{{br}}Κάντε κλικ στο Αναβάθμιση για να διεκδικήσετε ακόμη πιο πολύτιμα έπαθλα από την ολοκλήρωση των Αποστολών Του Ferdinand."
+
+msgid "sacksTooltip/description/level2"
+msgstr "Θα λάβετε έναν {{@ style (color $color)}}Αναβαθμισμένο Σάκο{{/}} από την ολοκλήρωση μιας Αποστολής Του Ferdinand.{{br}}Κάντε κλικ στο Αναβάθμιση για να διεκδικήσετε ακόμη πιο πολύτιμα έπαθλα από την ολοκλήρωση των Αποστολών Του Ferdinand."
+
+msgid "sacksTooltip/description/level3"
+msgstr "Θα λάβετε έναν {{@ style (color $color)}}Εξαιρετικό Σάκο{{/}} από την ολοκλήρωση μιας Αποστολής Του Ferdinand.{{br}}Κάντε κλικ στο Αναβάθμιση για να διεκδικήσετε ακόμη πιο πολύτιμα έπαθλα από την ολοκλήρωση των Αποστολών Του Ferdinand."
+
+msgid "sacksTooltip/description/level4"
+msgstr "Θα λάβετε έναν {{@ style (color $color)}}Καταπληκτικό Σάκο{{/}} από την ολοκλήρωση μιας Αποστολής Του Ferdinand.{{br}}Κάντε κλικ στο Αναβάθμιση για να διεκδικήσετε ακόμη πιο πολύτιμα έπαθλα από την ολοκλήρωση των Αποστολών Του Ferdinand."
+
+msgid "sacksTooltip/description/level5"
+msgstr "Θα λάβετε έναν {{@ style (color $color)}}Εκθαμβωτικό Σάκο{{/}} από την ολοκλήρωση μιας Αποστολής Του Ferdinand.{{br}}Αυτός ο Σάκος περιέχει τα πιο πολύτιμα έπαθλα που μπορείτε να κερδίσετε από την ολοκλήρωση των Αποστολών Του Ferdinand. Μάθετε περισσότερα από τις αναλυτικές πληροφορίες του Σάκου."
+
+msgid "sacksTooltip/title/level1"
+msgstr "Βασικός Σάκος"
+
+msgid "sacksTooltip/title/level2"
+msgstr "Αναβαθμισμένος Σάκος"
+
+msgid "sacksTooltip/title/level3"
+msgstr "Εξαιρετικός Σάκος"
+
+msgid "sacksTooltip/title/level4"
+msgstr "Καταπληκτικός Σάκος"
+
+msgid "sacksTooltip/title/level5"
+msgstr "Εκθαμβωτικός Σάκος"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "Μπορείτε να κερδίσετε Tokens ως έπαθλα από τις Προκλήσεις των Γιορτινών Επιχειρήσεων και από τα Επίπεδα Γιορτινής Ατμόσφαιρας."
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "Κανένα Διαθέσιμο Token"
+
+msgid "settings/Christmas"
+msgstr "Χριστούγεννα"
+
+msgid "settings/Fairytale"
+msgstr "Μαγικό Νέο Έτος"
+
+msgid "settings/NewYear"
+msgstr "Νέο Έτος"
+
+msgid "settings/Oriental"
+msgstr "Σεληνιακό Νέο Έτος"
+
+msgid "settings/asian"
+msgstr "Κινεζικό Νέο Έτος"
+
+msgid "settings/modernWestern"
+msgstr "Μοντέρνα Χριστούγεννα"
+
+msgid "settings/soviet"
+msgstr "Σοβιετικό Νέο Έτος"
+
+msgid "settings/traditionalWestern"
+msgstr "Παραδοσιακά Χριστούγεννα"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "{{@ style (color $color)}}{{count}}{{/}} γιορτινό πακέτο για σήμερα"
+msgstr[1] "{{@ style (color $color)}}{{count}}{{/}} γιορτινά πακέτα για σήμερα"
+msgstr[2] "{{@ style (color $color)}}{{count}}{{/}} γιορτινά πακέτα για σήμερα"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "Δεν μπορείτε να αγοράσετε περισσότερα από %(maxCount)s γιορτινά πακέτα μέσα σε 24 ώρες"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "Σήμερα είναι η τελευταία ημέρα της διοργάνωσης και έχετε ήδη παραλάβει όλα τα διαθέσιμα γιορτινά πακέτα."
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "Σήμερα έχετε ήδη παραλάβει %(maxCount)s γιορτινά πακέτα. Το όριο θα μηδενιστεί ξανά σε %(hours)s h : %(minutes)s min."
+
+msgid "shopOverlay/tooltip/title"
+msgstr "Αγορά Γιορτινών Πακέτων"
+
+msgid "slotLockedTooltip/caption"
+msgstr "Αυξήστε το Επίπεδο Διακόσμησης της συγκεκριμένης Ζώνης Διακόσμησης στο {{@ style (color $color)}}{{level}}{{/}} για να ξεκλειδώσετε αυτήν τη θέση."
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "Σφάλμα στη διεκδίκηση του δώρου. Η λειτουργία αυτή είναι προσωρινά μη διαθέσιμη."
+
+msgid "surpriseBanner/active/description"
+msgstr "Ένα δώρο είναι έτοιμο για παραλαβή"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "Ένα δώρο για σας προσεχώς"
+
+msgid "surpriseBanner/title"
+msgstr "Χο, χο, χο, Αρματιστές μου!"
+
+msgid "surpriseGift/primaryButton"
+msgstr "Προβολή στο Γκαράζ"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "Λάβατε +%(value)s%% μπόνους %(bonusName)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "στα credits"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "στα Free XP"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "στα Crew XP"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "στα Combat XP"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "Steve"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "Κερδίσατε Mastery Seal"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "Κερδίσατε %(count)s Mastery Seals"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "Κερδίσατε Challenge Seal"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "Κερδίσατε %(count)s Challenge Seals"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "Λάβατε Token Τερματικού Δώρων"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "Λάβατε Token Τερματικού Δώρων: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "Η Ειδική Αποστολή Του %(guest)s Ολοκληρώθηκε!"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "Ο Ferdinand ο γάτος είναι εδώ"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "Αξιοποιήστε το δώρο σας!"
+
+msgid "tabBar/Fair"
+msgstr "Εκθεσιακός Χώρος"
+
+msgid "tabBar/Fir"
+msgstr "Χριστουγεννιάτικο Δέντρο"
+
+msgid "tabBar/FriendFair"
+msgstr "Εκθεσιακός Χώρος"
+
+msgid "tabBar/FriendFir"
+msgstr "Χριστουγεννιάτικο Δέντρο"
+
+msgid "tabBar/FriendInstallation"
+msgstr "Εγκατάσταση"
+
+msgid "tabBar/FriendResources"
+msgstr "Πολύτιμα Υλικά"
+
+msgid "tabBar/FriendTown"
+msgstr "Εμφάνιση Χωριού"
+
+msgid "tabBar/Installation"
+msgstr "Εγκατάσταση"
+
+msgid "tabBar/Resources"
+msgstr "Πολύτιμα Υλικά"
+
+msgid "tabBar/Town"
+msgstr "Εμφάνιση Χωριού"
+
+msgid "tabBar/body/Fair"
+msgstr "Αναβαθμίστε τον Εκθεσιακό Χώρο για να αυξήσετε το Επίπεδο Γιορτινής Ατμόσφαιρας."
+
+msgid "tabBar/body/Fir"
+msgstr "Αναβαθμίστε το Χριστουγεννιάτικο Δέντρο για να αυξήσετε το Επίπεδο Γιορτινής Ατμόσφαιρας."
+
+msgid "tabBar/body/FriendFair"
+msgstr "Εκθεσιακός Χώρος διακοσμημένος από τον φίλο σας."
+
+msgid "tabBar/body/FriendFir"
+msgstr "Χριστουγεννιάτικο Δέντρο διακοσμημένο από τον φίλο σας."
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "Εγκατάσταση διακοσμημένη από τον φίλο σας."
+
+msgid "tabBar/body/FriendResources"
+msgstr "Συλλέξτε πολύτιμα υλικά από τα Χωριά των Καλύτερων Φίλων σας και κερδίστε έπαθλα."
+
+msgid "tabBar/body/FriendTown"
+msgstr "Προβολή των διακοσμημένων στοιχείων στο Χωριού του φίλου σας."
+
+msgid "tabBar/body/Installation"
+msgstr "Αναβαθμίστε την Εγκατάσταση για να αυξήσετε το Επίπεδο Γιορτινής Ατμόσφαιρας."
+
+msgid "tabBar/body/Resources"
+msgstr "Συλλέξτε πολύτιμα υλικά για να προοδεύσετε στις Γιορτινές Επιχειρήσεις."
+
+msgid "tabBar/body/Town"
+msgstr "Αναβαθμίστε τα στοιχεία που απαρτίζουν το Χωριό σας για να αυξήσετε το Επίπεδο Γιορτινής Ατμόσφαιρας."
+
+msgid "tabBar/body/guestA"
+msgstr "Ολοκληρώστε τις Ειδικές Αποστολές Του Steve για να κερδίσετε πολύτιμα έπαθλα, όπως μπόνους στα κέρδη σας από τις μάχες."
+
+msgid "tabBar/body/headquarters"
+msgstr "Στο Αρχηγείο θα βρείτε όλους τους επισκέπτες, καθώς και δώρα γι αυτούς."
+
+msgid "tabBar/body/sackOwner"
+msgstr "Ολοκληρώστε τις Αποστολές Του Ferdinand για περισσότερα έπαθλα."
+
+msgid "tabBar/body/tournament"
+msgstr "Ολοκληρώστε τις ειδικές αποστολές για να κερδίσετε πολύτιμα έπαθλα."
+
+msgid "tabBar/guestA"
+msgstr "Ειδικές Αποστολές"
+
+msgid "tabBar/headquarters"
+msgstr "Αρχηγείο"
+
+msgid "tabBar/previous"
+msgstr "Ιστορικό"
+
+msgid "tabBar/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "Ειδικές Αποστολές"
+
+msgid "tabBar/title/headquarters"
+msgstr "Αρχηγείο"
+
+msgid "tabBar/title/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/tournament"
+msgstr "Προκλήσεις Γιορτινών Επιχειρήσεων"
+
+msgid "tabBar/tournament"
+msgstr "Πρόκληση"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value)%"
+
+msgid "tankSlot/tooltip/description"
+msgstr "Μπορείτε να επιλέξετε οποιοδήποτε όχημα (εκτός Προνομιακών και Μισθωμένων οχημάτων) για την κάθε θέση. Η βαθμίδα των οχημάτων εξαρτάται από το Επίπεδο Γιορτινής Ατμόσφαιρας. Εσείς επιλέγετε τον τύπο του μπόνους της κάθε θέσης:"
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "στο Free Experience"
+
+msgid "tankSlot/tooltip/header"
+msgstr "Θέση Γιορτινών Επιχειρήσεων"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "Το μέγιστο μπόνους στα credits που επιτεύχθηκε στη διοργάνωση θα είναι ενεργό για τα οχήματα των Γιορτινών Επιχειρήσεων για συγκεκριμένο χρονικό διάστημα και μετά το τέλος της διοργάνωσης."
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "στο Crew Experience"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "στο Combat Experience"
+
+msgid "titles/friendHangar"
+msgstr "ΧΩΡΙΟ ΦΙΛΟΥ"
+
+msgid "titles/holidayOps"
+msgstr "ΓΙΟΡΤΙΝΕΣ ΕΠΙΧΕΙΡΗΣΕΙΣ"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "Αποκτήστε ένα τυχαίο στολίδι για το Χριστουγεννιάτικο Δέντρο, τον Εκθεσιακό Χώρο ή την Εγκατάσταση.\n\nΤα συγκεκριμένα διακοσμητικά στοιχεία δεν επηρεάζουν το Επίπεδο Γιορτινής Ατμόσφαιρας. Θα παραμείνουν στο Χωριό σας μέχρι τη λήξη της διοργάνωσης για να δημιουργήσουν ένα γιορτινό περιβάλλον."
+
+msgid "tooltip/randomHOToy/title"
+msgstr "Τυχαίο στολίδι"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "Αποκτήστε ένα τυχαίο στολίδι για το Χριστουγεννιάτικο Δέντρο στο Χωριό σας.\n\nΤα συγκεκριμένα διακοσμητικά στοιχεία δεν επηρεάζουν το Επίπεδο Γιορτινής Ατμόσφαιρας. Θα παραμείνουν στο Χωριό σας μέχρι τη λήξη της διοργάνωσης για να δημιουργήσουν ένα γιορτινό περιβάλλον."
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "Χρωματισμοί Δέντρου"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s%%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "ΠΡΟΒΟΛΗ ΠΕΡΙΣΣΟΤΕΡΩΝ"
+
+msgid "tournament/arrowButton/opened"
+msgstr "ΠΡΟΒΟΛΗ ΛΙΓΟΤΕΡΩΝ"
+
+msgid "tournament/backLabel"
+msgstr "ΣΤΗΝ ΠΡΟΚΛΗΣΗ"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "Επίπεδο Διακόσμησης"
+
+msgid "triggerHints/DecorationZones"
+msgstr "Αυξήστε Το Επίπεδο Της\nΖώνης Διακόσμησης"
+
+msgid "triggerHints/Marketplace"
+msgstr "Απεριόριστες\nΑγορές Πακέτων"
+
+msgid "triggerHints/Resources"
+msgstr "Συλλέξτε πολύτιμα υλικά!"
+
+msgid "triggerHints/guestA"
+msgstr "Ολοκληρώστε Τις Ειδικές Αποστολές!"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "Αυξήστε Το Επίπεδο Της\nΖώνης Διακόσμησης"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "Συλλέξτε πολύτιμα υλικά!"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "Ολοκληρώστε Τις Ειδικές Αποστολές!"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "Ολοκληρώστε αποστολές!"
+
+msgid "triggerHints/tournament"
+msgstr "Ολοκληρώστε αποστολές!"
+
+msgid "upgrade/title/fair"
+msgstr "Αυξήστε το Επίπεδο Εκθεσιακού Χώρου σε %(level)s"
+
+msgid "upgrade/title/fir"
+msgstr "Αυξήστε το Επίπεδο Χριστουγεννιάτικου Δέντρου σε %(level)s"
+
+msgid "upgrade/title/installation"
+msgstr "Αυξήστε το Επίπεδο Εγκατάστασης σε %(level)s"
+
+msgid "upgrade/title/notEnough"
+msgstr "Όχι Αρκετά Πολύτιμα Αγαθά"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "Προβολή/Απόκρυψη των καμουφλάζ Γιορτινών Επιχειρήσεων πάνω από τα ήδη υπάρχοντα στοιχεία προσαρμογής. Τα μπόνους κάλυψης δεν αθροίζονται."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "Προβολή/Απόκρυψη των καμουφλάζ Γιορτινών Επιχειρήσεων πάνω από τα ήδη υπάρχοντα στοιχεία προσαρμογής. Τα μπόνους κάλυψης δεν αθροίζονται."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "Τεχνοτροπία Γιορτινών Επιχειρήσεων"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "Τεχνοτροπία Γιορτινών Επιχειρήσεων"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "Κανένα κατάλληλο όχημα. Έχετε ήδη όλα τα οχήματα της Βαθμίδας {{level}} που μπορούν να ανακαλυφθούν."
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "Έθνος"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "Τύπος"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "Άκυρο"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "Επιλογή"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "Κανένα όχημα δεν πληροί τα κριτήρια αναζήτησης."
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "Επιλέξτε ένα όχημα της Βαθμίδας {{level}} για να εφαρμόσετε την {{@ style (color $color)}}έκπτωση {{discount}}%{{/}} στην αγορά του με credits. Στη λίστα δεν εμφανίζονται τα οχήματα που έχουν ήδη την ίδια ή μεγαλύτερη έκπτωση."
+
+msgid "vehicleDiscountPopover/title"
+msgstr "Επιλέξτε ένα όχημα Βαθμίδας {{level}}"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "Ο Κλάδος τεχνολογίας αυτού του οχήματος οδηγεί στο:"
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s%%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "Εσείς επιλέγετε τον τύπο του μπόνους της κάθε θέσης."
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "Στο Free Experience"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "Αυξήστε το Επίπεδο Γιορτινής Ατμόσφαιρας για να μπορείτε να επιλέξετε οχήματα μεγαλύτερης βαθμίδας στην κάθε θέση."
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "ή"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "Στο Crew Experience"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "Στο Combat Experience"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s–%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "Μπορείτε να επιλέξετε κάποιο όχημα των Βαθμίδων V–X σε αυτήν τη θέση. Η βαθμίδα του οχήματος εξαρτάται από το Επίπεδο Γιορτινής Ατμόσφαιρας."
+
+msgid "vehiclesView/subtitle"
+msgstr "Μπορείτε να επιλέξετε οποιοδήποτε όχημα (εκτός Προνομιακών & Μισθωμένων οχημάτων) για την κάθε θέση και να λαμβάνετε επιπλέον μπόνους στο κερδισμένο experience από Τυχαίες Μάχες. Τον τύπο του κερδισμένου experience τον επιλέγετε εσείς."
+
+msgid "vehiclesView/title"
+msgstr "Οχήματα Γιορτινών Επιχειρήσεων"
+
+msgid "widget/description"
+msgstr "Υπάρχουν 3 αντικείμενα διακόσμησης. Το κάθε αντικείμενο έχει 5 επίπεδα. Για να αυξήσετε το επίπεδο διακόσμησης του κάθε αντικειμένου, χρησιμοποιήστε {{@class $nowrap}}{{crystalIcon}}Κρυσταλλικό{{/}} Χαλαζία και {{@class $nowrap}}{{emeraldIcon}}Καθαρά{{/}} Σμαράγδια. Η αναβάθμιση των αντικειμένων διακόσμησης αυξάνει το Επίπεδο Γιορτινής Ατμόσφαιρας."
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "Μόνιμα ενεργό. Μπορεί να αυξηθεί ολοκληρώνοντας τις Ειδικές Αποστολές Του Steve."
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "Μπόνους Στα Credits"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "Ολοκληρώνοντας τις Ειδικές Αποστολές Του Steve, κερδίζετε μπόνους, τα οποία αυξάνουν τα κέρδη σας από την κάθε μάχη, αποφέροντας σε σας περισσότερα credits και έναν τύπο XP της επιλογής σας."
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "Μπόνους Στα Κέρδη"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "ή"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "Αναβαθμίστε τη Γιορτινή Ατμόσφαιρα στο {{@ style (color $color)}}Επίπεδο {{level}}{{/}}"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "Επιλέξτε {{@ style (color $color)}}ένα όχημα ίσης ή μικρότερης βαθμίδας {{/}} από το Επίπεδο Γιορτινής Ατμόσφαιρας."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "Στο Επίπεδο X της Γιορτινής Ατμόσφαιρας, τα μπόνους ισχύουν και για τα οχήματα της Βαθμίδας XI."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "Μπόνους Στα XP Μη Ενεργό"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "Το μπόνους αυτό δεν ισχύει για {{@ style (color $color)}}Προνομιακά{{/}} και {{@ style (color $color)}}μισθωμένα{{/}} οχήματα."
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "Ένα μπόνους για έναν τύπο experience της επιλογής σας."
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "Ενεργό εάν η βαθμίδα του οχήματος είναι ίση ή μικρότερη από το Επίπεδο της Γιορτινής Ατμόσφαιρας. Μπορεί να αυξηθεί ολοκληρώνοντας Ειδικές Αποστολές Του Steve."
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "Στο Επίπεδο X της Γιορτινής Ατμόσφαιρας, τα μπόνους ισχύουν και για τα οχήματα της Βαθμίδας XI."
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "Μπόνους στα XP"
+
+msgid "widget/menu/challenge/body"
+msgstr "Ολοκληρώστε τις Προκλήσεις Των Γιορτινών Επιχειρήσεων και τις Ειδικές Αποστολές Του Steve για να κερδίσετε πολύτιμα έπαθλα, όπως μπόνους στα κέρδη σας από τις μάχες."
+
+msgid "widget/menu/challenge/header"
+msgstr "Αποστολές"
+
+msgid "widget/menu/challenge/title"
+msgstr "ΑΠΟΣΤΟΛΕΣ"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "Παρακολουθήστε την πρόοδο των Καλύτερων Φίλων σας στην ολοκλήρωση των Ειδικών Αποστολών των Γιορτινών Επιχειρήσεων."
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "HQ Φίλου"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "HQ ΦΙΛΟΥ"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "Συλλέξτε πολύτιμα υλικά από τα Χωριά των Καλύτερων Φίλων σας και παρακολουθήστε την πρόοδό τους στη διοργάνωση."
+
+msgid "widget/menu/friendGlade/header"
+msgstr "Χωριό Φίλου"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "ΧΩΡΙΟ ΦΙΛΟΥ"
+
+msgid "widget/menu/friends/body"
+msgstr "Συλλέξτε πολύτιμα υλικά από τα Χωριά των Καλύτερων Φίλων σας και παρακολουθήστε την πρόοδό τους στη διοργάνωση."
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "Οι Επαφές είναι προσωρινά μη διαθέσιμες εξαιτίας τεχνικών προβλημάτων."
+
+msgid "widget/menu/friends/header"
+msgstr "Επαφές"
+
+msgid "widget/menu/friends/title"
+msgstr "ΕΠΑΦΕΣ"
+
+msgid "widget/menu/gift/title"
+msgstr "ΤΕΡΜΑΤΙΚΟ"
+
+msgid "widget/menu/glade/body"
+msgstr "Αναβαθμίστε τα στοιχεία που απαρτίζουν το Χωριό σας για να αυξήσετε το Επίπεδο Γιορτινής Ατμόσφαιρας."
+
+msgid "widget/menu/glade/header"
+msgstr "Χωριό"
+
+msgid "widget/menu/glade/title"
+msgstr "ΧΩΡΙΟ"
+
+msgid "widget/menu/info/body"
+msgstr "Αναλυτικές Πληροφορίες Γιορτινών Επιχειρήσεων."
+
+msgid "widget/menu/info/header"
+msgstr "Σχετικά Με Τη Διοργάνωση"
+
+msgid "widget/menu/marketplace/body"
+msgstr "Αγοράστε τα έπαθλα των περασμένων Γιορτινών Επιχειρήσεων."
+
+msgid "widget/menu/marketplace/header"
+msgstr "Εφοδιασμός Γιορτινών Επιχειρήσεων"
+
+msgid "widget/menu/marketplace/title"
+msgstr "ΕΦΟΔΙΑΣΜΟΣ"
+
+msgid "widget/menu/rewards/body"
+msgstr "Λίστα επάθλων ανά Επίπεδο Γιορτινής Ατμόσφαιρας."
+
+msgid "widget/menu/rewards/header"
+msgstr "Έπαθλα"
+
+msgid "widget/menu/rewards/title"
+msgstr "ΕΠΑΘΛΑ"
+
+msgid "widget/rewardsButton/label"
+msgstr "Έπαθλα Επιπέδου"
+
+msgid "widget/title"
+msgstr "Γιορτινή Ατμόσφαιρα"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "ΜΕΤΟΝΟΜΑΣΙΑ"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "Μπορείτε να επιλέξετε να αποθηκεύσετε ένα νέο όνομα για το Χωριό σας ή να αποθηκεύσετε το αρχικό όνομα."
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "Αλλαγή Ονόματος Χωριού"
+
+msgid "widgetTooltip/level"
+msgstr "Επίπεδο Ατμόσφαιρας"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints} – {finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "Πόντοι Γιορτινής Ατμόσφαιρας"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "Επίπεδο Γιορτινής Ατμόσφαιρας"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "Αυξήστε το Επίπεδο Γιορτινής Ατμόσφαιρας για να κερδίσετε πολύτιμα έπαθλα."

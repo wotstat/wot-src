@@ -2120,6 +2120,8 @@ RECORDS = (
  (
   b'singleAchievements', b'betaTester', b'p', b'B', 1),
  (
+  b'singleAchievements', b'16YearsOfService', b'p', b'B', 1),
+ (
   b'singleAchievements', b'15YearsOfService', b'p', b'B', 1),
  (
   b'singleAchievements', b'14YearsOfService', b'p', b'B', 1),
@@ -3664,6 +3666,10 @@ RECORDS = (
  (
   b'singleAchievements', b'NY26_CelebChallenge', b'p', b'B', 1),
  (
+  b'singleAchievements', b'HO27_AtmsphrLevel', b'p', b'B', 1),
+ (
+  b'singleAchievements', b'HO27_CelebChallenge', b'p', b'B', 1),
+ (
   b'singleAchievements', b'LunarNY2026CN', b'p', b'B', 1),
  (
   b'singleAchievements', b'wot16thAnniversary', b'p', b'B', 1),
@@ -3784,7 +3790,9 @@ RECORDS = (
  (
   b'singleAchievements', b'comp7_6_yearly_champion', b'p', b'B', 1),
  (
-  b'singleAchievements', b'comp7_6_yearly_legend', b'p', b'B', 1))
+  b'singleAchievements', b'comp7_6_yearly_legend', b'p', b'B', 1),
+ (
+  b'singleAchievements', b'grinch_medal_2027', b'p', b'B', 1))
 RECORD_INDICES = dict((rec[:2], idx) for idx, rec in enumerate(RECORDS))
 RECORD_DB_IDS = {(b'total', b'creationTime'): 68, 
    (b'total', b'lastBattleTime'): 7, 
@@ -5677,7 +5685,11 @@ RECORD_DB_IDS = {(b'total', b'creationTime'): 68,
    (b'singleAchievements', b'hw2026Medal_1'): 2173, 
    (b'singleAchievements', b'hw2026Medal_2'): 2174, 
    (b'singleAchievements', b'hw2026Medal_3'): 2175, 
-   (b'singleAchievements', b'FortRushMedal_2026'): 2176}
+   (b'singleAchievements', b'FortRushMedal_2026'): 2176, 
+   (b'singleAchievements', b'HO27_AtmsphrLevel'): 2177, 
+   (b'singleAchievements', b'HO27_CelebChallenge'): 2178, 
+   (b'singleAchievements', b'16YearsOfService'): 2179, 
+   (b'singleAchievements', b'grinch_medal_2027'): 2180}
 DB_ID_TO_RECORD = {value: key for key, value in viewitems(RECORD_DB_IDS)}
 RECORD_DB_IDS.update({(b'vehTypeFrags', b''): 863, 
    (b'a15x15Cut', b''): 864, 

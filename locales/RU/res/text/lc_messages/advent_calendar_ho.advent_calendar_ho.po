@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "bonusName/ny_gp"
+msgstr "Подарочные монеты"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Каждый день до {{date}} вы можете открывать окна Календаря за ресурсы и получать подарки. Последнее окно можно открыть\n31 декабря совершенно бесплатно."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Зарабатывайте ресурсы за выполнение задач, собирайте их в своём городке и городках избранных друзей, а также получайте из Больших коробок."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Недостаточно ресурсов"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Откройте оставшиеся окна Календаря за ресурсы «Новогоднего наступления» до {{date}}."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Добавлен жетон для терминала с подарками"
+
+msgid "notification/ny_gp/title"
+msgstr "Получены подарочные монеты"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D-объекты"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Случайный цвет Ели"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Кредиты"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Золото"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Машины VIII–X уровней"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Случайные ресурсы"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Премиум машина II–V уровня"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Солнечный янтарь"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Горный хрусталь"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Чистый изумруд"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Метеоритное железо"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Дни Танкового премиум аккаунта"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Случайное украшение"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "3D-стили для техники IX–Х уровней"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Большая Новогодняя коробка"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "КАЖДАЯ КОРОБКА СОДЕРЖИТ"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Шанс выпадения предметов из списка: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Откройте ещё {{@ style (color #FFE4C0)}}{{count}} окно Календаря{{/}}, чтобы получить этот подарок."
+msgstr[1] "Откройте ещё {{@ style (color #FFE4C0)}}{{count}} окна Календаря{{/}}, чтобы получить этот подарок."
+msgstr[2] "Откройте ещё {{@ style (color #FFE4C0)}}{{count}} окон Календаря{{/}}, чтобы получить этот подарок."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Вы не забрали подарок вовремя"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Ещё не получены"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Получите предыдущий подарок из прогрессии."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Получено"
+
+msgid "purchaseView/cancel"
+msgstr "Отменить"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Зарабатывайте ресурсы за выполнение задач,\nсобирайте их в своём городке и городках избранных друзей, а также получайте из Больших коробок."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Недостаточно ресурсов"
+
+msgid "purchaseView/open"
+msgstr "Открыть"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "К Коробкам"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Нажмите, чтобы перейти к Большим коробкам"
+
+msgid "server_error"
+msgstr "Операция временно недоступна по техническим причинам. Пожалуйста, повторите попытку позже."

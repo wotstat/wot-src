@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "bonusName/ny_gp"
+msgstr "Gift Coins"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Χρησιμοποιήστε πολύτιμα υλικά για να ανοίξετε καθημερινά πορτάκια δώρων, έως τις {{date}}.\nΤο τελευταίο πορτάκι στις 31 Δεκεμβρίου μπορείτε να το ανοίξετε δωρεάν."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Πολύτιμα υλικά των Γιορτινών Επιχειρήσεων βρίσκετε από την ολοκλήρωση αποστολών, από την καθημερινή συλλογή τους μέσα από το Χωριό σας και από τα Χωριά των φίλων σας, ή μέσα στα Μεγάλα Κοντέινερ."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Όχι Αρκετά Πολύτιμα Αγαθά"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Ανοίξτε έως τις {{date}} τα υπόλοιπα πορτάκια του Γιορτινού Ημερολογίου χρησιμοποιώντας πολύτιμα υλικά των Γιορτινών Επιχειρήσεων."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Λάβατε Token Τερματικού Δώρων"
+
+msgid "notification/ny_gp/title"
+msgstr "ΠΑΡΑΛΑΒΗ GIFT COINS"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "Προσαρτήματα 3D"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Τυχαίο χρώμα δέντρου"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Credits"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Gold"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Όχημα Βαθμίδας VIII–X"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Τυχαία Πολύτιμα Υλικά"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Προνομιακό Όχημα Βαθμίδας II–V"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Κίτρινο Κεχριμπάρι"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Κρυσταλλικός Χαλαζίας"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Καθαρό Σμαράγδι"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Μετεωρικός Σίδηρος"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Ημέρες Προνομιακού Λογαριασμού WoT"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Τυχαίο στολίδι"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "Τεχνοτροπίες 3D για οχήματα Βαθμίδας IX–X"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Μεγάλο Κοντέινερ Νέου Έτους"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "ΤΟ ΚΑΘΕ ΚΟΝΤΕΪΝΕΡ ΠΕΡΙΕΧΕΙ"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Πιθανότητα εύρεσης αντικειμένου της λίστας: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Ανοίξτε {{@ style (color #FFE4C0)}}ακόμη {{count}} πορτάκι{{/}} του Ημερολογίου για να λάβετε αυτό το δώρο."
+msgstr[1] "Ανοίξτε {{@ style (color #FFE4C0)}}ακόμη {{count}} πορτάκια{{/}} του Ημερολογίου για να λάβετε αυτό το δώρο."
+msgstr[2] "Ανοίξτε {{@ style (color #FFE4C0)}}ακόμη {{count}} πορτάκια{{/}} του Ημερολογίου για να λάβετε αυτό το δώρο."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Δεν διεκδικήθηκε στην ώρα του"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Δεν απονεμήθηκε"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Διεκδικήστε πρώτα το προηγούμενο δώρο για να το ξεκλειδώσετε."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Αποκτήθηκε"
+
+msgid "purchaseView/cancel"
+msgstr "Άκυρο"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Πολύτιμα υλικά των Γιορτινών Επιχειρήσεων βρίσκετε από την ολοκλήρωση αποστολών,\nαπό την καθημερινή συλλογή τους μέσα από το Χωριό σας και από τα Χωριά των φίλων σας, ή μέσα στα Μεγάλα Κουτιά."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Όχι Αρκετά Πολύτιμα Αγαθά"
+
+msgid "purchaseView/open"
+msgstr "Άνοιγμα"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Στα Κοντέινερ"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Κλικ για άνοιγμα των Μεγάλων Κοντέινερ."
+
+msgid "server_error"
+msgstr "Η λειτουργία αυτή δεν είναι διαθέσιμη προσωρινά για τεχνικούς λόγους. Προσπαθήστε ξανά αργότερα."

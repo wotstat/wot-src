@@ -139,6 +139,15 @@ msgstr "Присъжда се на играчи за техния безцене
 msgid "15YearsOfService_descr"
 msgstr "Вие сте в играта от %(regDate)s"
 
+msgid "16YearsOfService"
+msgstr "За 16 години служба"
+
+msgid "16YearsOfService_condition"
+msgstr "Присъжда се на играчи за техния безценен принос в развитието на World of Tanks."
+
+msgid "16YearsOfService_descr"
+msgstr "Вие сте в играта от %(regDate)s"
+
 msgid "BPReserveAchievement_4"
 msgstr "Резервно постижение БП 4"
 
@@ -933,6 +942,21 @@ msgstr "Изпълнихте всички мисии по време на акц
 
 msgid "HE17A3_notification"
 msgstr "Изпълнихте всички мисии по време на акцията за Хелоуин 2017 г.!"
+
+msgid "HO27_AtmsphrLevel"
+msgstr "Блясък и сияние"
+
+msgid "HO27_AtmsphrLevel_condition"
+msgstr "• Можете да подобрите празничната атмосфера, като повишите нивата на обектите във вашето село.\n• Присъжда се на всички играчи, които изпълнят съответното условие по време на Новогодишното настъпление 2027."
+
+msgid "HO27_AtmsphrLevel_descr"
+msgstr "Достигнете празнична атмосфера ниво X, като участвате в Новогодишното настъпление 2027."
+
+msgid "HO27_CelebChallenge"
+msgstr "Култова класика"
+
+msgid "HO27_CelebChallenge_descr"
+msgstr "Присъжда се за изпълнение на съответната мисия от Стив по време на Новогодишното настъпление 2027."
 
 msgid "LunarNY2026CN"
 msgstr "Благоприятна монета"
@@ -2271,6 +2295,15 @@ msgstr "Дава се на всички играчи, които изпълня�
 
 msgid "grinch_medal_2026_descr"
 msgstr "Завършете прогресията на режим \"Зимен щурм\"."
+
+msgid "grinch_medal_2027"
+msgstr "Празнична лудория"
+
+msgid "grinch_medal_2027_condition"
+msgstr "Дава се на всички играчи, които изпълнят необходимите условия в специалното игрово събитие."
+
+msgid "grinch_medal_2027_descr"
+msgstr "Завършете прогресията в режим Зимен щурм по време на \"Новогодишно настъпление 2027\"."
 
 msgid "guardsman"
 msgstr "Гвардеец %(rank)s"

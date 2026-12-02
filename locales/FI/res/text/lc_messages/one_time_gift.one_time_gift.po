@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "added/attachment"
+msgstr "Kolmiulotteisia lisävarusteita lisätty:"
+
+msgid "added/battle_bonus_x5"
+msgstr "x5 kokemustehtäviä lisätty: %(amount)s"
+
+msgid "added/credits"
+msgstr "Krediittejä: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Uudelleenkoulutuskäskyjä lisätty: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "x3 miehistökokemustehtäviä lisättyä: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Arvopaperit: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Valuuttoja lisätty:"
+
+msgid "added/emblem"
+msgstr "\"%(element_name)s\" -tunnus lisätty"
+
+msgid "added/equipment"
+msgstr "Varuste lisätty:"
+
+msgid "added/gold"
+msgstr "Kulta: %(amount)s"
+
+msgid "added/inscription"
+msgstr "\"%(element_name)s\" -kirjoitus -lisätty"
+
+msgid "added/medal"
+msgstr "\"%(element_name)s\" -mitali lisätty"
+
+msgid "added/pm_token"
+msgstr "Tehtäväsarja lisätty"
+
+msgid "added/premium"
+msgstr "WoT Premium-tilin päiviä lisätty: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Premium-vaunuja lisätty:"
+
+msgid "added/projectionDecal"
+msgstr "\"%(element_name)s\" -koriste lisätty"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (%(days)s päiväksi)"
+
+msgid "added/slots"
+msgstr "Paikkoja lisätty:"
+
+msgid "added/style"
+msgstr "Kaksiulotteinen \"%(element_name)s\" -tyyli lisätty"
+
+msgid "added/universalManual"
+msgstr "Yleisiä koulutusohjeita lisätty: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Vaunuja lisätty:"
+
+msgid "added/vehiclesRented"
+msgstr "Premium-vaunuja lisätty vuokralle:"
+
+msgid "addedCollector/badge"
+msgstr "%(element_name)s lisätty"
+
+msgid "addedCollector/medal"
+msgstr "\"%(element_name)s\" -mitali lisätty"
+
+msgid "addedCollector/stripe"
+msgstr "\"%(element_name)s\" -banneri lisätty"
+
+msgid "additionReward/title"
+msgstr "Myös saatu:"
+
+msgid "awardNameTemplate/badge"
+msgstr "\"{name}\""
+
+msgid "awardNameTemplate/medal"
+msgstr "Mitali: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Banneri: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Myös saatu:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Selvä!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Tehtäväsarja"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "PALKINTOJA SAATU!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Lisää palkintoja!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "BONUSPALKINTO"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}PREMIUM-VAUNUJA{gold_Close}&nbsp;SAATU!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Selvä!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Lisää palkintoja!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Lisää vaunuja!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Valitse toinen haara"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Kauppaan"
+
+msgid "awards/branchReward/title"
+msgstr "HAARA SAATU!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Selvä!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Lisää palkintoja!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "ONNEKSI OLKOON"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "OLET {gold_Open}KERÄILIJÄ!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Olet tutkinut ja ostanuit jokaisen tasojen VI–X vaunun – se on hurja temppu. Omistautumisesi ja intohimosi peliin ovat ihailtavia. Arvostuksemme osoituksena palkitsemme sinut \"Keräilijä\" -tittelillä. Kanna sitä ylpeydellä – olet ansainnut sen!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "VALITSE VASTAANOTETTAVA HAARA"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Haara:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Valitse kehityspuun haara, jonka saat"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Ota vastaan palkinto"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Kaikki tämän kansakunnan saatavilla olevat vaunut ovat jo tallissasi."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "OTA VASTAAN PALKINTO"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Klikkaa saadaksesi lisätietoa tapahtumasta"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Valitse myöhemmin"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Saat:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) vaunun"
+msgstr[1] "%(value) vaunua"
+msgstr[2] "%(value) vaunua"
+
+msgid "branchSelection/title"
+msgstr "Hyvin ansaitsemasi ilmainen haara"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Valitse toinen haara"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "HAARAN VALINTA"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Omistat jo kaikki vaunut listalta"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "VALITSE VASTAANOTETTAVA HAARA"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Varustelajitelma (%(count)s kappaletta)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Varustelajitelma:"
+
+msgid "introPage/button/confirm"
+msgstr "Ota vastaan palkinto"
+
+msgid "introPage/button/youtube"
+msgstr "Palkinnosta"
+
+msgid "introPage/content/section1/description"
+msgstr "Tasojen VI–X vaunut valitsemastasi haarasta tutkitaan ja annetaan tilillesi pois lukien ne, jotka jo omistat."
+
+msgid "introPage/content/section1/title"
+msgstr "Kehityspuun haara"
+
+msgid "introPage/content/section2/description"
+msgstr "Saat kaikki moduulit valitsemillesi vaunuille sekä anteliaan määrän taisteluresursseja."
+
+msgid "introPage/content/section2/title"
+msgstr "Valmiina taisteluun"
+
+msgid "introPage/content/section3/description"
+msgstr "Jos liityit peliin 3. joulukuuta jälkeen voit valita ylimääräisen haaran, jonka saat."
+
+msgid "introPage/content/section3/title"
+msgstr "Haara tulokkaille"
+
+msgid "introPage/deadline"
+msgstr "Lunasta palkinto %(datetime) mennessä"
+
+msgid "introPage/title"
+msgstr "WOT 2.0:n PALKINTO ON TAAS TÄÄLLÄ!"
+
+msgid "nations/china"
+msgstr "Kiina"
+
+msgid "nations/czech"
+msgstr "Tšekkoslovakia"
+
+msgid "nations/france"
+msgstr "Ranska"
+
+msgid "nations/germany"
+msgstr "Saksa"
+
+msgid "nations/italy"
+msgstr "Italia"
+
+msgid "nations/japan"
+msgstr "Japani"
+
+msgid "nations/poland"
+msgstr "Puola"
+
+msgid "nations/sweden"
+msgstr "Ruotsi"
+
+msgid "nations/uk"
+msgstr "Iso-Britannia"
+
+msgid "nations/usa"
+msgstr "Yhdysvallat"
+
+msgid "nations/ussr"
+msgstr "Neuvostoliitto"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Tätä vaunua ei voida saada tämän tapahtuman aikana"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Taso: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Ei saatavilla"
+
+msgid "notification/claimButton/text"
+msgstr "Ota vastaan palkinto"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Tämä ominaisuus ei ole saatavilla, kun olet osastossa, jonossa liittyäksesi taisteluun tai harjoitushuoneessa."
+
+msgid "notification/title"
+msgstr "Lunasta\nhyvin ansaittu ilmainen haarasi!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Selvä!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Kauppaan"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Vaihda polettisi palkintoihin kaupassa"
+
+msgid "rewardCompensation/subTitle"
+msgstr "ONNEKSI OLKOON"
+
+msgid "rewardCompensation/text"
+msgstr "Olet saavuttanut uskomattoman virstanpylvään keräämällä jokaisen tutkittavissa olevan tasojen VI–X vaunun. Omistautumisesi ja sitoutumisesi peliin tekevät sinusta todellisen World of Tanksin legendan. Kiitos, että olet osa yhteisöämme!"
+
+msgid "rewardCompensation/title"
+msgstr "VAIKUTTAVA SAAVUTUS"
+
+msgid "rewardReceived/title"
+msgstr "Palkinto vastaanotettu"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Peruuta"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Ota vastaan palkinto"
+
+msgid "selectionConfirm/description"
+msgstr "Et voi vaihtaa valintaasi vahvistamisen jälkeen"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Lunasta %(count) vaunu %(branchName) -haarasta?"
+msgstr[1] "Lunasta %(count) vaunua %(branchName) -haarasta?"
+msgstr[2] "Lunasta %(count) vaunua %(branchName) -haarasta?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} ovat jo tallissasi, etkä saa niitä tai hyvitystä niistä"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} on jo tallissasi, etkä saa sitä tai hyvitystä siitä"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Ilmainen kehityspuun haara"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Lisää kokonainen valitsemasi kansakunnan tason VI–X vaunujen haara talliisi täysin ilmaiseksi. Avaa polku entistäkin tehokkaampiin sotakoneisiin ilman tarvetta tutkia jokaista vaunua matkan varrelta!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Ilmainen kehityspuun haara"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Tehtävät{whiteSpanish_Close} ovat saatavilla {whiteSpanish_Open} %(day)s. %(month)s asti{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 henkilökohtaista reserviä"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 päivää WoT Premium-tiliä"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 tehtävää x3 miehistökokemukseen"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 tehtävää x5 kokemukseen"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Antaa pääsyn tehtäväsarjaan, jonka suorittamisesta saa lisäpalkintoja:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Tehtäväsarja"
+
+msgid "tooltips/event_banner/description"
+msgstr "Lunasta suurin palkinto WoTin historiassa, jos se jäi sinulta väliin päivityksen 2.0 aikana! Voit myös lunasta yhden kehityspuun haaran lisää ilmaiseksi osana hyvin ansaittua palkintoasi."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Tämä ominaisuus ei ole saatavilla, kun olet osastossa, jonossa liittyäksesi taisteluun, muokkaamassa vaunuasi tai harjoitushuoneessa."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Tapahtuma on saatavilla {{timer}} ajan"
+
+msgid "tooltips/event_banner/title"
+msgstr "WoT 2.0 -palkinto"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Tämän vuoden hyvin ansaittu palkinto tarjoilee kokonaisen kehityspuun haaran tasoilta VI–X, joka on saatavilla pelin seuraavaan päivitykseen asti."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Aikaa kehityspuun haaran lunastamiseen: {{timer}}"

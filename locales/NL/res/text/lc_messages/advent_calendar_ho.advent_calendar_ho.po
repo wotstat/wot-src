@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "bonusName/ny_gp"
+msgstr "Geschenkmunten"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Gebruik t/m {{date}} elke dag grondstoffen om deuren te openen en cadeaus te ontvangen. De laatste deur\nkun je op 31 december gratis openen."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Grondstoffen krijg je door missies te voltooien of grote dozen te openen, maar je kunt ze ook elke dag in je dorp en de dorpen van je beste vrienden inzamelen."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Niet genoeg grondstoffen"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Open uiterlijk {{date}} de resterende Adventkalender-deuren door Operatie Feestdagen-grondstoffen uit te geven."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Cadeau Terminal-token toegevoegd"
+
+msgid "notification/ny_gp/title"
+msgstr "Geschenkmunten toegevoegd"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D-attachments"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Willekeurige boomkleur"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Credits"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Goud"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Niveau VIII-X voertuig"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Willekeurige grondstoffen"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Niveau II–V Premium voertuig"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Warm amber"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Bergkristal"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Puur smaragd"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Meteoritisch ijzer"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Dagen WoT Premium account"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Willekeurige decoratie"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "3D-stijlen voor niveau IX–X voertuigen"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Grote Nieuwjaarsdoos"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "ELKE DOOS BEVAT"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Dropkans van items uit de lijst: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Open {{@ style (color #FFE4C0)}}nog {{count}} Adventkalender-deur{{/}} om dit cadeau te ontvangen."
+msgstr[1] "Open {{@ style (color #FFE4C0)}}nog {{count}} Adventkalender-deuren{{/}} om dit cadeau te ontvangen."
+msgstr[2] "Open {{@ style (color #FFE4C0)}}nog {{count}} Adventkalender-deuren{{/}} om dit cadeau te ontvangen."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Cadeau niet op tijd opgehaald"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Niet ontvangen"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Ontvang het vorige cadeau van de progressie om dit te ontgrendelen."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Ontvangen"
+
+msgid "purchaseView/cancel"
+msgstr "Annuleren"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Grondstoffen krijg je door missies te voltooien of grote dozen te openen,\nmaar je kunt ze ook elke dag in je dorp en de dorpen van je beste vrienden inzamelen."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Niet genoeg grondstoffen"
+
+msgid "purchaseView/open"
+msgstr "Openen"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Naar de dozen"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Klik om naar de grote dozen te gaan"
+
+msgid "server_error"
+msgstr "De operatie is vanwege technische redenen tijdelijk onbeschikbaar. Probeer het later alsjeblieft opnieuw."

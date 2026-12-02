@@ -178,11 +178,32 @@ msgstr "Nadogradite na\nWoT premium"
 msgid "premiumQuests/heading"
 msgstr "Premium zadaci"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Pričuva kredita"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Pričuva slobodnog iskustva"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Potrebno je premium vozilo razine X"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Zlatna pričuva"
+
+msgid "reserveStock/premiumRequired"
+msgstr "Potreban je WoT premium račun"
+
+msgid "reserveStock/reserveFull"
+msgstr "Pričuva je puna"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Privremeno nedostupno"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "Potreban je WoT Plus"
 
 msgid "temporarilyUnavailable"
 msgstr "Privremeno nedostupno"

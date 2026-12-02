@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Kredi ve Altın Yedekleri Açıldı!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Para Yedeği açık!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Müzayede"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Jetonlar alındı"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Hesaba geçen kredi"
+msgstr "Kazanılan kredi"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Tahvil alındı"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Yıl Dönümü Jetonları alındı"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Alınan Serbest Deneyim"
+msgstr "Kazanılan Serbest Deneyim"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Altın alındı"
+msgstr "Kazanılan altın"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Dönemimizin Kahramanı Ödülü"
@@ -2541,6 +2544,9 @@ msgstr "Kaleniz Tarafsızlık ilan etti.\nDiğer klanlar artık size saldıramaz
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s birim Endüstriyel Kaynak Komuta Merkezi deposuna eklendi."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Serbest Deneyim Yedeğiniz dolu. Daha fazla Serbest Deneyim biriktiremezsiniz"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Etkinliğe git"

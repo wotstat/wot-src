@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "Gjesten vil gjøre noe med enheten du brakte med deg."
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "En nydelig dekorasjon til din høystemte landsby."
+
+msgid "activityReward/tooltip/body/story"
+msgstr "En utrolig fortelling som Steve gleder seg over å dele med deg."
+
+msgid "activityReward/tooltip/header/action"
+msgstr "Action"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "Landsbydekorasjon"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "Fortelling"
+
+msgid "allTown/defaultHangar"
+msgstr "Bruk ressurser til å øke nivåene på juletreet, markedet og installasjoner."
+
+msgid "allTown/hello"
+msgstr "Velkommen!"
+
+msgid "allTown/maxLevel"
+msgstr "Landsbyen din har blitt oppgradert til det høyeste nivået. Kos deg med ren skjønnhet på skjermen din!"
+
+msgid "applyDiscountWindow/infoText"
+msgstr "Velg et kjøretøy på nivå %(level)s som du kan bruke en %(discount)s%% credit rabatt på. Listen viser ikke kjøretøy som allerede har lik eller større gjeldende rabatt."
+
+msgid "applyDiscountWindow/title"
+msgstr "Velg et kjøretøy på nivå %(level)s"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "TIL OPPDRAG"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "TIL OPPDRAG"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "TIL DINE VENNERS TORG"
+
+msgid "backButton/NyFriendsView"
+msgstr "TIL VENNER"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "TIL TERMINAL"
+
+msgid "backButton/NyGladeView"
+msgstr "TIL TORG"
+
+msgid "backButton/NyInfoView"
+msgstr "TIL EVENTET"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "TIL BUTIKKEN"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "TIL BELØNNINGER"
+
+msgid "backButton/capitalizedLabel"
+msgstr "Tilbake"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %(value)%"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "Tilpasningssettet til Ferdinand blir tilgjengelig i mindre enn 1 d, men inskripsjonene får du beholde!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "Tilpasningssettet til Ferdinand blir tilgjengelig i mindre enn 1 d, men dekalene får du beholde!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "Tilpasningssettet til Chaffee blir tilgjengelig i mindre enn 1 d, men 2D stilen får du beholde!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "Tilpasningssettet til Ferdinand blir tilgjengelig i mindre enn 1 d, men de andre godsakene får du beholde!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "Tilpasningssettet til Ferdinand blir tilgjengelig i {{daysCount}} dag, men inskripsjonene får du beholde!"
+msgstr[1] "Tilpasningssettet til Ferdinand blir tilgjengelig i {{daysCount}} dager, men inskripsjonene får du beholde!"
+msgstr[2] "Tilpasningssettet til Ferdinand blir tilgjengelig i {{daysCount}} dager, men inskripsjonene får du beholde!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "Tilpasningssettet til Ferdinand blir tilgjengelig i {{daysCount}} dag, men dekalene får du beholde!"
+msgstr[1] "Tilpasningssettet til Ferdinand blir tilgjengelig i {{daysCount}} dager, men dekalene får du beholde!"
+msgstr[2] "Tilpasningssettet til Ferdinand blir tilgjengelig i {{daysCount}} dager, men dekalene får du beholde!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "Tilpasningssettet til Ferdinand blir tilgjengelig i {{daysCount}} dag, men 2D stilen får du beholde!"
+msgstr[1] "Tilpasningssettet til Ferdinand blir tilgjengelig i {{daysCount}} dager, men 2D stilen får du beholde!"
+msgstr[2] "Tilpasningssettet til Ferdinand blir tilgjengelig i {{daysCount}} dager, men 2D stilen får du beholde!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "Tilpasningssettet til Ferdinand blir tilgjengelig i {{daysCount}} dag, men de andre godsakene får du beholde!"
+msgstr[1] "Tilpasningssettet til Ferdinand blir tilgjengelig i {{daysCount}} dager, men de andre godsakene får du beholde!"
+msgstr[2] "Tilpasningssettet til Ferdinand blir tilgjengelig i {{daysCount}} dager, men de andre godsakene får du beholde!"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "Forbedret tilpasningssett og {{amount}} inskripsjoner"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "Utmerket tilpasningssett og {{amount}} dekaler"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "Utrolig tilpasningssett og 2D stil"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "Utmerket tilpasningssett, 3D vedhengssett, 2D stil og mer!"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "Denne sekken er aktiv."
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "Basissekken slipper ett av følgende enheter:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "Hver forbedrede sekk slipper ett av følgende enheter:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "Hver utmerkede sekk slipper ett av følgende enheter:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "Hver utrolige sekk slipper ett av følgende enheter:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "Hver utmerkede sekk slipper ett av følgende enheter:"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "Basispakke"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "Forbedret pakke"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "Utmerket pakke"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "Utrolig pakke"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "Utmerket pakke"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "Kjøp den forbedrede pakken for å åpne for den utmerkede pakken."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "Kjøp den utmerkede pakken for å åpne for den utrolige pakken."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "Kjøp den utrolige pakken for å åpne for den utmerkede pakken."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "Kjøp forbedret pakke"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "Kjøp utmerket pakke"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "Kjøp en utrolig pakke"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "TIL OPPGAVER"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "Kjøp"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "Avbryt"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "Kjøpe enheten %(questId)s?"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "Pris:"
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "Til oppgaver"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "Aktivér"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "Avbryt"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "Aktivere {{@ style (color $color)}}{{percent}} % credit rabatt{{/}} på {{vehicleIcon}} {{vehicleName}}?"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "Tildelt for fullførelse av {{@ style (color $color)}}begge{{/}} oppdragene i et utfordringstrinn i i Høytidsoperasjoner."
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "Tildelt for fullførelse av {{@ style (color $color)}}ett{{/}} av to oppdrag i utfordringen for Høytidsoperasjoner."
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "Samle {{missionsAmount}} for å mestre utfordringen for Høytidsoperasjoner!"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "Samle for å rykke frem i utfordringen for Høytidsoperasjoner."
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "Mestringssegl"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "Utfordringssegl"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "Bekreftet!"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "Til stil"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "Belønninger mottatt for innsamling av ressurser fra bestevenner"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "Belønning mottatt for innsamling av ressurser fra bestevenner %(whiteSpanish_Open)s%(numberOfRewards)s ganger%(whiteSpanish_Close)s"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "GRATULERER!"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "TIL BELØNNINGER"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s ressurs"
+msgstr[1] "%(amount)s ressurser"
+msgstr[2] "%(amount)s ressurser"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "og"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "Påkrevet for {{@ style (color $color)}}{{level}}. nivå{{/}}: {{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "Du har nådd det høyeste nivået for markedet."
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "Du har nådd det høyeste nivået for juletreet."
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "Du har nådd det høyeste pyntenivået."
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "Gå til hovedkvartereret, fullfør oppdrag og kjendisens oppgaver og få belønninger.\n\nDu får økonomiske bonuser for å fullføre Steve sine oppgaver."
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "Forbedre markedet for å øke nivået på høytidsatmosfæren. For hvert nye markedsnivå åpnes en ny plassholder for markedet som du får nye dekorasjoner i."
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "Forbedre juletreet for å øke nivået på høytidsatmosfæren. For hvert nye nivå du når for juletreet, åpnes nye plassholdere for juletreet som du får nye dekorasjoner i (bortsatt fra plassholdere for farger)."
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "Forbedre dekorasjonen for å øke nivået på høytidsatmosfæren. For hvert nye dekorasjonsnivå åpnes en ny plassholder som du får nye dekorasjoner i."
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "Bruk ressurser til å fullføre oppdrag, øke nivåene på juletreet, pynten og markedet, samt utføre andre handlinger.{{br}}Du kan samle inn {{@ style (color $color)}} {{collectAmount}} ressurser {{/}}av hver type én gang om dagen.{{br}}Hvis du går glipp av én eller flere dager, vil du kunne samle inn {{@ style (color $color)}} {{collectAmountExtra}} ressurser{{/}} av hver type. Ressurser kompenseres kun for {{@ style (color $color)}}én {{/}}tapt dag."
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "Du har samlet alle tilgjengelige ressurser i landsbyen for i år!{{br}}Sjekk ut de andre måtene du kan få flere ressurser på."
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "Marked"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "Juletre"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "Pynt"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "Ressurser"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "HK"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "Steve sitt bosted"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "Nivå ikke nådd."
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "%(currentLvl)s. nivået av %(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "Tilgjengelig til samlingen"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "Samlet"
+
+msgid "customizations/inscription"
+msgstr "%(name)s inskripsjon"
+
+msgid "customizations/projectionDecal"
+msgstr "%(name)s dekal"
+
+msgid "customizations/style"
+msgstr "2D stilen %(name)s"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "Bekreftet!"
+
+msgid "dailyQuests/info/description"
+msgstr "I løpet av Høytidsoperasjoner får du {{@ style (color $color)}}tilfeldige {{/}}{{@ style (color $color)}}ressurser {{/}}{{@ style (color $color)}}for eventet {{/}}ved fullførelse av daglige standard- og bonusoppdrag, i tillegg til andre belønninger. Et standardoppdrag blir fast og tilgjengelig for fullførelse hver dag."
+
+msgid "dailyQuests/info/title"
+msgstr "Tilfeldige ressurser for daglige oppdrag"
+
+msgid "decorationTypes/air_balloon"
+msgstr "Varmeballonger"
+
+msgid "decorationTypes/attraction"
+msgstr "Tur"
+
+msgid "decorationTypes/ball"
+msgstr "Anheng"
+
+msgid "decorationTypes/bridge"
+msgstr "Stor viadukt"
+
+msgid "decorationTypes/castle"
+msgstr "Nebelburg"
+
+msgid "decorationTypes/color_fir"
+msgstr "Farge"
+
+msgid "decorationTypes/exposition"
+msgstr "Vitenskap og teknologi"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "Pariserhjul"
+
+msgid "decorationTypes/floor"
+msgstr "Gave"
+
+msgid "decorationTypes/garland_fair"
+msgstr "Krans: Marked"
+
+msgid "decorationTypes/garland_fir"
+msgstr "Krans: Juletre"
+
+msgid "decorationTypes/garland_installation"
+msgstr "Krans: Pynt"
+
+msgid "decorationTypes/gift"
+msgstr "Juletreduk"
+
+msgid "decorationTypes/ground_light"
+msgstr "Liten belysning"
+
+msgid "decorationTypes/hanging"
+msgstr "Anheng"
+
+msgid "decorationTypes/house_decoration"
+msgstr "Hus"
+
+msgid "decorationTypes/house_lamp"
+msgstr "Liten belysning"
+
+msgid "decorationTypes/kiosk"
+msgstr "Bu"
+
+msgid "decorationTypes/kitchen"
+msgstr "Kjøkken"
+
+msgid "decorationTypes/pavilion"
+msgstr "Lysthus"
+
+msgid "decorationTypes/pyro"
+msgstr "Pyroteknikk"
+
+msgid "decorationTypes/random"
+msgstr "Tilfeldig dekorasjonstype"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "Katteskål"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "Kattehatt"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "Katteseng"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "Katteleke"
+
+msgid "decorationTypes/sculpture"
+msgstr "Skulptur"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "Skulpturbelysning"
+
+msgid "decorationTypes/snow_item"
+msgstr "Snøskulptur"
+
+msgid "decorationTypes/snowman"
+msgstr "Snømann"
+
+msgid "decorationTypes/street_garland"
+msgstr "Eksterne kranser"
+
+msgid "decorationTypes/table"
+msgstr "Bord"
+
+msgid "decorationTypes/top"
+msgstr "Tretopper"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "ANHENG"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "JULETREDUK"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "KRANS"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "SMÅ LYSKILDER"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "KJØKKEN"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "Tilfeldig"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "SKULPTUR"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "SKULPTURBELYSNING"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "BORD"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "TREHATTER"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "EKSTERN KRANS"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "Farger påvirker ikke nivået for høytidsatmosfære."
+
+msgid "decorations/tooltip/notaffect"
+msgstr "Dekorasjoner påvirker ikke nivået for høytidsatmosfære."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "For å åpne denne enheten, kjøp den forbedrede pakken."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "For å åpne denne enheten, kjøp den fremragende pakken."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "For å åpne denne enheten, kjøp den utrolige pakken."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "For å åpne denne enheten, kjøp den utmerkede pakken."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "Denne leide enheten blir tilgjengelig i {{@ style (color $color)}} {{daysCount}} d{{/}}. Etter den spesifiserte perioden vil den bli fjernet fra kontoen din uten kompensasjon."
+msgstr[1] "Denne leide enheten blir tilgjengelig i {{@ style (color $color)}} {{daysCount}} d{{/}}. Etter den spesifiserte perioden vil den bli fjernet fra kontoen din uten kompensasjon."
+msgstr[2] "Denne leide enheten blir tilgjengelig i {{@ style (color $color)}} {{daysCount}} d{{/}}. Etter den spesifiserte perioden vil den bli fjernet fra kontoen din uten kompensasjon."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "Denne leide enheten blir tilgjengelig i {{@ style (color $color)}}i mindre enn d{{/}}. Etter den spesifiserte perioden vil den bli fjernet fra kontoen din uten kompensasjon."
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(decorationType)s fra %(setName)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "Mottatt fra adventskalenderen."
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "Mottatt fra store esker."
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "Mottatt ved å oppgradere julemarkedet."
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "Mottatt ved å oppgradere juletreet."
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "Mottatt ved å oppgradere julepynten."
+
+msgid "decorations/tooltip/source/guest"
+msgstr "Mottatt for fullførelse av bestemte oppgaver gitt av Steve."
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "Mottatt fra Ferdinand sine sekker."
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "Det kan fås fra adventskalenderen."
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "Det kan fås fra store esker og settes inn i alle korresponderende plassholdere."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "Denne fargen kan fås fra adventskalenderen."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "Farger til juletreet ditt kan fås fra store esker."
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "Øk nivået på dekorasjonssoner for å åpne nye plassholdere som du får dekorasjoner i. Bruk ren smaragd for å forbedre markedet."
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "Øk nivået på dekorasjonssoner for å åpne nye plassholdere der du får nye dekorasjoner, bortsett fra farger. Bruk steinkrystall for å forbedre juletreet."
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "Det kan fås for fullførelse av noen av Steve sine oppgaver."
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "Øk nivået på dekorasjonssoner for å åpne nye plassholdere som du får dekorasjoner i. Bruk steinkrystall og ren smaragd for å forbedre dekorasjonene."
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "Det kan fås fra Ferdinand sine sekker."
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "%(toyName)s ikke tilgjengelig nå"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "Dekorasjon utilgjengelig for øyeblikket"
+
+msgid "dialog/purchase/button/buy"
+msgstr "Kjøp"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "Få mer credits"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "Få mer gull"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "Kjøp er midlertidig utilgjengelig av tekniske årsaker. Prøv igjen senere."
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "Kjøp er midlertidig utilgjengelig"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "til credits"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "til fri erfaring"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "til besetningserfaring"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "til erfaringspoeng"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "Kontinuerlig bonus"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "Valgbare bonuser"
+
+msgid "economicBonuswidget/label/default"
+msgstr "TIL OPPGAVER"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "Øk høytidsatmosfære nivå for din landsby så får du verdifulle belønninger."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "Øk høytidsatmosfære nivå for din landsby så får du verdifulle belønninger."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "Høytidsatmosfære"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "Fortsett å fullføre Høytidsoperasjoner for enda flere belønninger!"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "Maksimal høytidsatmosfære"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "Fullfør oppdrag i Høytidsoperasjoner, samle ressurser og øk landsbyens høytidsatmosfære nivå for å motta verdifulle belønninger, event valuta og daglige bonuser. Du kan samle ressurser i din egen og dine bestevenners landsbyer, tjene dem i daglige oppdrag eller motta dem i store esker."
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "Eventet er tilgjengelig i"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "Høytidsoperasjoner"
+
+msgid "friends/backLabel"
+msgstr "TIL VENNELISTEN"
+
+msgid "friends/card/collect"
+msgstr "Samle ressurser fra venn"
+
+msgid "friends/card/empty/available"
+msgstr "Marker din bestevenn med en stjerne."
+
+msgid "friends/card/empty/cooldown"
+msgstr "Når tidtakeren stopper, vil du kunne legge til venner i vennelisten din."
+
+msgid "friends/card/empty/promo/description"
+msgstr "Du kan samle opptil %(value)s ressurser av hver type fra landsbyene deres hver dag."
+
+msgid "friends/card/empty/promo/title"
+msgstr "Legg til flere venner!"
+
+msgid "friends/card/moveToHangar"
+msgstr "Gå til venners landsbyer"
+
+msgid "friends/card/resourcesCollected"
+msgstr "Ressurser samlet av din venn"
+
+msgid "friends/card/visited"
+msgstr "Antall ganger de besøkte landsbyen din"
+
+msgid "friends/failure/message"
+msgstr "Feil ved oppdatering av listen over dine venners landsbyer. Vennligst gå til denne seksjonen på nytt eller prøv igjen senere dersom denne feilen oppstår igjen og igjen."
+
+msgid "friends/failure/title"
+msgstr "Feil ved oppdatering av listen"
+
+msgid "friends/glade/welcomeText"
+msgstr "Velkommen til {{@ style (color $color)}}{{friendName}} sin{{/}} landsby: {{@ style (color $color)}}{{hangarName}}{{/}}"
+
+msgid "friends/header/best"
+msgstr "Bestevenner: {{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}} / {{total}}"
+
+msgid "friends/header/friends"
+msgstr "Venner: {{amount}}"
+
+msgid "friends/hint"
+msgstr "Marker dine beste venner med {{icon}}. Du kan samle ressurser fra hver av dem én gang per dag og vennen din vil ikke tape noe. Listen over bestevenner kan endres."
+
+msgid "friends/info/banner"
+msgstr "Kun venner som har valgt navn for landsbyen sin og deltar i eventet Høytidsoperasjoner 2027 vises. Oppdatering av din venneliste kan ta opptil 30 minutter."
+
+msgid "friends/loading/message"
+msgstr "Oppdaterer vennelisten din..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "Dersom du likte å spille med en bestemt spiller, kan du legge dem til i vennelisten din fra skjermbildet for kampresultatene."
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "Du kan finne likesinnede spillere i klanen som du kan legge til i vennelisten din."
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "Venner bil hjelpe deg med å samle opptil %(value)s ressurser av hver type hver dag."
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "Dersom du liker å spille i en tropp med en annen spiller, kan du legge dem til i vennelisten din for å holde kontakten."
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "Du kan legge til en spiller i vennelisten din ved å søke på spillernavnet deres i spillet. Spillernavn kan finnes på sosiale medier eller i ulike fora."
+
+msgid "friends/noFriends/title/battle"
+msgstr "På skjermbildet for kampresultater"
+
+msgid "friends/noFriends/title/clan"
+msgstr "I klaner"
+
+msgid "friends/noFriends/title/common"
+msgstr "Finn vennene dine!"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "I tropper"
+
+msgid "friends/noFriends/title/social"
+msgstr "Fra sosiale medier"
+
+msgid "friends/search/backToList"
+msgstr "Tilbake til listen"
+
+msgid "friends/search/found"
+msgstr "Funnet: {{count}}"
+
+msgid "friends/search/notFound"
+msgstr "Venn med dette navnet ble ikke funnet."
+
+msgid "friends/search/placeholder"
+msgstr "Søk etter en venn"
+
+msgid "friends/title"
+msgstr "Samle ressurser fra venners landsbyer"
+
+msgid "friends/tooltip/clear"
+msgstr "Fjern"
+
+msgid "friends/tooltip/search"
+msgstr "Søk"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "Du kan samle flere ressurser fra hver av dine bestevenner én gang daglig.\n\nDette vil ikke redusere antall ressurser dine venner kan samle. Din liste med bestevenner kan endres."
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "Du kan kun gå til landsbyer hos venner som deltar i Høytidsoperasjoner.\n\nFor å delta i eventet må vennen din logge seg på i spillet og velge navn for sin landsby."
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "Du kan ikke markere mer enn {{@ style (color $color)}} {{count}} venner.{{/}}Avmarker en annen venn for å markere denne."
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "Du har samlet alle ressursene fra denne bestevennens landsby for i år."
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "Markeringen kan fjernes om {{timer}}"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "Marker en venn som en bestevenn."
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "Fjern fra bestevenner."
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "I kamp"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "Offline"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "Online"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "Du kan samle flere ressurser fra denne vennens landsby om {{timer}}"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "Steve sine\noppgaver"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "Utfordringer i\nHøytidoperasjoner"
+
+msgid "friendsChallenge/title"
+msgstr "{{@ style (color $color)}}{{friendName}} sin{{/}} fremgang i eventet"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "FÅ\nPOLLETTER"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "BRUK\nPOLLETTER"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "Gå til Kjøp"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "Det er mange ulike typer gaver. Lykke til!"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "KJØP MED"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "FLERE POLLETTER, FLERE GAVER!"
+
+msgid "giftMachine/error"
+msgstr "Feil"
+
+msgid "giftMachine/errorType"
+msgstr "Feil ved fullførelse av operasjonen."
+
+msgid "giftMachine/hint"
+msgstr "Dobbelklikk den røde knappen eller dobbeltrykk MELLOMROM for å hoppe over animeringen."
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "Få gaver"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "Tjen polletter"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "Klikk den runde røde knappen"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "TIL OPPGAVER"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "Fullfør alle Steve sine oppgaver"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "Nå høytidsatmosfære nivå&nbsp;{level}"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "VILKÅR VED KJØP AV POLLETTER"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "TIL LANDSBY"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "Du kan få polletter i belønning for fullførelse av utfordringsoppdrag i Høytidsoperasjoner og ved økning av nivåer for høytidsatmosfære i din landsby."
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "FÅ POLLETTER SOM BELØNNINGER"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}} Kamper med leiekjøretøy: {{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}} Leiedager: {{days}}"
+
+msgid "giftMachine/retry"
+msgstr "Klikk den runde røde knappen på nytt."
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "Fortsett"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "Tilbake til garasjen"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "Vis i garasjen"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s Leiekamper: %(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s Leiedager: %(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "Hver {{icon}} {{@ style (color $color)}}pollett{{/}} kan gi deg en av disse enhetene med følgende sannsynlighet:"
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "Bruk polletter til å aktivere gaveterminalen. Du får en gave per pollett."
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "Du kan få polletter i belønning for fullførelse av utfordringsoppdrag i Høytidsoperasjoner og ved økning av nivåer for høytidsatmosfære i din landsby."
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "Tilgjengelige polletter"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "Gaveterminalpollett"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "Kjøp"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "Avbryt"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "Kjøp er midlertidig utilgjengelig av tekniske årsaker. Prøv igjen senere."
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "Kjøp er midlertidig utilgjengelig"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "Kjøper..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "Feil ved kjøp. Prøv igjen senere."
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "Pris: {{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "Kjøpe {{@ style (color $color)}}{{amount}}{{/}} gaveterminalpollett?"
+msgstr[1] "Kjøpe {{@ style (color $color)}}{{amount}}{{/}} gaveterminalpolletter?"
+msgstr[2] "Kjøpe {{@ style (color $color)}}{{amount}}{{/}} gaveterminalpolletter?"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "Kjøp disse fritidsartiklene, så finner du kanskje din nye favoritthobby."
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "Kjøp denne kabelvognen for å gjøre landsbyen din enda mer magisk."
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "Kjøp denne dekorative broderirammen, perfekt for rolige vinterkvelder."
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "Kjøp denne selvlagede snømannen som en venn i høytiden til landsbyen din."
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "Kjøp denne esken med smakfulle detaljer for å komplettere ethvert antrekk."
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "Kjøp denne klassiske lekebilen: Den perfekte lille gaven til julestrømpen."
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "Kjøp denne høytids trikken for å gjøre landsbyen din enda mer magisk."
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "Kjøp disse klassiske snacksene fra byen for å få energi til en dag full av action."
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "Kjøp disse skulpturverktøyene og skap iskalde kunstverk."
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "Kjøp disse festlige lyslenkene for å gi landsbyen din en lun glød."
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "Kjøp dette byggesettet for å lage din egen høytidsminiatyr."
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "Kjøp dette pariserhjulet for å få den beste oversikten over din egen høytidslandsby."
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "Kjøp dette filmkameraet for å fange sesongens mest minneverdige øyeblikk."
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "Kjøp dette standup settet og begynn å øve på de kvikkeste replikkene dine."
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "Kjøp dette vannfargesettet og stig inn i den herlige kunstverdenen."
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "Kjøp disse uunnværlige etterforskningsverktøyene for å løse ethvert mysterium."
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "Kjøp disse vintageklærne og denne bærbare stereoen for å ta en nostalgisk tur tilbake i tid."
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "Kjøp dette leketoget og få landsbyen din i full fart inn i høytiden."
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "Kjøp dette kjemisettet og gjør deg klar for noen eksplosive eksperimenter."
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "Kjøp denne esken med smakfulle detaljer for å komplettere ethvert antrekk."
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "Yay! Gjesten din fikk den høyt skattede enheten."
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "Hobbyartikler"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "Tauvogn"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "Broderingsramme"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "Selvlaget snømann"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "Siste finpuss"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "Lekebil"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "Vintertrikk"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "Snacks fra byen"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "Isskulpturverktøy"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "Lyslenke"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "Miniatyrbygning"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "Pariserhjul"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "Filmkamera"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "Standup sett"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "Malingssaker"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "Etterforskningsverktøy"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "Gamle greier"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "Leketog"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "Kjemisett"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "Siste finpuss"
+
+msgid "hangarNameDialog/accept"
+msgstr "Lagre"
+
+msgid "hangarNameDialog/cancel"
+msgstr "Avbryt"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "Du vil ikke kunne endre navnet på landsbyen din senere. Lagre dette navnet?"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "Du vil ikke kunne endre navnet på landsbyen din senere. Lagre det originale navnet?"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "Tilfeldig"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "Lagre det originale"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "Lagre det nye"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "Du har ikke endret navnet på landsbyen din"
+
+msgid "hangarNameView/title"
+msgstr "Velg og lagre et nytt navn for landsbyen din eller lagre det opprinnelige navnet. Du kan ikke endre navnet senere, så velg med omhu!"
+
+msgid "hangarNameView/welcome/description"
+msgstr "Dette er navnet på landsbyen din. Du kan endre det senere."
+
+msgid "hangarNameView/welcome/title"
+msgstr "Velkommen!"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "%(name)s inskripsjon"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "Inskripsjoner"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "%(name)s dekal"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "Dekaler"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "%(name)s medalje"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "2D stilen %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "3D stilen %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "Fullførelse"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "Ett oppdrag"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "Mindre enn ett minutt"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s d %(hours)s t"
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s t %(minutes)s min"
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s min"
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "Alle belønningene mottatt."
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "Og {{count}} til"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "ANDRE BELØNNINGER"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "Velg et kjøretøy du kan kjøpe med rabatt."
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "FULLFØRTE\nOPPGAVER%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "ALLE OPPGAVENE\nFULLFØRES SEKVENSIELT"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "FULLFØR OPPDRAG I KJØRETØY PÅ NIVÅENE4–11\nI TILFELDIGE KAMPER."
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "Steve sine"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "Høytidsoperasjoner"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "oppgaver"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "Utfordring"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "Fullfør oppgaver for å samle hele settet med enheter til gjestene dine, og hør deres fascinerende fortellinger!"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "Steve sin\nutrolige historie"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "Vår gjest vil definitivt gjøre noe med tingen som hen får."
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "Action"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "Utrolige historier Steve gleder seg til å dele med deg."
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "Fortelling"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "Kontinuerlig bonus:"
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}} / {{totalValue}}%"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "Valgbare bonuser:"
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "Kjøp er midlertidig utilgjengelig av tekniske årsaker. Vi jobber med å fikse problemet. Prøv igjen senere."
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "til credits"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "til fri erfaring"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "til besetningserfaring"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "til erfaringspoeng"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "Økonomibonuser for fullførelse av denne oppgaven:"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "Bonuser"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "Den maksimale bonusen for fullførelse av %(questsValue)s Steve sine oppgaver"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "Kun to bonuser fungerer i kamp: Bonusen på credits er alltid aktivert, mens den andre bonusen på erfaringspoeng må bli manuelt {{@ style (color $color)}}valgt i garasjen{{/}}."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "Den valgte bonusen på erfaringspoeng gjelder for kjøretøy på samme nivå som nivået for høytidsatmosfære, i tillegg til alle kjøretøy på lavere nivåer. Bonusen gjelder ikke for leie- eller premiumkjøretøy."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "På høytidsatmosfære nivå 10, gjelder bonuser også for kjøretøy på nivå 11."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "Benyttelse av bonus"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "Maksimal bonus"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "Kjøp er midlertidig utilgjengelig"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "#1: Finn din lidenskap{{br}}Livet er en merkelig greie. Vi er bare her på denne gamle kloden, på vei gjennom verdensrommet i rasende fart. Ingenting gir egentlig mening, men likevel forventes det at vi skal finne en slags mening i all galskapen.{{br}}Så hva gjør vi? Jo, det er nettopp det som er så fint med det. Vi gjør akkurat det vi vil. Vi driver med sport. Vi maler. Vi samler på plater. Vi lager true crime serier og kjører virtuelle tanks. Vi gjør dumme ting som ikke betyr noe. Men hvis noe får deg til å føle deg levende, er det ikke dumt.{{br}}Finn det som får deg til å smile, og gjør det av hele ditt hjerte. Og ikke la noen fortelle deg at du er på feil sted."
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "#7: Følg årstidene{{br}}Noen ganger blir vi så oppslukt av alvorlige menneskelige bekymringer at vi glemmer verden rundt oss. I stedet for å følge årstidene prøver vi å løpe fra dem. Vi prøver å gjøre en million ting på én gang uten å stoppe opp og trekke pusten, selv når det er kaldt og mørkt ute.{{br}}Men hva gjør dyr om vinteren? De senker tempoet. De holder seg hjemme og sparer på kreftene. Forteller ikke det oss noe?{{br}}Vi trenger ikke alltid å haste av gårde overalt. Det kan gjøre godt å senke tempoet. Sett på en god film, sett deg med en koselig hobby eller spill litt Høytidsoperasjoenr. Noen ting kan vente til våren."
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "#8: Behold roen{{br}}Jeg er ikke noen stor superheltfyr. Det er ikke min greie. Men hvis det er én ting jeg vil kalle en superkraft i virkeligheten, så er det evnen til å beholde roen når alle rundt deg får panikk. Jeg skjønner det: Vi er irrasjonelle skapninger. Noen ganger tar følelsene overhånd. Men det trenger ikke alltid å være sånn.{{br}}Neste gang noen mister besinnelsen og skriker til deg at du må gjøre noe, ta bare et dypt pust. Ikke la panikken deres bli din. Gjør ting i ditt eget tempo. De synes kanskje du virker sprø; la dem synes det. Sannheten er at du kommer til å være den smarteste i rommet."
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "#9: Uttrykk deg selv{{br}}Jeg har alltid hatt respekt for folk som gjør sin egen greie. Den typen mennesker du ser gå nedover gata og tenker: \"Fy faen, ja!\"{{br}}Det du kjører bør også gjenspeile hvem du er. Det bør si noe om hvem du er og hva du står for. Det skjer så mye oppe i hodet ditt. Vær sprø. Vær litt på kanten. Gi tanksen din en tullete stil. Uttrykk deg selv på alle måter du kan. Ikke be om unnskyldning for å være deg selv.{{br}}Du bobler over av liv, personlighet og særpreg. Det ville være synd å holde alt skjult inni deg."
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "#10: Husk røttene dine{{br}}Du får velge mye her i livet. Venner, jobb, hvilke filmer du ser og hvilke spill du spiller. Men du kan ikke velge hvor du kommer fra. Og enten du liker det eller ikke, kan du flytte hjemmefra, men hjemstedet ditt forlater deg aldri helt.{{br}}Du bærer hjemstedet med deg overalt. Du kan befinne deg på den andre siden av kloden og likevel støte på små, teite ting som minner deg om det: Lukten av nytraktet kaffe fra en liten nærbutikk på hjørnet, et bakeri som selger glaserte smultringer, en bunke aviser ved en fortauskiosk.{{br}}Uansett hvor du ender opp, må du ikke glemme hvor du kommer fra."
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "#11: Skap din egen framtid{{br}}Hvor ser du deg selv om fem år? Det er et fryktelig spørsmål, jeg vet. Et sånt spørsmål du kanskje får på et jobbintervju for en jobb du ikke engang er sikker på at du vil ha. Men før eller siden må du ta stilling til det. Valgene vi tar i dag former hvem vi blir etter hvert.{{br}}Ikke heng deg opp i å få alt riktig på første forsøk, da kommer du til å drive deg selv til vanvidd. Men hør på en som har spilt roller der karakterene har tatt mange tvilsomme livsvalg: Du må leve med den du blir i framtiden. Da kan du like gjerne prøve å bli en person du kommer godt overens med."
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "#12: Regisser filmen om livet ditt{{br}}Liker du filmer? Flott, du er med i en. Bare at i denne filmen finnes det ikke noe manus du må følge og ingen klipper som fjerner delene du ikke liker.{{br}}Så du må improvisere. Det blir ikke alltid vakkert eller behagelig. Du ender opp med en blanding av sjangre: Litt action her, en dæsj komedie der. Forhåpentligvis litt romantikk også.{{br}}Men ikke glem at du har kreativ kontroll over dette. Begynner handlingen å bli kjedelig? Legg inn en overraskende vending og ta filmen i en ny retning. Det er du som bestemmer. Det finnes nytt materiale overalt rundt deg. Alt du trenger å gjøre er å gripe mulighetene."
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "#2: Gå helhjertet inn i det{{br}}Hør her, hvis du vil bli skikkelig god til noe må du være litt gal etter det. Du må bli helt oppslukt av det og virkelig bry deg om detaljene. Ser du for deg selv som standupkomiker? Øv på rutinen til du kan levere den i søvne. Liker du tanks? Ta en titt på pansringsinspeksjonen og nerd deg løs på vinkler for pansringsnormalisering.{{br}}Jeg mener det bare halvveis. Alt med måte, selvfølgelig. Men interessene dine er det som gjør deg til den du er. Så hvorfor ikke omfavne dem fullt ut? Jo stoltere du viser fram lidenskapene dine desto mer får du ut av dem."
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "#3: Ikke gå glipp av detaljene{{br}}Vi er ikke alle ment å bli programledere for true crime podkaster eller privatdetektiver som jobber med flere tiår gamle, uoppklarte saker. Jeg sier ikke at du skal finne fram forstørrelsesglasset og notatblokka og kaste deg hodestups ned i konspirasjonsteorienes kaninhull.{{br}}Men det er aldri dumt å prøve å gå litt mer systematisk til verks. Å roe ned og følge litt bedre med på detaljene du vanligvis overser. Ja, selv i kamp. Hold øynene åpne og vei alle bevisene før du trekker for mange konklusjoner. Du kan bli overrasket over hva du oppdager."
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "#4: Bevar ungdommen i ditt hjerte{{br}}Enten vi liker det eller ikke blir vi alle eldre. Men å bli eldre betyr ikke at du må bli gammel. Det vi likte å gjøre som barn er en så viktig del av livshistorien vår at det virker synd å bare gi slipp på det. Hvorfor skulle vi miste kontakten med vårt indre barn?{{br}}Det synes jeg ikke vi skal. Det finnes ingen aldersgrense for å være seg selv. Gjør det du elsker og kle deg som du vil. Ta opp igjen gamle hobbyer og prøv ting du aldri har prøvd før. Ikke vær redd for å virke litt tullete.{{br}}Alle som prøver å si at du må oppføre deg etter alderen din, kan dra til helvete. Du kommer uansett til å ha det morsommere enn dem."
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "#5: Slutt aldri å eksperimentere{{br}}Det er forunderlig hvordan vi alle er små forskere når vi er barn, ikke sant? Kjemisettene vi fikk hjemme var den perfekte måten å få utløp for vår naturlige nysgjerrighet på. Hva skjer hvis jeg blander dette med det? Hvordan kan jeg få denne greia til å eksplodere?{{br}}Når vi blir eldre lar vi den følelsen av undring og kunnskapstørst gå tapt. Men hva om vi ikke gjorde det?{{br}}Jeg mener ikke at du skal bli en gal vitenskapsmann og starte et bioteknologilaboratorium i garasjen. Bare vær nysgjerrig og ha et åpent sinn. Livet blir mye morsommere når du begynner å se hver dag som en mulighet til å lære noe nytt."
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "#6: Respekter ditt eget ansvar{{br}}Gjør det du elsker, og gjør det ofte. Men husk at livet dessverre ikke kan være lek og moro hele tiden. Det er ting du må følge opp og viktige beslutninger du må ta.{{br}}Det hjelper å kle seg deretter. En pen dress, et solid armbåndsur. En blomst i knapphullet for å tilføre litt klasse. Alt dette gir deg selvtilliten du trenger for å takle alt livet måtte by på.{{br}}Bare sørg for å finne en god balanse. Tull og tøys, spill spill og gled deg over de enkle tingene. Men vit også når du skal legge fra deg kontrolleren og gjøre noe seriøst."
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "Fullfør Steve sine oppgaver for å åpne opp fortellingen."
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "Neste belønninger:"
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "Et nytt par oppdrag blir tilgjengelig hver dag."
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "Belønninger blir avslørt etter at oppdragene blir tilgjengelige."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "Velg et utviklingsbart kjøretøy på nivå {{@ style (color $color)}}{{level}} {{/}}som du kan aktivere en {{@ style (color $color)}}{{discount}} {{/}}creditsrabatt for."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "Kjøretøyets pris i credits er redusert med {{@ style (color $color)}}{{discount}}{{/}}."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "Velg et utviklingsbart kjøretøy på nivå {{@ style (color $color)}}{{level}} {{/}}som du kan aktivere en {{@ style (color $color)}}{{discount}} {{/}}creditsrabatt for."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "Den aktiverte rabatten er permanent."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "Velg kjøretøy som du får rabatt på"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "Oppnådd rabatt: {{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "{{discount}} rabatt på kjøretøy på nivå {{tier}}"
+
+msgid "infoPage/description"
+msgstr "Høytidseventet i spillet avholdes fra {{fromDate}} til {{toDate}}. Samle ressurser for å dekorere og oppgradere din koselige landsby, fullfør daglige oppdrag og oppgaver fra Steve for å få et antall verdifulle belønninger, økning av dine økonomiske bonuser og besøk dine venners landsbyer."
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "Hver store eske kan inneholde premiumkjøretøy, 3D stiler, 3D vedheng eller andre verdifulle belønninger. De gir deg også gull og ressurser i gaver."
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "Hver store eske kan inneholde premiumkjøretøy, 3D stiler, 3D vedheng eller andre verdifulle belønninger. Store esker gir deg også ressurser i gave og noen andre nyttige enheter."
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "Tjen ressurser for fullførelse av daglige oppdrag, eller samle dem i landsbyen din og dine beste venners landsbyer. Ressurser kan også slippes fra store esker."
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "Ressurser kan brukes til forskjellige ting, inkludert oppgradering av landsbyen din, fullførelse av oppgavene fra gjestene dine samt å få økonomiske bonuser."
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "Åpne store esker og få verdifulle enheter"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "Få ressurser fra ulike kilder"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "Bruk høytidsvaluta: Ressurser"
+
+msgid "infoPage/toBuy"
+msgstr "Gå til Kjøp"
+
+msgid "infoPage/toPortal"
+msgstr "Detaljer om eventet"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "Gå til eventet"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "Til terminal"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "Til butikken"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "Til belønninger"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "Til Cat"
+
+msgid "levelUpView/additionalRewards"
+msgstr "Du fikk også:"
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "NIVÅER FOR HØYTIDSATMOSFÆRE ØKTE!"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "HØYESTE NIVÅ!"
+
+msgid "levelUpView/level"
+msgstr "NIVÅ %(level)s"
+
+msgid "levelUpView/okButton/default"
+msgstr "Bekreftet!"
+
+msgid "levelUpView/okButton/level1"
+msgstr "Til garasjen"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "Og %(count)s mer"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "Mottatt garasjeplass for kjøretøy på nivå {level} til Høytidsoperasjon"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "Butikken for Høytidsoperasjoner har blitt åpnet!"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "Fullfør Ferdinands oppdrag for å tjene ulike belønninger og kjøp Ferdinands pakker for å få enda bedre godsaker og spesialgaver til din kattevenn."
+
+msgid "levelUpView/rewards/level"
+msgstr "NIVÅ %(level)s"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "Katten Ferdinand"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "GAVER FOR {{level}}"
+
+msgid "levelUpView/rewards/title"
+msgstr "GRATULERER!"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "Øk nivået for høytidsatmosfære ved å oppgradere juletreet, markedet og pynten i landsbyen din. For å gjøre det, bruk ressurser som steinkrystall og ren smaragd."
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "Nivå for høytidsatmosfære ikke nådd"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "Rekrutt"
+
+msgid "levelsRewards/tankWoman"
+msgstr "Kvinnelig besetningsmedlem"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "Kjøretøy for høytidsoperasjoner"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)sx%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "x%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "En spesiell kontostatus som gir deg\nmer credits og erfaringspoeng, i tillegg til at det gir\nytterligere muligheter."
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "Dager med WoT premium konto: %(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "Konvertér ressursene du har, til de du har behov for."
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "Ressurskonverterer"
+
+msgid "marketplace/banner"
+msgstr "Det er ingen begrensninger på kjøp av pakker. Gå tilbake til sett fra tidligere år og skaff deg ekstra eksemplarer av favorittelementene dine for tilpasning!"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "Kjøpe \"%(name)s\"?"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "Kjøp"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "Avbryt"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "Totalt:"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "Kjøp er midlertidig utilgjengelig av tekniske årsaker. Prøv igjen senere."
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "Kjøp er midlertidig utilgjengelig"
+
+msgid "marketplace/kit/button/buy"
+msgstr "Kjøp"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "Til stil"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "Belønninger for å øke nivået på høytidsatmosfæren for %(year)s. Denne pakken kan inneholde en stil.\n\nRabatten ved førstegangskjøp avhenger av nivået for høytidsatmosfære du oppnådde under Høytidsoperasjoner %(year)s (bortsett fra 1. nivå)."
+
+msgid "marketplace/kit/description/Bro"
+msgstr "Belønninger for samling av ressurser i bestevenners landsbyer i %(year)s. Denne pakken kan inneholde en stil, dekal eller inskripsjon.\n\nDen gjeldende førstegangskjøpsrabatten avhenger av antall belønninger som allerede er mottatt."
+
+msgid "marketplace/kit/description/Cat"
+msgstr "Belønninger for fullførelse av Redshire Cats oppgaver i %(year)s. Denne pakken kan inneholde stiler, dekaler og inskripsjoner.\n\nDen gjeldende førstegangskjøpsrabatten avhenger av antall belønninger som allerede er mottatt."
+
+msgid "marketplace/kit/description/Dog"
+msgstr "Belønninger for åpning av Chaffees sekker i Høytidsoperasjoner %(year)s. Denne pakken kan inneholde en 2D stil, dekal eller inskripsjon.\n\nDen gjeldende førstegangskjøpsrabatten avhenger av antall belønninger som allerede er mottatt."
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "Belønninger for samling av ressurser i bestevenners landsbyer i %(year)s. Denne pakken kan inneholde en stil, dekal eller inskripsjon.\n\nDen gjeldende rabatten avhenger av antall belønninger som allerede er mottatt."
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "Belønninger for fremgangen i høytidspost %(year)s. Denne pakken kan inneholde stiler, dekaler og inskripsjoner.\n\nFørstegangskjøpsrabatten avhenger av antall tidligere mottatte belønninger."
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "Overraskelsesbelønning i Høytidsoperasjoner %(year)s. Inneholder en 2D stil."
+
+msgid "marketplace/kit/description/default"
+msgstr "Belønninger for fullførelse av en samling fra %(year)s. Denne pakken kan inneholder stiler, dekaler og inskripsjoner.\n\nFørstegangskjøpsrabatten avhenger av antall belønninger du tidligere har fått."
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "Stilpakken Box of Decorations"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "Chocolate Gift stilpakke"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "Snow Much Fun stilpakke"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "Høytiden er her"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "Manners Maketh Man stilpakke"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "From the Depths stilpakke"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "Spillkveld"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "Stilpakken Casual Paw Print"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "Box O'Cats stilpakke"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "Fluffball stilpakke"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "Paw-schach testen"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "Stilpakken Tempered Glass"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "Stilpakken Gingerbread Armor"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "Stilpakken \"G, Fis, E, D, C, H, A, G\""
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "Stilpakken Heat-Insulated Armor"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "On Guard stilpakke"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "Good Boy stilpakke"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "Pose full av bein"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "Stilpakken Heavy Present"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "Stilpakken Tangerhino"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "Stilpakken Birth Chart"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "Stilpakken Robot Camo"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "Stilpakken Forward to the Childhood"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "Stilpakken \"Unbent, UnBROken\""
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "Dekalen Christmas Tree Decoration"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "Dekalen Unbridled Joy"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "DEKALEN WONDERLAND"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "Stilpakken Bad Ace Tanker"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "Stilpakken Carpet Diem"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "Stilpakken Grainy Armor"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "Stilpakken Citrus"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "Stilpakken Sparkling Night"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "Stilpakken Sakura Blossom"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "Stilpakken Pandamagic"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "Stilpakken Adorarmor"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "Roll Into Christmas stilpakke"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "Festive Cheer stilpakke"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "Perfekt innpakket"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "Stilpakken Chinese New Year"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "Stilpakken Modern Christmas"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "Stilpakken Soviet New Year"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "Stilpakken Traditional Christmas"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "MOTTATT"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "Høytidsatmosfære nivå {{level}} \nkreves for kjøp"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "KJØPSMETODE"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "PAKKEINNHOLD"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "PRIS"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "Fremgang for høytidsatmosfæren 2023"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "Fremgang for høytidsatmosfæren 2024"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "Fremgang for høytidsatmosfæren 2025"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "Fremgang for høytidsatmosfæren 2026"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "Fremgang i bestevenner 2024"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "Fremgang i bestevenner 2025"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "Fremgang i bestevenner 2026"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "Redshire Cat oppgaver 2023"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "Redshire Cat oppgaver 2024"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "Redshire Cat oppgaver 2025"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "Redshire Cat oppgaver 2026"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "Julesamlingsalbum 2019"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "Julesamlingsalbum 2020"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "Julesamlingsalbum 2021"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "Julesamlingsalbum 2022"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "Chaffees oppdrag 2024"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "Chaffees oppdrag 2025"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "Chaffees oppdrag 2026"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "Magisk samlealbum 2019"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "Magisk samlealbum 2020"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "Magisk samlealbum 2021"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "Magisk samlealbum 2022"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "Fremgang i bestevenner 2023"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "Systemsamling som gir gaver 2022"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "Album med store dekorasjoner 2020"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "Album med store dekorasjoner 2021"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "Album med store dekorasjoner 2022"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "Nyttårssamlingsalbum 2019"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "Nyttårssamlingsalbum 2020"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "Nyttårssamlingsalbum 2021"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "Nyttårssamlingsalbum 2022"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "Månesamlingsalbum 2019"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "Månesamlingsalbum 2020"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "Månesamlingsalbum 2021"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "Månesamlingsalbum 2022"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "Spesialjulegave 2024"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "Spesialjulegave 2025"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "Spesialjulegave 2026"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "Kinesisk nyttårssamlingsalbum 2018"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "Moderne julesamlingsalbum 2018"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "Sovjetisk nyttårssamlingsalbum 2018"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "Tradisjonelt julesamlingsalbum 2018"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "Pakke ikke mottatt"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "Nå nivå {level} for høytidsatmosfære for å få tilgang til kjøp."
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "Fremgang for høytidsatmosfære"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "Fremgang i bestevenner"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "Redshire Cats oppgaver"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "Julesamlingsalbum"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "Chaffees oppdrag"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "Magisk samlealbum"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "Fremgang i bestevenner"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "System som gir gaver"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "Album med store dekorasjoner"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "Nyttårssamlingsalbum"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "Månesamlingsalbum"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "Spesialjulegave"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "Kinesisk nyttårssamlingsalbum"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "Moderne julesamlingsalbum"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "Sovjetisk nyttårssamlingsalbum"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "Tradisjonelt julesamlingsalbum"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "Det oppnådde nivået for høytidsatmosfære under Høytidsoperasjoner {{year}}: {{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "{{collectionName}} {{collectionYear}} belønninger mottatt: {{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "Dette kjøretøyet krever reparasjoner."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "Tilpasning av det valgte kjøretøyet er ikke tilgjengelig."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "Ikke tilgjengelig"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "Dette kjøretøyet er i kamp."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "Dette kjøretøyet er i en taktisk enhet."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "Ingen passende kjøretøy."
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "Ikke nok ressurser"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "Påkrevet:"
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "Samle ressurser i landsbyen din og fra dine beste venner, tjen dem i kamp og få dem i store esker."
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "Belønninger for samlinger fra 2021."
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "Belønninger for samlinger og høytidspost fra 2022."
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "Belønninger for fullførelse av eventfremgangen og innsamling av ressurser fra dine venner i Høytidsoperasjoner 2023."
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "Belønninger for fullførelse av eventfremgangen og innsamling av ressurser fra dine venner i Høytidsoperasjoner 2024."
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "Belønninger for fullførelse av eventfremgangen og innsamling av ressurser fra dine venner i Høytidsoperasjoner 2025."
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "Belønninger for fullførelse av eventfremgangen og innsamling av ressurser fra dine venner i Høytidsoperasjoner 2026."
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "Belønninger for samlinger fra 2018–2021."
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "Tilgjengelig for spillere etter å ha nådd høytidsatmosfære nivå {level} i løpet av eventet for Høytidsoperasjoner."
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "Du kan bruke ressursene fra tidligere eventer i butikken for Høytidsoperasjoner."
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "Spesialenheter i butikken for Høytidsoperasjoner"
+
+msgid "masteryProgression/counter/title"
+msgstr "MESTRING"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "Samle {{tokens}} mestringssegl for å få {{discount}} % rabatt på mestringsbelønningen."
+msgstr[1] "Samle {{tokens}} mestringssegl for å få {{discount}} % rabatt på mestringsbelønningen."
+msgstr[2] "Samle {{tokens}} mestringssegl for å få {{discount}} % rabatt på mestringsbelønningen."
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "Samle {{tokens}} mestringssegl for få få mestringsbelønningen gratis."
+msgstr[1] "Samle {{tokens}} mestringssegl for få få mestringsbelønningen gratis."
+msgstr[2] "Samle {{tokens}} mestringssegl for få få mestringsbelønningen gratis."
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "{{discount}} % rabatt"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "Rabatt"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "Detaljer"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "Chaffee må være i landsbyen din før du kan åpne ham opp som kjæledyr.\n\nOppgrader juletreet, markedet og installasjonen i landsbyen din og nå høytidsatmosfære nivå 2."
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "Chaffee er på vei"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "Freya"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "Eies"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "BEKREFTET!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "Avbryt"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "Få mer gull"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "Se på i hiet"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "Kjøp"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "Kjæledyr blir ikke med deg i kamp men gir garasjen din et personlig preg og nyttige økonomiske bonuser. Huskyen gir +10 % på credits tjent i hver kamp, opptil 10 ganger per dag."
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "Samle {{masterySealsForDiscount}} mestringssegl for å få en rabatt på kjøpet eller {{masterySealsCountForFree}} mestringssegl for å få kjæledyret helt gratis. Kjæledyret vil forbli i din garasje for alltid, selv etter at eventet avsluttes."
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "Samle {{masterySealsForDiscount}} mestringssegl for å få en rabatt på kjøpet eller {{masterySealsCountForFree}} mestringssegl for å få stilen helt gratis."
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "Samle {{masterySealsForDiscount}} mestringssegl for å få en rabatt på kjøpet eller {{masterySealsCountForFree}} mestringssegl for å få kjøretøyet helt gratis."
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "Husky"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "Samle mestringssegl"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "Mestringsbelønning"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "Et nytt kjæledyr til garasjen din"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "Kjøp er midlertidig utilgjengelig av tekniske årsaker. Prøv igjen senere."
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "Kjøp er midlertidig utilgjengelig"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "Tilbake til Festival Fair"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "Tilbake til juletreet"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "Tilbake til pynt"
+
+msgid "maxLevelReached/description"
+msgstr "I belønning har du fått dekorasjoner til din landsby. De skaper en hyggelig atmosfære og blir værende i landsbyen din frem til eventet er over."
+
+msgid "maxLevelReached/title/Fair"
+msgstr "Nivået for markedet økt til %(level)s. Du fikk %(toysCount)s dekorasjoner og ett stykke landskap."
+
+msgid "maxLevelReached/title/Fir"
+msgstr "Nivået for juletreet økt til %(level)s. Du fikk %(toysCount)s dekorasjoner og ett stykke landskap."
+
+msgid "maxLevelReached/title/Installation"
+msgstr "Nivået på pynt økt til %(level)s. Du fikk %(toysCount)s dekorasjoner og ett stykke landskap."
+
+msgid "menu/backToFriendsList"
+msgstr "TIL VENNELISTEN"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "Klikk for å gå tilbake til din venneliste."
+
+msgid "menu/close"
+msgstr "TIL GARASJEN"
+
+msgid "menu/closeTooltip"
+msgstr "Tilbake til garasjen"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "Slipprater"
+
+msgid "messages/quotes"
+msgstr "\"%(text)s\""
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "Navnet på landsbyen til din venn."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "Venner som besøker din landsby vil se det unike navnet gjennom hele eventet."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "Navnet på landsbyen din"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "Høytidsatmosfære nivå i din venns landsby"
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "Til eksteriør"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "Til garasjen"
+
+msgid "notification/attached3D/description"
+msgstr "Sjekk avdelingen for 3D vedheng i Eksteriør."
+
+msgid "notification/attached3D/subtitle"
+msgstr "%(rarity)s 3D VEDHENG"
+
+msgid "notification/cityNameChanged"
+msgstr "Navn på lansdsby lagret."
+
+msgid "notification/cityNameChanged/error"
+msgstr "Ikke i stand til å lagre navn på landsby. Prøv igjen senere."
+
+msgid "notification/cityNameChanged/header"
+msgstr "Gratulerer!"
+
+msgid "notification/finish"
+msgstr "Høytidsoppdrag avsluttet. Takk for at du deltok og vi sees på slagmarken!"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "Ressurser samlet fra %(friendName)s!"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "Feil ved fullførelse av operasjonen."
+
+msgid "notification/friendService/disabled"
+msgstr "Vennelisten er ikke tilgjengelig av tekniske årsaker."
+
+msgid "notification/friendService/requestError"
+msgstr "Feil ved fullførelse av operasjonen."
+
+msgid "notification/fullCityName"
+msgstr "%(description)s %(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "Du kan nå kjøpe gaveterminalpolletter."
+
+msgid "notification/giftMachine/available/button"
+msgstr "Til terminal"
+
+msgid "notification/giftMachine/available/header"
+msgstr "Gratulerer!"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "Nivåer for høytidsatmosfære nådd: %(level)s av %(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "Belønninger mottatt!"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "Operasjoner med esker er midlertidig opphevet."
+
+msgid "notification/lootBox/suspend/header"
+msgstr "OBS!"
+
+msgid "notification/marketplace/available/body"
+msgstr "Enheter er tilgjengelig for kjøp i butikken for Høytidsoperasjoner."
+
+msgid "notification/marketplace/available/button"
+msgstr "Gå til butikk"
+
+msgid "notification/marketplace/available/header"
+msgstr "Gratulerer!"
+
+msgid "notification/piggyBank/button/default"
+msgstr "Bekreftet!"
+
+msgid "notification/piggyBank/button/style"
+msgstr "Til stil"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "Til venner"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "Belønninger for bestevenner mottatt!"
+
+msgid "notification/piggyBank/title/single"
+msgstr "%(reward)s mottatt!"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "Til venner"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "Samle ressurser"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "Til ressurser"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "Legg til nye venner, og de vil dele sine ressurser med deg!"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "Du gikk glipp av en dag, så sørg for at du samler inn dobbelt så mange ressurser i dag!"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "Vil du få opptil {{@ style (color $color)}} {{resourcesCount}} ressurser {{/}} av hver type hver dag?"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "Samle {{@ style (color $color)}} {{resourcesCount}} ressurser{{/}} av hver type fra {{@ style (color $color)}}{{friendName}}!{{/}}"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "Samle {{@ style (color $color)}} {{resourcesCount}} ressurser{{/}} av hvert type!"
+
+msgid "notification/resume"
+msgstr "Høytidsoppdrag er aktivert igjen."
+
+msgid "notification/rewardsReminder"
+msgstr "Du har noen ubenyttede belønninger. Ikke glem å aktivere dem før midten av mars!"
+
+msgid "notification/suspend"
+msgstr "Høytidsoperasjoner er midlertidig suspendert."
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "Og %(amount)s mer"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "Gå til eventet"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "Nivå for høytidsatmosfære nådd: {{@ style (color $color)}}{{level}}{{/}} av {{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "Alle utfordringer i høytidoperasjoner fullført"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "Utfordringer i høytidoperasjoner fullført: {{@ style (color $color)}}{{completedAssignments}}{{/}} av {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "%(rarity)s 3D VEDHENG"
+
+msgid "notifications/challenge/label/discount"
+msgstr "Rabatt på kjøretøy på nivå %(level)s"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "Alle oppgaver gitt av {{guestName}} er fullført!"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "Steve sin"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "{{guestName}} Fullførte oppgaver: {{@ style (color $color)}}{{completedAssignments}}{{/}} av {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "Til esker"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "Juleesker mottatt!"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "Magiske esker mottatt!"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "Nyttårsesker mottatt!"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "Måneesker mottatt!"
+
+msgid "notifications/mastery/title"
+msgstr "Utfordring i høytidoperasjoner fullført for mestring"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "Ferdinands oppdrag {{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "Fullført: {{@ style (color $color)}}{{current}}{{/}} / {{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "Kos deg med gaven din: 3D vedheng og mer"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "Kos deg med gaven din: %(amount)s \"%(itemName)s\" inskripsjoner mottatt"
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "Kos deg med gaven din: %(amount)s \"%(itemName)s\" dekaler mottatt"
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "Kos deg med gaven din: 2D stilen \"%(itemName)s\" mottatt"
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "TIL FERDINAND"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "Kjøp pakker for å få forbedrede belønninger og enheter til Ferdinand."
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "Ferdinand er her med en overraskelse til deg!"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "Tilgjengelige polletter"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "Veksle polletter til belønninger i den spesielle gaveterminalen."
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "Tjen polletter ved å fullføre utfordringoppdrag i Høytidsoperasjoner eller ved å nå bestemte nivåer for høytidsatmosfære. Polletter benyttes til å aktivere gaveterminalen."
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "Gaveterminal"
+
+msgid "percentageValue/default"
+msgstr "%(value)s%"
+
+msgid "percentageValue/withMinus"
+msgstr "-{{value}}%"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s%"
+
+msgid "petRewardView/buttonAccept"
+msgstr "Bekreftet!"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "Gå til hiet"
+
+msgid "petRewardView/rewardDescription"
+msgstr "{{petName}} vil gi deg litt liv i garasjend in mellom kamper.\nFå ytterligere belønninger og tilgang til unike eventer!"
+
+msgid "petRewardView/title"
+msgstr "{{petName}} er her for å bli!"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "UTFORDRINGER I HØYTIDOPERASJONER"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "UTFORDRINGSOPPDRAG FULLFØRT"
+
+msgid "progress/default"
+msgstr "{{value}} / {{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "Gå til utfordring"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "Kjøp"
+
+msgid "promoInfo/text"
+msgstr "Fullfør utfordringer i høytidoperasjoner for å få {{petName}} som et permanent gratis tillegg i garasjen din, eller kjøp denne firbeinte vennen med gull. {{petName}} forblir hos deg også etter at eventet avsluttes."
+
+msgid "promoInfo/title"
+msgstr "Hvordan motta"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "Bruk polletter til å aktivere gaveterminalen. Du får en gave per pollett."
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "Økonomiske bonuser"
+
+msgid "randomResourceTooltip/description"
+msgstr "Bruk ressurser til å fullføre oppgaver du har fått fra gjestene dine, forbedre nivået for juletreet, pynt og markedet, og utfør andre handlinger."
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "{{@ style (color $color)}}{{value}} enheter {{/}}av en av følgende ressurser:"
+
+msgid "randomResourceTooltip/title"
+msgstr "Tilfeldig ressurs"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "Gjelder for hele besetningen. Når den blir studert, gir besetningsboka hvert besetningsmedlem 20 000 erfaringspoeng. Kan fås for fullførelse av oppdrag samt deltagelse i eventer i spillet."
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "Direktiver aktiveres for én kamp. De forbedrer allerede trente fordeler eller aktiverer de som ennå ikke er trent."
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "Gjelder for hele besetningen. Når den blir studert, gir besetningsboka hvert besetningsmedlem 100 000 erfaringspoeng. Kan fås for fullførelse av oppdrag samt deltagelse i eventer i spillet."
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "Direktiver forbedrer effekten av utstyr som er montert på et kjøretøy i én kamp."
+
+msgid "randomReward/description/randomHOToy"
+msgstr "Dekorasjoner påvirker ikke nivået for høytidsatmosfære. De blir hos deg til eventet er over og gjør landsbyen din fin og koselig."
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "Få et tilfeldig treningshefte til å trene besetningen raskere med"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "Få tilfeldige besetningsdirektiver"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "Få en tilfeldig treningsguide til å trene besetningen raskere med"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "Få tilfeldige utstyrsdirektiver"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "Få en tilfeldig dekorasjon til juletreet, markedet eller pyntingen"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "Tilfeldig treningsbok"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "Tilfeldig besetningsdirektiv"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "Tilfeldig treningsguide"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "Tilfeldig utstyrsdirektiv"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "Tilfeldig dekorasjon"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "Varm rav"
+
+msgid "resource/type/ny_crystal"
+msgstr "Steinkrystall"
+
+msgid "resource/type/ny_emerald"
+msgstr "Ren smaragd"
+
+msgid "resource/type/ny_iron"
+msgstr "Meteorittjern"
+
+msgid "resourceBox/label/multiple"
+msgstr "HENT BELØNNINGER"
+
+msgid "resourceBox/label/single"
+msgstr "HENT BELØNNING"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "Alle belønningene mottatt."
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "Du kan samle ressurser fra hver av dine %(friendsCount)s bestevenner én gang daglig. Dette reduserer ikke antall ressurser de kan samle i sine landsbyer."
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "Innsamling av ressurser"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "Klikk for å se belønninger"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "Du kan få belønninger når du samler ressurser i dine beste venners landsbyer."
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "Belønning mottatt for innsamling av ressurser fra bestevenner"
+
+msgid "resourceCollector/button/collect"
+msgstr "Samle ressurser"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "Marker som bestevenn"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "Til venner"
+
+msgid "resourceCollector/status/Available"
+msgstr "Samle {{@ style (color $color)}} {{collectAmount}} ressurser {{/}}av hver type fra dine venners landsbyer hver dag!"
+
+msgid "resourceCollector/status/Finished"
+msgstr "Du har samlet alle ressurser i denne bestevennens landsby for i år! Sjekk ut de andre måtene du kan få flere ressurser på."
+
+msgid "resourceCollector/status/Limit"
+msgstr "Du har allerede {{@ style (color $color)}}to bestevenner{{/}}. For å samle ressurser fra andre venner, markér dem som bestevenner i vennelisten din."
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "Du har overskredet grensen på for hvor mange du kan samle ytterligere ressurser fra i listen over {{@ style (color $color)}}bestevenner{{/}}. Du kan endre utvalget i vennelisten din om {{icon}}{{@ style (color $color)}}{{timer}}.{{/}}"
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "For å samle {{@ style (color $color)}} {{collectAmount}} ressurser{{/}} av hver type hver dag fra denne vennens landsby må du markere dem som en {{@ style (color $color)}}bestevenn.{{/}}"
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{icon}} Du kan samle {{@ style (color $color)}} {{collectAmount}} ressurser{{/}} av hver type fra dine bestevenners landsbyer om{{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/available"
+msgstr "Samle {{@ style (color $color)}} {{collectAmount}} ressurser{{/}} av hvert type!"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}} Dager med samling du har gått glipp av: {{skippedDays}}. I dag kan du samle din daglige mengde på {{@ style (color $color)}} {{collectAmount}} ressurser {{/}}og ytterligere {{@ style (color $color)}} {{collectAmountExtra}} ressurser {{/}}av hver type!"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{icon}} Du kan samle {{@ style (color $color)}} {{collectAmount}} ressurser {{/}}av hver type om {{@ style (color $color)}}{{timer}}.{{/}}"
+
+msgid "resourceCollector/status/finished"
+msgstr "Du har samlet alle tilgjengelige ressurser i landsbyen for i år! Sjekk ut de andre måtene du kan få flere ressurser på."
+
+msgid "resourceCollector/status/note"
+msgstr "Dette reduserer ikke antallet ressurser dine venner kan samle inn."
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "Du kan samle {{@ style (color $color)}} {{collectAmount}} ressurser{{/}} av hver type en gang per dag.{{br}}Dersom du går glipp av en eller flere dager vil du kunne samle {{@ style (color $color)}} {{collectAmountExtra}} ressurser{{/}} av hver type neste gang.{{br}}Ressursene blir kompensert med for kun {{@ style (color $color)}}èn{{/}} tapt dag."
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "Du har gått glipp av en eller flere dager og har ikke samlet ressurser. I dag kan du samle {{@ style (color $color)}} {{collectAmountExtra}} ressurser{{/}} av hver type.{{br}}Normalt antall per dag: {{@ style (color $color)}} {{collectAmount}} ressurser{{/}} av hver type."
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "Du kan samle {{@ style (color $color)}} {{collectAmount}} ressurser{{/}} av hver type en gang per dag.{{br}}Dersom du går glipp av en eller flere dager vil du kunne samle {{@ style (color $color)}} {{collectAmountExtra}} ressurser{{/}} av hver type neste gang.{{br}}Ressursene blir kompensert med for kun {{@ style (color $color)}}èn{{/}} tapt dag."
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "Du har samlet alle tilgjengelige ressurser i landsbyen for i år!{{br}}Sjekk ut de andre måtene du kan få flere ressurser på."
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "Vi jobber med å fikse feilen. Vennligst prøv igjen senere."
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "Innsamling av ressurser"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "Ressurser for tapte dager"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "Ressurser blir tilgjengelige om {{timer}}"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "Innsamling av ressurser"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "Ikke i stand til å samle inn"
+
+msgid "resourceListTooltip/title"
+msgstr "Hovedressurser etter type esker"
+
+msgid "resourceProgression/collectLabel"
+msgstr "Alle belønninger samlet"
+
+msgid "resourceProgression/finalLabel"
+msgstr "Alle belønninger mottatt"
+
+msgid "resourceProgression/label"
+msgstr "Ressursinnsamling fra bestevenner"
+
+msgid "resourceTooltip/available"
+msgstr "Tilgjengelig"
+
+msgid "resourceTooltip/description"
+msgstr "Samlet per dag"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "Bruk varm rav for å fullføre oppgaver."
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "Bruk steinkrystall til å øke nivåene på juletreet og pyntingen."
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "Bruk ren smaragd til å øke nivåene på markedet og pyntingen."
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "Bruk meteorittjern til å fullføre oppgaver."
+
+msgid "resourceTooltip/forShop/description"
+msgstr "En midlertidig valuta for Høytidsoperasjoner. Bruk ressurser for å fullføre oppgaver fra gjestene dine, øk nivåene på juletreet, pynt og markedet, i tillegg til å utføre andre handlinger."
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "Hver eske inneholder ressurser"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "Dersom du går glipp av en eller flere dager får du mer varm rav neste gang."
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "Dersom du går glipp av en eller flere dager får du mer steinkrystall neste gang."
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "Dersom du går glipp av en eller flere dager får du mer ren smaragd neste gang."
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "Dersom du går glipp av en eller flere dager får du mer meteorittjern neste gang."
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "Vi jobber med å fikse feilen. Vennligst prøv igjen senere."
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "Data ikke tilgjengelig"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "Konvertér"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "Avbryt"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "Denne handlingen er midlertidig utilgjengelig av tekniske årsaker. Vennligst prøv igjen senere."
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "Ikke i stand til å konvertere"
+
+msgid "resourcesConvertDialog/title"
+msgstr "Konvertere {{from}} til {{to}}?"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "Konvertér"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "Du spesifiserte en større mengde ressurser enn du har tilgjengelig."
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "Veklsignskurs: {{from}} til {{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "Spesifiser en verdi som er en {{@ style (color $color)}}multiplisering på {{multiple}} {{/}}for å få hele antallet av den påkrevde ressursen. Verdier som ikke multipliseres med {{multiple}} blir {{@ style (color $color)}}automatisk{{/}} avrundet ned."
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "Spesifiser en verdi som er en {{@ style (color $color)}}multiplisering på {{multiple}} {{/}}for å bruke det totale antallet av den påkrevde ressursen. Verdier som ikke multipliseres med {{multiple}} blir {{@ style (color $color)}}automatisk{{/}} avrundet ned."
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "Til store esker"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "Til daglige oppdrag"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "Samle ressurser i landsbyen din og fra dine beste venner, tjen dem i kamp og få dem i store esker."
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "Ikke nok ressurser"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "Du har allerede valgt utgangsressursen."
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "Ikke nok ressurser for veksling."
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "Fra"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "Til"
+
+msgid "resourcesConvertPopover/title"
+msgstr "Ressurskonverterer"
+
+msgid "reward/label/premiumDay"
+msgstr "Dag med WoT premiumkonto"
+
+msgid "reward/label/premiumDays"
+msgstr "Dager med premiumkonto: %(count)s"
+
+msgid "reward/tmanToken"
+msgstr "Besetningsmedlem \"%(name)s\""
+
+msgid "rewardKit/Christmas"
+msgstr "Jul"
+
+msgid "rewardKit/Fairytale"
+msgstr "Magisk"
+
+msgid "rewardKit/NewYear"
+msgstr "Nyttår"
+
+msgid "rewardKit/Oriental"
+msgstr "Måne"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "Kjøp og åpning er midlertidig utilgjengelig"
+
+msgid "rewardKit/buy"
+msgstr "Kjøp"
+
+msgid "rewardKit/get"
+msgstr "Få mer"
+
+msgid "rewardKit/name/premium"
+msgstr "Store esker"
+
+msgid "rewardKit/open"
+msgstr "Til esker"
+
+msgid "rewardKit/unavailable"
+msgstr "Midlertidig utilgjengelig"
+
+msgid "rewardKit/upper/get"
+msgstr "FÅ MER"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "Slår seg sammen med deg på {{@ style (color $color)}}høytidsatmosfære nivå 2{{/}}"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "Ferdinand gir deg sekker for å fullføre oppdragene hans. Du kan også kjøpe nye og bedre {{@ style (color $color)}}Ferdinands pakker{{/}} med forbedrede belønninger."
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "Kan finnes på hovedkvarteret"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "Kattevenn"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "Ferdinand"
+
+msgid "sackOwner/backLabel"
+msgstr "TIL FERDINAND"
+
+msgid "sackOwner/empty/button"
+msgstr "Til landsby"
+
+msgid "sackOwner/empty/description"
+msgstr "Nå høytidsatmosfære nivå 2 ved å oppgradere juletreet, julemarkedet og julepynten i landsbyen din. Så vil Ferdinand ankomme med oppdrag, belønninger og tilpasningselementer!"
+
+msgid "sackOwner/empty/title"
+msgstr "Ferdinand er på vei"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "Få en bedre sekk og åpne Ferdinands forbedrede pakke."
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "Få en fremragende sekk og åpne Ferdinands fremragende pakke."
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "Få en utrolig sekk og åpne Ferdinands utrolige pakke."
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "Få en utmerket sekk og åpne Ferdinands utmerkede pakke."
+
+msgid "sacksActionButtonWidget/title"
+msgstr "Flere belønninger fra Ferdinands oppdrag"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "{{missionsCompleted}} av {{missionsTotal}} av Ferdinand sine oppdrag er fullført.\nSjekk innom senere for mer."
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "Fullførte: {{missionsCompleted}}{{@ style (color $color)}}/{{missionsTotal}}{{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "Ferdinands oppdrag {{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr "Du får en {{@ style (color $color)}}basissekk{{/}} for fullførelse av Ferdinand sitt oppdrag.{{br}}Klikk Kjøp for å få mer verdifulle belønninger ved å fullføre et oppdrag for Ferdinand."
+
+msgid "sacksTooltip/description/level2"
+msgstr "Du får en {{@ style (color $color)}}forbedret sekk{{/}} for fullførelse av et av Ferdinand sine oppdrag.{{br}}Klikk Kjøp for å få mer verdifulle belønninger ved å fullføre et oppdrag for Ferdinand."
+
+msgid "sacksTooltip/description/level3"
+msgstr "Du får en {{@ style (color $color)}}fremragende sekk{{/}} for fullførelse av Ferdinand sitt oppdrag.{{br}}Klikk Kjøp for å få mer verdifulle belønninger ved å fullføre et oppdrag for Ferdinand."
+
+msgid "sacksTooltip/description/level4"
+msgstr "Du får en {{@ style (color $color)}}utrolig sekk{{/}} for fullførelse av Ferdinand sitt oppdrag.{{br}}Klikk Kjøp for å få mer verdifulle belønninger ved å fullføre et oppdrag for Ferdinand."
+
+msgid "sacksTooltip/description/level5"
+msgstr "Du får en {{@ style (color $color)}}utmerket sekk{{/}} for fullførelse av Chaffee sitt oppdrag.{{br}}Denne sekken inneholder den mest verdifulle belønningen ved å fullføre et oppdrag for Chaffee. For å lære mer om dem, klikk på informasjonsknappen for Sekk."
+
+msgid "sacksTooltip/title/level1"
+msgstr "Basissekk"
+
+msgid "sacksTooltip/title/level2"
+msgstr "Bedre sekk"
+
+msgid "sacksTooltip/title/level3"
+msgstr "Utmerket sekk"
+
+msgid "sacksTooltip/title/level4"
+msgstr "Utrolig sekk"
+
+msgid "sacksTooltip/title/level5"
+msgstr "Utmerket sekk"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "Du kan få polletter i belønning for fullførelse av utfordringsoppdrag i Høytidsoperasjoner og ved økning av nivåer for høytidsatmosfære i din landsby."
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "Ingen tilgjengelige polletter"
+
+msgid "settings/Christmas"
+msgstr "Jul"
+
+msgid "settings/Fairytale"
+msgstr "Magisk nyttår"
+
+msgid "settings/NewYear"
+msgstr "Nyttår"
+
+msgid "settings/Oriental"
+msgstr "Månenyttår"
+
+msgid "settings/asian"
+msgstr "Kinesisk nyttår"
+
+msgid "settings/modernWestern"
+msgstr "Moderne jul"
+
+msgid "settings/soviet"
+msgstr "Sovjetisk nyttår"
+
+msgid "settings/traditionalWestern"
+msgstr "Tradisjonell jul"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "{{@ style (color $color)}}{{count}}{{/}}tilgjengelig høytidspakke i dag"
+msgstr[1] "{{@ style (color $color)}}{{count}}{{/}}tilgjengelige høytidspakker i dag"
+msgstr[2] "{{@ style (color $color)}}{{count}}{{/}}tilgjengelige høytidspakker i dag"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "Du kan ikke kjøpe mer enn %(maxCount)s høytidspakker i løpet av 24 timer"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "I dag er eventets siste dag—du har allerede fått alle de tilgjengelige høytidspakkene."
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "Du har allerede fått %(maxCount)s høytidspakker i dag. Begrensingen nullstilles om %(hours)s t og %(minutes)s min."
+
+msgid "shopOverlay/tooltip/title"
+msgstr "Kjøp av høytidspakke"
+
+msgid "slotLockedTooltip/caption"
+msgstr "Oppgrader denne dekorasjonssonerdekorasjonssonen til {{@ style (color $color)}}{{level}}. nivå {{/}}for å åpne denne plassholderen."
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "Feil ved henting av gave. Operasjonen er midlertidig utilgjengelig."
+
+msgid "surpriseBanner/active/description"
+msgstr "En gave er klar til å bli hentet"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "En gave kommer snart"
+
+msgid "surpriseBanner/title"
+msgstr "Ho, ho, ho, kommandører!"
+
+msgid "surpriseGift/primaryButton"
+msgstr "Vis i garasjen"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "+%(value)s%% bonus %(bonusName)s lagt til"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "til credits"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "til fri erfaring"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "til besetningserfaring"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "til erfaringspoeng"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "Steve sin"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "Mestringssegl lagt til"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "Mestringssegl lagt til %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "Utfordringssegl lagt til"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "Utfordringssegl lagt til %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "Gaveterminalpollett lagt til"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "Gaveterminalpollett lagt til: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "%(guest)s oppgave utført!"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "Ferdinand the Cat har ankommet"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "Kos deg med gaven!"
+
+msgid "tabBar/Fair"
+msgstr "Marked"
+
+msgid "tabBar/Fir"
+msgstr "Juletre"
+
+msgid "tabBar/FriendFair"
+msgstr "Marked"
+
+msgid "tabBar/FriendFir"
+msgstr "Juletre"
+
+msgid "tabBar/FriendInstallation"
+msgstr "Pynt"
+
+msgid "tabBar/FriendResources"
+msgstr "Ressurser"
+
+msgid "tabBar/FriendTown"
+msgstr "Oversikt over landsbyen"
+
+msgid "tabBar/Installation"
+msgstr "Pynt"
+
+msgid "tabBar/Resources"
+msgstr "Ressurser"
+
+msgid "tabBar/Town"
+msgstr "Oversikt over landsbyen"
+
+msgid "tabBar/body/Fair"
+msgstr "Forbedre markedet for å øke nivået for høytidsatmosfære."
+
+msgid "tabBar/body/Fir"
+msgstr "Forbedre juletreet for å øke nivået for høytidsatmosfære."
+
+msgid "tabBar/body/FriendFair"
+msgstr "Markedet dekorert av din venn."
+
+msgid "tabBar/body/FriendFir"
+msgstr "Juletreet dekorert av din venn."
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "Pynten dekorert av din venn."
+
+msgid "tabBar/body/FriendResources"
+msgstr "Samle ressurser i dine bestevenners landsbyer og få belønninger."
+
+msgid "tabBar/body/FriendTown"
+msgstr "En oversikt over de dekorerte objektene i din bestevenns landsby."
+
+msgid "tabBar/body/Installation"
+msgstr "Forbedre pynt for å øke nivået for høytidsatmosfære."
+
+msgid "tabBar/body/Resources"
+msgstr "Samle ressurser for å få fremgang i Høytidsoperasjoner."
+
+msgid "tabBar/body/Town"
+msgstr "Forbedre objektene i landsbyen din for å øke nivået for høytidsatmosfære."
+
+msgid "tabBar/body/guestA"
+msgstr "Fullfør Steve sine oppgaver for å få belønninger, inkludert økonomiske bonuser."
+
+msgid "tabBar/body/headquarters"
+msgstr "I hovedkvarteret finner du alle gjestene, i tillegg til gavene de har fått."
+
+msgid "tabBar/body/sackOwner"
+msgstr "Fullfør Ferdinands oppdrag for å få flere belønninger."
+
+msgid "tabBar/body/tournament"
+msgstr "Fullfør spesialoppdrag og få verdifulle belønninger."
+
+msgid "tabBar/guestA"
+msgstr "Oppgaver"
+
+msgid "tabBar/headquarters"
+msgstr "HK"
+
+msgid "tabBar/previous"
+msgstr "Resultat"
+
+msgid "tabBar/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "Oppgaver"
+
+msgid "tabBar/title/headquarters"
+msgstr "Hovedkvarter"
+
+msgid "tabBar/title/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/tournament"
+msgstr "Utfordringer i Høytidsoperasjoner"
+
+msgid "tabBar/tournament"
+msgstr "Utfordring"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value)%"
+
+msgid "tankSlot/tooltip/description"
+msgstr "Du kan velge et kjøretøy på nivå 5–10 (bortsett fra premium- og leiekjøretøy) til plassen. Kjøretøynivået avhenger av nivået på høytidsatmosfæren. Bonusen for hver plass med et kjøretøy velges manuelt:"
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "til fri erfaring"
+
+msgid "tankSlot/tooltip/header"
+msgstr "Plasser til høytidsoperasjoner"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "Den maksimale bonusen på credits aktivert i løpet av eventet vil bli fortsette å være virksom for Høytidsoperasjoner i en viss tid etter at eventet er ferdig."
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "på besetningserfaring"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "til erfaringspoeng"
+
+msgid "titles/friendHangar"
+msgstr "VENNERS LANDSBY"
+
+msgid "titles/holidayOps"
+msgstr "HØYTIDSOPERASJONER"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "Få en tilfeldig dekorasjon til juletreet, markedet eller installasjonen.\n\nDekorasjoner påvirker ikke høytidsatmosfære nivået. De blir hos deg til eventet er ferdig og gjør landsbyen din varm og hyggelig."
+
+msgid "tooltip/randomHOToy/title"
+msgstr "Tilfeldig dekorasjon"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "Få en tilfeldig utsmykning til juletreet ditt i landsbyen din.\n\nDekorasjoner påvirker ikke høytidsatmosfære nivået. De blir hos deg til eventet er ferdig og gjør landsbyen din varm og hyggelig."
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "Tre farger"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s%%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "SE MER"
+
+msgid "tournament/arrowButton/opened"
+msgstr "SE MINDRE"
+
+msgid "tournament/backLabel"
+msgstr "TIL UTFORDRING"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "Dekorasjonsnivå"
+
+msgid "triggerHints/DecorationZones"
+msgstr "Øk nivået på\ndekorasjonssonen!"
+
+msgid "triggerHints/Marketplace"
+msgstr "Ubegrenset pakke\nKjøp tilgjengelig"
+
+msgid "triggerHints/Resources"
+msgstr "Samle ressurser!"
+
+msgid "triggerHints/guestA"
+msgstr "Fullfør oppgaver!"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "Øk nivået på\ndekorasjonssonen!"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "Samle ressurser!"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "Fullfør oppgaver!"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "Fullfør oppdrag!"
+
+msgid "triggerHints/tournament"
+msgstr "Fullfør oppdrag!"
+
+msgid "upgrade/title/fair"
+msgstr "Øk nivået på markedet til %(level)s"
+
+msgid "upgrade/title/fir"
+msgstr "Øk nivået på juletreet til %(level)s"
+
+msgid "upgrade/title/installation"
+msgstr "Øk nivået på pynt til %(level)s"
+
+msgid "upgrade/title/notEnough"
+msgstr "Ikke nok ressurser"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "Vis/skjul stiler til Høytidsoperasjoner over tilpasningselementer. Bonuser på skjuleevne legges ikke sammen."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "Vis/skjul stiler til Høytidsoperasjoner over tilpasningselementer. Bonuser på skjuleevne legges ikke sammen."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "Høytidsoperasjonstil"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "Høytidsoperasjonstil"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "Ingen passende kjøretøy. Alle kjøretøyene på utvklingsnivå {{level}} er i garasjen."
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "Nasjon"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "Type"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "Avbryt"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "Velg"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "Ingen kjøretøy matcher kriteriene."
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "Velg et kjøretøy på nivå {{level}} som du kan bruke en {{@ style (color $color)}}{{discount}} % credit rabatt{{/}} på. Listen viser ikke kjøretøy som allerede har lik eller større gjeldende rabatt."
+
+msgid "vehicleDiscountPopover/title"
+msgstr "Velg et kjøretøy på nivå {{level}}"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "Denne kjøretøygrenen fører til:"
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s%%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "Bonusen for hver uåpnede plass velges manuelt."
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "På fri erfaring"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "Øk nivået på din høytidsatmosfære for å kunne velge kjøretøy på høyere nivåer til plassene."
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "ELLER"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "På besetningserfaring"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "På erfaringspoeng"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s–%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "Du kan velge et kjøretøy på nivå 5–10 til plassen. Kjøretøynivå avhenger av nivå på høytidsatmosfære."
+
+msgid "vehiclesView/subtitle"
+msgstr "Velg et hvilket som helst kjøretøy (bortsett fra premium- og leiekjøretøy) og få ytterligere bonuser på valgt type erfaring i tilfeldige kamper."
+
+msgid "vehiclesView/title"
+msgstr "Kjøretøy for høytidsoperasjoner"
+
+msgid "widget/description"
+msgstr "Du har tre objekter du skal dekorere. Hvert objekt har fem nivåer. For å forbedre et objekt, bruk ressursene {{@class $nowrap}}{{crystalIcon}} steinkrystall{{/}} og {{@class $nowrap}}{{emeraldIcon}} ren{{/}} smaragd. Forbedring av objektene øker nivået for høytidsatmosfæren."
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "Permanent aktiv. Kan økes ved fullførelse av Steve sine oppgaver."
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "Bonus på credits"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "Når du fullfører Steve sine oppgaver akkumulerer du økonomiske bonuser som øker både hvor mye credits du tjener i hver kamp og en eller annen type erfaring som du velger selv."
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "Økonomiske bonuser"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "eller"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "Øk nivået for høytidsatmosfære til {{@ style (color $color)}}nivå {{level}}{{/}}"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "Velg {{@ style (color $color)}}et kjøretøy på samme nivå{{/}} eller lavere enn nivået for høytidsatmosfære."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "På høytidsatmosfære nivå 10, gjelder bonuser også for kjøretøy på nivå 11."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "Bonus på erfaringspoeng ikke aktiv"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "Bonusen gjelder ikke for {{@ style (color $color)}}premium-{{/}} og {{@ style (color $color)}}leiekjøretøy{{/}}."
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "En bonus som du selv velger for ett av tre typer erfaringer."
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "Aktiv hvis nivået på kjøretøyet er lik eller lavere enn nivået på høytidsatmosfæren. Kan økes ved å fullføre Steve sine oppgaver."
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "På høytidsatmosfære nivå 10, gjelder bonuser også for kjøretøy på nivå 11."
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "Bonus erfaringspoeng"
+
+msgid "widget/menu/challenge/body"
+msgstr "Fullfør utfordringer i Høytidsoperasjoner og Steve sine oppgaver for å få verdifulle belønninger inkludert økonomiske bonuser."
+
+msgid "widget/menu/challenge/header"
+msgstr "Oppdrag"
+
+msgid "widget/menu/challenge/title"
+msgstr "OPPDRAG"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "Følg med på dine bestevenners fremgang i gjestenes oppgaver i eventet Høytidsoperasjoner."
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "Venners HK"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "VENNERS HK"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "Samle ressurser fra dine beste venners landsbyer og følg med på fremgangen deres i høytidsoperasjoneventet."
+
+msgid "widget/menu/friendGlade/header"
+msgstr "Venners landsby"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "VENNERS LANDSBY"
+
+msgid "widget/menu/friends/body"
+msgstr "Samle ressurser fra dine beste venners landsbyer og følg med på fremgangen deres i høytidsoperasjoneventet."
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "Vennelisten er for tiden utilgjengelig av tekniske årsaker."
+
+msgid "widget/menu/friends/header"
+msgstr "Venner"
+
+msgid "widget/menu/friends/title"
+msgstr "VENNER"
+
+msgid "widget/menu/gift/title"
+msgstr "TERMINAL"
+
+msgid "widget/menu/glade/body"
+msgstr "Forbedre objektene i landsbyen din for å øke nivået for høytidsatmosfære."
+
+msgid "widget/menu/glade/header"
+msgstr "landsbyen"
+
+msgid "widget/menu/glade/title"
+msgstr "LANDSBYEN"
+
+msgid "widget/menu/info/body"
+msgstr "Detaljert informasjon om Høytidsoperasjoner."
+
+msgid "widget/menu/info/header"
+msgstr "Om eventet"
+
+msgid "widget/menu/marketplace/body"
+msgstr "Kjøp belønningene fra tidligere Høytidsoperasjon eventer."
+
+msgid "widget/menu/marketplace/header"
+msgstr "Butikken for Høytidsoperasjoner"
+
+msgid "widget/menu/marketplace/title"
+msgstr "BUTIKK"
+
+msgid "widget/menu/rewards/body"
+msgstr "Liste over belønninger for å øke nivåer for høytidsatmosfære."
+
+msgid "widget/menu/rewards/header"
+msgstr "Belønninger"
+
+msgid "widget/menu/rewards/title"
+msgstr "BELØNNINGER"
+
+msgid "widget/rewardsButton/label"
+msgstr "Nivåbelønninger"
+
+msgid "widget/title"
+msgstr "Høytidsatmosfære"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "GI NYTT NAVN"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "Du kan velge og lagre et nytt navn til landsbyen din, eller lagre det opprinnelige navnet."
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "Å endre navnet på landsbyen din"
+
+msgid "widgetTooltip/level"
+msgstr "Atmosfærenivå"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints}–{finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "Atmosfære poeng"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "Høytidsatmosfære nivå"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "Øk nivået på høytidsatmosfæren for å få verdifulle belønninger."

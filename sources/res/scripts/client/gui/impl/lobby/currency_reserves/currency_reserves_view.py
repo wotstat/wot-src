@@ -1,16 +1,20 @@
+from __future__ import absolute_import
 import logging, typing
 from PlayerEvents import g_playerEvents
 from constants import PremiumConfigs, PREMIUM_TYPE
 from frameworks.wulf import ViewFlags, ViewSettings
-from gui.ClientUpdateManager import g_clientUpdateManager
+from gui.Scaleform.daapi.settings.views import VIEW_ALIAS
 from gui.Scaleform.daapi.view.lobby.store.browser.shop_helpers import getWotPlusShopUrl, getBuyPremiumUrl
+from gui.Scaleform.lobby_entry import getLobbyStateMachine
 from gui.game_control.wot_plus.utils import getMaxGoldReserveCapacityFromAllTiers
 from gui.impl.gen.view_models.views.lobby.currency_reserves.currency_reserve_model import CurrencyEnum
 from gui.impl.gen.view_models.views.lobby.currency_reserves.currency_reserves_view_model import CurrencyReservesViewModel
-from gui.impl.lobby.premacc.premacc_helpers import PiggyBankConstants, getDeltaTimeHelper
+from gui.impl.lobby.currency_reserves.helpers import PiggyBankConstants, getDeltaTimeHelper, getFreeXpEarningVehicles
 from gui.impl.pub import ViewImpl
 from gui.shared.event_dispatcher import showWotPlusInfoPage, showTankPremiumAboutPage, showShop
 from helpers import dependency
+from helpers.server_settings import serverSettingsChangeListener
+from piggy_bank_common.settings_constants import CREDITS_VALUE_KEY, FREE_XP_VALUE_KEY, CREDITS_THRESHOLD, FREE_XP_THRESHOLD
 from renewable_subscription_common.schema import renewableSubscriptionsConfigSchema
 from renewable_subscription_common.settings_constants import RS_TIER
 from skeletons.gui.game_control import IGameSessionController, IWotPlusController
@@ -27,15 +31,13 @@ class CurrencyReservesView(ViewImpl):
     _gameSession = dependency.descriptor(IGameSessionController)
     _lobbyContext = dependency.descriptor(ILobbyContext)
     _wotPlusCtrl = dependency.descriptor(IWotPlusController)
-    __slots__ = (b'_creditReserveInfo', b'_creditReserveConfig', b'_serverSettings', b'_wotPlusUILogger')
 
     def __init__(self, layoutID):
         settings = ViewSettings(layoutID)
         settings.flags = ViewFlags.LOBBY_TOP_SUB_VIEW
         settings.model = CurrencyReservesViewModel()
-        self._creditReserveInfo = self._itemsCache.items.stats.piggyBank
-        self._creditReserveConfig = self._lobbyContext.getServerSettings().getPiggyBankConfig()
-        self._serverSettings = self._lobbyContext.getServerSettings()
+        self._reservesInfo = self._itemsCache.items.stats.piggyBank
+        self._reservesConfig = self._lobbyContext.getServerSettings().getPiggyBankConfig()
         self._wotPlusUILogger = WotPlusReservesLogger()
         super(CurrencyReservesView, self).__init__(settings)
         return
@@ -45,61 +47,88 @@ class CurrencyReservesView(ViewImpl):
         return super(CurrencyReservesView, self).getViewModel()
 
     def _initialize(self, *args, **kwargs):
-        self.viewModel.onClose += self._onClose
-        self._gameSession.onPremiumNotify += self._onPremiumNotify
-        self._lobbyContext.getServerSettings().onServerSettingsChange += self._onServerSettingsChange
-        self._wotPlusCtrl.onDataChanged += self._onWotPlusDataChanged
-        self.viewModel.goldReserve.onInfoButtonClick += self._onGoldReserveInfoButtonClick
-        self.viewModel.goldReserve.onActionButtonClick += self._onGoldReserveActionButtonClick
-        self.viewModel.creditReserve.onInfoButtonClick += self._onCreditReserveInfoButtonClick
-        self.viewModel.creditReserve.onActionButtonClick += self._onCreditReserveActionButtonClick
-        g_clientUpdateManager.addCallbacks({(PiggyBankConstants.PIGGY_BANK): (self._onPiggyBankChanged)})
-        g_playerEvents.onConfigModelUpdated += self._onConfigModelUpdated
+        super(CurrencyReservesView, self)._initialize(*args, **kwargs)
         self._wotPlusUILogger.onViewInitialize()
         return
 
     def _finalize(self):
-        self.viewModel.onClose -= self._onClose
-        self._gameSession.onPremiumNotify -= self._onPremiumNotify
-        self._lobbyContext.getServerSettings().onServerSettingsChange -= self._onServerSettingsChange
-        self._wotPlusCtrl.onDataChanged -= self._onWotPlusDataChanged
-        self.viewModel.goldReserve.onInfoButtonClick -= self._onGoldReserveInfoButtonClick
-        self.viewModel.goldReserve.onActionButtonClick -= self._onGoldReserveActionButtonClick
-        self.viewModel.creditReserve.onInfoButtonClick -= self._onCreditReserveInfoButtonClick
-        self.viewModel.creditReserve.onActionButtonClick -= self._onCreditReserveActionButtonClick
-        g_clientUpdateManager.removeObjectCallbacks(self)
-        g_playerEvents.onConfigModelUpdated -= self._onConfigModelUpdated
         self._wotPlusUILogger.onViewFinalize()
+        super(CurrencyReservesView, self)._finalize()
         return
+
+    def _getCallbacks(self):
+        return (
+         (
+          PiggyBankConstants.PIGGY_BANK, self._onPiggyBankChanged),
+         (
+          b'inventory.1.compDescr', self.__onVehiclesSyncCompleted))
+
+    def _getEvents(self):
+        return (
+         (
+          g_playerEvents.onConfigModelUpdated, self._onConfigModelUpdated),
+         (
+          self._lobbyContext.getServerSettings().onServerSettingsChange, self._onServerSettingsChange),
+         (
+          self._wotPlusCtrl.onDataChanged, self._onWotPlusDataChanged),
+         (
+          self._gameSession.onPremiumNotify, self._onPremiumNotify),
+         (
+          self.viewModel.onClose, self._onClose),
+         (
+          self.viewModel.creditReserve.onInfoButtonClick, self._onCreditReserveInfoButtonClick),
+         (
+          self.viewModel.creditReserve.onActionButtonClick, self._onCreditReserveActionButtonClick),
+         (
+          self.viewModel.goldReserve.onInfoButtonClick, self._onGoldReserveInfoButtonClick),
+         (
+          self.viewModel.goldReserve.onActionButtonClick, self._onGoldReserveActionButtonClick))
 
     def _onPremiumNotify(self, *args):
         self._updateCreditReserve()
         return
 
     def _onLoading(self, highlightedComponentId=-1, makeTopView=False):
+        super(CurrencyReservesView, self)._onLoading()
         logging.debug(b'CurrencyReserves::_onLoading')
         self._updateGoldReserve()
         self._updateCreditReserve()
+        self._updateFreeXpReserve()
         self._updateTimeToOpen()
         return
 
     def _onPiggyBankChanged(self, *args):
+        self._updateGoldReserve()
         self._updateCreditReserve()
+        self._updateFreeXpReserve()
         self._updateTimeToOpen()
         return
 
+    def __onVehiclesSyncCompleted(self, _):
+        self._updateFreeXpReserve()
+        return
+
     def _updateTimeToOpen(self):
-        timeToOpen = getDeltaTimeHelper(self._creditReserveConfig, self._creditReserveInfo)
+        timeToOpen = getDeltaTimeHelper(self._reservesConfig, self._reservesInfo)
         self.viewModel.setTimeToOpen(timeToOpen)
+        return
+
+    def _updateFreeXpReserve(self):
+        with self.viewModel.freeXpReserve.transaction() as freeXpReserve:
+            freeXpReserve.setIsEnabled(self._reservesConfig.get(b'freeXpEnabled', False))
+            freeXpReserve.setIsActive(bool(getFreeXpEarningVehicles()))
+            freeXpReserve.setCurrency(CurrencyEnum.FREEXP)
+            freeXpReserve.setAmount(self._reservesInfo.get(FREE_XP_VALUE_KEY, 0))
+            freeXpReserve.setMaxCapacity(self._reservesConfig.get(FREE_XP_THRESHOLD, 0))
         return
 
     def _updateCreditReserve(self):
         with self.viewModel.creditReserve.transaction() as creditReserve:
-            creditReserve.setIsEnabled(self._creditReserveConfig.get(b'enabled'))
+            creditReserve.setIsEnabled(self._reservesConfig.get(b'enabled', False))
             creditReserve.setIsActive(self._isPremiumPlusActive())
             creditReserve.setCurrency(CurrencyEnum.CREDITS)
-            creditReserve.setAmount(self._creditReserveInfo.get(b'credits', 0))
-            creditReserve.setMaxCapacity(self._creditReserveConfig.get(b'creditsThreshold', 0))
+            creditReserve.setAmount(self._reservesInfo.get(CREDITS_VALUE_KEY, 0))
+            creditReserve.setMaxCapacity(self._reservesConfig.get(CREDITS_THRESHOLD, 0))
         return
 
     def _updateGoldReserve(self):
@@ -112,10 +141,11 @@ class CurrencyReservesView(ViewImpl):
             goldReserve.setMaxCapacity(getMaxGoldReserveCapacityFromAllTiers())
         return
 
+    @serverSettingsChangeListener(PremiumConfigs.PIGGY_BANK)
     def _onServerSettingsChange(self, diff):
-        if PremiumConfigs.PIGGYBANK in diff:
-            self._updateCreditReserve()
-            self._updateTimeToOpen()
+        self._updateCreditReserve()
+        self._updateFreeXpReserve()
+        self._updateTimeToOpen()
         return
 
     def _onConfigModelUpdated(self, gpKey):
@@ -130,7 +160,11 @@ class CurrencyReservesView(ViewImpl):
 
     def _onClose(self):
         self._wotPlusUILogger.logCloseEvent()
-        self.destroyWindow()
+        state = getLobbyStateMachine().getStateFromView(self)
+        if state:
+            state.goBack()
+        else:
+            self.destroyWindow()
         return
 
     def _isPremiumPlusActive(self):
@@ -147,7 +181,7 @@ class CurrencyReservesView(ViewImpl):
 
     def _onCreditReserveInfoButtonClick(self):
         self._wotPlusUILogger.logClickEvent(ReservesKeys.CREDITS_INFO)
-        showTankPremiumAboutPage()
+        showTankPremiumAboutPage(alias=VIEW_ALIAS.BROWSER_OVERLAY)
         return
 
     def _onCreditReserveActionButtonClick(self):

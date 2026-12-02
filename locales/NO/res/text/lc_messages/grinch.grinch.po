@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Utløser en snøstorm rundt kjøretøyet ditt og skader og fryser fast fiender i %duration% s, slik at de ikke kan bevege seg eller gjøre noe."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Frost"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Skyter lim som hindrer alle evner i %duration% s og påfører skade over tid. Kan benyttes fra skjulesteder."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Lim"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Gjør at kjøretøyet ditt hopper mot kameraet uten å miste fart."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Hopp"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Avfyrer et styrt missil etter å ha låst målet i %duration% s. Sporer målet frem til innslag eller tap av siktlinje."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Missil"
+
+msgid "abilityTooltip/rage/body"
+msgstr "Ditt kjøretøy får raskere ladetid i %duration% s, samt raskere tårndreining og bedre motorkraft, men den tar skade hvert sekund. Den kan ikke bli ødelagt i løpet av den tiden."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Raseri"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Aktiverer en rakettboost i %duration% s, reduserer kollisjonsskade og forstyrrer sporingen for styrte missiler."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Boost"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Reparerer ditt kjøretøys belter og gjenoppretter en mindre mengde helsepoeng."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Gaffatape"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Standard kanon med trege, eksplosive papirballer med stor skade."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Papirball"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Magasinkanon med trege panserpenetrerende papirgranater."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Papirgranater"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Rasktskytende maskingevær med papirspidd. Presis til å begynne med, men mister raskt presisjonen."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Papirspidd"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Skanner et område foran kjøretøyet, skader og markerer fiender i %duration% s. Markerte mål forblir synlige og tar ekstra mye skade."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Skann"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Forbli uoppdaget i %duration% s. Det første skudde påfører bonusskade."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Usynlig"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Setter ut et tårn som oppdager og angriper fiender. Kun to tårn kan være aktive på samme tid—når et tredje utplassere, blir den eldste fjernet."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Tårn"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Makstiden i kø for kamp har utgått. Velg en annen server eller prøv igjen senere."
+
+msgid "banner/eventLasts"
+msgstr "Frem til %(day)s. %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "Eventet settes i gang snart"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Eventet settes i gang snart"
+
+msgid "banner/new"
+msgstr "NY"
+
+msgid "banner/pause"
+msgstr "Kamper i kapittelet %(chapter)s\nbegynner den %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Eventkamper er ferdig\nFremgang er tilgjengelig"
+
+msgid "banner/postmortem_until"
+msgstr "Frem til %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Begynner om %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Morsom spillmodus"
+
+msgid "banner/title"
+msgstr "WINTER RAID"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Aktive spillere:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "ØY EROBRET"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Fiende i erobringssone"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Bekjemp fiendtlige tårn"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Erobret!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Ikke tilgjengelig"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Hent gaver og lever dem til ditt lags base"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Viser gjenfødelsespunkter på visse områder av kartet—sørg for at laget ditt befinner seg der for å samle dem"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Du kan også stjele gaver fra basene til fiendenes lag"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Bekjemp fiendtlige kjøretøy for å få dem til å slippe gaver"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Hent gaver og lever dem til ditt lags base"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Viser gjenfødelsespunkter på visse områder av kartet—sørg for at laget ditt befinner seg der for å samle dem"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Du kan også stjele gaver fra basene til fiendenes lag"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Bekjemp fiendtlige kjøretøy for å få dem til å slippe gaver"
+
+msgid "battle/helpView/title"
+msgstr "Hvordan spille"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Samle gaver for å vinne. Du finner dem spredt ut over kartet eller i basen til fiendene, og plukk dem opp etter at du har bekjempet fiendtlige kjøretøy."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Plukk opp gavene!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Vær årvåken siden andre lag vil prøve å stjele gaver fra deg. Hindre dem i å gjøre det—eller stjel deres gaver først!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "WINTER RAID"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Ditt lags base gjenoppretter dine helsepoeng sakte, men ikke hvis du er under fiendtlig ild."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Hjem kjære hjem"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Velg den riktige kjøretøytypen for å maksimalisere din ytelse. Transportører er supersnikende, forsvarere kan oppdage og jakte ned fiender mens angrepskjøretøyene deler ut store mengder skade."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Hva er din type?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Skyt"
+
+msgid "battle/settings/disabled"
+msgstr "Du kan ikke endre disse innstillingene i denne spillmodusen"
+
+msgid "common/teams/blue"
+msgstr "Blå"
+
+msgid "common/teams/magenta"
+msgstr "Purpur"
+
+msgid "common/teams/yellow"
+msgstr "Gul"
+
+msgid "entryPointTooltip/complete"
+msgstr "Ytterligere belønninger du kan tjene"
+
+msgid "entryPointTooltip/description"
+msgstr "En mystisk butikk full av kuriositeter har vist seg i landsbyen for høytidsoperasjoner. Der er det et uvanlig brettspill sammen med en masse rare og vidunderlige ting. En nærmere titt på den avslører en miniatyr vinterverden laget av papir, og... beveger de figurene på seg? Brettspillet byr på en høytidsutfordring med et uforglemmelig eventyr og hauger med gaver!"
+
+msgid "entryPointTooltip/header"
+msgstr "WINTER RAID"
+
+msgid "entryPointTooltip/mode"
+msgstr "MODUS"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "— bytter til en annen spillmodus"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Eventet settes i gang snart"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Ytelsen på din datamaskin er ikke god nok for denne modusen. Du vil oppleve problemer med grafikk og kjøretøybevegelser. Det er også mulig at spillklienten vil krasje."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Denne modusen krever høy ytelse fra datamaskinen. Du vil oppleve problemer med kartvisning, grafikk og kjøretøybevegelser. I tilfelle utilstrekkelig ytelse, prøv lavere grafikkinnstillinger."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Lav ytelse"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Redusert ytelse"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Alle kampene i Winter Raid er ferdig"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Kamper ikke tilgjengelig"
+
+msgid "npc"
+msgstr "Vokter tanks"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Belønning for kamppoeng"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Evneassistanse"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Base forsvart"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Skade forårsaket"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Levert"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Bekjempet"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Kollidér"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Oppdagelse / assistanse"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Blå"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Purpur"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Gul"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1."
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2."
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3."
+
+msgid "postBattle/captionSubtitle"
+msgstr "Kamp sluttet: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Winter Raid %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "LUKK"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Legg til i lista di over de snille"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Legg til i lista di over de slemme"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Spill sammen igjen"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Fjern fra lista over de snille"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Fjern fra lista over de slemme"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Spre juleglede"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Spillerens papirer"
+
+msgid "postBattle/continueButton"
+msgstr "Fortsett"
+
+msgid "postBattle/place"
+msgstr "Plass"
+
+msgid "postBattle/placeInTeam"
+msgstr "Plassering på laget"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Kampresultat"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Kamppoeng"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "Basert på ditt lags plassering og din personlige innsats har du gjort deg fortjent til"
+
+msgid "postBattle/team"
+msgstr "Lag"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Din totalbelønning"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Gavemynter"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Evneassistanse"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Evneassistanse"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Evneassistanse"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Base forsvart"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Skade forårsaket"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Skade mottatt"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Skade mottatt"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Skade mottatt"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Skade forårsaket"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Skade forårsaket"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Skade mottatt"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Levert"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Skade mottatt"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Skade mottatt"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Skade forårsaket"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Skade forårsaket"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Tårn bekjempet"

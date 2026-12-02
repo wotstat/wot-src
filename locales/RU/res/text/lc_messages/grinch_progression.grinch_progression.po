@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Вершина инженерного искусства оригами. Этот скорострельный пулемёт выпускает залп бумажных шипов. Бронепробитие оставляет желать лучшего, но бесконечный поток бумаги впечатляет! Первые несколько снарядов летят точно в цель, однако со временем точность снижается."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Отличное магазинное орудие, стреляющее медленными снарядами с высоким бронепробитием. Созданное в лучших традициях искусства оригами, это орудие позволит вам с лёгкостью расправиться с любым противником."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Стандартное бумажное орудие, стреляющее медленными, но очень мощными шариками. Огромный урон позволяет щёлкать противников одного за другим."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Создаёт в %(ffaf5e_Open)sрадиусе %(radius)s м%(ffaf5e_Close)s вокруг машины игрока снежную бурю, которая наносит урон технике противника каждую секунду и замораживает её на %(ffaf5e_Open)s%(debuffDuration)s с%(ffaf5e_Close)s. Замороженные цели не могут двигаться или использовать способности."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Запускает в указанную позицию шарик клея. Клей игнорирует броню противника, а также на протяжении %(ffaf5e_Open)s%(duration)s с%(ffaf5e_Close)s наносит небольшой урон технике противника и отключает все способности. Клей можно использовать в режиме невидимости, что делает его особенно эффективным в борьбе с противником под воздействием способности «Ярость»."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Отмечает всю технику в %(ffaf5e_Open)sрадиусе %(radius)s м%(ffaf5e_Close)s. Машины в зоне действия остаются видимыми для остальных команд в течение %(ffaf5e_Open)s%(duration)s с%(ffaf5e_Close)s, получают увеличенный урон и чаще подвергаются атакам со стороны ботов."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Даёт эффект «воодушевления», а также восстанавливает часть прочности союзной технике в %(ffaf5e_Open)sрадиусе %(radius)s м%(ffaf5e_Close)s вокруг машины игрока. Время действия — %(ffaf5e_Open)s%(duration)s с%(ffaf5e_Close)s. Эффект «воодушевления» увеличивает скорость перезарядки и движения у союзников."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Машина совершает прыжок без потери скорости в направлении камеры, что позволяет быстро покинуть опасное место или, наоборот, ворваться в гущу сражения."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Запускает самонаводящуюся ракету, наносящую внушительный урон цели. Ракета следует за целью, пока не врежется в препятствие или пока цель не исчезнет из зоны видимости. Перед запуском ракета наводится на цель в течение %(ffaf5e_Open)s%(duration)s с%(ffaf5e_Close)s."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "На %(ffaf5e_Open)s%(duration)s с%(ffaf5e_Close)s повышает скорость перезарядки орудия и вращения башни, а также увеличивает мощность двигателя, однако каждую секунду наносит урон технике игрока. Действие способности не может уничтожить машину игрока. Этой способности противостоят «Метель» Штурмовика и «Клей» Ловкача."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "На %(ffaf5e_Open)s%(duration)s с%(ffaf5e_Close)s активирует ракетный ускоритель, который снижает урон от тарана и сбивает наведение ракеты."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Если в ваш замечательный бумажный танк прилетел снаряд, скорее почините его с помощью клейкой ленты. Она ремонтирует гусеницы и прочие модули, а также восстанавливает небольшую часть запаса прочности, позволяя дольше оставаться в строю."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Запускает сканирование выбранной области. Противник в зоне сканирования получает немного урона и отмечается на %(ffaf5e_Open)s%(duration)s с%(ffaf5e_Close)s. Отмеченные цели получают больше урона, остаются видимыми для других команд и чаще подвергаются атакам со стороны ботов."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "С некоторой задержкой машина игрока исчезает в облаке конфетти на %(ffaf5e_Open)s%(duration)s с%(ffaf5e_Close)s, в котором не может быть обнаружена. Если вы выстрелите, получите урон или ваша машина будет отмечена, действие способности прервётся. Первый выстрел из «невидимости» наносит дополнительный урон."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Устанавливает турель, которая автоматически обнаруживает и атакует технику противника. Всего можно установить две турели и ещё две возить в запасе. Когда вы устанавливаете третью турель, первая установленная турель уничтожается."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Бумажные шипы"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Бумажные снаряды"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Бумажный шарик"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Метель"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Клей"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Сигнальная ракета"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Восстанавливающая аура"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Прыжок"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Ракета"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Ярость"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Рывок"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Клейкая лента"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Сканирование"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Невидимость"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Турель"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Способность"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Орудие"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Вы также можете получить подарочные монеты, выполняя специальные ежедневные задачи в Случайных боях."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Глава 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Глава 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Глава 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Расписание «Зимнего рейда»"
+
+msgid "common/yes"
+msgstr "Так точно!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} день"
+msgstr[1] "{days} дня"
+msgstr[2] "{days} дня"
+
+msgid "duration/hours"
+msgstr "{hours} ч"
+
+msgid "duration/minutes"
+msgstr "{minutes} мин"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "В АНГАР"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "Зимний рейд"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "О «ЗИМНЕМ РЕЙДЕ»"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "ВСЕ РЕЖИМЫ"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "ЗИМНИЙ РЕЙД"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "ЗАДАЧА ДЛЯ\nШТУРМОВИКА"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "ЗАДАЧА ДЛЯ\nЛОВКАЧА"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "ЗАДАЧА ДЛЯ\nЗАЩИТНИКА"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "СЛУЧАЙНАЯ\nЗАДАЧА"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Следующая задача будет доступна через"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Задачи:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Так точно"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Все задачи выполняются последовательно"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ШТУРМОВИК"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "ЛОВКАЧ"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "ЗАЩИТНИК"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "СЛУЧАЙНЫЙ"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Техника IV–XI уровней. Случайный бой."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Задача доступна"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Посмотреть задачи, доступные для выполнения в режиме «Зимний рейд»"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Задачи «Зимнего рейда»"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Посмотреть задачи, доступные для выполнения в Случайных боях"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Случайные задачи"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Вы выполнили все задачи на сегодня. Приходите завтра."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Все задачи выполнены. Отличная работа!"
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Нажмите {T3}, чтобы увидеть доступные задачи."
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Посмотрите задачи для Случайных боёв, за выполнение которых вы получите подарочные монеты!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Все задачи для Случайных боёв доступны для выполнения на технике IV–XI уровня."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "С"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "Н"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Задача для Штурмовика"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Задача для Ловкача"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Случайные бои"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Задача для Защитника"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Нажмите {T1} или {T2}, чтобы увидеть доступные задачи."
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Подарочные монеты"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Зарабатывайте подарочные монеты в жарких сражениях на пяти праздничных картах. Выполняйте задачи в режиме «Зимний рейд» и Случайных боях, чтобы быстрее получить особую финальную награду и открыть уникальные подарки. С регулярной наградой вы сможете получить ещё больше полезных предметов."
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2D-стиль"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Эпический 3D-объект"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Редкий 3D-объект"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Забрать"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Награда"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Заберите все награды на карте, чтобы получить ещё больше сокровищ с карточки наград!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Всё выполнено!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Всё выполнено!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "В бою"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "В формировании"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Не подходит"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "АТАКА И ЗАХВАТ"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "СКРЫТНОСТЬ И ПОХИЩЕНИЕ"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "ОБНАРУЖЕНИЕ И ОХОТА"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ШТУРМОВИК"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "ЛОВКАЧ"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "ЗАЩИТНИК"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "В бою"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "В формировании"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "ПРОВЕДИТЕ БОЙ, ЧТОБЫ ЗАРАБОТАТЬ ПОДАРОЧНЫЕ МОНЕТЫ"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "ИСПОЛЬЗУЙТЕ МОНЕТЫ, ЧТОБЫ ДЕЛАТЬ ХОДЫ И ПОЛУЧАТЬ НАГРАДЫ"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "ПОЛУЧАЙТЕ БОЛЬШЕ МОНЕТ, ВЫПОЛНЯЯ ЗАДАЧИ"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "У ВАС ДОСТАТОЧНО МОНЕТ, ЧТОБЫ СДЕЛАТЬ ХОД И ПОЛУЧИТЬ НАГРАДУ"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "ВЫБЕРИТЕ МАШИНУ ДЛЯ УЧАСТИЯ В СОБЫТИИ"
+
+msgid "infoView/backButton"
+msgstr "НАЗАД"
+
+msgid "infoView/continueButton"
+msgstr "Продолжить"
+
+msgid "infoView/description"
+msgstr "Выбирайте одну из трёх специальных машин и участвуйте в праздничном событии «Зимний рейд». Вас ждут праздничные испытания и ценные награды, которые вы можете заработать, сражаясь в жарких боях с {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} по {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Зарабатывайте подарочные монеты, чтобы продвигать свой бумажный танк по доске в событии «Зимний рейд» и зарабатывать ценные награды. Только не забывайте их забирать!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Зарабатывайте подарочные монеты в событии «Зимний рейд» или Случайных боях. За выполнение ежедневных задач «Зимнего рейда» вы получите наибольшее количество монет, поэтому постарайтесь выполнить их как можно больше."
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Завершите прогрессию «Зимнего рейда», чтобы получить особую награду — эксклюзивные трёхмерные элементы внешнего вида, которые привнесут праздничное настроение в каждый бой."
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Продвигайтесь по игровому полю"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Собирайте подарочные монеты"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Особая награда"
+
+msgid "infoView/title"
+msgstr "ЗИМНИЙ РЕЙД"
+
+msgid "infoView/toPortal"
+msgstr "Подробнее о событии"
+
+msgid "infoView/toWinterRaid"
+msgstr "К ЗИМНЕМУ РЕЙДУ"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Получено подарочных монет:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Задача выполнена"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Награда получена"
+
+msgid "notification/button/toStyle"
+msgstr "К стилю"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s получен"
+
+msgid "notification/reward/error"
+msgstr "Операция временно недоступна. Попробуйте позже."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Этот жетон выдаётся в качестве награды. Он необходим для выполнения определённой боевой задачи."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Специальная валюта, необходимая для продвижения в событии «Зимний рейд». Зарабатывайте подарочные монеты, играя и выполняя боевые задачи в «Зимнем рейде» и Случайных боях."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Жетон «Зимнего рейда»"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Подарочные монеты"

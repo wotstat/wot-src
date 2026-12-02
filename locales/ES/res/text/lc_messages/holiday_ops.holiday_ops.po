@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "El invitado o invitada hará algo con el artículo que has traído."
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "Una bonita decoración para tu Pueblo festivo."
+
+msgid "activityReward/tooltip/body/story"
+msgstr "Una historia increíble que Steve está deseando compartir contigo."
+
+msgid "activityReward/tooltip/header/action"
+msgstr "Acción"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "Decoración del Pueblo"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "Historia"
+
+msgid "allTown/defaultHangar"
+msgstr "Usa recursos para aumentar los niveles de tu árbol de Navidad, la feria y la instalación."
+
+msgid "allTown/hello"
+msgstr "¡Te damos la bienvenida!"
+
+msgid "allTown/maxLevel"
+msgstr "Has mejorado tu Pueblo al máximo. ¡Disfruta de la auténtica belleza en tu pantalla!"
+
+msgid "applyDiscountWindow/infoText"
+msgstr "Elige un vehículo de nivel %(level)s para aplicar un descuento del %(discount)s %% a su coste en créditos. La lista no muestra vehículos a los que ya se ha aplicado un descuento igual o superior."
+
+msgid "applyDiscountWindow/title"
+msgstr "Elige un vehículo de nivel %(level)s"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "A LAS MISIONES"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "A LAS MISIONES"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "A LA PLAZA DE TU AMIGO"
+
+msgid "backButton/NyFriendsView"
+msgstr "A AMIGOS"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "A LA ESTACIÓN"
+
+msgid "backButton/NyGladeView"
+msgstr "A LA PLAZA"
+
+msgid "backButton/NyInfoView"
+msgstr "AL EVENTO"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "A LA TIENDA"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "A LAS RECOMPENSAS"
+
+msgid "backButton/capitalizedLabel"
+msgstr "Volver"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %(value) %"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "El conjunto de personalización para Ferdinand estará disponible menos de 1 día, ¡pero las inscripciones serán tuyas de forma permanente!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "El conjunto de personalización para Ferdinand estará disponible menos de 1 día, ¡pero los calcos serán tuyos de forma permanente!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "El conjunto de personalización para Chaffee estará disponible menos de 1 día, ¡pero el estilo 2D será tuyo de forma permanente!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "El conjunto de personalización para Ferdinand estará disponible menos de 1 día, ¡pero los demás artículos serán tuyos de forma permanente!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "El conjunto de personalización para Ferdinand solo estará disponible durante {{daysCount}} día, ¡pero las inscripciones serán tuyas de forma permanente!"
+msgstr[1] "El conjunto de personalización para Ferdinand solo estará disponible durante {{daysCount}} días, ¡pero las inscripciones serán tuyas de forma permanente!"
+msgstr[2] "El conjunto de personalización para Ferdinand solo estará disponible durante {{daysCount}} días, ¡pero las inscripciones serán tuyas de forma permanente!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "El conjunto de personalización para Ferdinand solo estará disponible durante {{daysCount}} día, ¡pero los calcos serán tuyos de forma permanente!"
+msgstr[1] "El conjunto de personalización para Ferdinand solo estará disponible durante {{daysCount}} días, ¡pero los calcos serán tuyos de forma permanente!"
+msgstr[2] "El conjunto de personalización para Ferdinand solo estará disponible durante {{daysCount}} días, ¡pero los calcos serán tuyos de forma permanente!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "El conjunto de personalización para Ferdinand solo estará disponible durante {{daysCount}} día, ¡pero el estilo 2D será tuyo de forma permanente!"
+msgstr[1] "El conjunto de personalización para Ferdinand solo estará disponible durante {{daysCount}} días, ¡pero el estilo 2D será tuyo de forma permanente!"
+msgstr[2] "El conjunto de personalización para Ferdinand solo estará disponible durante {{daysCount}} días, ¡pero el estilo 2D será tuyo de forma permanente!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "El conjunto de personalización para Ferdinand solo estará disponible durante {{daysCount}} día, ¡pero los demás artículos serán tuyos de forma permanente!"
+msgstr[1] "El conjunto de personalización para Ferdinand solo estará disponible durante {{daysCount}} días, ¡pero los demás artículos serán tuyos de forma permanente!"
+msgstr[2] "El conjunto de personalización para Ferdinand solo estará disponible durante {{daysCount}} días, ¡pero los demás artículos serán tuyos de forma permanente!"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "Conjunto de personalización mejorado y {{amount}} inscripciones"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "Conjunto de personalización excelente y {{amount}} calcos"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "Conjunto de personalización fabuloso y estilo 2D"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "¡Conjunto de personalización fabuloso, conjunto de accesorios 3D, estilo 2D y mucho más!"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "Esta bolsa está activa."
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "Las bolsas estándar pueden contener uno de los siguientes artículos:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "Las bolsas mejoradas pueden contener uno de los siguientes artículos:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "Las bolsas excelentes pueden contener uno de los siguientes artículos:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "Las bolsas impresionantes pueden contener uno de los siguientes artículos:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "Las bolsas asombrosas pueden contener uno de los siguientes artículos:"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "Lote estándar"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "Lote mejorado"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "Lote excelente"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "Lote impresionante"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "Lote asombroso"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "Compra el Lote mejorado para desbloquear el Lote excelente."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "Compra el Lote excelente para desbloquear el Lote impresionante."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "Compra el Lote impresionante para desbloquear el Lote asombroso."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "Comprar Lote mejorado"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "Comprar Lote excelente"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "Comprar Lote impresionante"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "A LAS TAREAS"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "Comprar"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "Cancelar"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "¿Comprar el artículo «%(questId)s»?"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "Precio:"
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "A las tareas"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "Aplicar"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "Cancelar"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "¿Quieres aplicar el descuento de {{@ style (color $color)}}{{percent}} % en créditos{{/}} para el {{vehicleIcon}} {{vehicleName}}?"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "Se otorga por completar {{@ style (color $color)}}ambas{{/}} misiones en una etapa del Desafío de Operaciones festivas."
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "Se otorga por completar {{@ style (color $color)}}una{{/}} de las dos misiones en el Desafío de Operaciones festivas."
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "¡Reúne {{missionsAmount}} para completar el desafío de Operaciones festivas!"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "Recoge unidades de este recurso para avanzar por la progresión de Operaciones festivas."
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "Sello de maestría"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "Sello de desafío"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "¡Afirmativo!"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "Al estilo"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "Recompensas recibidas por conseguir recursos de tus Mejores amigos"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "Recompensa recibida por conseguir recursos de tus Mejores amigos %(whiteSpanish_Open)s%(numberOfRewards)s veces%(whiteSpanish_Close)s"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "¡ENHORABUENA!"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "A LAS RECOMPENSAS"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s recurso"
+msgstr[1] "%(amount)s recursos"
+msgstr[2] "%(amount)s recursos"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "y"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "Necesario para {{@ style (color $color)}} en el nivel {{level}}{{/}}: {{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "Tu feria ha alcanzado el nivel máximo."
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "Tu árbol de Navidad ha alcanzado el nivel máximo."
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "Tu instalación ha alcanzado el nivel máximo."
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "Entra en el cuartel general, completa misiones y tareas de Steve y recibe recompensas.\n\nObtendrás bonificaciones económicas por completar las tareas de Steve."
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "Mejora la feria para aumentar el nivel de atmósfera festiva. Con cada nivel de feria alcanzado, desbloquearás espacios de la feria nuevos y recibirás decoraciones para cada uno de ellos."
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "Mejora el árbol de Navidad para aumentar el nivel de atmósfera festiva. Con cada nivel del árbol de Navidad alcanzado, desbloquearás espacios del árbol nuevos y recibirás decoraciones para cada uno de ellos (excepto para los espacios «Color»)."
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "Mejora la instalación para aumentar el nivel de atmósfera festiva. Con cada nivel de instalación alcanzado, desbloquearás espacios de la instalación nuevos y recibirás decoraciones para cada uno de ellos."
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "Usa recursos para completar tareas, subir de nivel el árbol de Navidad, la instalación y la feria, así como para realizar otras acciones.{{br}} Puedes recoger {{@ style (color $color)}} {{collectAmount}} recursos {{/}}de cada tipo una vez al día.{{br}} Si pierdes uno o más días, podrás recoger {{@ style (color $color)}} {{collectAmountExtra}} recursos{{/}} de cada tipo. Solo se compensa la cantidad de recursos por {{@ style (color $color)}}un {{/}}día perdido."
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "¡Has recogido todos los recursos disponibles este año en el pueblo!{{br}} Descubre las demás maneras de obtener recursos."
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "Feria"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "Árbol de Navidad"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "Instalación"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "Recursos"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "Cuartel general"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "Residencia de Steve"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "Nivel no alcanzado."
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "Nivel %(currentLvl)s de %(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "Disponible para recoger"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "Conseguido"
+
+msgid "customizations/inscription"
+msgstr "Inscripción «%(name)s»"
+
+msgid "customizations/projectionDecal"
+msgstr "Calco «%(name)s»"
+
+msgid "customizations/style"
+msgstr "Estilo 2D «%(name)s»"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "¡Afirmativo!"
+
+msgid "dailyQuests/info/description"
+msgstr "Durante las Operaciones festivas, recibirás {{@ style (color $color)}}recursos{{/}}{{@ style (color $color)}}aleatorios{{/}}{{@ style (color $color)}}del evento{{/}} por completar misiones diarias estándar y de bonificación, entre otras recompensas. Podrás completar una misión estándar fija al día."
+
+msgid "dailyQuests/info/title"
+msgstr "Recursos aleatorios por misiones diarias"
+
+msgid "decorationTypes/air_balloon"
+msgstr "Globos aerostáticos"
+
+msgid "decorationTypes/attraction"
+msgstr "Atracción"
+
+msgid "decorationTypes/ball"
+msgstr "Colgante"
+
+msgid "decorationTypes/bridge"
+msgstr "Viaducto grande"
+
+msgid "decorationTypes/castle"
+msgstr "Nebelburg"
+
+msgid "decorationTypes/color_fir"
+msgstr "Color"
+
+msgid "decorationTypes/exposition"
+msgstr "Ciencia y tecnología"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "Noria"
+
+msgid "decorationTypes/floor"
+msgstr "Regalo"
+
+msgid "decorationTypes/garland_fair"
+msgstr "Guirnalda: Feria"
+
+msgid "decorationTypes/garland_fir"
+msgstr "Guirnalda: Árbol de Navidad"
+
+msgid "decorationTypes/garland_installation"
+msgstr "Guirnalda: Instalación"
+
+msgid "decorationTypes/gift"
+msgstr "Pie del árbol"
+
+msgid "decorationTypes/ground_light"
+msgstr "Iluminación pequeña"
+
+msgid "decorationTypes/hanging"
+msgstr "Colgante"
+
+msgid "decorationTypes/house_decoration"
+msgstr "Casa"
+
+msgid "decorationTypes/house_lamp"
+msgstr "Iluminación pequeña"
+
+msgid "decorationTypes/kiosk"
+msgstr "Puesto"
+
+msgid "decorationTypes/kitchen"
+msgstr "Cocina"
+
+msgid "decorationTypes/pavilion"
+msgstr "Glorieta"
+
+msgid "decorationTypes/pyro"
+msgstr "Pirotecnia"
+
+msgid "decorationTypes/random"
+msgstr "Tipo de decoración aleatorio"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "Cuenco para gato"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "Sombrero de gato"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "Cama para gato"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "Juguete para gato"
+
+msgid "decorationTypes/sculpture"
+msgstr "Escultura"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "Iluminación de la escultura"
+
+msgid "decorationTypes/snow_item"
+msgstr "Adornos de nieve"
+
+msgid "decorationTypes/snowman"
+msgstr "Muñeco de nieve"
+
+msgid "decorationTypes/street_garland"
+msgstr "Guirnaldas de exterior"
+
+msgid "decorationTypes/table"
+msgstr "Mesa"
+
+msgid "decorationTypes/top"
+msgstr "Copa del árbol"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "COLGANTE"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "PIE DEL ÁRBOL"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "GUIRNALDA"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "ILUMINACIÓN PEQUEÑA"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "COCINA"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "Aleatorio"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "ESCULTURA"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "ILUMINACIÓN DE LA ESCULTURA"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "MESA"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "COPA DEL ÁRBOL"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "GUIRNALDA EXTERIOR"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "Los colores no afectan al nivel de atmósfera festiva."
+
+msgid "decorations/tooltip/notaffect"
+msgstr "Las decoraciones no afectan al nivel de atmósfera festiva."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "Para desbloquear este artículo, compra el Lote mejorado."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "Para desbloquear este artículo, compra el Lote excelente."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "Para desbloquear este artículo, compra el Lote impresionante."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "Para desbloquear este artículo, compra el Lote asombroso."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "El artículo alquilado estará disponible durante {{@ style (color $color)}} {{daysCount}} días{{/}}. Después, se eliminará de tu cuenta sin compensación."
+msgstr[1] "El artículo alquilado estará disponible durante {{@ style (color $color)}} {{daysCount}} días{{/}}. Después, se eliminará de tu cuenta sin compensación."
+msgstr[2] "El artículo alquilado estará disponible durante {{@ style (color $color)}} {{daysCount}} días{{/}}. Después, se eliminará de tu cuenta sin compensación."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "El artículo alquilado estará disponible durante {{@ style (color $color)}}menos de 1 día{{/}}. Después, se eliminará de tu cuenta sin compensación."
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(decorationType)s de la %(setName)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "Se obtiene en el Calendario de Adviento."
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "Se obtiene en cajas grandes."
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "Se obtiene al mejorar la feria."
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "Se obtiene al mejorar el árbol de navidad."
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "Se obtiene al mejorar la instalación."
+
+msgid "decorations/tooltip/source/guest"
+msgstr "Se obtiene al completar ciertas tareas de Steve."
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "Se obtiene en las bolsas de Ferdinand."
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "Se obtiene en el Calendario de Adviento."
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "Se obtiene en las cajas grandes y puede colocarse en los espacios correspondientes."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "Este color se obtiene en el Calendario de Adviento."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "Puedes recibir colores nuevos para el árbol de Navidad en las cajas grandes."
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "Aumenta el nivel de la zona de decoración para desbloquear espacios nuevos y recibir decoraciones del grupo correspondiente. Usa esmeralda pura para mejorar la feria."
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "Aumenta el nivel de la zona de decoración para desbloquear espacios nuevos y recibir decoraciones del grupo correspondiente (excepto espacios «Color»). Usa cristal de roca para mejorar el árbol de Navidad."
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "Puede recibirse por completar ciertas tareas de Steve."
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "Aumenta el nivel de la zona de decoración para desbloquear espacios nuevos y recibir decoraciones del grupo correspondiente. Usa cristal de roca y esmeralda pura para mejorar la instalación."
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "Puede recibirse en las bolsas de Ferdinand."
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "La decoración «%(toyName)s» no está disponible actualmente"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "Decoración no disponible actualmente"
+
+msgid "dialog/purchase/button/buy"
+msgstr "Comprar"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "Comprar más créditos"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "Comprar más oro"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "Compra no disponible temporalmente por problemas técnicos. Vuelve a intentarlo más tarde."
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "Compra no disponible temporalmente"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "a los créditos"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "a la EXP libre"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "a la EXP de la tripulación"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "a la EXP de combate"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "Bonificación continua"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "Bonificaciones seleccionables"
+
+msgid "economicBonuswidget/label/default"
+msgstr "A LAS TAREAS"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "Aumenta el nivel de atmósfera festiva de tu pueblo para recibir recompensas valiosas."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "Aumenta el nivel de atmósfera festiva de tu pueblo para recibir recompensas valiosas."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "Atmósfera festiva"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "¡Sigue completando misiones de las Operaciones festivas para conseguir aún más recompensas!"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "Atmósfera festiva máxima"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "Completa las misiones de las Operaciones festivas, reúne recursos y aumenta el nivel de atmósfera festiva de tu pueblo para recibir recompensas valiosas, la divisa del evento y bonificaciones diarias. Puedes recoger recursos en tu pueblo y en los de tus mejores amigos, conseguirlos en las misiones diarias o recibirlos en las cajas grandes."
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "Evento disponible durante"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "Operaciones festivas"
+
+msgid "friends/backLabel"
+msgstr "A LA LISTA DE AMIGOS"
+
+msgid "friends/card/collect"
+msgstr "Recoge recursos de tus amigos"
+
+msgid "friends/card/empty/available"
+msgstr "Marca a tu mejor amigo con una estrella."
+
+msgid "friends/card/empty/cooldown"
+msgstr "Cuando se acabe la cuenta atrás, podrás añadir amigos a Mejores amigos."
+
+msgid "friends/card/empty/promo/description"
+msgstr "Puedes recoger hasta %(value)s recursos de cada tipo en sus Pueblos cada día."
+
+msgid "friends/card/empty/promo/title"
+msgstr "¡Añade más amigos!"
+
+msgid "friends/card/moveToHangar"
+msgstr "Al Pueblo de tu amigo"
+
+msgid "friends/card/resourcesCollected"
+msgstr "Recursos recogidos por tu amigo"
+
+msgid "friends/card/visited"
+msgstr "N.º de veces que han visitado tu Pueblo"
+
+msgid "friends/failure/message"
+msgstr "No se ha podido actualizar la lista de Pueblos de tus amigos. Vuelve a entrar en esta sección o compruébala más tarde si el error persiste."
+
+msgid "friends/failure/title"
+msgstr "Error al actualizar la lista"
+
+msgid "friends/glade/welcomeText"
+msgstr "Te damos la bienvenida al pueblo de {{@ style (color $color)}} {{friendName}}{{/}}: {{@ style (color $color)}} {{hangarName}} {{/}}"
+
+msgid "friends/header/best"
+msgstr "Mejores amigos: {{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}}/{{total}}"
+
+msgid "friends/header/friends"
+msgstr "Amigos: {{amount}}"
+
+msgid "friends/hint"
+msgstr "Marca a tus Mejores amigos con {{icon}}. Una vez al día, puedes recoger recursos de cada amigo y ellos no perderán nada. La lista de Mejores amigos puede cambiar."
+
+msgid "friends/info/banner"
+msgstr "Solo aparecen los amigos que han elegido el nombre de su pueblo y participan en las Operaciones festivas 2027. La actualización de tu lista de amigos puede llevar hasta 30 minutos."
+
+msgid "friends/loading/message"
+msgstr "Actualizando tu lista de amigos..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "Si te has divertido jugando con un jugador, puedes añadirlo a tu lista de amigos en la pantalla de resultados de batalla."
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "Puedes encontrar a jugadores afines en el clan y añadirlos a tu lista de amigos."
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "Los amigos te ayudarán a conseguir hasta %(value)s recursos de cada tipo cada día."
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "Si te gusta jugar en pelotón con otro jugador, puedes añadirlo a tu lista de amigos para manteneros en contacto."
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "Puedes añadir un jugador a tu lista de amigos usando la búsqueda por nombre de usuario en el juego. Los nombres de usuario se pueden encontrar en los foros o las redes sociales."
+
+msgid "friends/noFriends/title/battle"
+msgstr "En la pantalla de resultados de batalla"
+
+msgid "friends/noFriends/title/clan"
+msgstr "En clanes"
+
+msgid "friends/noFriends/title/common"
+msgstr "¡Encuentra a tus amigos!"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "En pelotones"
+
+msgid "friends/noFriends/title/social"
+msgstr "En redes sociales"
+
+msgid "friends/search/backToList"
+msgstr "Volver a la lista"
+
+msgid "friends/search/found"
+msgstr "Resultados encontrados: {{count}}"
+
+msgid "friends/search/notFound"
+msgstr "No se ha encontrado un amigo con este nombre."
+
+msgid "friends/search/placeholder"
+msgstr "Buscar un amigo"
+
+msgid "friends/title"
+msgstr "Recoge recursos de los Pueblos de tus amigos"
+
+msgid "friends/tooltip/clear"
+msgstr "Borrar"
+
+msgid "friends/tooltip/search"
+msgstr "Buscar"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "Puedes obtener recursos adicionales de todos tus Mejores amigos una vez al día.\n\nEsto no reducirá la cantidad de recursos que tus amigos pueden recoger. Puedes cambiar tu lista de Mejores amigos."
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "Solo puedes entrar en los pueblos de los amigos que participan en las Operaciones festivas.\n\nPara participar en el evento, tu amigo debe iniciar sesión en el juego y escoger el nombre de su pueblo."
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "No puedes marcar más de {{@ style (color $color)}} {{count}} amigos.{{/}}Desmarca uno de tus amigos para marcar a este."
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "Has conseguido todos los recursos del Pueblo de este Mejor amigo este año."
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "La marca se puede quitar en {{timer}}"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "Marcar como Mejor amigo."
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "Eliminar de Mejores amigos."
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "En batalla"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "Desconectado"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "En línea"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "Puedes obtener más recursos en el Pueblo de tu amigo en {{timer}}"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "Tareas\nde Steve"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "Desafío\nde Operaciones festivas"
+
+msgid "friendsChallenge/title"
+msgstr "Progreso en el evento de {{@ style (color $color)}}{{friendName}}{{/}}"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "OBTENER\nFICHAS"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "USAR\nFICHAS"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "Ir a la compra"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "Hay muchos tipos de regalos distintos. ¡Buena suerte!"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "COMPRAR CON"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "¡MÁS FICHAS, MÁS REGALOS!"
+
+msgid "giftMachine/error"
+msgstr "Error"
+
+msgid "giftMachine/errorType"
+msgstr "Error al completar la operación."
+
+msgid "giftMachine/hint"
+msgstr "Haz doble clic en el botón rojo o pulsa ESPACIO dos veces para omitir la animación."
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "Recibe regalos"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "Gana fichas"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "Haz clic en el botón rojo redondo"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "A LAS TAREAS"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "Completa todas las tareas de Steve"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "Alcanzar el nivel&nbsp;{level} de atmósfera festiva"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "CONDICIONES PARA COMPRAR FICHAS"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "AL PUEBLO"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "Puedes recibir fichas como recompensa por completar misiones del Desafío de Operaciones festivas y aumentar el nivel de atmósfera festiva de tu pueblo."
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "RECIBE FICHAS DE RECOMPENSA"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}} Batallas de alquiler: {{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}} Días de alquiler: {{days}}"
+
+msgid "giftMachine/retry"
+msgstr "Vuelve a hacer clic en el botón rojo redondo."
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "Continuar"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "Volver al garaje"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "Ver en el garaje"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s Batallas de alquiler: %(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s Días de alquiler: %(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "Cada {{icon}} {{@ style (color $color)}}ficha{{/}} te otorgará uno de estos artículos con la siguiente probabilidad:"
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "Usa fichas para activar la estación de regalos. Recibirás un regalo por ficha."
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "Puedes recibir fichas como recompensa por completar misiones del Desafío de Operaciones festivas y aumentar el nivel de atmósfera festiva de tu pueblo."
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "Fichas disponibles"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "Ficha de la estación de regalos"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "Comprar"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "Cancelar"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "Compra no disponible temporalmente por problemas técnicos. Vuelve a intentarlo más tarde."
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "Compra no disponible temporalmente"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "Comprando..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "Error al comprar. Inténtalo de nuevo más tarde."
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "Precio: {{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "¿Quieres comprar {{@ style (color $color)}}{{amount}}{{/}} ficha de la estación de regalos?"
+msgstr[1] "¿Quieres comprar {{@ style (color $color)}}{{amount}}{{/}} fichas de la estación de regalos?"
+msgstr[2] "¿Quieres comprar {{@ style (color $color)}}{{amount}}{{/}} fichas de la estación de regalos?"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "Compra estos artículos recreativos y puede que encuentres tu nuevo pasatiempo favorito."
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "Compra este teleférico festivo para que tu pueblo sea aún más mágico."
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "Compra este bastidor de bordado detallado, perfecto para relajarse en invierno."
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "Compra este muñeco de nieve de juguete para que le haga compañía a tu pueblo."
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "Compra esta caja de detalles de buen gusto para completar cualquier atuendo."
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "Compra este coche de juguete clásico: el regalo perfecto para el calcetín navideño."
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "Compra este tranvía festivo para hacer que tu pueblo sea aún más mágico."
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "Compra estos aperitivos urbanos clásicos para aguantar un día de acción sin descanso."
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "Compra estas herramientas de escultura para crear obras de arte heladas."
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "Compra estas luces navideñas para dar un brillo acogedor a tu pueblo."
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "Compra este kit de construcción para crear tu propia miniatura festiva."
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "Compra esta noria para disfrutar de unas vistas inigualables de tu pueblo festivo."
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "Compra esta cámara de cine para capturar los momentos más memorables de la temporada."
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "Compra este set de monólogos y ponte a practicar tus frases más ingeniosas."
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "Compra este set de acuarelas y adéntrate en el maravilloso mundo del arte."
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "Compra estos artículos de investigación esenciales para llegar al fondo de cualquier misterio."
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "Compra esta ropa vintage y este radiocasete para viajar al pasado."
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "Compra este tren de juguete para que tu pueblo avance a toda máquina hacia las fiestas."
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "Compra este set de química y prepárate para hacer experimentos explosivos."
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "Compra esta caja de detalles de buen gusto para completar cualquier atuendo."
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "¡Fantástico! Tu invitado ha recibido un artículo que aprecia."
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "Artículos de afición"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "Teleférico"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "Bastidor de bordado"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "Muñeco de nieve cambiante"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "Toques finales"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "Coche de juguete"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "Tranvía invernal"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "Aperitivos urbanos"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "Kit para tallar hielo"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "Cadena de luces"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "Edificio en miniatura"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "Noria"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "Cámara de cine"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "Set de monólogos"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "Set de pintura"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "Artículos de investigación"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "Objetos de la vieja escuela"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "Tren de juguete"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "Set de química"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "Toques finales"
+
+msgid "hangarNameDialog/accept"
+msgstr "Guardar"
+
+msgid "hangarNameDialog/cancel"
+msgstr "Cancelar"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "No podrás cambiar el nombre de tu pueblo más adelante. ¿Quieres guardarlo?"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "No podrás cambiar el nombre de tu pueblo más adelante. ¿Quieres guardar el nombre original?"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "Aleatorio"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "Guardar original"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "Guardar nuevo"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "No has cambiado el nombre de tu pueblo"
+
+msgid "hangarNameView/title"
+msgstr "Selecciona y guarda un nombre nuevo para tu pueblo o guarda el nombre original. No podrás cambiar el nombre más adelante, así que piénsatelo bien."
+
+msgid "hangarNameView/welcome/description"
+msgstr "Este es el nombre de tu Pueblo. Puedes cambiarlo más tarde."
+
+msgid "hangarNameView/welcome/title"
+msgstr "¡Te damos la bienvenida!"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "Inscripción «%(name)s»"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "Inscripciones"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "Calco «%(name)s»"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "Calcos"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "Medalla «%(name)s»"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "Estilo 2D «%(name)s»"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "Estilo 3D «%(name)s»"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "Completo"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "Una misión"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "Menos de un minuto"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s d %(hours)s h"
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s h %(minutes)s min"
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s min"
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "Todas las recompensas recibidas."
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "Y {{count}} más"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "OTRAS RECOMPENSAS"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "Elige un vehículo para comprarlo con descuento."
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "TAREAS\nCOMPLETADAS%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "TODAS LAS TAREAS\nSE COMPLETAN POR ORDEN"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "COMPLETA MISIONES CON VEHÍCULOS DE NIVEL IV A XI\nEN BATALLAS ALEATORIAS."
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "Tareas"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "Operaciones festivas"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "de Steve"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "Desafío"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "¡Completa tareas para reunir todos los artículos de tus invitados y escuchar sus fascinantes historias!"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "La increíble historia\nde Steve"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}}/{{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "Seguro que nuestro invitado hará algo con el artículo que le lleves."
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "Acción"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "Historias increíbles que Steve está deseando compartir contigo."
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "Historia"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "Bonificación continua:"
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}}/{{totalValue}} %"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "Bonificaciones seleccionables:"
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "La compra no está disponible temporalmente por motivos técnicos. Estamos trabajando para resolver el problema. Vuelve a intentarlo más tarde."
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "a los créditos"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "a la EXP libre"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "a la EXP de la tripulación"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "a la EXP de combate"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "Bonificaciones económicas por completar esta tarea:"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "Bonificaciones"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "La bonificación máxima por completar %(questsValue)s tareas de Steve"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "Solo dos bonificaciones funcionan en batalla: la bonificación de créditos siempre está activa, mientras que la bonificación de EXP debe {{@ style (color $color)}}elegirse manualmente en el garaje{{/}}."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "La bonificación de EXP seleccionada se aplica a los vehículos que tienen el mismo nivel que la atmósfera festiva, así como a los de niveles inferiores. La bonificación no se aplica a los vehículos premium ni de alquiler."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "Cuando la atmósfera festiva alcance el nivel X, las bonificaciones también se aplicarán a vehículos de nivel XI."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "Uso de las bonificaciones"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "Bonificación máxima"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "Compra no disponible temporalmente"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "#1: Encuentra tu pasión{{br}}La vida es curiosa. Estamos aquí, en una gran roca, precipitándonos por el espacio. Nada tiene sentido, pero se supone que debemos encontrar algún tipo de significado en esta locura.{{br}}Entonces, ¿qué hacemos? Bueno, esa es la gracia. Hacemos lo que nos da la gana. Hacemos deporte. Pintamos. Coleccionamos discos. Empezamos a ver series sobre crímenes reales y conducimos carros virtuales. Hacemos tonterías que no tienen la menor importancia. Pero si algo te hace sentir vivo, sí tiene importancia.{{br}}Encuentra lo que te haga sonreír y hazlo con todo tu corazón. Ah, y nunca dejes que nadie te diga que no es lo tuyo."
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "#7: Avanza con las estaciones{{br}}A veces nos enfrascamos tanto en nuestras preocupaciones humanas que olvidamos el mundo que nos rodea. En lugar de avanzar al ritmo de las estaciones, intentamos adelantarnos a ellas. Tratamos de hacer un millón de cosas a la vez sin descanso, incluso cuando fuera hace frío y está oscuro.{{br}}Pero ¿qué hacen los animales en invierno? Bajan el ritmo. Se quedan en casa y ahorran energía. ¿Acaso no nos dice eso algo?{{br}}No siempre tenemos que ir con prisas a todas partes. Un cambio de ritmo puede hacerte bien. Pon una película que te levante el ánimo, empieza un pasatiempo acogedor, juega un poco a las Operaciones festivas. Algunas cosas pueden esperar hasta la primavera."
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "#8: Mantén la calma{{br}}No soy muy fan de los superhéroes. No es mi estilo. Pero si hay algo que consideraría un superpoder en la vida real, es ser capaz de mantener la calma cuando todos pierden la cabeza a tu alrededor. Lo entiendo: somos criaturas irracionales. A veces, nuestras emociones nos superan. Pero no siempre tiene que ser así.{{br}}La próxima vez que alguien pierda los estribos y te grite que hagas algo, respira hondo. No dejes que su pánico te altere. Haz las cosas a tu ritmo. Puede que piensen que estás loco; que así sea. La realidad es que serás la persona más lista del lugar."
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "#9: Exprésate {{br}}Siempre he respetado a la gente que va a la suya. El tipo de persona que ves por la calle y piensas: «Así se hace».{{br}}Lo que conduces también debería ser un reflejo de eso. Tu yo interior. Debería decir algo sobre quién eres y qué defiendes. Pasan muchas cosas tu cabeza. No le temas a la excentricidad. Sé extravagante. Ponle un estilo ridículo a tu carro. Exprésate como puedas y quieras. No pidas perdón por ser tú.{{br}}Estás rebosante de vida, personalidad e individualidad. Sería un desperdicio mantenerlo oculto en tu interior."
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "#10: Recuerda tus raíces{{br}}Puedes elegir muchas cosas en la vida. Tus amigos, tu trabajo, las películas que ves y los juegos a los que juegas. Pero no puedes elegir de dónde procedes. Y, te guste o no, puedes abandonar tu hogar, pero tu hogar nunca te abandona del todo.{{br}}Llevas ese lugar contigo a dondequiera que vayas. Estarás en la otra punta del mundo y encontrarás pequeñas cosas que te lo recordarán: el olor a café recién molido de una cafetería de la esquina, una panadería con dónuts glaseados, una pila de periódicos junto a un quiosco.{{br}}Acabes donde acabes, no olvides de dónde vienes."
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "#11: Forja tu futuro{{br}}¿Dónde te ves dentro de cinco años? Es una pregunta horrible, lo sé. El tipo de pregunta que te podrían hacer en una entrevista para un trabajo que ni siquiera sabes si quieres. Pero hay que enfrentarse a ella de vez en cuando. Las decisiones que tomamos hoy definen quiénes seremos en el futuro.{{br}}No te obsesiones con hacerlo todo bien a la primera, o perderás la cabeza. Pero créeme, que he interpretado a personajes que han tomado un montón de decisiones vitales cuestionables: vas a tener que convivir con tu yo del futuro. Intenta que sea alguien con quien te lleves bien."
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "#12: Dirige la película de tu vida{{br}}¿Te gustan las películas? Bien, estás en una. Solo que en esta película no hay un guion que seguir ni un editor que corte las partes que no te gustan.{{br}}Así que tienes que improvisar. No siempre será bonito ni cómodo. Acabarás con una mezcla de géneros: un poco de acción por aquí, una pizca de comedia por allá. Y con suerte, también un poco de romance.{{br}}Pero no olvides que tienes el control creativo sobre todo esto. Si la trama se vuelve aburrida, añade un giro, llévala en otra dirección. Aquí mandas tú. Hay material nuevo por todas partes. Solo tienes que aprovecharlo."
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "#2: Ve a por todas{{br}}Mira, si quieres sobresalir en algo, tienes que obsesionarte un poco. Tienes que darle vueltas y preocuparte por los pequeños detalles. ¿Te apetece ser comediante? Ensaya ese monólogo hasta que lo recites en sueños. ¿Te gustan los carros? Entra en el Inspector de blindaje y disfruta con los ángulos de normalización.{{br}}Es broma... a medias. Todo con moderación, por supuesto. Pero tus intereses son los que te definen. Así que ¿por qué no vivirlos al máximo? Cuanto más presumas de tus pasiones, más disfrutarás de ellas."
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "#3: No pases por alto los detalles{{br}} No todos estamos destinados a ser presentadores de programas de crímenes ni detectives privados que trabajan en casos sin resolver de hace décadas. No te digo que cojas una lupa y un cuaderno y te lances de cabeza a las madrigueras de las teorías de conspiración.{{br}}Pero nunca está de más intentar adoptar un enfoque más metódico, bajar el ritmo y prestar un poco más de atención a los detalles que normalmente pasarías por alto. Sí, incluso en batalla. Mantén los ojos abiertos y sopesa todas las pruebas antes de sacar demasiadas conclusiones. Quizá te sorprenda lo que descubras."
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "#4: Mantén tu espíritu joven{{br}}Nos guste o no, todos nos hacemos mayores. Pero hacerse mayor no significa envejecer. Las cosas que nos gustaban en nuestra infancia son una parte muy importante de nuestra vida, y es una pena abandonarlas. ¿Por qué deberíamos perder el contacto con nuestro niño interior?{{br}} Yo creo que debería evitarse. No hay límite de tiempo para ser uno mismo. Haz lo que te gusta, vístete como quieras, retoma tus viejas aficiones y prueba cosas que nunca has probado antes. No tengas miedo de hacer el ridículo.{{br}} Si alguien intenta decirte que te comportes como alguien de tu edad, mándalo a paseo. De todos modos, tú te lo pasarás mejor que ellos."
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "#5: Nunca dejes de experimentar{{br}}Es curioso cómo todos somos científicos de niños, ¿verdad? Esos sets de química caseros eran la vía de escape perfecta para nuestra curiosidad natural. ¿Qué pasará si mezclo esto con aquello? ¿Qué puedo hacer para que esto explote?{{br}}Con los años, dejamos que se pierda esa sensación de asombro y la sed de conocimiento. Pero ¿y si no lo fuera así?{{br}} No digo que te conviertas en un científico loco y montes un laboratorio de biotecnología en tu garaje. Simplemente mantén la mente curiosa y el corazón abierto. La vida es mucho más divertida cuando empiezas a ver cada día como una oportunidad para aprender algo nuevo."
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "#6: Respeta tus responsabilidades {{br}}Haz lo que te gusta, y hazlo constantemente. Pero recuerda que, por desgracia, la vida no puede ser todo diversión y juegos. Hay cosas de las que tienes que ocuparte, decisiones importantes que tienes que tomar.{{br}}Verás que dar buena imagen ayuda. Un buen traje, un reloj de pulsera sólido. Una flor en la solapa para añadir un toque de clase. Todo eso te dará la confianza que necesitas para enfrentarte a cualquier cosa que la vida te depare.{{br}}Simplemente mantén el equilibrio. Haz el tonto, juega, disfruta de las pequeñas cosas. Pero también debes saber cuándo soltar el control y ponerte serio."
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "Completa la tarea de Steve para desbloquear la historia."
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "Próximas recompensas:"
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "Habrá un nuevo par de misiones cada día."
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "Las recompensas se revelarán cuando las misiones estén disponibles."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "Elige un vehículo desarrollable de nivel {{@ style (color $color)}}{{level}} {{/}}para aplicarle un {{@ style (color $color)}}{{discount}} {{/}} de descuento de créditos."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "El precio del vehículo en créditos se ha reducido en un {{@ style (color $color)}}{{discount}}{{/}}."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "Elige un vehículo desarrollable de nivel {{@ style (color $color)}}{{level}} {{/}}para aplicarle un {{@ style (color $color)}}{{discount}} {{/}} de descuento de créditos."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "El descuento aplicado es permanente."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "Elige un vehículo al que aplicar el descuento"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "Descuento aplicado: {{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "Descuento del {{discount}} para vehículos de nivel {{tier}}"
+
+msgid "infoPage/description"
+msgstr "El evento navideño del juego tendrá lugar del {{fromDate}} al {{toDate}}. Reúne recursos para decorar y mejorar tu acogedor Pueblo, visita los Pueblos de tus amigos, completa misiones diarias y tareas de Steve para recibir recompensas valiosas y mejorar tus bonificaciones económicas."
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "Las cajas grandes pueden incluir vehículos premium, estilos 3D, accesorios 3D u otras recompensas valiosas. También ofrecen oro y recursos de regalo."
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "Las cajas grandes pueden incluir vehículos premium, estilos 3D, accesorios 3D u otras recompensas valiosas. Las cajas grandes también ofrecen recursos de regalo, así como otros artículos útiles."
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "Gana recursos por completar misiones diarias o recógelos en tu Pueblo y los Pueblos de tus Mejores amigos. Las cajas grandes también pueden contener recursos."
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "Los recursos pueden servir para varias cosas, como desarrollar tu pueblo, completar tareas de invitación y recibir bonificaciones económicas."
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "Abre cajas grandes y recibe artículos de valor"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "Obtén recursos de distintas fuentes"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "Usa la divisa festiva: recursos"
+
+msgid "infoPage/toBuy"
+msgstr "Ir a la compra"
+
+msgid "infoPage/toPortal"
+msgstr "Detalles del evento"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "Al evento"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "A la estación"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "A la tienda"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "A las recompensas"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "Al gato"
+
+msgid "levelUpView/additionalRewards"
+msgstr "También has recibido:"
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "¡NIVEL DE ATMÓSFERA FESTIVA AUMENTADO!"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "¡NIVEL MÁXIMO!"
+
+msgid "levelUpView/level"
+msgstr "NIVEL %(level)s"
+
+msgid "levelUpView/okButton/default"
+msgstr "¡Afirmativo!"
+
+msgid "levelUpView/okButton/level1"
+msgstr "Al garaje"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "Y %(count)s más"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "Espacio para vehículo de Operaciones festivas de nivel {level} recibido"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "¡Has desbloqueado la tienda de Operaciones festivas!"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "Completa las misiones de Ferdinand para obtener recompensas variadas y compra los lotes de Ferdinand para conseguir premios aún mejores y regalos especiales para tu amigo felino."
+
+msgid "levelUpView/rewards/level"
+msgstr "NIVEL %(level)s"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "Ferdinand el Gato"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "REGALOS PARA {{level}}"
+
+msgid "levelUpView/rewards/title"
+msgstr "¡ENHORABUENA!"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "Sube de nivel la atmósfera festiva mejorando el árbol de Navidad, la feria y la instalación de tu Pueblo. Para ello, usa recursos como cristal de roca y esmeralda pura."
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "No se ha alcanzado el nivel de atmósfera festiva"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "Reclutar"
+
+msgid "levelsRewards/tankWoman"
+msgstr "Tripulante mujer"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "Vehículos de Operaciones festivas"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)s×%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "×%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "Un estado de cuenta especial que te proporciona\nmás créditos y experiencia, así como\nopciones adicionales."
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "Días de cuenta premium de WoT: %(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "Convierte los recursos que tienes en los que necesitas."
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "Conversor de recursos"
+
+msgid "marketplace/banner"
+msgstr "Puedes comprar tantos lotes como quieras. ¡Vuelve a por los conjuntos de años anteriores y consigue copias adicionales de tus elementos de personalización favoritos!"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "¿Quieres comprar el «%(name)s»?"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "Comprar"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "Cancelar"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "Total:"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "Compra no disponible temporalmente por problemas técnicos. Vuelve a intentarlo más tarde."
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "Compra no disponible temporalmente"
+
+msgid "marketplace/kit/button/buy"
+msgstr "Comprar"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "Al estilo"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "Recompensas por subir de nivel la atmósfera festiva en %(year)s. Este lote puede incluir un estilo.\n\nEl descuento por primera compra aplicado depende del nivel de atmósfera festiva alcanzado en las Operaciones festivas %(year)s (nivel I excluido)."
+
+msgid "marketplace/kit/description/Bro"
+msgstr "Recompensas por recoger recursos en los pueblos de tus mejores amigos en %(year)s. Este lote puede incluir un estilo, un calco e inscripciones.\n\nEl descuento por primera compra aplicado depende del número de recompensas recibidas anteriormente."
+
+msgid "marketplace/kit/description/Cat"
+msgstr "Recompensas por completar las tareas del Gato de Redshire en %(year)s. Este lote puede incluir estilos, calcos e inscripciones.\n\nEl descuento por primera compra aplicado depende del número de recompensas recibidas anteriormente."
+
+msgid "marketplace/kit/description/Dog"
+msgstr "Recompensas por abrir bolsas de Chaffee en Operaciones festivas %(year)s. Este lote puede incluir un estilo 2D, un calco o una inscripción.\n\nEl descuento por primera compra aplicado depende del número de recompensas recibidas anteriormente."
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "Recompensas por recoger recursos en los pueblos de tus Mejores amigos en %(year)s. Este lote puede incluir un estilo, un calco e inscripciones.\n\nEl descuento aplicado depende del número de recompensas recibidas anteriormente."
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "Recompensas de la progresión del Correo festivo %(year)s. Este lote puede incluir estilos, calcos e inscripciones.\n\nEl descuento por primera compra aplicado depende del número de recompensas recibidas anteriormente."
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "Recompensa sorpresa en las Operaciones festivas %(year)s. Incluye un estilo 2D."
+
+msgid "marketplace/kit/description/default"
+msgstr "Recompensas por completar una colección de %(year)s. Este lote puede incluir estilos, calcos, emblemas e inscripciones.\n\nEl descuento por primera compra aplicado depende del número de recompensas recibidas anteriormente."
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "Lote del estilo «Caja de decoraciones»"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "Lote de estilo «Caja de bombones»"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "Lote de estilo «Pura nieversión»"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "Llegaron las fiestas"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "Lote de estilo «Los modales hacen al hombre»"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "Lote de estilo «Desde las profundidades»"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "Noche de juegos"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "Lote del estilo «Estampado informal con patas»"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "Lote de estilo «Gatos en caja»"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "Lote del estilo «Pelusilla»"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "Test de Pataschach"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "Lote del estilo «Vidrio templado»"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "Lote del estilo «Jengibre armado»"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "Lote del estilo «Sol, fa#, mi, re, do, si, la, sol»"
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "Lote del estilo «Blindaje termoaislante»"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "Lote de estilo «En guardia»"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "Lote del estilo «Buen chico»"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "Bolsa de huesos"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "Lote del estilo «Regalo pesado»"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "Lote del estilo «Mandarino»"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "Lote del estilo «Carta astral»"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "Lote del estilo «Camuflaje robótico»"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "Lote del estilo «En plena infancia»"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "Lote del estilo «Juntos y a pulso»"
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "Calco «Decoración del árbol de Navidad»"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "Calco «Alegría desenfrenada»"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "Calco «País de las Maravillas»"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "Lote del estilo «Como la copa de un pino»"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "Lote del estilo «Alfombra roja»"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "Lote del estilo «Blindaje granular»"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "Lote del estilo «Cítrico»"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "Lote del estilo «Noche centelleante»"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "Lote del estilo «Pétalos de sakura»"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "Lote del estilo «Magia panda»"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "Lote del estilo «Blindadorable»"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "Lote de estilo «Fiestas sobre ruedas»"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "Lote del estilo «Alegría navideña»"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "Envuelto a la perfección"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "Lote del estilo «Año Nuevo chino»"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "Lote del estilo «Navidades modernas»"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "Lote del estilo «Año Nuevo soviético»"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "Lote del estilo «Navidades tradicionales»"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "RECIBIDA"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "Nivel {{level}} de atmósfera festiva\nnecesario para la compra"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "MÉTODO DE COMPRA"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "CONTENIDO DEL LOTE"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "PRECIO"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "Progresión de la atmósfera festiva 2023"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "Progresión de la atmósfera festiva 2024"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "Progresión de la atmósfera festiva 2025"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "Progresión de la atmósfera festiva 2026"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "Progresión de mejores amigos 2024"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "Progresión de mejores amigos 2025"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "Progresión de mejores amigos 2026"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "Tareas del Gato de Redshire 2023"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "Tareas del Gato de Redshire 2024"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "Tareas del Gato de Redshire 2025"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "Tareas del Gato de Redshire 2026"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "Álbum de la Colección navideña 2019"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "Álbum de la Colección navideña 2020"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "Álbum de la Colección navideña 2021"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "Álbum de la Colección navideña 2022"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "Misiones de Chaffee 2024"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "Misiones de Chaffee 2025"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "Misiones de Chaffee 2026"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "Álbum de la Colección mágica 2019"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "Álbum de la Colección mágica 2020"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "Álbum de la Colección mágica 2021"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "Álbum de la Colección mágica 2022"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "Progresión de mejores amigos 2023"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "Sistema de entrega de regalos 2022"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "Álbum de decoraciones grandes 2020"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "Álbum de decoraciones grandes 2021"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "Álbum de decoraciones grandes 2022"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "Álbum de la Colección de Año Nuevo 2019"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "Álbum de la Colección de Año Nuevo 2020"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "Álbum de la Colección de Año Nuevo 2021"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "Álbum de la Colección de Año Nuevo 2022"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "Álbum de la Colección lunar 2019"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "Álbum de la Colección lunar 2020"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "Álbum de la Colección lunar 2021"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "Álbum de la Colección lunar 2022"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "Regalo especial de Navidad 2024"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "Regalo especial de Navidad 2025"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "Regalo especial de Navidad 2026"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "Álbum de la Colección del Año Nuevo chino 2018"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "Álbum de la Colección de Navidades modernas 2018"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "Álbum de la Colección del Año Nuevo soviético 2018"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "Álbum de la Colección de Navidades tradicionales 2018"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "Lote no recibido"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "Alcanza el nivel {level} de atmósfera festiva para acceder a la compra."
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "Progresión de la atmósfera festiva"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "Progresión de mejores amigos"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "Tareas del Gato de Redshire"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "Álbum de la Colección navideña"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "Misiones de Chaffee"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "Álbum de la Colección mágica"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "Progresión de mejores amigos"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "Sistema de entrega de regalos"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "Álbum de decoraciones grandes"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "Álbum de la Colección de Año Nuevo"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "Álbum de la Colección lunar"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "Regalo especial de Navidad"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "Álbum de la Colección del Año Nuevo chino"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "Álbum de la Colección de Navidades modernas"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "Álbum de la Colección del Año Nuevo soviético"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "Álbum de la Colección de Navidades tradicionales"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "Nivel de atmósfera festiva alcanzado en las Operaciones festivas {{year}}: {{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "{{collectionName}} {{collectionYear}} Recompensas recibidas: {{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "Este vehículo necesita reparación."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "La personalización del vehículo seleccionado no está disponible."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "No disponible"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "Este vehículo está en la batalla."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "Este vehículo está en una unidad táctica."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "Ningún vehículo apto."
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "Recursos insuficientes"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "Requerido:"
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "Recoge recursos en tu pueblo y el de tus mejores amigos, gánalos en batalla y recíbelos al abrir cajas grandes."
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "Recompensas de las colecciones de 2021."
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "Recompensas de las colecciones y el Correo festivo de 2022."
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "Recompensas por completar la progresión del evento y recoger recursos de tus amigos en las Operaciones festivas 2023."
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "Recompensas por completar la progresión del evento y recoger recursos de tus amigos en las Operaciones festivas 2024."
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "Recompensas por completar la progresión del evento y recoger recursos de tus amigos en las Operaciones festivas 2025."
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "Recompensas por completar la progresión del evento y recoger recursos de tus amigos en las Operaciones festivas 2026."
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "Recompensas de las colecciones de 2018-2021."
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "Disponible al alcanzar el nivel {level} de atmósfera festiva durante el evento «Operaciones festivas»."
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "Puedes usar recursos para comprar recompensas de los eventos previos en la tienda de Operaciones festivas."
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "Artículos especiales en la tienda de Operaciones festivas"
+
+msgid "masteryProgression/counter/title"
+msgstr "MAESTRÍA"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "Reúne {{tokens}} sello de maestría para obtener un descuento del {{discount}} % en la recompensa de maestría."
+msgstr[1] "Reúne {{tokens}} sellos de maestría para obtener un descuento del {{discount}} % en la recompensa de maestría."
+msgstr[2] "Reúne {{tokens}} sellos de maestría para obtener un descuento del {{discount}} % en la recompensa de maestría."
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "Reúne {{tokens}} sello de maestría para recibir la recompensa de maestría gratis."
+msgstr[1] "Reúne {{tokens}} sellos de maestría para recibir la recompensa de maestría gratis."
+msgstr[2] "Reúne {{tokens}} sellos de maestría para recibir la recompensa de maestría gratis."
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "−{{discount}} % de descuento"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "Descuento"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "Detalles"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "Debes tener a Chaffee en tu Pueblo si quieres desbloquearlo como mascota.\n\nMejora el árbol de Navidad, la feria y el instalación de tu Pueblo y alcanza el nivel II de atmósfera festiva."
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "Chaffee está en camino"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "Freya"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "En posesión"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "¡Afirmativo!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "Cancelar"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "Comprar más oro"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "Previsualizar en la guarida"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "Comprar"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "Las mascotas no te acompañan en batalla, pero añaden un toque de personalidad a tu garaje y suministran bonificaciones económicas de gran valor. El Husky otorga +10 % de EXP de combate en cada batalla hasta 10 veces al día."
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "Reúne {{masterySealsForDiscount}} sellos de maestría para obtener un descuento en tu compra o {{masterySealsCountForFree}} sellos de maestría para conseguir la mascota gratis. Tu mascota nunca abandonará el garaje, ni siquiera cuando termine el evento."
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "Reúne {{masterySealsForDiscount}} sellos de maestría para obtener un descuento en tu compra, o {{masterySealsCountForFree}} sellos de maestría para conseguir el estilo gratis."
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "Reúne {{masterySealsForDiscount}} sellos de maestría para obtener un descuento en tu compra, o {{masterySealsCountForFree}} sellos de maestría para conseguir el vehículo gratis."
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "Husky"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "Reúne sellos de maestría"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "Recompensa de maestría"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "Una nueva mascota para el garaje"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "Compra no disponible temporalmente por problemas técnicos. Inténtalo de nuevo más tarde."
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "Compra no disponible temporalmente"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "Volver a la feria"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "Volver al árbol de Navidad"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "Volver a la instalación"
+
+msgid "maxLevelReached/description"
+msgstr "Como recompensa, has recibido decoraciones para tu Pueblo. Crean una atmósfera acogedora y estarán en tu Pueblo hasta que acabe el evento."
+
+msgid "maxLevelReached/title/Fair"
+msgstr "La feria ha subido al nivel %(level)s. Has recibido %(toysCount)s decoraciones y un decorado."
+
+msgid "maxLevelReached/title/Fir"
+msgstr "El árbol de Navidad ha subido al nivel %(level)s. Has recibido %(toysCount)s decoraciones y un decorado."
+
+msgid "maxLevelReached/title/Installation"
+msgstr "La instalación ha subido al nivel %(level)s. Has recibido %(toysCount)s decoraciones y un decorado."
+
+msgid "menu/backToFriendsList"
+msgstr "A LA LISTA DE AMIGOS"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "Haz clic para volver a tu lista de amigos."
+
+msgid "menu/close"
+msgstr "AL GARAJE"
+
+msgid "menu/closeTooltip"
+msgstr "Volver al garaje"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "Probabilidad de obtención"
+
+msgid "messages/quotes"
+msgstr "«%(text)s»"
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "Nombre del Pueblo de tu amigo."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "Los amigos que visiten tu Pueblo verán su nombre único durante todo el evento."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "Nombre de tu Pueblo"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "Nivel de la atmósfera festiva del Pueblo de tu amigo."
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "A Exterior"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "Al garaje"
+
+msgid "notification/attached3D/description"
+msgstr "Consulta la sección «Accesorios 3D» en Exterior."
+
+msgid "notification/attached3D/subtitle"
+msgstr "Accesorio 3D %(rarity)s"
+
+msgid "notification/cityNameChanged"
+msgstr "Nombre del pueblo guardado."
+
+msgid "notification/cityNameChanged/error"
+msgstr "No se ha podido guardar el nombre del pueblo. Inténtalo de nuevo más tarde."
+
+msgid "notification/cityNameChanged/header"
+msgstr "¡Enhorabuena!"
+
+msgid "notification/finish"
+msgstr "Las Operaciones festivas han terminado. Gracias por participar. ¡Nos vemos en el campo de batalla!"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "¡Recursos recogidos de %(friendName)s!"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "Error al completar la operación."
+
+msgid "notification/friendService/disabled"
+msgstr "La sección «Amigos» no está disponible por problemas técnicos."
+
+msgid "notification/friendService/requestError"
+msgstr "Error al completar la operación."
+
+msgid "notification/fullCityName"
+msgstr "%(name)s %(description)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "Ya puedes comprar fichas de la estación de regalos."
+
+msgid "notification/giftMachine/available/button"
+msgstr "A la estación"
+
+msgid "notification/giftMachine/available/header"
+msgstr "¡Enhorabuena!"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "Nivel de atmósfera festiva alcanzado: %(level)s de %(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "¡Recompensas recibidas!"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "Las operaciones con cajas están suspendidas temporalmente."
+
+msgid "notification/lootBox/suspend/header"
+msgstr "¡Atención!"
+
+msgid "notification/marketplace/available/body"
+msgstr "Hay artículos a la venta en la tienda de Operaciones festivas."
+
+msgid "notification/marketplace/available/button"
+msgstr "Ir a la tienda"
+
+msgid "notification/marketplace/available/header"
+msgstr "¡Enhorabuena!"
+
+msgid "notification/piggyBank/button/default"
+msgstr "¡Afirmativo!"
+
+msgid "notification/piggyBank/button/style"
+msgstr "Al estilo"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "A amigos"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "¡Recompensas por Mejores amigos recibidas!"
+
+msgid "notification/piggyBank/title/single"
+msgstr "¡Has recibido %(reward)s!"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "A amigos"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "Recoger recursos"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "A los recursos"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "¡Haz amigos, y compartirán recursos contigo!"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "Te has perdido un día, ¡así que asegúrate de recoger más recursos hoy!"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "¿Quieres conseguir hasta {{@ style (color $color)}} {{resourcesCount}} recursos{{/}} de cada tipo al día?"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "¡Recoge {{@ style (color $color)}} {{resourcesCount}} recursos{{/}} de cada tipo de {{@ style (color $color)}}{{friendName}}!{{/}}"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "¡Recoge {{@ style (color $color)}} {{resourcesCount}} recursos{{/}} de cada tipo!"
+
+msgid "notification/resume"
+msgstr "Las Operaciones festivas han vuelto."
+
+msgid "notification/rewardsReminder"
+msgstr "Tienes recompensas sin usar. ¡No te olvides de activarlas antes de mediados de marzo!"
+
+msgid "notification/suspend"
+msgstr "Las Operaciones festivas se han suspendido temporalmente."
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "Y %(amount)s más"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "Ir al evento"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "Nivel de atmósfera festiva alcanzado: {{@ style (color $color)}}{{level}}{{/}} de {{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "Todas las misiones de desafío de Operaciones festivas completadas"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "Misiones del desafío de Operaciones festivas completadas: {{@ style (color $color)}}{{completedAssignments}}{{/}} de {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "Accesorio 3D %(rarity)s"
+
+msgid "notifications/challenge/label/discount"
+msgstr "Descuento en un vehículo de nivel %(level)s"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "¡Todas las tareas de {{guestName}} completadas!"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "Steve"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "Tareas de {{guestName}} completadas: {{@ style (color $color)}}{{completedAssignments}}{{/}} de {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "A las cajas"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "¡Cajas navideñas recibidas!"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "¡Cajas mágicas recibidas!"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "¡Cajas de Año Nuevo recibidas!"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "¡Cajas lunares recibidas!"
+
+msgid "notifications/mastery/title"
+msgstr "Desafío de Operaciones festivas completado por maestría"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "Misiones de Ferdinand {{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "completadas: {{@ style (color $color)}}{{current}}{{/}}/{{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "Disfruta de tu regalo: accesorios 3D y mucho más"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "Disfruta de tu regalo: %(amount)s inscripciones «%(itemName)s» recibidas"
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "Disfruta de tu regalo: %(amount)s calcos «%(itemName)s» recibidos"
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "Disfruta de tu regalo: Estilo 2D «%(itemName)s» recibido"
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "Para Ferdinand"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "Compra lotes para obtener recompensas mejoradas y artículos para Ferdinand."
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "Ferdinand está aquí, ¡y tiene una sorpresa para ti!"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "Fichas disponibles"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "Cambia fichas por recompensas en la estación de regalos especial."
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "Puedes ganar fichas por completar las misiones de Desafío de Operaciones festivas o alcanzar ciertos niveles de atmósfera festiva. Las fichas sirven para activar la estación de regalos."
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "Estación de regalos"
+
+msgid "percentageValue/default"
+msgstr "%(value)s %"
+
+msgid "percentageValue/withMinus"
+msgstr "−{{value}} %"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s %"
+
+msgid "petRewardView/buttonAccept"
+msgstr "¡Afirmativo!"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "A la guarida"
+
+msgid "petRewardView/rewardDescription"
+msgstr "{{petName}} dará vida a tu garaje entre batallas.\n¡Obtén recompensas adicionales y accede a eventos únicos!"
+
+msgid "petRewardView/title"
+msgstr "¡{{petName}} ha llegado para quedarse!"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "DESAFÍO DE OPERACIONES FESTIVAS"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "MISIÓN DE DESAFÍO COMPLETADA"
+
+msgid "progress/default"
+msgstr "{{value}}/{{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "Al desafío"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "Comprar"
+
+msgid "promoInfo/text"
+msgstr "Completa las misiones del Desafío de Operaciones festivas para obtener a {{petName}} e incorporarlo gratis y de forma permanente a tu garaje o usa oro para comprar a este compañero de cuatro patas. {{petName}} permanecerá a tu lado incluso cuando termine el evento."
+
+msgid "promoInfo/title"
+msgstr "Cómo se consigue"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "Usa fichas para activar la estación de regalos. Recibirás un regalo por ficha."
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "Bonificaciones económicas"
+
+msgid "randomResourceTooltip/description"
+msgstr "Usa recursos para completar las tareas de tus invitados, subir de nivel el árbol de Navidad, la instalación y la feria, así como realizar otras acciones."
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "{{@ style (color $color)}} {{value}} artículos {{/}} de uno de los siguientes recursos:"
+
+msgid "randomResourceTooltip/title"
+msgstr "Recurso aleatorio"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "Se aplica a toda la tripulación. Una vez estudiado, el libro de la tripulación ofrece 20 000 puntos de experiencia a cada tripulante. Puede obtenerse por completar misiones y participar en eventos del juego."
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "Las directivas surten efecto durante una batalla. Mejoran cualificaciones entrenadas o activan las que aún no lo están."
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "Se aplica a toda la tripulación. Una vez estudiado, el libro de la tripulación ofrece 100 000 puntos de EXP a cada tripulante. Puede obtenerse por participar en eventos del juego."
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "Las directivas mejoran el efecto del equipamiento montado en un vehículo durante una batalla."
+
+msgid "randomReward/description/randomHOToy"
+msgstr "Las decoraciones no influyen en el nivel de atmósfera festiva. Las conservarás hasta el final del evento para que tu pueblo sea más acogedor."
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "Obtén una cartilla de entrenamiento aleatoria para entrenar a tus tripulantes más rápido"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "Obtén directivas de tripulación aleatorias"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "Obtén una guía de entrenamiento aleatoria para entrenar a tus tripulantes más rápido"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "Obtén directivas de equipamiento aleatorias"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "Obtén una decoración aleatoria para el árbol de Navidad, la feria o la instalación"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "Cartilla de entrenamiento aleatoria"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "Directivas de tripulación aleatorias"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "Guía de entrenamiento aleatoria"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "Directivas de equipamiento aleatorias"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "Decoración aleatoria"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "Ámbar cálido"
+
+msgid "resource/type/ny_crystal"
+msgstr "Cristal de roca"
+
+msgid "resource/type/ny_emerald"
+msgstr "Esmeralda pura"
+
+msgid "resource/type/ny_iron"
+msgstr "Hierro meteórico"
+
+msgid "resourceBox/label/multiple"
+msgstr "RECOGER RECOMPENSAS"
+
+msgid "resourceBox/label/single"
+msgstr "RECOGER RECOMPENSA"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "Todas las recompensas recibidas."
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "Puedes recoger recursos de tus %(friendsCount)s Mejores amigos una vez al día. Esto no afectará a la cantidad de recursos que pueden recoger en sus Pueblos."
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "Recolección de recursos"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "Haz clic para ver las recompensas"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "Puedes recibir recompensas al recoger recursos en los Pueblos de tus Mejores amigos."
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "Recompensa por recoger recursos de tus Mejores amigos"
+
+msgid "resourceCollector/button/collect"
+msgstr "Recoger recursos"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "Marcar como Mejor amigo"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "A amigos"
+
+msgid "resourceCollector/status/Available"
+msgstr "¡Recoge {{@ style (color $color)}} {{collectAmount}} recursos{{/}} de cada tipo en el pueblo de tu amigo todos los días!"
+
+msgid "resourceCollector/status/Finished"
+msgstr "¡Has recogido todos los recursos disponibles en el pueblo de este Mejor amigo este año! Descubre las demás maneras de obtener recursos."
+
+msgid "resourceCollector/status/Limit"
+msgstr "Ya tienes {{@ style (color $color)}}dos Mejores amigos{{/}}. Para recoger recursos de este amigo, márcalo como Mejor amigo en tu lista de amigos."
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "Has superado el límite de {{@ style (color $color)}}Mejores amigos{{/}} de los que puedes obtener recursos adicionales. Puedes cambiar tu elección en la lista de amigos en {{icon}} {{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "Para recoger {{@ style (color $color)}} {{collectAmount}} recursos{{/}} de cada tipo al día en el pueblo de este amigo, márcalo como {{@ style (color $color)}}Mejor amigo.{{/}}"
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{icon}} Puedes recoger {{@ style (color $color)}} {{collectAmount}} recursos{{/}} de cada tipo en el pueblo de tu Mejor amigo en{{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/available"
+msgstr "¡Recoge {{@ style (color $color)}} {{collectAmount}} recursos {{/}}de cada tipo!"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}} Días de recolección perdidos: {{skippedDays}}. ¡Hoy puedes recoger tus {{@ style (color $color)}} {{collectAmount}} recursos diarios {{/}} y {{@ style (color $color)}} {{collectAmountExtra}} recursos {{/}}más de cada tipo!"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{icon}} Puedes recoger {{@ style (color $color)}} {{collectAmount}} recursos {{/}}de cada tipo en {{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/finished"
+msgstr "¡Has recogido todos los recursos disponibles este año en el pueblo! Descubre las demás maneras de obtener recursos."
+
+msgid "resourceCollector/status/note"
+msgstr "Esto no reducirá la cantidad de recursos que puede recoger tu amigo."
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "Puedes recoger {{@ style (color $color)}} {{collectAmount}} recursos{{/}} de cada tipo una vez al día.{{br}} Si te pierdes uno o varios días, podrás recoger {{@ style (color $color)}} {{collectAmountExtra}} recursos{{/}} de cada tipo la próxima vez.{{br}} Se compensan los recursos solo por {{@ style (color $color)}}un{{/}} día perdido."
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "Te has perdido uno o varios días y no has recogido recursos. Hoy puedes recoger{{@ style (color $color)}} {{collectAmountExtra}} recursos{{/}} de cada tipo.{{br}} Número estándar por día: {{@ style (color $color)}} {{collectAmount}} recursos{{/}} de cada tipo."
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "Puedes recoger {{@ style (color $color)}} {{collectAmount}} recursos{{/}} de cada tipo una vez al día.{{br}} Si te pierdes uno o varios días, podrás recoger {{@ style (color $color)}} {{collectAmountExtra}} recursos{{/}} de cada tipo la próxima vez.{{br}} Se compensan los recursos solo por {{@ style (color $color)}}un{{/}} día perdido."
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "¡Has recogido todos los recursos disponibles este año en el pueblo!{{br}} Descubre las demás maneras de obtener recursos."
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "Estamos trabajando para solucionar el problema. Vuelve a intentarlo más tarde."
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "Recolección de recursos"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "Recursos por días perdidos"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "Los recursos estarán disponibles en {{timer}}"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "Recolección de recursos"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "No se puede recoger"
+
+msgid "resourceListTooltip/title"
+msgstr "Recursos principales por tipo de caja"
+
+msgid "resourceProgression/collectLabel"
+msgstr "Todas las recompensas recogidas"
+
+msgid "resourceProgression/finalLabel"
+msgstr "Todas las recompensas recibidas"
+
+msgid "resourceProgression/label"
+msgstr "Recolección de recursos de tus Mejores amigos"
+
+msgid "resourceTooltip/available"
+msgstr "Disponible"
+
+msgid "resourceTooltip/description"
+msgstr "Uds. disponibles al día"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "Usa ámbar cálido para completar tareas."
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "Usa cristal de roca para subir de nivel tu árbol de Navidad y tu instalación."
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "Usa esmeralda pura para subir de nivel tu feria y tu instalación."
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "Usa hierro meteórico para completar tareas."
+
+msgid "resourceTooltip/forShop/description"
+msgstr "Una divisa temporal del juego para las Operaciones festivas. Usa los recursos para completar las tareas de tus invitados, subir de nivel el árbol de Navidad, la instalación y la feria, así como para realizar otras acciones."
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "Cada caja contiene recursos"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "Si te pierdes uno o varios días, podrás recibir más ámbar cálido la próxima vez."
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "Si te pierdes uno o varios días, podrás recibir más cristal de roca la próxima vez."
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "Si te pierdes uno o varios días, podrás recibir más esmeralda pura la próxima vez."
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "Si te pierdes uno o varios días, podrás recibir más hierro meteórico la próxima vez."
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "Estamos trabajando para solucionar el problema. Vuelve a intentarlo más tarde."
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "Datos no disponibles"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "Convertir"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "Cancelar"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "La operación no está disponible temporalmente por problemas técnicos. Vuelve a intentarlo más tarde."
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "No se puede convertir"
+
+msgid "resourcesConvertDialog/title"
+msgstr "¿Quieres convertir {{from}} en {{to}}?"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "Convertir"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "Has indicado un valor superior a los recursos en tu caja fuerte."
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "Tasa de conversión: {{from}} a {{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "Indica un valor que sea un {{@ style (color $color)}}múltiplo de {{multiple}} {{/}}para recibir un número entero del recurso necesario. Los valores que no son múltiplos de {{multiple}} se redondean a la baja {{@ style (color $color)}}automáticamente{{/}}."
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "Indica un valor que sea un {{@ style (color $color)}}múltiplo de {{multiple}} {{/}}para gastar un número entero del recurso necesario. Los valores que no son múltiplos de {{multiple}} se redondean a la baja {{@ style (color $color)}}automáticamente{{/}}."
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "A las cajas grandes"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "A las misiones diarias"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "Recoge recursos en tu pueblo y el de tus mejores amigos, gánalos en batalla y recíbelos al abrir cajas grandes."
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "Recursos insuficientes"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "Ya has elegido el recurso inicial."
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "Recursos insuficientes para el intercambio."
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "De"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "En"
+
+msgid "resourcesConvertPopover/title"
+msgstr "Conversor de recursos"
+
+msgid "reward/label/premiumDay"
+msgstr "Día de cuenta premium de WoT"
+
+msgid "reward/label/premiumDays"
+msgstr "Días de cuenta premium de WoT: %(count)s"
+
+msgid "reward/tmanToken"
+msgstr "Tripulante %(name)s"
+
+msgid "rewardKit/Christmas"
+msgstr "Navideña"
+
+msgid "rewardKit/Fairytale"
+msgstr "Mágica"
+
+msgid "rewardKit/NewYear"
+msgstr "De Año Nuevo"
+
+msgid "rewardKit/Oriental"
+msgstr "Lunar"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "En estos momentos no se puede comprar ni abrir"
+
+msgid "rewardKit/buy"
+msgstr "Comprar"
+
+msgid "rewardKit/get"
+msgstr "Obtener más"
+
+msgid "rewardKit/name/premium"
+msgstr "Cajas grandes"
+
+msgid "rewardKit/open"
+msgstr "A las cajas"
+
+msgid "rewardKit/unavailable"
+msgstr "Temporalmente no disponible"
+
+msgid "rewardKit/upper/get"
+msgstr "OBTENER MÁS"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "Se une en el {{@ style (color $color)}}nivel II de atmósfera festiva{{/}}"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "Ferdinand te traerá bolsas por completar sus misiones. También puedes comprar nuevos y mejorados {{@ style (color $color)}}lotes de Ferdinand{{/}} con recompensas mejoradas."
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "Te espera en tu cuartel general"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "Amigo felino"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "Ferdinand"
+
+msgid "sackOwner/backLabel"
+msgstr "PARA FERDINAND"
+
+msgid "sackOwner/empty/button"
+msgstr "Al pueblo"
+
+msgid "sackOwner/empty/description"
+msgstr "Mejora el árbol de Navidad, la feria y la instalación de tu pueblo para alcanzar el nivel II de atmósfera festiva. Al hacerlo, ¡llegará Ferdinand con misiones, recompensas y elementos de personalización!"
+
+msgid "sackOwner/empty/title"
+msgstr "Ferdinand está en camino"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "Consigue una bolsa mejorada y desbloquea el Lote mejorado para Ferdinand."
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "Consigue una bolsa excelente y desbloquea el Lote excelente para Ferdinand."
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "Consigue la bolsa impresionante y desbloquea el Lote impresionante para Ferdinand."
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "Consigue una bolsa asombrosa y desbloquea el Lote asombroso para Ferdinand."
+
+msgid "sacksActionButtonWidget/title"
+msgstr "Más recompensas para las misiones de Ferdinand"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "{{missionsCompleted}} de {{missionsTotal}} misiones de Ferdinand completadas.\nHabrá misiones nuevas más tarde."
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "Completadas: {{missionsCompleted}} {{@ style (color $color)}}/{{missionsTotal}} {{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "Misiones de Ferdinand {{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr "Recibirás una {{@ style (color $color)}}bolsa estándar{{/}} al completar una misión de Ferdinand.{{br}} Haz clic en «Comprar» para obtener recompensas aún más valiosas por completar una misión de Ferdinand."
+
+msgid "sacksTooltip/description/level2"
+msgstr "Recibirás una {{@ style (color $color)}}bolsa mejorada{{/}} al completar una misión de Ferdinand.{{br}} Haz clic en «Comprar» para obtener recompensas aún más valiosas por completar una misión de Ferdinand."
+
+msgid "sacksTooltip/description/level3"
+msgstr "Recibirás una {{@ style (color $color)}}bolsa excelente{{/}} al completar una misión de Ferdinand.{{br}} Haz clic en «Comprar» para obtener recompensas aún más valiosas por completar una misión de Ferdinand."
+
+msgid "sacksTooltip/description/level4"
+msgstr "Recibirás una {{@ style (color $color)}}bolsa impresionante{{/}} al completar una misión de Ferdinand.{{br}} Haz clic en «Comprar» para obtener recompensas aún más valiosas por completar una misión de Ferdinand."
+
+msgid "sacksTooltip/description/level5"
+msgstr "Recibirás una {{@ style (color $color)}}bolsa asombrosa{{/}} al completar una misión de Ferdinand.{{br}} Esta bolsa contiene las recompensas más valiosas por completar una misión de Ferdinand. Para obtener más información sobre ellas, haz clic en el botón de información de la bolsa."
+
+msgid "sacksTooltip/title/level1"
+msgstr "Bolsa estándar"
+
+msgid "sacksTooltip/title/level2"
+msgstr "Bolsa mejorada"
+
+msgid "sacksTooltip/title/level3"
+msgstr "Bolsa excelente"
+
+msgid "sacksTooltip/title/level4"
+msgstr "Bolsa impresionante"
+
+msgid "sacksTooltip/title/level5"
+msgstr "Bolsa asombrosa"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "Puedes recibir fichas como recompensa por completar misiones del Desafío de Operaciones festivas y aumentar el nivel de atmósfera festiva de tu pueblo."
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "Ninguna ficha disponible"
+
+msgid "settings/Christmas"
+msgstr "Navidad"
+
+msgid "settings/Fairytale"
+msgstr "Año Nuevo mágico"
+
+msgid "settings/NewYear"
+msgstr "Año Nuevo"
+
+msgid "settings/Oriental"
+msgstr "Año Nuevo lunar"
+
+msgid "settings/asian"
+msgstr "Año Nuevo chino"
+
+msgid "settings/modernWestern"
+msgstr "Navidades modernas"
+
+msgid "settings/soviet"
+msgstr "Año Nuevo soviético"
+
+msgid "settings/traditionalWestern"
+msgstr "Navidades tradicionales"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "{{@ style (color $color)}} {{count}} {{/}}lote festivo disponible hoy"
+msgstr[1] "{{@ style (color $color)}} {{count}} {{/}}lotes festivos disponibles hoy"
+msgstr[2] "{{@ style (color $color)}} {{count}} {{/}}lotes festivos disponibles hoy"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "Solo puedes comprar %(maxCount)s lotes festivos en 24 horas"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "Hoy es el último día del evento; ya has recibido todos los lotes festivos disponibles."
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "Hoy ya has recibido %(maxCount)s lotes festivos. El límite se reiniciará en %(hours)s h %(minutes)s min."
+
+msgid "shopOverlay/tooltip/title"
+msgstr "Compra de lotes festivos"
+
+msgid "slotLockedTooltip/caption"
+msgstr "Aumenta el nivel de esta zona de decoración al {{@ style (color $color)}}nivel {{level}} {{/}}para desbloquear este espacio."
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "No se ha podido recibir el regalo. La operación no está disponible temporalmente."
+
+msgid "surpriseBanner/active/description"
+msgstr "Tienes un regalo pendiente de recoger"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "Pronto llegará un regalo"
+
+msgid "surpriseBanner/title"
+msgstr "¡Jou, jou, jou, comandantes!"
+
+msgid "surpriseGift/primaryButton"
+msgstr "Ver en el garaje"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "Bonificación %(bonusName)s de +%(value)s %% añadida"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "a los créditos"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "a la EXP libre"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "a la EXP de la tripulación"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "a la EXP de combate"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "Steve"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "Sello de maestría añadido"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "Sellos de maestría añadidos: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "Sello de desafío añadido"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "Sellos de desafío añadidos: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "Ficha de la estación de regalos añadida"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "Ficha de la estación de regalos añadida: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "¡Tarea de %(guest)s completada!"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "El gato Ferdinand ha llegado"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "¡Disfruta de tu regalo!"
+
+msgid "tabBar/Fair"
+msgstr "Feria"
+
+msgid "tabBar/Fir"
+msgstr "Árbol de Navidad"
+
+msgid "tabBar/FriendFair"
+msgstr "Feria"
+
+msgid "tabBar/FriendFir"
+msgstr "Árbol de Navidad"
+
+msgid "tabBar/FriendInstallation"
+msgstr "Instalación"
+
+msgid "tabBar/FriendResources"
+msgstr "Recursos"
+
+msgid "tabBar/FriendTown"
+msgstr "Vista del Pueblo"
+
+msgid "tabBar/Installation"
+msgstr "Instalación"
+
+msgid "tabBar/Resources"
+msgstr "Recursos"
+
+msgid "tabBar/Town"
+msgstr "Vista del Pueblo"
+
+msgid "tabBar/body/Fair"
+msgstr "Mejora la feria para subir de nivel la atmósfera festiva."
+
+msgid "tabBar/body/Fir"
+msgstr "Mejora el árbol de Navidad para subir de nivel la atmósfera festiva."
+
+msgid "tabBar/body/FriendFair"
+msgstr "La feria decorada por tu amigo."
+
+msgid "tabBar/body/FriendFir"
+msgstr "El árbol de Navidad decorado por tu amigo."
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "La instalación decorada por tu amigo."
+
+msgid "tabBar/body/FriendResources"
+msgstr "Recoge recursos en los Pueblos de tus Mejores amigos y obtén recompensas."
+
+msgid "tabBar/body/FriendTown"
+msgstr "Una vista de los objetos decorados en el Pueblo de tu amigo."
+
+msgid "tabBar/body/Installation"
+msgstr "Mejora la instalación para subir de nivel la atmósfera festiva."
+
+msgid "tabBar/body/Resources"
+msgstr "Recoge recursos para avanzar por la progresión de Operaciones festivas."
+
+msgid "tabBar/body/Town"
+msgstr "Mejora los objetos de tu Pueblo para subir de nivel la atmósfera festiva."
+
+msgid "tabBar/body/guestA"
+msgstr "Completa tareas de Steve para recibir recompensas, incluidas las bonificaciones económicas."
+
+msgid "tabBar/body/headquarters"
+msgstr "En el cuartel general encontrarás a todos los invitados, así como los artículos que les has regalado."
+
+msgid "tabBar/body/sackOwner"
+msgstr "Completa misiones de Ferdinand para obtener más recompensas."
+
+msgid "tabBar/body/tournament"
+msgstr "Completa misiones especiales y recibe valiosas recompensas."
+
+msgid "tabBar/guestA"
+msgstr "Tareas"
+
+msgid "tabBar/headquarters"
+msgstr "Cuartel general"
+
+msgid "tabBar/previous"
+msgstr "Legado"
+
+msgid "tabBar/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "Tareas"
+
+msgid "tabBar/title/headquarters"
+msgstr "Cuartel general"
+
+msgid "tabBar/title/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/tournament"
+msgstr "Desafío de Operaciones festivas"
+
+msgid "tabBar/tournament"
+msgstr "Desafío"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value) %"
+
+msgid "tankSlot/tooltip/description"
+msgstr "Puedes colocar un vehículo de nivel V a X (excepto los premium y de alquiler) en el espacio. El nivel del vehículo depende del nivel de atmósfera festiva. Puedes elegir la bonificación de cada espacio con un vehículo manualmente:"
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "a la EXP libre"
+
+msgid "tankSlot/tooltip/header"
+msgstr "Espacio de Operaciones festivas"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "Cuando acabe el evento, la máxima bonificación de créditos activada durante el mismo se aplicará a los vehículos de Operaciones festivas durante un tiempo."
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "a la EXP de la tripulación"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "a la EXP de combate"
+
+msgid "titles/friendHangar"
+msgstr "PUEBLO DE TU AMIGO"
+
+msgid "titles/holidayOps"
+msgstr "OPERACIONES FESTIVAS"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "Obtén una decoración aleatoria para el árbol de Navidad, la feria o la instalación.\n\nLas decoraciones no influyen en el nivel de atmósfera festiva. Las conservarás hasta el final del evento para que tu Pueblo sea más acogedor."
+
+msgid "tooltip/randomHOToy/title"
+msgstr "Decoración aleatoria"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "Obtén un color aleatorio para el árbol de Navidad de tu Pueblo.\n\nLas decoraciones no influyen en el nivel de atmósfera festiva. Las conservarás hasta el final del evento para que tu Pueblo sea más acogedor."
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "Colores del árbol"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s %%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "VER MÁS"
+
+msgid "tournament/arrowButton/opened"
+msgstr "VER MENOS"
+
+msgid "tournament/backLabel"
+msgstr "AL DESAFÍO"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "Nivel de decoración"
+
+msgid "triggerHints/DecorationZones"
+msgstr "¡Aumenta el nivel de\nla zona de decoración!"
+
+msgid "triggerHints/Marketplace"
+msgstr "Lote ilimitado\nCompra disponible"
+
+msgid "triggerHints/Resources"
+msgstr "¡Reúne recursos!"
+
+msgid "triggerHints/guestA"
+msgstr "¡Completa tareas!"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "¡Aumenta el nivel de\nla zona de decoración!"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "¡Reúne recursos!"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "¡Completa tareas!"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "¡Completa misiones!"
+
+msgid "triggerHints/tournament"
+msgstr "¡Completa misiones!"
+
+msgid "upgrade/title/fair"
+msgstr "Subir la feria al nivel %(level)s"
+
+msgid "upgrade/title/fir"
+msgstr "Subir el árbol de Navidad al nivel %(level)s"
+
+msgid "upgrade/title/installation"
+msgstr "Subir la instalación al nivel %(level)s"
+
+msgid "upgrade/title/notEnough"
+msgstr "Recursos insuficientes"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "Mostrar/ocultar el estilo de Operaciones festivas sobre los elementos de personalización aplicados. Las bonificaciones de ocultación no se suman."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "Mostrar/ocultar el estilo de Operaciones festivas sobre los elementos de personalización aplicados. Las bonificaciones de ocultación no se suman."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "Estilo de Operaciones festivas"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "Estilo de Operaciones festivas"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "No hay vehículos aptos. Ya tienes todos los vehículos desarrollables de nivel {{level}}."
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "Nación"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "Tipo"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "Cancelar"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "Seleccionar"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "No se han encontrado vehículos que coincidan con los criterios de búsqueda."
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "Selecciona un vehículo de nivel {{level}} para aplicar un descuento del {{@ style (color $color)}} {{discount}} % a su coste en créditos{{/}}. La lista no muestra vehículos a los que ya se ha aplicado un descuento igual o superior."
+
+msgid "vehicleDiscountPopover/title"
+msgstr "Elige un vehículo de nivel {{level}}"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "Esta línea de vehículos lleva a:"
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s %%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "La bonificación para cada espacio desbloqueado se elige manualmente."
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "A la EXP libre"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "Sube de nivel la atmósfera festiva para elegir vehículos de mayor nivel para los espacios."
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "O"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "A la EXP de la tripulación"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "A la EXP de combate"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s-%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "Puedes elegir un vehículo de nivel V a X para este espacio. El nivel de vehículo depende del nivel de atmósfera festiva."
+
+msgid "vehiclesView/subtitle"
+msgstr "Elige cualquier vehículo (excepto premium y de alquiler) para recibir bonificaciones adicionales del tipo de EXP seleccionado en Batallas aleatorias."
+
+msgid "vehiclesView/title"
+msgstr "Vehículos de Operaciones festivas"
+
+msgid "widget/description"
+msgstr "Tienes tres objetos para decorar. Cada uno tiene cinco niveles. Para mejorar un objeto, usa los recursos {{@class $nowrap}}{{crystalIcon}} cristal{{/}} de roca y {{@class $nowrap}}{{emeraldIcon}} esmeralda{{/}} pura. Mejora objetos para aumentar el nivel de atmósfera festiva."
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "Activa de forma permanente. Puedes aumentarla completando tareas de Steve."
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "Bonificación de créditos"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "Cuando completas tareas de Steve, acumulas bonificaciones económicas que aumentan tanto los créditos que ganas en cada batalla como el tipo de EXP de tu elección."
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "Bonificaciones económicas"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "o"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "Aumenta la atmósfera festiva al {{@ style (color $color)}}nivel {{level}}{{/}}"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "Elige un {{@ style (color $color)}}vehículo de nivel inferior o igual{{/}} al de la atmósfera festiva."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "Cuando la atmósfera festiva alcance el nivel X, las bonificaciones también se aplicarán a vehículos de nivel XI."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "Bonificación de EXP no activa"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "La bonificación no se aplica a los {{@ style (color $color)}}vehículos premium{{/}} ni {{@ style (color $color)}}de alquiler{{/}}."
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "Una bonificación a uno de los tres tipos de EXP de tu elección."
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "Se activa si el nivel del vehículo es inferior o igual al de la atmósfera festiva. Se puede aumentar completando tareas de Steve."
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "Cuando la atmósfera festiva alcance el nivel X, las bonificaciones también se aplicarán a vehículos de nivel XI."
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "Bonificación de EXP"
+
+msgid "widget/menu/challenge/body"
+msgstr "Completa el desafío de Operaciones festivas y las tareas de Steve para recibir recompensas valiosas, incluidas bonificaciones económicas."
+
+msgid "widget/menu/challenge/header"
+msgstr "Misiones"
+
+msgid "widget/menu/challenge/title"
+msgstr "MISIONES"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "Sigue el progreso de tus Mejores amigos en las tareas de los invitados de las Operaciones festivas."
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "Cuartel general de tu amigo"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "CUARTEL GENERAL DE TU AMIGO"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "Recoge recursos en los Pueblos de tus Mejores amigos y sigue su progreso por las Operaciones festivas."
+
+msgid "widget/menu/friendGlade/header"
+msgstr "Pueblo de tu amigo"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "PUEBLO DE TU AMIGO"
+
+msgid "widget/menu/friends/body"
+msgstr "Recoge recursos en los Pueblos de tus Mejores amigos y sigue su progreso por las Operaciones festivas."
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "La sección «Amigos» no está disponible actualmente por problemas técnicos."
+
+msgid "widget/menu/friends/header"
+msgstr "Amigos"
+
+msgid "widget/menu/friends/title"
+msgstr "AMIGOS"
+
+msgid "widget/menu/gift/title"
+msgstr "ESTACIÓN"
+
+msgid "widget/menu/glade/body"
+msgstr "Mejora los objetos de tu Pueblo para subir de nivel la atmósfera festiva."
+
+msgid "widget/menu/glade/header"
+msgstr "Pueblo"
+
+msgid "widget/menu/glade/title"
+msgstr "PUEBLO"
+
+msgid "widget/menu/info/body"
+msgstr "Información detallada sobre las Operaciones festivas."
+
+msgid "widget/menu/info/header"
+msgstr "Sobre el evento"
+
+msgid "widget/menu/marketplace/body"
+msgstr "Compra las recompensas de las Operaciones festivas anteriores."
+
+msgid "widget/menu/marketplace/header"
+msgstr "Tienda de Operaciones festivas"
+
+msgid "widget/menu/marketplace/title"
+msgstr "TIENDA"
+
+msgid "widget/menu/rewards/body"
+msgstr "Lista de recompensas por subir de nivel la atmósfera festiva."
+
+msgid "widget/menu/rewards/header"
+msgstr "Recompensas"
+
+msgid "widget/menu/rewards/title"
+msgstr "RECOMPENSAS"
+
+msgid "widget/rewardsButton/label"
+msgstr "Recompensas de nivel"
+
+msgid "widget/title"
+msgstr "Atmósfera festiva"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "RENOMBRAR"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "Puedes seleccionar y guardar un nombre nuevo para tu pueblo o guardar el nombre original."
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "Cambiando el nombre de tu pueblo"
+
+msgid "widgetTooltip/level"
+msgstr "Nivel de atmósfera"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints}-{finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "Puntos de atmósfera"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "Nivel de atmósfera festiva"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "Sube de nivel la atmósfera festiva para obtener recompensas valiosas."

@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Encontrou todas as peças de cenários escondidas da Aldeia."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Parabéns!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Erro ao ativar o desconto: Erro de servidor."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Erro ao ativar o desconto. O desconto neste veículo já está ativo."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Erro ao ativar o desconto. O veículo já foi adquirido."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Erro ao ativar o desconto. O desconto neste veículo não foi encontrado."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Erro ao ativar o desconto: Nenhum desconto encontrado."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Activou um desconto de %(discount)s%% no %(vehName)s."
+
+msgid "holidayOps/bought/credits"
+msgstr "Créditos gastos: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Ouro gasto: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Adquirido"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Erro ao comprar: Recursos insuficientes."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Erro: Aquisição temporariamente indisponível."
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Erro ao adquirir: o serviço está temporariamente indisponível."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Todas as Missões Desafio das Ops Festivas para Mestria Concluídas."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Missões Desafio das Ops Festivas para Mestria Concluídas: %(count)s de %(total)s "
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Todas as Missões Desafio das Ops Festivas Concluídas."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "%(discount)s%% de desconto no preço de aquisição da Recompensa de Mestria"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Missões Desafio das Ops Festivas Concluídas: %(count)s de %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Comandante %(name)s adicionado"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Erro ao activar o Terminal. Erro no servidor."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Erro ao activar o Terminal. Por favor, espere até a operação anterior esteja concluída."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Erro ao activar o Terminal. Erro no servidor."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Erro ao activar o Terminal. Erro no servidor."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Erro ao adquirir Tokens. Número errado de Tokens para adquirir."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Erro ao adquirir Tokens. Tipo de recursos errado para pagamento."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Erro ao adquirir Tokens. Recursos insuficientes."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Erro ao activar o Terminal. Erro no servidor."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Erro ao adquirir Tokens. A aquisição está temporariamente indisponível."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Recursos Recolhidos"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Erro a recolher recursos. O serviço está temporariamente indisponível."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Recursos convertidos.\nGasto: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Transação de Recursos"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Erro ao converter recursos: o serviço está temporariamente indisponível."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Recursos convertidos.\nRecebido: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Transação de Recursos"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Erro ao receber as recompensas por aumentar o seu Nível de Atmosfera Festiva."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Gasto: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Tokens do Terminal de Presentes adquiridos: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Erro a colocar a decoração: erro de servidor."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Pacote com recompensas adquirido."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Erro ao adquirir o pacote. A aquisição está temporariamente indisponível."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Parabéns!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "Os %(petName)s fora comprado com sucesso."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "O estilo 3D %(style)s foi adquirido com sucesso."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "O %(vehName)s foi adquirido(a) com sucesso."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Nível da Feira aumentado. Nível Actual: %(level)s. Será recompensado com %(items)s item(ns) de novas decorações da Feira."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Nível da Árvore de Natal aumentado. Nível Actual: %(level)s. Será recompensado com %(items)s item(ns) de novas decorações da Árvore de Natal."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Nível da Instalação aumentado. Nível Actual: %(level)s. Será recompensado com %(items)s item(ns) de novas decorações da Instalação."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Erro ao aumentar o Nível."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Parabéns!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "A sua Feira atingiu o Nível máximo."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "A sua Árvore de Natal atingiu o Nível máximo."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "A sua Instalação atingiu o Nível máximo."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "Recompensa Recebida"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Recompensas por recolher recursos dos seus amigos durante as Ops Festivas."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Recompensas Recebidas"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Erro ao receber recompensas.\nA operação está temporariamente indisponível."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Âmbar Quente: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Pedra de Cristal: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Esmeralda Pura: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Ferro Meteórico: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "%(setName)s adquirido com sucesso."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "A aquisição está temporariamente indisponível por questões técnicas. Tente de novo mais tarde."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Incapaz de Adquirir"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Pacote Melhorado"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Saco Excelente"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Pacote Incrível"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Pacote Fantástico"

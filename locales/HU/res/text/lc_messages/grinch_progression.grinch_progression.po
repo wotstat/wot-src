@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Az origami technológia csúcsa – ez a gyorstüzelő géppuska papírtüskéket lő ki. Páncélátütési képessége nem a legjobb, de a papír mennyisége lenyűgöző! Eleinte nagyon pontos, de minél tovább lő, annál kevésbé lesz az."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Egy tökéletesen hajtogatott táras löveg, amely lassú, de páncéltörő lövedékeket lő ki. Origamiszerű pontossággal készült, és segít stílusosan ledarálni az ellenfeleidet."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Gondosan megtervezett, szabványos papírlöveg, amely lassú, de rendkívül pusztító golyóval van felszerelve. Pusztító sebzést okoz, erővel és eleganciával segít kiiktatni az ellenfeleidet."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Létrehoz egy hóvihart a járműved körül, amely %(ffaf5e_Open)s%(radius)s m sugarú körben%(ffaf5e_Close)s okoz sebzést. A területen belül tartozkodókat másodpercenként sebzi, és %(ffaf5e_Open)s%(debuffDuration)s mp-re%(ffaf5e_Close)s megfagyasztja az ellenséget. A megfagyott célpontok nem tudnak mozogni vagy képességeket használni."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "A becélzott pozícióra egy páncéltörő ragasztógolyót lő ki. A ragasztó idővel kis mértékű sebzést okoz, és %(ffaf5e_Open)s%(duration)s mp-re%(ffaf5e_Close)s megakadályozza a képességek használatát. A ragasztót lopakodás közben is kilőheted anélkül, hogy felfednéd a pozíciódat, ezért különösen hasznos a Tombolást használó ellenségek ellen."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Megjelöli az összes célpontot egy %(ffaf5e_Open)s%(radius)s m sugarú körben%(ffaf5e_Close)s %(ffaf5e_Open)s%(duration)s mp-en%(ffaf5e_Close)s át. A megjelölt célpontok nagyobb sebzést szenvednek el, folyamatosan láthatóak maradnak a többi csapat számára, és a botok gyakrabban támadják őket."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Meggyógyít és ösztönöz minden szövetséges járművet egy %(ffaf5e_Open)s%(radius)s m sugarú körben%(ffaf5e_Close)s %(ffaf5e_Open)s%(duration)s mp-en%(ffaf5e_Close)s át. Az ösztönzött csapattársak gyorsabban töltenek újra és gyorsabban mozognak."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Ha hirtelen nagyobb teljesítményre van szükséged, hogy kijuss egy nehéz helyzetből, vagy belevesd magad a csatába, a járműved sebességvesztés nélkül gyorsan ugrik egyet a kamera irányába."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Kilő egy nyomkövető rakétát, amely hatalmas sebzést okoz, és addig követi a célt, amíg el nem veszíti a nyomát, vagy akadályba nem ütközik. A rakétát a célon kell tartani %(ffaf5e_Open)s%(duration)s mp-ig%(ffaf5e_Close)s, mielőtt kilőnéd."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "%(ffaf5e_Open)s%(duration)s mp%(ffaf5e_Close)s-re megnő a járműved újratöltési sebessége, toronyforgatási sebessége és motorteljesítménye, de minden másodpercben sebzést szenved el. A járművedet nem lehet megsemmisíteni, amíg a képesség aktív. Ez a képesség semlegesíthető a támadó Fagy képességével és a szállító Ragasztó képességével."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Aktivál egy rakétagyorsítót %(ffaf5e_Open)s%(duration)s mp-re%(ffaf5e_Close)s, csökkentve az ütközésből eredő sebzést és megzavarva a nyomkövető rakéták működését."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Ha a finoman kidolgozott papírtankod megsérül, a ragasztószalag segít: ez a praktikus eszköz megjavítja a lánctalpakat és a modulokat, miközben egy kis életerőt is helyreállít, hogy tovább harcolhass."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Letapogatja a becélzott területet. A területen tartózkodó ellenfelek kis mértékű sebzést szenvednek el, és %(ffaf5e_Open)s%(duration)s mp-en%(ffaf5e_Close)s át megjelölve maradnak. A megjelölt célpontok ezután jobban sebződnek, folyamatosan láthatóak maradnak a többi csapat számára, és a botok is gyakrabban támadják meg őket."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Rövid időn belül eltüntet %(ffaf5e_Open)s%(duration)s mp-re%(ffaf5e_Close)s egy konfettifelhőben, így nem tudnak aktívan felderíteni. A hatása megszűnik, ha leadsz egy lövést, sebzést szenvedsz el, vagy ha megjelölnek. Az első lopakodva leadott lövés bónuszsebzést okoz."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Lehelyez egy lövegtornyot, amely önmagától felderíti és támadja az ellenséget. Legfeljebb két tornyod lehet a pályán. Ha egy harmadikat teszel le, a legrégebben letett torony megsemmisül."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Papírtüskék"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Papírlövedékek"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Papírgolyó"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Fagy"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Ragasztó"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Jelzőfény"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Gyógyító aura"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Ugrás"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Rakéta"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Tombolás"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Gyorsító"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Ragasztószalag"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Szkenner"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Lopakodás"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Torony"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Képesség"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Löveg"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s – %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Ajándékérméket a Normál csaták különleges napi küldetéseinek teljesítésével is szerezhetsz."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "1. fejezet"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "2. fejezet"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "3. fejezet"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "A Téli támadás időbeosztása"
+
+msgid "common/yes"
+msgstr "Értettem!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} nap"
+msgstr[1] "{days} nap"
+msgstr[2] "{days} nap"
+
+msgid "duration/hours"
+msgstr "{hours} ó"
+
+msgid "duration/minutes"
+msgstr "{minutes} perc"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "A GARÁZSBA"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s – %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "TÉLI TÁMADÁS"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "A TÉLI TÁMADÁS ISMERTETÉSE"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "AZ ÖSSZES MÓD"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "TÉLI TÁMADÁS"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "TÁMADÓ\nKÜLDETÉS"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "SZÁLLÍTÓ\nKÜLDETÉS"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "VÉDŐ\nKÜLDETÉS"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "VÉLETLENSZERŰ\nKÜLDETÉS"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "A következő küldetésig hátravan"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Küldetések:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Értettem"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Az egyes küldetéseket egymás után kell teljesíteni"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "TÁMADÓ"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "SZÁLLÍTÓ"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "VÉDŐ"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "VÉLETLENSZERŰ"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "IV–XI-es szintű járművek. Normál csaták."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Elérhető küldetések"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Nézd meg a Téli támadás módban elérhető küldetéseket"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Téli támadás küldetések"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Nézd meg a Normál csata módban elérhető küldetéseket"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Normál küldetések"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "A mai napra minden küldetést teljesítettél. Nézz vissza holnap!"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Nagyszerű munka! Minden küldetést teljesítettél."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Az elérhető küldetések megtekintéséhez kattints ide: {T3}!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Nézd meg a Normál csaták küldetéseit, és szerezz ajándékérméket!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{target}/{current}."
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "A Normál csaták küldetései IV–XI-es járműveknek szólnak."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "N"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "H"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Támadó küldetés"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Szállító küldetés"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Normál csaták"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Védő küldetés"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Az elérhető küldetések megtekintéséhez kattints ide: {T1} vagy {T2}!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Ajándékérmék"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Szerezz ajándékérméket akciódús csatákban, tematikus ünnepi pályákon. Teljesíts küldetéseket a Téli támadásban és a Normál csatákban, hogy felgyorsítsd az előrehaladásodat, és egyedi nyereményeket oldj fel, miközben előrehaladsz a végső mesés jutalom felé – majd gyűjts még több bónusztárgyat az Ismétlődő jutalmakkal!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2D-stílus"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Mesés 3D-kiegészítő"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Ritka 3D-kiegészítő"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Begyűjtöm"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Jutalom"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Szerezd meg az összes jutalmat a pályán, hogy még több kincset oldj fel a jutalomkártyával!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Az összes teljesítve!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Az összes teljesítve!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "Csatában"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "Taktikai egységben"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Nem megfelelő"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "TÁMADÁS ÉS FOGLALÁS"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "LOPAKODÁS ÉS LOPÁS"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "FELDERÍTÉS ÉS VADÁSZAT"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "TÁMADÓ"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "SZÁLLÍTÓ"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "VÉDŐ"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "Csatában"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "Taktikai egységben"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "JÁTSSZ EGY CSATÁT AJÁNDÉKÉRMÉKÉRT"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "LÉPJ AZ AJÁNDÉKÉRMÉKKEL, ÉS GYŰJTSD BE A JUTALMAKAT"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "TELJESÍTS KÜLDETÉSEKET EXTRA ÉRMÉKÉRT"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "ELEGENDŐ AJÁNDÉKÉRMÉD VAN EGY LÉPÉSHEZ ÉS A JUTALOM BEGYŰJTÉSÉHEZ"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "VÁLASSZ EGY JÁRMŰVET AZ ESEMÉNYEN VALÓ RÉSZVÉTELHEZ"
+
+msgid "infoView/backButton"
+msgstr "VISSZA"
+
+msgid "infoView/continueButton"
+msgstr "Folytatás"
+
+msgid "infoView/description"
+msgstr "Válassz három egyedi jármű közül, és csatlakozz az ünnepi mókához a Téli támadásban! Ünnepi kihívások és értékes jutalmak várnak az akciódús csatákban {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} és {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close} között."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Az ajándékérmék gyűjtésével halad előre a papírtankod a Téli támadás játéktáblán, és egyedi jutalmakat kapsz – csak ne felejtsd el átvenni őket!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Szerezz ajándékérméket a Téli támadásban vagy a Normál csatákban. A napi Téli támadás küldetésekkel szerezheted meg a legtöbb ajándékérmét, ezért teljesíts belőlük minél többet!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Teljesítsd a Téli támadás előrehaladását a mesés jutalomért – egyedi 3D-s testreszabások várnak, amelyek minden csatába ünnepi varázslatot visznek!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Hódítsd meg a játéktáblát"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Gyűjts ajándékérméket"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Mesés jutalom"
+
+msgid "infoView/title"
+msgstr "TÉLI TÁMADÁS"
+
+msgid "infoView/toPortal"
+msgstr "Az esemény részletei"
+
+msgid "infoView/toWinterRaid"
+msgstr "A TÉLI TÁMADÁSHOZ"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Ajándékérméket kaptál:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Küldetés teljesítve"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Jutalom megszerezve"
+
+msgid "notification/button/toStyle"
+msgstr "A stílushoz"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s megszerezve"
+
+msgid "notification/reward/error"
+msgstr "A művelet átmenetileg nem érhető el. Próbálkozz később."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Ez a token egy jutalomtárgy, amelyet egy bizonyos küldetés teljesítésére használhatsz."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Speciális fizetőeszköz, amelyet a Téli támadás esemény előrehaladásának teljesítésére használhatsz. Szerezz ajándékérméket a játékkal és a küldetések teljesítésével a Téli támadásban és a Normál csatákban!"
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Téli támadás-token"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Ajándékérmék"

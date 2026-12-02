@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "added/attachment"
+msgstr "Απονομή προσαρτημάτων 3D:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Απονομή αποστολών για x5 XP: %(amount)s"
+
+msgid "added/credits"
+msgstr "Credits: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Απονομή Εντολών Επανεκπαίδευσης: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Απονομή αποστολών για x3 Crew XP: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Bonds: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Απονομή νομισμάτων:"
+
+msgid "added/emblem"
+msgstr "Απονομή εμβλήματος: %(element_name)s"
+
+msgid "added/equipment"
+msgstr "Απονομή εξοπλισμού:"
+
+msgid "added/gold"
+msgstr "Gold: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Απονομή επιγραφής: %(element_name)s"
+
+msgid "added/medal"
+msgstr "Απονομή μεταλλίου: %(element_name)s"
+
+msgid "added/pm_token"
+msgstr "Απονομή σειράς αποστολών"
+
+msgid "added/premium"
+msgstr "Απονομή ημερών Προνομιακού Λογαριασμού WoT: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Απονομή Προνομιακών Οχημάτων:"
+
+msgid "added/projectionDecal"
+msgstr "Απονομή χαλκομανίας: %(element_name)s"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (για %(days)s ημέρες)"
+
+msgid "added/slots"
+msgstr "Απονομή θέσεων:"
+
+msgid "added/style"
+msgstr "Απονομή 2D τεχνοτροπίας: %(element_name)s"
+
+msgid "added/universalManual"
+msgstr "Απονομή Εγχειριδίων Γενικής Χρήσης: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Απονομή οχημάτων:"
+
+msgid "added/vehiclesRented"
+msgstr "Προσθήκη Προνομιακών Οχημάτων για μίσθωση:"
+
+msgid "addedCollector/badge"
+msgstr "Απονομή: %(element_name)s"
+
+msgid "addedCollector/medal"
+msgstr "Απονομή μεταλλίου: %(element_name)s"
+
+msgid "addedCollector/stripe"
+msgstr "Απονομή σιριτιού: %(element_name)s"
+
+msgid "additionReward/title"
+msgstr "Λάβατε επίσης:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Μετάλλιο: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Σιρίτι: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Λάβατε επίσης:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Θετικό!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Σειρά Αποστολών"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "ΤΑ ΕΠΑΘΛΑ ΑΠΟΝΕΜΗΘΗΚΑΝ!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Περισσότερα Έπαθλα!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "ΠΡΟΣΘΕΤΟ ΕΠΑΘΛΟ"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "ΣΑΣ ΑΠΟΝΕΜΗΘΗΚΑΝ&nbsp;{gold_Open}ΠΡΟΝΟΜΙΑΚΑ ΟΧΗΜΑΤΑ{gold_Close}!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Θετικό!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Περισσότερα Έπαθλα!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Περισσότερα Οχήματα!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Επιλέξτε Άλλον Κλάδο Τεχνολογίας"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Στον Εφοδιασμό"
+
+msgid "awards/branchReward/title"
+msgstr "ΑΠΟΝΟΜΗ ΚΛΑΔΟΥ!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Θετικό!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Περισσότερα Έπαθλα!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "ΣΥΓΧΑΡΗΤΗΡΙΑ"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "ΕΙΣΤΕ ΕΝΑΣ ΠΡΑΓΜΑΤΙΚΟΣ {gold_Open}ΣΥΛΛΕΚΤΗΣ{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Έχετε ανακαλύψει και αγοράσει κάθε όχημα των Βαθμίδων VI–X. Ένα πραγματικά αξιοσημείωτο κατόρθωμα. Η αφοσίωση και το πάθος σας για το παιχνίδι είναι άξια θαυμασμού. Ως ένδειξη εκτίμησης, σας απονέμεται ο τίτλος του Συλλέκτη. Φορέστε τον με υπερηφάνεια — τον έχετε κερδίσει!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "ΕΠΙΛΕΞΤΕ ΚΛΑΔΟ ΤΕΧΝΟΛΟΓΙΑΣ ΓΙΑ ΝΑ ΣΑΣ ΑΠΟΝΕΜΗΘΕΙ"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Κλάδος:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Επιλέξτε έναν Κλάδο Τεχνολογίας για να σας απονεμηθεί"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Παραλαβή Επάθλου"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Έχετε ήδη στην κατοχή σας όλα τα οχήματα του συγκεκριμένου έθνους."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "ΠΑΡΑΛΑΒΗ ΕΠΑΘΛΟΥ"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Κάντε κλικ για να μάθετε περισσότερα σχετικά με τη διοργάνωση"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Επιλέξτε Αργότερα"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Θα λάβετε:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) όχημα"
+msgstr[1] "%(value) οχήματα"
+msgstr[2] "%(value) οχήματα"
+
+msgid "branchSelection/title"
+msgstr "Κλάδος Τεχνολογίας Επάξιου Επάθλου"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Επιλέξτε Άλλον Κλάδο Τεχνολογίας"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "ΕΠΙΛΟΓΗ ΚΛΑΔΟΥ ΤΕΧΝΟΛΟΓΙΑΣ"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Έχετε ήδη στην κατοχή σας όλα τα οχήματα της συγκεκριμένης λίστας"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "ΕΠΙΛΕΞΤΕ ΚΛΑΔΟ ΤΕΧΝΟΛΟΓΙΑΣ ΓΙΑ ΝΑ ΣΑΣ ΑΠΟΝΕΜΗΘΕΙ"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Σετ Εξοπλισμού (%(count)s τεμάχια)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Σετ Εξοπλισμού:"
+
+msgid "introPage/button/confirm"
+msgstr "Παραλαβή Επάθλου"
+
+msgid "introPage/button/youtube"
+msgstr "Σχετικά Με Τα Έπαθλα"
+
+msgid "introPage/content/section1/description"
+msgstr "Όλα τα οχήματα των Βαθμίδων VI–X από τον κλάδο τεχνολογίας που επιλέξατε θα ανακαλυφθούν και θα προστεθούν στον λογαριασμό σας, εκτός από εκείνα που έχετε ήδη στην κατοχή σας."
+
+msgid "introPage/content/section1/title"
+msgstr "Κλάδος Τεχνολογίας"
+
+msgid "introPage/content/section2/description"
+msgstr "Θα λάβετε όλα τα εξαρτήματα των επιλεγμένων οχημάτων μαζί με πολλά άλλα αγαθά του παιχνιδιού."
+
+msgid "introPage/content/section2/title"
+msgstr "Έτοιμο Για Μάχη"
+
+msgid "introPage/content/section3/description"
+msgstr "Εάν μπείτε στο παιχνίδι μετά τις 3 Δεκεμβρίου, μπορείτε να επιλέξετε έναν επιπλέον κλάδο οχημάτων για να σας απονεμηθεί."
+
+msgid "introPage/content/section3/title"
+msgstr "Κλάδος Νεοσύλλεκτων"
+
+msgid "introPage/deadline"
+msgstr "Διεκδικήστε το έπαθλό σας έως %(datetime)"
+
+msgid "introPage/title"
+msgstr "ΤΟ ΔΩΡΟ ΤΟΥ WOT 2.0 ΕΠΙΣΤΡΕΦΕΙ!"
+
+msgid "nations/china"
+msgstr "Κίνα"
+
+msgid "nations/czech"
+msgstr "Τσεχοσλοβακία"
+
+msgid "nations/france"
+msgstr "Γαλλία"
+
+msgid "nations/germany"
+msgstr "Γερμανία"
+
+msgid "nations/italy"
+msgstr "Ιταλία"
+
+msgid "nations/japan"
+msgstr "Ιαπωνία"
+
+msgid "nations/poland"
+msgstr "Πολωνία"
+
+msgid "nations/sweden"
+msgstr "Σουηδία"
+
+msgid "nations/uk"
+msgstr "Η.Β."
+
+msgid "nations/usa"
+msgstr "Η.Π.Α."
+
+msgid "nations/ussr"
+msgstr "Ε.Σ.Σ.Δ."
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Το όχημα αυτό δεν μπορεί να αποκτηθεί σε αυτήν τη διοργάνωση"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Βαθμίδα: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Μη Διαθέσιμο"
+
+msgid "notification/claimButton/text"
+msgstr "Παραλαβή Επάθλου"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Μόνο όταν είστε μέλος Ουλαμού, σε αναμονή για μάχη ή για χώρο εκπαίδευσης."
+
+msgid "notification/title"
+msgstr "Διεκδικήστε Έναν Κλάδο Τεχνολογίας\nΩς Επάξιο Έπαθλο!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Θετικόν!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Στον Εφοδιασμό"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Ανταλλάξτε τα Tokens σας για έπαθλα από τον Εφοδιασμό"
+
+msgid "rewardCompensation/subTitle"
+msgstr "ΣΥΓΧΑΡΗΤΗΡΙΑ"
+
+msgid "rewardCompensation/text"
+msgstr "Έχετε επιτύχει κάτι μοναδικό, αποκτώντας όλα τα οχήματα των Βαθμίδων VI–X που μπορούν να ανακαλυφθούν στον Πίνακα Τεχνολογίας. Είστε πλέον ένας θρύλος του παιχνιδιού. Ευχαριστούμε για την αφοσίωσή σας στο World of Tanks!"
+
+msgid "rewardCompensation/title"
+msgstr "ΕΝΑ ΑΞΙΟΣΗΜΕΙΩΤΟ ΕΠΙΤΕΥΓΜΑ"
+
+msgid "rewardReceived/title"
+msgstr "Το έπαθλο απονεμήθηκε"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Άκυρο"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Παραλαβή Επάθλου"
+
+msgid "selectionConfirm/description"
+msgstr "Αφότου επικυρώσετε την επιλογή σας δεν θα μπορείτε να την αλλάξετε"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Διεκδίκηση %(count) οχήματος από τον κλάδο τεχνολογίας του %(branchName)?"
+msgstr[1] "Διεκδίκηση %(count) οχημάτων από τον κλάδο τεχνολογίας του %(branchName)?"
+msgstr[2] "Διεκδίκηση %(count) οχημάτων από τον κλάδο τεχνολογίας του %(branchName)?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "Τα {{vehiclesList}} βρίσκονται ήδη στην κατοχή σας και δεν μπορείτε να λάβετε ούτε αυτά ούτε κάποιο άλλο αντιστάθμισμα"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "Τα {{vehiclesList}} βρίσκεται ήδη στην κατοχή σας και δεν μπορείτε να λάβετε ούτε αυτό ούτε κάποιο άλλο αντιστάθμισμα"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Κλάδος Τεχνολογίας Ως Επάξιο Έπαθλο"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Προσθέστε στη συλλογή σας, εντελώς δωρεάν, τα οχήματα των Βαθμίδων VI–X ενός κλάδου τεχνολογίας από οποιοδήποτε έθνος επιλέξετε εσείς. Επιταχύνετε την απόκτηση ακόμη πιο ισχυρών οχημάτων, χωρίς να χρειάζεται η ανακάλυψη όλων των οχημάτων του κλάδου!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Κλάδος Τεχνολογίας Ως Επάξιο Έπαθλο"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "Οι {whiteSpanish_Open}αποστολές{whiteSpanish_Close} θα είναι διαθέσιμες {whiteSpanish_Open}έως %(day)s %(month)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 Προσωπικά Αποθέματα"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 Ημέρες Προνομιακού Λογαριασμού WoT"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 Αποστολές x3 Crew XP"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 Αποστολές x5 XP"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Αποκτήστε πρόσβαση σε μια σειρά αποστολών με πρόσθετα έπαθλα:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Σειρά Αποστολών"
+
+msgid "tooltips/event_banner/description"
+msgstr "Διεκδικήστε το μεγαλύτερο δώρο στην ιστορία του WoT, εάν το χάσατε κατά την παρουσίαση της Έκδοσης 2.0! Μπορείτε επίσης να διεκδικήσετε και έναν πρόσθετο κλάδο τεχνολογίας ως μέρος του Επάξιου Επάθλου."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Μη διαθεσιμότητα μόνο όταν είστε μέλος Ουλαμού, στην οθόνη προσαρμογής της εξωτερικής εμφάνισης, σε αναμονή για μάχη ή για χώρο εκπαίδευσης."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Διοργάνωση διαθέσιμη για {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "Δώρο WoT 2.0"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Το φετινό Επάξιο Έπαθλο περιλαμβάνει τα οχήματα των Βαθμίδων VI–X ενός κλάδου τεχνολογίας από οποιοδήποτε έθνος επιλέξετε εσείς, τα οποία θα είναι διαθέσιμα έως την επόμενη έκδοση του παιχνιδιού."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Διαθέσιμος κλάδος τεχνολογίας για: {{timer}}"

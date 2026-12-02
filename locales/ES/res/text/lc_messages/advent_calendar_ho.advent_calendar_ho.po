@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "bonusName/ny_gp"
+msgstr "Monedas de regalo"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Usa recursos para abrir puertas y recibir regalos cada día hasta el {{date}}. Podrás abrir\nla última puerta del 31 de diciembre gratis."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Puedes obtener recursos por completar misiones, recogerlos diariamente en tu pueblo y los de tus mejores amigos o recibirlos en cajas grandes."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Recursos insuficientes"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Abre las puertas que quedan del calendario con recursos de Operaciones festivas antes del {{date}}."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Ficha de la estación de regalos añadida"
+
+msgid "notification/ny_gp/title"
+msgstr "Monedas de regalo añadidas"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "Accesorios 3D"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Color de árbol aleatorio"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Créditos"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Oro"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Vehículo de nivel VIII a X"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Recursos aleatorios"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Vehículo premium de nivel II a V"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Ámbar cálido"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Cristal de roca"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Esmeralda pura"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Hierro meteórico"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Días de cuenta premium de WoT"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Decoración aleatoria"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "Estilos 3D para vehículos de nivel IX y X"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Caja grande de Año Nuevo"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "CADA CAJA CONTIENE"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Probabilidad de obtención de los artículos de la lista: {{@ style (color #FFE4C0)}}{{probability}} %{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Abre {{@ style (color #FFE4C0)}} {{count}} puerta de calendario más{{/}} para recibir este regalo."
+msgstr[1] "Abre {{@ style (color #FFE4C0)}} {{count}} puertas de calendario más{{/}} para recibir este regalo."
+msgstr[2] "Abre {{@ style (color #FFE4C0)}} {{count}} puertas de calendario más{{/}} para recibir este regalo."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr "/"
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Regalo no recogido a tiempo"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "No recibido"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Recibe el regalo anterior de la progresión para desbloquearlo."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Recibido"
+
+msgid "purchaseView/cancel"
+msgstr "Cancelar"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Puedes obtener recursos por completar misiones,\nrecogerlos diariamente en tu Pueblo y los de tus mejores amigos o recibirlos en cajas grandes."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Recursos insuficientes"
+
+msgid "purchaseView/open"
+msgstr "Abrir"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "A las cajas"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Haz clic para ver las cajas grandes"
+
+msgid "server_error"
+msgstr "La operación no está disponible en este momento por problemas técnicos. Inténtalo de nuevo más tarde."

@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "bonusName/ny_gp"
+msgstr "Monede cadou"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Utilizează resurse pentru a deschide uși și a obține cadouri, zilnic, până pe {{date}}. Vei putea deschide gratuit\nușa finală până pe 31 decembrie."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Resursele pot fi obținute prin finalizarea de misiuni, adunate zilnic din satul tău și ale celor mai buni prieteni sau obținute din Cutii mari."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Insuficiente resurse"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Deschide ușile rămase din Operațiunea de sărbători utilizând resurse ale Operațiunii de Sărbători, până pe {{date}}."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Jeton al Terminalului cu cadouri adăugat"
+
+msgid "notification/ny_gp/title"
+msgstr "Monede cadou adăugate"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "Atașamente 3D"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Culoare aleatorie pentru pom"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Credite"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Aur"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Vehicul din generațiile VIII-X"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Resurse aleatorii"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Vehicul premium din generațiile II-V"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Ambră caldă"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Cristal de Stâncă"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Smarald pur"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Fier de meteorit"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Zile de Cont Premium WoT"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Decorațiune aleatorie"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "Stiluri 3D pentru vehiculele de generațiile IX-X"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Cutie mare de Anul Nou"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "FIECARE CUTIE CONȚINE"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Șansele de apariție ale articolelor din listă: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Deschide {{@ style (color #FFE4C0)}}încă {{count}} ușă a Calendarului{{/}} pentru a obține acest cadou."
+msgstr[1] "Deschide {{@ style (color #FFE4C0)}}încă {{count}} uși ale Calendarului{{/}} pentru a obține acest cadou."
+msgstr[2] "Deschide {{@ style (color #FFE4C0)}}încă {{count}} uși ale Calendarului{{/}} pentru a obține acest cadou."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Cadoul nu a fost revendicat în timp util"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Neacordate"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Obține cadoul anterior din progres pentru deblocare."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Obținut"
+
+msgid "purchaseView/cancel"
+msgstr "Anulează"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Resursele pot fi obținute prin finalizarea de misiuni,\nadunate zilnic din satul tău și ale celor mai buni prieteni sau obținute din Cutii mari."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Insuficiente resurse"
+
+msgid "purchaseView/open"
+msgstr "Deschide"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Spre cutii"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Clic pentru a merge la Cutiile mari"
+
+msgid "server_error"
+msgstr "Operațiunea este indisponibilă temporar din motive tehnice. Încearcă mai târziu."

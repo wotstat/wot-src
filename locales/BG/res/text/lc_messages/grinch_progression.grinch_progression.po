@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Върхът на оригами инженерството, тази скорострелна картечница изстрелва залп от хартиени шипове. Бронебойната ѝ способност не е най-високата, но обемът хартия е впечатляващ! В началото е много точна, но с по-дълго време на стрелба, оръдието постепенно губи прецизност."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Безупречно сгънато касетъчно оръдие, което изстрелва бавни, но бронебойни патрони. Изработено с прецизност, подобна на оригами, то ще ви помогне да разкъсате враговете си със стил."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Внимателно конструирано стандартно хартиено оръдие, снабдено с бавна, но силно разрушителна топка. То нанася опустошителни поражения, за да ви помогне да елиминирате враговете си едновременно със сила и елегантност."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Създава снежна буря с радиус на поразяване от %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s около машината ви. Ефектът нанася поражения всяка секунда и замразява враговете за %(ffaf5e_Open)s%(debuffDuration)s сек%(ffaf5e_Close)s. Замразените цели не могат да се движат или да използват способности."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Изстрелва топка лепило, заобикаляща бронята, в целевата позиция. Лепилото причинява малки поражения с течение на времето и деактивира всички способности на целта за %(ffaf5e_Open)s%(duration)s сек%(ffaf5e_Close)s. Лепилото може да бъде изстреляно от засада, без да се разкрива позицията ви, което го прави особено полезно срещу врагове, използващи Ярост."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Маркира всички цели в радиус от %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s за %(ffaf5e_Open)s%(duration)s сек%(ffaf5e_Close)s. Маркираните цели получават увеличени поражения, остават постоянно открити за всички други отбори и по-често биват нападани от ботове."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Лекува и вдъхновява всички съюзници в радиус от %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s около машината ви за %(ffaf5e_Open)s%(duration)s сек%(ffaf5e_Close)s. Вдъхновените съюзници презареждат по-бързо и имат по-висока скорост на движение."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Когато имате нужда от прилив на мощност, за да избягате от трудно място или да се потопите в разгара на битката, машината ви прави бърз скок в посока на камерата, без да губи скорост."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Изстрелва управляема ракета, която нанася огромни поражения и следва целта, докато не загуби траектория или не удари препятствие. Ракетите трябва да бъдат заключени за %(ffaf5e_Open)s%(duration)s сек%(ffaf5e_Close)s преди да могат да бъдат изстреляни."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "За %(ffaf5e_Open)s%(duration)s сек.%(ffaf5e_Close)s машината ви ще има подобрени скорост на презареждане, скорост на завъртане на купола и мощност на двигателя, но същевременно ще получава поражения всяка секунда. Машината ви не може да бъде унищожена, докато способността е активна. Ефектът ѝ може да бъде неутрализиран чрез способностите Скрежа на Щурмовака и Лепило на Носача."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Активира ракетен форсаж за %(ffaf5e_Open)s%(duration)s сек%(ffaf5e_Close)s, намалявайки пораженията от таран и прекъсвайки проследяването на управляемите ракети."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Когато вашият фино изработен хартиен танк пострада, на помощ идва Тиксото: този удобен инструмент поправя вериги и модули, като същевременно възстановява малко количество живот, за да ви държи в битката."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Изпраща сканиране около целевата позиция. Враговете в зоната получават малки поражения и са маркирани за %(ffaf5e_Open)s%(duration)s сек%(ffaf5e_Close)s. Маркираните цели получават увеличени поражения, остават постоянно открити за всички останали отбори и са по-често атакувани от ботове."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "След кратко забавяне, изчезвате за %(ffaf5e_Open)s%(duration)s сек%(ffaf5e_Close)s в облак от конфети и не можете да бъдете открит активно. Ефектът се отменя при стрелба, нанасяне на поражения или маркиране. Първият изстрел от стелт нанася допълнителни поражения."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Разгръща купол, който открива и атакува врагове самостоятелно. Можете да превозвате до два в машината си и да имате до два на картата едновременно. Когато поставите трети, най-старият се унищожава."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Хартиени шипове"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Хартиени куршуми"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Хартиена топка"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Скрежа"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Лепило"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Сигнална ракета"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Лечебна аура"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Скок"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Ракета"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Ярост"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Форсиране"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Тиксо"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Сканиране"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Стелт"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Купол"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Способност"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Оръдие"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Можете също така да печелите подаръчни монети, като изпълнявате специални ежедневни мисии в случайни битки."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Глава 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Глава 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Глава 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "График на Зимен щурм"
+
+msgid "common/yes"
+msgstr "Тъй вярно!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} ден"
+msgstr[1] "{days} дни"
+msgstr[2] "{days} дни"
+
+msgid "duration/hours"
+msgstr "{hours} ч."
+
+msgid "duration/minutes"
+msgstr "{minutes} мин."
+
+msgid "gameBoardView/closeButton/label"
+msgstr "КЪМ ПАРКА"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "ЗИМЕН ЩУРМ"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "ЗА ЗИМЕН ЩУРМ"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "ВСИЧКИ РЕЖИМИ"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "ЗИМЕН ЩУРМ"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "НАПАДАТЕЛНА\nМИСИЯ"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "НОСАЧЕСКА\nМИСИЯ"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "ЗАЩИТНИЧЕСКА\nМИСИЯ"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "СЛУЧАЙНА\nМИСИЯ"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Следващата мисия ще бъде достъпна след"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Мисии:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Разбрано"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Всички мисии трябва да бъдат изпълнени една след друга"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "НАПАДАТЕЛ"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "НОСАЧ"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "ЗАЩИТНИК"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "СЛУЧАЙНО"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Машини ниво IV–XI. Случайни битки."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Налични мисии"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Вижте мисиите, налични за режима на игра \"Зимен щурм\""
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Мисии \"Зимен щурм\""
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Вижте мисиите, налични за случайни битки"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Случайни мисии"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Изпълнихте всички мисии за днес. Елате пак утре."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Страхотна работа! Изпълнихте всички мисии."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Щракнете {T3}, за да видите наличните мисии!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Вижте мисиите си за случайни битки и вземете подаръчни монети!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Всички мисии в Случайни битки са за машини ниво IV–XI."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "П"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "С"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Нападателна мисия"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Носаческа мисия"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Случайни битки"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Защитническа мисия"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Щракнете {T1} или {T2}, за да видите наличните мисии!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Подаръчни монети"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Печелете подаръчни монети в изпълнени с екшън битки на тематични празнични карти. Изпълнявайте мисии както в Зимен щурм, така и в Случайни битки, за да ускорите напредъка си и да отключите уникални награди, докато напредвате към финалната епична награда — след това съберете още повече бонус предмети с Повтарящата се награда!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "Двуизмерен стил"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Епична триизмерна приставка"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Рядка триизмерна приставка"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Получи"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Награда"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Вземете всички награди на картата, за да отключите още повече съкровища с картата за награди!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Изцяло изпълнено!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Изцяло изпълнено!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "В битка"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "Във формирование"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Неподходяща"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "АТАКУВАЙ И ЗАВЛАДЕЙ"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "ПОТАЕН КРАДЕЦ"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "ОТКРИЙ И УЛОВИ"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "НАПАДАТЕЛ"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "НОСАЧ"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "ЗАЩИТНИК"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "В битка"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "Във формирование"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "ИГРАЙТЕ БИТКА, ЗА ДА СПЕЧЕЛЕТЕ ПОДАРЪЧНИ МОНЕТИ"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "ИЗПОЛЗВАЙТЕ ПОДАРЪЧНИ МОНЕТИ, ЗА ДА ПРАВИТЕ ХОДОВЕ И СЪБИРАТЕ НАГРАДИ"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "ИЗПЪЛНЕТЕ МИСИИТЕ ЗА ДОПЪЛНИТЕЛНИ МОНЕТИ"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "ИМАТЕ ДОСТАТЪЧНО ПОДАРЪЧНИ МОНЕТИ, ЗА ДА НАПРАВИТЕ ХОД И ДА ВЗЕМЕТЕ НАГРАДА"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "ИЗБЕРЕТЕ МАШИНА ЗА УЧАСТИЕ В СЪБИТИЕТО"
+
+msgid "infoView/backButton"
+msgstr "НАЗАД"
+
+msgid "infoView/continueButton"
+msgstr "Продължи"
+
+msgid "infoView/description"
+msgstr "Изберете една от трите уникални машини и се присъединете към празничното забавление в Зимен щурм! Празнични предизвикателства и ценни награди ви очакват в изпълнени с екшън битки от {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} до {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Събирането на подаръчни монети мести вашия хартиен танк по дъската на Зимния щурм и ви носи уникални награди – просто не забравяйте да ги вземете!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Печелете подаръчни монети, като играете Зимен щурм или Случайни битки. Ежедневните мисии на Зимен щурм ще ви възнаградят с най-много подаръчни монети, така че не забравяйте да изпълните колкото можете повече!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Завършете прогресията на Зимния щурм, за да отключите епичната награда – ексклузивни триизмерни елементи за персонализация, които ще внесат празнична магия във всяка битка!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Покорете дъската"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Събирайте подаръчни монети"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Епична награда"
+
+msgid "infoView/title"
+msgstr "ЗИМЕН ЩУРМ"
+
+msgid "infoView/toPortal"
+msgstr "Подробности за събитието"
+
+msgid "infoView/toWinterRaid"
+msgstr "КЪМ ЗИМЕН ЩУРМ"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Получени подаръчни монети:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Мисията е изпълнена"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Наградата е получена"
+
+msgid "notification/button/toStyle"
+msgstr "Към стила"
+
+msgid "notification/header/itemReceived"
+msgstr "Получена е %(itemName)s"
+
+msgid "notification/reward/error"
+msgstr "Действието е временно недостъпно. Опитайте отново по-късно."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Този жетон е награда за изпълнение на определена мисия."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Специална валута, използвана за напредване в събитието \"Зимен щурм\". Печелете подаръчни монети, като играете и изпълнявате мисии в Зимен щурм и в Случайни битки."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Жетон за Зимен щурм"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Подаръчни монети"

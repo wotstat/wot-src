@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Scatena una tempesta di neve attorno al tuo veicolo che danneggia e congela i nemici per %duration% s, impedendogli di spostarsi e bloccandone le abilità."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Gelata"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Spara della colla che disabilita tutte le abilità per %duration% s e causa danno nel tempo. Può essere usata in Furtività."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Colla"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Fa saltare il tuo veicolo nella direzione della visuale senza perdere velocità."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Salto"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Spara un missile guidato dopo un agganciamento di %duration% s. Segue il bersaglio fino all'impatto o fino a quando viene persa la linea di visuale."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Missile"
+
+msgid "abilityTooltip/rage/body"
+msgstr "Per %duration% s il tuo veicolo vede migliorata la velocità di ricarica, il brandeggio della torretta e la potenza del motore, ma subisce danni ogni secondo. Non può essere distrutto in questo intervallo di tempo."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Furia"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Attiva dei razzi di spinta per %duration% s che riducono il danno subito da speronamento e disturbano il tracciamento dei missili guidati."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Spinta"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Ripara i cingoli del tuo veicolo e ripristina una piccola quantità di HP."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Cerotto"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Cannone standard che spara lente palline di carta che causano danni elevati."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Pallina di carta"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Cannone dotato di caricatore che spara lente pallottole di carta perforanti."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Pallottole di carta"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Mitragliatore a fuoco rapido che spara puntine di carta. Inizialmente accurato, perde rapidamente precisione."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Puntine di carta"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Scansiona un'area di fronte al veicolo, danneggiando e contrassegnando i nemici per %duration% s. I bersagli contrassegnati rimangono visibili e subiscono danni extra."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Scansione"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Diventi impossibile da individuare per %duration% s. Il primo colpo causa danni aggiuntivi."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Furtività"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Schiera una torretta che individua e attacca i nemici. Solo due torrette possono essere attive contemporaneamente: quando ne viene posizionata una terza, quella più vecchia viene rimossa."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Torretta"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Il tempo massimo di attesa in coda è esaurito. Seleziona un altro server o riprova più tardi."
+
+msgid "banner/eventLasts"
+msgstr "Fino al %(day)s %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "L'evento sarà attivo a breve"
+
+msgid "banner/infoSmall/disabled"
+msgstr "L'evento sarà attivo a breve"
+
+msgid "banner/new"
+msgstr "NOVITÀ"
+
+msgid "banner/pause"
+msgstr "Le battaglie del Capitolo %(chapter)s\niniziano il %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Le battaglie dell'evento sono finite\nLa progressione è disponibile"
+
+msgid "banner/postmortem_until"
+msgstr "Fino al %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Inizia tra %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Modalità di gioco festiva"
+
+msgid "banner/title"
+msgstr "ASSALTO INVERNALE"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Giocatori attivi:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "ISOLA CATTURATA"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Nemici nella zona di cattura"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Distruggi le torrette nemiche"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Catturata!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Indisponibile"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Afferra i regali e consegnali alla base della tua squadra"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "I regali appaiono in certe aree della mappa: fai in modo che la tua squadra sia lì a prenderli"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Puoi anche rubare i regali dalle basi delle squadre avversarie"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Distruggi i veicoli nemici per fargli cadere i regali"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Afferra i regali e consegnali alla base della tua squadra"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "I regali appaiono in certe aree della mappa: fai in modo che la tua squadra sia lì a prenderli"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Puoi anche rubare i regali dalle basi delle squadre avversarie"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Distruggi i veicoli nemici per fargli cadere i regali"
+
+msgid "battle/helpView/title"
+msgstr "Come giocare"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Raccogli i regali per vincere. Puoi trovarli sparsi sulla mappa o presso le basi nemiche e raccoglierli dopo aver distrutto i veicoli nemici."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Afferra i regali!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Stai all'erta, perché altre squadre cercheranno di rubarti i regali. Impedisci loro di farlo, o ruba i loro regali per primo!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "Assalto invernale"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "La base della tua squadra ripristinerà i tuoi HP nel tempo, a meno che tu non sia sotto fuoco nemico."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Casa dolce casa"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Scegli il giusto tipo di veicolo per massimizzare le tue prestazioni. I Trasportatori sono molto furtivi, i Difensori possono individuare e dare la caccia ai nemici e gli Assalti causano danni ingenti."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Qual è il tuo tipo?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Spara"
+
+msgid "battle/settings/disabled"
+msgstr "Non puoi modificare queste impostazioni in questa modalità di gioco"
+
+msgid "common/teams/blue"
+msgstr "Blu"
+
+msgid "common/teams/magenta"
+msgstr "Viola"
+
+msgid "common/teams/yellow"
+msgstr "Giallo"
+
+msgid "entryPointTooltip/complete"
+msgstr "Ricompense aggiuntive da ottenere"
+
+msgid "entryPointTooltip/description"
+msgstr "Un misterioso negozio pieno di curiosità è apparso nel Villaggio delle Operazioni delle Feste. Al suo interno, tra una miriade di cose strane e meravigliose, si nasconde un insolito gioco da tavolo. Uno sguardo più attento rivela un mondo invernale in miniatura fatto di carta e... quelle figure si muovono? Il tabellone invita a tuffarsi in una sfida festiva per un'avventura indimenticabile e un sacco di regali!"
+
+msgid "entryPointTooltip/header"
+msgstr "ASSALTO INVERNALE"
+
+msgid "entryPointTooltip/mode"
+msgstr "MODE"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "— passaggio a un'altra modalità di gioco"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "L'evento sarà attivo a breve"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Le prestazioni del tuo computer non sono sufficienti per questa modalità. Riscontrerai problemi grafici e con il movimento del veicolo. Sono probabili anche crash del client."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Questa modalità richiede alte prestazioni del computer. Riscontrerai problemi con il caricamento delle mappe, con la grafica e con il movimento del veicolo. In caso di prestazioni insufficienti, prova ad abbassare la qualità grafica dalle Impostazioni."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Basse prestazioni"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Prestazioni ridotte"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Tutte le battaglie di Assalto invernale sono terminate"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Battaglie indisponibili"
+
+msgid "npc"
+msgstr "Carro guardiano"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Ricompense del Punteggio di battaglia"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Assistenza tramite abilità"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Base difesa"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Danni provocati"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Consegnati"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Distrutti"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Speronamenti"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Avvistamento / Assistenza"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Blu"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Viola"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Giallo"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1º"
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2º"
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3º"
+
+msgid "postBattle/captionSubtitle"
+msgstr "Battaglia terminata: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Assalto invernale %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "CHIUDI"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Aggiungi alla tua Lista dei buoni"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Aggiungi alla tua Lista dei cattivi"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Giocate insieme di nuovo"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Rimuovi dalla tua Lista dei buoni"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Rimuovi dalla tua Lista dei cattivi"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Invia auguri delle feste"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Documenti del giocatore"
+
+msgid "postBattle/continueButton"
+msgstr "Continua"
+
+msgid "postBattle/place"
+msgstr "Posizione"
+
+msgid "postBattle/placeInTeam"
+msgstr "Posizione nella squadra"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Risultati di battaglia"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Punteggio di battaglia"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "In base al piazzamento della tua squadra e al tuo rendimento personale, hai ottenuto"
+
+msgid "postBattle/team"
+msgstr "Squadra"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "La tua ricompensa totale"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Monete sorpresa"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Assistenza tramite abilità"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Assistenza tramite abilità"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Assistenza tramite abilità"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Base difesa"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Danni provocati"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Danno ricevuto"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Danno ricevuto"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Danno ricevuto"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Danni provocati"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Danni provocati"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Danno ricevuto"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Consegnati"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Danno ricevuto"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Danno ricevuto"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Danni provocati"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Danni provocati"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Torretta distrutta"

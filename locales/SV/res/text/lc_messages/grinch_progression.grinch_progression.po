@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Den här kulsprutan har tack vare högsta nivå av origamiteknik otrolig eldhastighet och överöser fienden med ett regn av papperstaggar. Den har dålig genomslagsförmåga, men volymen papper den spottar ur sig är helt ofattbar! Den är träffsäker i början, men förlorar sin precision ju längre den skjuter."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "En perfekt vikt tidningspapperskanon som skjuter långsamma skott med god genomslagsförmåga. Med origamiprecision kommer du strimla dina fiender med stil."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "En noggrant limmad standardkanon av vanligt papper som skjuter långsamma, men dödliga, pappersgranater. Den levererar förödande skada som hjälper dig eliminera fienden med kraft och elegans."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Skapar en snöstorm med %(ffaf5e_Open)s%(radius)s m radie%(ffaf5e_Close)s runt vagnen. Effekten skadar fiendevagnar varje sekund och fryser dem i %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s. Frysta vagnar kan inte röra sig eller använda förmågor."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Avfyrar en klump av lim mot målområdet. Limmet går igenom allt pansar och åsamkar skada över tid samt slår ut alla förmågor under %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Limmet kan avfyras när vagnen är osynlig utan att avslöja din position, vilket gör den speciellt effektiv mot fiende som använder Raseri."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Markerar alla fiendevagnar inom %(ffaf5e_Open)s%(radius)s m radie%(ffaf5e_Close)s i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Markerade vagnar tar mer skada, förblir upptäckta för alla andra lag och är ett prioriterat mål för botar."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Reparerar och inspirerar alla allierade inom %(ffaf5e_Open)s%(radius)s m radie%(ffaf5e_Close)s runt vagnen i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Inspirerade vagnar laddar om och rör sig snabbare."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "När du behöver komma lite högre för att klara dig ur knipan, eller för att dyka in i stridens hetta kan din vagn snabbt hoppa i kamerans riktning utan att tappa farten."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Avfyrar en målsökande robot med stor skadeverkan, som följer målet tills den träffar eller tappar målet ur sikte. Roboten måste låsa på målet i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s innan den kan avfyras."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "Under %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s har vagnen snabbare omladdning, tornrotation och ökad motorstyrka, men tar samtidigt skada varje sekund. Vagnen kan inte förstöras när förmågan är aktiv. Förmågan kontras av anfallarens frostförmåga och plockvagnens limförmåga."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Aktiverar en raketmotor under %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, minskar skadan från rammning och bryter målföljningen för pv-robotar."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "När din omsorgsfullt vikta pappersstridsvagn blir träffad är räddningen Reparationstejp: den kommer väl tillhands för att reparera band och moduler, samtidigt som den återställer lite träffpoäng så du kan fortsätta kämpa en stund till."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Avsöker målområdet. Fiender inom verkansområdet tar skada och är markerade i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Markerade mål tar extra skada och förblir synliga för alla lag, samt blir oftare mål för botar."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Efter ett kort ögonblick försvinner du i ett moln av konfetti och blir osynlig under %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Effekten försvinner vid eldöppnande, när vagnen tar skada eller markeras. Det första skottet avfyrat från skyl gör extra skada."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Placerar ut en försvarspjäs som upptäcker och anfaller fiender av sig självt. Du kan ha upp till två stycken i vagnen och upp till två utplacerade på kartan åt gången. När du placerar ut en tredje förstörs den äldsta försvarspjäsen."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Papperstaggar"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Pappersgranater"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Pappersboll"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Frost"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Lim"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Färgbomb"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Helande aura"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Hopp"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Pappersvärnsrobot"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Raseri"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Boost"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Reparationstejp"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Avsökning"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Skyl"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Försvarspjäs"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Förmåga"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Kanon"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Du kan även erhålla presentmynt genom att slutföra speciella dagliga uppdrag i slumpvis matchade strider."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Kapitel 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Kapitel 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Kapitel 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Schema för Vinterräd"
+
+msgid "common/yes"
+msgstr "Uppfattat!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} dag"
+msgstr[1] "{days} dagar"
+msgstr[2] "{days} dagar"
+
+msgid "duration/hours"
+msgstr "{hours} t"
+
+msgid "duration/minutes"
+msgstr "{minutes} min"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "TILL GARAGE"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "VINTERRÄD"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "OM VINTERRÄD"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "ALLA STRIDER"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "VINTERRÄD"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "STORM-\nUPPDRAG"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "PLOCK-\nUPPDRAG"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "FÖRSVARAR-\nUPPDRAG"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "SLUMPVIS\nUPPDRAG"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Nästa uppdrag tillgängligt om"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Uppdrag:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Bekräfta"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Alla uppdrag måste slutföras i följd"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "STORMVAGN"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "PLOCKVAGN"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "FÖRSVARARE"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "SLUMPVIS"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Vagnar klass IV-XI. Slumpvis matchade strider."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Uppdrag tillgängliga"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Visa uppdrag tillgängliga för Vinterräd"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Uppdrag för Vinterräd"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Visa uppdrag tillgängliga för slumpvis matchade strider"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Slumpvis uppdrag"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Du har slutfört alla uppdrag för idag. Kom tillbaka igen imorgon."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Bra jobbat! Du har slutfört alla uppdrag."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Klicka {T3} för att se alla tillgängliga uppdrag!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Se dina uppdrag för slumpvis matchade strider och få presentmynt!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Alla uppdrag i slumpvis matchade strider är för vagnar klass IV-XI."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "R"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "W"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Stormuppdrag"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Plockuppdrag"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Slumpvis matchade strider"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Försvararuppdrag"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Klicka {T1} eller {T2} för att se alla tillgängliga uppdrag!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Presentmynt"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Tjäna presentmynt i actionfyllda strider på vinterkartor. Slutför uppdrag i både Vinterräd och slumpvis matchade strider för att slutföra delmoment och låsa upp unika belöningar på din väg mot den slutliga episka belöningen – sen kan du samla ännu fler bonusar med återkommande belöningar!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2D-stil"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Episkt 3D-tillbehör"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Sällsynt 3D-tillbehör"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Ta emot"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Belöning"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Ta emot alla belöningar på kartan för att låsa upp ännu fler skatter med belöningskortet!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Alla slutförda!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Alla slutförda!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "I strid"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "I taktisk enhet"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Olämplig"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "ANFALL & ERÖVRA"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "SMYG & STJÄL"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "SPANA & JAGA"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "STORMVAGN"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "PLOCKVAGN"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "FÖRSVARARE"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "I strid"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "I taktisk enhet"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "DELTA I EN STRID FÖR ATT FÅ PRESENTMYNT"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "ANVÄND PRESENTMYNT FÖR ATT GÖRA DRAG & TA EMOT BELÖNINGAR"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "SLUTFÖR UPPDRAG FÖR FLER MYNT"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "DU HAR TILLRÄCKLIGT MED MYNT FÖR ATT GÖRA ETT DRAG OCH TA EMOT EN BELÖNING"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "VÄLJ EN VAGN FÖR ATT DELTA I EVENEMANGET"
+
+msgid "infoView/backButton"
+msgstr "BAKÅT"
+
+msgid "infoView/continueButton"
+msgstr "Fortsätt"
+
+msgid "infoView/description"
+msgstr "Välj en av tre unika vagnar och delta i firandet i Vinterräd! Festliga utmaningar och värdefulla belöningar väntar i actionfyllda strider från {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} till {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Samla presentmynt för att flytta mellan delmomenten på Vinterrädspelbrädet och låsa upp unika belöningar – glöm bara inte att ta emot dem!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Tjäna presentmynt genom att delta i Vinterräd eller utkämpa slumpvis matchade strider. Dagliga uppdrag i Vinterräd ger dig flest presentmynt, så se till att du slutför så många du kan!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Slutför delmomenten i Vinterräd för att låsa upp den episka belöningen – exklusiva 3D-utseendeelement som ger dig högtidsstämning i varje strid!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Erövra spelbrädet"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Samla presentmynt"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Episk belöning"
+
+msgid "infoView/title"
+msgstr "VINTERRÄD"
+
+msgid "infoView/toPortal"
+msgstr "Evenemangsinformation"
+
+msgid "infoView/toWinterRaid"
+msgstr "TILL VINTERRÄD"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Presentmynt mottagna:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Uppdraget slutfört"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Belöning mottagen"
+
+msgid "notification/button/toStyle"
+msgstr "Till stil"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s mottaget"
+
+msgid "notification/reward/error"
+msgstr "Funktionen ej tillgänglig för närvarande. Försök senare."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Denna marker är en belöning som används för att slutföra ett speciellt uppdrag."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "En specialvaluta som används för framsteg i Vinterräd. Tjäna presentmynt genom att spela och slutföra uppdrag i Vinterräd och slumpvis matchade strider."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Vinterrädmarker"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Presentmynt"

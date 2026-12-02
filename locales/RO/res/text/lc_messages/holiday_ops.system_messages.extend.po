@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Ai găsit toate piesele de decor ascunse din Sat."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Felicitări!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Eroare la activarea reducerii: eroare de server."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Eroare la activarea reducerii: Reducerea este deja activă pentru acest vehicul."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Eroare la activarea reducerii: Vehicul deja cumpărat."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Eroare la activarea reducerii: Reducerea nu a fost găsită pentru acest vehicul."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Eroare la activarea reducerii: Nu s-au găsit reduceri."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Ai activat o reducere de %(discount)s%% pentru %(vehName)s."
+
+msgid "holidayOps/bought/credits"
+msgstr "Credite cheltuite: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Aur cheltuit: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Achiziționat"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Eroare la cumpărare: Insuficiente resurse."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Eroare: cumpărarea temporar indisponibilă."
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Eroare la cumpărare: serviciul este momentan indisponibil."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Toate misiunile de încercare ale Operațiunii de Sărbători pentru măiestrie au fost finalizate."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Misiunile de încercare pentru măiestrie ale Operațiunii de Sărbători finalizate: %(count)s din %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Toate misiunile de încercare ale Operațiunii de Sărbători au fost finalizate."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "Reducere de %(discount)s%% la prețul de achiziție al Recompensei de măiestrie"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Misiunile de încercare ale Operațiunii de Sărbători finalizate: %(count)s din %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Comandantul %(name)s adăugat"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Eroare la activarea Terminalului. Eroare de server."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Eroare la activarea Terminalului. Te rugăm să aștepți până la finalizarea operațiunii precedente."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Eroare la activarea Terminalului. Eroare de server."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Eroare la activarea Terminalului. Eroare de server."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Eroare la cumpărarea de Jetoane. Număr incorect de Jetoane de cumpărat."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Eroare la cumpărarea de Jetoane. Tip incorect de resurse pentru plată."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Eroare la cumpărarea de Jetoane. Insuficiente resurse."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Eroare la activarea Terminalului. Eroare de server."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Eroare la cumpărarea de Jetoane. Cumpărarea e momentan indisponibilă."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Resurse strânse"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Eroare la strângerea resurselor: serviciul este momentan indisponibil."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Resurse convertite.\nS-a cheltuit: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Tranzacția resurselor"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Eroare la conversia resurselor: Serviciul este momentan indisponibil."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Resurse convertite.\nS-a obținut: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Tranzacția resurselor"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Eroare la primirea recompenselor pentru creșterea nivelului Atmosferei festive."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "S-au cheltuit: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Jetoane al Terminalului cu cadouri cumpărate: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Eroare la amplasarea decorațiunii: eroare de server."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Pachetul cu recompense a fost cumpărat."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Eroare la cumpărarea pachetului. Cumpărarea e momentan indisponibilă."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Felicitări!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "%(petName)s a fost achiziționat cu succes."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "Stilul 3D %(style)s a fost cumpărat cu succes."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "%(vehName)s a fost cumpărat cu succes."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Nivelul Târgului a crescut. Nivelul actual: %(level)s. Ai fost recompensat cu %(items)s articol(e) cu decorațiuni noi pentru Târg."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Nivelul Pomului de Crăciun a crescut. Nivelul actual: %(level)s. Ai fost recompensat cu %(items)s articol(e) cu decorațiuni noi pentru Pomul de Crăciun."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Nivelul Instalației a crescut. Nivelul actual: %(level)s. Ai fost recompensat cu %(items)s articol(e) cu decorațiuni noi pentru Instalație."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Eroare la creșterea nivelului."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Felicitări!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Târgul tău a atins nivelul maxim."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Pomul tău de Crăciun tău a atins nivelul maxim."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Instalația ta a atins nivelul maxim."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "Recompensă primită"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Recompense pentru strângerea de resurse de la prieteni pe perioada Operațiunii de Sărbători."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Recompense primite"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Eroare la primirea recompenselor.\nOperațiunea este momentan indisponibilă."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Ambră caldă: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Cristal de stâncă: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Smarald pur: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Fier de meteorit: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "%(setName)s cumpărat cu succes."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "Cumpărarea este indisponibilă temporar din motive tehnice. Încearcă mai târziu."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Nu pot cumpăra"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Pachetul îmbunătățit"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Pachetul excelent"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Pachetul uimitor"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Pachetul minunat"

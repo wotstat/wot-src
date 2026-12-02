@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "Гость обязательно совершит определённое действие с полученным предметом."
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "Украшение для вашего праздничного городка."
+
+msgid "activityReward/tooltip/body/story"
+msgstr "Интересная история, которую поведает Стив."
+
+msgid "activityReward/tooltip/header/action"
+msgstr "Действие"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "Украшение городка"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "История"
+
+msgid "allTown/defaultHangar"
+msgstr "Используйте ресурсы, чтобы повышать уровни Ели, Ярмарки и Инсталляции."
+
+msgid "allTown/hello"
+msgstr "Добро пожаловать!"
+
+msgid "allTown/maxLevel"
+msgstr "Ваш городок улучшен до максимума. Наслаждайтесь красотой на своём экране!"
+
+msgid "applyDiscountWindow/infoText"
+msgstr "Выберите машину %(level)s уровня, к которой хотите применить %(discount)s%%-ю кредитную скидку. В списке не отображается техника, на которую уже действует скидка, равная или превышающая полученную."
+
+msgid "applyDiscountWindow/title"
+msgstr "Выберите машину %(level)s уровня"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "К ЗАДАЧАМ"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "К ЗАДАЧАМ"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "К ПЛОЩАДИ ДРУГА"
+
+msgid "backButton/NyFriendsView"
+msgstr "К ДРУЗЬЯМ"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "К ТЕРМИНАЛУ"
+
+msgid "backButton/NyGladeView"
+msgstr "К ПЛОЩАДИ"
+
+msgid "backButton/NyInfoView"
+msgstr "К СОБЫТИЮ"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "К МАГАЗИНУ"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "К НАГРАДАМ"
+
+msgid "backButton/capitalizedLabel"
+msgstr "Назад"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %(value)%"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "Набор элементов внешнего вида для Фердинанда будет доступен менее 1 дня, но надписи останутся у вас и после завершения события!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "Набор элементов внешнего вида для Фердинанда будет доступен менее 1 дня, но декали останутся у вас и после завершения события!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "Набор элементов внешнего вида для Чаффи будет доступен менее 1 дня, но 2D-стили останутся у вас и после завершения события!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "Набор элементов внешнего вида для Фердинанда будет доступен менее 1 дня, но другие награды останутся у вас и после завершения события!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "Набор элементов внешнего вида для Фердинанда будет доступен менее {{daysCount}} дня, но надписи останутся у вас и после завершения события!"
+msgstr[1] "Набор элементов внешнего вида для Фердинанда будет доступен менее {{daysCount}} дней, но надписи останутся у вас и после завершения события!"
+msgstr[2] "Набор элементов внешнего вида для Фердинанда будет доступен менее {{daysCount}} дней, но надписи останутся у вас и после завершения события!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "Набор элементов внешнего вида для Фердинанда будет доступен менее {{daysCount}} дня, но декали останутся у вас и после завершения события!"
+msgstr[1] "Набор элементов внешнего вида для Фердинанда будет доступен менее {{daysCount}} дней, но декали останутся у вас и после завершения события!"
+msgstr[2] "Набор элементов внешнего вида для Фердинанда будет доступен менее {{daysCount}} дней, но декали останутся у вас и после завершения события!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "Набор элементов внешнего вида для Фердинанда будет доступен менее {{daysCount}} дня, но 2D-стиль останется у вас и после завершения события!"
+msgstr[1] "Набор элементов внешнего вида для Фердинанда будет доступен менее {{daysCount}} дней, но 2D-стиль останется у вас и после завершения события!"
+msgstr[2] "Набор элементов внешнего вида для Фердинанда будет доступен менее {{daysCount}} дней, но 2D-стиль останется у вас и после завершения события!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "Набор элементов внешнего вида для Фердинанда будет доступен менее {{daysCount}} дня, но другие награды останутся у вас и после завершения события!"
+msgstr[1] "Набор элементов внешнего вида для Фердинанда будет доступен менее {{daysCount}} дней, но другие награды останутся у вас и после завершения события!"
+msgstr[2] "Набор элементов внешнего вида для Фердинанда будет доступен менее {{daysCount}} дней, но другие награды останутся у вас и после завершения события!"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "Большой набор элементов внешнего вида и надписи ({{amount}} шт.)"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "Отличный набор элементов внешнего вида и декали ({{amount}} шт.)"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "Великолепный набор элементов внешнего вида и 2D-стиль"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "Потрясающий набор элементов внешнего вида, комплект 3D-объектов, 2D-стиль и не только!"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "Мешок получен."
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "Из Обычного мешка вы получите один из следующих предметов:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "Из каждого Большого мешка вы получите один из следующих предметов:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "Из каждого Отличного мешка вы получите один из следующих предметов:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "Из каждого Великолепного мешка вы получите один из следующих предметов:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "Из каждого потрясающего мешка вы получите один из следующих предметов:"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "Обычный набор"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "Большой набор"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "Отличный набор"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "Великолепный набор"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "Потрясающий набор"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "Купите Большой набор, чтобы получить доступ к Отличному набору."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "Купите Отличный набор, чтобы получить доступ к Великолепному набору."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "Купите великолепный набор, чтобы получить доступ к потрясающему набору."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "Купить Большой набор"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "Купить Отличный набор"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "Купить великолепный набор"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "К ПОРУЧЕНИЯМ"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "Купить"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "Отменить"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "Купить предмет: %(questId)s?"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "Стоимость:"
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "К поручениям"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "Применить"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "Отменить"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "Использовать {{@ style (color $color)}}{{percent}}%-ю скидку в кредитах{{/}} для {{vehicleIcon}} {{vehicleName}}?"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "Выдавалась за выполнение {{@ style (color $color)}}обеих{{/}} задач в рамках новогоднего испытания."
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "Выдавалась за выполнение {{@ style (color $color)}}одной{{/}} из двух задач в рамках новогоднего испытания."
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "Соберите {{missionsAmount}}, чтобы пройти новогоднее испытание!"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "Собирайте печати, чтобы продвигаться в новогоднем испытании."
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "Печать мастерства"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "Печать испытания"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "Так точно!"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "К стилю"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "Получены награды за сбор ресурсов у избранных друзей"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "Получена награда за %(whiteSpanish_Open)s%(numberOfRewards)s сборов%(whiteSpanish_Close)s ресурсов у избранных друзей"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "Поздравляем!"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "К НАГРАДАМ"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s ресурс"
+msgstr[1] "%(amount)s ресурса"
+msgstr[2] "%(amount)s ресурсов"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "и"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "Требуется для {{@ style (color $color)}}{{level}} уровня{{/}}: {{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "Достигнут максимальный уровень Ярмарки."
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "Достигнут максимальный уровень Ели."
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "Достигнут максимальный уровень Инсталляции."
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "Заходите в Штаб, выполняйте задачи и поручения Стива и забирайте награды.\n\nЗа выполнение поручений вы также получите экономические бонусы."
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "Улучшайте Ярмарку, чтобы повышать уровень атмосферы праздника. За каждый новый уровень Ярмарки вы получите новые слоты Ярмарки и украшения в каждый них."
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "Улучшайте Ель, чтобы повышать уровень атмосферы праздника. За каждый новый уровень Ели вы получите новые слоты Ели и украшения в каждый них (за исключением слотов для покраски)."
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "Улучшайте Инсталляцию, чтобы повышать уровень атмосферы праздника. За каждый новый уровень Инсталляции вы получите новые слоты Инсталляции и украшения в каждый них."
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "За ресурсы можно выполнять поручения, повышать уровень Ели, Инсталляции и Ярмарки, а также совершать другие действия.{{br}}Раз в день вы можете собирать по {{@ style (color $color)}} {{collectAmount}} ед.{{/}} каждого ресурса.{{br}}Если вы пропустите один или более дней, то сможете собрать по {{@ style (color $color)}} {{collectAmountExtra}} ед.{{/}} каждого ресурса. Ресурсы компенсируются только за {{@ style (color $color)}}один{{/}} пропущенный день."
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "Все ресурсы, доступные для сбора в городке в этом году, получены!{{br}}Воспользуйтесь другими источниками."
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "Ярмарка"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "Ель"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "Инсталляция"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "Ресурсы"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "Штаб"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "Резиденция Стива"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "Уровень не получен."
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "Уровень %(currentLvl)s из %(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "Доступно для получения"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "Cобрано"
+
+msgid "customizations/inscription"
+msgstr "Надпись «%(name)s»"
+
+msgid "customizations/projectionDecal"
+msgstr "Декаль «%(name)s»"
+
+msgid "customizations/style"
+msgstr "2D-cтиль «%(name)s»"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "Так точно!"
+
+msgid "dailyQuests/info/description"
+msgstr "В рамках события «Новогоднее наступление» вы сможете выполнять стандартные и бонусные ежедневные задачи, чтобы зарабатывать {{@ style (color $color)}}случайные {{/}}{{@ style (color $color)}}ресурсы {{/}}{{@ style (color $color)}}события {{/}}в дополнение к остальным наградам. Одна стандартная задача будет доступна для выполнения каждый день."
+
+msgid "dailyQuests/info/title"
+msgstr "Случайные ресурсы за ежедневные задачи"
+
+msgid "decorationTypes/air_balloon"
+msgstr "Монгольфьеры"
+
+msgid "decorationTypes/attraction"
+msgstr "Аттракцион"
+
+msgid "decorationTypes/ball"
+msgstr "Подвесное украшение"
+
+msgid "decorationTypes/bridge"
+msgstr "Гранд Виадук"
+
+msgid "decorationTypes/castle"
+msgstr "Небельбург"
+
+msgid "decorationTypes/color_fir"
+msgstr "Цвет"
+
+msgid "decorationTypes/exposition"
+msgstr "Наука и техника"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "Колесо обозрения"
+
+msgid "decorationTypes/floor"
+msgstr "Подарок"
+
+msgid "decorationTypes/garland_fair"
+msgstr "Гирлянда: Ярмарка"
+
+msgid "decorationTypes/garland_fir"
+msgstr "Гирлянда: Ель"
+
+msgid "decorationTypes/garland_installation"
+msgstr "Гирлянда: Инсталляция"
+
+msgid "decorationTypes/gift"
+msgstr "Подарок под Ель"
+
+msgid "decorationTypes/ground_light"
+msgstr "Малое освещение"
+
+msgid "decorationTypes/hanging"
+msgstr "Навесные украшения"
+
+msgid "decorationTypes/house_decoration"
+msgstr "Украшение дома"
+
+msgid "decorationTypes/house_lamp"
+msgstr "Малое освещение"
+
+msgid "decorationTypes/kiosk"
+msgstr "Киоск"
+
+msgid "decorationTypes/kitchen"
+msgstr "Кухня"
+
+msgid "decorationTypes/pavilion"
+msgstr "Беседка"
+
+msgid "decorationTypes/pyro"
+msgstr "Пиротехника"
+
+msgid "decorationTypes/random"
+msgstr "Случайный тип украшения"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "Кошачья миска"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "Кошачья шапка"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "Кошачья лежанка"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "Кошачья игрушка"
+
+msgid "decorationTypes/sculpture"
+msgstr "Скульптура"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "Освещение скульптуры"
+
+msgid "decorationTypes/snow_item"
+msgstr "Декорации"
+
+msgid "decorationTypes/snowman"
+msgstr "Снеговик"
+
+msgid "decorationTypes/street_garland"
+msgstr "Внешние гирлянды"
+
+msgid "decorationTypes/table"
+msgstr "Стол"
+
+msgid "decorationTypes/top"
+msgstr "Навершие"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "ПОДВЕСНОЕ УКРАШЕНИЕ"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "ПОДАРОК ПОД ЕЛЬ"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "ГИРЛЯНДА"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "МАЛОЕ ОСВЕЩЕНИЕ"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "КУХНЯ"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "Случайные"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "СКУЛЬПТУРА"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "ОСВЕЩЕНИЕ СКУЛЬПТУРЫ"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "СТОЛ"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "НАВЕРШИЕ"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "НАРУЖНАЯ ГИРЛЯНДА"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "Покраска Ели не влияет на уровень атмосферы праздника."
+
+msgid "decorations/tooltip/notaffect"
+msgstr "Украшения не влияют на уровень атмосферы праздника."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "Купите большой набор, чтобы получить доступ к этому предмету."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "Купите отличный набор, чтобы получить доступ к этому предмету."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "Купите великолепный набор, чтобы получить доступ к этому предмету."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "Купите потрясающий набор, чтобы получить доступ к этому предмету."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "Взятый в аренду предмет будет доступен ещё {{@ style (color $color)}}{{daysCount}} д{{/}}. После этого он спишется с вашего аккаунта без компенсации."
+msgstr[1] "Взятый в аренду предмет будет доступен ещё {{@ style (color $color)}}{{daysCount}} д{{/}}. После этого он спишется с вашего аккаунта без компенсации."
+msgstr[2] "Взятый в аренду предмет будет доступен ещё {{@ style (color $color)}}{{daysCount}} д{{/}}. После этого он спишется с вашего аккаунта без компенсации."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "Взятый в аренду предмет будет доступен {{@ style (color $color)}}менее 1 д{{/}}. После этого он спишется с вашего аккаунта без компенсации."
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(decorationType)s из %(setName)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "Получено из Новогоднего календаря."
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "Получено из Больших коробок."
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "Получено за улучшение Ярмарки."
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "Получено за улучшение Ели."
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "Получено за улучшение Инсталляции."
+
+msgid "decorations/tooltip/source/guest"
+msgstr "Получено за выполнение определённых поручений Стива."
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "Получено из мешков Фердинанда."
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "Можно получить из Новогоднего календаря."
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "Можно получить из Больших коробок и установить во все подходящие слоты."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "Этот цвет можно получить из Новогоднего календаря."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "Новые цвета для Ели можно получить из Больших коробок."
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "Повышайте уровень украшаемых зон, чтобы получить новые слоты и украшения соответствующего типа. Улучшайте Ярмарку, используя чистый изумруд."
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "Повышайте уровень украшаемых зон, чтобы получить новые слоты и украшения соответствующего типа (кроме цветов для Ели). Улучшайте Ель, используя горный хрусталь."
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "Можно получить за выполнение определённых поручений Стива."
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "Повышайте уровень украшаемых зон, чтобы получить новые слоты и украшения соответствующего типа. Улучшайте Инсталляцию, используя горный хрусталь и чистый изумруд."
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "Можно получить из мешков Фердинанда."
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "Украшение «%(toyName)s» пока недоступно"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "Украшение пока недоступно"
+
+msgid "dialog/purchase/button/buy"
+msgstr "Приобрести"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "Получить кредиты"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "Получить золото"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "По техническим причинам покупка недоступна. Попробуйте позже."
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "Покупка временно недоступна"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "к кредитам"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "к свободному опыту"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "к опыту экипажа"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "к боевому опыту"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "Постоянный бонус"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "Бонус на выбор"
+
+msgid "economicBonuswidget/label/default"
+msgstr "К ПОРУЧЕНИЯМ"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "Повышайте уровень атмосферы праздника в вашем городке, чтобы получить ценные награды."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "Повышайте уровень атмосферы праздника в вашем городке, чтобы получить ценные награды."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "Атмосфера праздника"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "Продолжайте выполнять новогодние боевые задачи, чтобы получить ещё больше наград!"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "Максимальный уровень атмосферы праздника"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "Выполняйте новогодние боевые задачи, собирайте ресурсы и повышайте уровень атмосферы праздника в вашем городке, чтобы получать ценные награды, валюту события и ежедневные бонусы. Вы можете собирать ресурсы в своём городке и в городках избранных друзей, получать их за выполнение ежедневных задач или находить в Больших коробках."
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "Событие доступно"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "Новогоднее наступление"
+
+msgid "friends/backLabel"
+msgstr "К СПИСКУ ДРУЗЕЙ"
+
+msgid "friends/card/collect"
+msgstr "Соберите ресурсы у друга"
+
+msgid "friends/card/empty/available"
+msgstr "Отметьте избранных друзей звёздочкой."
+
+msgid "friends/card/empty/cooldown"
+msgstr "Добавление друзей в избранные станет доступно после остановки таймера."
+
+msgid "friends/card/empty/promo/description"
+msgstr "Собирайте по %(value)s ед. каждого ресурса в их городках ежедневно."
+
+msgid "friends/card/empty/promo/title"
+msgstr "Найдите новых друзей!"
+
+msgid "friends/card/moveToHangar"
+msgstr "Перейти в городок друга"
+
+msgid "friends/card/resourcesCollected"
+msgstr "Собранные другом ресурсы"
+
+msgid "friends/card/visited"
+msgstr "Количество посещений вашего городка другом"
+
+msgid "friends/failure/message"
+msgstr "Произошёл сбой при обновлении списка городков ваших друзей. Зайдите в этот раздел снова или попробуйте позже, если ошибка повторяется."
+
+msgid "friends/failure/title"
+msgstr "Ошибка обновления списка друзей"
+
+msgid "friends/glade/welcomeText"
+msgstr "Добро пожаловать в городок {{@ style (color $color)}}{{friendName}}{{/}}: {{@ style (color $color)}}{{hangarName}}{{/}}"
+
+msgid "friends/header/best"
+msgstr "Избранные друзья: {{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}}/{{total}}"
+
+msgid "friends/header/friends"
+msgstr "Друзья: {{amount}}"
+
+msgid "friends/hint"
+msgstr "Отметьте звёздочкой {{icon}} избранных друзей. У каждого из них раз в день можно собрать ресурсы. При этом друг ничего не теряет. Список избранных друзей можно изменять."
+
+msgid "friends/info/banner"
+msgstr "Отображаются только друзья, которые выбрали название городка и участвуют в событии «Новогоднее наступление 2027». Обновление списка друзей может занимать до 30 минут."
+
+msgid "friends/loading/message"
+msgstr "Обновление списка друзей..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "В окне послебоевой статистики есть возможность добавить в друзья игроков, с которыми понравилось играть."
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "Будучи в клане, проще всего найти единомышленников, которые могут стать вашими друзьями."
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "У друзей вы можете собирать по %(value)s ед. каждого ресурса ежедневно."
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "Если вам нравится играть взводом с другим игроком, вы можете добавить его в друзья, чтобы чаще быть на связи."
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "Вы можете добавить игрока в друзья через поиск по имени в игре. Имя можно узнать в социальных сетях или на форумах."
+
+msgid "friends/noFriends/title/battle"
+msgstr "В окне послебоевой статистики"
+
+msgid "friends/noFriends/title/clan"
+msgstr "В кланах"
+
+msgid "friends/noFriends/title/common"
+msgstr "Найдите друзей!"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "Во время игры взводами"
+
+msgid "friends/noFriends/title/social"
+msgstr "В социальных сетях"
+
+msgid "friends/search/backToList"
+msgstr "Вернуться к списку"
+
+msgid "friends/search/found"
+msgstr "Найдено: {{count}}"
+
+msgid "friends/search/notFound"
+msgstr "Друг с таким именем не найден."
+
+msgid "friends/search/placeholder"
+msgstr "Найти друга"
+
+msgid "friends/title"
+msgstr "Соберите ресурсы в городках друзей"
+
+msgid "friends/tooltip/clear"
+msgstr "Очистить"
+
+msgid "friends/tooltip/search"
+msgstr "Поиск"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "У каждого из избранных друзей раз в день можно собрать дополнительные ресурсы.\n\nЭто не уменьшит количество ресурсов, которые они сами смогут собрать у себя. Список избранных друзей можно изменить."
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "Вы можете заходить только в городки тех друзей, которые участвуют в событии «Новогоднее наступление».\n\nДля участия в событии вашему другу нужно зайти в игру и выбрать название своего городка."
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "Нельзя отметить более {{@ style (color $color)}}{{count}} друзей{{/}}. Снимите отметку с одного из друзей, чтобы отметить этого."
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "Вы собрали все ресурсы в городке этого избранного друга в этом году."
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "Отметку можно снять через {{timer}}"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "Назначить друга избранным."
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "Убрать из избранных друзей."
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "В бою"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "Не в сети"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "В сети"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "Следующий сбор ресурсов в городке этого друга возможен через {{timer}}"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "Поручения\nСтива"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "Новогоднее\nиспытание"
+
+msgid "friendsChallenge/title"
+msgstr "Прогресс игрока {{@ style (color $color)}}{{friendName}}{{/}} в событии"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "ПОЛУЧИТЬ\nЖЕТОНЫ"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "ИСПОЛЬЗОВАТЬ\nЖЕТОНЫ"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "К покупке"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "Подарки могут быть самыми разными. Удачи!"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "КУПИТЬ ЗА"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "БОЛЬШЕ ЖЕТОНОВ — БОЛЬШЕ ПОДАРКОВ!"
+
+msgid "giftMachine/error"
+msgstr "Ошибка"
+
+msgid "giftMachine/errorType"
+msgstr "Ошибка: во время выполнения операции произошёл сбой."
+
+msgid "giftMachine/hint"
+msgstr "Нажмите два раза на красную кнопку или на клавишу ПРОБЕЛ, чтобы пропустить анимацию."
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "Получайте подарки"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "Зарабатывайте жетоны"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "Нажмите на круглую красную кнопку"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "К ПОРУЧЕНИЯМ"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "Выполните все поручения Стива"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "Достигните {level}&nbsp;уровня атмосферы праздника"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "УСЛОВИЯ ПОКУПКИ ЖЕТОНОВ"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "В ГОРОДОК"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "Получить жетоны в качестве награды можно, выполняя задачи новогоднего испытания и за уровень атмосферы праздника вашего городка."
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "ПОЛУЧАЙТЕ ЖЕТОНЫ В НАГРАДУ"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}} Арендных боёв: {{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}} Арендных дней: {{days}}"
+
+msgid "giftMachine/retry"
+msgstr "Нажмите на круглую красную кнопку ещё раз."
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "Продолжить"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "Назад в Ангар"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "Посмотреть в Ангаре"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s Бои в аренду: %(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s Дни аренды: %(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "За каждый {{icon}} {{@ style (color $color)}}жетон{{/}} вы можете получить один из этих предметов со следующей вероятностью:"
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "Используйте жетоны для запуска терминала с подарками. За один жетон вы получите один подарок."
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "Получить жетоны в качестве награды можно, выполняя задачи новогоднего испытания и за уровень атмосферы праздника вашего городка."
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "Жетоны в наличии"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "Жетон для терминала с подарками"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "Купить"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "Отменить"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "По техническим причинам покупка недоступна. Попробуйте позже."
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "Покупка временно недоступна"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "Покупка..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "Произошла ошибка при покупке. Попробуйте ещё раз."
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "Стоимость: {{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "Купить {{@ style (color $color)}}{{amount}}{{/}} жетон для терминала с подарками?"
+msgstr[1] "Купить {{@ style (color $color)}}{{amount}}{{/}} жетона для терминала с подарками?"
+msgstr[2] "Купить {{@ style (color $color)}}{{amount}}{{/}} жетонов для терминала с подарками?"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "Купите эти товары для хобби, и, возможно, вы найдёте себе новое любимое занятие."
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "Купите этот праздничный фуникулёр, чтобы сделать ваш городок ещё более волшебным."
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "Купите эти замысловатые пяльцы для вышивания, чтобы отвлечься от суеты этой зимой."
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "Купите этого игрушечного снеговика, чтобы у вашего городка появился праздничный друг."
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "Купите эту коробку с изящными аксессуарами, чтобы дополнить любой наряд."
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "Купите эту классическую игрушечную машинку — идеальный подарок на праздники."
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "Купите этот праздничный трамвай, чтобы придать вашему городку особое очарование."
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "Купите классические городские угощения, чтобы зарядиться энергией на весь день."
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "Купите инструменты скульптора, чтобы создавать ледяные произведения искусства."
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "Купите праздничные огоньки, чтобы добавить вашему городку уютного сияния."
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "Купите конструктор, чтобы собрать собственную праздничную миниатюру."
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "Купите колесо обозрения, чтобы насладиться потрясающими видами вашего праздничного городка."
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "Купите кинокамеру, чтобы запечатлеть самые памятные моменты этого сезона."
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "Купите этот набор для стендапа и сочиняйте свои самые остроумные шутки."
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "Купите этот набор красок и оставьте свой след в мире искусства."
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "Купите набор детектива, чтобы раскрыть любую тайну."
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "Купите эту винтажную одежду и плеер, чтобы предаться воспоминаниям."
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "Купите игрушечный поезд, чтобы ваш городок на всех парах устремился навстречу праздникам."
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "Купите набор юного химика, чтобы провести несколько взрывных экспериментов."
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "Купите эту коробку с изящными аксессуарами, чтобы дополнить любой наряд."
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "Успех! Ваш гость получил заветный предмет."
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "Предметы для хобби"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "Фуникулёр"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "Пяльцы"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "Игрушечный снеговик"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "Последние штрихи"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "Игрушечная машинка"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "Зимний трамвай"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "Городские угощения"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "Набор скульптора"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "Праздничная иллюминация"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "Миниатюрное здание"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "Колесо обозрения"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "Кинокамера"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "Набор для стендапа"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "Акварельные краски"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "Набор детектива"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "Олдскульные вещи"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "Игрушечный поезд"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "Набор химика"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "Последние штрихи"
+
+msgid "hangarNameDialog/accept"
+msgstr "Сохранить"
+
+msgid "hangarNameDialog/cancel"
+msgstr "Отменить"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "Вы не сможете изменить название городка в будущем. Сохранить это название?"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "Вы не сможете изменить название городка в будущем. Сохранить текущее название?"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "Случайное имя"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "Сохранить текущее"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "Сохранить новое"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "Вы не изменили название городка"
+
+msgid "hangarNameView/title"
+msgstr "Выберите и сохраните новое название для городка или оставьте текущее. Вы не сможете изменить это название в будущем, поэтому выбирайте с умом."
+
+msgid "hangarNameView/welcome/description"
+msgstr "Это название вашего городка. Вы можете сменить его позже."
+
+msgid "hangarNameView/welcome/title"
+msgstr "Добро пожаловать!"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "Надпись «%(name)s»"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "Надписи"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "Декаль «%(name)s»"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "Декали"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "Медаль «%(name)s»"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "2D-cтиль «%(name)s»"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "3D-cтиль «%(name)s»"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "Полное выполнение"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "Одна задача"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "Менее минуты"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s д %(hours)s ч"
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s ч %(minutes)s мин"
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s мин"
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "Все награды получены."
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "И ещё {{count}}"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "ПРОЧИЕ НАГРАДЫ"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "Выберите технику для покупки со скидкой."
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "ПОРУЧЕНИЙ\nВЫПОЛНЕНО%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "ВСЕ ПОРУЧЕНИЯ\nВЫПОЛНЯЮТСЯ ПОСЛЕДОВАТЕЛЬНО"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "ВЫПОЛНЯЙТЕ ЗАДАЧИ НА ТЕХНИКЕ IV–XI УРОВНЕЙ\nВ СЛУЧАЙНЫХ БОЯХ"
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "Поручения"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "Новогоднее"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "Стива"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "испытание"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "Выполните поручения и соберите полный набор предметов гостей, а также узнайте от них интересные истории!"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "Интересная история\nот Стива"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "Гость определённо что-то сделает с принесённым ему предметом."
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "Действие"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "Интересные истории, которые поведает Стив."
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "История"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "Постоянные бонусы:"
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}} / {{totalValue}}%"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "Бонус на выбор:"
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "По техническим причинам покупка недоступна. Мы работаем над устранением проблемы. Попробуйте позже."
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "к кредитам"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "к свободному опыту"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "к опыту экипажа"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "к боевому опыту"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "Экономические бонусы за выполнение этого поручения:"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "Бонусы"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "Максимальный размер бонуса за выполнение %(questsValue)s поручений Стива."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "Только два бонуса действуют в бою: бонус к кредитам активен всегда, а второй (к опыту) нужно вручную {{@ style (color $color)}}выбрать в Ангаре{{/}}."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "Выбранный бонус к опыту действует на технику того же уровня, что и атмосфера праздника, а также на все машины уровнем ниже. К арендной и премиум технике бонус не применяется."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "На X уровне атмосферы праздника бонусы начнут распространяться на технику XI уровня."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "Применение бонусов"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "Максимальный бонус"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "Покупка временно недоступна"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "#1: Найдите свою страсть{{br}}Жизнь — забавная штука. Мы просто торчим на этом здоровенном камне, который несётся сквозь бесконечный космос. И вроде бы в этом безумии нет никакого смысла, но почему-то все ждут, что мы найдём его.{{br}}Так и что же нам делать? А вот в этом вся прелесть. Мы делаем всё, что захотим. Занимаемся спортом, рисуем, коллекционируем пластинки. Мы снимаем криминальные документалки и гоняем на виртуальных танках. Занимаемся всякой ерундой, которая ни на что не влияет. Но если что-то позволяет вам чувствовать себя живым, то какая же это ерунда?{{br}}Найдите то, что заставляет вас улыбаться, и отдайтесь этому всем сердцем. И никому не позволяйте пошатнуть вашу уверенность в себе!"
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "#7: Живите в ритме времён года{{br}}Порой мы так погружаемся в свои житейские заботы, что совсем забываем о мире вокруг. Вместо того чтобы жить в ритме времён года, мы пытаемся их обогнать. Хватаемся за миллион дел одновременно, не останавливаясь ни на минуту, чтобы перевести дух — даже когда за окном холодно и темно.{{br}}Но что делают животные зимой? Они сбавляют темп, сидят в своих жилищах и берегут силы. Разве это ни о чём нам не говорит?{{br}}Необязательно всё время куда-то бежать. Иногда полезно просто немного замедлиться. Посмотреть добрый фильм, найти себе уютное хобби, провести пару боёв в «Новогоднем наступлении». Некоторые дела вполне могут подождать до весны."
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "#8: Сохраняйте хладнокровие{{br}}Я не большой поклонник супергероев. Не моё это. Но если и есть настоящая суперспособность, так это умение сохранять спокойствие, когда все вокруг теряют голову. Я понимаю, мы иррациональные существа. Иногда эмоции берут над нами верх. Но так не должно быть всегда.{{br}}В следующий раз, когда кто-то начнёт выходить из себя и кричать на вас, требуя немедленно что-то сделать, просто сделайте глубокий вдох. Не позволяйте чужой панике захлестнуть вас. Действуйте в своём темпе. Если окружающие посчитают вас чудаком — пусть. На самом деле именно вы окажетесь самым здравомыслящим человеком в комнате."
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "#9: Будьте собой{{br}}Я всегда уважал людей, у которых есть свой стиль. Таких, которых видишь на улице и думаешь: «Вот это круто!».{{br}}То, на чём вы ездите, тоже должно быть отражением вашей индивидуальности и внутреннего мира. Машина должна рассказывать о том, кто вы и за что боретесь. У вас в голове столько всего интересного. Будьте чудаковатыми. Будьте не от мира сего. Нанесите на свой танк дурацкий стиль. Выражайте себя как угодно. И ни перед кем не оправдывайтесь за то, что вы — это вы.{{br}}В вас столько жизни, столько ярких черт и неповторимости. Было бы жаль скрывать всё это внутри."
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "#10: Не забывайте свои корни{{br}}В жизни можно выбирать многое. Друзей, работу, фильмы, которые вы смотрите, и игры, в которые играете. Но вы не можете выбрать, откуда вы родом. И хотите вы того или нет, вы можете покинуть свой дом, но ваш дом никогда полностью не покинет вас.{{br}}Вы всегда носите с собой частичку этого места. Даже на другом конце света будут встречаться разные мелочи, напоминающие о доме: запах свежесваренного кофе из закусочной на углу, булочная с глазированными пончиками, стопка газет у уличного киоска.{{br}}Куда бы вас ни занесло, не забывайте, откуда вы родом."
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "#11: Создавайте своё будущее{{br}}Кем вы видите себя через пять лет? Знаю, ужасный вопрос. Такие задают на собеседовании на работу, которая вам, возможно, и не нужна. Но время от времени всё-таки приходится задумываться об этом. Решения, которые мы принимаем сегодня, определяют, кем мы станем в будущем.{{br}}Не зацикливайтесь на том, чтобы всё сделать правильно с первого раза, иначе сойдёте с ума. Но поверьте тому, кто играл персонажей, принимавших немало сомнительных решений: вам придётся жить с собой из будущего. Так что лучше постарайтесь сделать так, чтобы вам с ним было по пути."
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "#12: Станьте режиссёром своей жизни{{br}}Любите кино? Отлично, ведь вы уже в главной роли. Только в этом фильме у вас нет сценария, которому можно было бы следовать, и нет монтажёра, который вырежет неудачные сцены.{{br}}Так что придётся импровизировать. И не всегда всё будет красиво и комфортно. В итоге получится мешанина из жанров: немного боевика, щепотка комедии. Надеюсь, найдётся место и для романтики.{{br}}Но не забывайте, что творческий контроль за вами. Сюжет стал пресным? Добавьте неожиданный поворот, направьте его в другую сторону. Здесь вы главный. Новый материал повсюду. Вам остаётся только действовать."
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "#2: Окунитесь с головой{{br}}Если хотите по-настоящему в чём-то преуспеть, придётся немного двинуться кукухой. Вы должны быть помешаны на своём деле и вникать в такие детали, на которые нормальный человек и внимания не обратит. Решили стать стендап-комиком? Репетируйте свои шутки до тех пор, пока не сможете выдавать их даже во сне. Нравятся танки? Досконально изучайте углы нормализации и толщину брони.{{br}}Не думайте, что это просто шутка. Конечно, всё хорошо в меру, но ваши интересы — это то, что делает вас вами. Так почему бы не отдаться им по полной? Не стесняйтесь своих увлечений, гордитесь ими и не скрывайте их от окружающих. Чем больше вы в них вкладываете, тем больше получаете взамен."
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "#3: Не упускайте детали{{br}}Не всем нам суждено стать ведущими криминальных шоу или частными детективами, расследующими «висяки» десятилетней давности. Я не призываю вас брать лупу и блокнот и с головой погружаться в теории заговора.{{br}}Но иногда полезно подходить к делам более методично. Замедлиться и уделить чуть больше внимания деталям, которые вы обычно упускаете. Да, даже в бою. Сосредоточьтесь и взвесьте все факты, прежде чем делать выводы. Возможно, вы удивитесь тому, что обнаружите."
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "#4: Не старейте душой{{br}}Как ни крути, моложе, чем сегодня, мы уже не будем. Но становиться старше — не значит становиться старым. То, что радовало нас в детстве, — важная часть нашей жизни, и было бы настоящим преступлением отказаться от этого. Зачем терять связь со своим внутренним ребёнком?{{br}}Правильно, незачем. Никогда не поздно быть собой. Делайте то, что любите, одевайтесь так, как хотите. Возвращайтесь к старым увлечениям и пробуйте то, чего никогда раньше не пробовали. Не бойтесь выглядеть глупо.{{br}}А всех, кто вздумает указывать, как нужно себя вести в вашем возрасте, можете смело игнорировать. Вам всё равно будет веселее, чем им."
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "#5: Никогда не прекращайте экспериментировать{{br}}Забавно, что в детстве мы все немного учёные, не так ли? Наборы юного химика были идеальным способом удовлетворить наше природное любопытство. Что будет, если смешать это с тем? А как сделать так, чтобы эта штука взорвалась?{{br}}Становясь старше, мы постепенно теряем это чувство удивления и жажду знаний. Но что, если бы мы их сохранили?{{br}}Я не говорю, что нужно становиться безумным учёным и открывать биотехнологическую лабораторию в гараже. Просто сохраняйте любопытство ума и открытость сердца. Жизнь становится куда интереснее, когда начинаешь видеть в каждом дне возможность узнать что-то новое."
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "#6: Относитесь к своим обязанностям ответственно{{br}}Делайте то, что любите, и занимайтесь этим как можно чаще. Но помните, что жизнь не может состоять только из веселья и игр. Есть вещи, которые нельзя пускать на самотёк, и важные решения, которые нужно принимать.{{br}}И здесь не помешает выглядеть соответствующе. Хороший костюм, солидные часы. Цветок в петлице для элегантности. Всё это придаст вам уверенности, которая поможет справиться с трудностями, что подкидывает жизнь.{{br}}Просто соблюдайте баланс. Дурачьтесь, играйте в игры, получайте удовольствие от простых вещей. Но умейте вовремя отложить геймпад и взяться за дело."
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "Выполните поручение Стива, чтобы получить доступ к истории."
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "Следующие награды:"
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "Вы будете получать по две новые задачи каждый день."
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "Награды будут известны после того, как станут доступны задачи."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "Выберите исследуемую машину {{@ style (color $color)}}{{level}} {{/}}уровня, к которой хотите применить {{@ style (color $color)}}{{discount}} {{/}}скидку в кредитах."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "Стоимость машины в кредитах уменьшилась на {{@ style (color $color)}}{{discount}}{{/}}."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "Выберите исследуемую машину {{@ style (color $color)}}{{level}} {{/}}уровня, к которой хотите применить {{@ style (color $color)}}{{discount}} {{/}}скидку в кредитах."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "Скидка действует бессрочно."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "Выберите машину для скидки"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "Скидка применена: {{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "Скидка {{discount}} на технику {{tier}} уровня"
+
+msgid "infoPage/description"
+msgstr "Праздничное событие проходит с {{fromDate}} по {{toDate}}. Собирайте ресурсы, чтобы украшать и улучшать свой уютный городок, выполняйте задачи и поручения Стива, чтобы получить множество ценных наград, а также увеличивайте экономические бонусы и посещайте городки друзей."
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "В Большой коробке может быть премиум техника, 3D-стили или 3D-объекты и другие ценные награды. Также она гарантированно содержит золото и ресурсы в подарок."
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "В Большой коробке может быть премиум техника, 3D-стили, 3D-объекты и другие ценные награды. Также в Больших коробках гарантированно содержатся ресурсы в подарок и полезные предметы."
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "Их можно получить за выполнение ежедневных боевых задач, собирать у себя в городке и в городках избранных друзей. Кроме того, ресурсы можно найти в Больших коробках."
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "Ресурсы расходуются на различные цели, в т. ч. на развитие вашего городка, выполнение поручений гостей и получение экономических бонусов."
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "Открывайте Большие коробки и получайте ценное игровое имущество"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "Ресурсы добываются из разных источников"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "Используйте праздничную валюту — ресурсы"
+
+msgid "infoPage/toBuy"
+msgstr "К покупке"
+
+msgid "infoPage/toPortal"
+msgstr "Подробнее о событии"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "К событию!"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "К терминалу"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "К Магазину"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "К наградам"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "К Коту"
+
+msgid "levelUpView/additionalRewards"
+msgstr "Также получено:"
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "УРОВЕНЬ АТМОСФЕРЫ ПРАЗДНИКА ПОВЫШЕН!"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "МАКСИМАЛЬНЫЙ УРОВЕНЬ!"
+
+msgid "levelUpView/level"
+msgstr "УРОВЕНЬ %(level)s"
+
+msgid "levelUpView/okButton/default"
+msgstr "Так точно!"
+
+msgid "levelUpView/okButton/level1"
+msgstr "В Ангар"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "И ещё: %(count)s"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "Получен слот для новогодней техники {level} уровня"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "Открыт доступ к покупкам в Новогоднем магазине!"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "Выполняйте задачи Фердинанда и зарабатывайте различные награды. Покупайте наборы Фердинанда, чтобы получить ещё больше наград и порадовать своего четвероногого друга специальными подарками."
+
+msgid "levelUpView/rewards/level"
+msgstr "УРОВЕНЬ %(level)s"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "Кот Фердинанд"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "ПОДАРКИ ЗА {{level}}"
+
+msgid "levelUpView/rewards/title"
+msgstr "Поздравляем!"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "Повышайте уровень атмосферы праздника, улучшая Ель, Ярмарку и Инсталляцию вашего городка. Используйте для этого ресурсы: горный хрусталь и чистый изумруд."
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "Уровень атмосферы праздника не достигнут"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "Рекрутировать"
+
+msgid "levelsRewards/tankWoman"
+msgstr "Девушка-танкист"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "Новогодняя техника"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)s×%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "×%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "Особый статус аккаунта, позволяющий зарабатывать\nбольше опыта и кредитов, а также предоставляющий\nдополнительные возможности."
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "Дней Танкового премиум аккаунта: %(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "Конвертируйте имеющиеся в наличии ресурсы в недостающие."
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "Конвертер ресурсов"
+
+msgid "marketplace/banner"
+msgstr "Ограничений на покупку наборов нет. Возвращайтесь к наборам прошлых лет и получайте дополнительные копии любимых элементов внешнего вида!"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "Купить %(name)s?"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "Купить"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "Отменить"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "К оплате:"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "По техническим причинам покупка недоступна. Попробуйте позже."
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "Покупка временно недоступна"
+
+msgid "marketplace/kit/button/buy"
+msgstr "Купить"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "К стилю"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "Награды за атмосферу праздника в %(year)s году. Набор может содержать стиль.\n\nПрименяемая скидка на первую покупку зависит от уровня атмосферы праздника, достигнутого в событии «Новогоднее наступление %(year)s» (кроме I уровня)."
+
+msgid "marketplace/kit/description/Bro"
+msgstr "Награды за сбор ресурсов в городках избранных друзей в %(year)s году. Набор может содержать стиль, декаль и надписи.\n\nВ зависимости от количества полученных ранее наград применяется скидка на первую покупку."
+
+msgid "marketplace/kit/description/Cat"
+msgstr "Награды за выполнение поручений Редширского кота в %(year)s году. Набор может содержать стили, декали или надписи.\n\nВ зависимости от количества полученных ранее наград применяется скидка на первую покупку."
+
+msgid "marketplace/kit/description/Dog"
+msgstr "Награды за открытие мешков Чаффи в «Новогоднем наступлении %(year)s». Набор может содержать стиль, декаль и надписи.\n\nВ зависимости от количества полученных ранее наград применяется скидка на первую покупку."
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "Награды за сбор ресурсов в городках избранных друзей в %(year)s. Набор может содержать стиль, декаль и надписи.\n\nВ зависимости от количества полученных ранее наград применяется скидка."
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "Награды за прогрессию Новогодней почты %(year)s года. Набор может содержать стили, декали и надписи.\n\nВ зависимости от количества полученных ранее наград применяется скидка на первую покупку."
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "Особая награда «Новогоднего наступления %(year)s» с 2D-стилем."
+
+msgid "marketplace/kit/description/default"
+msgstr "Награды за сбор коллекции украшений %(year)s года. Набор может содержать стили, декали, эмблемы и надписи.\n\nВ зависимости от количества наград, полученных ранее, применяется скидка на первую покупку."
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "Набор со стилем «Коробка с украшениями»"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "Набор со стилем «Шоколадный подарок»"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "Набор со стилем «Зимнее веселье»"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "Праздник к нам пришёл"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "Набор со стилем «О человеке судят по манерам»"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "Набор со стилем «Из глубин»"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "Ночные игры"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "Набор со стилем «Повседневный лапковый»"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "Набор со стилем «Коробка котов»"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "Набор со стилем «Пушистый комочек»"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "Тест Муршаха"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "Набор со стилем «Калёное стекло»"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "Набор со стилем «Пряничная защита»"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "Набор со стилем «G, Fis, E, D, C, H, A, G»"
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "Набор со стилем «Утеплённая броня»"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "Набор со стилем «На страже»"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "Набор со стилем «Хороший мальчик»"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "Броня да кости"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "Набор со стилем «Многотонный подарочек»"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "Набор со стилем «Броня из мандариниума»"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "Набор со стилем «Натальная карта»"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "Набор со стилем «Роботизированная маскировка»"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "Набор со стилем «Вперёд в детство»"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "Набор со стилем «Своих не БРОсаем!»"
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "Декаль «Ёлочные игрушки»"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "Декаль «Безудержное веселье»"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "Декаль «Страна чудес»"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "Набор со стилем «Великий хвоин»"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "Набор со стилем «Его Ворсейшество»"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "Набор со стилем «Зернистая броня»"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "Набор со стилем «Цитрус»"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "Набор со стилем «Ночь бенгальских огней»"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "Набор со стилем «Цветущая сакура»"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "Набор со стилем «Пандамагия»"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "Набор со стилем «Броня умиления»"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "Набор со стилем «Рождественский подарок»"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "Набор со стилем «Праздничное настроение»"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "Упаковать — не встать"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "Набор со стилем «Китайский Новый год»"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "Набор со стилем «Современное Рождество»"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "Набор со стилем «Новый год»"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "Набор со стилем «Традиционное Рождество»"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "ПОЛУЧЕНО"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "Для покупки необходим {{level}} \nуровень атмосферы праздника"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "СПОСОБ ПОКУПКИ"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "СОСТАВ НАБОРА"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "СТОИМОСТЬ"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "Уровень атмосферы праздника 2023"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "Уровень атмосферы праздника 2024"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "Уровень атмосферы праздника 2025"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "Уровень атмосферы праздника 2026"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "Избранные друзья 2024"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "Избранные друзья 2025"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "Избранные друзья 2026"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "Поручения Редширского кота 2023"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "Поручения Редширского кота 2024"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "Поручения Редширского кота 2025"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "Поручения Редширского кота 2026"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "Альбом Рождественской коллекции 2019"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "Альбом Рождественской коллекции 2020"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "Альбом Рождественской коллекции 2021"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "Альбом Рождественской коллекции 2022"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "Задачи Чаффи 2024"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "Задачи Чаффи 2025"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "Задачи Чаффи 2026"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "Альбом Волшебной коллекции 2019"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "Альбом Волшебной коллекции 2020"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "Альбом Волшебной коллекции 2021"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "Альбом Волшебной коллекции 2022"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "Избранные друзья 2023"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "Система дарения 2022"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "Альбом больших украшений 2020"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "Альбом больших украшений 2021"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "Альбом больших украшений 2022"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "Альбом Новогодней коллекции 2019"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "Альбом Новогодней коллекции 2020"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "Альбом Новогодней коллекции 2021"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "Альбом Новогодней коллекции 2022"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "Альбом Восточной коллекции 2019"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "Альбом Восточной коллекции 2020"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "Альбом Восточной коллекции 2021"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "Альбом Восточной коллекции 2022"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "Особый подарок на Рождество 2024"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "Особый подарок на Рождество 2025"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "Особый подарок на Рождество 2026"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "Альбом Восточной коллекции 2018"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "Альбом Современного рождества 2018"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "Альбом Новогодней коллекции 2018"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "Альбом Традиционного рождества 2018"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "Набор не получен"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "Для доступа к покупке нужно получить {level} уровень атмосферы праздника."
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "Уровень атмосферы праздника"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "Избранные друзья"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "Поручения Редширского кота"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "Альбом рождественской коллекции"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "Задачи Чаффи"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "Альбом волшебной коллекции"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "Избранные друзья"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "Система дарения"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "Альбом больших украшений"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "Альбом новогодней коллекции"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "Альбом восточной коллекции"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "Особый подарок на Рождество"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "Альбом восточной коллекции"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "Альбом современного рождества"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "Альбом новогодней коллекции"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "Альбом традиционного рождества"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "Уровень атмосферы праздника в Новогоднем наступлении {{year}}: {{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "{{collectionName}} {{collectionYear}} награды получены: {{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "Машине требуется ремонт."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "Изменение внешнего вида выбранной машины невозможно."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "Недоступно"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "Машина в бою."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "Машина в составе формирования."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "Нет подходящей техники."
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "Недостаточно ресурсов"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "Не хватает:"
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "Собирайте ресурсы в городке, у друзей или зарабатывайте в бою, а также получайте их из Больших коробок."
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "Награды за коллекции украшений 2021 года."
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "Награды за коллекции украшений и награды Новогодней почты 2022 года."
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "Награды за прохождение прогрессии и сбор ресурсов у друзей в «Новогоднем наступлении 2023»."
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "Награды за прохождение прогрессии и сбор ресурсов у друзей в «Новогоднем наступлении 2024»."
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "Награды за прохождение прогрессии и сбор ресурсов у друзей в «Новогоднем наступлении 2025»."
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "Награды за прохождение прогрессии и сбор ресурсов у друзей в «Новогоднем наступлении 2026»."
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "Награды за сбор коллекций 2018–2021 гг."
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "Открывается игрокам, достигшим {level} уровня атмосферы праздника в рамках события «Новогоднее наступление»."
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "В Новогоднем магазине можно за ресурсы приобрести награды прошлых лет."
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "Доступ к особым товарам Новогоднего магазина"
+
+msgid "masteryProgression/counter/title"
+msgstr "МАСТЕРСТВО"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "Соберите {{tokens}} печать мастерства, чтобы получить {{discount}}%-ю скидку на покупку награды за мастерство."
+msgstr[1] "Соберите {{tokens}} печати мастерства, чтобы получить {{discount}}%-ю скидку на покупку награды за мастерство."
+msgstr[2] "Соберите {{tokens}} печатей мастерства, чтобы получить {{discount}}%-ю скидку на покупку награды за мастерство."
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "Соберите {{tokens}} печать мастерства, чтобы получить награду за мастерство бесплатно."
+msgstr[1] "Соберите {{tokens}} печати мастерства, чтобы получить награду за мастерство бесплатно."
+msgstr[2] "Соберите {{tokens}} печатей мастерства, чтобы получить награду за мастерство бесплатно."
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "Скидка {{discount}}%"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "Скидка"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "Подробнее"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "Сначала Чаффи должен прибыть к вам в городок, чтобы его можно было получить в качестве постоянного питомца.\n\nУлучшайте Ель, Ярмарку и Инсталляцию вашего городка, чтобы получить II уровень атмосферы праздника."
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "Чаффи уже в пути"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "Фрейя"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "Получено"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "Так точно!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "Отменить"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "Получить золото"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "Посмотреть в уголке"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "Купить"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "Питомцы не сражаются с вами в бою, но делают ваш Ангар уютнее, а также дают полезные экономические бонусы. Хаски добавляет +10% к боевому опыту до 10 раз за день."
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "Соберите {{masterySealsForDiscount}} печатей мастерства, чтобы получить скидку на покупку или {{masterySealsCountForFree}} печатей мастерства, чтобы получить питомца бесплатно. Питомец останется у вас в Ангаре даже после окончания события."
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "Соберите {{masterySealsForDiscount}} печатей мастерства, чтобы получить скидку на покупку или {{masterySealsCountForFree}} печатей мастерства, чтобы получить стиль бесплатно."
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "Соберите {{masterySealsForDiscount}} печатей мастерства, чтобы получить скидку на покупку или {{masterySealsCountForFree}} печатей мастерства, чтобы получить машину бесплатно."
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "Хаски"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "Собирайте печати мастерства"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "Награда за мастерство"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "Новый питомец для вашего Ангара"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "По техническим причинам покупка недоступна. Попробуйте позже."
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "Покупка временно недоступна"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "Назад к Ярмарке"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "Назад к Ели"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "Назад к Инсталляции"
+
+msgid "maxLevelReached/description"
+msgstr "Вы получили украшения для вашего городка в качестве награды. Они создают дополнительный уют и остаются с вами до завершения события."
+
+msgid "maxLevelReached/title/Fair"
+msgstr "Уровень Ярмарки повышен до %(level)s. Начислено %(toysCount)s украшений и одна декорация."
+
+msgid "maxLevelReached/title/Fir"
+msgstr "Уровень Ели повышен до %(level)s. Начислено %(toysCount)s украшений и одна декорация."
+
+msgid "maxLevelReached/title/Installation"
+msgstr "Уровень Инсталляции повышен до %(level)s. Начислено %(toysCount)s украшений и одна декорация."
+
+msgid "menu/backToFriendsList"
+msgstr "К СПИСКУ ДРУЗЕЙ"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "Нажмите, чтобы вернуться к списку всех друзей."
+
+msgid "menu/close"
+msgstr "В АНГАР"
+
+msgid "menu/closeTooltip"
+msgstr "Назад в Ангар"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "Шансы выпадения"
+
+msgid "messages/quotes"
+msgstr "«%(text)s»"
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "Название городка друга."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "Друзьям, посетившим ваш городок, будет отображаться его уникальное название в течение всего события."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "Название вашего городка"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "Уровень атмосферы праздника в городке вашего друга."
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "К внешнему виду"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "В Ангар"
+
+msgid "notification/attached3D/description"
+msgstr "Посмотреть во вкладке «3D-объекты» в разделе «Внешний вид»."
+
+msgid "notification/attached3D/subtitle"
+msgstr "%(rarity)s 3D-объект"
+
+msgid "notification/cityNameChanged"
+msgstr "Название городка сохранено."
+
+msgid "notification/cityNameChanged/error"
+msgstr "Не удалось сохранить название городка. Попробуйте позже."
+
+msgid "notification/cityNameChanged/header"
+msgstr "Поздравляем!"
+
+msgid "notification/finish"
+msgstr "«Новогоднее наступление» завершено. Спасибо за участие, и до встречи на полях сражений!"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "Ресурсы у %(friendName)s собраны!"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "Ошибка: во время выполнения операции произошёл сбой."
+
+msgid "notification/friendService/disabled"
+msgstr "По техническим причинам раздел «Друзья» недоступен."
+
+msgid "notification/friendService/requestError"
+msgstr "Ошибка: во время выполнения операции произошёл сбой."
+
+msgid "notification/fullCityName"
+msgstr "%(description)s %(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "Стала доступна покупка жетонов для терминала с подарками."
+
+msgid "notification/giftMachine/available/button"
+msgstr "К терминалу"
+
+msgid "notification/giftMachine/available/header"
+msgstr "Поздравляем!"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "Получен уровень атмосферы праздника: %(level)s из %(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "Получены награды!"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "Операции с коробками временно приостановлены."
+
+msgid "notification/lootBox/suspend/header"
+msgstr "Внимание:"
+
+msgid "notification/marketplace/available/body"
+msgstr "В Новогоднем магазине доступна покупка товаров."
+
+msgid "notification/marketplace/available/button"
+msgstr "В Магазин"
+
+msgid "notification/marketplace/available/header"
+msgstr "Поздравляем!"
+
+msgid "notification/piggyBank/button/default"
+msgstr "Так точно!"
+
+msgid "notification/piggyBank/button/style"
+msgstr "К стилю"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "К друзьям"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "Получены награды за избранных друзей!"
+
+msgid "notification/piggyBank/title/single"
+msgstr "Получено: %(reward)s"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "К друзьям"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "Собрать ресурсы"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "К ресурсам"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "Добавьте друзей, и они поделятся с вами ресурсами!"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "Вы пропустили день. Не забудьте собрать сегодня больше ресурсов!"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "Хотите получать по {{@ style (color $color)}} {{resourcesCount}} ед. каждого ресурса{{/}} каждый день?"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "Собирайте по {{@ style (color $color)}} {{resourcesCount}} ед. каждого ресурса{{/}} у друга {{@ style (color $color)}}{{friendName}}!{{/}}"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "Собирайте по {{@ style (color $color)}} {{resourcesCount}} ед. каждого ресурса!{{/}}"
+
+msgid "notification/resume"
+msgstr "«Новогоднее наступление» возобновлено."
+
+msgid "notification/rewardsReminder"
+msgstr "У вас остались неиспользованные награды. Не забудьте их активировать до середины марта!"
+
+msgid "notification/suspend"
+msgstr "«Новогоднее наступление» временно приостановлено."
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "И ещё %(amount)s"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "Перейти к событию"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "Получен уровень атмосферы праздника: {{@ style (color $color)}}{{level}}{{/}} из {{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "Все задачи новогоднего испытания выполнены"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "Выполнено задач новогоднего испытания: {{@ style (color $color)}}{{completedAssignments}}{{/}} из {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "%(rarity)s 3D-объект"
+
+msgid "notifications/challenge/label/discount"
+msgstr "Скидка на машину %(level)s уровня"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "Все поручения {{guestName}} выполнены!"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "Стива"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "Выполнено поручений {{guestName}}: {{@ style (color $color)}}{{completedAssignments}}{{/}} из {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "К коробкам"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "Получены Рождественские коробки!"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "Получены Волшебные коробки!"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "Получены Новогодние коробки!"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "Получены Восточные коробки!"
+
+msgid "notifications/mastery/title"
+msgstr "Выполнены задачи новогоднего испытания на мастерство"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "Задач Фердинанда {{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "выполнено: {{@ style (color $color)}}{{current}}{{/}} / {{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "Ваш подарок: 3D-объекты и не только"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "Ваш подарок ждёт: получены надписи «%(itemName)s»: ×%(amount)s"
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "Ваш подарок ждёт: получены декали «%(itemName)s»: ×%(amount)s"
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "Ваш подарок ждёт: получен 2D-стиль «%(itemName)s»"
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "К Фердинанду"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "Покупайте наборы, чтобы получить больше наград и предметы для Фердинанда."
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "Фердинанд уже здесь, и у него для вас сюрприз!"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "Жетоны в наличии"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "Получайте подарки за жетоны в специальном терминале."
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "Зарабатывайте жетоны, выполняя задачи новогоднего испытания, а также получайте их за некоторые уровни атмосферы праздника. Жетоны нужны для запуска терминала с подарками."
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "Терминал с подарками"
+
+msgid "percentageValue/default"
+msgstr "%(value)s%"
+
+msgid "percentageValue/withMinus"
+msgstr "–{{value}}%"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s%"
+
+msgid "petRewardView/buttonAccept"
+msgstr "Так точно!"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "К уголку"
+
+msgid "petRewardView/rewardDescription"
+msgstr "{{petName}} сделает ваш Ангар уютнее.\nПолучите дополнительную награду и доступ к особым событиям!"
+
+msgid "petRewardView/title"
+msgstr "Питомец {{petName}} останется с вами!"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "НОВОГОДНЕЕ ИСПЫТАНИЕ"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "ВЫПОЛНЕНА ЗАДАЧА ИСПЫТАНИЯ"
+
+msgid "progress/default"
+msgstr "{{value}} / {{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "К испытанию"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "Купить"
+
+msgid "promoInfo/text"
+msgstr "Выполняйте задачи новогоднего испытания, чтобы бесплатно получить {{petName}} в качестве постоянного питомца или купите четвероногого друга за золото. {{petName}} останется с вами даже после окончания события."
+
+msgid "promoInfo/title"
+msgstr "Как получить"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "Используйте жетоны для запуска терминала с подарками. За один жетон вы получите один подарок."
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "Экономические бонусы"
+
+msgid "randomResourceTooltip/description"
+msgstr "За ресурсы можно выполнять поручения гостей, повышать уровень Ели, Инсталляции, Ярмарки, а также совершать другие действия."
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "Выпадет {{@ style (color $color)}}{{value}} ед.{{/}} одного из ресурсов:"
+
+msgid "randomResourceTooltip/title"
+msgstr "Случайный ресурс"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "Применяется ко всему экипажу. Изучение даёт 20 000 опыта каждому члену экипажа. Можно получить за выполнение задач и участие в игровых активностях."
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "Инструкции действуют в течение одного боя. Они улучшают уже изученные навыки или дают определённые навыки, если они ещё не изучены."
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "Применяется ко всему экипажу. Изучение даёт 100 000 опыта каждому члену экипажа. Можно получить за участие в игровых активностях."
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "Инструкции усиливают эффект установленного оборудования в течение одного боя."
+
+msgid "randomReward/description/randomHOToy"
+msgstr "Украшения не влияют на уровень атмосферы праздника. Они делают городок уютнее и остаются с вами до завершения события."
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "Получите случайную учебную брошюру, чтобы быстрее обучать членов экипажа"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "Получите случайные инструкции для экипажа"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "Получите случайное учебное руководство, чтобы быстрее обучать членов экипажа"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "Получите случайные инструкции к оборудованию"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "Получите случайное украшение для Ели, Ярмарки или Инсталляции"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "Случайная учебная брошюра"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "Случайные инструкции для экипажа"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "Случайное учебное руководство"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "Случайные инструкции к оборудованию"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "Случайное украшение"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "Солнечный янтарь"
+
+msgid "resource/type/ny_crystal"
+msgstr "Горный хрусталь"
+
+msgid "resource/type/ny_emerald"
+msgstr "Чистый изумруд"
+
+msgid "resource/type/ny_iron"
+msgstr "Метеоритное железо"
+
+msgid "resourceBox/label/multiple"
+msgstr "ЗАБРАТЬ НАГРАДЫ"
+
+msgid "resourceBox/label/single"
+msgstr "ЗАБРАТЬ НАГРАДУ"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "Все награды получены."
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "Собрать ресурсы можно у каждого из %(friendsCount)s избранных друзей раз в сутки. Это не уменьшит количество ресурсов, которые они сами смогут собрать у себя."
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "Сбор ресурсов"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "Нажмите, чтобы посмотреть награды"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "При сборе ресурсов в городках избранных друзей можно получить награды."
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "Награда за сбор ресурсов у избранных друзей"
+
+msgid "resourceCollector/button/collect"
+msgstr "Собрать ресурсы"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "Назначить друга избранным"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "К друзьям"
+
+msgid "resourceCollector/status/Available"
+msgstr "Собирайте по {{@ style (color $color)}} {{collectAmount}} ед. каждого ресурса{{/}} в городке друга ежедневно."
+
+msgid "resourceCollector/status/Finished"
+msgstr "Все ресурсы, доступные для сбора в городке этого избранного друга, собраны! Воспользуйтесь другими источниками."
+
+msgid "resourceCollector/status/Limit"
+msgstr "У вас уже есть {{@ style (color $color)}}два избранных друга{{/}}. Чтобы собрать ресурсы у этого друга, назначьте его избранным в списке друзей."
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "Вы превысили лимит {{@ style (color $color)}}избранных друзей{{/}}, у которых можно собирать дополнительные ресурсы. Выбор можно изменить в списке друзей через {{icon}} {{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "Чтобы собирать по {{@ style (color $color)}} {{collectAmount}} ед. каждого ресурса{{/}} ежедневно в городке этого друга, назначьте его {{@ style (color $color)}}избранным.{{/}}"
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{icon}} Вы сможете собрать у избранного друга по {{@ style (color $color)}} {{collectAmount}} ед. каждого ресурса{{/}} через {{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/available"
+msgstr "Собирайте по {{@ style (color $color)}} {{collectAmount}} ед. каждого ресурса!{{/}}"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}} Дней сбора пропущено: {{skippedDays}}. Сегодня вы можете собрать по {{@ style (color $color)}} {{collectAmount}} ед. каждого ресурса {{/}}и ещё по {{@ style (color $color)}} {{collectAmountExtra}} ед. каждого ресурса{{/}} за пропущенные дни!"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{icon}} Вы сможете собрать по {{@ style (color $color)}} {{collectAmount}} ед. каждого ресурса{{/}} через {{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/finished"
+msgstr "Все ресурсы, доступные для сбора в городке в этом году, получены! Воспользуйтесь другими источниками."
+
+msgid "resourceCollector/status/note"
+msgstr "Это не уменьшит количество ресурсов, которые ваш друг сможет собрать."
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "Раз в день вы можете собирать по {{@ style (color $color)}}{{collectAmount}} ед.{{/}} каждого ресурса.{{br}}Если вы пропустите один или более дней, то сможете собрать по {{@ style (color $color)}}{{collectAmountExtra}} ед.{{/}} каждого ресурса.{{br}}Ресурсы компенсируются только за {{@ style (color $color)}}один{{/}} пропущенный день."
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "Вы пропустили один или более дней сбора ресурсов. Сегодня вы можете собрать по {{@ style (color $color)}} {{collectAmountExtra}} ед. каждого ресурса{{/}}.{{br}}Ежедневное количество, которое можно собрать: по {{@ style (color $color)}} {{collectAmount}} ед. каждого ресурса{{/}}."
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "Раз в день вы можете собирать по {{@ style (color $color)}}{{collectAmount}} ед.{{/}} каждого ресурса.{{br}}Если вы пропустите один или более дней, то сможете собрать по {{@ style (color $color)}}{{collectAmountExtra}} ед.{{/}} каждого ресурса.{{br}}Ресурсы компенсируются только за {{@ style (color $color)}}один{{/}} пропущенный день."
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "Все ресурсы, доступные для сбора в городке в этом году, получены!{{br}}Воспользуйтесь другими источниками."
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "Мы работаем над устранением проблемы. Попробуйте позже."
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "Сбор ресурсов"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "Ресурсы за пропущенные дни"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "Возможность сбора появится через {{timer}}"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "Сбор ресурсов"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "Сбор невозможен"
+
+msgid "resourceListTooltip/title"
+msgstr "Основные ресурсы коробок"
+
+msgid "resourceProgression/collectLabel"
+msgstr "Собраны все награды"
+
+msgid "resourceProgression/finalLabel"
+msgstr "Все награды получены"
+
+msgid "resourceProgression/label"
+msgstr "Количество сборов ресурсов у избранных друзей"
+
+msgid "resourceTooltip/available"
+msgstr "Доступно"
+
+msgid "resourceTooltip/description"
+msgstr "Доступно в день"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "Используйте солнечный янтарь, чтобы выполнять поручения."
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "Используйте горный хрусталь, чтобы повышать уровни Ели и Инсталляции."
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "Используйте чистый изумруд, чтобы повышать уровни Ярмарки и Инсталляции."
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "Используйте метеоритное железо, чтобы выполнять поручения."
+
+msgid "resourceTooltip/forShop/description"
+msgstr "Временная внутриигровая валюта «Новогоднего наступления». За ресурсы можно выполнять поручения гостей, повышать уровень Ели, Инсталляции, Ярмарки, а также совершать другие действия."
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "В каждой коробке ресурсы в подарок"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "Если вы пропустите один день или больше, вы получите больше солнечного янтаря в следующий раз."
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "Если вы пропустите один день или больше, вы получите больше горного хрусталя в следующий раз."
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "Если вы пропустите один день или больше, вы получите больше чистого изумруда в следующий раз."
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "Если вы пропустите один день или больше, вы получите больше метеоритного железа в следующий раз."
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "Мы работаем над устранением проблемы. Попробуйте позже."
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "Данные недоступны"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "Конвертировать"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "Отменить"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "По техническим причинам операция временно недоступна. Повторите попытку позже."
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "Ошибка конвертации"
+
+msgid "resourcesConvertDialog/title"
+msgstr "Конвертировать {{from}} в {{to}}?"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "Конвертировать"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "Указанное значение превышает количество имеющегося ресурса."
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "Курс обмена: {{from}} к {{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "Указывайте значение, {{@ style (color $color)}}кратное {{multiple}}{{/}}, чтобы получить целое количество нужного вам ресурса. Значения, не кратные {{multiple}}, {{@ style (color $color)}}автоматически округляются{{/}} в меньшую сторону."
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "Указывайте значение, {{@ style (color $color)}}кратное {{multiple}}{{/}}, чтобы потратить целое количество нужного вам ресурса. Значения, не кратные {{multiple}}, {{@ style (color $color)}}автоматически округляются{{/}} в меньшую сторону."
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "К Большим коробкам"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "К ежедневным задачам"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "Собирайте ресурсы в городке, у друзей или зарабатывайте в бою, а также получайте их из Больших коробок."
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "Недостаточно ресурсов"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "Ресурс уже выбран в качестве исходного."
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "Недостаточно ресурсов для обмена."
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "Из"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "В"
+
+msgid "resourcesConvertPopover/title"
+msgstr "Конвертер ресурсов"
+
+msgid "reward/label/premiumDay"
+msgstr "День Танкового премиум аккаунта"
+
+msgid "reward/label/premiumDays"
+msgstr "Дни Танкового премиум аккаунта: %(count)s"
+
+msgid "reward/tmanToken"
+msgstr "Член экипажа %(name)s"
+
+msgid "rewardKit/Christmas"
+msgstr "Рождественские"
+
+msgid "rewardKit/Fairytale"
+msgstr "Волшебные"
+
+msgid "rewardKit/NewYear"
+msgstr "Новогодние"
+
+msgid "rewardKit/Oriental"
+msgstr "Восточные"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "Открытие и покупка временно недоступны"
+
+msgid "rewardKit/buy"
+msgstr "Купить"
+
+msgid "rewardKit/get"
+msgstr "Получить"
+
+msgid "rewardKit/name/premium"
+msgstr "Большие коробки"
+
+msgid "rewardKit/open"
+msgstr "К коробкам"
+
+msgid "rewardKit/unavailable"
+msgstr "Временно недоступно"
+
+msgid "rewardKit/upper/get"
+msgstr "ПОЛУЧИТЬ"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "Присоединится к вам на {{@ style (color $color)}}II уровне атмосферы праздника{{/}}."
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "Фердинанд подарит вам мешки за выполнение его задач. Кроме того, вы можете докупить улучшенные {{@ style (color $color)}}наборы Фердинанда{{/}} с более ценными наградами."
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "Можно найти в Штабе"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "Мурчащий друг"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "Фердинанд"
+
+msgid "sackOwner/backLabel"
+msgstr "К ФЕРДИНАНДУ"
+
+msgid "sackOwner/empty/button"
+msgstr "К городку"
+
+msgid "sackOwner/empty/description"
+msgstr "Получите II уровень атмосферы праздника, улучшая Ель, Ярмарку и Инсталляцию. После этого у вас в городке появится Фердинанд со своими задачами, наградами и элементами внешнего вида!"
+
+msgid "sackOwner/empty/title"
+msgstr "Фердинанд уже в пути"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "Получите большой мешок с наградами и большой набор для Фердинанда."
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "Получите отличный мешок с наградами и отличный набор для Фердинанда."
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "Получите великолепный мешок с наградами и великолепный набор для Фердинанда."
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "Получите потрясающий мешок с наградами и потрясающий набор для Фердинанда."
+
+msgid "sacksActionButtonWidget/title"
+msgstr "Больше наград за задачи Фердинанда"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "{{missionsCompleted}} из {{missionsTotal}} задач Фердинанда выполнено.\nВозвращайтесь позже за новыми."
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "выполнено: {{missionsCompleted}}{{@ style (color $color)}}/{{missionsTotal}}{{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "Задач Фердинанда: {{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr "Вы получите {{@ style (color $color)}}обычный мешок{{/}} за выполнение задачи Фердинанда.{{br}}Нажмите кнопку «Приобрести», чтобы получать более ценные награды за выполнение задач Фердинанда."
+
+msgid "sacksTooltip/description/level2"
+msgstr "Вы получите {{@ style (color $color)}}большой мешок{{/}} за выполнение задачи Фердинанда.{{br}}Нажмите кнопку «Приобрести», чтобы получать более ценные награды за выполнение задач Фердинанда."
+
+msgid "sacksTooltip/description/level3"
+msgstr "Вы получите {{@ style (color $color)}}отличный мешок{{/}} за выполнение задачи Фердинанда.{{br}}Нажмите кнопку «Приобрести», чтобы получать более ценные награды за выполнение задач Фердинанда."
+
+msgid "sacksTooltip/description/level4"
+msgstr "Вы получите {{@ style (color $color)}}великолепный мешок{{/}} за выполнение задачи Фердинанда.{{br}}Нажмите кнопку «Приобрести», чтобы получать более ценные награды за выполнение задач Фердинанда."
+
+msgid "sacksTooltip/description/level5"
+msgstr "Вы получите {{@ style (color $color)}}потрясающий мешок{{/}} за выполнение задачи Фердинанда.{{br}}Внутри вы найдёте самые ценные награды за выполнение задач Фердинанда. Нажмите на кнопку, чтобы узнать о них подробнее."
+
+msgid "sacksTooltip/title/level1"
+msgstr "Обычный мешок"
+
+msgid "sacksTooltip/title/level2"
+msgstr "Большой мешок"
+
+msgid "sacksTooltip/title/level3"
+msgstr "Отличный мешок"
+
+msgid "sacksTooltip/title/level4"
+msgstr "Великолепный мешок"
+
+msgid "sacksTooltip/title/level5"
+msgstr "Потрясающий мешок"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "Получить жетоны в качестве награды можно, выполняя задачи новогоднего испытания и за уровень атмосферы праздника вашего городка."
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "У вас нет жетонов"
+
+msgid "settings/Christmas"
+msgstr "Рождество"
+
+msgid "settings/Fairytale"
+msgstr "Волшебный Новый год"
+
+msgid "settings/NewYear"
+msgstr "Новый год"
+
+msgid "settings/Oriental"
+msgstr "Восточный Новый год"
+
+msgid "settings/asian"
+msgstr "Китайский Новый год"
+
+msgid "settings/modernWestern"
+msgstr "Современное Рождество"
+
+msgid "settings/soviet"
+msgstr "Новый год"
+
+msgid "settings/traditionalWestern"
+msgstr "Традиционное Рождество"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "{{@ style (color $color)}}{{count}}{{/}}праздничный набор на сегодня"
+msgstr[1] "{{@ style (color $color)}}{{count}}{{/}}праздничных набора на сегодня"
+msgstr[2] "{{@ style (color $color)}}{{count}}{{/}}праздничных наборов на сегодня"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "В день можно купить не более %(maxCount)s праздничных наборов"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "Сегодня последний день события: вы уже получили все доступные праздничные наборы."
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "Сегодня вы уже получили %(maxCount)s праздничных наборов. Лимит обновится через %(hours)s ч %(minutes)s м."
+
+msgid "shopOverlay/tooltip/title"
+msgstr "Покупка праздничных наборов"
+
+msgid "slotLockedTooltip/caption"
+msgstr "Для доступа к слоту необходимо улучшить украшаемую зону до {{@ style (color $color)}}{{level}} уровня{{/}}."
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "Ошибка получения подарка: операция временно недоступна."
+
+msgid "surpriseBanner/active/description"
+msgstr "Заберите ваш подарок"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "Скоро придёт подарок"
+
+msgid "surpriseBanner/title"
+msgstr "С наступающими праздниками, командиры!"
+
+msgid "surpriseGift/primaryButton"
+msgstr "Посмотреть в Ангаре"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "Добавлен бонус: +%(value)s%% %(bonusName)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "к кредитам"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "к свободному опыту"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "к опыту экипажа"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "к боевому опыту"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "Стива"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "Получена печать мастерства"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "Получены печати мастерства: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "Получена печать испытания"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "Получены печати испытания: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "Добавлен жетон для терминала с подарками"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "Добавлен жетон для терминала с подарками: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "Поручение %(guest)s выполнено!"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "Прибыл кот по кличке Фердинанд"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "Наслаждайтесь подарком!"
+
+msgid "tabBar/Fair"
+msgstr "Ярмарка"
+
+msgid "tabBar/Fir"
+msgstr "Ель"
+
+msgid "tabBar/FriendFair"
+msgstr "Ярмарка"
+
+msgid "tabBar/FriendFir"
+msgstr "Ель"
+
+msgid "tabBar/FriendInstallation"
+msgstr "Инсталляция"
+
+msgid "tabBar/FriendResources"
+msgstr "Ресурсы"
+
+msgid "tabBar/FriendTown"
+msgstr "Обзор городка"
+
+msgid "tabBar/Installation"
+msgstr "Инсталляция"
+
+msgid "tabBar/Resources"
+msgstr "Ресурсы"
+
+msgid "tabBar/Town"
+msgstr "Обзор городка"
+
+msgid "tabBar/body/Fair"
+msgstr "Улучшайте Ярмарку, чтобы повысить уровень атмосферы праздника."
+
+msgid "tabBar/body/Fir"
+msgstr "Улучшайте Ель, чтобы повысить уровень атмосферы праздника."
+
+msgid "tabBar/body/FriendFair"
+msgstr "Украшенная вашим другом Ярмарка."
+
+msgid "tabBar/body/FriendFir"
+msgstr "Украшенная вашим другом Ель."
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "Украшенная вашим другом Инсталляция."
+
+msgid "tabBar/body/FriendResources"
+msgstr "Собирайте дополнительные ресурсы в городках избранных друзей и получайте награды."
+
+msgid "tabBar/body/FriendTown"
+msgstr "Обзор украшенных объектов в городке вашего друга."
+
+msgid "tabBar/body/Installation"
+msgstr "Улучшайте Инсталляцию, чтобы повысить уровень атмосферы праздника."
+
+msgid "tabBar/body/Resources"
+msgstr "Собирайте ресурсы, чтобы продвигаться по прогрессии события «Новогоднее наступление»."
+
+msgid "tabBar/body/Town"
+msgstr "Улучшайте объекты в своём городке, чтобы повысить уровень атмосферы праздника."
+
+msgid "tabBar/body/guestA"
+msgstr "Выполняйте поручения Стива и получайте награды, в том числе экономические бонусы."
+
+msgid "tabBar/body/headquarters"
+msgstr "В Штабе вы найдёте всех гостей, а также предметы, подаренные им."
+
+msgid "tabBar/body/sackOwner"
+msgstr "Выполняйте задачи Фердинанда, чтобы получить больше наград!"
+
+msgid "tabBar/body/tournament"
+msgstr "Выполняйте особые боевые задачи и получайте ценные награды."
+
+msgid "tabBar/guestA"
+msgstr "Поручения"
+
+msgid "tabBar/headquarters"
+msgstr "Штаб"
+
+msgid "tabBar/previous"
+msgstr "История"
+
+msgid "tabBar/sackOwner"
+msgstr "Фердинанд"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "Поручения"
+
+msgid "tabBar/title/headquarters"
+msgstr "Штаб"
+
+msgid "tabBar/title/sackOwner"
+msgstr "Фердинанд"
+
+msgid "tabBar/title/tournament"
+msgstr "Новогодние испытания"
+
+msgid "tabBar/tournament"
+msgstr "Испытания"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value)%"
+
+msgid "tankSlot/tooltip/description"
+msgstr "В слот можно поместить машину (кроме арендной и премиум техники) V–X уровня. Уровень машины зависит от уровня атмосферы праздника. Бонус для каждого слота с установленной машиной выбирается вручную:"
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "к свободному опыту"
+
+msgid "tankSlot/tooltip/header"
+msgstr "Новогодний слот"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "Максимальный бонус к кредитам, полученный в рамках Новогоднего наступления, будет действовать на новогоднюю технику ещё некоторое время после завершения события."
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "к опыту экипажа"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "к боевому опыту"
+
+msgid "titles/friendHangar"
+msgstr "ГОРОДОК ДРУГА"
+
+msgid "titles/holidayOps"
+msgstr "НОВОГОДНЕЕ НАСТУПЛЕНИЕ"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "Получите случайное украшение для Ели, Ярмарки или Инсталляции.\n\nУкрашения не влияют на уровень атмосферы праздника. Они создают дополнительный уют и остаются с вами до завершения события."
+
+msgid "tooltip/randomHOToy/title"
+msgstr "Случайное украшение"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "Получите случайное украшение для Ели в вашем городке.\n\nУкрашения не влияют на уровень атмосферы праздника. Они создают дополнительный уют и остаются с вами до завершения события."
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "Цвета Ели"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s%%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "РАЗВЕРНУТЬ"
+
+msgid "tournament/arrowButton/opened"
+msgstr "СВЕРНУТЬ"
+
+msgid "tournament/backLabel"
+msgstr "К ИСПЫТАНИЮ"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "Уровень украшения"
+
+msgid "triggerHints/DecorationZones"
+msgstr "Повысьте уровень\nукрашаемой зоны!"
+
+msgid "triggerHints/Marketplace"
+msgstr "Безлимитный набор\nДоступен для покупки"
+
+msgid "triggerHints/Resources"
+msgstr "Собирайте ресурсы!"
+
+msgid "triggerHints/guestA"
+msgstr "Выполняйте поручения!"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "Повысьте уровень\nукрашаемой зоны!"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "Собирайте ресурсы!"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "Выполняйте поручения!"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "Выполняйте задачи!"
+
+msgid "triggerHints/tournament"
+msgstr "Выполняйте задачи!"
+
+msgid "upgrade/title/fair"
+msgstr "Повысить уровень Ярмарки до %(level)s"
+
+msgid "upgrade/title/fir"
+msgstr "Повысить уровень Ели до %(level)s"
+
+msgid "upgrade/title/installation"
+msgstr "Повысить уровень Инсталляции до %(level)s"
+
+msgid "upgrade/title/notEnough"
+msgstr "Недостаточно ресурсов"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "Включить/отключить отображение новогоднего стиля поверх уже нанесённых элементов внешнего вида. Бонусы к маскировке не суммируются."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "Включить/отключить отображение новогоднего стиля поверх уже нанесённых элементов внешнего вида. Бонусы к маскировке не суммируются."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "Новогодний стиль"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "Новогодний стиль"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "Нет подходящей техники. Вся исследуемая техника {{level}} уровня получена."
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "Нация"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "Тип"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "Отменить"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "Выбрать"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "Не найдено техники, удовлетворяющей условиям."
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "Выберите машину {{level}} уровня, для которой хотите применить {{@ style (color $color)}}{{discount}}%-ю скидку в кредитах{{/}}. В списке не отображается техника, для которой уже действует скидка, равная или превышающая полученную."
+
+msgid "vehicleDiscountPopover/title"
+msgstr "Выберите машину {{level}} уровня"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "Эта ветка техники ведёт к"
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s%%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "Бонус для каждого открытого слота выбирается вручную."
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "К свободному опыту"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "Повышайте уровень атмосферы праздника, чтобы устанавливать в слоты технику уровнем выше."
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "ИЛИ"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "К опыту экипажа"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "К боевому опыту"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s–%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "В слоты можно установить технику V–X уровней. Уровень подходящей машины зависит от уровня атмосферы праздника."
+
+msgid "vehiclesView/subtitle"
+msgstr "Выбирайте машину (исключая арендную и премиум) и получайте дополнительные бонусы к выбранному опыту в Случайных боях."
+
+msgid "vehiclesView/title"
+msgstr "Новогодняя техника"
+
+msgid "widget/description"
+msgstr "Есть 3 украшаемые зоны, у каждой из которых 5 уровней. Для повышения уровня используйте {{@class $nowrap}}{{crystalIcon}}горный{{/}} хрусталь и {{@class $nowrap}}{{emeraldIcon}}чистый{{/}} изумруд. Улучшение украшаемых зон также повышает уровень атмосферы праздника."
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "Постоянно активен. Повышается по мере выполнения поручений Стива."
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "Кредитный бонус"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "Выполняя поручения Стива, вы накапливаете экономические бонусы, которые увеличивают заработок кредитов и одного из типов опыта на выбор по итогам боя."
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "Экономические бонусы"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "или"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "Повысьте уровень атмосферы праздника до {{@ style (color $color)}}{{level}}{{/}}"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "Выберите {{@ style (color $color)}}технику с уровнем, равным{{/}} уровню атмосферы праздника или ниже."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "На X уровне атмосферы праздника бонусы начнут распространяться на технику XI уровня."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "Бонус к опыту неактивен"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "Бонус не распространяется на {{@ style (color $color)}}премиум{{/}} и {{@ style (color $color)}}арендную технику{{/}}."
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "Бонус к одному из трёх типов опыта на выбор."
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "Активен, если уровень техники ниже или равен уровню атмосферы праздника. Повышается по мере выполнения поручений Стива."
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "На X уровне атмосферы праздника бонусы начнут распространяться на технику XI уровня."
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "Бонус к опыту"
+
+msgid "widget/menu/challenge/body"
+msgstr "Проходите новогодние испытания, выполняйте поручения Стива и получайте ценные награды, в том числе экономические бонусы."
+
+msgid "widget/menu/challenge/header"
+msgstr "Задачи"
+
+msgid "widget/menu/challenge/title"
+msgstr "ЗАДАЧИ"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "Следите за прогрессом избранных друзей по поручениям гостей в «Новогоднем наступлении»."
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "Штаб друга"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "ШТАБ ДРУГА"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "Собирайте дополнительные ресурсы в городках избранных друзей, а также следите за прогрессом друзей в «Новогоднем наступлении»."
+
+msgid "widget/menu/friendGlade/header"
+msgstr "Городок друга"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "ГОРОДОК ДРУГА"
+
+msgid "widget/menu/friends/body"
+msgstr "Собирайте дополнительные ресурсы в городках избранных друзей, а также следите за прогрессом друзей в «Новогоднем наступлении»."
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "По техническим причинам раздел «Друзья» временно недоступен."
+
+msgid "widget/menu/friends/header"
+msgstr "Друзья"
+
+msgid "widget/menu/friends/title"
+msgstr "ДРУЗЬЯ"
+
+msgid "widget/menu/gift/title"
+msgstr "ТЕРМИНАЛ"
+
+msgid "widget/menu/glade/body"
+msgstr "Улучшайте объекты в своём городке, чтобы повысить уровень атмосферы праздника."
+
+msgid "widget/menu/glade/header"
+msgstr "Городок"
+
+msgid "widget/menu/glade/title"
+msgstr "ГОРОДОК"
+
+msgid "widget/menu/info/body"
+msgstr "Подробная информация о событии «Новогоднее наступление»."
+
+msgid "widget/menu/info/header"
+msgstr "О событии"
+
+msgid "widget/menu/marketplace/body"
+msgstr "Приобретайте награды прошлых лет."
+
+msgid "widget/menu/marketplace/header"
+msgstr "Новогодний магазин"
+
+msgid "widget/menu/marketplace/title"
+msgstr "МАГАЗИН"
+
+msgid "widget/menu/rewards/body"
+msgstr "Список наград за повышение уровня атмосферы праздника."
+
+msgid "widget/menu/rewards/header"
+msgstr "Награды"
+
+msgid "widget/menu/rewards/title"
+msgstr "НАГРАДЫ"
+
+msgid "widget/rewardsButton/label"
+msgstr "Награды уровня"
+
+msgid "widget/title"
+msgstr "Праздничное настроение"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "ПЕРЕИМЕНОВАТЬ"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "Вы можете выбрать и сохранить новое имя для городка или сохранить текущее."
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "Изменение названия городка"
+
+msgid "widgetTooltip/level"
+msgstr "Уровень атмосферы"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints} – {finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "Очки атмосферы"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "Уровень атмосферы праздника"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "Повышайте уровень атмосферы праздника, чтобы получить ценные награды."

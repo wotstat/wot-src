@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n > 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n > 1);"
+
+msgid "added/attachment"
+msgstr "Accessoires 3D ajoutés :"
+
+msgid "added/battle_bonus_x5"
+msgstr "Missions d'EXP. x5 ajoutées : %(amount)s"
+
+msgid "added/credits"
+msgstr "Crédits : %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Ordres de requalification ajoutés : %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Missions d'EXP. d'équipage x3 ajoutées : %(amount)s"
+
+msgid "added/crystal"
+msgstr "Obligations : %(amount)s"
+
+msgid "added/currencies"
+msgstr "Devises ajoutées :"
+
+msgid "added/emblem"
+msgstr "Emblème %(element_name)s ajouté"
+
+msgid "added/equipment"
+msgstr "Équipement ajouté :"
+
+msgid "added/gold"
+msgstr "Pièces d'or : %(amount)s"
+
+msgid "added/inscription"
+msgstr "Inscription %(element_name)s ajoutée"
+
+msgid "added/medal"
+msgstr "Médaille %(element_name)s ajoutée"
+
+msgid "added/pm_token"
+msgstr "Série de missions ajoutée"
+
+msgid "added/premium"
+msgstr "Jours de compte premium WoT ajoutés : %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Véhicules premium ajoutés :"
+
+msgid "added/projectionDecal"
+msgstr "Pochoir %(element_name)s ajouté"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (pendant %(days)s jours)"
+
+msgid "added/slots"
+msgstr "Places ajoutées :"
+
+msgid "added/style"
+msgstr "Style 2D %(element_name)s ajouté"
+
+msgid "added/universalManual"
+msgstr "Manuels universels ajoutés : %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Véhicules ajoutés :"
+
+msgid "added/vehiclesRented"
+msgstr "Véhicules premium ajoutés en location :"
+
+msgid "addedCollector/badge"
+msgstr "%(element_name)s ajouté"
+
+msgid "addedCollector/medal"
+msgstr "Médaille %(element_name)s ajoutée"
+
+msgid "addedCollector/stripe"
+msgstr "Bannière %(element_name)s ajoutée"
+
+msgid "additionReward/title"
+msgstr "Également reçues :"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Médaille : {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Bannière : {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Également reçues :"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Affirmatif !"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Série de missions"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "RÉCOMPENSES REÇUES !"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Plus de récompenses !"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "RÉCOMPENSE BONUS"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}VÉHICULES PREMIUM{gold_Close}&nbsp;REÇUS !"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Affirmatif !"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Plus de récompenses !"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Plus de véhicules !"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Choisissez une autre branche"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Vers le Magasin"
+
+msgid "awards/branchReward/title"
+msgstr "BRANCHE REÇUE !"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Affirmatif !"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Plus de récompenses !"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "FÉLICITATIONS"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "VOUS ÊTES UN {gold_Open}COLLECTIONNEUR !{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Vous avez recherché et acheté tous les véhicules de rangs VI à X, une prouesse vraiment remarquable. Votre dévouement et votre passion pour le jeu sont admirables. En gage de notre reconnaissance, nous vous décernons le titre de Collectionneur. Portez-le avec fierté, vous l'avez bien mérité !"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "CHOISISSEZ LA BRANCHE À RECEVOIR"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Branche :"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Sélectionnez une branche de l'Arbre technologique à recevoir"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Obtenir la récompense"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Tous les véhicules disponibles de cette nation sont déjà dans votre garage."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "OBTENIR LA RÉCOMPENSE"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Cliquez pour en savoir plus sur l'évènement"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Sélectionner plus tard"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Vous recevrez :"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) véhicule"
+msgstr[1] "%(value) véhicules"
+msgstr[2] "%(value) véhicules"
+
+msgid "branchSelection/title"
+msgstr "Votre branche gratuite bien méritée"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Choisissez une autre branche"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "CHOIX DE LA BRANCHE"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Vous possédez déjà tous les véhicules de cette liste"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "CHOISISSEZ LA BRANCHE À RECEVOIR"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Ensemble d'équipements (%(count)s pièces)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Ensemble d'équipements :"
+
+msgid "introPage/button/confirm"
+msgstr "Obtenir la récompense"
+
+msgid "introPage/button/youtube"
+msgstr "À propos de la récompense"
+
+msgid "introPage/content/section1/description"
+msgstr "Les véhicules de rangs VI à X de la branche que vous avez sélectionnée seront recherchés et crédités sur votre compte, à l'exception de ceux que vous possédez déjà."
+
+msgid "introPage/content/section1/title"
+msgstr "Branche technologique"
+
+msgid "introPage/content/section2/description"
+msgstr "Vous recevrez tous les éléments pour les véhicules sélectionnés, ainsi qu'un généreux ravitaillement en ressources de combat."
+
+msgid "introPage/content/section2/title"
+msgstr "Paré au combat"
+
+msgid "introPage/content/section3/description"
+msgstr "Si vous avez rejoint le jeu après le 3 décembre, vous pouvez sélectionner une autre branche à recevoir."
+
+msgid "introPage/content/section3/title"
+msgstr "Branche pour les débutants"
+
+msgid "introPage/deadline"
+msgstr "Récupérez la récompense d'ici le %(datetime)"
+
+msgid "introPage/title"
+msgstr "LA RÉCOMPENSE DE WOT 2.0 EST DE RETOUR !"
+
+msgid "nations/china"
+msgstr "Chine"
+
+msgid "nations/czech"
+msgstr "Tchécoslovaquie"
+
+msgid "nations/france"
+msgstr "France"
+
+msgid "nations/germany"
+msgstr "Allemagne"
+
+msgid "nations/italy"
+msgstr "Italie"
+
+msgid "nations/japan"
+msgstr "Japon"
+
+msgid "nations/poland"
+msgstr "Pologne"
+
+msgid "nations/sweden"
+msgstr "Suède"
+
+msgid "nations/uk"
+msgstr "Royaume-Uni"
+
+msgid "nations/usa"
+msgstr "États-Unis"
+
+msgid "nations/ussr"
+msgstr "URSS"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Ce véhicule ne peut pas être reçu durant cet évènement"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Rang : %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Indisponible"
+
+msgid "notification/claimButton/text"
+msgstr "Obtenir la récompense"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Cette fonctionnalité est indisponible lorsque vous êtes dans un peloton, dans la file pour rejoindre une bataille ou dans une salle d'entraînement."
+
+msgid "notification/title"
+msgstr "Récupérez votre\nbranche gratuite bien méritée !"
+
+msgid "rewardCompensation/button/label"
+msgstr "Affirmatif !"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Vers le Magasin"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Échangez vos Jetons contre des récompenses dans le Magasin"
+
+msgid "rewardCompensation/subTitle"
+msgstr "FÉLICITATIONS"
+
+msgid "rewardCompensation/text"
+msgstr "Vous avez atteint un palier formidable en collectant tous les véhicules recherchables de rangs VI à X. Votre dévouement et votre engagement envers le jeu font de vous une véritable légende de World of Tanks. Merci de faire partie de notre communauté !"
+
+msgid "rewardCompensation/title"
+msgstr "UN ACCOMPLISSEMENT REMARQUABLE"
+
+msgid "rewardReceived/title"
+msgstr "Récompense reçue"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Annuler"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Obtenir la récompense"
+
+msgid "selectionConfirm/description"
+msgstr "Vous ne pourrez pas changer votre choix après confirmation"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Obtenir %(count) véhicule de la branche de la nation %(branchName) ?"
+msgstr[1] "Obtenir %(count) véhicules de la branche de la nation %(branchName) ?"
+msgstr[2] "Obtenir %(count) véhicules de la branche de la nation %(branchName) ?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} sont déjà dans votre garage, ils ne seront pas crédités et ne feront pas l'objet d'une compensation"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} est déjà dans votre garage, il ne sera pas crédité et ne fera pas l'objet d'une compensation"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Branche technologique gratuite"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Ajoutez gratuitement à votre garage toute une branche de véhicules de rangs VI à X pour une nation de votre choix. Ouvrez la voie vers des machines encore plus puissantes sans avoir à rechercher chaque véhicule en chemin !"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Branche technologique gratuite"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "Les {whiteSpanish_Open}missions{whiteSpanish_Close} sont disponibles {whiteSpanish_Open}jusqu'au %(day)s %(month)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 Réserves personnelles"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 jours de compte premium WoT"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 missions d'EXP. d'équipage x3"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 missions d'EXP. x5"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Octroie l'accès à une série de missions avec des récompenses supplémentaires une fois accomplie :"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Série de missions"
+
+msgid "tooltips/event_banner/description"
+msgstr "Obtenez la plus grosse récompense de l'histoire de WoT si vous l'avez ratée à la mise à jour 2.0 ! Vous pouvez aussi obtenir GRATUITEMENT une branche de l'arbre technologique supplémentaire dans le cadre d'Une récompense bien méritée."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Cette fonctionnalité est indisponible lorsque vous êtes dans un peloton, la file pour rejoindre une bataille, la personnalisation de votre véhicule ou une salle d'entraînement."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Évènement disponible pendant {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "Récompense de WoT 2.0"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Cette année, la Récompense bien méritée comprend également une branche complète de l'arbre technologique, des rangs VI à X, disponible jusqu'à la prochaine mise à jour du jeu."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Branche de l'arbre technologique à récupérer pour : {{timer}}"

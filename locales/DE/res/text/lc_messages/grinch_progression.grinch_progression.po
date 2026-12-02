@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Der Gipfel der Origamitechnologie ist dieses MG mit Schnellfeuer, das einen wahren Hagel an Papierstacheln abfeuert. Die Durchschlagskraft ist nicht großartig, aber die reine Masse verschossener Papierstacheln ist beeindruckend! Anfangs ist das Geschütz noch hocheffektiv, verliert aber mit andauerndem Feuer an Genauigkeit."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Ein perfekt gefaltetes Geschütz mit Magazinladesystem, das langsame, aber panzerbrechende Kugeln abfeuert. Gefaltet mit der Präzision eines Origamimeisters hilft es Ihnen dabei, Ihre Gegner stilvoll zu zerreißen."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Ein sorgfältig gefaltetes Standard-Papiergeschütz mit einem langsamen, aber hochgradig zerstörerischen Papierball. Es verursacht vernichtenden Schaden, der Ihnen hilft, Ihre Gegner mit Macht und Eleganz auszuschalten."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Erzeugt einen Schneesturm mit einem Radius von %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s um Ihr Fahrzeug herum. Der Effekt verursacht jede Sekunde Schaden und friert Gegner für %(ffaf5e_Open)s%(debuffDuration)s  s%(ffaf5e_Close)s ein. Eingefrorene Ziele sind bewegungsunfähig und können keine Fähigkeiten einsetzen."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Feuert einen Klebstoffball auf den Zielbereich, der die Panzerung ignoriert. Der Klebstoff verursacht geringen Schaden über Zeit und verhindert für %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s den Einsatz von Fähigkeiten des Ziels. Klebstoff kann aus der Verborgenheit eingesetzt werden, ohne dass die Position dadurch enthüllt wird. Damit ist die Fähigkeit besonders nützlich gegen Gegner mit Zorn."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Markiert alle Ziele innerhalb eines %(ffaf5e_Open)sRadius von %(radius)s m%(ffaf5e_Close)s für %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Markierte Ziele erleiden erhöhten Schaden, bleiben durchgehend für alle anderen Teams aufgeklärt und werden häufiger von Bots angegriffen."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Heilt und inspiriert alle Verbündeten innerhalb eines %(ffaf5e_Open)sRadius von %(radius)s m%(ffaf5e_Close)s um Ihr Fahrzeug herum für %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Inspirierte Verbündete laden schneller nach und haben eine höhere Beweglichkeit."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Wenn Sie einen Extraschub Energie benötigen, um aus einer brenzligen Situation zu entkommen oder sich in die Hitze des Gefechts zu stürzen, springt Ihr Fahrzeug in die Sichtrichtung der Kamera, ohne Geschwindigkeit zu verlieren."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Feuert eine Lenkrakete, die massiven Schaden verursacht und dem Ziel folgt, bis sie seine Spur verliert oder ein Hindernis trifft. Raketen müssen das Ziel für %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s anvisieren, ehe sie abgefeuert werden können."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "%(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s lang erhält Ihr Fahrzeug eine kürzere Nachladezeit, eine erhöhte Turmdrehgeschwindigkeit und mehr Motorleistung, erleidet jedoch gleichzeitig jede Sekunde Schaden. Ihr Fahrzeug kann nicht zerstört werden, solange die Fähigkeit aktiv ist. Diese Fähigkeit kann durch die Fähigkeit „Frost“ des Angreifers sowie die Fähigkeit „Klebstoff“ des Trägers gekontert werden."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Aktiviert für %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s einen Raketenschub, der den erlittenen Rammschaden reduziert und die Zielverfolgung von Lenkraketen stört."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Wenn die fein gearbeiteten Papierpanzer getroffen werden, dann braucht es schnell Panzer-Tape: Dieses praktische Hilfsmittel repariert Ketten und Module und stellt auch die allgemeine Struktur wieder her, damit das Gefecht noch etwas länger dauern kann."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Löst einen Sonarscan an der Zielposition aus. Gegner in diesem Bereich erleiden eine geringe Menge Schaden und werden für %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s markiert. Markierte Ziele erleiden erhöhten Schaden, bleiben durchgehend für alle anderen Teams aufgeklärt und werden häufiger von Bots angegriffen."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Nach einer kurzen Verzögerung verschwinden Sie für %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s in einer Konfettiwolke und können nicht aktiv aufgeklärt werden. Dieser Effekt wird abgebrochen, wenn Sie schießen, Schaden erleiden oder markiert werden. Der erste Schuss aus der Verborgenheit verursacht zusätzlichen Schaden."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Setzt einen Geschützturm ein, der Gegner unabhängig erkennt und angreift. Sie können bis zu zwei Geschütztürme in Ihrem Fahrzeug mit sich führen und bis zu zwei Geschütztürme auf der Karte im Einsatz haben. Wenn Sie einen Dritten aufstellen, wird der älteste Geschützturm zerstört."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Papierstacheln"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Papierkugeln"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Papierball"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Frost"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Klebstoff"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Leuchtsignal"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Heilaura"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Sprung"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Rakete"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Zorn"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Schub"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Panzer-Tape"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Sonar"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Verborgenheit"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Geschützturm"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Fähigkeit"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Geschütz"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s – %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Sie können Geschenkmünzen außerdem durch das Abschließen von besonderen täglichen Aufträgen in Zufallsgefechten verdienen."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Kapitel 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Kapitel 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Kapitel 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Zeitplan des Winterüberfalls"
+
+msgid "common/yes"
+msgstr "Verstanden!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} Tag"
+msgstr[1] "{days} Tage"
+msgstr[2] "{days} Tage"
+
+msgid "duration/hours"
+msgstr "{hours} Std."
+
+msgid "duration/minutes"
+msgstr "{minutes} Min."
+
+msgid "gameBoardView/closeButton/label"
+msgstr "ZUR GARAGE"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s – %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "Winterüberfall"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "ÜBER DEN WINTERÜBERFALL"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "ALLE MODI"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "WINTERÜBERFALL"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "STURMSOLDATENAUFTRAG"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "TRÄGERAUFTRAG"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "VERTEIDIGERAUFTRAG"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "ZUFALLSAUFTRAG"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Der nächste Auftrag wird verfügbar in:"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Aufträge:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Bestätigen"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Die Aufträge müssen nacheinander abgeschlossen werden."
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "STURMSOLDAT"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "TRÄGER"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "VERTEIDIGER"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "ZUFALL"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Fahrzeuge der Stufen IV–XI. Zufallsgefechte."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Aufträge verfügbar"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Für den Modus „Winterüberfall“ verfügbare Aufträge ansehen"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Winterüberfall-Aufträge"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Für Zufallsgefechte verfügbare Aufträge ansehen"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Zufallsaufträge"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Sie haben für heute alle Aufträge abgeschlossen. Kommen Sie morgen zurück."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Gute Arbeit! Sie haben alle Aufträge abgeschlossen."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Klicken Sie auf {T3}, um alle verfügbaren Aufträge zu sehen!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Sehen Sie sich Ihre Aufträge für Zufallsgefechte an und erhalten Sie Geschenkmünzen!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current}/{target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Alle Aufträge in Zufallsgefechten gelten für Fahrzeuge der Stufen IV–XI."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "R"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "W"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Sturmsoldatenauftrag"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Trägerauftrag"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Zufallsgefechte"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Verteidigerauftrag"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Klicken Sie auf {T1} oder {T2}, um sich alle verfügbaren Aufträge anzusehen!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Geschenkmünzen"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Verdienen Sie sich Geschenkmünzen aus actionreichen Gefechten auf festlichen Karten. Schließen Sie Aufträge im Winterüberfall und in Zufallsgefechten ab, um Ihren Fortschritt zu beschleunigen und einzigartige Preise freizuschalten, während Sie sich der letzten, epischen Belohnung annähern – und sammeln Sie dann noch mehr Bonusgegenstände aus den fortlaufenden Belohnungen!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2D-Stil"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "3D-Aufsatz (episch)"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "3D-Aufsatz (selten)"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Abholen"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Belohnung"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Holen Sie sich alle Belohnungen von der Karte, um noch mehr Schätze über die Belohnungskarte freizuschalten!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Alle abgeschlossen!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Alle abgeschlossen!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "Im Gefecht"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "In taktischer Einheit"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Nicht geeignet"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "ANGREIFEN UND EINNEHMEN"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "SCHLEICHEN UND STEHLEN"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "AUFKLÄREN UND JAGEN"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "STURMSOLDAT"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "TRÄGER"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "VERTEIDIGER"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "Im Gefecht"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "In taktischer Einheit"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "SPIELEN SIE EIN GEFECHT, UM GESCHENKMÜNZEN ZU VERDIENEN"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "VERWENDEN SIE GESCHENKMÜNZEN, UM AKTIONEN DURCHZUFÜHREN UND BELOHNUNGEN EINZUSAMMELN"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "SCHLIESSEN SIE AUFTRÄGE FÜR ZUSÄTZLICHE MÜNZEN AB"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "SIE HABEN GENÜGEND GESCHENKMÜNZEN, UM EINE AKTION DURCHZUFÜHREN UND EINE BELOHNUNG EINZUSAMMELN"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "WÄHLEN SIE EIN FAHRZEUG, UM AM EVENT TEILZUNEHMEN"
+
+msgid "infoView/backButton"
+msgstr "ZURÜCK"
+
+msgid "infoView/continueButton"
+msgstr "Weiter"
+
+msgid "infoView/description"
+msgstr "Wählen Sie eines von drei einzigartigen Fahrzeugen und genießen Sie den festlichen Spaß im Winterüberfall! Festliche Herausforderungen und wertvolle Belohnungen warten vom {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} bis zum {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close} in diesen actionreichen Gefechten auf Sie!"
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Indem Sie Geschenkmünzen sammeln, bewegen Sie Ihren Papierpanzer über das Spielfeld des Winterüberfalls und verdienen sich dabei einzigartige Belohnungen – denken Sie nur daran, sie abzuholen!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Verdienen Sie sich Geschenkmünzen, indem Sie den Winterüberfall oder in Zufallsgefechten spielen. Tagesaufträge für den Winterüberfall bringen Ihnen die meisten Geschenkmünzen, schließen Sie also so viele wie möglich ab!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Schließen Sie den Fortschritt des Winterüberfalls ab, um sich die epische Belohnung freizuschalten – exklusive 3D-Anpassungselemente, die festliche Magie in jedes Gefecht bringen!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Erobern Sie das Spielbrett"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Sammeln Sie Geschenkmünzen"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Epische Belohnung"
+
+msgid "infoView/title"
+msgstr "WINTERÜBERFALL"
+
+msgid "infoView/toPortal"
+msgstr "Eventdetails"
+
+msgid "infoView/toWinterRaid"
+msgstr "ZUM WINTERÜBERFALL"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Erhaltene Geschenkmünzen:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Auftrag abgeschlossen"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Belohnung abgeholt"
+
+msgid "notification/button/toStyle"
+msgstr "Zum Stil"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s erhalten"
+
+msgid "notification/reward/error"
+msgstr "Aktion vorübergehend nicht verfügbar. Versuchen Sie es später noch einmal."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Diese Marke ist ein Belohnungsgegenstand, mit dem bestimmte Aufträge abgeschlossen werden können."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Spezialwährung, die für den Fortschritt im Event „Winterüberfall“ genutzt wird. Verdienen Sie Geschenkmünzen, indem Sie spielen und Aufträge in „Winterüberfall“ und Zufallsgefechten abschließen."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Winterüberfall-Marke"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Geschenkmünzen"

@@ -178,11 +178,32 @@ msgstr "WoT Premium Hesaba \nyükseltin"
 msgid "premiumQuests/heading"
 msgstr "Premium Görevler"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Kredi Yedeği"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Serbest DP Yedeği"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Premium Seviye X araç gerekli"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Altın Yedeği"
+
+msgid "reserveStock/premiumRequired"
+msgstr "WoT Premium Hesap gerekli"
+
+msgid "reserveStock/reserveFull"
+msgstr "Yedek Dolu"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Geçici olarak devre dışı"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "WoT Plus gerekli"
 
 msgid "temporarilyUnavailable"
 msgstr "Kısa süreli hizmet dışı"

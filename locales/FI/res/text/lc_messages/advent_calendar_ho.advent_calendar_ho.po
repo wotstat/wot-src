@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "bonusName/ny_gp"
+msgstr "Lahjakolikot"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Käytä resursseja avaamaan luukkuja ja saat lahjoja, joka päivä {{date}} asti. Voit avata\nviimeisen luukun 31. joulukuuta ilmaiseksi."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Resursseja voi saada suorittamalla tehtäviä, keräämällä niitä päivittäin kylästäsi ja parhaiden ystäviesi kylistä tai suurista paketeista."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Ei riittävästi resursseja"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Avaa jäljellä olevat joulukalenterin luukut {{date}} mennessä käyttämällä Lomaoperaation resursseja."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Lahjaterminaalin poletti lisätty"
+
+msgid "notification/ny_gp/title"
+msgstr "Lahjakolikoita lisätty"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "Kolmiulotteiset lisävarusteita"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Satunnainen kuusen väri"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Krediittejä"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Kultaa"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Tason VIII–X vaunu"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Satunnaisia resursseja"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Tason II–V premium-vaunu"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Lämmin meripihka"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Kvartsi"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Puhdas smaragdi"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Meteoriittirauta"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "WoT Premium-tiliä"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Satunnainen koriste"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "Kolmiulotteisia tyylejä tasojen IX–X vaunuille"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Suuri uuden vuoden paketti"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "KUKIN PAKETTI SISÄLTÄÄ"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Listan tavaroiden todennäköisyydet: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Avaa {{@ style (color #FFE4C0)}} {{count}} kalenterin luukku lisää{{/}} saadaksesi tämän lahjan."
+msgstr[1] "Avaa {{@ style (color #FFE4C0)}} {{count}} kalenterin luukkua lisää{{/}} saadaksesi tämän lahjan."
+msgstr[2] "Avaa {{@ style (color #FFE4C0)}} {{count}} kalenterin luukkua lisää{{/}} saadaksesi tämän lahjan."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Lahjaa ei lunastettu ajoissa"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Ei saatu"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Saa edellinen edistymisen lahja avataksesi tämän."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Saatu"
+
+msgid "purchaseView/cancel"
+msgstr "Peruuta"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Resursseja voi saada suorittamalla tehtäviä,\nkeräämällä niitä päivittäin kylästäsi ja parhaiden ystäviesi kylistä tai suurista paketeista."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Ei riittävästi resursseja"
+
+msgid "purchaseView/open"
+msgstr "Avaa"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Paketteihin"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Klikkaa mennäksesi suuriin paketteihin"
+
+msgid "server_error"
+msgstr "Toiminto ei ole hetkellisesti saatavilla teknisistä syistä. Ole hyvä ja yritä myöhemmin uudelleen."

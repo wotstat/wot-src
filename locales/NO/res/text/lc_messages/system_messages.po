@@ -1858,6 +1858,15 @@ msgstr "Transport fullført. %(res)s Industrielle ressurser er transportert fra 
 msgid "fortification/vacationSet"
 msgstr "Forsvarsverket er nøytralt %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Akkumulering av gull har blitt suspendert."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Reserven for fri erfaring er på tiden ikke tilgjengelig"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Reserven for fri erfaring er tilgjengelig"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Funksjon ikke tilgjengelig."
 
@@ -3252,6 +3261,9 @@ msgstr "Eventet Den velfortjente belønningen har midlertidig blitt slått av p�
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Feil ved mottak av belønninger. Operasjonen er midlertidig utilgjengelig."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Handlingen er midlertidig utilgjengelig. Vennligst prøv igjen senere."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Feil ved mottak av belønningen. Vennligst ta kontakt med kundestøtte."

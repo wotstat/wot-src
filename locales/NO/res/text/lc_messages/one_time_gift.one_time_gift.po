@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "added/attachment"
+msgstr "3D vedheng lagt til:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Oppdrag med x5 erfaringspoeng lagt til: %(amount)s"
+
+msgid "added/credits"
+msgstr "Credits: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Omskoleringsordrer lagt til: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Oppdrag med x3 besetningserfaring lagt til: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Sedler: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Valutaer lagt til:"
+
+msgid "added/emblem"
+msgstr "Emblemet \"%(element_name)s\" lagt til"
+
+msgid "added/equipment"
+msgstr "Utstyr lagt til:"
+
+msgid "added/gold"
+msgstr "Gull: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Inskripsjonen \"%(element_name)s\" lagt til"
+
+msgid "added/medal"
+msgstr "Medaljen \"%(element_name)s\" lagt til"
+
+msgid "added/pm_token"
+msgstr "Serie med oppdrag lagt til"
+
+msgid "added/premium"
+msgstr "Dager med WoT premiumkonto lagt til: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Premiumkjøretøy lagt til:"
+
+msgid "added/projectionDecal"
+msgstr "Dekalet \"%(element_name)s\" lagt til"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (i %(days)s dager)"
+
+msgid "added/slots"
+msgstr "Garasjeplasser lagt til:"
+
+msgid "added/style"
+msgstr "2D stilen \"%(element_name)s\" lagt til"
+
+msgid "added/universalManual"
+msgstr "Universale manualer lagt til: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Kjøretøy lagt til:"
+
+msgid "added/vehiclesRented"
+msgstr "Premiumkjøretøy lagt til for leie:"
+
+msgid "addedCollector/badge"
+msgstr "%(element_name)s lagt til"
+
+msgid "addedCollector/medal"
+msgstr "Medaljen \"%(element_name)s\" lagt til"
+
+msgid "addedCollector/stripe"
+msgstr "Stripen \"%(element_name)s\" lagt til"
+
+msgid "additionReward/title"
+msgstr "Også mottatt:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Medalje: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Stripe: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Også mottatt:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Bekreftet!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Serie med oppdrag"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "BELØNNINGER MOTTATT!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Mer belønninger!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "BONUSBELØNNINGER"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}PREMIUMKJØRETØY{gold_Close}&nbsp;MOTTATT!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Bekreftet!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Mer belønninger!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Fler kjøretøy!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Velg en annen gren"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Til butikk"
+
+msgid "awards/branchReward/title"
+msgstr "GREN MOTTATT!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Bekreftet!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Mer belønninger!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "GRATULERER"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "DU ER EN {gold_Open}COLLECTOR!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Du har utviklet og kjøpt hvert eneste kjøretøy på nivå 6–10—en virkelig bemerkelsesverdig bragd. Din dedikasjon og lidenskap for spillet er prisverdig. Som et tegn på vår verdsettelse, tildeles du herved tittelen Collector. Bær det med stolthet—du har fortjent det!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "VELG GREN DU SKAL FÅ"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Gren:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Velg hvilken utviklingsgren du skal få"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Hent belønning"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Alle tilgjengelige kjøretøy i denne nasjonen er allerede i garasjen din."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "HENT BELØNNING"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Klikk for å lære mer om eventet"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Velg senere"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Du vil få:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) kjøretøy"
+msgstr[1] "%(value) kjøretøy"
+msgstr[2] "%(value) kjøretøy"
+
+msgid "branchSelection/title"
+msgstr "Din velfortjente gratisgren"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Velg en annen gren"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "GRENVALG"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Du eier allerede alle kjøretøyene fra denne listen"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "VELG GREN DU SKAL FÅ"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Utstyrssett (%(count)s enheter)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Utstyrssett:"
+
+msgid "introPage/button/confirm"
+msgstr "Hent belønning"
+
+msgid "introPage/button/youtube"
+msgstr "Om belønning"
+
+msgid "introPage/content/section1/description"
+msgstr "Kjøretøyene på nivåene 6–10 fra den grenen du valgte blir utviklet og lagt til i kontoen din, bortsett fra de du allerede eier."
+
+msgid "introPage/content/section1/title"
+msgstr "Utviklingsgren"
+
+msgid "introPage/content/section2/description"
+msgstr "Du får alle modulene til dine valgte kjøretøy, i tillegg til sjenerøse forsyninger med kampressurser."
+
+msgid "introPage/content/section2/title"
+msgstr "Klar for kamp"
+
+msgid "introPage/content/section3/description"
+msgstr "Dersom du ble med i spillet etter 3. desember, kan du velge ytterligere en gren du kan få."
+
+msgid "introPage/content/section3/title"
+msgstr "Gren for nybegynnere"
+
+msgid "introPage/deadline"
+msgstr "Hent belønning innen %(datetime)"
+
+msgid "introPage/title"
+msgstr "WOT 2.0 BELØNNINGEN ER TILBAKE!"
+
+msgid "nations/china"
+msgstr "Kina"
+
+msgid "nations/czech"
+msgstr "Tsjekkoslovakia"
+
+msgid "nations/france"
+msgstr "Frankrike"
+
+msgid "nations/germany"
+msgstr "Tyskland"
+
+msgid "nations/italy"
+msgstr "Italia"
+
+msgid "nations/japan"
+msgstr "Japan"
+
+msgid "nations/poland"
+msgstr "Polen"
+
+msgid "nations/sweden"
+msgstr "Sverige"
+
+msgid "nations/uk"
+msgstr "Storbritannia"
+
+msgid "nations/usa"
+msgstr "USA"
+
+msgid "nations/ussr"
+msgstr "Sovjetunionen"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Dette kjøretøyet kan ikke fås i dette eventet"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Nivå: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Ikke tilgjengelig"
+
+msgid "notification/claimButton/text"
+msgstr "Hent belønning"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Denne egenskapen er ikke tilgjengelig når du er i en tropp, i køen for å starte en kamp eller i et treningsrom."
+
+msgid "notification/title"
+msgstr "Velg din\nvelfortjente gratis kjøretøygren!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Bekreftet!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Til butikk"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Veksle dine polletter for belønninger i butikken"
+
+msgid "rewardCompensation/subTitle"
+msgstr "GRATULERER"
+
+msgid "rewardCompensation/text"
+msgstr "Du har nådd en utrolig milepæl ved å skaffe deg hvert eneste utviklingsbare kjøretøy på nivåene 6–10. Din dedikasjon og pliktoppfyllelse til spillet gjør deg til en ekte legende i World of Tanks. Takk for at du er del av fellesskapet vårt!"
+
+msgid "rewardCompensation/title"
+msgstr "EN UTROLIG MÅLOPPNÅELSE"
+
+msgid "rewardReceived/title"
+msgstr "Belønning hentet"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Avbryt"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Hent belønning"
+
+msgid "selectionConfirm/description"
+msgstr "Du vil ikke kunne endre valget ditt etter bekreftelsen"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Hente %(count) kjøretøy fra den %(branchName) grenen?"
+msgstr[1] "Hente %(count) kjøretøy fra den %(branchName) grenen?"
+msgstr[2] "Hente %(count) kjøretøy fra den %(branchName) grenen?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} er allerede i garasjen din og vil ikke bli lagt til eller kompensert"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} er allerede i garasjen din og vil ikke bli lagt til eller kompensert"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Valgfri utviklingsgren"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Legg til en hel gren med kjøretøy fra nivå 6–10 for en valgfri nasjon i garasjen din, helt gratis. Åpne veien til enda kraftigere maskiner uten å måtte forske på hvert eneste kjøretøy på veien!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Valgfri utviklingsgren"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Oppdrag{whiteSpanish_Close} er tilgjengelig {whiteSpanish_Open}frem til %(day)s. %(month)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 personlige reserver"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 dager med WoT premiumkonto"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 oppdrag med x3 besetningserfaring"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 oppdrag med x5 erfaringspoeng"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Gir tilgang til en serie oppdrag med ytterligere belønninger ved fullførelse:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Serie med oppdrag"
+
+msgid "tooltips/event_banner/description"
+msgstr "Hent den største belønningen i historien til WoT dersom du gikk glipp av den for Oppdatering 2.0! Du kan også hente en hel utviklingsgren gratis som en del av den velfortjente belønningen."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Denne funksjonen er ikke tilgjengelig mens du er i en tropp, i køen for å starte en kamp eller i et treningsrom."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Eventet er tilgjengelig i {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "WoT 2.0 belønning"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Dette årets velfortjente belønning er også en komplett utviklingsgren med kjøretøy på nivå 6–10, tilgjengelig frem til spillets neste oppdatering."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Utviklingsgrenen kan hentes i: {{timer}}"

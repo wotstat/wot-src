@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;"
+
+msgid "bonusName/ny_gp"
+msgstr "Dárkové mince"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Do {{date}} použijte každý den zdroje k otevření okének a k získání dárků. Do 31. prosince budete moct bezplatně otevřít\nposlední okénko."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Zdroje lze získat za plnění misí, denně sbírat z vaší vesničky a vesniček vašich nejlepších kamarádů nebo nalézt ve velkých krabičkách."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Nedostatek zdrojů"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Do {{date}} otevřete zbývající okénka kalendáře pomocí zdrojů Sváteční operace."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Přidán žeton do dárkového automatu"
+
+msgid "notification/ny_gp/title"
+msgstr "Přidány dárkové mince"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D doplňky"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Náhodná barva stromku"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Kredity"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Zlaťáky"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Vozidlo VIII.–X. úrovně"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Náhodné zdroje"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Prémiové vozidlo II.–V. úrovně"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Jantar"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Křišťál"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Smaragd"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Siderit"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Dny prémiového účtu WoT"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Náhodná ozdoba"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "3D styly pro vozidla IX.–X. úrovně"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Velká novoroční krabička"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "KAŽDÁ KRABIČKA OBSAHUJE"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Šance na padnutí předmětu ze seznamu: {{@ style (color #FFE4C0)}}{{probability}} %{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Pro získání tohoto dárku otevřete {{@ style (color #FFE4C0)}} {{count}} další okénko kalendáře{{/}}."
+msgstr[1] "Pro získání tohoto dárku otevřete {{@ style (color #FFE4C0)}} {{count}} další okénka kalendáře{{/}}."
+msgstr[2] "Pro získání tohoto dárku otevřete {{@ style (color #FFE4C0)}} {{count}} dalších okének kalendáře{{/}}."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Dárek nevyzvednut včas"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Nezískaná"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Pro odemčení získejte předchozí dárek v postupu."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Získáno"
+
+msgid "purchaseView/cancel"
+msgstr "Zrušit"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Zdroje lze získat za plnění misí,\ndenně sebrat z vaší vesničky nebo vesniček vašich nejlepších kamarádů nebo získat ve velkých krabičkách."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Nedostatek zdrojů"
+
+msgid "purchaseView/open"
+msgstr "Otevřít"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Na krabičky"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Kliknutím přejdete na velké krabičky"
+
+msgid "server_error"
+msgstr "Operace je z technických důvodů dočasně nedostupná. Zkuste to prosím později."

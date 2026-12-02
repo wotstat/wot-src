@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Кредитните и златните резерви са отворени!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Валутният резерв е отворен!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Аукцион"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Получени жетони"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Получени кредити"
+msgstr "Спечелени кредити"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Получени бонове"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Получени са юбилейни монети"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Получен свободен опит"
+msgstr "Спечелен Свободен опит"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Получено злато"
+msgstr "Спечелено злато"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Награда \"Герой на нашето време\""
@@ -2541,6 +2544,9 @@ msgstr "Укреплението ви спазва неутралитет.\nСе
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s единици производствен ресурс са добавени към склада на Командния център."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Вашият резерв за свободен опит е пълен. Не можете да трупате повече свободен опит."
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Отиди на събитието"

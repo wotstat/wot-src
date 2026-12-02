@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "added/attachment"
+msgstr "Додано 3D-обвісів:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Додано завдань на x5 досвіду: %(amount)s"
+
+msgid "added/credits"
+msgstr "Кредитів: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Додано бланків перепідготовки: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Додано завдань на x3 досвіду екіпажу: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Бонів: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Додано валюти:"
+
+msgid "added/emblem"
+msgstr "Додано емблему «%(element_name)s»"
+
+msgid "added/equipment"
+msgstr "Додано обладнання:"
+
+msgid "added/gold"
+msgstr "Золота: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Додано напис «%(element_name)s»"
+
+msgid "added/medal"
+msgstr "Додано медаль «%(element_name)s»"
+
+msgid "added/pm_token"
+msgstr "Додано ланцюжок бойових завдань"
+
+msgid "added/premium"
+msgstr "Додано днів Танкового преміум акаунту: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Додано преміум машин:"
+
+msgid "added/projectionDecal"
+msgstr "Додано деколь «%(element_name)s»"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (на %(days)s д)"
+
+msgid "added/slots"
+msgstr "Додано слотів:"
+
+msgid "added/style"
+msgstr "Додано 2D-стиль «%(element_name)s»"
+
+msgid "added/universalManual"
+msgstr "Додано універсальних посібників: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Додано машин:"
+
+msgid "added/vehiclesRented"
+msgstr "Додано преміум машин напрокат:"
+
+msgid "addedCollector/badge"
+msgstr "Додано: %(element_name)s"
+
+msgid "addedCollector/medal"
+msgstr "Додано медаль «%(element_name)s»"
+
+msgid "addedCollector/stripe"
+msgstr "Додано позначку «%(element_name)s»"
+
+msgid "additionReward/title"
+msgstr "Також отримано:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Медаль: «{name}»"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Позначка: «{name}»"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Також отримано:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Так точно!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Ланцюжок бойових завдань"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "ВИ ОТРИМАЛИ НАГОРОДИ!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Більше нагород!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "БОНУСНА НАГОРОДА"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "ВИ ОТРИМАЛИ&nbsp;{gold_Open}ПРЕМІУМ ТЕХНІКУ{gold_Close}!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Так точно!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Більше нагород!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Більше техніки!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Змінити гілку"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "У Магазин"
+
+msgid "awards/branchReward/title"
+msgstr "ГІЛКУ ОТРИМАНО!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Так точно!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Більше нагород!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "ВІТАЄМО"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "ВІДНИНІ ВИ {gold_Open}КОЛЕКЦІОНЕР!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Ви дослідили й придбали всі машини VI–X рівнів — це дійсно видатне досягнення. Ваша відданість і захоплення грою гідні винагороди. На знак вдячності ми присвоюємо вам титул «Колекціонер». Носіть його з гордістю — ви його заслужили!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "ВИБЕРІТЬ ГІЛКУ ДЛЯ ОТРИМАННЯ"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Гілка:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Виберіть гілку, щоб отримати"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Отримати нагороду"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Уся доступна техніка цієї нації вже є у вашому Гаражі."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "ОТРИМАТИ НАГОРОДУ"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Натисніть, щоб дізнатися про подію більше"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Вибрати пізніше"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Ви отримаєте:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) машину"
+msgstr[1] "%(value) машини"
+msgstr[2] "%(value) машин"
+
+msgid "branchSelection/title"
+msgstr "Ваша заслужена безкоштовна гілка"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Змінити гілку"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "ВИБІР ГІЛКИ"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Ви вже маєте всю техніку з цього переліку"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "ВИБЕРІТЬ ГІЛКУ ДЛЯ ОТРИМАННЯ"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Набір обладнання (%(count)s од.)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Набір обладнання:"
+
+msgid "introPage/button/confirm"
+msgstr "Отримати нагороду"
+
+msgid "introPage/button/youtube"
+msgstr "Про нагороду"
+
+msgid "introPage/content/section1/description"
+msgstr "Машини VI–X рівнів з вибраної гілки буде досліджено й нараховано на ваш акаунт (за винятком тих, що у вас уже є)."
+
+msgid "introPage/content/section1/title"
+msgstr "Гілка техніки"
+
+msgid "introPage/content/section2/description"
+msgstr "Ви отримаєте всі модулі для вибраних машин, а також щедрий запас бойових ресурсів."
+
+msgid "introPage/content/section2/title"
+msgstr "До бою готовий"
+
+msgid "introPage/content/section3/description"
+msgstr "Якщо ви почали грати після 3 грудня, то зможете отримати ще одну гілку на вибір."
+
+msgid "introPage/content/section3/title"
+msgstr "Гілка для новачків"
+
+msgid "introPage/deadline"
+msgstr "Заберіть нагороду до %(datetime)"
+
+msgid "introPage/title"
+msgstr "НАГОРОДА WOT 2.0 ЗНОВУ ТУТ!"
+
+msgid "nations/china"
+msgstr "Китай"
+
+msgid "nations/czech"
+msgstr "Чехословаччина"
+
+msgid "nations/france"
+msgstr "Франція"
+
+msgid "nations/germany"
+msgstr "Німеччина"
+
+msgid "nations/italy"
+msgstr "Італія"
+
+msgid "nations/japan"
+msgstr "Японія"
+
+msgid "nations/poland"
+msgstr "Польща"
+
+msgid "nations/sweden"
+msgstr "Швеція"
+
+msgid "nations/uk"
+msgstr "Велика Британія"
+
+msgid "nations/usa"
+msgstr "США"
+
+msgid "nations/ussr"
+msgstr "СРСР"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Цю машину не можна отримати під час цієї події"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Рівень: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Недоступно"
+
+msgid "notification/claimButton/text"
+msgstr "Отримати нагороду"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Ця функція недоступна, якщо ви перебуваєте у взводі, в черзі перед боєм або в тренувальній кімнаті."
+
+msgid "notification/title"
+msgstr "Заберіть свою\nзаслужену безкоштовну гілку!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Так точно!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "У Магазин"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Обміняйте жетони на нагороди в Магазині"
+
+msgid "rewardCompensation/subTitle"
+msgstr "ВІТАЄМО"
+
+msgid "rewardCompensation/text"
+msgstr "Ви зробили неймовірне — зібрали всі досліджувані машини VI–X рівнів. За ваші відданість і прихильність до гри вас можна з повним правом називати справжньою легендою World of Tanks. Дякуємо, що залишаєтеся частиною нашої спільноти!"
+
+msgid "rewardCompensation/title"
+msgstr "ВИДАТНЕ ДОСЯГНЕННЯ"
+
+msgid "rewardReceived/title"
+msgstr "Нагороду отримано"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Скасувати"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Отримати нагороду"
+
+msgid "selectionConfirm/description"
+msgstr "Після підтвердження ви вже не зможете змінити свій вибір"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Отримати %(count) машину з гілки %(branchName)?"
+msgstr[1] "Отримати %(count) машини з гілки %(branchName)?"
+msgstr[2] "Отримати %(count) машин з гілки %(branchName)?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "Машини {{vehiclesList}} вже є у вашому Гаражі й не будуть нараховані чи компенсовані"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "Машина {{vehiclesList}} вже є у вашому Гаражі й не буде нарахована чи компенсована"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Безкоштовна гілка техніки"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Додайте до свого Гаража цілу гілку техніки VI–X рівнів для нації на ваш вибір, до того ж абсолютно безкоштовно. Відкрийте шлях до потужніших машин, не досліджуючи кожну!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Безкоштовна гілка техніки"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Бойові завдання{whiteSpanish_Close} доступні {whiteSpanish_Open}до %(day)s %(month)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 особистих резервів"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 днів Танкового преміум акаунту"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 завдань на x3 досвіду екіпажу"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 завдань на х5 досвіду"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Надає доступ до ланцюжка бойових завдань із додатковими нагородами за виконання:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Ланцюжок бойових завдань"
+
+msgid "tooltips/event_banner/description"
+msgstr "Отримайте найбільшу нагороду в історії WoT, якщо не зробили цього під час оновлення 2.0! Ви також можете безкоштовно забрати додаткову гілку техніки як частину вашої заслуженої нагороди."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Ця функція недоступна, якщо ви перебуваєте у взводі, у черзі перед боєм чи в тренувальній кімнаті або персоналізуєте танк."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Подія доступна протягом {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "Нагорода WoT 2.0"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Заслужена нагорода цього року також містить повну гілку техніки VI–X рівнів, яку можна забрати до наступного оновлення гри."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Гілку техніки можна отримати впродовж: {{timer}}"

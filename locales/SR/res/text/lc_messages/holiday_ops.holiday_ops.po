@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "Gost će uraditi nešto sa stvarima koje si doneo."
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "Predivan ukras za tvoje praznično selo."
+
+msgid "activityReward/tooltip/body/story"
+msgstr "Sjajna priča koju je Stiv uzbuđen da podeli sa tobom."
+
+msgid "activityReward/tooltip/header/action"
+msgstr "Akcija"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "Ukrašavanje sela"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "Priča"
+
+msgid "allTown/defaultHangar"
+msgstr "Iskoristi resurse da povećaš svoje nivoe božićnog drveta, vašara i instalacije."
+
+msgid "allTown/hello"
+msgstr "Dobrodošli!"
+
+msgid "allTown/maxLevel"
+msgstr "Tvoje selo je maksimalno poboljšano. Uživaj u samoj lepoti na tvom ekranu!"
+
+msgid "applyDiscountWindow/infoText"
+msgstr "Izaberi vozilo %(level)s nivoa da bi primenio popust od %(discount)s%% na njega. Lista ne prikazuje vozila koja već imaju isti ili veći popust primenjen."
+
+msgid "applyDiscountWindow/title"
+msgstr "Izaberi vozilo %(level)s nivoa"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "KA MISIJAMA"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "KA MISIJAMA"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "NA TRG TVOG PRIJATELJA"
+
+msgid "backButton/NyFriendsView"
+msgstr "NA PRIJATELJE"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "NA TERMINAL"
+
+msgid "backButton/NyGladeView"
+msgstr "NA KVADRAT"
+
+msgid "backButton/NyInfoView"
+msgstr "NA DOGAĐAJ"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "U PRODAVNICU"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "KA NAGRADAMA"
+
+msgid "backButton/capitalizedLabel"
+msgstr "Nazad"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %(value)%"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "Komplet prilagođavanja Ferdinanda će biti dostupan na manje od jednog dana, ali natpisi su tvoji da ih zadržiš!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "Komplet prilagođavanja Ferdinanda će biti dostupan na manje od jednog dana, ali nalepnice su tvoje da ih zadržiš!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "Komplet prilagođavanja Čefija će biti dostupan na manje od jednog dana, ali 2D stil je tvoji da ga zadržiš!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "Komplet prilagođavanja Ferdinanda će biti dostupan na manje od jednog dana, ali zgodne sitnice su tvoje da ih zadržiš!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "Komplet prilagođavanja Ferdinanda će biti dostupan na {{daysCount}} dan, ali natpisi su tvoji da ih zadržiš!"
+msgstr[1] "Komplet prilagođavanja Ferdinanda će biti dostupan na {{daysCount}} dana, ali natpisi su tvoji da ih zadržiš!"
+msgstr[2] "Komplet prilagođavanja Ferdinanda će biti dostupan na {{daysCount}} dana, ali natpisi su tvoji da ih zadržiš!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "Komplet prilagođavanja Ferdinanda će biti dostupan na {{daysCount}} dan, ali nalepnice su tvoje da ih zadržiš!"
+msgstr[1] "Komplet prilagođavanja Ferdinanda će biti dostupan na {{daysCount}} dana, ali nalepnice su tvoje da ih zadržiš!"
+msgstr[2] "Komplet prilagođavanja Ferdinanda će biti dostupan na {{daysCount}} dana, ali nalepnice su tvoje da ih zadržiš!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "Komplet prilagođavanja Ferdinanda će biti dostupan na {{daysCount}} dan, ali 2D stil je tvoj da ga zadržiš!"
+msgstr[1] "Komplet prilagođavanja Ferdinanda će biti dostupan na {{daysCount}} dana, ali 2D stil je tvoj da ga zadržiš!"
+msgstr[2] "Komplet prilagođavanja Ferdinanda će biti dostupan na {{daysCount}} dana, ali 2D stil je tvoj da ga zadržiš!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "Komplet prilagođavanja Ferdinanda će biti dostupan na {{daysCount}} dan, ali zgodne sitnice su tvoje da ih zadržiš!"
+msgstr[1] "Komplet prilagođavanja Ferdinanda će biti dostupan na {{daysCount}} dana, ali zgodne sitnice su tvoje da ih zadržiš!"
+msgstr[2] "Komplet prilagođavanja Ferdinanda će biti dostupan na {{daysCount}} dana, ali zgodne sitnice su tvoje da ih zadržiš!"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "Prošireni komplet prilagođavanja i {{amount}} natpisa"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "Odličan komplet prilagođavanja i {{amount}} natpisa"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "Sjajan komplet prilagođavanja i 2D stil"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "Neverovatan komplet prilagođavanja, komplet 3D dodatka, 2D stil i još drugo!"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "Ova vreća je aktivna"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "Osnovna vreća će ispustiti jednu od sledećih stvari:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "Svaka proširena vrećaće ispustiti jednu od sledećih stvari:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "Svaka odlična vreća će ispustiti jednu od sledećih stvari:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "Svaka sjajna vreća će ispustiti jednu od sledećih stvari:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "Svaka neverovatna vreća će ispustiti jednu od sledećih stvari:"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "Osnovni paket"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "Prošireni paket"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "Odličan paket"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "Izuzetan paket"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "Neverovatan paket"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "Kupi prošireni paket da bi otključao odličan paket."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "Kupi odličan paket da bi otključao izuzetan paket."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "Kupi sjajan paket da otključaš neverovatan paket."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "Kupi prošireni paket"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "Kupi odličan paket"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "Kupi sjajan paket"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "KA ZADACIMA"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "Kupi"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "Otkaži"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "Kupi %(questId)s stvar?"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "Cena:"
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "Ka zadacima"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "Primeni"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "Otkaži"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "Primeni {{@ style (color $color)}}{{percent}} % popust u kreditima{{/}} za {{vehicleIcon}} {{vehicleName}}?"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "Dodeljuje se za završavanje {{@ style (color $color)}}obe{{/}} misije u etapi izazova Prazničnih operacija."
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "Dodeljuje se za završavanje {{@ style (color $color)}}jedne{{/}} od dve misije u izazovu Prazničnih operacija."
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "Sakupi {{missionsAmount}} da majstoriraš izazov Prazničnih operacija!"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "Sakupi da napreduješ kroz izazov Prazničnih operacija."
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "Pečat majstorstva"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "Pečat izazova"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "Razumem!"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "Ka stilu"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "Dobij nagrade za sakupljanje resursa od najboljih prijatelja"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "Nagrada dobijena za sakupljanje resursa od najboljih prijatelja %(whiteSpanish_Open)s%(numberOfRewards)s puta%(whiteSpanish_Close)s"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "ČESTITAMO!"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "KA NAGRADAMA"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s resurs"
+msgstr[1] "%(amount)s resursa"
+msgstr[2] "%(amount)s resursa"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "i"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "Potrebno za {{@ style (color $color)}} nivo {{level}}{{/}}: {{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "Dostigao si maksimalan nivo vašara."
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "Dostigao si maksimalan nivo božićnog drveta."
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "Dostigao si maksimalan nivo instalacije."
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "Uđi u štab, završi misije i Stivove zadatke i dobij nagrade.\n\nDobićeš ekonomske bonuse za završavanje Stivovih zadataka."
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "Poboljšaj vašar da bi povećao nivo praznične atmosfere. Za svaki novi nivo vašara koji dostigneš, otključaćeš nove vašarske slotove i dobićeš ukrase u svakom od njih."
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "Poboljšaj božićnu jelku da bi povećao nivo praznične atmosfere. Za svaki novi nivo božićne jelke koji dostigneš, otključaćeš nove slotove božićne jelke i dobićeš ukrase u svakom od njih (izuzev slotova za boje)."
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "Poboljšaj instalaciju da bi povećao nivo praznične atmosfere. Za svaki novi nivo instalacije koji dostigneš, otključaćeš nove slotove instalacije i dobićeš ukrase u svakom od njih."
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "Upotrebi resurse da završiš zadatke, povećaš nivoe božićnog drveta, instalacije i vašara i obavljaš druge akcije.{{br}}Možeš da sakupiš {{@ style (color $color)}} {{collectAmount}} resurse {{/}}svakog tipa jednom dnevno.{{br}}Ako propustiš jedan ili više dana, moći ćeš da sakupiš {{@ style (color $color)}} {{collectAmountExtra}} resursa{{/}} svakog tipa. Resursi se kompenzuju za samo {{@ style (color $color)}}jedan {{/}}propušten dan."
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "Sakupio si sve resurse dostupne u selu ove godine!{{br}}Pogledaj druge načina da uzmeš još resursa."
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "Vašar"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "Božićna jelka"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "Instalacija"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "Resursi"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "Štab"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "Stivova rezidencija"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "Nivo nije dostignut."
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "Nivo %(currentLvl)s od %(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "Dostupno za kolekciju"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "Sakupljen"
+
+msgid "customizations/inscription"
+msgstr "%(name)s natpis"
+
+msgid "customizations/projectionDecal"
+msgstr "%(name)s nalepnica"
+
+msgid "customizations/style"
+msgstr "%(name)s 2D stil"
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "Razumem!"
+
+msgid "dailyQuests/info/description"
+msgstr "Tokom Prazničnih operacija, dobićeš {{@ style (color $color)}}nasumične{{/}}{{@ style (color $color)}} resurse{{/}}{{@ style (color $color)}} događaja{{/}} za završavanje standardnih i bonus dnevnih misija, pored drugih nagrada. Jedna standardna misija će biti fiksna i dostupna za završavanje svakog dana."
+
+msgid "dailyQuests/info/title"
+msgstr "Nasumični resursi za dnevne misije"
+
+msgid "decorationTypes/air_balloon"
+msgstr "Baloni"
+
+msgid "decorationTypes/attraction"
+msgstr "Vožnja"
+
+msgid "decorationTypes/ball"
+msgstr "Privezak"
+
+msgid "decorationTypes/bridge"
+msgstr "Veliki viadukt"
+
+msgid "decorationTypes/castle"
+msgstr "Nebelburg"
+
+msgid "decorationTypes/color_fir"
+msgstr "Boja"
+
+msgid "decorationTypes/exposition"
+msgstr "Nauka i tehnologija"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "Ringišpil"
+
+msgid "decorationTypes/floor"
+msgstr "Poklon"
+
+msgid "decorationTypes/garland_fair"
+msgstr "Traka: vašar"
+
+msgid "decorationTypes/garland_fir"
+msgstr "Traka: Božićno drvo"
+
+msgid "decorationTypes/garland_installation"
+msgstr "Traka: Instalacija"
+
+msgid "decorationTypes/gift"
+msgstr "Suknja pod jelkom"
+
+msgid "decorationTypes/ground_light"
+msgstr "Malo osvetljenje"
+
+msgid "decorationTypes/hanging"
+msgstr "Privezak"
+
+msgid "decorationTypes/house_decoration"
+msgstr "Kuća"
+
+msgid "decorationTypes/house_lamp"
+msgstr "Malo osvetljenje"
+
+msgid "decorationTypes/kiosk"
+msgstr "Postolje"
+
+msgid "decorationTypes/kitchen"
+msgstr "Kuhinja"
+
+msgid "decorationTypes/pavilion"
+msgstr "Paviljon"
+
+msgid "decorationTypes/pyro"
+msgstr "Pirotehnika"
+
+msgid "decorationTypes/random"
+msgstr "Nasumični tip ukrasa"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "Mačkina činija"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "Mačin šešir"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "Mačkin krevet"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "Mačkina igračka"
+
+msgid "decorationTypes/sculpture"
+msgstr "Skluptura"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "Osvetljenje skluptura"
+
+msgid "decorationTypes/snow_item"
+msgstr "Figure od snega"
+
+msgid "decorationTypes/snowman"
+msgstr "Sneško"
+
+msgid "decorationTypes/street_garland"
+msgstr "Spoljne girlande"
+
+msgid "decorationTypes/table"
+msgstr "Sto"
+
+msgid "decorationTypes/top"
+msgstr "Ukrasni vrh"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "PRIVEZAK"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "SUKNJA POD JELKOM"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "GIRLANDA"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "MALO OSVETLJENJE"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "KUHINJA"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "Slučajni"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "SKLUPTURA"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "OSVETLJENJE SKULPTURA"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "STO"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "UKRASNI VRH"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "DVORIŠNA GIRLANDA"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "Boje ne utiču na nivo praznične atmosfere."
+
+msgid "decorations/tooltip/notaffect"
+msgstr "Ukrasi ne utiču na nivo praznične atmosfere."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "Da bi otključao ovu stvar, kupi prošireni paket."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "Da bi otključao ovu stvar, kupi odličan paket."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "Da bi otključao ovu stvar, kupi sjajan paket."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "Da bi otključao ovu stvar, kupi neverovatan paket."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "Ova iznajmljena stvar će biti dostupna na {{@ style (color $color)}} {{daysCount}} d{{/}}, nakon čega će biti uklonjena sa tvog naloga bez nadoknade."
+msgstr[1] "Ova iznajmljena stvar će biti dostupna na {{@ style (color $color)}} {{daysCount}} d{{/}}, nakon čega će biti uklonjena sa tvog naloga bez nadoknade."
+msgstr[2] "Ova iznajmljena stvar će biti dostupna na {{@ style (color $color)}} {{daysCount}} d{{/}}, nakon čega će biti uklonjena sa tvog naloga bez nadoknade."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "Ova iznajmljena stvar će biti dostupna na {{@ style (color $color)}}manje od 1 d{{/}}, nakon čega će biti uklonjena sa tvog naloga bez nadoknade."
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(decorationType)s od %(setName)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "Dobijeno iz Advent kalendara."
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "Dobijeno iz velikih kutija."
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "Dobijeno za unapređivanje vašara."
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "Dobijeno za unapređivanje božićnog drveta."
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "Dobijeno za unapređivanje instalacije."
+
+msgid "decorations/tooltip/source/guest"
+msgstr "Dobijeno za završavanje određenih Stivovih zadataka."
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "Primljeno iz Ferdinandovih vreća."
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "Može biti dobijen iz Advent kalendara."
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "Može biti dobijen iz velikih kutija i postavljen u odgovarajuće slotove."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "Ova boja može biti dobijena iz Advent kalendara."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "Boje za tvoje božićno drvo mogu biti dobijene iz velikih kutija."
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "Povećaj nivo zone ukrasa da bi otključao nove slotove i dobio ukrase odgovarajuće grupe. Upotrebi Čist smaragd da bi poboljšao vašar."
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "Povećaj nivo zone ukrasa da bi otključao nove slotove i dobio nove ukrase odgovarajuće grupe, osim boja. Upotrebi Kristalni kamen da bi poboljšao božićnu jelku."
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "Može biti dobijena za završavanje određenih Stivovih zadataka."
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "Povećaj nivo zone ukrasa da bi otključao nove slotove i dobio nove ukrase odgovarajuće grupe. Upotrebi Kristalni kamen i Čist smaragd da bi poboljšao instalaciju."
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "Može biti dobijeno iz Ferdinandovih vreća."
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "%(toyName)s Trenutno nedostupno"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "Ukras je trenutno nedostupan"
+
+msgid "dialog/purchase/button/buy"
+msgstr "Kupi"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "Uzmi više kredita"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "Uzmi više zlata"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "Kupovina je trenutno nedostupna zbog tehničkih problema. Pokušaj ponovo kasnije."
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "Kupovina je trenutno nedostupna"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "ka kreditima"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "ka slobodnom iskustvu"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "ka iskustvu posade"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "ka borbenom iskustvu"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "Trajni bonus"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "Bonusi po izboru"
+
+msgid "economicBonuswidget/label/default"
+msgstr "KA ZADACIMA"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "Povećaj nivo praznične atmosfere svog sela za vredne nagrade."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "Povećaj nivo praznične atmosfere svog sela za vredne nagrade."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "Praznična atmosfera"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "Nastavi sa završavanjem misija Prazničnih operacija za još više nagrada!"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "Maksimalna praznična atmosfera"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "Završavaj misije Prazničnih operacija, sakupljaj resurse, i povećaj nivo praznične atmosfere svog sela da dobiješ vredne nagrade, valutu događaja i dnevne bonuse. Možeš da sakupiš resurse u svom i selima svojih najboljih prijatelja, i da ih zaradiš u dnevnim misijama, ili da ih dobiješ iz velikih kutija."
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "Događaj je dostupan za"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "Praznične operacije"
+
+msgid "friends/backLabel"
+msgstr "NA LISTU PRIJATELJA"
+
+msgid "friends/card/collect"
+msgstr "Sakupi resurse od prijatelja"
+
+msgid "friends/card/empty/available"
+msgstr "Označi svog najboljeg prijatelja zvezdom."
+
+msgid "friends/card/empty/cooldown"
+msgstr "Kada jednom vreme stane, moći ćeš da dodaš prijatelje u svoje najbolje prijatelje."
+
+msgid "friends/card/empty/promo/description"
+msgstr "Možeš da sakupiš do %(value)s resursa svakog tipa iz njihovih sela svakog dana."
+
+msgid "friends/card/empty/promo/title"
+msgstr "Dodaj još prijatelja!"
+
+msgid "friends/card/moveToHangar"
+msgstr "Idi na selo prijatelja"
+
+msgid "friends/card/resourcesCollected"
+msgstr "Resursi koje je sakupio tvoj prijatelj"
+
+msgid "friends/card/visited"
+msgstr "Broj poseta tvom selu"
+
+msgid "friends/failure/message"
+msgstr "Greška pri ažuriranju liste sela tvojih prijatelja. Molim uđu u ovu sekciju ponovo ili pokušaj kasnije ako ova greška ostane."
+
+msgid "friends/failure/title"
+msgstr "Greška pri ažuriranju liste"
+
+msgid "friends/glade/welcomeText"
+msgstr "Dobrodošao u {{@ style (color $color)}} {{friendName}}ovo{{/}} selo: {{@ style (color $color)}} {{hangarName}} {{/}}"
+
+msgid "friends/header/best"
+msgstr "Najbolji prijateji: {{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}} / {{total}}"
+
+msgid "friends/header/friends"
+msgstr "Prijatelji: {{amount}}"
+
+msgid "friends/hint"
+msgstr "Označi svoje najbolje prijatelje sa {{icon}}. Možeš da sakupljaš resurse od svakog od njih jednom dnevno i prijatelji neće izgubiti ništa. Lista najboljih prijatelja može biti promenjena."
+
+msgid "friends/info/banner"
+msgstr "Prikazani su samo prijatelji koji su izabrali ime svog sela i učestvuju u Prazničnim operacijama 2027. Osvežavanje tvoje liste prijatelja može da potraje do 30 minuta."
+
+msgid "friends/loading/message"
+msgstr "Ažuriranje liste tvojih prijatelja..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "Ako si uživao igrajući sa igračem, možeš da ga dodaš na listu svojih prijatelja na ekranu sa rezultatima borbe."
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "Možeš da pronađeš igrače slične sebi u klanu da dodaš na svoju listu prijatelja."
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "Prijatelji će ti pomoći da sakupiš do %(value)s resursa svakog tipa svakog dana."
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "Ako voliš da igraš u vodu sa drugim igračem, možeš da ga dodaš na listu prijatelja da ostanete u kontaktu."
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "Možeš da dodaš igrače na listu prijatelja pretragom njihovih nadimaka u igri. Nadimci se nalaze na socijalnim mrežama ili forumima."
+
+msgid "friends/noFriends/title/battle"
+msgstr "Na ekranu sa rezultatima borbe"
+
+msgid "friends/noFriends/title/clan"
+msgstr "U klanovima"
+
+msgid "friends/noFriends/title/common"
+msgstr "Pronađi svoje prijatelje!"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "U vodovima"
+
+msgid "friends/noFriends/title/social"
+msgstr "Sa socijalnih mreža"
+
+msgid "friends/search/backToList"
+msgstr "Povratak na listu"
+
+msgid "friends/search/found"
+msgstr "Pronađeno: {{count}}"
+
+msgid "friends/search/notFound"
+msgstr "Prijatelj sa ovim imenom nije pronađen."
+
+msgid "friends/search/placeholder"
+msgstr "Pretraga za prijateljem"
+
+msgid "friends/title"
+msgstr "Sakupi resurse iz sela prijatelja"
+
+msgid "friends/tooltip/clear"
+msgstr "Obriši"
+
+msgid "friends/tooltip/search"
+msgstr "Pretraga"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "Možeš da sakupiš dodatne resurse od svakog od tvojih najboljih prijatelja jednom dnevno.\n\nOvo neće smanjiti broj resursa koje tvoji prijatelji mogu da sakupe. Tvoja lista najboljih prijatelja može biti promenjena."
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "Možeš da uđeš samo u sela prijatelja koji učestvuju u Prazničnim operacijama.\n\nDa bi učestvovao u ovom događaju, tvoj prijatelj mora da se prijavi u igru i da izabere ime svog sela."
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "Ne možeš da označiš više od {{@ style (color $color)}} {{count}} prijatelja.{{/}}Izbriši jednog od prijatelja da bi označio ovoga."
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "Sakupio si sve resurse iz sela ovog najboljeg prijatelja ove godine."
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "Oznaka može biti uklonjena za {{timer}}"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "Označi prijatelja kao najboljeg prijatelja."
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "Ukloni sa liste najboljih prijatelja."
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "U borbi"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "Oflajn"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "Onlajn"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "Možeš da sakupiš još resursa iz sela ovog prijatelja za {{timer}}"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "Stivovi\nzadaci"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "Izazov\nPrazničnih operacija"
+
+msgid "friendsChallenge/title"
+msgstr "{{@ style (color $color)}} {{friendName}}ov{{/}} napredak u događaju"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "UZMI\nŽETONE"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "UPOTREBI\nŽETONE"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "Idi na kupovinu"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "Postoji mnogo različitih poklona. Srećno!"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "KUPI SA"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "VIŠE ŽETONA, VIŠE POKLONA!"
+
+msgid "giftMachine/error"
+msgstr "Greška"
+
+msgid "giftMachine/errorType"
+msgstr "Greška u završavanju operacije."
+
+msgid "giftMachine/hint"
+msgstr "Dupli klik na crveno dugme ili dupli pritisak na SPACE za preskakanje animacije."
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "Dobij poklone"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "Zaradi žetone"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "Klikni na okruglo crveno dugme"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "KA ZADACIMA"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "Završi sve Stivove zadatke"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "Dostigni {level}&nbsp;nivo praznične atmosfere"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "USLOVI ZA KUPOVINU ŽETONA"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "KA SELU"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "Možeš da dobiješ žetone kao nagradu za zavešavanje misija izazova Prazničnih operacija i povećavanje nivoa praznične atmosfere tvog sela."
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "DOBIJ ŽETONE KAO NAGRADU"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}} Borbe u iznajmljenom vozilu: {{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}} Dani u iznajmljenom vozilu: {{days}}"
+
+msgid "giftMachine/retry"
+msgstr "Klikni na okruglo crveno dugme ponovo."
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "Nastavi"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "Povratak u garažu"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "Pogledaj u garaži"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s Borbi iznajmljivanja: %(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s Dana iznajmljivanja: %(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "Svaki {{icon}} {{@ style (color $color)}}žeton{{/}} ti može dati jednu od ovih stvari sa sledećom verovatnoćom:"
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "Upotrebi žetone da aktiviraš poklon terminal. Dobićeš jedan poklon po žetonu."
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "Možeš da dobiješ žetone kao nagradu za zavešavanje misija izazova Prazničnih operacija i povećavanje nivoa praznične atmosfere tvog sela."
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "Dostupni žetoni"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "Žeton poklon terminala"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "Kupi"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "Otkaži"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "Kupovina je trenutno nedostupna zbog tehničkih problema. Pokušaj ponovo kasnije."
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "Kupovina je trenutno nedostupna"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "Kupovina..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "Greška pri kupovini. Pokušaj ponovo kasnije."
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "Cena: {{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "Kupi {{@ style (color $color)}}{{amount}}{{/}} žeton poklon terminala?"
+msgstr[1] "Kupi {{@ style (color $color)}}{{amount}}{{/}} žetona poklon terminala?"
+msgstr[2] "Kupi {{@ style (color $color)}}{{amount}}{{/}} žetona poklon terminala?"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "Kupi ove rekreacione stvari i možda pronađeš svoju novu omiljenu zabavu."
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "Kupi ovu prazničnu žičaru da učiniš svoje selo još magičnijim."
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "Kupi ovaj vezni ram sa složenim motivom, savršen za opuštanje ove zime."
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "Kupi ovu igračku sneška kao prazničnog druga za tvoje selo."
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "Kupi ovu kutiju ukusnih detalja da kompletiraš bilo koji odevni stil."
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "Kupi ovaj klasični automobil igračku: savršena stvar za punjenje prazničnih čarapa."
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "Kupi ovaj praznični tramvaj da učiniš svoje selo još magičnijim."
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "Kupi ove klasične gradske grickalice da pogoniš dan non stop akcije."
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "Kupi ove alatke za vajanje da kreiraš ledeno hladna umetnička dela."
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "Kupi ova praznična svetla da daš svom selu ugodan sjaj."
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "Kupi ovaj komplet za konstrukciju da napraviš svoju sopstvenu prazničnu minijaturu."
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "Kupi ovaj ringišpil za nenadmašan pogled na tvoje praznično selo."
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "Kupi ovu filmsku kameru da uhvatiš najnezaboravnije momente sezone."
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "Nabavi ovaj set za stend-ap i počni da uvežbavaš svoje najduhovitije kratke šale."
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "Kupi ovaj set vodenih boja i zakorači u sjajni svet umetnosti."
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "Kupi ove osnovne potrepštine za istragu da istražiš potpuno svaku misteriju."
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "Kupi ovu vintidž odeću i lični stereo uređaj kako bi otputovao u prošlost i oživeo uspomene."
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "Kupi ovaj voz igračku da pokreneš svoje selo punom parom napred u praznike."
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "Kupi ovaj komplet za hemiju i pripremi neke eksplozivne eksperimente."
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "Kupi ovu kutiju ukusnih detalja da kompletiraš bilo koji odevni stil."
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "Uspeh! Tvoj gost je dobio željenu stvar."
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "Hobi stvari"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "Žičara"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "Ram za vez"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "Uradi sam sneško"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "Završni dodiri"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "Auto igračka"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "Zimski tramvaj"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "Gradske grickalice"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "Komplet za klesanje leda"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "Praznična svetla"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "Minijaturna zgrada"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "Ringišpil"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "Filmska kamera"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "Stend-ap set"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "Oprema za slikanje"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "Alatke istraživača"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "Stare stvari"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "Voz igračka"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "Komplet za hemiju"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "Završni dodiri"
+
+msgid "hangarNameDialog/accept"
+msgstr "Sačuvaj"
+
+msgid "hangarNameDialog/cancel"
+msgstr "Otkaži"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "Nećeš moći da promeniš ime svog prazničnog sela kasnije. Sačuvaj ovo ime?"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "Nećeš moći da promeniš ime svog prazničnog sela kasnije. Sačuvaj originalno ime?"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "Nasumično"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "Sačuvaj original"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "Sačuvaj novo"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "Nisi promenio ime svog sela"
+
+msgid "hangarNameView/title"
+msgstr "Odaberi i sačuvaj novo ime svog sela ili sačuvaj originalno ime. Ne možeš da promeniš ime kasnije, zato odaberi mudro!"
+
+msgid "hangarNameView/welcome/description"
+msgstr "Ovo je ime tvog sela. Možeš da ga promeniš kasnije."
+
+msgid "hangarNameView/welcome/title"
+msgstr "Dobrodošli!"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "%(name)s natpis"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "Natpisi"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "%(name)s nalepnica"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "Nalepnice"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "%(name)s medalja"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "%(name)s 2D stil"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "%(name)s 3D stil"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "Potpuno završavanje"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "Jedna misija"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "Manje od minuta"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s d %(hours)s s"
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s s %(minutes)s min"
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s min"
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "Sve nagrade su primljene."
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "I još {{count}}"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "DRUGE NAGRADE"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "Odaberi vozilo za kupovinu na popustu."
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "ZAVRŠENI\nZADACI%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "SVI ZADACI\nSE ZAVRŠAVAJU U NIZU"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "ZAVRŠI MISIJE U VOZILIMA IV - XI\nU NASUMIČNIM BORBAMA."
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "Stivovi"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "Praznične operacije"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "Zadaci"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "Izazov"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "Završi zadatke da sakupi ceo komplet stvari za svoje goste i čuješ njihove fascinantne priče!"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "Stivova\nsjajna priča"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "Naši gosti će definitivno uraditi nešto sa stvari koje im daš."
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "Akcija"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "Sjajne priče koje je Stiv uzbuđen da podeli sa tobom."
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "Priča"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "Trajni bonus:"
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}} / {{totalValue}}%"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "Bonusi za odabir:"
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "Kupovina je trenutno nedostupna zbog tehničkih razloga. Radimo na otklanjanju problema. Pokušaj ponovo kasnije."
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "ka kreditima"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "ka slobodnom iskustvu"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "ka iskustvu posade"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "ka borbenom iskustvu"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "Ekonomski bonusi za završavanje ovog zadatka:"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "Bonusi"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "Maksimalan bonus za završavanje %(questsValue)s Stivovih zadataka."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "Samo dva bonusa su aktivna u borbi: Bonus na kredite je uvek aktivan, dok drugi bonus na iskustvo mora biti ručno {{@ style (color $color)}}izabran u garaži{{/}}."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "Odabrani bonus na iskustvo važi za vozila istog nicoa kao nivo praznične atmosfere, kao i na sva vozila nižeg nivoa. Bonsu se ne primenjuje na vozila za iznajmljivanje i na premijum vozila."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "Na X nivou praznične atmosfere, bonusi se takođe primenjuju na vozila XI nivoa."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "Primena bonusa"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "Maksimalan bonus"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "Kupovina je trenutno nedostupna"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "#1: Pronađi svoju strast{{br}}Život je čudna stvar. Nalazimo se na ovom velikom, starom kamenu koji juri kroz svemir. Ništa zapravo nema smisla, a ipak se od nas očekuje da pronađemo neki smisao u tom ludilu.{{br}}Pa, šta onda radimo? E pa, u tome i jeste lepota. Radimo šta god poželimo. Bavimo se sportom. Slikamo. Sakupljamo ploče. Gledamo emisije o stvarnim zločinima i upravljamo virtuelnim tenkovima. Radimo gluposti koje nisu nimalo važne. Ali, ako zbog nečega osećaš da si zaista živ, onda to nije glupost.{{br}}Pronađi ono što ti izmami osmeh na lice i radi to celim svojim srcem. I da, nikada ne dozvoli da ti neko kaže kako nešto nije za tebe."
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "#7: Kreći se sa sezonama{{br}}Ponekad budemo preokupirani našm ozbiljnim ljudskim brigama šta smo zaboravili o svetu oko nas. Umesto da se krećemo sa sezonama, pokušavamo da ih preteknemo. Pokušavamo da uradimo milion stvari od jednom bez zaustavljanja da povratimo dah, čak i kada je napolju hladno i mračno.{{br}}Ali šta životinje rade zimi? One uspore. Ostanu kod kuće i čuvaju energiju. Zar nam to ne govori nešto?{{br}}Ne moramo uvek da žurimo negde. Promena koraka može biti dobra za tebe. Pusti dobar film, Započni prijatan hobi, igraj malo PRazničnih operacija. Neke stvari mogu da sačekaju do proleća."
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "#8: Zadrži svoju smirenost{{br}}Nsaim baš neki superheroj. Nije moj stil. Ali ako postoji jedna stvar koju bih nazvao super moći iz realnog života, to je sposobnost da ostaneš smiren kada svi oko tebe gube glavu. Razumem: mi smo iracionalna stvorenja. Ponekad naše emocije nadvladaju nad nama. Ali ne moraju uvek.{{br}}Sledeći put kada neko izgubi glavu i vrišti na tebe da uradiš nešto, samo udahni duboko. Ne dozvoli da paničiš. Uradi stvari u svom sopstvenom vremenu. Možda će misliti da izgledaš ludo, neka ih. Realnost je da ćeš ti biti najpametniji u sobi."
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "#9: Izrazi se{{br}}Uvek sam poštovao ljude koji imaju svoju sopstvenu priču. Vrstu ljudi koje vidiš kako hodaju ulicom i pomisliš \"Bravo.\"{{br}}Ono što voziš bi trebalo da bude odraz toga, takođe. Tvog unutrašnjeg ja. Treba da kaže nešto o tome ko si i šta si. Previše ti se stvari dešava u mozgu. Budi šašav. Budi neobičan. Stavi luckast stil na svoj tenk. Izrazi se na bilo koji način koji možeš. Ne izvinjavaj se što si takav kakav si.{{br}}Pun si života i ličnosti i individualnosti. Bila bi šteta da drižiš to sve skriveno unutar sebe."
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "#10: Zapamti svoje korene{{br}}Možeš da biraš puno stvari u životu. Tvoje prijatelje, tvoj posao, filmove koje želiš da gledaš i igre da igraš. Ali ne možeš da biraš odakle si. I voleo to ili ne, možeš da napustiš svoj dom ali tvoj dom nikada potpuno ne napušta tebe.{{br}}Nosiš to mesto sa sobom gde god da ideš. Bićeš da drugoj strani sveta i pronaći ćeš glupave sitnice koje te podsećaju na njega: miris sveže kafe iz radnje na uglu, pekaru koja prodaje glazirane krofne, gomilu novina pored kioska na trotoaru.{{br}}Gde god da si, ne zaboravi odakle si došao."
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "#11: Izgradi svoju budućnost{{br}}Gde vidiš sebe pet godina od sada? TO je grozno pitanje, znam. Pitanje kakvo mogu da ti postave na intervjuu za posao za koji nisi čak siguran da ga hoćeš. Ali moraš da se suočiš sa njim s vremena na vreme. Odluke koje donosimo danas oblikuju šta ćemo postati kasnije.{{br}}Ne moj da se fokusiraš na to da uradiš sve kako treba iz prve, izludećeš sebe. Ali poslušaj nekoga ko je glumio likove koji su doneli gomilu upitnih izbora u životu: Moraćeš da živiš sa budućim sobom. Mogao bi da pokušaš da ga napraviš nekim sa kojim ćeš se slagati."
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "#12: Režiraj film svog života{{br}}Voliš filmove? Odlično, i ti si u jednom. Samo u ovom filmu, nema scenarija za tebe da ga pratiš i nema montažera da iseče delove koje ne voliš.{{br}}Zato moraš da improvizuješ. Neće uvek biti lepo ili udobno. Završićeš sa mešavinom žanrova: malo akcije ovde, crtica komedije tamo. Nadajmo se i malo romanse, takođe.{{br}}Ali ne zaboravi da imaš kreativnu kontrolu nad ovim. Zaplet je postao dosadan? Ubaci obrt, pokreni ga u drugom pravcu. Ovde ti donosiš odluke. Ima novog materijala gde god da se okreneš. Sve što treba da uradiš je da ga pratiš."
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "#2: Uloži sve što imaš{{br}}Vidi, ako želiš da postaneš zaista dobar u nečemu, moraš biti pomalo lud. Moraš biti opsednut time i posvetiti se svakom, pa i najsitnijem detalju. Vidiš sebe kao stend-ap komičara? Vežbaj taj nastup sve dok ne budeš mogao da ga izvedeš čak i u snu. Voliš tenkove? Baci se na Inspektor oklopa i udubi se u sve te uglove normale oklopa.{{br}}Šalim se samo napola. Sve, naravno, treba da bude u umerenim granicama. Ali upravo su tvoja interesovanja ono što te čini onim što jesi. Zašto ih onda ne bi prigrlio u potpunosti? Što ponosnije pokazuješ svoje strasti, to ćeš više dobiti od njih."
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "#3 Ne propusti detalje{{br}}Nismo svi predodređeni da budemo voditelji emisija o pravom kriminalu ili privatni detektivi koji rade na deceniju starim slučajevima. Ne govorim ti da uzmeš lupu i beležnicu i počneš da uskačeš u zečije rupe teorije zavera.{{br}}Ali nikada nije loša ideja da se upotrebi metodičan pristup stvarima. Da se uspori i obrati više pažnje na detalje koje bi inače prevideo. Da, čak i u borbi. Drži oči otvorene i odmeri sve dokaze pre nego što izvedeš previše zaključaka. Možda se Iznenadiš šta ćeš otkriti."
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "#4: Ostani mlad u duši{{br}}Svi mi starimo, hteli to ili ne. Ali starenje ne znači da moraš postati star. Stvari u kojima smo uživali kao deca čine tako važan deo naše životne priče da bi bila šteta jednostavno ih odbaciti. Zašto bismo izgubili vezu sa svojim unutrašnjim detetom?{{br}}Mislim da ne bi trebalo. Ne postoji vremensko ograničenje za to da budete svoji. Radi ono što voliš, oblači se kako želiš. Vrati se starim hobijima i isprobaj stvari koje nikada ranije nisi probao. Ne plaši se da ćeš možda delovati pomalo smešno.{{br}}Ako ti neko kaže da se ponašaš u skladu sa svojim godinama, slobodno ga pošalji dođavola. U svakom slučaju, ti ćeš se mnogo bolje zabaviti od njega."
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "#5 Ne prestaj sa eksperimentisanjem{{br}}Zanimljivo je kako smo svi naučnici dok smo deca, zar ne? Oni kućni kompleti za hemiju su bili savršen izlaz za našu prirodnu radoznalost. Šta će se desiti ako pomešam to i to? Šta mogu da uradim da ova stvar eksplodira?{{br}}Kako postajemo stariji, dozvoljavamo sebi da izgubimo taj osećaj čuđenja i žeđi za znanjem. Ali šta ako ne dozvolimo?{{br}}Ne kažem da moraš da postaneš ludi naučnik i pokreneš bio laboratoriju u svojoj garaži. Samo drži svoj um radoznalim i svoje srce otvorenim. Život postane mnogo zabavniji kada na počneš na svaki dan da gledaš kao na šansu da naučiš nešto novo."
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "#6 Poštuj svoje odgovornosti{{br}}Radi šta voliš, i radi ga puno. Ali zapamti da, na žalost, život ne može da bude zabava i igre svo vreme. Ima stvari koji moraju da budu prioritet, važnih odluka koje moraš da napraviš.{{br}}Videćeš da u tome pomaže da izgledaš u skladu sa tim. Lepo odelo, solidan ručni sat. Cvet u reveru za malo otmenosti. Sve to ti daje samopouzdanja koje ti treba da se izboriš sa svim što život baca na tebe.{{br}}Samo drži stvari balansiranim. Budi luckast, igraj igre, uživaj u jednostavnim stvarima. Ali znaj kada da odložiš kontroler i uozbiljiš se takođe."
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "Završi Stivove zadatke da otključaš priču."
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "Sledeće nagrade:"
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "Novi par misija će biti dostupan svakog dana."
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "Nagrade će biti otkrivene kada su misije dostupne."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "Odaberi izučivo vozilo {{@ style (color $color)}}{{level}} {{/}}nivoa da na njega primeniš {{@ style (color $color)}}{{discount}} {{/}}popust u kreditima."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "Cena vozila u kreditima je smanjena za {{@ style (color $color)}}{{discount}}{{/}}."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "Odaberi izučivo vozilo {{@ style (color $color)}}{{level}} {{/}}nivoa da na njega primeniš {{@ style (color $color)}}{{discount}} {{/}}popust u kreditima."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "Primenjeni popust je trajan."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "Odaberi vozilo za popust"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "Primenjen popust: {{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "{{discount}} popusta na vozila {{tier}} nivoa"
+
+msgid "infoPage/description"
+msgstr "Praznični događaj u igri će se održati od {{fromDate}} do {{toDate}}. Sakupi resurse da ukrasiš i unaprediš svoje ušuškano selo, završi dnevne misije i Stivove zadatke da bi dobio brojne vredne nagrade, povećaj svoje ekonomske bonuse i poseti sela svojih prijatelja."
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "Svaka velika kutija može da sadrži premijum vozila, 3D stilove, 3D dodatke ili druge vredne nagrade. Takođe te snabdevaju zlatom i resursima kao poklonom."
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "Svaka velika kutija može da sadrži premijum vozila, 3D stilove, 3D dodatke ili druge vredne nagrade. Velike kutije ti takođe daju resurse kao poklon i neke druge korisne stvari."
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "Zaradi resurse završavajući dnevne misije ili sakupljajući ih iz svog sela i sela tvojih najboljih prijatelja. Resursi takođe mogu da ispadnu iz velikih kutija."
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "Resursi se mogu upotrebiti za razne stvari, uključujući poboljšanje tvog sela, završavanje zadataka od tvojih gostiju i dobijanje ekonomskih bonusa."
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "Otvori velike kutije i dobij vredne nagrade"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "Dobij resurse iz raznih izvora"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "Upotrebi prazničnu valutu: resurse"
+
+msgid "infoPage/toBuy"
+msgstr "Idi na kupovinu"
+
+msgid "infoPage/toPortal"
+msgstr "Detalji događaja"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "Idi na događaj"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "Ka terminalu"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "Ka prodavnici"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "Ka nagradama"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "Ka Mački"
+
+msgid "levelUpView/additionalRewards"
+msgstr "Takođe si dobio:"
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "NIVO PRAZNIČNE ATMOSFERE JE POVEĆAN!"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "MAKSIMALAN NIVO!"
+
+msgid "levelUpView/level"
+msgstr "NIVO %(level)s"
+
+msgid "levelUpView/okButton/default"
+msgstr "Razumem!"
+
+msgid "levelUpView/okButton/level1"
+msgstr "Ka garaži"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "I još %(count)s"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "Mesto za vozilo Prazničnih operacija {level} nivoa je primljeno"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "Prodavnica Prazničnih operacija je otključana!"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "Završavaj Ferdinandove misije da bi zaradio vredne nagrade i kupi Ferdinandove pakete da bi dobio još bolje potrepštine i specijalne poklone od tvog mačkastog prijatelja."
+
+msgid "levelUpView/rewards/level"
+msgstr "NIVO %(level)s"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "Ferdinand Mačka"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "POKLONI ZA {{level}}"
+
+msgid "levelUpView/rewards/title"
+msgstr "ČESTITAMO!"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "Povećaj nivo praznične atmosfere poboljšavajući božićno drvo, vašar i instalaciju u svom selu. Da bi to uradio upotrebi resurse poput kristalnog kamena i čistog smaragda."
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "Nivo praznične atmosfere nije dostignut"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "Regrutuj"
+
+msgid "levelsRewards/tankWoman"
+msgstr "Ženski član posade"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "Vozila Prazničnih operacija"
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)sx%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "x%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "Specijalan status naloga koji ti daje\nviše kredita i iskustva, kao i\ndodatne opcije."
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "Dana WoT Premium naloga: %(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "Konvertuj resurse koje imaš u one koji ti trebaju."
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "Pretvarač resursa"
+
+msgid "marketplace/banner"
+msgstr "Nema ograničenja na kupovinu paketa. Pogledaj ponovo komplete iz prethodnih godina i uzmi dodatne kopije svojih omiljenih elemenata prilagođavanja!"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "Kupi «%(name)s»?"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "Kupi"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "Otkaži"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "Ukupno:"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "Kupovina je trenutno nedostupna zbog tehničkih problema. Pokušaj ponovo kasnije."
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "Kupovina je trenutno nedostupna"
+
+msgid "marketplace/kit/button/buy"
+msgstr "Kupi"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "Ka stilu"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "Nagrade za povećavanje nivoa praznične atmosfere u %(year)s. Ovaj paket može da sadrži stil.\n\nPrimenjeni popust prilikom prve kupovine zavisi od nivoa praznične atmosfere dostignutog u Prazničnim operacijama %(year)s (osim I nivoa)."
+
+msgid "marketplace/kit/description/Bro"
+msgstr "Nagrade za sakupljanje resursa u selima najboljih prijatelja u %(year)s. Ovaj paket može da sadrži stil, nalepnicu i natpise.\n\nPrimenjen popust prilikom prve kupovine zavisi od broja nagrada primljenih ranije."
+
+msgid "marketplace/kit/description/Cat"
+msgstr "Nagrade za završavanje zadataka Redšajr Mačke u %(year)s. Ovaj paket može da sadrži stilove, nalepnice i natpise.\n\nPrimenjeni popust prilikom prve kupovine zavisi od broja već primljenih nagrada."
+
+msgid "marketplace/kit/description/Dog"
+msgstr "Nagrade za otvaranje Čefijevih vreća u Prazničnim operacijama %(year)s. Ovaj paket može da sadrži 2D stil, nalepnicu i natpise.\n\nPrimenjen popust prilikom prve kupovine zavisi od broja nagrada primljenih ranije."
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "Nagrade za sakupljanje resursa u selima najboljih prijatelja u %(year)s. Ovaj paket može da sadrži stil, nalepnicu i natpise.\n\nPrimenjen popust zavisi od broja nagrada primljenih ranije."
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "Nagrade za napredak kroz prazničnu poštu %(year)s. Ovaj paket može da sadrži stilove, nalepnice, i natpise.\n\nPrimenjeni popust prilikom prve kupovine zavisi od broja ranije primljenih nagrada."
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "Nagrada iznenađenja u Prazničnim operacijama %(year)s. Sadrži 2D stil."
+
+msgid "marketplace/kit/description/default"
+msgstr "Nagrade za završavanje kolekcije iz %(year)s. Ovaj paket može da sadrži stilove, nalepnice, ambleme i natpise.\n\nPrimenjen popust prilikom prve kupovine zavisi od broja ranije primljenih nagrada."
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "Paket stila Kutija ukrasa"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "Paket stila Čokoladni poklon"
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "Paket stila Zabavan sneg"
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "Praznici su tu"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "Paket stila Maniri čoveka čine"
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "Paket stila Iz dubina"
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "Noć igre"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "Paket stila Opuštena šapa"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "Paket stila Kutija mačaka"
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "Paket stila Pufnica"
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "Test grabljenja"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "Paket stila Kaljeno staklo"
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "Paket stila Oklop ukrasnog kolača"
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "Paket stila \"G, FIS, E, D, C, H, A, G\""
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "Paket stila Toplotno - izolovani oklop"
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "Paket stila Na straži"
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "Paket stila Dobar dečko"
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "Vreća kostiju"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "Paket stila Teški poklon"
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "Paket stila Mandarino"
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "Paket stila Karton rođenja"
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "Paket stila Robo kamo"
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "Paket stila Napred u detinjstvo"
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "Paket stila Neprikosnoven, BRATaš"
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "Nalepnica Ukras božićnog drveta"
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "Nalepnica Neobuzdana radost"
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "Nalepnica Zemlja čuda"
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "Paket stila Tenkovski as"
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "Paket stila Ćilim šara"
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "Paket stila Zrnasti oklop"
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "Paket stila Citrus"
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "Paket stila Svetlucava noć"
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "Paket stila Sakura pupoljak"
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "Paketa stila Pandamagično"
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "Paket stila Veličanklopno"
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "Paket stila Kreni ka Božiću"
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "Paket stila Praznično slavlje"
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "Savršeno upakovano"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "Paket stila Kineska nova godina"
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "Paket stila Moderan božić"
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "Paket stila Sovjetska nova godina"
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "Paket stila Tradicionalni božić"
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "PRIMLJENO"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "Za kupovinu potreban je {{level}} \nnivo praznične atmosfere"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "METOD KUPOVINE"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "SADRŽAJ PAKETA"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "CENA"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "Napredak praznične atmosfere 2023"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "Napredak praznične atmosfere 2024"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "Napredak praznične atmosfere 2025"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "Napredak praznične atmosfere 2026"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "Napredak najboljih prijatelja 2024"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "Napredak najboljih prijatelja 2025"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "Napredak najboljih prijatelja 2026"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "Zadaci Redšajr Mačke 2023"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "Zadaci Redšajr Mačke 2024"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "Zadaci Redšajr Mačke 2025"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "Zadaci Redšajr Mačke 2026"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "Album božićne kolekcije 2019"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "Album božićne kolekcije 2020"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "Album božićne kolekcije 2021"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "Album božićne kolekcije 2022"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "Čefijeve misije 2024"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "Čefijeve misije 2025"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "Čefijeve misije 2026"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "Album magične kolekcije 2019"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "Album magične kolekcije 2020"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "Album magične kolekcije 2021"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "Album magične kolekcije 2022"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "Napredak najboljih prijatelja 2023"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "Sistem davanja poklona 2022"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "Album velikih ukrasa 2020"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "Album velikih ukrasa 2021"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "Album velikih ukrasa 2022"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "Album novogodišnje kolekcije 2019"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "Album novogodišnje kolekcije 2020"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "Album novogodišnje kolekcije 2021"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "Album novogodišnje kolekcije 2022"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "Album lunarne kolekcije 2019"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "Album lunarne kolekcije 2020"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "Album lunarne kolekcije 2021"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "Album lunarne kolekcije 2022"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "Božićni specijalni poklon 2024"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "Božićni specijalni poklon 2025"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "Božićni specijalni poklon 2026"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "Album kolekcije kineske nove godine 2018"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "Album kolekcije modernog božića 2018"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "Album kolekcije sovjetske nove godine 2018"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "Album kolekcije tradicionalnog božića 2018"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "Paket nije primljen"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "Dostigni {level} nivo praznične atmosfere da bi dobio pristup kupovini."
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "Napredak praznične atmosfere"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "Napredak najboljih prijatelja"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "Zadaci Redšajr Mačke"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "Album božićne kolekcije"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "Čefijeve misije"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "Album magične kolekcije"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "Napredak najboljih prijatelja"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "Sistem davanja poklona"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "Album velikih ukrasa"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "Album novogodišnje kolekcije"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "Album lunarne kolekcije"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "Božićni specijalni poklon"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "Album kolekcije kineske nove godine"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "Album kolekcije modernog božića"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "Album kolekcije sovjetske nove godine"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "Album kolekcije tradicionalnog božića"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "Nivo praznične atmosfere dostignut u Prazničnim operacijama {{year}}: {{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "{{collectionName}} {{collectionYear}} primljene nagrade: {{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "Ovo vozilo zahteva popravku."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "Prilagođavanje izabranog vozila nije dostupno."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "Nedostupno"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "Ovo vozilo je u borbi."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "Ovo vozilo je u taktičkoj jedinici."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "Nema pogodnih vozila."
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "Nema dovoljno resursa"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "Potrebno:"
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "Sakupi resurse iz svog sela i iz sela tvojih najboljih prijatelja, zaradi ih u borbi i dobij ih u velikim kutijama."
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "Nagrade za kolekcije iz 2021."
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "Nagrade za kolekcije i nagrade praznične pošte iz 2022."
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "Nagrade za završavanje napredaka događaja i sakupljanje resursa od tvojih prijatelja u Prazničnim operacijama 2023."
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "Nagrade za završavanje napredaka događaja i sakupljanje resursa od tvojih prijatelja u Prazničnim operacijama 2024."
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "Nagrade za završavanje napredaka događaja i sakupljanje resursa od tvojih prijatelja u Prazničnim operacijama 2025."
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "Nagrade za završavanje napredaka događaja i sakupljanje resursa od tvojih prijatelja u Prazničnim operacijama 2026."
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "Nagrade za kolekcije od 2018-2021."
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "Dostupno igračima koji dostignu {level} nivo praznične atmosfere tokom događaja Praznične operacije."
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "Možeš da upotrebiš resurse da kupiš nagrade iz prethodnih događaja u prodavnici Prazničnih operacija."
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "Specijalne stvari u prodavnici Prazničnih operacija"
+
+msgid "masteryProgression/counter/title"
+msgstr "MAJSTORSTVO"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "Sakupi {{tokens}} pečat majstorstva za {{discount}}% popusta na nagradu majstorstva."
+msgstr[1] "Sakupi {{tokens}} pečata majstorstva za {{discount}}% popusta na nagradu majstorstva."
+msgstr[2] "Sakupi {{tokens}} pečata majstorstva za {{discount}}% popusta na nagradu majstorstva."
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "Sakupi {{tokens}} pečat majstorstva za da dobiješ nagradu majstorstva besplatno."
+msgstr[1] "Sakupi {{tokens}} pečata majstorstva za da dobiješ nagradu majstorstva besplatno"
+msgstr[2] "Sakupi {{tokens}} pečata majstorstva za da dobiješ nagradu majstorstva besplatno"
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "-{{discount}}% popust"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "Popust"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "Detalji"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "Čafi mora da bude u tvom selu pre nego što možeš da ga otključaš kao ljubimca.\n\nPoboljšaj božićnu jelku, vašar i instalaciju u svom selu i dostigni II nivo praznične atmosfere."
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "Čafi je na putu"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "Freya"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "Posedovano"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "Potvrdno!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "Otkaži"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "Uzmi više zlata"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "Pregled u kućici"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "Kupi"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "Ljubimci ti se ne pridružuju u borbi, ali donose pomalo ličnosti u tvoju garažu i daju korisne ekonomske bonuse. Haski daje +10% na borbeno iskustvo u svakoj borbi, do 10 puta dnevno."
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "Sakupi {{masterySealsForDiscount}} pečata majstorstva za popust na tvoju kupovinu, ili {{masterySealsCountForFree}} pečata majstorstva da dobiješ ljubimca potpuno besplatno. Tvo ljubimac će ostati u tvojoj garaži zauvek, čak i kada se događaj završi."
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "Sakupi {{masterySealsForDiscount}} pečata majstorstva za popust na tvoju kupovinu, ili {{masterySealsCountForFree}} pečata majstorstva da dobiješ stil potpuno besplatno."
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "Sakupi {{masterySealsForDiscount}} pečata majstorstva za popust na tvoju kupovinu, ili {{masterySealsCountForFree}} pečata majstorstva da dobiješ vozilo potpuno besplatno."
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "Haski"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "Sakupi pečate majstorstva"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "Nagrada majstorstva"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "Novi ljubimac za tvoju garažu"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "Kupovina je trenutno nedostupna zbog tehničkih problema. Pokušaj ponovo kasnije."
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "Kupovina je trenutno nedostupna"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "Nazad na vašar"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "Povratak na božićno drvo"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "Povratak na instalaciju"
+
+msgid "maxLevelReached/description"
+msgstr "Kao nagradu dobio si ukrase za svoje selo. Oni prave udobnu atmosferu i ostaće u tvom selu do kraja događaja."
+
+msgid "maxLevelReached/title/Fair"
+msgstr "Nivo vašara je povećan na %(level)s. Dobio si %(toysCount)s ukrasa i jedan deo scene."
+
+msgid "maxLevelReached/title/Fir"
+msgstr "Nivo božićnog drveta je povećan na %(level)s. Dobio si %(toysCount)s ukrasa i jedan deo scene."
+
+msgid "maxLevelReached/title/Installation"
+msgstr "Nivo instalacije je povećan na %(level)s. Dobio si %(toysCount)s ukrasa i jedan deo scene."
+
+msgid "menu/backToFriendsList"
+msgstr "NA LISTU PRIJATELJA"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "Klikni da se vratiš na listu prijatleja"
+
+msgid "menu/close"
+msgstr "U GARAŽU"
+
+msgid "menu/closeTooltip"
+msgstr "Povratak u garažu"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "Procenti dropova"
+
+msgid "messages/quotes"
+msgstr "«%(text)s»"
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "Ime sela tvog prijatelja."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "Prijatelji koji posete tvoje selo će videti njegovo jedinstveno ime tokom celog događaja."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "Ime tvog sela"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "Nivo praznične atmosfere u selu tvog prijatelja."
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "Ka eksterijeru"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "Ka garaži"
+
+msgid "notification/attached3D/description"
+msgstr "Pogledaj sekciju 3D dodataka u eksterijeru."
+
+msgid "notification/attached3D/subtitle"
+msgstr "%(rarity)s 3D DODATAK"
+
+msgid "notification/cityNameChanged"
+msgstr "Ime sela je sačuvano."
+
+msgid "notification/cityNameChanged/error"
+msgstr "Nije moguće sačuvati ime sela. Pokušaj ponovo kasnije."
+
+msgid "notification/cityNameChanged/header"
+msgstr "Čestitamo!"
+
+msgid "notification/finish"
+msgstr "Praznične operacije su gotove. Hvala ti što si učestvovao i vidimo se na bojištu!"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "Resursi sakupljeni iz %(friendName)s!"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "Greška u završavanju operacije."
+
+msgid "notification/friendService/disabled"
+msgstr "Sekcija sa prijateljima je nedostupna iz tehničkih razloga."
+
+msgid "notification/friendService/requestError"
+msgstr "Greška u završavanju operacije."
+
+msgid "notification/fullCityName"
+msgstr "%(description)s%(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "Sada možeš da kupiš žetone poklon terminala."
+
+msgid "notification/giftMachine/available/button"
+msgstr "Ka terminalu"
+
+msgid "notification/giftMachine/available/header"
+msgstr "Čestitamo!"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "Dostignut nivo praznične atmosfere: %(level)s od %(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "Nagrada je primljena!"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "Operacije sa kutijama su trenutno suspendovane."
+
+msgid "notification/lootBox/suspend/header"
+msgstr "Pažnja!"
+
+msgid "notification/marketplace/available/body"
+msgstr "Stvari su dostupne za kupovinu u prodavnici Prazničnih operacija."
+
+msgid "notification/marketplace/available/button"
+msgstr "Idi na Prodavnicu"
+
+msgid "notification/marketplace/available/header"
+msgstr "Čestitamo!"
+
+msgid "notification/piggyBank/button/default"
+msgstr "Razumem!"
+
+msgid "notification/piggyBank/button/style"
+msgstr "Ka stilu"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "Ka prijateljima"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "Nagrade za najbolje prijatelje je primljena!"
+
+msgid "notification/piggyBank/title/single"
+msgstr "%(reward)s primljeno!"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "Ka prijateljima"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "Sakupi resurse"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "Ka resursima"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "Dodaj prijatelje i oni će podeliti resurse sa tobom!"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "Propustio si dan, zato se postaraj da sakupiš više resursa danas!"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "Hoćeš da dobiješ do {{@ style (color $color)}} {{resourcesCount}} resursa{{/}} svakog tipa svaki dan?"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "Sakupi {{@ style (color $color)}} {{resourcesCount}} resursa{{/}} svakog tipa od {{@ style (color $color)}}{{friendName}}!{{/}}"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "Sakupi {{@ style (color $color)}} {{resourcesCount}}{{/}} resursa svakog tipa!"
+
+msgid "notification/resume"
+msgstr "Praznične operacije su nastavljene."
+
+msgid "notification/rewardsReminder"
+msgstr "Imaš neke ne upotrebljene nagrade. Nemoj da zaboraviš da ih aktiviraš do sredine marta!"
+
+msgid "notification/suspend"
+msgstr "Praznične operacije su privremeno suspendovane."
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "I %(amount)s više"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "Idi na događaj"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "Dostignut nivo praznične atmosfere: {{@ style (color $color)}}{{level}}{{/}} od {{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "Sve misije izazova Prazničnih operacija su završene"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "Završeno misija Prazničnih operacija: {{@ style (color $color)}}{{completedAssignments}}{{/}} od {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "%(rarity)s 3D DODATAK"
+
+msgid "notifications/challenge/label/discount"
+msgstr "Popust na vozilo %(level)s nivoa"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "Svi {{guestName}} zadaci su završeni!"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "Stivovi"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "{{guestName}} zadataka završeno: {{@ style (color $color)}}{{completedAssignments}}{{/}} od {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "Na kutije"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "Božiće kutije su primljene!"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "Magične kutije su primljene!"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "Novogodišnje kutije su primljene!"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "Lunarne kutije su primljene!"
+
+msgid "notifications/mastery/title"
+msgstr "Izazov Prazničnih operacija je završen za majstorstvo"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "Ferdinandove misije {{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "Završeno: {{@ style (color $color)}}{{current}}{{/}} / {{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "Uživaj u svom poklonu: 3D dodaci i drugo"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "Uživaj u poklonu: %(amount)s \"%(itemName)s\" natpisa je primljeno"
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "Uživaj u poklonu: %(amount)s \"%(itemName)s\" nalepnica je primljeno"
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "Uživaj u poklonu: \"%(itemName)s\" 2D stil je primljen"
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "Ka Ferdinandu"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "Kupi pakete da bi dobio poboljšane nagrade i stvari za Ferdinanda."
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "Ferdinand je stigao, kakvo iznenađenje za tebe!"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "Dostupni žetoni"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "Razmeni žetone za nagrade u specijalnom poklon terminalu."
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "Zaradi žetone završavajući misije izazova Prazničnih operacija ili dostizanjem određenih nivoa praznične atmosfere. Žetoni se koriste za aktiviranje poklon terminala."
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "Poklon terminal"
+
+msgid "percentageValue/default"
+msgstr "%(value)s%"
+
+msgid "percentageValue/withMinus"
+msgstr "-{{value}}%"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s%"
+
+msgid "petRewardView/buttonAccept"
+msgstr "Razumem!"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "Idi u kućicu"
+
+msgid "petRewardView/rewardDescription"
+msgstr "{{petName}} će doneti malo života u tvoju garažu između borbi.\nDobij dodatne nagrade i pristup jedinstvenim događajima!"
+
+msgid "petRewardView/title"
+msgstr "{{petName}} je tu da ostane!"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "IZAZOV PRAZNIČNIH OPERACIJA"
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "MISIJA IZAZOVA JE ZAVRŠENA"
+
+msgid "progress/default"
+msgstr "{{value}} / {{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "Idi na izazov"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "Kupi"
+
+msgid "promoInfo/text"
+msgstr "Završi misije izazova Prazničnih operacija da zaradiš {{petName}} kao trajni dodatak za svoju garažu besplatno ili kupi ovog četvoronožnog prijatelja za zlato. {{petName}} će ostati sa tobom čak i pošto se događaj završi."
+
+msgid "promoInfo/title"
+msgstr "Kako se dobija"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "Upotrebi žetone da aktiviraš poklon terminal. Dobićeš jedan poklon po žetonu."
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "Ekonomski bonusi"
+
+msgid "randomResourceTooltip/description"
+msgstr "Upotrebi resurse da završiš zadatke od svojih gostiju, povećaš nivoe božićnog drveta, instalacije i vašara i obavljaš druge akcije."
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "{{@ style (color $color)}} {{value}} stvari {{/}} jednog od sledećih resursa:"
+
+msgid "randomResourceTooltip/title"
+msgstr "Nasumičan resurs"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "Primenjuje se na celu posadu. Prilikom čitanja knjiga posade daje svakom članu posade 20.000 iskustva. Može da se dobije završavanjem misija i učestvovanjem u događajima igre."
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "Direktive su aktivne tokom jedne borbe. Poboljšavaju izučene veštine ili aktiviraju one koje nisu izučene još uvek."
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "Primenjuje se na celu posadu. Prilikom čitanja knjiga posade daje svakom članu posade 100.000 iskustva. Može da se dobije učestvovanjem u događajima igre."
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "Direktive poboljšavaju efekat opreme montirane na vozilo tokom jedne borbe."
+
+msgid "randomReward/description/randomHOToy"
+msgstr "Ukrasi ne utiču na prazničnu atmosferu. Ostaće sa tobom dok se događaj ne završi i učiniti tvoje selo lepim i udobnijim."
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "Dobij nasumičnu trening knjižicu za treniranje svojih članova posade brže"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "Dobij nasumične direktive posade"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "Dobij nasumičnu trening vodič za svoje članove posade brže"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "Dobij nasumične direktive opreme"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "Dobij nasumičan ukras za božićno drvo, vašar ili instalaciju"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "Nasumična trenažna knjižica"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "Nasumične direktrive posade"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "Nasumičan trening vodič"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "Nasumične direktive opreme"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "Nasumičan ukras"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "Topli ćilibar"
+
+msgid "resource/type/ny_crystal"
+msgstr "Kristalni kamen"
+
+msgid "resource/type/ny_emerald"
+msgstr "Čist smaragd"
+
+msgid "resource/type/ny_iron"
+msgstr "Meteorsko gvožđe"
+
+msgid "resourceBox/label/multiple"
+msgstr "PREUZMI NAGRADE"
+
+msgid "resourceBox/label/single"
+msgstr "PREUZMI NAGRADU"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "Sve nagrade su primljene."
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "Možeš da sakupiš resurse od svakog od tvojih %(friendsCount)s najboljih prijatelja jednom dnevno. Ovo neće smanjiti broj resursa koji oni mogu da sakupe u svojim selima."
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "Sakupljanje resursa"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "Klikni da pogledaš nagrade"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "Možeš da pogledaš nagrade kada sakupljaš resurse u selima svojih najboljih prijatelja."
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "Nagrada za sakupljanje resursa od najboljih prijatelja"
+
+msgid "resourceCollector/button/collect"
+msgstr "Sakupi resurse"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "Označi kao najboljeg prijatelja"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "Ka prijateljima"
+
+msgid "resourceCollector/status/Available"
+msgstr "Sakupi {{@ style (color $color)}} {{collectAmount}} resursa{{/}} svakog tipa iz sela tvog prijatelja svaki dan!"
+
+msgid "resourceCollector/status/Finished"
+msgstr "Sakupio si sve resurse iz sela svojih najboljih prijatelja ove godine! Proveri druge načine da dobiješ još više resursa."
+
+msgid "resourceCollector/status/Limit"
+msgstr "Već imaš {{@ style (color $color)}}dva najbolja prijatelja{{/}}. Da sakupiš resurse od ovog prijatelja, označi ga kao najboljeg prijatelja na tvojoj listi prijatelja."
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "Prešao si limit {{@ style (color $color)}}najboljih prijatelja{{/}} od kojih možep da sakupiš dodatne resurse. Možeš da promeniš svoj odabir u listi prijatelja za {{icon}} {{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "Da sakupiš {{@ style (color $color)}} {{collectAmount}} resursa{{/}} svakog tipa svaki dan iz sela ovog prijatelja, označi ga kao {{@ style (color $color)}}najboljeg prijatelja.{{/}}"
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{icon}} Možeš da sakupiš {{@ style (color $color)}} {{collectAmount}} resursa{{/}} svakog tipa iz sela najboljeg prijatelja za{{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/available"
+msgstr "Sakupi {{@ style (color $color)}} {{collectAmount}} resursa {{/}}svakog tipa!"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}}Propušteni dani sakupljanja: {{skippedDays}}. Danas, možeš da sakupiš svoju dnevnu količinu od {{@ style (color $color)}} {{collectAmount}} resursa {{/}}i dodatnih {{@ style (color $color)}} {{collectAmountExtra}} resursa {{/}}svakog tipa!"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{icon}} Možeš da sakupiš {{@ style (color $color)}} {{collectAmount}} resursa {{/}}svakog tipa za {{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/finished"
+msgstr "Sakupio si sve resurse dostupne u selu ove godine! Pogledaj druge načina da uzmeš još resursa."
+
+msgid "resourceCollector/status/note"
+msgstr "Ovo neće smanjiti broj resursa koje tvoj prijatelj može da sakupi."
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "Možeš da sakupiš {{@ style (color $color)}} {{collectAmount}} resursa{{/}} svakog tipa jednom dnevno.{{br}}Ako propustiš jedan ili više dana, moći ćeš da sakupiš {{@ style (color $color)}} {{collectAmountExtra}} resursa{{/}} svakog tipa sledeći put.{{br}}Resursi se kompenzuju za samo {{@ style (color $color)}}jedan{{/}} propušten dan."
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "Propustio si jedan ili više dana i nisi sakupio resurse. Danas, možeš da sakupiš {{@ style (color $color)}} {{collectAmountExtra}} resursa{{/}} svakog tipa.{{br}}Regularan broj po danu: {{@ style (color $color)}} {{collectAmount}} resursa{{/}}svakog tipa."
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "Možeš da sakupiš {{@ style (color $color)}} {{collectAmount}} resursa{{/}} svakog tipa jednom dnevno.{{br}}Ako propustiš jedan ili više dana, moći ćeš da sakupiš {{@ style (color $color)}} {{collectAmountExtra}} resursa{{/}} svakog tipa sledeći put.{{br}}Resursi se kompenzuju za samo {{@ style (color $color)}}jedan{{/}} propušten dan."
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "Sakupio si sve resurse dostupne u selu ove godine!{{br}}Pogledaj druge načina da uzmeš još resursa."
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "Radimo na rešavanju problema. Molim pokušaj kasnije."
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "Sakupljanje resursa"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "Resursi za propuštene dane"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "Resursi će biti dostupni za {{timer}}"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "Sakupljanje resursa"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "Povezivanje je nemoguće"
+
+msgid "resourceListTooltip/title"
+msgstr "Glavni resursi po tipovima kutije"
+
+msgid "resourceProgression/collectLabel"
+msgstr "Sve nagrade su sakupljene"
+
+msgid "resourceProgression/finalLabel"
+msgstr "Sve nagrade su primnjene"
+
+msgid "resourceProgression/label"
+msgstr "Resursi sakupljeni od najboljih prijatelja"
+
+msgid "resourceTooltip/available"
+msgstr "Dostupno"
+
+msgid "resourceTooltip/description"
+msgstr "Sakupljeno po danu"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "Upotrebi Topli ćilibar da završiš zadatke."
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "Upotrebi kristalni kamen da povećaš nivoe svog božićnog drveta i instalacije."
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "Upotrebi Čist smaragd da povećaš nivoe svog vašara i instalacije."
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "Upotrebi Meteorsko gvožđe da završiš zadatke."
+
+msgid "resourceTooltip/forShop/description"
+msgstr "Privremena valuta u igri tokom Prazničnih operacija. Upotrebi resurse da završiš zadatke od tvojih gostiju, povećaš nivoe božićnog drveta, instalacije i vašara kao da obavljaš ostale akcije."
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "Svaka kutija sadrži resurse"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "Ako propustiš jedan ili više dana, dobićeš više Toplog ćilibara sledeći put."
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "Ako propustiš jedan ili više dana, dobićeš više Kristalnog kamena sledeći put."
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "Ako propustiš jedan ili više dana, dobićeš više Čistog smaragda sledeći put."
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "Ako propustiš jedan ili više dana, dobićeš više Meteorskog gvožđa sledeći put."
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "Radimo na rešavanju problema. Molim pokušaj kasnije."
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "Podaci Nedostupni"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "Konvertovanje"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "Otkaži"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "Operacija je trenutno nedostupna zbog tehničkih razloga. Molim pokušaj kasnije."
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "Pretvaranje je nemoguće"
+
+msgid "resourcesConvertDialog/title"
+msgstr "Pretvori {{from}} u {{to}}?"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "Konvertovanje"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "Naveo si veću vrednost resursa nego što imaš u svojoj riznici."
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "Odnos razmene: {{from}} na {{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "Navodi vrednost koja je {{@ style (color $color)}}sadržitelj {{multiple}} {{/}}za dobijanje celog broja potrebnog resursa. Vrednosti koje nisu sadržitelji {{multiple}} se {{@ style (color $color)}}automatski{{/}} zaokružuju na dole."
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "Navodi vrednost koja je {{@ style (color $color)}}sadržitelj {{multiple}} {{/}}za trošenje celog broja potrebnog resursa. Vrednosti koje nisu sadržitelji {{multiple}} se {{@ style (color $color)}}automatski{{/}} zaokružuju na dole."
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "Ka velikim kutijama"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "Ka dnevnim misijama"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "Sakupi resurse iz svog sela i iz sela tvojih najboljih prijatelja, zaradi ih u borbi i dobij ih u velikim kutijama."
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "Nema dovoljno resursa"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "Već si izabrao početni resurs."
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "Nema dovoljno resursa za razmenu."
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "Od"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "Do"
+
+msgid "resourcesConvertPopover/title"
+msgstr "Pretvarač resursa"
+
+msgid "reward/label/premiumDay"
+msgstr "Dan WoT premijum naloga"
+
+msgid "reward/label/premiumDays"
+msgstr "Dani WoT premijum naloga: %(count)s"
+
+msgid "reward/tmanToken"
+msgstr "Član posade \"%(name)s\""
+
+msgid "rewardKit/Christmas"
+msgstr "Božić"
+
+msgid "rewardKit/Fairytale"
+msgstr "Magični"
+
+msgid "rewardKit/NewYear"
+msgstr "Nova Godina"
+
+msgid "rewardKit/Oriental"
+msgstr "Lunarna"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "Kupovina i otvaranje su trenutno nedostupni."
+
+msgid "rewardKit/buy"
+msgstr "Kupi"
+
+msgid "rewardKit/get"
+msgstr "Uzmi još"
+
+msgid "rewardKit/name/premium"
+msgstr "Velike kutije"
+
+msgid "rewardKit/open"
+msgstr "Na kutije"
+
+msgid "rewardKit/unavailable"
+msgstr "Trenutno nedostupno"
+
+msgid "rewardKit/upper/get"
+msgstr "UZMI JOŠ"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "Pridružuje ti se na {{@ style (color $color)}}II nivou praznične atmosfere{{/}}"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "Ferdinand će ti doneti vreće za komletiranje njegovih misija. Možeš takođe kupiti novi, prošireni {{@ style (color $color)}}Ferdinandove pakete{{/}} sa poboljšanim nagradama."
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "Nalazi se u tvom štabu"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "Mačkasti prijatelj"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "Ferdinand"
+
+msgid "sackOwner/backLabel"
+msgstr "KA FERDINANDU"
+
+msgid "sackOwner/empty/button"
+msgstr "Ka selu"
+
+msgid "sackOwner/empty/description"
+msgstr "Dostigni II nivo praznične atmosfere unapređujući božićno drvo, vašar i instalaciju u tvom selu. Tada će Ferdinand doći sa misijama, nagradama i elementima prilagođavanja!"
+
+msgid "sackOwner/empty/title"
+msgstr "Ferdinand je na putu"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "Dobij proširenu vreću i otključaj prošireni paket za Ferdinanda."
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "Dobij odličnu vreću i otključaj odličan paket za Ferdinanda."
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "Dobij izuzetnu vreću i otključaj sjajan paket za Ferdinanda."
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "Uzmi neverovatnu vreću i otključaj neverovatan paket za Ferdinanada."
+
+msgid "sacksActionButtonWidget/title"
+msgstr "Više nagrada za Ferdinandove misije"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "{{missionsCompleted}} od {{missionsTotal}} misija Ferdinanda su završene.\nVrati se kasnije za još."
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "Završeno: {{missionsCompleted}} {{@ style (color $color)}}/ {{missionsTotal}} {{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "Ferdinandove misije {{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr "Dobićeš {{@ style (color $color)}}osnovnu vreću{{/}} za završavanje Ferdinandovih misija.{{br}}Klikni \"Kupi\" da dobiješ vrednije nagrade za završavanje Ferdinandovih misija."
+
+msgid "sacksTooltip/description/level2"
+msgstr "Dobićeš {{@ style (color $color)}}poboljšanu vreću{{/}} za završavanje Ferdinandovih misija.{{br}}Klikni \"Kupi\" da dobiješ vrednije nagrade za završavanje Ferdinandovih misija."
+
+msgid "sacksTooltip/description/level3"
+msgstr "Dobićeš {{@ style (color $color)}}odličnu vreću{{/}} za završavanje Ferdinandovih misija.{{br}}Klikni \"Kupi\" da dobiješ vrednije nagrade za završavanje Ferdinandovih misija."
+
+msgid "sacksTooltip/description/level4"
+msgstr "Dobićeš {{@ style (color $color)}}sjajnu vreću{{/}} za završavanje Ferdinandovih misija.{{br}}Klikni \"Kupi\" da dobiješ vrednije nagrade za završavanje Ferdinandovih misija."
+
+msgid "sacksTooltip/description/level5"
+msgstr "Dobićeš {{@ style (color $color)}}neverovatnu vreću{{/}} za završavanje Ferdinandovih misija.{{br}}Klikni \"Kupi\" da dobiješ vrednije nagrade za završavanje Ferdinandovih misija."
+
+msgid "sacksTooltip/title/level1"
+msgstr "Osnovna vreća"
+
+msgid "sacksTooltip/title/level2"
+msgstr "Proširena vreća"
+
+msgid "sacksTooltip/title/level3"
+msgstr "Odlična vreća"
+
+msgid "sacksTooltip/title/level4"
+msgstr "Izuzetna vreća"
+
+msgid "sacksTooltip/title/level5"
+msgstr "Neverovatna vreća"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "Možeš da dobiješ žetone kao nagradu za zavešavanje misija izazova Prazničnih operacija i povećavanje nivoa praznične atmosfere tvog sela."
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "Nema dostupnih žetona"
+
+msgid "settings/Christmas"
+msgstr "Božić"
+
+msgid "settings/Fairytale"
+msgstr "Magična Nova godina"
+
+msgid "settings/NewYear"
+msgstr "Nova Godina"
+
+msgid "settings/Oriental"
+msgstr "Lunarna Nova godina"
+
+msgid "settings/asian"
+msgstr "Kineska Nova godina"
+
+msgid "settings/modernWestern"
+msgstr "Modernan Božić"
+
+msgid "settings/soviet"
+msgstr "Sovjetska Nova godina"
+
+msgid "settings/traditionalWestern"
+msgstr "Tradicionalni Božić"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "{{@ style (color $color)}} {{count}} {{/}}praznični paket dostupan danas"
+msgstr[1] "{{@ style (color $color)}} {{count}} {{/}}prazničnih paketa dostupnih danas"
+msgstr[2] "{{@ style (color $color)}} {{count}} {{/}}prazničnih paketa dostupnih danas"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "Ne možeš da kupiš više od %(maxCount)s prazničnih paketa u okviru od 24 časa"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "Danas je poslednji dan događaja - već si dobio sve dostupne praznične pakete."
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "Već si dobio %(maxCount)s prazničnih paketa danas. Vreme će biti poništeno za %(hours)s h: %(minutes)s m."
+
+msgid "shopOverlay/tooltip/title"
+msgstr "Kupovina prazničnih paketa"
+
+msgid "slotLockedTooltip/caption"
+msgstr "Poboljšaj zonu dekoracije na {{@ style (color $color)}}{{level}} nivo {{/}}da otključaš ovaj slot."
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "Greška pri preuzimanju poklona. Operacija je trenutno nedostupna."
+
+msgid "surpriseBanner/active/description"
+msgstr "Poklon je spreman za preuzimanje"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "Poklon stiže uskoro"
+
+msgid "surpriseBanner/title"
+msgstr "Ho, ho, ho, komandiri!"
+
+msgid "surpriseGift/primaryButton"
+msgstr "Pogledaj u garaži"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "+%(value)s%% bonus %(bonusName)s dodat"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "ka kreditima"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "ka slobodnom iskustvu"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "ka iskustvu posade"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "ka borbenom iskustvu"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "Stivovi"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "Pečat majstorstva je dodat"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "Pečati majstorstva su dodati %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "Pečat izazova je dodat"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "Pečati izazova su dodati %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "Žeton poklon terminala je dodat"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "Žetoni poklon terminala su dodati: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "%(guest)s zadatak je završen!"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "Ferdinand Mačka je stigao"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "Uživaj u svom poklonu!"
+
+msgid "tabBar/Fair"
+msgstr "Vašar"
+
+msgid "tabBar/Fir"
+msgstr "Božićna jelka"
+
+msgid "tabBar/FriendFair"
+msgstr "Vašar"
+
+msgid "tabBar/FriendFir"
+msgstr "Božićna jelka"
+
+msgid "tabBar/FriendInstallation"
+msgstr "Instalacija"
+
+msgid "tabBar/FriendResources"
+msgstr "Resursi"
+
+msgid "tabBar/FriendTown"
+msgstr "Pogled sela"
+
+msgid "tabBar/Installation"
+msgstr "Instalacija"
+
+msgid "tabBar/Resources"
+msgstr "Resursi"
+
+msgid "tabBar/Town"
+msgstr "Pogled sela"
+
+msgid "tabBar/body/Fair"
+msgstr "Poboljšaj vašar da povećaš nivo praznične atmosfere."
+
+msgid "tabBar/body/Fir"
+msgstr "Poboljšaj božićno drvo da povećaš nivo praznične atmosfere."
+
+msgid "tabBar/body/FriendFair"
+msgstr "Vašar ukrašen od strane tvog prijatelja."
+
+msgid "tabBar/body/FriendFir"
+msgstr "Božićno drvo ukrašeno od strane tvog prijatelja."
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "Instalacija ukrašena od strane tvog prijatelja."
+
+msgid "tabBar/body/FriendResources"
+msgstr "Sakupi resurse iz sela svojih najboljih prijatelja i dobij nagrade."
+
+msgid "tabBar/body/FriendTown"
+msgstr "Pogled na ukrašene objekte u selu tvog prijatelja."
+
+msgid "tabBar/body/Installation"
+msgstr "Poboljšaj instalaciju da povećaš nivo praznične atmosfere."
+
+msgid "tabBar/body/Resources"
+msgstr "Sakupi resurse da bi išao kroz napredak prazničnih operacija."
+
+msgid "tabBar/body/Town"
+msgstr "Poboljšaj objekte u svom selu da povećaš nivo praznične atmosfere."
+
+msgid "tabBar/body/guestA"
+msgstr "Završi Stivove zadatke da dobiješ nagrade, uključujući ekonomske bonuse."
+
+msgid "tabBar/body/headquarters"
+msgstr "U štabu ćeš pronaći sve goste, kao i poklonjene im stvari."
+
+msgid "tabBar/body/sackOwner"
+msgstr "Završi Ferdinandove misije da dobiješ još nagrada."
+
+msgid "tabBar/body/tournament"
+msgstr "Završi specijalne misije i dobij vredne nagrade."
+
+msgid "tabBar/guestA"
+msgstr "Zadaci"
+
+msgid "tabBar/headquarters"
+msgstr "Štab"
+
+msgid "tabBar/previous"
+msgstr "Nasleđe"
+
+msgid "tabBar/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "Zadaci"
+
+msgid "tabBar/title/headquarters"
+msgstr "Štab"
+
+msgid "tabBar/title/sackOwner"
+msgstr "Ferdinand"
+
+msgid "tabBar/title/tournament"
+msgstr "Izazov Prazničnih operacija"
+
+msgid "tabBar/tournament"
+msgstr "Izazov"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value)%"
+
+msgid "tankSlot/tooltip/description"
+msgstr "Možeš odabrati vozilo nivoa V - X (osim za Premium i vozila rente) za slot. Nivo vozila zavisi od nivoa praznične atmosfere. Bonus za svaki slot sa vozilom se bira ručno:"
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "ka slobodnom iskustvu"
+
+msgid "tankSlot/tooltip/header"
+msgstr "Slot praznične operacije"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "Maksimalan bonus na kredite aktiviran tokom događaja će biti primenjen na vozila Praznične operacije na neko vreme nakon završetka događaja."
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "ka iskustvu posade"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "ka borbenom iskustvu"
+
+msgid "titles/friendHangar"
+msgstr "SELO PRIJATELJA"
+
+msgid "titles/holidayOps"
+msgstr "PRAZNIČNE OPERACIJE"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "Uzmi nasumični ukras za božićnu jelku, vašar ili instalaciju.\n\nUkrasi ne utiču na nivo praznične atmosfere. Ostaće sa tobom dok se događaj ne završi i učiniće tvoje selo lepim i udobnim."
+
+msgid "tooltip/randomHOToy/title"
+msgstr "Nasumična dekoracija"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "Uzmi nasumičnu boju za božićnu jelku u svom selu.\n\nUkrasi ne utiču na nivo praznične atmosfere. Ostaće sa tobom dok se događaj ne završi i učiniće tvoje selo lepim i udobnim."
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "Tri boje"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s%%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "POGLEDAJ VIŠE"
+
+msgid "tournament/arrowButton/opened"
+msgstr "POGLEDAJ MANJE"
+
+msgid "tournament/backLabel"
+msgstr "NA IZAZOV"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "Nivo dekoracije"
+
+msgid "triggerHints/DecorationZones"
+msgstr "Povećaj nivo\nzone dekoracije!"
+
+msgid "triggerHints/Marketplace"
+msgstr "Kupovina neograničenog\npaketa je dostupna"
+
+msgid "triggerHints/Resources"
+msgstr "Sakupi resurse!"
+
+msgid "triggerHints/guestA"
+msgstr "Završi zadatke!"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "Povećaj nivo\nzone dekoracije!"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "Sakupi resurse!"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "Završi zadatke!"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "Završi misije!"
+
+msgid "triggerHints/tournament"
+msgstr "Završi misije!"
+
+msgid "upgrade/title/fair"
+msgstr "Povećaj nivo vašara na %(level)s"
+
+msgid "upgrade/title/fir"
+msgstr "Povećaj nivo božićnog drveta na %(level)s"
+
+msgid "upgrade/title/installation"
+msgstr "Povećaj nivo instalacije na %(level)s"
+
+msgid "upgrade/title/notEnough"
+msgstr "Nema dovoljno resursa"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "Prikaži/sakrij stil Prazničnih operacija preko drugih primenjenih elemenata prilagodjavanja. Bonusi za prikrivenost se ne sabiraju."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "Prikaži/sakrij stil Prazničnih operacija preko drugih primenjenih elemenata prilagodjavanja. Bonusi za prikrivenost se ne sabiraju."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "Stil Prazničnih operacija"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "Stil Prazničnih operacija"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "Nema pogodnih vozila. Sva istraživa vozila {{level}} nivoa su već dobijena."
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "Nacija"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "Tip"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "Otkaži"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "Izaberi"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "Nema pogodnih vozila koja odgovaraju pronađenim kriterijumima."
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "Odaberi vozilo {{level}} nivoa da na njega primeniš {{@ style (color $color)}} {{discount}}% kreditni popust{{/}}. Lista ne prikazuje vozila koja već imaju primenjen isti ili veći popust."
+
+msgid "vehicleDiscountPopover/title"
+msgstr "Odaberi vozilo {{level}} nivoa"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "Linija ovog vozila vodi do:"
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s%%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "Bonus za svaki otključan slot se bira ručno."
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "Ka slobodnom iskustvu"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "Povećaj nivo praznične atmosfere da izabereš vozila većeg nivoa za slotove."
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "ILI"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "Na iskustvo posade"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "Na borbeno iskustvo"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s - %(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "Možeš da izabereš vozilo V - X nivoa za slot. Nivo vozila zavisi od nivoa praznične atmosfere."
+
+msgid "vehiclesView/subtitle"
+msgstr "Izaberi bilo koje vozilo (osim Premium vozilai i vozila rente) i dobij dodatne bonuse na iskustvu slučajnim borbama."
+
+msgid "vehiclesView/title"
+msgstr "Vozila Prazničnih operacija"
+
+msgid "widget/description"
+msgstr "Imaš tri objekta da ukrasiš. Svaki objekat ima pet nivoa. Da poboljšaš objekat, upotrebi resurse {{@class $nowrap}}{{crystalIcon}} Kristalni{{/}} kamen i {{@class $nowrap}}{{emeraldIcon}}Čisti{{/}} smaragd. Poboljšavanje objekata povećava nivo praznične atmosfere."
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "Trajno aktivan. Može biti povećan nakon završavanja Stivovih zadataka."
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "Bonus na kredite"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "Kada završavaš Stivove zadatke, akumuliraš ekonomske bonuse koji povećavaju kredite koje zaradiš u svakoj borbi i tip iskustva koji ti odabereš."
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "Ekonomski bonusi"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "ili"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "Povećaj nivo praznične atmosfere na {{@ style (color $color)}}nivo{{level}}{{/}}"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "Odaberi {{@ style (color $color)}}vozilo jednakog nivoa{{/}}kao nivo praznične atmosfere ili nižeg."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "Na X nivou praznične atmosfere, bonusi se takođe primenjuju na vozila XI nivoa."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "Bonus na iskustvo nije aktivan"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "Bonus se ne primenjuje na {{@ style (color $color)}}premijum{{/}} i {{@ style (color $color)}}iznajmljena vozila{{/}}."
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "Bonus na jedno od tri iskustva po tvom izboru."
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "Aktivan ako je nivo vozila jednak ili niži od nivoa praznične atmosfere. Može biti povećan nakon završavanja Stivovih zadataka."
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "Na X nivou praznične atmosfere, bonusi se takođe primenjuju na vozila XI nivoa."
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "Bonus na iskustvo"
+
+msgid "widget/menu/challenge/body"
+msgstr "Završi izazov Prazničnih operacija i Stivove zadatke da bi dobio vredne nagrade, uključujući ekonomske bonuse."
+
+msgid "widget/menu/challenge/header"
+msgstr "Misije"
+
+msgid "widget/menu/challenge/title"
+msgstr "MISIJE"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "Prati napredak tvojih najboljih prijatelja kroz zadatke gostiju u događaju Praznične operacije."
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "Štab prijatelja"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "ŠTAB PRIJATELJA"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "Sakupljaj resurse iz sela tvojih najboljih prijatelja i prati njihov napredak kroz događaj Praznične operacije."
+
+msgid "widget/menu/friendGlade/header"
+msgstr "Selo prijatelja"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "SELO PRIJATELJA"
+
+msgid "widget/menu/friends/body"
+msgstr "Sakupljaj resurse iz sela tvojih najboljih prijatelja i prati njihov napredak kroz događaj Praznične operacije."
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "Sekcija sa prijateljima je trenutno nedostupna iz tehničkih razloga."
+
+msgid "widget/menu/friends/header"
+msgstr "Prijatelji"
+
+msgid "widget/menu/friends/title"
+msgstr "PRIJATELJI"
+
+msgid "widget/menu/gift/title"
+msgstr "TERMINAL"
+
+msgid "widget/menu/glade/body"
+msgstr "Poboljšaj objekte u svom selu da povećaš nivo praznične atmosfere."
+
+msgid "widget/menu/glade/header"
+msgstr "Selo"
+
+msgid "widget/menu/glade/title"
+msgstr "SELO"
+
+msgid "widget/menu/info/body"
+msgstr "Detaljne informacije o Prazničnim operacijama."
+
+msgid "widget/menu/info/header"
+msgstr "O događaju"
+
+msgid "widget/menu/marketplace/body"
+msgstr "Kupi nagrade iz događaja prošlih prazničnih operacija."
+
+msgid "widget/menu/marketplace/header"
+msgstr "Prodavnica Prazničnih operacija"
+
+msgid "widget/menu/marketplace/title"
+msgstr "PRODAVNICA"
+
+msgid "widget/menu/rewards/body"
+msgstr "Lista nagrada za povećanje nivoa praznične atmosfere."
+
+msgid "widget/menu/rewards/header"
+msgstr "Nagrade"
+
+msgid "widget/menu/rewards/title"
+msgstr "NAGRADE"
+
+msgid "widget/rewardsButton/label"
+msgstr "Nagrade nivoa"
+
+msgid "widget/title"
+msgstr "Praznična atmosfera"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "PREIMENUJ"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "Možeš da izabereš i sačuvaš novo ime za svoje selo ili sačuvaš originalno ime."
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "Promena imena tvog sela"
+
+msgid "widgetTooltip/level"
+msgstr "Nivo atmosfere"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints} – {finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "Poeni atmosfere"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "Nivo praznične atmosfere"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "Povećaj nivo praznične atmosfere da bi dobio vredne nagrade."

@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=2; plural=(n != 1);"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "Reclamar Recompensas"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Seleccionar"
 
 msgid "notifications/selectVehicles/title"
-msgstr "Veículo Disponível Pelos Anos\nde Serviço "
+msgstr "Veículo Disponível Por Anos de Serviço"
 
 msgid "notifications/tokens/button"
 msgstr "Para a Loja"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "Entendido!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Troque os seus Tokens por recompensas na Loja."
+msgstr "Troque os seus Tokens por recompensas na Loja"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "Ver na Garagem"
@@ -40,20 +40,17 @@ msgstr "Ver na Garagem"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "Para a Loja"
 
-msgid "rewardsView/info"
-msgstr "Mais sobre os postos"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "Mais Recompensas!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "Mais Recompensas! ({count})"
+msgstr "Mais Recompensas! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}} veículo disponível pelos anos de serviço "
 
-msgid "rewardsView/selection/received"
-msgstr "RECOMPENSA RECEBIDA"
+msgid "rewardsView/subTitle/info"
+msgstr "Já passou algum tempo no campo de batalha e estamos felizes por tê-lo connosco. Para celebrar a sua jornada até agora, preparámos algumas recompensas só para si. Aproveite-as, e que venham muitas mais batalhas épicas, veículos poderosos e momentos emocionantes. Boa sorte no campo de batalha!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "Também recebeu:"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "LENDA"
 
 msgid "rewardsView/subTitle/text"
-msgstr "POSTO DE {rank} ALCANÇADO "
+msgstr "{{rank}} POSTO ALCANÇADO"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "BEM-VINDO AO WORLD OF TANKS!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "ANO DE SERVIÇO"
+msgstr[1] "ANOS DE SERVIÇO"
+msgstr[2] "ANOS DE SERVIÇO"
 
 msgid "rewardsView/textButton/select"
 msgstr "Seleccionar"
@@ -85,8 +91,14 @@ msgstr "Seleccionar"
 msgid "rewardsView/title"
 msgstr "PARABÉNS!"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "Para a Seleção do Ramo!"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "Para as Recompensas!"
 
 msgid "specialItem/body"
 msgstr "Atribuída pelo mérito em batalha. Assim que o evento terminar, todos os restantes Tokens serão removidos."
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10–14 anos"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 anos"
+msgstr "15+ anos"
+
+msgid "tooltip/umg/description/main"
+msgstr "Reivindique recompensas anuais com base nos seus anos de serviço, incluindo Tokens, itens valiosos do jogo e um novo antitanque Alemão de Nível VII: o Jagdpanzer 7 Pfanne."
+
+msgid "tooltip/umg/inactive/text"
+msgstr "Não é possível reivindicar quando está num Pelotão, na fila de espera para entrar numa batalha, a personalizar o seu veículo ou numa sala de treino."
+
+msgid "tooltip/umg/title"
+msgstr "Recompensa Bem-Merecida"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "Um lendário tanque ligeiro com grande capacidade de manobra. O veículo causa uma quantidade razoável de dano por minuto e possui bons ângulos de depressão e elevação, o que lhe permite utilizar as irregularidades do terreno a seu favor em batalha."
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "Este veículo está armado com uma arma de alto calibre e possui uma boa blindagem, apesar de isso afectar as suas dinâmicas e manobrabilidade. O tanque é um pouco desajeitado, o que o torna extremamente eficaz a atacar veículos blindados ligeiros."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "Este tanque médio com mobilidade moderada possui uma arma poderosa com um bom ângulo de depressão máximo, capaz de penetrar a blindagem frontal até dos adversários mais poderosos."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "Este tanque ligeiro ágil possui um carregador único de quatro projéteis com um recarregamento rápido. A sua mobilidade excecional e dano sólido tornam-no perfeito para táticas de bate-e-foge."
 
 msgid "vehicle/R160_T_50_2"
 msgstr "Um tanque ligeiro perfeito para reconhecimento activo em todas as fases da batalha. A sua silhueta pequena e a sua alta velocidade permitem-lhe evitar ser atingido, o que é extremamente importante dado o seu modesto poder de fogo."

@@ -1858,6 +1858,15 @@ msgstr "Taşıma başarıyla tamamlandı. %(res)s Endüstriyel Kaynak %(fromBuil
 msgid "fortification/vacationSet"
 msgstr "Kale Tarafsızlığını devam ettiriyor %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Serbest Deneyim birikimi durduruldu."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Serbest Deneyim Yedeği şu anda devre dışı"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Serbest Deneyim Yedeği devrede"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "İşlem geçerli değil."
 
@@ -3252,6 +3261,9 @@ msgstr "Hak Edilmiş Ödül etkinliği, bakım nedeniyle geçici olarak dondurul
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Ödülleri alırken hata. İşlem geçici olarak devre dışı."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "İşlem geçici olarak devre dışı. Lütfen daha sonra tekrar deneyin."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Ödül alırken hata. Lütfen Oyuncu Desteğine başvurun."

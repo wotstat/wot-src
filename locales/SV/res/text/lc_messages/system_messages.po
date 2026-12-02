@@ -1858,6 +1858,15 @@ msgstr "Transporten genomförd. %(res)s industriresurser transporterade från %(
 msgid "fortification/vacationSet"
 msgstr "Befästningen är neutral i %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Insamling av fri erfarenhet avstängd."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Fri erfarenhetsreserv för tillfället ej tillgänglig"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Fri erfarenhetsreserv tillgänglig"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Funktionen ej tillgänglig."
 
@@ -3252,6 +3261,9 @@ msgstr "Evenemanget Välförtjänt Belöning är för tillfället inte tillgäng
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Kunde inte ta emot belöningar. Funktionen tillfälligt ej tillgänglig."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Funktionen är ej tillgänglig för tillfället. Försök igen senare."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Fel vid mottagande av belöning. Vänligen kontakta spelarsupporten."

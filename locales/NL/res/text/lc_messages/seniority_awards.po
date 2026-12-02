@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=2; plural=(n != 1);"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "Claim beloningen"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Selecteren"
 
 msgid "notifications/selectVehicles/title"
-msgstr "Voertuig beschikbaar voor\ndienstjaren"
+msgstr "Voertuig beschikbaar voor dienstjaren"
 
 msgid "notifications/tokens/button"
 msgstr "Naar de winkel"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "Begrepen!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Ga naar de winkel om je tokens in te ruilen."
+msgstr "Ga naar de winkel om je tokens in te ruilen"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "Bekijken in de garage"
@@ -40,20 +40,17 @@ msgstr "Bekijken in de garage"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "Naar de winkel"
 
-msgid "rewardsView/info"
-msgstr "Meer over rangen"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "Meer beloningen!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "Meer beloningen! ({count})"
+msgstr "Meer beloningen! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}} voertuig beschikbaar voor dienstjaren"
 
-msgid "rewardsView/selection/received"
-msgstr "BELONING ONTVANGEN"
+msgid "rewardsView/subTitle/info"
+msgstr "Je hebt al wat tijd op het slagveld doorgebracht, en we zijn blij dat je bij ons bent. Speciaal daarom hebben we enkele beloningen voor je voorbereid. Geniet ervan en hopelijk liggen er voor jou nog veel meer epische gevechten, sterke voertuigen en spannende momenten in het verschiet. Veel succes!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "Je hebt ook ontvangen:"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "LEGENDE"
 
 msgid "rewardsView/subTitle/text"
-msgstr "{rank} RANG BEHAALD"
+msgstr "{{rank}} RANG BEHAALD"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "WELKOM BIJ WORLD OF TANKS!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "DIENSTJAAR"
+msgstr[1] "DIENSTJAREN"
+msgstr[2] "DIENSTJAREN"
 
 msgid "rewardsView/textButton/select"
 msgstr "Selecteren"
@@ -85,8 +91,14 @@ msgstr "Selecteren"
 msgid "rewardsView/title"
 msgstr "GEFELICITEERD!"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "Naar het kiezen van de tak!"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "Naar beloningen!"
 
 msgid "specialItem/body"
 msgstr "Uitgereikt voor gevechtsverdiensten. Zodra het evenement is afgelopen, worden alle tokens verwijderd."
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10–14 jaar"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 jaar"
+msgstr "15+ jaar"
+
+msgid "tooltip/umg/description/main"
+msgstr "Claim jaarlijkse beloningen op basis van je dienstjaren, inclusief tokens, waardevolle in-game items en een gloednieuwe niveau VII Duitse tankjager: de Jagdpanzer 7 Pfanne."
+
+msgid "tooltip/umg/inactive/text"
+msgstr "Opeisen is onbeschikbaar wanneer je in een peloton, in de wachtrij voor een gevecht of in een trainingsruimte zit, of je voertuig aan het aanpassen bent."
+
+msgid "tooltip/umg/title"
+msgstr "Welverdiende beloning"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "Een legendarische lichte tank met geweldige wendbaarheid. Het voertuig heeft degelijke schade per minuut en goede kanondepressie/-elevatie, waardoor je goed uit de voeten kunt op geaccidenteerd terrein."
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "Het voertuig is bewapend met een zwaar kaliber kanon en heeft goede bepantsering, maar dit beïnvloedt wel de mobiliteit en wendbaarheid. De tank is ietwat fors, maar dat maakt hem zeer geschikt om licht gepantserde voertuigen te rammen."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "Deze medium tank met middelmatige mobiliteit heeft een krachtig kanon met goede depressie dat het pantser van de sterkste opponenten aan het front kan doorboren."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "Deze snelle lichte tank heeft een uniek vierschots magazijn met een snelle herlaadtijd. Zijn exceptionele mobiliteit en solide schade maken hem perfect geschikt voor hit-and-run-tactieken."
 
 msgid "vehicle/R160_T_50_2"
 msgstr "Een lichte tank die op ieder moment in het gevecht uitstekend actief kan verkennen. Zijn kleine silhouet en hoge snelheid stellen hem in staat om niet te worden geraakt, wat gezien zijn bescheiden vuurkracht erg belangrijk is."

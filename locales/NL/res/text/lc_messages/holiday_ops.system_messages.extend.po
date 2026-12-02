@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Je hebt alle verborgen stukjes dorpslandschap gevonden."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Gefeliciteerd!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Fout bij het activeren van de korting: serverfout."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Fout bij het activeren van de korting: je hebt al korting op dit voertuig."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Fout bij het activeren van de korting: voertuig reeds gekocht."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Fout bij het activeren van de korting: de korting op dit voertuig is niet gevonden."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Fout bij het activeren van de korting: geen kortingen gevonden."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Je hebt een korting van %(discount)s%% op de %(vehName)s geactiveerd."
+
+msgid "holidayOps/bought/credits"
+msgstr "Credits uitgegeven: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Goud uitgegeven: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Gekocht"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Fout bij het kopen: niet genoeg grondstoffen."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Fout: kopen is tijdelijk onbeschikbaar."
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Fout bij het kopen: de dienst is tijdelijk onbeschikbaar."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Alle Operatie Feestdagen-uitdaging missies voor meesterschap voltooid."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Operatie Feestdagen-uitdaging missies voor meesterschap voltooid: %(count)s van %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Alle Operatie Feestdagen-uitdaging missies voltooid"
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "%(discount)s%% korting op aanschafprijs van meesterschapsbeloning"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Operatie Feestdagen-uitdaging missies voltooid: %(count)s van %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Commandant %(name)s toegevoegd"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Fout bij het activeren van de Terminal. Serverfout."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Fout bij het activeren van de Terminal. Wacht alsjeblieft totdat de vorige handeling is afgerond."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Fout bij het activeren van de Terminal. Serverfout."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Fout bij het activeren van de Terminal. Serverfout."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Fout bij het kopen van tokens. Verkeerd aantal tokens om te kopen."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Fout bij het kopen van tokens. Verkeerde soort grondstof voor de betaling."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Fout bij het kopen van tokens. Niet genoeg grondstoffen."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Fout bij het activeren van de Terminal. Serverfout."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Fout bij het kopen van tokens. Kopen is tijdelijk onbeschikbaar."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Grondstoffen ingezameld"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Fout bij het inzamelen van grondstoffen: de dienst is tijdelijk onbeschikbaar."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Grondstoffen omgezet.\nUitgegeven: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Grondstoftransactie"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Fout bij het omzetten van grondstoffen: de dienst is tijdelijk onbeschikbaar."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Grondstoffen omgezet.\nOntvangen: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Grondstoftransactie"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Fout bij het ontvangen van beloningen voor het verhogen van je Feestelijke Sfeer niveau."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Uitgegeven: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Cadeau Terminal-tokens gekocht: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Fout bij het plaatsen van de decoratie: serverfout."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Bundel met beloningen gekocht."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Fout bij het kopen van de bundel. Kopen is tijdelijk onbeschikbaar."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Gefeliciteerd!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "%(petName)s succesvol gekocht."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "%(style)s 3D-stijl is succesvol gekocht."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "%(vehName)s is succesvol gekocht."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Kermislevel verhoogd. Huidig level: %(level)s. Je bent beloond met %(items)s nieuwe Kermisdecoratie(s)."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Kerstboomlevel verhoogd. Huidig level: %(level)s. Je bent beloond met %(items)s nieuwe Kerstboomdecoratie(s)."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Installatielevel verhoogd. Huidig level: %(level)s. Je bent beloond met %(items)s nieuwe Installatiedecoratie(s)."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Fout bij het verhogen van het level."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Gefeliciteerd!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Je Kermis heeft het maximale level bereikt."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Je Kerstboom heeft het maximale level bereikt."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Je Installatie heeft het maximale level bereikt."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "Beloning ontvangen"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Beloningen voor het inzamelen van grondstoffen bij je vrienden tijdens Operatie Feestdagen."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Beloningen ontvangen"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Fout bij het ontvangen van beloningen.\nDe handeling is tijdelijk onbeschikbaar."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Warm amber: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Bergkristal: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Puur smaragd: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Meteoritisch ijzer: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "%(setName)s succesvol gekocht."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "Kopen is om technische redenen tijdelijk onbeschikbaar. Probeer het later opnieuw."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Kopen niet mogelijk"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Verbeterde bundel"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Uitstekende bundel"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Geweldige bundel"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Grandioze bundel"

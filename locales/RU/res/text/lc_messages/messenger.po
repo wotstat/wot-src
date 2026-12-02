@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Хранилища кредитов и золота открыты!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Хранилище ресурсов открыто!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Аукцион"
 
@@ -2541,6 +2544,9 @@ msgstr "Ваш Укрепрайон объявил нейтралитет.\nДр
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "На склад командного центра зачислено %(defResCount)s единиц промресурса."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Хранилище свободного опыта заполнено: накопление приостановлено"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "К событию!"

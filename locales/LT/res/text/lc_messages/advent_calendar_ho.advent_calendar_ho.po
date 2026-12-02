@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "bonusName/ny_gp"
+msgstr "Dovanų monetos"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Naudodami resursus galėsite atidaryti duris ir gauti dovanų iki pat {{date}}. Paskutines duris galėsite\nnemokamai atidaryti gruodžio 31 dieną."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Resursų galite gauti vykdydami misijas, kas dieną apsilankydami savo ir geriausių draugų kaimeliuose ir atidarydami Dideles dėžes."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Nepakankamai resursų"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Atidarykite likusias Advento kalendoriaus duris naudodami Šventinės operacijos resursus iki {{date}}."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Suteiktas dovanų terminalo žetonas"
+
+msgid "notification/ny_gp/title"
+msgstr "Suteikta dovanų monetų"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D elementai"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Atsitiktinė eglės spalva"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Kreditai"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Auksas"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "VIII–X lygio mašina"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Atsitiktiniai resursai"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "II–V lygio Premium mašina"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Šiltas gintaras"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Kalnų krištolas"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Rafinuotas smaragdas"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Meteoritinė geležis"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "WoT Premium paskyros dienos"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Atsitiktinis papuošimas"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "3D stiliai IX–X lygio mašinoms"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Didelė Naujametinė dėžė"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "KIEKVIENOJE DĖŽĖJE YRA"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Daiktų iš sąrašo gavimo tikimybės: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Šią dovaną gausite atidarę dar {{@ style (color #FFE4C0)}} {{count}} kalendoriaus duris{{/}}."
+msgstr[1] "Šią dovaną gausite atidarę dar {{@ style (color #FFE4C0)}} {{count}} kalendoriaus duris{{/}}."
+msgstr[2] "Šią dovaną gausite atidarę dar {{@ style (color #FFE4C0)}} {{count}} kalendoriaus durų{{/}}."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Dovana neatsiimta laiku"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Negauta"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Atrakinsite atsiėmę ankstesnę sekos dovaną."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Gauta"
+
+msgid "purchaseView/cancel"
+msgstr "Atšaukti"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Resursų galite gauti vykdydami misijas,\nkas dieną apsilankydami savo ir geriausių draugų kaimeliuose ir atidarydami Dideles dėžes."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Nepakankamai resursų"
+
+msgid "purchaseView/open"
+msgstr "Atidaryti"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Į dėžes"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Paspauskite norėdami pereiti į Dideles dėžes"
+
+msgid "server_error"
+msgstr "Ši operacija laikinai nepasiekiama dėl techninių priežasčių. Prašome pabandykite vėliau."

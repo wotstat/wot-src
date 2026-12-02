@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Credit- og guldreserver åbnet!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Valutareserven er åben!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Auktion"
 
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Jubilæumsmønter modtaget"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Fri xp modtaget"
+msgstr "Fri xp optjent"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Guld modtaget"
+msgstr "Guld optjent"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Helt af vor tid, medalje"
@@ -2541,6 +2544,9 @@ msgstr "Din befæstning har erklæret neutralitet.\nAndre klaner kan ikke angrib
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s enheder af industriel ressource tilføjet til depotet i kommandocenteret."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Din fri xp-reserve er fyldt. Du kan ikke akkumulere mere fri xp"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Gå til event"

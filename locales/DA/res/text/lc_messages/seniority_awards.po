@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=2; plural=(n != 1);"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "Modtag belønninger"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Vælg"
 
 msgid "notifications/selectVehicles/title"
-msgstr "Køretøj tilgængeligt for års\ntjeneste"
+msgstr "Køretøj tilgængeligt for års tjeneste"
 
 msgid "notifications/tokens/button"
 msgstr "Til butik"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "Bekræftet!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Veksl dine tokens for belønninger i butikken."
+msgstr "Veksl dine tokens til belønninger i butikken"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "Vis i garagen"
@@ -40,20 +40,17 @@ msgstr "Vis i garagen"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "Til butik"
 
-msgid "rewardsView/info"
-msgstr "Mere om rang"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "Flere belønninger!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "Flere belønninger! ({count})"
+msgstr "Flere belønninger! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}} køretøj tilgængeligt for års tjeneste"
 
-msgid "rewardsView/selection/received"
-msgstr "BELØNNING MODTAGET"
+msgid "rewardsView/subTitle/info"
+msgstr "Du har allerede brugt noget tid på slagmarken, og vi er glade for at du er med os. For at fejre din rejse så langt, har vi klargjort et par belønninger til dig. Nyd dem, og vi håber du får mange flere episke kampe, mægtige køretøjer og spændende øjeblikke i fremtiden. Held og lykke!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "Du modtog også:"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "LEGENDE"
 
 msgid "rewardsView/subTitle/text"
-msgstr "{rank} RANG OPNÅET"
+msgstr "{{rank}} RANG OPNÅET"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "VELKOMMEN TIL WORLD OF TANKS!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "ÅRS TJENESTE"
+msgstr[1] "ÅRS TJENESTE"
+msgstr[2] "ÅRS TJENESTE"
 
 msgid "rewardsView/textButton/select"
 msgstr "Vælg"
@@ -85,8 +91,14 @@ msgstr "Vælg"
 msgid "rewardsView/title"
 msgstr "TILLYKKE!"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "Til valg af gren!"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "Til belønninger!"
 
 msgid "specialItem/body"
 msgstr "Tildelt for kampindsats. Når eventet slutter, vil alle tilbageværende tokens blive fjernet."
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10-14 år"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 år"
+msgstr "15+ år"
+
+msgid "tooltip/umg/description/main"
+msgstr "Modtag årlige belønninger baseret på antal år du har været i tjeneste, herunder tokens, værdifulde in-game ting, og en helt ny tysk niveau VII kampvognsjæger: Jagdpanzer 7 Pfanne."
+
+msgid "tooltip/umg/inactive/text"
+msgstr "Modtagelse er utilgængelig, når du er i en deling, i kø til en kamp, ved at tilpasse dit køretøj, eller i træningsrummet."
+
+msgid "tooltip/umg/title"
+msgstr "Velfortjent belønning"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "En legendarisk let kampvogn med fremragende manøvredygtighed. Køretøjet kan uddele en acceptabel mængde skade per minut og har gode elevations- og depressionsvinkler, så det til fulde kan udnytte terrænets ujævnheder til egne fordel."
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "Dette køretøj er bevæbnet med en kanon af høj kaliber og har fint panser, der dog påvirker dens dynamiske egenskaber og manøvredygtighed. Kampvognen er temmelig stor i det, hvilket gør den ekstremt effektiv ved påkørsler af lettere køretøjer."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "Denne medium kampvogn med moderat mobilitet har en kraftfuld kanon, der har en god maksimal depressionsvinkel og kan gennembryde panseret på selv de mest hårdføre fjender forfra."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "Denne smidige lette kampvogn har et unikt fire-skuds magasin med kort ladetid. Dens exceptionelle mobilitet og solide potentielle skade gør den perfekt til hit-and-run-taktikker."
 
 msgid "vehicle/R160_T_50_2"
 msgstr "En let kampvogn, der er perfekt til aktiv observering i alle kampens stadier. Dens lille silhuet og høje hastighed gør det muligt at undvige beskydning, hvilket er ekstremt vigtigt, da den selv har beskeden ildkraft."

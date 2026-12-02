@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Du har hittat alla hemliga dekorationer till byn."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Grattis!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Kan inte aktivera rabatt: serverfel."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Kunde inte aktivera rabatt: du har redan rabatt på den här vagnen."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Kunde inte aktivera rabatt: du har redan köpt vagnen."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Kunde inte aktivera rabatt: hittade ingen rabatt på den här vagnen."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Kunde inte aktivera rabatt: hittade ingen rabatt."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Du aktiverade %(discount)s%% rabatt på %(vehName)s."
+
+msgid "holidayOps/bought/credits"
+msgstr "Krediter spenderade: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Guld spenderat: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Köpt"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Köpet kunde inte genomföras. Resurser saknas."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Fel:köp ej tillgängliga för tillfället."
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Köpet kunde inte genomföras: tjänsten är för tillfället ej tillgänglig."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Du har slutfört alla färdighetsuppdrag i helgutmaningarna."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Slutförda färdighetsuppdrag i helgutmaningarna: %(count)s av %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Du har slutfört alla uppdrag i helgutmaningarna."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "%(discount)s%% rabatt på köp av färdighetsbelöningen"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Slutförda uppdrag i helgutmaningarna: %(count)s av %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Vagnschef %(name)s mottagen"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Kunde inte aktivera terminalen: Serverfel."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Kunde inte aktivera terminalen. Vänta tills föregående funktion slutförts."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Kunde inte aktivera terminalen: Serverfel."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Kunde inte aktivera terminalen: Serverfel."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Kunde inte köpa marker. Fel antal marker."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Kunde inte köpa marker. Fel typ av resurser som betalning."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Kunde inte köpa marker. Resurser saknas."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Kunde inte aktivera terminalen: Serverfel."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Kunde inte köpa marker. Köp tillfälligt ej tillgängliga."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Resurser insamlade"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Kunde inte samla in resurser: tjänsten är för tillfället ej tillgänglig."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Resurser konverterade.\nKostnad: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Resurstransaktion"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Kunde inte konvertera resurser: tjänsten är för tillfället ej tillgänglig."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Resurser konverterade.\nMottaget: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Resurstransaktion"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Kunde inte ta emot belöningar för julstämningsnivå."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Spenderat: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Presentterminalmarker köpta: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Fel vid placering av pynt: serverfel."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Belöningspaket köpt."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Kunde inte köpa paket. Köp tillfälligt ej tillgängliga."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Grattis!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "Du har köpt en %(petName)s."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "Du har köpt 3D-stilen %(style)s"
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "Du har köpt en %(vehName)s"
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Nivån på marknaden ökades. Aktuell nivå: %(level)s. Du får %(items)s st marknadspynt som belöning."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Nivån på julgranen ökades. Aktuell nivå: %(level)s. Du får %(items)s st julgranspynt som belöning."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Nivån på skulpturen ökades. Aktuell nivå: %(level)s. Du får %(items)s st skulpturpynt som belöning."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Kunde inte höja nivån."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Grattis!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Din marknad har nått högsta möjliga nivå."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Din julgran har nått högsta möjliga nivå."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Din skulptur har nått högsta möjliga nivå."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "BELÖNING MOTTAGEN"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Belöning för insamlande av resurser från dina vänner under Helg-Ops."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Belöningar mottagna"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Kunde inte ta emot belöningar.\nFunktionen tillfälligt ej tillgänglig."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Varm bärnsten: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Bergkristall: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Klar smaragd: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Meteoritjärn: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "%(setName)s köpt."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "Köp är tillfälligt ej tillgängliga på grund av tekniskt fel. Försök igen senare."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Kan inte köpa"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Utökat paket"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Utmärkt paket"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Utomordentligt paket"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Fantastiskt paket"

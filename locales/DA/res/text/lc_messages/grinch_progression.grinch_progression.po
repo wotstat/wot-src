@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Dette maskingevær, det ypperste inden for origami-ingeniørkunst, affyrer en storm af papirspyd. Dens gennembrydning er ikke imponerende, men selve volumen af papir er imponerende! Kanonen er yderst præcis med de første skud, men mister hurtigt præcision ved efterfølgende skud."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Et perfekt foldet maskingevær, der affyrer langsomme, men panserbrydende skud. Skabt med origami-præcision, vil den hjælpe dig til at rive dine fjender i stykker med stil."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "En omhyggeligt konstrueret papirkanon, udstyret med en langsom, men yderst destruktiv kugle. Den kan uddele brutal skade, så du kan udslette dine fjender med både kraft og ynde."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Skaber en snestorm med område-effekt på tæt hold i en %(ffaf5e_Open)s%(radius)s m radius%(ffaf5e_Close)s omkring dit køretøj. Effekten uddeler skade hvert sekund og fryser fjender i %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s. Frosne mål kan ikke bevæge sig eller bruge evner."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Affyrer en kugle lim, der ikke påvirkes af panser, mod målet. Limen forårsager en lille smule skade over tid, og gør det umuligt for målet at bruge sine evner i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Lim kan affyres fra stealth-tilstand uden at afsløre din position, hvilket gør den ekstra nyttig mod fjender, der anvender raseri-evnen."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Markerer alle mål i en %(ffaf5e_Open)s%(radius)s m radius%(ffaf5e_Close)s i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Markerede mål modtager forøget skade, forbliver opdaget for alle andre hold, og vil hyppigere blive angrebet af bots."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Helbreder og inspirerer alle allierede inden for en %(ffaf5e_Open)s%(radius)s m radius%(ffaf5e_Close)s om dit køretøj i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Inspirerede allierede har kortere ladetid og højere tophastighed."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Når du har brug for ekstra kraft til at undslippe en svær situation, eller komme tættere på kampen, vil dit køretøj lave et hurtigt hop frem i kameraets retning uden at miste hastighed."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Affyrer et styret missil, der uddeler massiv skade og følger målet, indtil det mister det af syne, eller rammer en forhindring. Missiler skal være læst på målet i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, før de kan affyres."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "I %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s vil dit køretøj have forbedret ladehastighed, tårnrotation og motorkraft, men det vil også modtage skade hvert sekund. Dit køretøj kan ikke blive ødelagt, mens evnen er aktiv. Denne evne kan modvirkes med Assaults frost-evne og Carriers lim-evne."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Aktiverer raketboost i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, reducerer skade fra påkørsler og forvrænger sporing fra styrede missiler."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Når din fine papirkampvogn modtager en træffer, kan gaffatape være din redning. Dette nyttige værktøj reparerer bælter og moduler, og gendanner en smule hp, så du kan holde dig inde i kampen."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Scanner området omkring den angivne position. Fjender i området modtager en smule skade og markeres i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Markerede fjender modtager forøget skade, forbliver konstant opdaget for alle andre hold, og vil med større sandsynlighed blive angrebet af bots."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Efter en kort forsinkelse forsvinder du i %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s i en sky af konfetti og kan ikke blive aktivt opdaget. Effekten annulleres hvis du afgiver skud, modtager skade eller markeres. Det første skud, mens du er skjult, uddeler bonusskade."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Udlægger et tårn, der opdager og angriber fjender på egen hånd. Du kan bære op til to tårne i dit køretøj, og kan have op til to på kortet samtidig. Når du placerer et tredje, vil det ældste tårn blive ødelagt."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Papirspyd"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Papirgranater"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Papirkugle"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Frost"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Lim"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Farveblus"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Helbredelsesaura"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Hop"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Missil"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Raseri"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Boost"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Gaffatape"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Scan"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Stealth"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Tårn"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Evne"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Kanon"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Du kan også optjene gavemønter ved at fuldføre særlige daglige missioner i standard kampe."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Kapitel 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Kapitel 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Kapitel 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Vintertogt-plan"
+
+msgid "common/yes"
+msgstr "Bekræftet!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} dag"
+msgstr[1] "{days} dage"
+msgstr[2] "{days} dage"
+
+msgid "duration/hours"
+msgstr "{hours} t"
+
+msgid "duration/minutes"
+msgstr "{minutes} min"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "TIL GARAGE"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "VINTERTOGT"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "OM VINTERTOGT"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "ALLE KAMPTYPER"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "VINTERTOGT"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "ASSAULT-\nMISSION"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "CARRIER-\nMISSION"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "DEFENDER-\nMISSION"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "TILFÆLDIG\nMISSION"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Den næste mission vil være tilgængelig om"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Missioner:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Bekræft"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Alle missioner skal fuldføres sekventielt"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "TILFÆLDIG"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Niveau IV–XI køretøjer. Standard kampe."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Missioner tilgængelige"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Se tilgængelige missioner i Vintertogt-kamptypen"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Vintertogt-missioner"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Se tilgængelige missioner i standard kampe"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Tilfældige missioner"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Du har fuldført alle dagens missioner. Kom tilbage i morgen."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Godt arbejde! Du har fuldført alle missioner."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Klik {T3} for at se tilgængelige missioner!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Se dine missioner i standard kampe og få gavemønter!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Alle missioner i standard kampe er til niveau IV–XI køretøjer."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "R"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "W"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Assault-mission"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Carrier-mission"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Standard kampe"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Defender-mission"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Klik {T1} eller {T2} for at se tilgængelige missioner!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Gavemønter"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Optjen gavemønter i actionfyldte kampe på festlige kort. Fuldfør missioner i både Vintertogt og standard kampe for at sætte skub i dit fremskridt og åbne op for unikke præmier, når du rykker frem mod den endelige episke belønning — og derefter kan du indsamle endnu flere bonusting med den tilbagevendende belønning!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2D-stil"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Episk 3D-tilbehør"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Sjældent 3D-tilbehør"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Modtag"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Belønning"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Modtag alle belønninger på kortet for at åbne op for endnu flere skatte med belønningskortet!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Alle fuldført!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Alle fuldført!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "I kamp"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "I taktisk enhed"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Ikke egnet"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "ANGRIB & INDTAG"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "SNIG & STJÆL"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "OPDAG & JAG"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "I kamp"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "I taktisk enhed"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "SPIL EN KAMP FOR AT OPTJENE GAVEMØNTER"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "BRUG GAVEMØNTER FOR AT LAVE TRÆK OG INDSAMLE BELØNNINGER"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "FULDFØR MISSIONER FOR EKSTRA MØNTER"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "DU HAR NOK MØNTER TIL AT LAVE ET TRÆK OG INDSAMLE EN BELØNNING"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "VÆLG ET KØRETØJ TIL AT DELTAGE I EVENTET"
+
+msgid "infoView/backButton"
+msgstr "TILBAGE"
+
+msgid "infoView/continueButton"
+msgstr "Fortsæt"
+
+msgid "infoView/description"
+msgstr "Vælg et af tre unikke køretøjer og vær med til morskaben i Vintertogt! Festlige udfordringer og værdifulde belønninger venter i actionfyldte kampe fra {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} til {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Når du indsamler gavemønter, bevæger din papirkampvogn sig på Vintertogt-brættet, og du vil optjene unikke belønninger — men husk at modtage dem!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Optjen gavemønter ved at spille i Vintertogt eller standard kampe. Daglige Vintertogt-missioner vil give give de fleste gavemønter, så sørg for at gennemføre så mange du kan!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Fuldfør Vintertogt-fremskridtet for at åbne op for den episke belønning — eksklusive 3D-tilpasningselementer, der vil give lidt festlig magi til enhver kamp!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Indtag brættet"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Indsaml gavemønter"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Episk belønning"
+
+msgid "infoView/title"
+msgstr "VINTERTOGT"
+
+msgid "infoView/toPortal"
+msgstr "Eventdetaljer"
+
+msgid "infoView/toWinterRaid"
+msgstr "TIL VINTERTOGT"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Gavemønter modtaget:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Mission fuldført"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Belønning modtaget"
+
+msgid "notification/button/toStyle"
+msgstr "Til stil"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s modtaget"
+
+msgid "notification/reward/error"
+msgstr "Handlingen er midlertidigt utilgængelig. Prøv igen senere."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Dette token er en belønning, der bruges til fuldførelse af en bestemt mission."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Særlig valuta, der bruges til at gøre fremskridt i Vintertogt-eventet. Optjen gavemønter ved at spille og fuldføre missioner i Vintertogt og standard kampe."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Vintertogt-token"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Gavemønter"

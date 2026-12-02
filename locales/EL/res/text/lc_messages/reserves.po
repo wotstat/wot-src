@@ -1,0 +1,107 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "currency_reserves/buttonText"
+msgstr "Αγορά"
+
+msgid "currency_reserves/description/credit"
+msgstr "Πλεονεκτήματα Προνομιακού Λογαριασμού WoT"
+
+msgid "currency_reserves/description/freeXP"
+msgstr "Πλεονεκτήματα Προνομιακών Οχημάτων Βαθμίδας X"
+
+msgid "currency_reserves/description/gold"
+msgstr "Πλεονεκτήματα WoT Plus"
+
+msgid "currency_reserves/header/active"
+msgstr "Τα Ταμιευτήρια ανοίγουν την ίδια ώρα {{@ style (color #EDE6D9E5)}}κάθε 7 ημέρες{{/}}"
+
+msgid "currency_reserves/header/inactive"
+msgstr "Στα Ταμιευτήρια αποθηκεύονται προσωρινά νομίσματα του παιχνιδιού, που αποδίδονται τελικά στον εκάστοτε παίκτη. Τα Ταμιευτήρια ανοίγουν την ίδια ώρα {{@ style (color #EDE6D9E5)}}κάθε 7 ημέρες{{/}}."
+
+msgid "currency_reserves/inactive/common/description/credit"
+msgstr "Προνομιακός Λογαριασμός WoT"
+
+msgid "currency_reserves/inactive/common/description/freeXP"
+msgstr "Προνομιακό Όχημα Βαθμίδας X"
+
+msgid "currency_reserves/inactive/common/description/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/description/credit"
+msgstr "Ενεργοποιήστε τον {{@ style (color #FFE4C0)}}Προνομιακό Λογαριασμό WoT{{/}} και κερδίστε μέχρι και {{currency}} κάθε 7 ημέρες"
+
+msgid "currency_reserves/inactive/description/freeXP"
+msgstr "Αποκτήστε ένα {{@ style (color #FFE4C0)}}Προνομιακό Όχημα Βαθμίδας X{{/}} και κερδίστε μέχρι και {{currency}} κάθε 7 ημέρες"
+
+msgid "currency_reserves/inactive/description/gold"
+msgstr "Ενεργοποιήστε το {{@ style (color #FFE4C0)}}WoT Plus{{/}} και κερδίστε μέχρι και {{currency}} κάθε 7 ημέρες"
+
+msgid "currency_reserves/inactive/link/credit"
+msgstr "Προνομιακός Λογαριασμός WoT"
+
+msgid "currency_reserves/inactive/link/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/text/credit"
+msgstr "Το Ταμιευτήριο των Credits ξαναγεμίζει μόνο με ενεργό {{link}}"
+
+msgid "currency_reserves/inactive/text/freeXP"
+msgstr "Αποκτήστε ένα Προνομιακό Όχημα της Βαθμίδας X"
+
+msgid "currency_reserves/inactive/text/gold"
+msgstr "Το Ταμιευτήριο του Gold ξαναγεμίζει μόνο με ενεργή συνδρομή {{link}}"
+
+msgid "currency_reserves/notifications/freXP_reserve/button"
+msgstr "Στο Ταμιευτήριο"
+
+msgid "currency_reserves/notifications/freXP_reserve/description"
+msgstr "Αποκτήσατε ένα όχημα το οποίο συγκεντρώνει για λογαριασμό σας Free XP στο Ταμιευτήριο."
+
+msgid "currency_reserves/notifications/freXP_reserve/title"
+msgstr "Κερδίστε Free XP για το Ταμιευτήριο!"
+
+msgid "currency_reserves/title/credit"
+msgstr "Ταμιευτήριο Credits"
+
+msgid "currency_reserves/title/freeXP"
+msgstr "Ταμιευτήριο Free XP"
+
+msgid "currency_reserves/title/gold"
+msgstr "Ταμιευτήριο Gold"
+
+msgid "currency_reserves/tooltips/freeXP/description"
+msgstr "Λάβετε μέρος σε μάχες με Προνομιακά Οχήματα της Βαθμίδας X για να αποθηκεύσετε Free XP στο Ταμιευτήριο. Μία φορά κάθε 7 ημέρες, όλα τα αποθηκευμένα Free XP πιστώνονται αυτόματα στον λογαριασμό σας."
+
+msgid "currency_reserves/tooltips/freeXP/title"
+msgstr "Όλα τα Προνομιακά Οχήματα της Βαθμίδας X κερδίζουν Free XP για το Ταμιευτήριο"
+
+msgid "currency_reserves/unavailable"
+msgstr "Προσωρινή μη διαθεσιμότητα"
+
+msgid "currency_reserves/zero"
+msgstr "0"
+
+msgid "rewards/footer"
+msgstr "Θετικόν!"
+
+msgid "rewards/title"
+msgstr "ΤΟ ΤΑΜΙΕΥΤΗΡΙΟ ΑΝΟΙΞΕ!"
+
+msgid "rewards/warning/credits/link"
+msgstr "Προνομιακό Λογαριασμό WoT"
+
+msgid "rewards/warning/credits/text"
+msgstr "Η αποταμίευση των credits έχει ανασταλεί. Ενεργοποιήστε τον {{link}} για να συνεχιστεί η αποταμίευση."
+
+msgid "rewards/warning/freeXP/link"
+msgstr "Προνομιακά Οχήματα Βαθμίδας X"
+
+msgid "rewards/warning/freeXP/text"
+msgstr "Λάβετε μέρος σε μάχες με {{link}} για να συγκεντρώσετε περισσότερα Free XP."
+
+msgid "rewards/warning/gold/link"
+msgstr "WoT Plus"
+
+msgid "rewards/warning/gold/text"
+msgstr "Η αποταμίευση του gold έχει ανασταλεί. Ενεργοποιήστε το {{link}} για να συνεχιστεί η αποταμίευση."

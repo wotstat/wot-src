@@ -1858,6 +1858,15 @@ msgstr "Kuljetus tehty onnistuneesti. %(res)s teollisuusresurssia kuljetettu rak
 msgid "fortification/vacationSet"
 msgstr "Linnake säilyttää puolueettomuutensa %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Vapaan kokemuksen kertyminen on keskeytetty."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Vapaan kokemuksen varasto ei ole tällä hetkellä saatavilla"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Vapaan kokemuksen varasto on saatavilla"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Toimenpide ei ole saatavilla."
 
@@ -3252,6 +3261,9 @@ msgstr "Hyvin ansaittu palkinto -tapahtuma on väliaikaisesti tauolla huoltotoim
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Virhe palkintoja vastaanotettaessa. Toiminto ei väliaikaisesti ole saatavilla."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Toiminto ei väliaikaisesti ole saatavilla. Ole hyvä ja yritä myöhemmin uudelleen."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Virhe palkintoa vastaanotettaessa. Ole hyvä ja yhteyttä Pelaajatukeen."

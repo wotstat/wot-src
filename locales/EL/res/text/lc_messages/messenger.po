@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Ανοίχτηκαν τα Ταμιευτήρια των Credits & Gold!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Το Ταμιευτήριο άνοιξε!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Πλειστηριασμός"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Κερδισμένα Tokens"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Credits που λάβατε"
+msgstr "Κερδισμένα credits"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Κερδισμένα bonds"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Παραλαβή Anniversary Coins"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Κερδισμένο Free Experience"
+msgstr "Κερδισμένα Free XP"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Κερδισμένο Gold"
+msgstr "Κερδισμένο gold"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Βραβείο Hero of Our Time"
@@ -2541,6 +2544,9 @@ msgstr "Το Οχυρό σας έχει κηρύξει Ουδετερότητα.
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s Βιομηχανικοί Πόροι προστέθηκαν στην αποθήκη του Κέντρου Διοίκησης."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Το Ταμιευτήριο των Free XP έχει γεμίσει. Δεν μπορείτε να μαζέψετε περισσότερα Free XP."
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Στη Διοργάνωση"

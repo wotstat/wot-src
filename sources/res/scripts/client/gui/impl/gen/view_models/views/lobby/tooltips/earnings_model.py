@@ -3,7 +3,7 @@ from frameworks.wulf import Array, ViewModel
 class EarningsModel(ViewModel):
     __slots__ = ()
 
-    def __init__(self, properties=14, commands=0):
+    def __init__(self, properties=16, commands=0):
         super(EarningsModel, self).__init__(properties=properties, commands=commands)
         return
 
@@ -109,6 +109,20 @@ class EarningsModel(ViewModel):
         self._setBool(13, value)
         return
 
+    def getFreeXpReserve(self):
+        return self._getBool(14)
+
+    def setFreeXpReserve(self, value):
+        self._setBool(14, value)
+        return
+
+    def getIsFreeXpLimitReached(self):
+        return self._getBool(15)
+
+    def setIsFreeXpLimitReached(self, value):
+        self._setBool(15, value)
+        return
+
     def _initialize(self):
         super(EarningsModel, self)._initialize()
         self._addNumberProperty(b'xp', 0)
@@ -125,4 +139,6 @@ class EarningsModel(ViewModel):
         self._addNumberProperty(b'maxBpScore', -1)
         self._addNumberProperty(b'bpReward', 0)
         self._addBoolProperty(b'bpActive', False)
+        self._addBoolProperty(b'freeXpReserve', False)
+        self._addBoolProperty(b'isFreeXpLimitReached', False)
         return

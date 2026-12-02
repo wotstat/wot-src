@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Réserves de crédits et de pièces d'or ouvertes !"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "La Réserve de devises est ouverte !"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Enchère"
 
@@ -2279,7 +2282,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
 msgstr "Expérience libre reçue"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Or reçu"
+msgstr "Pièces d'or reçues"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Distinction Héros de notre époque"
@@ -2541,6 +2544,9 @@ msgstr "Votre bastion a déclaré sa neutralité.\nAucun clan ne peut vous attaq
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "Aide depuis la zone arrière\n%(defResCount)s unités de ressources industrielles ont été ajoutées à l'entrepôt du centre de commandement."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Votre Réserve d'EXP. libre est pleine. Vous ne pouvez plus accumuler d'EXP. libre"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Aller à l'évènement"

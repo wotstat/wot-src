@@ -1858,6 +1858,15 @@ msgstr "Le transport a bien été terminé. %(res)s ressources industrielles ont
 msgid "fortification/vacationSet"
 msgstr "Le bastion conserve la neutralité %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "L'accumulation d'Expérience libre a été suspendue."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "La Réserve d'EXP. libre est actuellement indisponible"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "La Réserve d'EXP. libre est disponible"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "L'opération n'est pas disponible."
 
@@ -3252,6 +3261,9 @@ msgstr "L'évènement Récompense bien méritée est temporairement suspendu en 
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Erreur de réception des récompenses. L'opération est temporairement indisponible."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Cette action est temporairement indisponible. Veuillez réessayer plus tard."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Erreur lors de l'obtention de la récompense. Veuillez contacter l'Aide aux joueurs."

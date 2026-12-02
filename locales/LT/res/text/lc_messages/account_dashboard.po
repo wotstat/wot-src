@@ -178,11 +178,32 @@ msgstr "Įsigykite\nWoT Premium paskyrą"
 msgid "premiumQuests/heading"
 msgstr "Premium misijos"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Kreditų saugykla"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Laisvosios patirties saugykla"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Reikalinga X lygio Premium mašina"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Aukso saugykla"
+
+msgid "reserveStock/premiumRequired"
+msgstr "Reikalinga WoT Premium paskyra"
+
+msgid "reserveStock/reserveFull"
+msgstr "Saugykla pilna"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Laikinai nepasiekiama"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "Reikalinga WoT Plus prenumerata"
 
 msgid "temporarilyUnavailable"
 msgstr "Laikinai nepasiekiama"

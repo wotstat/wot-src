@@ -1238,13 +1238,13 @@ msgid "crystals/info/tab/earn/events/title"
 msgstr "BONOS POR EVENTOS"
 
 msgid "crystals/info/tab/earn/level/description"
-msgstr "Se ganan bonos en los vehículos de %(level10And11) y los vehículos premium de %(level9)\ncon un indicador activo en el siguiente modo:"
+msgstr "Los bonos se ganan a bordo de vehículos desarrollables de %(level10And11) y de vehículos premium de %(level9And10)\nque tengan un indicador activo en los siguientes modos:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "Nivel X y XI"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "nivel IX"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "Nivel IX y X"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr "Batallas\naleatorias"
@@ -1283,10 +1283,16 @@ msgid "crystals/info/tab/get/card/win"
 msgstr "Victoria"
 
 msgid "crystals/info/tab/get/description"
-msgstr "Libra Batallas aleatorias en vehículos con un indicador activo para ganar bonos. Cuanto mayor sea tu posición en los resultados de la batalla por experiencia ganada, más bonos recibirás."
+msgstr "Para ganar bonos, libra %(randomBattles)s a bordo de vehículos que lleven un indicador activo. Cuanto más alta sea la posición en los resultados de batalla según la EXP base obtenida, más bonos recibirás por la batalla."
 
-msgid "crystals/info/tab/get/random"
-msgstr "BATALLA ALEATORIA"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Batallas aleatorias"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "Vehículos premium de nivel IX y vehículos desarrollables de nivel X y XI"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "Vehículos premium de nivel X"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Condiciones de obtención"

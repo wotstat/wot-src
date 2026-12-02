@@ -1858,6 +1858,15 @@ msgstr "Транспортирането е завършено успешно. %
 msgid "fortification/vacationSet"
 msgstr "Укреплението спазва неутралитет %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Натрупването на свободен опит е преустановено."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Резервът за свободен опит в момента не е наличен"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Резервът за свободен опит е наличен"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Операцията не е достъпна."
 
@@ -3252,6 +3261,9 @@ msgstr "Събитието „Заслужена награда“ е време
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Грешка при получаване на награди. Операцията е временно недостъпна."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Действието е временно недостъпно. Моля опитайте пак по-късно."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Грешка при получаване на наградата. Моля, свържете се с поддръжката на играча."

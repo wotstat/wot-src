@@ -2224,6 +2224,9 @@ msgstr "%(label)s %(count)s шт."
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Сховища кредитів та золота відкриті!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Сховище валюти відкрито!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Аукціон"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Отримано жетонів"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Отримано кредитів"
+msgstr "Здобуті кредити"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Одержано бон"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Отримано ювілейних монет"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Отримано вільного досвіду"
+msgstr "Здобутий вільний досвід"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Отримано золота"
+msgstr "Здобуте золото"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Нагорода «Герой нашого часу»"
@@ -2541,6 +2544,9 @@ msgstr "Ваш Укріпрайон оголосив нейтралітет.\nІ
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "На склад командного центру зараховано %(defResCount)s одиниць промресурсу."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Ваше сховище вільного досвіду заповнене. Ви більше не можете накопичувати вільний досвід."
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "До події!"

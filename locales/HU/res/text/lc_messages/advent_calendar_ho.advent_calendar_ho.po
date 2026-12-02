@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "bonusName/ny_gp"
+msgstr "Ajándékérmék"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Használj nyersanyagokat az ajtók kinyitásához és az ajándékok megszerzéséhez mindennap {{date}}-ig. Az utolsó ajtót\ndecember 31-én ingyen kinyithatod."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Nyersanyagokat a küldetések teljesítésével szerezhetsz, a saját és a legjobb barátaid falvaiból gyűjthetsz be mindennap, illetve a nagy dobozokból kaphatsz."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Nincs elég nyersanyagod"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Nyisd ki az adventi kalendárium hátralevő ajtóit ünnepi hadműveleti nyersanyagok felhasználásával {{date}}-ig!"
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Ajándékterminál-token hozzáadva"
+
+msgid "notification/ny_gp/title"
+msgstr "Ajándékérmék hozzáadva"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D-kiegészítők"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Véletlenszerű faszín"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Kredit"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Arany"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "VIII–X-es szintű jármű"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Véletlenszerű nyersanyagok"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "II–V-ös szintű prémium jármű"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Meleg borostyán"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Kőzetkristály"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Tiszta smaragd"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Meteoritvas"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "WoT prémiumfiók-napok"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Véletlenszerű dísz"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "3D-stílusok IX-X-es szintű járművekhez"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Nagy újévi doboz"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "MINDEN DOBOZBAN MEGTALÁLHATÓ"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "A listán szereplő tárgyak megszerzési esélye: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Nyisd ki {{@ style (color #FFE4C0)}} a kalendárium további {{count}} ajtaját{{/}}, hogy megkaphasd ezt az ajándékot."
+msgstr[1] "Nyisd ki {{@ style (color #FFE4C0)}} a kalendárium további {{count}} ajtaját{{/}}, hogy megkaphasd ezt az ajándékot."
+msgstr[2] "Nyisd ki {{@ style (color #FFE4C0)}} a kalendárium további {{count}} ajtaját{{/}}, hogy megkaphasd ezt az ajándékot."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Nem vetted át időben az ajándékot"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Nincs megszerezve"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Szerezd meg az előrehaladás előző ajándékát a feloldásához."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Megszerezve"
+
+msgid "purchaseView/cancel"
+msgstr "Mégse"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Nyersanyagokat a küldetések teljesítésével szerezhetsz,\na saját és a legjobb barátaid falvaiból gyűjthetsz be mindennap, illetve a nagy dobozokból kaphatsz."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Nincs elég nyersanyagod"
+
+msgid "purchaseView/open"
+msgstr "Kinyitás"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "A dobozokhoz"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Kattints a nagy dobozokhoz való továbblépéshez"
+
+msgid "server_error"
+msgstr "Technikai okok miatt a művelet átmenetileg nem érhető el. Kérjük, próbáld meg újra később."

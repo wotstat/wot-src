@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "added/attachment"
+msgstr "3D-tillbehör tillagda:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Uppdrag för 5× erfarenhet tillagda: %(amount)s"
+
+msgid "added/credits"
+msgstr "Krediter: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Omskolningsordrar tillagda: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Uppdrag för 3× besättningserfarenhet tillagda: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Obligationer: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Valutor tillagda:"
+
+msgid "added/emblem"
+msgstr "Emblem \"%(element_name)s\" tillagt"
+
+msgid "added/equipment"
+msgstr "Utrustning tillagd:"
+
+msgid "added/gold"
+msgstr "Guld: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Inskription \"%(element_name)s\" tillagd"
+
+msgid "added/medal"
+msgstr "Medalj \"%(element_name)s\" tillagd"
+
+msgid "added/pm_token"
+msgstr "Uppdragsserie tillagd"
+
+msgid "added/premium"
+msgstr "Dagar med WoT-Premiumkonto tillagda: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Premiumvagnar tillagda:"
+
+msgid "added/projectionDecal"
+msgstr "Dekal \"%(element_name)s\" tillagd"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (i %(days)s dagar)"
+
+msgid "added/slots"
+msgstr "Platser tillagda:"
+
+msgid "added/style"
+msgstr "2D-stil \"%(element_name)s\" tillagd"
+
+msgid "added/universalManual"
+msgstr "Allmänna läroböcker tillagda: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Vagnar tillagda:"
+
+msgid "added/vehiclesRented"
+msgstr "Premiumvagnar tillagda att hyra:"
+
+msgid "addedCollector/badge"
+msgstr "%(element_name)s tillagd"
+
+msgid "addedCollector/medal"
+msgstr "Medalj \"%(element_name)s\" tillagd"
+
+msgid "addedCollector/stripe"
+msgstr "Ränder \"%(element_name)s\" tillagda"
+
+msgid "additionReward/title"
+msgstr "Övrigt mottaget:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Medalj: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Rand: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Övrigt mottaget:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Uppfattat!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Uppdragsserie"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "BELÖNINGAR MOTTAGNA!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Fler belöningar!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "BONUSBELÖNING"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}PREMIUMVAGNAR{gold_Close}&nbsp;MOTTAGNA!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Uppfattat!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Fler belöningar!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Fler vagnar!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Välj en annan gren"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Till affären"
+
+msgid "awards/branchReward/title"
+msgstr "GREN MOTTAGEN!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Uppfattat!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Fler belöningar!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "GRATTIS"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "DU ÄR EN {gold_Open}SAMLARE!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Du har utforskat och köpt alla klass VI–X-fordon – en verkligt anmärkningsvärd bedrift. Din hängivenhet och passion för spelet är berömvärd. Som ett tecken på vår uppskattning ger vi dig titeln Samlare. Bär den med stolthet – du har förtjänat den!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "VÄLJ GREN ATT MOTTA"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Gren:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Välj en teknologiträdgren att motta"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Ta emot belöning"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Alla tillgängliga vagnar från den här nationen finns redan i ditt garage."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "TA EMOT BELÖNING"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Klicka för mer information om evenemanget"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Välj senare"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Du får:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) vagn"
+msgstr[1] "%(value) vagnar"
+msgstr[2] "%(value) vagnar"
+
+msgid "branchSelection/title"
+msgstr "Din välförtjänta gratisgren"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Välj en annan gren"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "GRENVAL"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Du äger redan alla vagnar i denna lista."
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "VÄLJ GREN ATT MOTTA"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Utrustningsuppsättning (%(count)s element)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Utrustningsuppsättning:"
+
+msgid "introPage/button/confirm"
+msgstr "Ta emot belöning"
+
+msgid "introPage/button/youtube"
+msgstr "Om belöningen"
+
+msgid "introPage/content/section1/description"
+msgstr "Klass VI–X-vagnar från din valda gren kommer att undersökas och krediteras till ditt konto, med undantag för de vagnar som du redan äger."
+
+msgid "introPage/content/section1/title"
+msgstr "Teknisk gren"
+
+msgid "introPage/content/section2/description"
+msgstr "Du kommer att få alla moduler för dina valda vagnar samt ett generöst utbud av stridsresurser."
+
+msgid "introPage/content/section2/title"
+msgstr "Redo för strid"
+
+msgid "introPage/content/section3/description"
+msgstr "Om du gick med i spelet efter 3 december kan du välja en ytterligare gren att ta emot."
+
+msgid "introPage/content/section3/title"
+msgstr "Gren för nykomlingar"
+
+msgid "introPage/deadline"
+msgstr "Ta emot belöning före %(datetime)"
+
+msgid "introPage/title"
+msgstr "WOT 2.0-BELÖNINGEN ÄR TILLBAKA!"
+
+msgid "nations/china"
+msgstr "Kina"
+
+msgid "nations/czech"
+msgstr "Tjeckoslovakien"
+
+msgid "nations/france"
+msgstr "Frankrike"
+
+msgid "nations/germany"
+msgstr "Tyskland"
+
+msgid "nations/italy"
+msgstr "Italien"
+
+msgid "nations/japan"
+msgstr "Japan"
+
+msgid "nations/poland"
+msgstr "Polen"
+
+msgid "nations/sweden"
+msgstr "Sverige"
+
+msgid "nations/uk"
+msgstr "Storbritannien"
+
+msgid "nations/usa"
+msgstr "USA"
+
+msgid "nations/ussr"
+msgstr "Sovjetunionen"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Den här vagnen kan inte tas emot under det här evenemanget"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Klass: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Ej tillgänglig"
+
+msgid "notification/claimButton/text"
+msgstr "Ta emot belöning"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Den här funktionen är inte tillgänglig när du är i en pluton, i kö för att gå med i strid eller i ett träningsrum."
+
+msgid "notification/title"
+msgstr "Ta emot din\nvälförtjänta gratisgren!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Uppfattat!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Till affären"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Växla in dina marker mot belöningar i affären"
+
+msgid "rewardCompensation/subTitle"
+msgstr "GRATTIS"
+
+msgid "rewardCompensation/text"
+msgstr "Du har nått en fantastisk milstolpe genom att samla alla forskningsbara vagnar klass VI-X. Din hängivenhet och uthållighet i spelet gör dig till en sann legend i World of Tanks. Tack för att du är del av vår gemenskap!"
+
+msgid "rewardCompensation/title"
+msgstr "EN ANMÄRKNINGSVÄRD PRESTATION"
+
+msgid "rewardReceived/title"
+msgstr "Belöning mottagen"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Avbryt"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Ta emot belöning"
+
+msgid "selectionConfirm/description"
+msgstr "Du kommer inte att kunna ändra ditt val när du har bekräftat"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Ska du ta emot %(count) vagn från grenen %(branchName)?"
+msgstr[1] "Ska du ta emot %(count) vagnar från grenen %(branchName)?"
+msgstr[2] "Ska du ta emot %(count) vagnar från grenen %(branchName)?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} finns redan i garaget och kommer inte att bli krediterade eller kompenserade"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} finns redan i garaget och kommer inte att bli krediterade eller kompenserade"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Gratis gren i teknologiträdet"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "En hel gren med vagnar klass VI-X för valfri nation till ditt garage, helt gratis. Öppna vägen till ännu kraftfullare vagnar utan att behöva forska fram alla vagnar längs vägen!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Gratis gren i teknologiträdet"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Uppdrag{whiteSpanish_Close} finns tillgängliga {whiteSpanish_Open}fram till %(month)s %(day)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 personliga reserver"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 dagar WoT-Premiumkonto"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 uppdrag som ger 3x besättningserfarenhet"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 uppdrag som ger 5× erfarenhet"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Ger tillgång till en serie uppdrag med ytterligare belöningar när de är slutförda:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Uppdragsserie"
+
+msgid "tooltips/event_banner/description"
+msgstr "Ta emot den största belöningen i WoT:s historia om du missade den under Uppdatering 2.0! Du kan även ta emot en extra gren i teknologiträdet som en del av Välförtjänt Belöning."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Den här funktionen är inte tillgänglig när du är i en pluton, i kö för att gå med i strid, anpassar vagnens utseende, eller i ett träningsrum."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Evenemanget är tillgängligt i {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "WoT 2.0-belöning"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Årets välförtjänta belöning innehåller även en hel gren, klass VI-X, i teknologiträdet. Gäller till nästa speluppdatering."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Tid kvar att ta emot grenen: {{timer}}"

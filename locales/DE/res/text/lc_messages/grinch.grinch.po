@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Erzeugt einen Schneesturm um Ihr Fahrzeug herum, der Gegnern Schaden zufügt und sie für %duration% s einfriert. Eingefrorene Ziele sind bewegungsunfähig und können keine Fähigkeiten einsetzen."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Frost"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Feuert Klebstoff, der für %duration% s den Einsatz von Fähigkeiten verhindert und Schaden über Zeit verursacht. Kann in Verborgenheit eingesetzt werden."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Klebstoff"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Lässt Ihr Fahrzeug in die Sichtrichtung der Kamera springen, ohne Geschwindigkeit zu verlieren."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Sprung"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Feuert nach einem Zielvorgang von %duration% s eine Lenkrakete ab, die das Ziel verfolgt, bis sie es trifft oder aus dem Blickfeld verliert."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Rakete"
+
+msgid "abilityTooltip/rage/body"
+msgstr "Verleiht Ihrem Fahrzeug für %duration% s eine verbesserte Nachladezeit, Turmdrehung und Motorleistung, dafür erleidet es jede Sekunde Schaden. Während dieser Zeit kann es nicht zerstört werden."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Zorn"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Aktiviert für %duration% s einen Raketenschub, der den erlittenen Rammschaden reduziert und die Zielverfolgung von Lenkraketen stört."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Schub"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Repariert die Ketten Ihres Fahrzeugs und stellt eine geringe Menge an SP wieder her."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Panzer-Tape"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Standardgeschütz, das langsame Papierbälle mit hohem Schaden abfeuert."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Papierball"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Geschütz mit Magazinladesystem mit langsamen, panzerbrechenden Papierkugeln."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Papierkugeln"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "MG mit Schnellfeuer, das schnelle Papierstacheln abschießt. Anfangs präzise, verliert aber schnell an Genauigkeit."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Papierstacheln"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Scannt einen Bereich vor dem Fahrzeug mit einem Sonar, wodurch Gegner für %duration% s Schaden erleiden und markiert werden. Markierte Ziele bleiben sichtbar und erleiden zusätzlichen Schaden."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Sonar"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Macht für %duration% s unaufklärbar. Der erste Schuss verursacht zusätzlichen Schaden."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Verborgenheit"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Setzt einen Geschützturm ein, der Gegner entdeckt und angreift. Es können nur zwei Geschütztürme gleichzeitig aktiv sein. Wenn Sie einen Dritten aufstellen, wird der älteste Geschützturm zerstört."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Geschützturm"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Maximale Wartezeit erreicht. Wählen Sie einen anderen Server oder versuchen Sie es später noch einmal."
+
+msgid "banner/eventLasts"
+msgstr "Bis zum %(day)s. %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "Das Event startet bald"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Das Event startet bald"
+
+msgid "banner/new"
+msgstr "NEU"
+
+msgid "banner/pause"
+msgstr "Die Gefechte von Kapitel %(chapter)s\nbeginnen am %(date)s."
+
+msgid "banner/postmortem"
+msgstr "Eventgefechte abgeschlossen\nFortschritt verfügbar"
+
+msgid "banner/postmortem_until"
+msgstr "Bis %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Beginnt in %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Festlicher Spielmodus"
+
+msgid "banner/title"
+msgstr "WINTERÜBERFALL"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Aktive Spieler:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "INSEL EROBERT"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Gegner in Eroberungszone"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Zerstören Sie gegnerische Geschütztürme"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Erobert!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Nicht verfügbar"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Schnappen Sie sich Geschenke und liefern Sie sie in der Basis Ihres Teams ab."
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Zeigt die Geschenke in bestimmten Bereichen der Karte. Stellen Sie sicher, dass Ihr Team dort ist, um sie einzusammeln."
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Sie können auch Geschenke aus der Basis Ihrer Gegner stehlen."
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Zerstören Sie gegnerische Fahrzeuge, damit sie ihre Geschenke fallen lassen."
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Schnappen Sie sich Geschenke und liefern Sie sie in der Basis Ihres Teams ab."
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Zeigt die Geschenke in bestimmten Bereichen der Karte. Stellen Sie sicher, dass Ihr Team dort ist, um sie einzusammeln."
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Sie können auch Geschenke aus der Basis Ihrer Gegner stehlen."
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Zerstören Sie gegnerische Fahrzeuge, damit sie ihre Geschenke fallen lassen."
+
+msgid "battle/helpView/title"
+msgstr "Wie man spielt"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Sammeln Sie Geschenke, um zu gewinnen. Sie können sie überall auf der Karte verteilt oder in gegnerischen Basen finden und aufsammeln, nachdem Sie gegnerische Fahrzeuge zerstört haben."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Schnappen Sie sich die Geschenke!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Bleiben Sie wachsam, denn andere Teams werden versuchen, Ihnen Ihre Geschenke zu stehlen. Halten Sie sie davon ab, oder stehlen Sie ihre Geschenke zuerst!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "Winterüberfall"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Die Basis Ihres Teams stellt Ihre SP mit der Zeit wieder her, es sei denn, Sie werden vom Gegner unter Feuer genommen."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Trautes Heim, Glück allein"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Wählen Sie den richtigen Fahrzeugtyp, um maximale Leistung einzubringen. Träger gehen verstohlen vor, Verteidiger können Gegner entdecken und jagen und Sturmsoldaten verursachen viel Schaden."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Welcher Typ darf es sein?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Schießen"
+
+msgid "battle/settings/disabled"
+msgstr "In diesem Spielmodus können Sie diese Einstellungen nicht ändern."
+
+msgid "common/teams/blue"
+msgstr "Blau"
+
+msgid "common/teams/magenta"
+msgstr "Violett"
+
+msgid "common/teams/yellow"
+msgstr "Gelb"
+
+msgid "entryPointTooltip/complete"
+msgstr "Zusätzliche Belohnungen, die verdient werden können"
+
+msgid "entryPointTooltip/description"
+msgstr "Im Dorf der Feiertags-Ops ist ein mysteriöser Kuriositätenladen eingetroffen. Dort befindet sich zwischen vielen komischen und wunderbaren Dingen auch ein ungewöhnliches Brettspiel. Ein genauerer Blick zeigt, dass es sich um eine Miniatur-Winterwelt aus Papier handelt und ... bewegen sich diese Figuren etwa? Das Brett verspricht ein unvergessliches Abenteuer, in dem Sie jede Menge Geschenke aus einer festlichen Herausforderung erwarten!"
+
+msgid "entryPointTooltip/header"
+msgstr "WINTERÜBERFALL"
+
+msgid "entryPointTooltip/mode"
+msgstr "MODUS"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "– Umschalten auf anderen Spielmodus"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Das Event startet bald"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Die Leistung Ihres Computers reicht für diesen Modus nicht aus. Es können Probleme bei Grafik und Fahrzeugbewegung auftreten. Clientabstürze sind ebenfalls wahrscheinlich."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Dieser Modus verlangt eine hohe Computerleistung. Es können Probleme beim Laden von Karten, der Grafik und der Fahrzeugbewegung auftreten. Reicht diese nicht aus, sollten Sie die Grafikqualität in den Einstellungen heruntersetzen."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Geringe Leistung"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Verringerte Leistung"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Alle Gefechte des Winterüberfalls sind vorbei."
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Gefechte nicht verfügbar"
+
+msgid "npc"
+msgstr "Wächterpanzer"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Belohnung für Gefechtswertung"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Fähigkeitsunterstützung"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Basis verteidigt"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Schaden verursacht"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Abgeliefert"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Zerstört"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Rammen"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Aufklärung / Unterstützung"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Blau"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Violett"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Gelb"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1."
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2."
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3."
+
+msgid "postBattle/captionSubtitle"
+msgstr "Gefecht beendet: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Winterüberfall: %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "SCHLIESSEN"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Zur Artigen-Liste hinzufügen"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Zur Unartigen-Liste hinzufügen"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Erneut zusammen spielen"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Von der Artigen-Liste entfernen"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Von der Unartigen-Liste entfernen"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Feiertagsstimmung senden"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Papiere des Spielers"
+
+msgid "postBattle/continueButton"
+msgstr "Weiter"
+
+msgid "postBattle/place"
+msgstr "Platz"
+
+msgid "postBattle/placeInTeam"
+msgstr "Platzierung im Team"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Gefechtsergebnis"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Gefechtswertung"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "Basierend auf Ihrer Teamplatzierung und Ihrer persönlichen Leistung verdienten Sie sich"
+
+msgid "postBattle/team"
+msgstr "Team"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Ihre Gesamtbelohnung"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Geschenkmünzen"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Fähigkeitsunterstützung"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Fähigkeitsunterstützung"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Fähigkeitsunterstützung"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Basis verteidigt"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Schaden verursacht"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Schaden erlitten"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Schaden erlitten"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Schaden erlitten"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Schaden verursacht"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Schaden verursacht"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Schaden erlitten"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Abgeliefert"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Schaden erlitten"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Schaden erlitten"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Schaden verursacht"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Schaden verursacht"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Geschützturm zerstört"

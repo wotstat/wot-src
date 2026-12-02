@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Credit- og gullreserver åpnet!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Valutareserven er åpen!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Auksjon"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Polletter mottatt"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Credits mottatt"
+msgstr "Credits tjent"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Sedler mottatt"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Jubileumsmynter mottatt"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Frie erfaringspoeng mottatt"
+msgstr "Fri erfaring tjent"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Mottatt gull"
+msgstr "Gull tjent"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Hero of Our Time utmerkelse"
@@ -2541,6 +2544,9 @@ msgstr "Ditt forsvarsverk erklærte nøytralitet.\nAndre klaner kan ikke angripe
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s enheter med industrielle ressurser lagt til lageret på Kommandosentralen."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Din reserve med fri erfaring er full. Du kan ikke akkumulere mer fri erfaring"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Gå til eventet"

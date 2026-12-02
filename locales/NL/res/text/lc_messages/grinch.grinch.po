@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Ontketent een sneeuwstorm rond je voertuig die vijanden voor %duration% s beschadigt, bevriest en immobiliseert, en hun bekwaamheden uitschakelt."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Vorst"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Vuurt lijm af die alle bekwaamheden voor %duration% s uitschakelt en over tijd schade veroorzaakt. Kan vanuit stealth worden gebruikt."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Lijm"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Laat je voertuig in de richting van de camera springen zonder snelheid te verliezen."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Sprong"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Vuurt een geleide raket af na %duration% s van vergrendeling. Volgt het doelwit tot de impact of tot het doelwit niet meer zichtbaar is."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Raket"
+
+msgid "abilityTooltip/rage/body"
+msgstr "%duration% s lang nemen je herlaadtijd, koepeldraaisnelheid en motorvermogen toe, maar je voertuig ontvangt elke seconde schade. Je voertuig kan hierdoor niet worden vernietigd."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Razernij"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Activeert een raketboost voor %duration% s, vermindert ontvangen ramschade en verstoort geleide raketten."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Boost"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Repareert de rupsbanden van je voertuig en herstelt een kleine hoeveelheid HP."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Plakband"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Standaard kanon met langzame papieren ballen met hoge schade."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Papieren bal"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Magazijnkanon met langzame, pantserdoorborende papieren kogels."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Papieren kogels"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Snel vurend machinegeweer geladen met papieren punten. Aanvankelijk nauwkeurig, maar dat neemt snel af."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Papieren punten"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Scant een gebied voor het voertuig, waardoor vijanden %duration% s lang worden beschadigd en gemarkeerd. Gemarkeerde doelwitten blijven zichtbaar en ontvangen extra schade."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Scan"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Je kunt %duration% s lang niet worden gespot. Het eerste schot veroorzaakt extra schade."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Stealth"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Plaatst een koepel die vijanden verkent en aanvalt. Er kunnen tegelijkertijd twee koepels actief zijn; als je een derde plaatst, wordt de oudste verwijderd."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Koepel"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "De maximale wachttijd voor een gevecht is overschreden. Selecteer een andere server of probeer het later opnieuw."
+
+msgid "banner/eventLasts"
+msgstr "Tot %(day)s %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "Het evenement is binnenkort beschikbaar"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Het evenement is binnenkort beschikbaar"
+
+msgid "banner/new"
+msgstr "NIEUW"
+
+msgid "banner/pause"
+msgstr "Hoofdstuk %(chapter)s-gevechten\nbeginnen op %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Evenementgevechten zijn afgelopen\nProgressie is beschikbaar"
+
+msgid "banner/postmortem_until"
+msgstr "Tot %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Begint over %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Feestelijke spelmodus"
+
+msgid "banner/title"
+msgstr "WINTERPLUNDERING"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Actieve spelers:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "EILAND VEROVERD"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Vijand in veroveringszone"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Vernietig vijandelijke koepels"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Veroverd!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Onbeschikbaar"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Pak cadeautjes en lever ze af bij de basis van je team"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Cadeautjes verschijnen in bepaalde gebieden van de kaart – zorg dat je team daar is om ze op te rapen"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Je kunt ook bij vijandelijke bases cadeautjes stelen"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Vernietig vijandelijke voertuigen om hun cadeautjes te laten vallen"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Pak cadeautjes en lever ze af bij de basis van je team"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Cadeautjes verschijnen in bepaalde gebieden van de kaart – zorg dat je team daar is om ze op te rapen"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Je kunt ook bij vijandelijke bases cadeautjes stelen"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Vernietig vijandelijke voertuigen om hun cadeautjes te laten vallen"
+
+msgid "battle/helpView/title"
+msgstr "Hoe te spelen"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Verzamel cadeautjes om te winnen. Je vindt ze overal op de kaart en in vijandelijke bases, maar je kunt ze ook oprapen nadat je vijandelijke voertuigen hebt vernietigd."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Pak de cadeautjes!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Blijf goed opletten, want andere teams zullen proberen cadeautjes van je te stelen. Voorkom dat ze dat doen of steel hun cadeautjes als eerst!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "WINTERPLUNDERING"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "De basis van je team zal je HP herstellen, tenzij je door de vijand onder vuur wordt genomen."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Oost west, thuis best"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Kies het juiste voertuigtype om je prestatie te optimaliseren. Carriers zijn sneaky, Defenders kunnen vijanden verkennen en achtervolgen, en Assaults veroorzaken veel schade."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Wat is jouw favoriete type?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Schiet"
+
+msgid "battle/settings/disabled"
+msgstr "Deze instellingen kun je in deze spelmodus niet wijzigen"
+
+msgid "common/teams/blue"
+msgstr "Blauw"
+
+msgid "common/teams/magenta"
+msgstr "Paars"
+
+msgid "common/teams/yellow"
+msgstr "Geel"
+
+msgid "entryPointTooltip/complete"
+msgstr "Extra beloningen om te verdienen"
+
+msgid "entryPointTooltip/description"
+msgstr "Er is een mysterieuze winkel vol curiosa verschenen in het Operatie Feestdagen-dorp. Daarin ligt tussen allerlei vreemde en wonderbaarlijke objecten een ongebruikelijk bordspel. Van dichtbij onthult het een winterse miniatuurwereld gemaakt van papier en... bewegen die figuren nou? Het bord wenkt omstanders om een feestelijke uitdaging aan te gaan voor een onvergetelijk avontuur bomvol cadeautjes!"
+
+msgid "entryPointTooltip/header"
+msgstr "WINTERPLUNDERING"
+
+msgid "entryPointTooltip/mode"
+msgstr "MODUS"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "– wisselen naar een andere spelmodus"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Het evenement is binnenkort beschikbaar"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "De prestatie van jouw computer is voor deze modus ontoereikend. Je zult problemen ervaren met de graphics en voertuigbeweging. Het is ook waarschijnlijk dat de spelclient crasht."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Deze modus vereist een hoge computerprestatie. Je zult problemen ervaren met de graphics, voertuigbeweging en het laden van de kaart. Probeer in het geval van een onvoldoende prestatie om bij instellingen de graphics lager te zetten."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Lage prestatie"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Verminderde prestatie"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Alle Winterplundering-gevechten zijn afgelopen"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Gevechten onbeschikbaar"
+
+msgid "npc"
+msgstr "Guardian tank"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Gevechtsscore-beloning"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Bekwaamheidsassist"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Basis verdedigd"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Schade veroorzaakt"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Afgeleverd"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Vernietigd"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Rammen"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Verkenning / assistentie"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Blauw"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Paars"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Geel"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1e"
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2e"
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3e"
+
+msgid "postBattle/captionSubtitle"
+msgstr "Gevecht afgelopen: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Winterplundering %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "SLUITEN"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Toevoegen aan je Brave lijst"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Toevoegen aan je Stoute lijst"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Speel opnieuw samen"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Verwijderen uit je Brave lijst"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Verwijderen uit je Stoute lijst"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Stuur kerstgroet"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Spelerspapieren"
+
+msgid "postBattle/continueButton"
+msgstr "Doorgaan"
+
+msgid "postBattle/place"
+msgstr "Plek"
+
+msgid "postBattle/placeInTeam"
+msgstr "Plek in team"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Gevechtsresultaat"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Gevechtsscore"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "Gebaseerd op de plaatsing van je team en je persoonlijke prestatie, verdien je"
+
+msgid "postBattle/team"
+msgstr "Team"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Jouw totale beloning"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Geschenkmunten"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Bekwaamheidsassist"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Bekwaamheidsassist"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Bekwaamheidsassist"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Basis verdedigd"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Schade veroorzaakt"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Schade ontvangen"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Schade ontvangen"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Schade ontvangen"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Schade veroorzaakt"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Schade veroorzaakt"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Schade ontvangen"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Afgeleverd"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Schade ontvangen"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Schade ontvangen"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Schade veroorzaakt"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Schade veroorzaakt"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Koepel vernietigd"

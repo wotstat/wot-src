@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);"
+
+msgid "added/attachment"
+msgstr "Pievienoti 3D pielikumi:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Pievienotas x5 XP misijas: %(amount)s"
+
+msgid "added/credits"
+msgstr "Kredīti: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Pievienoti Pārtrenēšanas pavēles: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Pievienotas x3 apkalpes XP misijas: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Bonas: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Pievienotas valūtas:"
+
+msgid "added/emblem"
+msgstr "Pievienota emblēma \"%(element_name)s\""
+
+msgid "added/equipment"
+msgstr "Pievienotais aprīkojums:"
+
+msgid "added/gold"
+msgstr "Zelts: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Pievienots uzraksts \"%(element_name)s\""
+
+msgid "added/medal"
+msgstr "Pievienota medaļa \"%(element_name)s\""
+
+msgid "added/pm_token"
+msgstr "Pievienota misiju sērija"
+
+msgid "added/premium"
+msgstr "Pievienotas WoT Premium konta dienas: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Pievienoti Premiuma tanki:"
+
+msgid "added/projectionDecal"
+msgstr "Pievienota uzlīme \"%(element_name)s\""
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (uz %(days)s dienām)"
+
+msgid "added/slots"
+msgstr "Vietas pievienotas:"
+
+msgid "added/style"
+msgstr "Pievienots 2D stils \"%(element_name)s\""
+
+msgid "added/universalManual"
+msgstr "Universālās rokasgrāmatas pievienotas: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Tanki pievienoti:"
+
+msgid "added/vehiclesRented"
+msgstr "Premiuma tanki pievienoti nomai:"
+
+msgid "addedCollector/badge"
+msgstr "%(element_name)s pievienots"
+
+msgid "addedCollector/medal"
+msgstr "Pievienota medaļa \"%(element_name)s\""
+
+msgid "addedCollector/stripe"
+msgstr "Pievienota \"%(element_name)s\" strīpa"
+
+msgid "additionReward/title"
+msgstr "Arī saņemts:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Medaļa: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Strīpa: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Arī saņemts:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Sapratu!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Misiju sērija"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "BALVAS SAŅEMTAS!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Vairāk Balvas!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "BONUSA ATLĪDZĪBA"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}PREMIUMA TANKI{gold_Close}&nbsp; SAŅEMTI!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Sapratu!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Vairāk Balvas!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Vairāk Tanku!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Izvēlies citu nozari"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Uz Veikalu"
+
+msgid "awards/branchReward/title"
+msgstr "ZARS SAŅEMTS!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Sapratu!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Vairāk Balvas!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "APSVEICAM"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "JŪS ESAT {gold_Open}KOLEKCIONĀRS!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Tu esi izpētījis un iegādājies visus VI–X līmeņa tankus—patiesi ievērojams sasniegums. Tavs ieguldījums un aizrautība ir apbrīnas vērti. Par godu tam mēs piešķiram tev titulu \"Kolekcionārs\". Nēsā to ar lepnumu—tu to esi nopelnījis!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "IZVĒLIETIES ZARU, KURU SAŅEMT"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Zars:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Izvēlieties Izpētes koka zaru, ko saņemt."
+
+msgid "branchSelection/claimButton/text"
+msgstr "Saņemt Balvu"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Visi šīs valsts pieejamie tanki jau atrodas jūsu garāžā."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "SAŅEMT BALVU"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Noklikšķiniet, lai uzzinātu vairāk par pasākumu."
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Izvēlies Vēlāk"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Tu saņemsi:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) tanku"
+msgstr[1] "%(value) tankus"
+msgstr[2] "%(value) tankus"
+
+msgid "branchSelection/title"
+msgstr "Tavs labi nopelnītais Bezmaksas Zars"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Izvēlies citu nozari"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "ZARU IZVĒLE"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Tev jau pieder visi tanki no šī saraksta."
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "IZVĒLIETIES ZARU, KURU SAŅEMT"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Aprīkojuma komplekts (%(count)s vienības)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Iekārtu komplekts:"
+
+msgid "introPage/button/confirm"
+msgstr "Saņemt Balvu"
+
+msgid "introPage/button/youtube"
+msgstr "Par Balvu"
+
+msgid "introPage/content/section1/description"
+msgstr " Izvēlētās līnijas VI–X līmeņa tanki tiks izpētīti un pievienoti tavam kontam, izņemot tos, kas tev jau pieder."
+
+msgid "introPage/content/section1/title"
+msgstr "Tehnoloģiju zars"
+
+msgid "introPage/content/section2/description"
+msgstr "Saņemsi visus moduļus izvēlētajiem tankiem un dāsnu kaujas resursu piegādi."
+
+msgid "introPage/content/section2/title"
+msgstr "Gatavs Kaujai"
+
+msgid "introPage/content/section3/description"
+msgstr "Ja jūs pievienojāties spēlei pēc 3. decembra, jūs varat izvēlēties papildu zaru, ko saņemt."
+
+msgid "introPage/content/section3/title"
+msgstr "Zars jaunajiem spēlētājiem"
+
+msgid "introPage/deadline"
+msgstr "Pieprasiet atlīdzību līdz %(datetime)"
+
+msgid "introPage/title"
+msgstr "WOT 2.0 BALVA IR ATPAKAĻ!"
+
+msgid "nations/china"
+msgstr "Ķīna"
+
+msgid "nations/czech"
+msgstr "Čehoslovākija"
+
+msgid "nations/france"
+msgstr "Francija"
+
+msgid "nations/germany"
+msgstr "Vācija"
+
+msgid "nations/italy"
+msgstr "Itālija"
+
+msgid "nations/japan"
+msgstr "Japāna"
+
+msgid "nations/poland"
+msgstr "Polija"
+
+msgid "nations/sweden"
+msgstr "Zviedrija"
+
+msgid "nations/uk"
+msgstr "Lielbritānija"
+
+msgid "nations/usa"
+msgstr "A.S.V."
+
+msgid "nations/ussr"
+msgstr "P.S.R.S."
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Šo tanku nevar saņemt šī pasākuma laikā."
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Līmenis: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Nav pieejams"
+
+msgid "notification/claimButton/text"
+msgstr "Saņemt Balvu"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Šī funkcija nav pieejama, kad esat Vadā, rindā, lai pievienotos kaujai, vai treniņu telpā."
+
+msgid "notification/title"
+msgstr "Saņem savu\nGodam nopelnīto bezmaksas tehnikas attīstības zaru!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Sapratu!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Uz Veikalu"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Apmaini savus Tokenus pret balvām veikalā."
+
+msgid "rewardCompensation/subTitle"
+msgstr "APSVEICAM"
+
+msgid "rewardCompensation/text"
+msgstr "Tu esi sasniedzis neticamu mērķi, izpētot katru VI–X līmeņa tanku. Tava atdeve un uzticība spēlei padara tevi par īstu LEĢENDU World of Tanks. Paldies, ka esi mūsu kopienas daļa!"
+
+msgid "rewardCompensation/title"
+msgstr "IEVĒROJAMS SASNIEGUMS"
+
+msgid "rewardReceived/title"
+msgstr "Balva saņemta"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Atcelt"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Saņemt Balvu"
+
+msgid "selectionConfirm/description"
+msgstr "Tu nevarēsi mainīt izvēli pēc tās apstiprināšanas."
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Pieprasīt %(count) tanku no %(branchName) pētniecības zara?"
+msgstr[1] "Pieprasīt %(count) tankus no %(branchName) pētniecības zara?"
+msgstr[2] "Pieprasīt %(count) tankus no %(branchName) pētniecības zara?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ",‌ "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} jau atrodas tavā Angārā un netiks piešķirti vai kompensēti"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} jau atrodas tavā Angārā un netiks piešķirts vai kompensēts"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Bezmaksas tehnikas attīstības zars"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Pievieno savai Garāžai veselu paša izvēlētas nācijas VI–X līmeņa tehnikas attīstības zaru—pilnīgi bez maksas. Atklāj ceļu uz vēl jaudīgākām kaujas mašīnām, neizpētot katru tanku pa ceļam!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Bezmaksas tehnikas attīstības zars"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Misijas{whiteSpanish_Close} ir pieejamas {whiteSpanish_Open}līdz%(month)s %(day)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 Personālās Rezerves"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 WoT Premium Konta Dienas"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 misijas ar x3 Apkalpes XP"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 misijas ar x5 Apkalpes XP"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Piešķir piekļuvi misiju sērijai ar papildu atlīdzībām pēc izpildes:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Misiju sērija"
+
+msgid "tooltips/event_banner/description"
+msgstr "Saņem visu laiku lielāko WoT balvu, ja palaidi to garām atjauninājumā 2.0! Tu vari arī iegūt papildu Tehnoloģiju Zaru bez maksas kā daļu no Pelnītās Balvas."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Šī funkcija nav pieejama, ja atrodies vadā, rindā uz kauju, pielāgo savu tanku vai esi treniņa istabā."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Notikums pieejams vēl {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "WoT 2.0 atlīdzība"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Šī gada Pelnītajā balvā ir iekļauti arī pilni VI–X līmeņa tehnoloģiju koku zari, kas būs pieejami līdz nākamajam spēles atjauninājumam."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Tehnikas koka zaru var iegūt par: {{timer}}"

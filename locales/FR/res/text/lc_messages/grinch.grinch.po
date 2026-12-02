@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Déclenche une tempête de neige autour de votre véhicule, ce qui endommage et gèle les ennemis pendant %duration% s, les empêchant de bouger et d'utiliser leurs capacités."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Gel"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Envoie de la colle qui désactive toutes les capacités pendant %duration% s et inflige des dégâts sur la durée. Peut être utilisée en étant furtif."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Colle"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Fait sauter votre véhicule dans l'axe de la caméra sans perdre de vitesse."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Saut"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Tire un missile guidé après un verrouillage de %duration% s. Suit la cible jusqu'à la toucher ou qu'il la perde de vue."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Missile"
+
+msgid "abilityTooltip/rage/body"
+msgstr "Pendant %duration% s, votre véhicule gagne en vitesse de rechargement, de rotation de la tourelle et en puissance du moteur, mais il subit des dégâts chaque seconde. Il ne peut pas être détruit durant cette période."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Rage"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Active un propulseur pendant %duration% s qui réduit les dégâts subis lors des collisions et qui brouille le suivi des missiles guidés."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Amplificateur"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Répare les chenilles de votre véhicule et rétablit une petite partie de ses PS."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Sparadrap"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Canon standard tirant des boules en papier lentes infligeant des dégâts élevés."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Boule en papier"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Canon à barillet tirant des balles en papier lentes et pénétrantes."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Balles en papier"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Une mitrailleuse à tir rapide chargée de pointes en papier. Précise au début, elle perd rapidement en précision."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Pointes en papier"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Scanne la zone devant le véhicule, endommageant et marquant les véhicules ennemis pendant %duration% s. Les cibles marquées restent visibles et subissent davantage de dégâts."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Scan"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Devenez invisible pendant %duration% s. Le premier tir inflige des dégâts supplémentaires."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Furtivité"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Déploie une tourelle qui repère et attaque les ennemis. Seules deux tourelles peuvent être actives en même temps. En placer une troisième détruira la plus ancienne."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Tourelle"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Le temps maximal dans la file d'attente de la bataille a été atteint. Choisissez un autre serveur ou réessayez plus tard."
+
+msgid "banner/eventLasts"
+msgstr "Jusqu'au %(day)s %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "L'évènement sera bientôt actif"
+
+msgid "banner/infoSmall/disabled"
+msgstr "L'évènement sera bientôt actif"
+
+msgid "banner/new"
+msgstr "NOUVEAU"
+
+msgid "banner/pause"
+msgstr "Les batailles du Chapitre %(chapter)s\ncommencent le %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Les batailles de l'évènement sont terminées\nLa Progression est disponible"
+
+msgid "banner/postmortem_until"
+msgstr "Jusqu'au %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Commence dans %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Mode de jeu festif"
+
+msgid "banner/title"
+msgstr "RAID HIVERNAL"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Joueurs actifs :"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "ÎLE CAPTURÉE"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Ennemi dans la zone de capture"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Détruisez les tourelles ennemies"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Capturée !"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Indisponible"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Ramassez des cadeaux et livrez-les à la base de votre équipe"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Les cadeaux apparaissent dans certaines zones de la carte, assurez-vous que votre équipe soit sur place pour les ramasser"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Vous pouvez également voler les cadeaux des bases des équipes ennemies"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Détruisez des véhicules ennemis pour qu'ils fassent tomber des cadeaux"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Ramassez des cadeaux et livrez-les à la base de votre équipe"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Les cadeaux apparaissent dans certaines zones de la carte, assurez-vous que votre équipe soit sur place pour les ramasser"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Vous pouvez également voler les cadeaux des bases des équipes ennemies"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Détruisez des véhicules ennemis pour qu'ils fassent tomber des cadeaux"
+
+msgid "battle/helpView/title"
+msgstr "Comment jouer"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Rassemblez des cadeaux pour gagner. Vous pouvez les trouver un peu partout sur la carte ou dans les bases ennemies, il est aussi possible d'en ramasser après avoir détruit des véhicules ennemis."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Récupérez les cadeaux !"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Restez sur vos gardes, car les autres équipes tenteront de voler vos cadeaux. Empêchez-les de le faire, ou volez leurs cadeaux en premier !"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "Raid hivernal"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "La base de votre équipe rétablira vos PS sur la durée, à moins que vous subissiez des tirs adverses."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Si bien chez soi"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Choisissez le bon type de véhicule pour maximiser vos performances. Les Transporteurs sont très discrets, les Défenseurs peuvent repérer et traquer les ennemis, et les Assaillants infligent d'énormes dégâts."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Quel est votre type ?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Tirez"
+
+msgid "battle/settings/disabled"
+msgstr "Vous ne pouvez pas changer ces paramètres dans ce mode de jeu"
+
+msgid "common/teams/blue"
+msgstr "Bleue"
+
+msgid "common/teams/magenta"
+msgstr "Violette"
+
+msgid "common/teams/yellow"
+msgstr "Jaune"
+
+msgid "entryPointTooltip/complete"
+msgstr "Récompenses supplémentaires à gagner"
+
+msgid "entryPointTooltip/description"
+msgstr "Une boutique mystérieuse regorgeant de curiosités est apparue dans le Village des Opés des fêtes. À l'intérieur, parmi une foule de choses étranges et merveilleuses, se trouve un jeu de société peu banal. Un examen plus attentif révèle un monde miniature hivernal fait de papier et… est-ce que ces personnages bougent ? Ce plateau vous invite à plonger dans un défi festif pour une aventure inoubliable et des tonnes de cadeaux !"
+
+msgid "entryPointTooltip/header"
+msgstr "RAID HIVERNAL"
+
+msgid "entryPointTooltip/mode"
+msgstr "MODE"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "- passage à un autre mode"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "L'évènement sera bientôt actif"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Les performances de votre ordinateur sont insuffisantes pour ce mode. Vous allez subir des problèmes graphiques et de déplacement de votre véhicule. Des plantages du client du jeu sont également probables."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Ce mode nécessite des performances élevées de l'ordinateur. Vous allez subir des problèmes avec le chargement des cartes, les graphismes et le déplacement du véhicule. Si les performances ne sont pas suffisantes, essayez de diminuer la qualité graphique dans les paramètres."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Faibles performances"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Performances réduites"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Toutes les batailles de Raid hivernal sont terminées"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Batailles indisponibles"
+
+msgid "npc"
+msgstr "Char gardien"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Récompense du score de la bataille"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Assistance via capacité"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Base défendue"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Dégâts infligés"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Livrés"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Détruits"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Collisions"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Détection / Assistance"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Bleue"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Violette"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Jaune"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1re"
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2e"
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3e"
+
+msgid "postBattle/captionSubtitle"
+msgstr "Fin de la bataille : %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Raid hivernal %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "FERMER"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Ajouter à la Liste des gentils"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Ajouter à la Liste des méchants"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Rejouer ensemble"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Retirer de la Liste des gentils"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Retirer de la Liste des méchants"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Envoyer des vœux"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Papiers du joueur"
+
+msgid "postBattle/continueButton"
+msgstr "Continuer"
+
+msgid "postBattle/place"
+msgstr "Place"
+
+msgid "postBattle/placeInTeam"
+msgstr "Place dans l'équipe"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Résultat de la bataille"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Score de la bataille"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "En fonction de votre classement dans l'équipe et de vos performances personnelles, vous avez gagné"
+
+msgid "postBattle/team"
+msgstr "Équipe"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Votre récompense totale"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Pièces de cadeaux"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Assistance via capacité"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Assistance via capacité"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Assistance via capacité"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Base défendue"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Dégâts infligés"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Dégâts subis"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Dégâts subis"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Dégâts subis"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Dégâts infligés"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Dégâts infligés"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Dégâts subis"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Livrés"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Dégâts subis"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Dégâts subis"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Dégâts infligés"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Dégâts infligés"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Tourelle détruite"

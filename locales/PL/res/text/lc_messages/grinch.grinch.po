@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Wywołuje burzę śnieżną wokół pojazdu gracza, która uszkadza i zamraża przeciwników na %duration% s, uniemożliwiając im poruszanie się i używanie zdolności."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Mróz"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Strzela klejem, który wyłącza wszystkie zdolności na %duration% s i zadaje uszkodzenia wraz z upływem czasu. Można użyć z ukrycia."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Klej"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Powoduje podskok pojazdu w kierunku, w którym patrzy kamera, bez utraty prędkości."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Skok"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Wystrzeliwuje pocisk kierowany po namierzeniu celu przez %duration% s. Śledzi cel do momentu uderzenia lub utraty go z pola widzenia."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Rakieta"
+
+msgid "abilityTooltip/rage/body"
+msgstr "Przez %duration% s pojazd zyskuje szybsze przeładowanie, obrót wieży i większą moc silnika, ale co sekundę odnosi uszkodzenia. Nie można go w tym czasie zniszczyć."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Wściekłość"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Aktywuje rakietowe doładowanie na %duration% s, zmniejszając uszkodzenia odniesione od taranowania i zakłócając namierzanie pocisku kierowanego."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Doładowanie"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Naprawia gąsienice pojazdu i przywraca niewielką liczbę PW."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Taśma naprawcza"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Standardowe działo strzelające powolnymi, papierowymi kulami zadającymi wysokie uszkodzenia."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Papierowa kula"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Działo z magazynkiem strzelające powolnymi papierowymi pociskami przebijającymi pancerz."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Papierowe pociski"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Szybkostrzelny karabin maszynowy załadowany papierowymi kolcami. Początkowo celny, ale szybko traci celność."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Papierowe kolce"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Skanuje obszar przed pojazdem, uszkadzając i zaznaczając przeciwników na %duration% s. Zaznaczone cele pozostają widoczne i odnoszą dodatkowe uszkodzenia."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Skanowanie"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Pojazd gracza jest nie do wykrycia przez %duration% s. Pierwszy strzał zadaje dodatkowe uszkodzenia."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Skrytość"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Rozmieszcza wieżyczkę, która wykrywa i atakuje przeciwników. Jednocześnie mogą być aktywne tylko dwie wieżyczki – po rozmieszczeniu trzeciej najstarsza jest usuwana."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Wieżyczka"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Przekroczono maksymalny czas oczekiwania w kolejce. Wybierz inny serwer lub spróbuj ponownie później."
+
+msgid "banner/eventLasts"
+msgstr "Do %(day)s %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "Wydarzenie będzie aktywne niebawem"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Wydarzenie będzie aktywne niebawem"
+
+msgid "banner/new"
+msgstr "NOWOŚĆ"
+
+msgid "banner/pause"
+msgstr "Bitwy rozdziału %(chapter)s\nzaczynają się %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Bitwy wydarzenia skończyły się\nPostępy są dostępne"
+
+msgid "banner/postmortem_until"
+msgstr "Do %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Zaczyna się za %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Świąteczny tryb gry"
+
+msgid "banner/title"
+msgstr "ZIMOWY NAJAZD"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Aktywni gracze:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "ZDOBYTO WYSPĘ"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Przeciwnik w strefie zajmowania"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Zniszcz wieżyczki przeciwnika"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Zajęto"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Niedostępne"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Łap prezenty i dostarczaj je do bazy swojej drużyny"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Prezenty pojawiają się w określonych obszarach na mapie – upewnij się, że Twoja drużyna jest na miejscu, aby je zebrać"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Możesz też wykradać prezenty z baz drużyn przeciwnika"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Niszcz pojazdy przeciwnika, aby upuszczały prezenty"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Łap prezenty i dostarczaj je do bazy swojej drużyny"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Prezenty pojawiają się w określonych obszarach na mapie – upewnij się, że Twoja drużyna jest na miejscu, aby je zebrać"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Możesz też wykradać prezenty z baz drużyn przeciwnika"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Niszcz pojazdy przeciwnika, aby upuszczały prezenty"
+
+msgid "battle/helpView/title"
+msgstr "Jak grać"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Zbieraj prezenty, aby wygrać. Możesz je znaleźć rozrzucone na mapie lub w bazach przeciwnika i zbierać je po zniszczeniu pojazdów przeciwnika."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Zdobądź prezenty!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Zachowaj czujność, bo inne drużyny będą próbowały wykraść Twoje prezenty. Powstrzymaj je przed tym – lub pierwszy wykradnij ich prezenty!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "Zimowy najazd"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Baza Twojej drużyny będzie stopniowo przywracać Twoje PW, chyba że jesteś pod ostrzałem przeciwnika."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Nie ma jak w domu"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Wybierz odpowiedni pojazd, aby zmaksymalizować swoją skuteczność. Przewoźnicy są bardzo skryci, Obrońcy potrafią wykrywać i zwalczać przeciwników, a Szturmowcy zadają ogromne uszkodzenia."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Który typ Ci pasuje?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Strzelaj"
+
+msgid "battle/settings/disabled"
+msgstr "Nie możesz zmienić tych ustawień w tym trybie gry"
+
+msgid "common/teams/blue"
+msgstr "Niebieska"
+
+msgid "common/teams/magenta"
+msgstr "Fioletowa"
+
+msgid "common/teams/yellow"
+msgstr "Żółta"
+
+msgid "entryPointTooltip/complete"
+msgstr "Dodatkowe nagrody do zdobycia"
+
+msgid "entryPointTooltip/description"
+msgstr "W miasteczku Operacji świątecznych pojawił się tajemniczy sklep z ciekawymi przedmiotami. W środku, pośród całego mnóstwa dziwnych i cudownych rzeczy, znajduje się niezwykła gra planszowa. Bliższe spojrzenie ujawnia miniaturowy, zimowy świat wykonany z papieru, a... czy te figurki się ruszają? Plansza zachęca do podjęcia świątecznego wyzwania i przeżycia niezapomnianej przygody z mnóstwem prezentów!"
+
+msgid "entryPointTooltip/header"
+msgstr "ZIMOWY NAJAZD"
+
+msgid "entryPointTooltip/mode"
+msgstr "TRYB"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "— przełączanie się do innego trybu gry"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Wydarzenie będzie aktywne niebawem"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Możliwości sprzętowe Twojego komputera nie są wystarczające do tego trybu. Zaobserwujesz problemy z grafiką i ruchem pojazdu. Możliwe są również krytyczne błędy klienta."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Ten tryb wymaga wysokiej wydajności komputera. Zaobserwujesz problemy z wczytywaniem mapy, grafiką i ruchem pojazdu. W przypadku niewystarczającej wydajności spróbuj obniżyć jakość grafiki w ustawieniach."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Niska wydajność"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Zmniejszona wydajność"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Wszystkie bitwy Zimowego najazdu zakończyły się"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Bitwy są niedostępne"
+
+msgid "npc"
+msgstr "Czołg stróż"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Nagroda za punkty za bitwę"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Asysta zdolności"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Obrona bazy"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Zadane uszkodzenia"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Dostarczenia"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Zniszczenia"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Taranowanie"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Wykrywanie / Asysta"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Niebieska"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Fioletowa"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Żółta"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1."
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2."
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3."
+
+msgid "postBattle/captionSubtitle"
+msgstr "Koniec bitwy: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Zimowy najazd %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "ZAMKNIJ"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Dodaj do Listy grzecznych"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Dodaj do Listy niegrzecznych"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Zagrajcie razem ponownie"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Usuń z Listy grzecznych"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Usuń z Listy niegrzecznych"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Wyślij świąteczne życzenia"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Dokumenty gracza"
+
+msgid "postBattle/continueButton"
+msgstr "Kontynuuj"
+
+msgid "postBattle/place"
+msgstr "Miejsce"
+
+msgid "postBattle/placeInTeam"
+msgstr "Miejsce w drużynie"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Wynik bitwy"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Wynik za bitwę"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "Na podstawie miejsca Twojej drużyny i osobistej efektywności otrzymujesz"
+
+msgid "postBattle/team"
+msgstr "Drużyna"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Twoja całkowita nagroda"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Monety podarunkowe"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Asysta zdolności"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Asysta zdolności"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Asysta zdolności"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Obrona bazy"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Zadane uszkodzenia"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Otrzymane uszkodzenia"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Otrzymane uszkodzenia"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Otrzymane uszkodzenia"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Zadane uszkodzenia"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Zadane uszkodzenia"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Otrzymane uszkodzenia"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Dostarczenia"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Otrzymane uszkodzenia"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Otrzymane uszkodzenia"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Zadane uszkodzenia"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Zadane uszkodzenia"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Zniszczona wieżyczka"

@@ -22275,6 +22275,19 @@ async function runView(
       ),
     r && (initExternalPaddings$1(t), enableFullScreenModeSupported$1()));
 }
+function ColorsProvider(e) {
+  return (0, import_jsx_runtime.jsx)(import_jsx_runtime.Fragment, { children: e.children });
+}
+function UIProvider(e) {
+  return (0, import_jsx_runtime.jsx)(ColorsProvider, {
+    children: (0, import_jsx_runtime.jsx)(SoundsProvider, {
+      overrides: e.soundsOverrides,
+      severity: e.soundSeverity,
+      silent: e.soundsOff,
+      children: e.children,
+    }),
+  });
+}
 if (!import_react.useState) throw new Error("mobx-react-lite requires React with Hooks support");
 if (!makeObservable)
   throw new Error("mobx-react-lite@3 requires mobx at least version 6 to be available");
@@ -22615,7 +22628,317 @@ function useObserver(e, t) {
 function useStaticRendering(e) {
   enableStaticRendering(e);
 }
-var require_react_jsx_dev_runtime_production = __commonJSMin((e) => {}),
+var TabsContext = (0, import_react.createContext)(null);
+function useTabsContext() {
+  const e = (0, import_react.useContext)(TabsContext);
+  return (assert$1(null !== e, "You can use tabs hooks only with Tabs component"), e);
+}
+function Content({ children: e, keyOverride: t }) {
+  const n = useTabsContext();
+  return (0, import_jsx_runtime.jsx)(
+    import_react.Fragment,
+    { children: e(n.active) },
+    t ?? n.active,
+  );
+}
+var falsyToString = (e) => ("boolean" == typeof e ? `${e}` : 0 === e ? "0" : e),
+  cx$8 = clsx,
+  cva = (e, t) => (n) => {
+    var r;
+    if (null == (null == t ? void 0 : t.variants))
+      return cx$8(e, null == n ? void 0 : n.class, null == n ? void 0 : n.className);
+    const { variants: a, defaultVariants: o } = t,
+      i = Object.keys(a).map((e) => {
+        const t = null == n ? void 0 : n[e],
+          r = null == o ? void 0 : o[e];
+        if (null === t) return null;
+        const i = falsyToString(t) || falsyToString(r);
+        return a[e][i];
+      }),
+      s =
+        n &&
+        Object.entries(n).reduce((e, t) => {
+          let [n, r] = t;
+          return (void 0 === r || (e[n] = r), e);
+        }, {});
+    return cx$8(
+      e,
+      i,
+      null == t || null === (r = t.compoundVariants) || void 0 === r
+        ? void 0
+        : r.reduce((e, t) => {
+            let { class: n, className: r, ...a } = t;
+            return Object.entries(a).every((e) => {
+              let [t, n] = e;
+              return Array.isArray(n) ? n.includes({ ...o, ...s }[t]) : { ...o, ...s }[t] === n;
+            })
+              ? [...e, n, r]
+              : e;
+          }, []),
+      null == n ? void 0 : n.class,
+      null == n ? void 0 : n.className,
+    );
+  };
+function defineStyledComponent(e, t, n) {
+  const r = "object" == typeof t && "cva" in t ? t.cva?.variants : n?.variants,
+    a = r ? Object.keys(r) : [];
+  if ("object" == typeof t) {
+    const n = t,
+      r = cva(n.className, n.cva),
+      o = n.element,
+      i = (0, import_react.forwardRef)(function (e, t) {
+        return (0, import_react.createElement)(o, {
+          ...("function" == typeof o ? e : cleanProps(a, e)),
+          ref: t,
+          className: r(e),
+        });
+      });
+    return ((i.displayName = e), n.cva && (i.cva = n.cva), i);
+  }
+  const o = cva(t, n),
+    i = (0, import_react.forwardRef)(function (t, n) {
+      return (0, import_jsx_runtime.jsx)("div", {
+        "data-name": e,
+        ...cleanProps(a, t),
+        ref: n,
+        className: o(t),
+      });
+    });
+  return ((i.displayName = e), n && (i.cva = n), i);
+}
+function cleanProps(e, t) {
+  if (0 === e.length) return t;
+  const n = { ...t };
+  for (const r of e) delete n[r];
+  return n;
+}
+var themes$1 = { primary: "primary", custom: "custom" },
+  sizes$7 = { large: "large", medium: "medium", small: "small" },
+  background$4 = "HorizontalTabs_background_5e3af03e",
+  mainBorderImage = "HorizontalTabs_mainBorderImage_ee367896",
+  base$32 = "HorizontalTabs_69e3c6f3",
+  outerBorder = "HorizontalTabs_outerBorder_3255d0c5",
+  mainBorder = "HorizontalTabs_mainBorder_61e34c2c",
+  content$6 = "HorizontalTabs_content_1ae3c4bd",
+  horizontal_tabs_module_default = {
+    background: background$4,
+    mainBorderImage: mainBorderImage,
+    base: base$32,
+    "base__size-small": "HorizontalTabs_base__size-small_75fae891",
+    "base__size-medium": "HorizontalTabs_base__size-medium_afc0934f",
+    "base__size-large": "HorizontalTabs_base__size-large_12c75e24",
+    outerBorder: outerBorder,
+    "base__theme-primary": "HorizontalTabs_base__theme-primary_5e3af03e",
+    mainBorder: mainBorder,
+    content: content$6,
+  },
+  Base$10 = defineStyledComponent("Tabs", horizontal_tabs_module_default.base, {
+    variants: {
+      size: {
+        [sizes$7.large]: horizontal_tabs_module_default["base__size-large"],
+        [sizes$7.medium]: horizontal_tabs_module_default["base__size-medium"],
+        [sizes$7.small]: horizontal_tabs_module_default["base__size-small"],
+      },
+      theme: {
+        [themes$1.primary]: horizontal_tabs_module_default["base__theme-primary"],
+        [themes$1.custom]: void 0,
+      },
+    },
+  }),
+  Switcher = (0, import_react.forwardRef)(function ({ children: e, classNames: t, ...n }, r) {
+    const a = useTabsContext();
+    return (0, import_jsx_runtime.jsx)(Base$10, {
+      ...n,
+      ref: r,
+      className: clsx(n.className, t?.base),
+      size: a.size,
+      theme: a.theme,
+      children: (0, import_jsx_runtime.jsx)("div", {
+        className: clsx(horizontal_tabs_module_default.outerBorder, t?.outerBorder),
+        children: (0, import_jsx_runtime.jsxs)("div", {
+          className: clsx(horizontal_tabs_module_default.mainBorder, t?.mainBorder),
+          children: [
+            (0, import_jsx_runtime.jsx)("div", {
+              className: clsx(horizontal_tabs_module_default.mainBorderImage, t?.mainBorderImage),
+            }),
+            (0, import_jsx_runtime.jsx)("div", {
+              className: clsx(horizontal_tabs_module_default.content, t?.content),
+              children: e,
+            }),
+          ],
+        }),
+      }),
+    });
+  }),
+  border$2 = "Tab_border_d4435cf2",
+  background$3 = "Tab_background_763456",
+  backgroundPattern$1 = "Tab_backgroundPattern_32ac7949",
+  innerBorderImage = "Tab_innerBorderImage_77cde9e",
+  base$31 = "Tab_806d6908",
+  base__active$2 = "Tab_base__active_a872a63f",
+  content$5 = "Tab_content_4eefcae7",
+  base__inactive = "Tab_base__inactive_0",
+  tab_module_default = {
+    border: border$2,
+    background: background$3,
+    backgroundPattern: backgroundPattern$1,
+    innerBorderImage: innerBorderImage,
+    base: base$31,
+    "base__theme-primary": "Tab_base__theme-primary_209414fd",
+    base__active: base__active$2,
+    content: content$5,
+    "base__size-small": "Tab_base__size-small_0",
+    "base__size-medium": "Tab_base__size-medium_0",
+    "base__size-large": "Tab_base__size-large_0",
+    base__inactive: base__inactive,
+  },
+  Base$9 = defineStyledComponent("Tab", tab_module_default.base, {
+    variants: {
+      size: {
+        [sizes$7.large]: tab_module_default["base__size-large"],
+        [sizes$7.medium]: tab_module_default["base__size-medium"],
+        [sizes$7.small]: tab_module_default["base__size-small"],
+      },
+      theme: {
+        [themes$1.primary]: tab_module_default["base__theme-primary"],
+        [themes$1.custom]: void 0,
+      },
+      state: {
+        active: tab_module_default.base__active,
+        inactive: tab_module_default.base__inactive,
+      },
+    },
+    defaultVariants: { size: sizes$7.medium, theme: themes$1.primary },
+  }),
+  HeadlessTab = (0, import_react.forwardRef)(function (
+    { theme: e, size: t, tabId: n, active: r, children: a, onClick: o, onMouseEnter: i, ...s },
+    u,
+  ) {
+    const l = useSounds();
+    return (0, import_jsx_runtime.jsx)(Base$9, {
+      ...s,
+      ref: u,
+      theme: e,
+      size: t,
+      state: r === n ? "active" : "inactive",
+      onMouseEnter: function (e) {
+        (r !== n && l.play("mouse-enter", { target: Base$9.displayName, original: e }), i?.(e));
+      },
+      onClick: function (e) {
+        (r !== n && l.play("click", { target: Base$9.displayName, original: e }), o?.(e));
+      },
+      children: a,
+    });
+  });
+function Tab({ tabId: e, classNames: t, className: n, children: r, ...a }) {
+  const o = useTabsContext();
+  return (0, import_jsx_runtime.jsxs)(HeadlessTab, {
+    "data-test-id": `${e}Tab`,
+    ...a,
+    tabId: e,
+    theme: o.theme,
+    size: o.size,
+    active: o.active,
+    className: clsx(t?.base, n),
+    onClick: (t) => {
+      (a.onClick?.(t), o.change(e));
+    },
+    children: [
+      (0, import_jsx_runtime.jsx)("div", {
+        className: clsx(tab_module_default.background, t?.background),
+      }),
+      (0, import_jsx_runtime.jsx)("div", {
+        className: clsx(tab_module_default.backgroundPattern, t?.backgroundPattern),
+      }),
+      (0, import_jsx_runtime.jsx)("div", { className: clsx(tab_module_default.border, t?.border) }),
+      (0, import_jsx_runtime.jsx)("div", {
+        className: clsx(tab_module_default.innerBorderImage, t?.borderImage),
+      }),
+      (0, import_jsx_runtime.jsx)("div", {
+        className: clsx(tab_module_default.content, t?.content),
+        children: r,
+      }),
+    ],
+  });
+}
+function Tabs({ active: e, theme: t, size: n, children: r, onActiveChange: a }) {
+  const [o, i] = (0, import_react.useState)(e),
+    s = (0, import_react.useRef)(e),
+    u = (0, import_react.useMemo)(() => ({ active: o, theme: t, size: n, change: i }), [o, n, t]);
+  return (
+    (0, import_react.useLayoutEffect)(() => {
+      i(e);
+    }, [e]),
+    (0, import_react.useEffect)(() => {
+      s.current !== o && ((s.current = o), a?.(o));
+    }, [o, a]),
+    (0, import_jsx_runtime.jsx)(TabsContext.Provider, { value: u, children: r })
+  );
+}
+((Tabs.Switcher = Switcher), (Tabs.Tab = Tab), (Tabs.Content = Content));
+var scriptRel = (function () {
+    const e = "undefined" != typeof document && document.createElement("link").relList;
+    return e && e.supports && e.supports("modulepreload") ? "modulepreload" : "preload";
+  })(),
+  assetsURL = function (e, t) {
+    return new URL(e, t).href;
+  },
+  seen = {},
+  __vitePreload = function (e, t, n) {
+    let r = Promise.resolve();
+    if (t && t.length > 0) {
+      const e = document.getElementsByTagName("link"),
+        o = document.querySelector("meta[property=csp-nonce]"),
+        i = o?.nonce || o?.getAttribute("nonce");
+      ((a = t.map((t) => {
+        if ((t = assetsURL(t, n)) in seen) return;
+        seen[t] = !0;
+        const r = t.endsWith(".css"),
+          a = r ? '[rel="stylesheet"]' : "";
+        if (n)
+          for (let n = e.length - 1; n >= 0; n--) {
+            const a = e[n];
+            if (a.href === t && (!r || "stylesheet" === a.rel)) return;
+          }
+        else if (document.querySelector(`link[href="${t}"]${a}`)) return;
+        const o = document.createElement("link");
+        return (
+          (o.rel = r ? "stylesheet" : scriptRel),
+          r || (o.as = "script"),
+          (o.crossOrigin = ""),
+          (o.href = t),
+          i && o.setAttribute("nonce", i),
+          document.head.appendChild(o),
+          r
+            ? new Promise((e, n) => {
+                (o.addEventListener("load", e),
+                  o.addEventListener("error", () =>
+                    n(new Error(`Unable to preload CSS for ${t}`)),
+                  ));
+              })
+            : void 0
+        );
+      })),
+        (r = Promise.all(
+          a.map((e) =>
+            Promise.resolve(e).then(
+              (e) => ({ status: "fulfilled", value: e }),
+              (e) => ({ status: "rejected", reason: e }),
+            ),
+          ),
+        )));
+    }
+    var a;
+    function o(e) {
+      const t = new Event("vite:preloadError", { cancelable: !0 });
+      if (((t.payload = e), window.dispatchEvent(t), !t.defaultPrevented)) throw e;
+    }
+    return r.then((t) => {
+      for (const e of t || []) "rejected" === e.status && o(e.reason);
+      return e().catch(o);
+    });
+  },
+  require_react_jsx_dev_runtime_production = __commonJSMin((e) => {}),
   require_jsx_dev_runtime = __commonJSMin((e, t) => {
     t.exports = require_react_jsx_dev_runtime_production();
   }),
@@ -22639,7 +22962,7 @@ var require_react_jsx_dev_runtime_production = __commonJSMin((e) => {}),
     children: () => children,
     createComponent: () => createComponent,
     createComputed: () => createComputed,
-    createContext: () => createContext$6,
+    createContext: () => createContext$5,
     createDeferred: () => createDeferred,
     createEffect: () => createEffect,
     createMemo: () => createMemo,
@@ -22673,7 +22996,7 @@ var require_react_jsx_dev_runtime_production = __commonJSMin((e) => {}),
     splitProps: () => splitProps,
     startTransition: () => startTransition,
     untrack: () => untrack,
-    useContext: () => useContext$6,
+    useContext: () => useContext$5,
     useTransition: () => useTransition,
   }),
   taskIdCounter = 1,
@@ -22864,7 +23187,7 @@ function createRenderEffect(e, t, n) {
 function createEffect(e, t, n) {
   runEffects = runUserEffects;
   const r = createComputation(e, t, !1, STALE),
-    a = SuspenseContext && useContext$6(SuspenseContext);
+    a = SuspenseContext && useContext$5(SuspenseContext);
   (a && (r.suspense = a),
     (n && n.render) || (r.user = !0),
     Effects ? Effects.push(r) : updateComputation(r));
@@ -22879,7 +23202,7 @@ function createReaction(e, t) {
       !1,
       0,
     ),
-    a = SuspenseContext && useContext$6(SuspenseContext);
+    a = SuspenseContext && useContext$5(SuspenseContext);
   return (
     a && (r.suspense = a),
     (r.user = !0),
@@ -22946,7 +23269,7 @@ function createResource(e, t, n) {
     }, !1);
   }
   function w() {
-    const e = SuspenseContext && useContext$6(SuspenseContext),
+    const e = SuspenseContext && useContext$5(SuspenseContext),
       t = m(),
       n = _();
     if (void 0 !== n && !i) throw n;
@@ -23189,11 +23512,11 @@ function useTransition() {
 function resumeEffects(e) {
   (Effects.push.apply(Effects, e), (e.length = 0));
 }
-function createContext$6(e, t) {
+function createContext$5(e, t) {
   const n = Symbol("context");
   return { id: n, Provider: createProvider(n), defaultValue: e };
 }
-function useContext$6(e) {
+function useContext$5(e) {
   let t;
   return Owner && Owner.context && void 0 !== (t = Owner.context[e.id]) ? t : e.defaultValue;
 }
@@ -23209,7 +23532,7 @@ function children(e) {
   );
 }
 function getSuspenseContext() {
-  return SuspenseContext || (SuspenseContext = createContext$6());
+  return SuspenseContext || (SuspenseContext = createContext$5());
 }
 function enableExternalSource(e, t = (e) => e()) {
   if (ExternalSourceConfig) {
@@ -24049,11 +24372,11 @@ function ErrorBoundary(e) {
 }
 var suspenseListEquals = (e, t) =>
     e.showContent === t.showContent && e.showFallback === t.showFallback,
-  SuspenseListContext = createContext$6();
+  SuspenseListContext = createContext$5();
 function SuspenseList(e) {
   let t,
     [n, r] = createSignal(() => ({ inFallback: !1 }));
-  const a = useContext$6(SuspenseListContext),
+  const a = useContext$5(SuspenseListContext),
     [o, i] = createSignal([]);
   a && (t = a.register(createMemo(() => n()().inFallback)));
   const s = createMemo(
@@ -24144,7 +24467,7 @@ function Suspense(e) {
         ));
     }
   }
-  const f = useContext$6(SuspenseListContext);
+  const f = useContext$5(SuspenseListContext);
   let p;
   return (
     f && (t = f.register(c.inFallback)),
@@ -25221,7 +25544,7 @@ function ssrSpread(e, t, n) {}
 var isServer = !1,
   isDev = !1,
   SVG_NAMESPACE = "http://www.w3.org/2000/svg";
-function createElement$1(e, t = !1, n = void 0) {
+function createElement(e, t = !1, n = void 0) {
   return t ? document.createElementNS(SVG_NAMESPACE, e) : document.createElement(e, { is: n });
 }
 var hydrate = (...e) => (enableHydration(), hydrate$1(...e));
@@ -25242,7 +25565,7 @@ function Portal(e) {
             n = () => t(!0);
           (createRoot((t) => insert(i, () => (e() ? t() : a()), null)), onCleanup(n));
         } else {
-          const r = createElement$1(e.isSVG ? "g" : "div", e.isSVG),
+          const r = createElement(e.isSVG ? "g" : "div", e.isSVG),
             o = t && r.attachShadow ? r.attachShadow({ mode: "open" }) : r;
           (Object.defineProperty(r, "_$host", { get: () => n.parentNode, configurable: !0 }),
             insert(o, a),
@@ -25268,7 +25591,7 @@ function createDynamic(e, t) {
         const n = SVGElements.has(e),
           r = sharedConfig.context
             ? getNextElement()
-            : createElement$1(
+            : createElement(
                 e,
                 n,
                 untrack(() => t.is),
@@ -25889,12 +26212,12 @@ var html = createHTML({
     SVGNamespace: SVGNamespace,
   }),
   jsx_exports = __exportAll({
-    Fragment: () => Fragment$3,
+    Fragment: () => Fragment$2,
     jsx: () => jsx,
     jsxDEV: () => jsx,
     jsxs: () => jsx,
   });
-function Fragment$3(e) {
+function Fragment$2(e) {
   return e.children;
 }
 function jsx(e, t) {
@@ -26581,69 +26904,7 @@ function _usingCtx() {
     },
   };
 }
-var scriptRel = (function () {
-    const e = "undefined" != typeof document && document.createElement("link").relList;
-    return e && e.supports && e.supports("modulepreload") ? "modulepreload" : "preload";
-  })(),
-  assetsURL = function (e, t) {
-    return new URL(e, t).href;
-  },
-  seen = {},
-  __vitePreload = function (e, t, n) {
-    let r = Promise.resolve();
-    if (t && t.length > 0) {
-      const e = document.getElementsByTagName("link"),
-        o = document.querySelector("meta[property=csp-nonce]"),
-        i = o?.nonce || o?.getAttribute("nonce");
-      ((a = t.map((t) => {
-        if ((t = assetsURL(t, n)) in seen) return;
-        seen[t] = !0;
-        const r = t.endsWith(".css"),
-          a = r ? '[rel="stylesheet"]' : "";
-        if (n)
-          for (let n = e.length - 1; n >= 0; n--) {
-            const a = e[n];
-            if (a.href === t && (!r || "stylesheet" === a.rel)) return;
-          }
-        else if (document.querySelector(`link[href="${t}"]${a}`)) return;
-        const o = document.createElement("link");
-        return (
-          (o.rel = r ? "stylesheet" : scriptRel),
-          r || (o.as = "script"),
-          (o.crossOrigin = ""),
-          (o.href = t),
-          i && o.setAttribute("nonce", i),
-          document.head.appendChild(o),
-          r
-            ? new Promise((e, n) => {
-                (o.addEventListener("load", e),
-                  o.addEventListener("error", () =>
-                    n(new Error(`Unable to preload CSS for ${t}`)),
-                  ));
-              })
-            : void 0
-        );
-      })),
-        (r = Promise.all(
-          a.map((e) =>
-            Promise.resolve(e).then(
-              (e) => ({ status: "fulfilled", value: e }),
-              (e) => ({ status: "rejected", reason: e }),
-            ),
-          ),
-        )));
-    }
-    var a;
-    function o(e) {
-      const t = new Event("vite:preloadError", { cancelable: !0 });
-      if (((t.payload = e), window.dispatchEvent(t), !t.defaultPrevented)) throw e;
-    }
-    return r.then((t) => {
-      for (const e of t || []) "rejected" === e.status && o(e.reason);
-      return e().catch(o);
-    });
-  },
-  injected = !1,
+var injected = !1,
   plugins = new Map(),
   loading = new Map();
 function pluginFunc() {
@@ -26705,19 +26966,6 @@ function injectGFPlugins() {
         wg: { mediaWrapper: media_wrapper_exports },
       }),
       (injected = !0));
-}
-function ColorsProvider(e) {
-  return (0, import_jsx_runtime.jsx)(import_jsx_runtime.Fragment, { children: e.children });
-}
-function UIProvider(e) {
-  return (0, import_jsx_runtime.jsx)(ColorsProvider, {
-    children: (0, import_jsx_runtime.jsx)(SoundsProvider, {
-      overrides: e.soundsOverrides,
-      severity: e.soundSeverity,
-      silent: e.soundsOff,
-      children: e.children,
-    }),
-  });
 }
 var NodeTypes = { Text: 1, Tag: 2, Var: 3 };
 function parseArguments(e) {
@@ -26785,12 +27033,12 @@ function parse(e, t) {
 }
 var COLORS =
     "blackReal, whiteReal, white, whiteOrange, whiteSpanish, par, parSecondary, parTertiary, infoRed, red, redDark, yellow, orange, cream, brown, greenBright, green, greenDark, blueBooster, blueTeamkiller, cred, gold, bond, prom",
-  base$32 = "FormatText_db904f12",
+  base$30 = "FormatText_db904f12",
   base__fullSize = "FormatText_base__fullSize_a514958e",
   nowrap = "FormatText_nowrap_ff69eca3",
   format_text_module_default = {
     COLORS: COLORS,
-    base: base$32,
+    base: base$30,
     base__fullSize: base__fullSize,
     nowrap: nowrap,
   },
@@ -27227,28 +27475,28 @@ var require_classnames = __commonJSMin((e, t) => {
     })();
   }),
   import_classnames = __toESM(require_classnames()),
-  base$31 = "CloseButton_7488a1b8",
+  base$29 = "CloseButton_7488a1b8",
   base__medium$2 = "CloseButton_base__medium_97d04067",
   base__small$3 = "CloseButton_base__small_c1b29bae",
   base__extraSmall = "CloseButton_base__extraSmall_f52764c1",
   base__x96x96$1 = "CloseButton_base__x96x96_8157b84d",
   base__x32x32 = "CloseButton_base__x32x32_6466ea31",
   close_button_module_default = {
-    base: base$31,
+    base: base$29,
     base__medium: base__medium$2,
     base__small: base__small$3,
     base__extraSmall: base__extraSmall,
     base__x96x96: base__x96x96$1,
     base__x32x32: base__x32x32,
   },
-  sizes$7 = { medium: "medium", small: "small", extraSmall: "extraSmall" },
+  sizes$6 = { medium: "medium", small: "small", extraSmall: "extraSmall" },
   upscaleImageSizes = {
-    [sizes$7.medium]: "x96x96",
-    [sizes$7.small]: sizes$7.medium,
-    [sizes$7.extraSmall]: "x32x32",
+    [sizes$6.medium]: "x96x96",
+    [sizes$6.small]: sizes$6.medium,
+    [sizes$6.extraSmall]: "x32x32",
   };
 function CloseButton({
-  size: e = sizes$7.medium,
+  size: e = sizes$6.medium,
   hoverSound: t = sounds$1.highlight,
   clickSound: n = sounds$1.click,
   className: r,
@@ -27269,7 +27517,7 @@ function CloseButton({
     },
   });
 }
-CloseButton.size = sizes$7;
+CloseButton.size = sizes$6;
 var Context$2 = (0, import_react.createContext)(void 0);
 function useHorizontalScroll() {
   const e = (0, import_react.useContext)(Context$2);
@@ -27472,23 +27720,23 @@ function useScrollBounding(e, [t, n] = IGNORE_DEFAULT) {
   );
 }
 var scrollOrientations = { horizontal: "horizontal", vertical: "vertical" },
-  background$4 = "Thumb_background_7f3dd6ac",
-  border$2 = "Thumb_border_5749138b",
+  background$2 = "Thumb_background_7f3dd6ac",
+  border$1 = "Thumb_border_5749138b",
   innerBorder = "Thumb_innerBorder_42bafd18",
   icon$7 = "Thumb_icon_dca8bf26",
-  base$30 = "Thumb_6ff3e706",
+  base$28 = "Thumb_6ff3e706",
   base__vertical$1 = "Thumb_base__vertical_55a67c91",
   base__horizontal = "Thumb_base__horizontal_27ca7ace",
-  base__active$2 = "Thumb_base__active_830942bb",
+  base__active$1 = "Thumb_base__active_830942bb",
   thumb_module_default = {
-    background: background$4,
-    border: border$2,
+    background: background$2,
+    border: border$1,
     innerBorder: innerBorder,
     icon: icon$7,
-    base: base$30,
+    base: base$28,
     base__vertical: base__vertical$1,
     base__horizontal: base__horizontal,
-    base__active: base__active$2,
+    base__active: base__active$1,
   },
   BOUNCING_OFFSET = 2,
   FORWARD_DISABLED = "forwardDisabled",
@@ -27765,7 +28013,7 @@ function useBarHandlers(e, t, n, r, a, o, i) {
   );
 }
 var rail$1 = "HorizontalBar_rail_37858d8f",
-  base$29 = "HorizontalBar_4df27ac3",
+  base$27 = "HorizontalBar_4df27ac3",
   track$1 = "HorizontalBar_track_649dc296",
   rail__left = "HorizontalBar_rail__left_1a906b4e",
   rail__right = "HorizontalBar_rail__right_cd24364e",
@@ -27774,7 +28022,7 @@ var rail$1 = "HorizontalBar_rail_37858d8f",
   button$1 = "HorizontalBar_button_cbabd91",
   horizontal_bar_module_default = {
     rail: rail$1,
-    base: base$29,
+    base: base$27,
     track: track$1,
     rail__left: rail__left,
     rail__right: rail__right,
@@ -27894,14 +28142,14 @@ var rail$1 = "HorizontalBar_rail_37858d8f",
       ],
     });
   }),
-  base$28 = "HorizontalScroll_5b201d2b",
+  base$26 = "HorizontalScroll_5b201d2b",
   wrapper$1 = "HorizontalScroll_wrapper_2fb60496",
   wrapper__left = "HorizontalScroll_wrapper__left_adacfff",
   wrapper__right = "HorizontalScroll_wrapper__right_a6825027",
   wrapper__both = "HorizontalScroll_wrapper__both_7917ea88",
   defaultScrollArea = "HorizontalScroll_defaultScrollArea_a5c0f45",
   horizontal_scroll_module_default = {
-    base: base$28,
+    base: base$26,
     wrapper: wrapper$1,
     wrapper__left: wrapper__left,
     wrapper__right: wrapper__right,
@@ -28084,7 +28332,7 @@ function useScrollByDragElements(e, t, n, r) {
     d
   );
 }
-function Base$10({ settings: e, children: t }) {
+function Base$8({ settings: e, children: t }) {
   const n = useApi$1({ settings: e }),
     r = (0, import_react.useMemo)(() => ({ api: n }), [n]);
   return (0, import_jsx_runtime.jsx)(Context$2.Provider, { value: r, children: t });
@@ -28106,7 +28354,7 @@ var DEFAULT_VERTICAL_API_CONFIG = {
   },
   useApi = createApiHook(DEFAULT_VERTICAL_API_CONFIG),
   rail = "VerticalBar_rail_3d663c9",
-  base$27 = "VerticalBar_7187fa00",
+  base$25 = "VerticalBar_7187fa00",
   track = "VerticalBar_track_ff482708",
   rail__top = "VerticalBar_rail__top_ee531f43",
   rail__bottom = "VerticalBar_rail__bottom_3eaa33b1",
@@ -28115,7 +28363,7 @@ var DEFAULT_VERTICAL_API_CONFIG = {
   button = "VerticalBar_button_7b0e4aca",
   vertical_bar_module_default = {
     rail: rail,
-    base: base$27,
+    base: base$25,
     track: track,
     rail__top: rail__top,
     rail__bottom: rail__bottom,
@@ -28244,7 +28492,7 @@ var DEFAULT_VERTICAL_API_CONFIG = {
           : maskDirections.bottom
         : maskDirections.top
       : maskDirections.both,
-  content$6 = "VerticalScroll_content_f30246e6",
+  content$4 = "VerticalScroll_content_f30246e6",
   content__top = "VerticalScroll_content__top_b27098a4",
   content__bottom = "VerticalScroll_content__bottom_d6604290",
   content__both = "VerticalScroll_content__both_8d905712",
@@ -28252,7 +28500,7 @@ var DEFAULT_VERTICAL_API_CONFIG = {
   bar = "VerticalScroll_bar_c5afe570",
   area = "VerticalScroll_area_a3c0086a",
   vertical_scroll_module_default = {
-    content: content$6,
+    content: content$4,
     content__top: content__top,
     content__bottom: content__bottom,
     content__both: content__both,
@@ -28319,369 +28567,12 @@ function MaskArea({ classNames: e, ...t }) {
     },
   });
 }
-function Base$9({ settings: e, children: t }) {
+function Base$7({ settings: e, children: t }) {
   const n = useApi({ settings: e }),
     r = (0, import_react.useMemo)(() => ({ api: n }), [n]);
   return (0, import_jsx_runtime.jsx)(Context$1.Provider, { value: r, children: t });
 }
 Area.Default = DefaultScroll;
-var TabsContext = (0, import_react.createContext)(null);
-function useTabsContext() {
-  const e = (0, import_react.useContext)(TabsContext);
-  return (assert$1(null !== e, "You can use tabs hooks only with Tabs component"), e);
-}
-function Content({ children: e, keyOverride: t }) {
-  const n = useTabsContext();
-  return (0, import_jsx_runtime.jsx)(
-    import_react.Fragment,
-    { children: e(n.active) },
-    t ?? n.active,
-  );
-}
-var falsyToString = (e) => ("boolean" == typeof e ? `${e}` : 0 === e ? "0" : e),
-  cx$7 = clsx,
-  cva = (e, t) => (n) => {
-    var r;
-    if (null == (null == t ? void 0 : t.variants))
-      return cx$7(e, null == n ? void 0 : n.class, null == n ? void 0 : n.className);
-    const { variants: a, defaultVariants: o } = t,
-      i = Object.keys(a).map((e) => {
-        const t = null == n ? void 0 : n[e],
-          r = null == o ? void 0 : o[e];
-        if (null === t) return null;
-        const i = falsyToString(t) || falsyToString(r);
-        return a[e][i];
-      }),
-      s =
-        n &&
-        Object.entries(n).reduce((e, t) => {
-          let [n, r] = t;
-          return (void 0 === r || (e[n] = r), e);
-        }, {});
-    return cx$7(
-      e,
-      i,
-      null == t || null === (r = t.compoundVariants) || void 0 === r
-        ? void 0
-        : r.reduce((e, t) => {
-            let { class: n, className: r, ...a } = t;
-            return Object.entries(a).every((e) => {
-              let [t, n] = e;
-              return Array.isArray(n) ? n.includes({ ...o, ...s }[t]) : { ...o, ...s }[t] === n;
-            })
-              ? [...e, n, r]
-              : e;
-          }, []),
-      null == n ? void 0 : n.class,
-      null == n ? void 0 : n.className,
-    );
-  };
-function defineStyledComponent(e, t, n) {
-  const r = "object" == typeof t && "cva" in t ? t.cva?.variants : n?.variants,
-    a = r ? Object.keys(r) : [];
-  if ("object" == typeof t) {
-    const n = t,
-      r = cva(n.className, n.cva),
-      o = n.element,
-      i = (0, import_react.forwardRef)(function (e, t) {
-        return (0, import_react.createElement)(o, {
-          ...("function" == typeof o ? e : cleanProps(a, e)),
-          ref: t,
-          className: r(e),
-        });
-      });
-    return ((i.displayName = e), n.cva && (i.cva = n.cva), i);
-  }
-  const o = cva(t, n),
-    i = (0, import_react.forwardRef)(function (t, n) {
-      return (0, import_jsx_runtime.jsx)("div", {
-        "data-name": e,
-        ...cleanProps(a, t),
-        ref: n,
-        className: o(t),
-      });
-    });
-  return ((i.displayName = e), n && (i.cva = n), i);
-}
-function cleanProps(e, t) {
-  if (0 === e.length) return t;
-  const n = { ...t };
-  for (const r of e) delete n[r];
-  return n;
-}
-var themes$1 = { primary: "primary", custom: "custom" },
-  sizes$6 = { large: "large", medium: "medium", small: "small" },
-  background$3 = "HorizontalTabs_background_5e3af03e",
-  mainBorderImage = "HorizontalTabs_mainBorderImage_ee367896",
-  base$26 = "HorizontalTabs_69e3c6f3",
-  outerBorder = "HorizontalTabs_outerBorder_3255d0c5",
-  mainBorder = "HorizontalTabs_mainBorder_61e34c2c",
-  content$5 = "HorizontalTabs_content_1ae3c4bd",
-  horizontal_tabs_module_default = {
-    background: background$3,
-    mainBorderImage: mainBorderImage,
-    base: base$26,
-    "base__size-small": "HorizontalTabs_base__size-small_75fae891",
-    "base__size-medium": "HorizontalTabs_base__size-medium_afc0934f",
-    "base__size-large": "HorizontalTabs_base__size-large_12c75e24",
-    outerBorder: outerBorder,
-    "base__theme-primary": "HorizontalTabs_base__theme-primary_5e3af03e",
-    mainBorder: mainBorder,
-    content: content$5,
-  },
-  Base$8 = defineStyledComponent("Tabs", horizontal_tabs_module_default.base, {
-    variants: {
-      size: {
-        [sizes$6.large]: horizontal_tabs_module_default["base__size-large"],
-        [sizes$6.medium]: horizontal_tabs_module_default["base__size-medium"],
-        [sizes$6.small]: horizontal_tabs_module_default["base__size-small"],
-      },
-      theme: {
-        [themes$1.primary]: horizontal_tabs_module_default["base__theme-primary"],
-        [themes$1.custom]: void 0,
-      },
-    },
-  }),
-  Switcher = (0, import_react.forwardRef)(function ({ children: e, classNames: t, ...n }, r) {
-    const a = useTabsContext();
-    return (0, import_jsx_runtime.jsx)(Base$8, {
-      ...n,
-      ref: r,
-      className: clsx(n.className, t?.base),
-      size: a.size,
-      theme: a.theme,
-      children: (0, import_jsx_runtime.jsx)("div", {
-        className: clsx(horizontal_tabs_module_default.outerBorder, t?.outerBorder),
-        children: (0, import_jsx_runtime.jsxs)("div", {
-          className: clsx(horizontal_tabs_module_default.mainBorder, t?.mainBorder),
-          children: [
-            (0, import_jsx_runtime.jsx)("div", {
-              className: clsx(horizontal_tabs_module_default.mainBorderImage, t?.mainBorderImage),
-            }),
-            (0, import_jsx_runtime.jsx)("div", {
-              className: clsx(horizontal_tabs_module_default.content, t?.content),
-              children: e,
-            }),
-          ],
-        }),
-      }),
-    });
-  }),
-  border$1 = "Tab_border_d4435cf2",
-  background$2 = "Tab_background_763456",
-  backgroundPattern$1 = "Tab_backgroundPattern_32ac7949",
-  innerBorderImage = "Tab_innerBorderImage_77cde9e",
-  base$25 = "Tab_806d6908",
-  base__active$1 = "Tab_base__active_a872a63f",
-  content$4 = "Tab_content_4eefcae7",
-  base__inactive = "Tab_base__inactive_0",
-  tab_module_default = {
-    border: border$1,
-    background: background$2,
-    backgroundPattern: backgroundPattern$1,
-    innerBorderImage: innerBorderImage,
-    base: base$25,
-    "base__theme-primary": "Tab_base__theme-primary_209414fd",
-    base__active: base__active$1,
-    content: content$4,
-    "base__size-small": "Tab_base__size-small_0",
-    "base__size-medium": "Tab_base__size-medium_0",
-    "base__size-large": "Tab_base__size-large_0",
-    base__inactive: base__inactive,
-  },
-  Base$7 = defineStyledComponent("Tab", tab_module_default.base, {
-    variants: {
-      size: {
-        [sizes$6.large]: tab_module_default["base__size-large"],
-        [sizes$6.medium]: tab_module_default["base__size-medium"],
-        [sizes$6.small]: tab_module_default["base__size-small"],
-      },
-      theme: {
-        [themes$1.primary]: tab_module_default["base__theme-primary"],
-        [themes$1.custom]: void 0,
-      },
-      state: {
-        active: tab_module_default.base__active,
-        inactive: tab_module_default.base__inactive,
-      },
-    },
-    defaultVariants: { size: sizes$6.medium, theme: themes$1.primary },
-  }),
-  HeadlessTab = (0, import_react.forwardRef)(function (
-    { theme: e, size: t, tabId: n, active: r, children: a, onClick: o, onMouseEnter: i, ...s },
-    u,
-  ) {
-    const l = useSounds();
-    return (0, import_jsx_runtime.jsx)(Base$7, {
-      ...s,
-      ref: u,
-      theme: e,
-      size: t,
-      state: r === n ? "active" : "inactive",
-      onMouseEnter: function (e) {
-        (r !== n && l.play("mouse-enter", { target: Base$7.displayName, original: e }), i?.(e));
-      },
-      onClick: function (e) {
-        (r !== n && l.play("click", { target: Base$7.displayName, original: e }), o?.(e));
-      },
-      children: a,
-    });
-  });
-function Tab({ tabId: e, classNames: t, className: n, children: r, ...a }) {
-  const o = useTabsContext();
-  return (0, import_jsx_runtime.jsxs)(HeadlessTab, {
-    "data-test-id": `${e}Tab`,
-    ...a,
-    tabId: e,
-    theme: o.theme,
-    size: o.size,
-    active: o.active,
-    className: clsx(t?.base, n),
-    onClick: (t) => {
-      (a.onClick?.(t), o.change(e));
-    },
-    children: [
-      (0, import_jsx_runtime.jsx)("div", {
-        className: clsx(tab_module_default.background, t?.background),
-      }),
-      (0, import_jsx_runtime.jsx)("div", {
-        className: clsx(tab_module_default.backgroundPattern, t?.backgroundPattern),
-      }),
-      (0, import_jsx_runtime.jsx)("div", { className: clsx(tab_module_default.border, t?.border) }),
-      (0, import_jsx_runtime.jsx)("div", {
-        className: clsx(tab_module_default.innerBorderImage, t?.borderImage),
-      }),
-      (0, import_jsx_runtime.jsx)("div", {
-        className: clsx(tab_module_default.content, t?.content),
-        children: r,
-      }),
-    ],
-  });
-}
-function Tabs({ active: e, theme: t, size: n, children: r, onActiveChange: a }) {
-  const [o, i] = (0, import_react.useState)(e),
-    s = (0, import_react.useRef)(e),
-    u = (0, import_react.useMemo)(() => ({ active: o, theme: t, size: n, change: i }), [o, n, t]);
-  return (
-    (0, import_react.useLayoutEffect)(() => {
-      i(e);
-    }, [e]),
-    (0, import_react.useEffect)(() => {
-      s.current !== o && ((s.current = o), a?.(o));
-    }, [o, a]),
-    (0, import_jsx_runtime.jsx)(TabsContext.Provider, { value: u, children: r })
-  );
-}
-((Tabs.Switcher = Switcher), (Tabs.Tab = Tab), (Tabs.Content = Content));
-var themes = { primary: "primary", secondary: "secondary", custom: "custom" },
-  sizes$5 = { extraSmall: "extraSmall", small: "small", medium: "medium", large: "large" },
-  base$24 = "HeadlessButton_df8536fc",
-  headless_button_module_default = { base: base$24 },
-  HeadlessButtonBase = defineStyledComponent("Button", {
-    element: "button",
-    className: headless_button_module_default.base,
-  }),
-  HeadlessButton = (0, import_react.forwardRef)(function (
-    {
-      children: e,
-      onClick: t,
-      onMouseEnter: n,
-      soundTarget: r,
-      disabled: a = !1,
-      silent: o = !1,
-      ...i
-    },
-    s,
-  ) {
-    const u = useSounds();
-    return (0, import_jsx_runtime.jsx)(HeadlessButtonBase, {
-      ...i,
-      ref: s,
-      onMouseEnter: function (e) {
-        (a || o || u.play("mouse-enter", { target: r || "Button", original: e }), n?.(e));
-      },
-      onClick: function (e) {
-        a || (o || u.play("click", { target: r || "Button", original: e }), t?.(e));
-      },
-      children: e,
-    });
-  }),
-  background$1 = "Button_background_98ebcfb8",
-  border = "Button_border_7e6390d7",
-  overlay$1 = "Button_overlay_174632c8",
-  base$23 = "Button_70871946",
-  base__enabled = "Button_base__enabled_96634d40",
-  base__disabled$2 = "Button_base__disabled_b713e04a",
-  content$3 = "Button_content_298de63f",
-  content__fontAligned = "Button_content__fontAligned_66115778",
-  button_module_default = {
-    background: background$1,
-    border: border,
-    overlay: overlay$1,
-    base: base$23,
-    base__enabled: base__enabled,
-    base__disabled: base__disabled$2,
-    "base__size-extraSmall": "Button_base__size-extraSmall_d0cdb5ed",
-    "base__size-small": "Button_base__size-small_fc7095a4",
-    "base__size-medium": "Button_base__size-medium_814d61f0",
-    "base__size-large": "Button_base__size-large_83da852e",
-    "base__theme-primary": "Button_base__theme-primary_8ba55469",
-    "base__theme-secondary": "Button_base__theme-secondary_3fa4afc",
-    content: content$3,
-    content__fontAligned: content__fontAligned,
-  },
-  Button = (0, import_react.forwardRef)(function (
-    {
-      children: e,
-      size: t = sizes$5.large,
-      theme: n = themes.primary,
-      disabled: r = !1,
-      silent: a = !1,
-      autoAlignContent: o = !0,
-      classNames: i,
-      className: s,
-      ...u
-    },
-    l,
-  ) {
-    return (0, import_jsx_runtime.jsxs)(HeadlessButton, {
-      ...u,
-      ref: l,
-      silent: a,
-      disabled: r,
-      className: clsx(
-        button_module_default.base,
-        button_module_default[`base__size-${t}`],
-        button_module_default[`base__theme-${n}`],
-        r ? button_module_default.base__disabled : button_module_default.base__enabled,
-        s,
-        i?.base,
-      ),
-      onClick: function (e) {
-        r || u.onClick?.(e);
-      },
-      children: [
-        (0, import_jsx_runtime.jsx)("div", {
-          className: clsx(button_module_default.background, i?.background),
-        }),
-        (0, import_jsx_runtime.jsx)("div", {
-          className: clsx(button_module_default.border, i?.border),
-        }),
-        (0, import_jsx_runtime.jsx)("div", {
-          className: clsx(button_module_default.overlay, i?.overlay),
-        }),
-        (0, import_jsx_runtime.jsx)("div", {
-          className: clsx(
-            button_module_default.content,
-            o && button_module_default.content__fontAligned,
-            i?.content,
-          ),
-          children: e,
-        }),
-      ],
-    });
-  });
-((Button.themes = themes), (Button.sizes = sizes$5));
 var RewardType$1 = (function (e) {
     return (
       (e.Items = "items"),
@@ -29017,8 +28908,8 @@ var RewardType$1 = (function (e) {
         return OverlayClasses.ATTACHMENT_LEGENDARY;
     }
   },
-  base$22 = "NotificationWrapper_6fe65b7",
-  notification_wrapper_module_default = { base: base$22 },
+  base$24 = "NotificationWrapper_6fe65b7",
+  notification_wrapper_module_default = { base: base$24 },
   NOTIFICATION_WIDTH = 288,
   NOTIFICATION_MIN_HEIGHT = 1,
   NOTIFICATION_MAX_HEIGHT = 500,
@@ -29042,45 +28933,297 @@ var RewardType$1 = (function (e) {
       })
     );
   },
-  base$21 = "Tooltip_6d997cee",
-  decorator = "Tooltip_decorator_b3486d4e",
-  tooltip_module_default = { base: base$21, decorator: decorator },
-  Base$6 = defineStyledComponent("Base", tooltip_module_default.base),
-  Decorator = defineStyledComponent("Decorator", tooltip_module_default.decorator),
-  Tooltip$1 = (0, import_react.forwardRef)(function ({ children: e, ...t }, n) {
-    const r = (0, import_react.useRef)(null);
-    return (
-      (0, import_react.useLayoutEffect)(() => {
-        const e = getSize$2("rem");
-        ((document.body.style.width = `${e.width}rem`),
-          (document.body.style.height = `${e.height}rem`));
-      }, []),
-      useRefResizeObserver(r, (e) => {
-        const t = e.target;
-        if (!(t instanceof HTMLElement)) return;
-        const n = t.scrollWidth,
-          r = t.scrollHeight;
-        (resize$1(n, r),
-          (document.body.style.width = `${n}px`),
-          (document.body.style.height = `${r}px`));
-        const a = window.getComputedStyle(t);
-        setSidePaddingsRem$1({
-          top: parseInt(a.getPropertyValue("padding-top"), 10),
-          left: parseInt(a.getPropertyValue("padding-left"), 10),
-          right: parseInt(a.getPropertyValue("padding-right"), 10),
-          bottom: parseInt(a.getPropertyValue("padding-bottom"), 10),
-        });
-      }),
-      (0, import_jsx_runtime.jsx)(Base$6, {
-        ...t,
-        ref: function (e) {
-          ((r.current = e), "function" == typeof n ? n(e) : n && (n.current = e));
-        },
-        children: e,
-      })
-    );
+  themes = { primary: "primary", secondary: "secondary", custom: "custom" },
+  sizes$5 = { extraSmall: "extraSmall", small: "small", medium: "medium", large: "large" },
+  base$23 = "HeadlessButton_df8536fc",
+  headless_button_module_default = { base: base$23 },
+  HeadlessButtonBase = defineStyledComponent("Button", {
+    element: "button",
+    className: headless_button_module_default.base,
+  }),
+  HeadlessButton = (0, import_react.forwardRef)(function (
+    {
+      children: e,
+      onClick: t,
+      onMouseEnter: n,
+      soundTarget: r,
+      disabled: a = !1,
+      silent: o = !1,
+      ...i
+    },
+    s,
+  ) {
+    const u = useSounds();
+    return (0, import_jsx_runtime.jsx)(HeadlessButtonBase, {
+      ...i,
+      ref: s,
+      onMouseEnter: function (e) {
+        (a || o || u.play("mouse-enter", { target: r || "Button", original: e }), n?.(e));
+      },
+      onClick: function (e) {
+        a || (o || u.play("click", { target: r || "Button", original: e }), t?.(e));
+      },
+      children: e,
+    });
+  }),
+  background$1 = "Button_background_98ebcfb8",
+  border = "Button_border_7e6390d7",
+  overlay$1 = "Button_overlay_174632c8",
+  base$22 = "Button_70871946",
+  base__enabled = "Button_base__enabled_96634d40",
+  base__disabled$2 = "Button_base__disabled_b713e04a",
+  content$3 = "Button_content_298de63f",
+  content__fontAligned = "Button_content__fontAligned_66115778",
+  button_module_default = {
+    background: background$1,
+    border: border,
+    overlay: overlay$1,
+    base: base$22,
+    base__enabled: base__enabled,
+    base__disabled: base__disabled$2,
+    "base__size-extraSmall": "Button_base__size-extraSmall_d0cdb5ed",
+    "base__size-small": "Button_base__size-small_fc7095a4",
+    "base__size-medium": "Button_base__size-medium_814d61f0",
+    "base__size-large": "Button_base__size-large_83da852e",
+    "base__theme-primary": "Button_base__theme-primary_8ba55469",
+    "base__theme-secondary": "Button_base__theme-secondary_3fa4afc",
+    content: content$3,
+    content__fontAligned: content__fontAligned,
+  },
+  Button = (0, import_react.forwardRef)(function (
+    {
+      children: e,
+      size: t = sizes$5.large,
+      theme: n = themes.primary,
+      disabled: r = !1,
+      silent: a = !1,
+      autoAlignContent: o = !0,
+      classNames: i,
+      className: s,
+      ...u
+    },
+    l,
+  ) {
+    return (0, import_jsx_runtime.jsxs)(HeadlessButton, {
+      ...u,
+      ref: l,
+      silent: a,
+      disabled: r,
+      className: clsx(
+        button_module_default.base,
+        button_module_default[`base__size-${t}`],
+        button_module_default[`base__theme-${n}`],
+        r ? button_module_default.base__disabled : button_module_default.base__enabled,
+        s,
+        i?.base,
+      ),
+      onClick: function (e) {
+        r || u.onClick?.(e);
+      },
+      children: [
+        (0, import_jsx_runtime.jsx)("div", {
+          className: clsx(button_module_default.background, i?.background),
+        }),
+        (0, import_jsx_runtime.jsx)("div", {
+          className: clsx(button_module_default.border, i?.border),
+        }),
+        (0, import_jsx_runtime.jsx)("div", {
+          className: clsx(button_module_default.overlay, i?.overlay),
+        }),
+        (0, import_jsx_runtime.jsx)("div", {
+          className: clsx(
+            button_module_default.content,
+            o && button_module_default.content__fontAligned,
+            i?.content,
+          ),
+          children: e,
+        }),
+      ],
+    });
   });
-Tooltip$1.Decorator = Decorator;
+function isSerializableReactNode(e) {
+  return (
+    !(null != e && !["string", "number", "boolean"].includes(typeof e)) ||
+    (!(0, import_react.isValidElement)(e) && !!Array.isArray(e) && e.every(isSerializableReactNode))
+  );
+}
+((Button.themes = themes), (Button.sizes = sizes$5));
+var base$21 = "MultilineOverflow_ec9f8e47",
+  content$2 = "MultilineOverflow_content_b539970d",
+  multiline_overflow_module_default = { base: base$21, content: content$2 };
+function isSerializableParams(e) {
+  return !e || Object.values(e).every(isSerializableReactNode);
+}
+function cloneNode(e) {
+  return e instanceof HTMLElement
+    ? e.cloneNode(!0)
+    : e.nodeType === Node.TEXT_NODE
+      ? document.createTextNode(e.nodeValue ?? "")
+      : void 0;
+}
+var MultilineOverflow$1 = (0, import_react.forwardRef)(function (
+  {
+    text: e,
+    brackets: t,
+    params: n,
+    formatters: r,
+    upgradeLegacy: a,
+    split: o = !0,
+    onMouseEnter: i,
+    onMouseLeave: s,
+    onClick: u,
+    tooltipDisabled: l = !1,
+    tooltip: c,
+    className: d,
+    classNames: f,
+    style: p,
+    styleBase: m,
+    styleText: h,
+    ..._
+  },
+  g,
+) {
+  const b = (0, import_react.useRef)(null),
+    v = (0, import_react.useRef)(null),
+    [y, E] = (0, import_react.useState)(!1);
+  (0, import_react.useEffect)(() => {
+    if (0 === e.length) return;
+    const t = b.current,
+      n = v.current;
+    if (!t || !n) return;
+    const r = document.createElement("div");
+    function a() {
+      if (!t || !n) return;
+      const e = t.children[0];
+      if (!e) return console.warn("MultilineOverflow can't get first child to handle it", t);
+      (r.remove(),
+        (r.className = clsx(multiline_overflow_module_default.content, t.children[0].className)),
+        (r.innerHTML = ""),
+        e instanceof HTMLElement && (r.style.cssText = e.style.cssText));
+      const a = e.childNodes.length - 1;
+      let o = a;
+      for (; o >= 0; o--) {
+        const n = e.childNodes[o];
+        if (n instanceof HTMLElement && !(n.offsetTop + n.offsetHeight > t.clientHeight)) break;
+      }
+      if (o === a) E(!1);
+      else {
+        E(!0);
+        const a = relativeOffset(t.getBoundingClientRect(), e.getBoundingClientRect());
+        for (
+          r.style.visibility = "", r.style.left = `${a.x}px`, r.style.top = `${a.y}px`;
+          o >= 0;
+          o--
+        ) {
+          const t = e.childNodes[o];
+          if (
+            t instanceof HTMLElement &&
+            !(t.offsetLeft + t.offsetWidth + n.offsetWidth > e.clientWidth)
+          )
+            break;
+        }
+        for (let t = 0; t <= o; t++) {
+          const n = e.childNodes[t];
+          if (!(n instanceof HTMLElement)) continue;
+          const a = cloneNode(n);
+          a ? r.appendChild(a) : console.warn("Unexpected type of target node", n);
+        }
+        const i = n.cloneNode(!0);
+        (i.removeAttribute("style"), r.appendChild(i), t.appendChild(r));
+      }
+    }
+    const o = new ResizeObserver(a);
+    return (
+      o.observe(t),
+      new DisposeBuilder()
+        .add(addEventListener$1(window, "resize", a))
+        .add(o.disconnect.bind(o))
+        .add(r.remove.bind(r)).dispose
+    );
+  }, [g, e]);
+  const A = isSerializableParams(n),
+    S = useParamTooltip(
+      "format_text",
+      (0, import_react.useMemo)(
+        () => ({
+          text: e,
+          params: A ? n : void 0,
+          split: o,
+          upgradeLegacy: a,
+          brackets: t,
+          resId: resources.resolve("views").read((e) => e.mono.tooltips.tooltips("resId")),
+        }),
+        [e, t, o, a, n, A],
+      ),
+    ),
+    w = c ?? S;
+  if (
+    ((0, import_react.useEffect)(() => {
+      l || y || w.onMouseLeave();
+    }, [y, w, c, l, A]),
+    0 === e.length)
+  )
+    return null;
+  return (0, import_jsx_runtime.jsxs)("div", {
+    ..._,
+    onMouseEnter: function (e) {
+      (i?.(e), y && !l && w.onMouseEnter(e));
+    },
+    onClick: function (e) {
+      (u?.(e), l || w.onClick());
+    },
+    onMouseLeave: function (e) {
+      (s?.(e), l || w.onMouseLeave());
+    },
+    ref: assignRefs([g, b]),
+    className: clsx(multiline_overflow_module_default.base, d, f?.base),
+    style: { ...p, ...m },
+    children: [
+      (0, import_jsx_runtime.jsx)(FormatText$1, {
+        text: e,
+        brackets: t,
+        params: n,
+        upgradeLegacy: a,
+        split: o,
+        formatters: r,
+        className: f?.text,
+        style: { ...h, visibility: y ? "hidden" : void 0 },
+      }),
+      (0, import_jsx_runtime.jsx)("div", {
+        ref: v,
+        style: { visibility: "hidden", position: "absolute" },
+        children: "...",
+      }),
+    ],
+  });
+});
+function FormatTextSplited({ className: e, ...t }) {
+  return (0, import_jsx_runtime.jsx)("div", {
+    className: e,
+    children: t.text
+      .split("\n")
+      .map((e) => (0, import_jsx_runtime.jsx)(FormatText$1, { ...t, text: e }, e)),
+  });
+}
+function ExtendedText(e) {
+  return (
+    void 0 !== e.onSizeChanged &&
+      console.warn('[ExtendedText Adapter] Property "onSizeChanged" doesn\'t support'),
+    void 0 !== e.targetId &&
+      console.warn('[ExtendedText Adapter] Property "targetId" doesn\'t support'),
+    (0, import_jsx_runtime.jsx)(
+      e.isTruncationAvailable || e.truncateIdentify ? MultilineOverflow$1 : FormatTextSplited,
+      {
+        split: e.split ?? !0,
+        text: e.text,
+        params: e.binding,
+        style: { alignContent: e.alignContent, justifyContent: e.justifyContent },
+        upgradeLegacy: !0,
+        className: clsx(e.className, e.classMix),
+      },
+    )
+  );
+}
 var formats = {
     superCompact: "superCompact",
     compact: "compact",
@@ -29322,865 +29465,45 @@ function Timer({
   });
 }
 ((Timer.format = formats), (Timer.size = sizes$4), (Timer.type = types$3));
-var getFromCallStack = (e = 1) => {
-    const t = new Error().stack;
-    let n,
-      r = R.invalid("resId"),
-      a = "";
+var base$19 = "Tooltip_6d997cee",
+  decorator = "Tooltip_decorator_b3486d4e",
+  tooltip_module_default = { base: base$19, decorator: decorator },
+  Base$6 = defineStyledComponent("Base", tooltip_module_default.base),
+  Decorator = defineStyledComponent("Decorator", tooltip_module_default.decorator),
+  Tooltip$1 = (0, import_react.forwardRef)(function ({ children: e, ...t }, n) {
+    const r = (0, import_react.useRef)(null);
     return (
-      t &&
-        ((a = t.match(/(coui:\/\/[^\s]+\.js)/)?.[0] || ""),
-        (n = t.split("\n")[e].split(".js")[0].split("/").pop() || ""),
-        window.__feature &&
-          window.__feature !== n &&
-          window.subViews[n] &&
-          (r = window.subViews[n].id)),
-      { callerUrl: a, caller: n, stack: t, resId: r }
-    );
-  },
-  ClickOutsideManager$1 = class e {
-    entries = [];
-    _listenMouse = !1;
-    static __instance;
-    static get instance() {
-      return (e.__instance || (e.__instance = new e()), e.__instance);
-    }
-    register(e, t) {
-      (this.addMouseListener(), this.entries.push({ container: e, callback: t }));
-    }
-    unregister(e, t) {
-      const n = e,
-        r = t;
-      ((this.entries = this.entries.filter(({ container: e, callback: t }) => e !== n || t !== r)),
-        this.removeMouseListener());
-    }
-    addMouseListener() {
-      this._listenMouse ||
-        (document.addEventListener("mousedown", this.onMouseDown), (this._listenMouse = !0));
-    }
-    removeMouseListener() {
-      this._listenMouse &&
-        0 === this.entries.length &&
-        (document.removeEventListener("mousedown", this.onMouseDown), (this._listenMouse = !1));
-    }
-    onMouseDown = (e) => {
-      this.entries.forEach(({ container: t, callback: n }) => {
-        let r = e.target;
-        do {
-          if (r === t) return;
-          r = r.parentNode;
-        } while (r);
-        n();
-      });
-    };
-  };
-function makeEngineEvent(e) {
-  return (t) => (
-    engine.on(e, t),
-    () => {
-      engine.off(e, t);
-    }
-  );
-}
-function setTrackMouseOutside(e) {
-  viewEnv.setTrackMouseOnStage(e);
-}
-var events_exports = __exportAll({
-    mouse: () => mouse,
-    off: () => off,
-    on: () => on,
-    onMinimize: () => onMinimize,
-    onResize: () => onResize,
-    onScaleUpdated: () => onScaleUpdated,
-  }),
-  onResize = makeEngineEvent("clientResized"),
-  onScaleUpdated = makeEngineEvent("self.onScaleUpdated"),
-  onMinimize = makeEngineEvent("clientMinimized"),
-  on = (e, t) => engine.on(e, t),
-  off = (e, t) => engine.off(e, t),
-  internalMouse = {
-    down: makeEngineEvent("mousedown"),
-    up: makeEngineEvent("mouseup"),
-    move: makeEngineEvent("mousemove"),
-  };
-function initMouseEvents() {
-  const e = { listeners: 0, enabled: !0, initialized: !1 };
-  function t() {
-    e.enabled && setTrackMouseOutside(!1);
-  }
-  function n() {
-    e.enabled && setTrackMouseOutside(!0);
-  }
-  function r() {
-    e.enabled
-      ? e.listeners < 1
-        ? ((e.initialized = !1),
-          document.body.removeEventListener("mouseenter", t),
-          document.body.removeEventListener("mouseleave", n))
-        : e.initialized ||
-          ((e.initialized = !0),
-          document.body.addEventListener("mouseenter", t),
-          document.body.addEventListener("mouseleave", n))
-      : setTrackMouseOutside(!1);
-  }
-  return {
-    ...["down", "up", "move"].reduce(
-      (t, n) => (
-        (t[n] = (function (t) {
-          return (n) => {
-            e.listeners += 1;
-            let a = !0;
-            const o = `mouse${t}`,
-              i = internalMouse[t]((e) => n([e, "outside"]));
-            function s(e) {
-              n([e, "inside"]);
-            }
-            return (
-              window.addEventListener(o, s),
-              r(),
-              () => {
-                a && (i(), window.removeEventListener(o, s), (e.listeners -= 1), r(), (a = !1));
-              }
-            );
-          };
-        })(n)),
-        t
-      ),
-      {},
-    ),
-    disable() {
-      ((e.enabled = !1), r());
-    },
-    enable() {
-      ((e.enabled = !0), r());
-    },
-    enableOutside() {
-      e.enabled && setTrackMouseOutside(!0);
-    },
-    disableOutside() {
-      e.enabled && setTrackMouseOutside(!1);
-    },
-  };
-}
-var mouse = initMouseEvents();
-function playSound$1(e) {
-  engine.call("PlaySound", e).catch((t) => {
-    console.error(`playSound('${e}'): `, t);
-  });
-}
-function setRTPC(e, t) {
-  engine.call("SetRTPCGlobal", e, t).catch((n) => {
-    console.error(`setRTPC('${e}', '${t}'): `, n);
-  });
-}
-var client_exports = __exportAll({
-  events: () => events_exports,
-  getMouseGlobalPosition: () => getMouseGlobalPosition,
-  getSize: () => getSize$1,
-  graphicsQuality: () => graphicsQuality,
-  playSound: () => playSound$1,
-  setRTPC: () => setRTPC,
-});
-function getSize$1(e = "px") {
-  return "rem" === e ? viewEnv.getClientSizeRem() : viewEnv.getClientSizePx();
-}
-function getMouseGlobalPosition(e = "px") {
-  return "rem" === e ? viewEnv.getMouseGlobalPositionRem() : viewEnv.getMouseGlobalPositionPx();
-}
-var graphicsQuality = {
-    isLow: () => 1 === viewEnv.getGraphicsQuality(),
-    isHigh: () => 0 === viewEnv.getGraphicsQuality(),
-    get: () => viewEnv.getGraphicsQuality(),
-  },
-  intl$2 = {
-    toUpperCase: (e) => window.systemLocale.toUpperCase(e),
-    toLowerCase: (e) => window.systemLocale.toLowerCase(e),
-  },
-  sounds = { highlight: "highlight", click: "play", yes1: "yes1" },
-  plays = Object.keys(sounds).reduce((e, t) => ((e[t] = () => playSound$1(sounds[t])), e), {}),
-  play = { ...plays, sound: playSound$1 },
-  sound_default = { play: play, setRTPC: setRTPC },
-  ROMAN = ["I", "IV", "V", "IX", "X", "XL", "L", "XC", "C", "CD", "D", "CM", "M"],
-  ARABIC = [1, 4, 5, 9, 10, 40, 50, 90, 100, 400, 500, 900, 1e3];
-function arabic2roman$1(e) {
-  let t = "";
-  for (let n = ARABIC.length - 1; n >= 0; n--)
-    for (; e >= ARABIC[n];) ((t += ROMAN[n]), (e -= ARABIC[n]));
-  return t;
-}
-var ROMAN_FORBIDDEN_LANGUAGE_CODES = ["ko", "no"],
-  IS_ROMAN_FORBIDDEN = ROMAN_FORBIDDEN_LANGUAGE_CODES.includes(R.strings.settings.LANGUAGE_CODE()),
-  children_exports = __exportAll({ getBgUrl: () => getBgUrl, getTextureUrl: () => getTextureUrl });
-function getTextureUrl(e, t, n = 1) {
-  return viewEnv.getChildTexturePath(e, t.width, t.height, n);
-}
-function getBgUrl(e, t, n) {
-  return `url(${getTextureUrl(e, t, n)})`;
-}
-var displayStatus = { showing: 0, shown: 1, hiding: 2, hidden: 3 },
-  events = {
-    onTextureFrozen: makeEngineEvent("self.onTextureFrozen"),
-    onTextureReady: makeEngineEvent("self.onTextureReady"),
-    onDomBuilt: makeEngineEvent("self.onDomBuilt"),
-    onLoaded: makeEngineEvent("self.onLoaded"),
-    onDisplayChanged: makeEngineEvent("self.onShowingStatusChanged"),
-    onFocusUpdated: makeEngineEvent("self.onFocusChanged"),
-    children: {
-      onAdded: makeEngineEvent("children.onAdded"),
-      onLoaded: makeEngineEvent("children.onLoaded"),
-      onRemoved: makeEngineEvent("children.onRemoved"),
-      onAttached: makeEngineEvent("children.onAttached"),
-      onTextureReady: makeEngineEvent("children.onTextureReady"),
-      onRequestPosition: makeEngineEvent("children.requestPosition"),
-    },
-  },
-  viewEventTypes = { closePopover: 2, move: 16, close: 32, minimize: 64 },
-  createViewEventArguments$1 = (e) =>
-    Object.entries(e).map(([e, t]) => {
-      const n = "GFValueProxy";
-      switch (typeof t) {
-        case "number":
-          return { __Type: n, name: e, number: t };
-        case "boolean":
-          return { __Type: n, name: e, bool: t };
-        default:
-          return { __Type: n, name: e, string: t.toString() };
-      }
-    }),
-  sendViewEvent = (e, t) => {
-    const n = "GFViewEventProxy";
-    if (void 0 !== t) {
-      const { args: r, ...a } = t;
-      return void 0 !== r
-        ? viewEnv.handleViewEvent({
-            __Type: n,
-            type: e,
-            ...a,
-            arguments: createViewEventArguments$1(r),
-          })
-        : viewEnv.handleViewEvent({ __Type: n, type: e, ...a });
-    }
-    return viewEnv.handleViewEvent({ __Type: n, type: e });
-  },
-  sendEvent = {
-    close(e) {
-      sendViewEvent("popover" === e ? viewEventTypes.closePopover : viewEventTypes.close);
-    },
-    minimize() {
-      sendViewEvent(viewEventTypes.minimize);
-    },
-    move(e) {
-      sendViewEvent(viewEventTypes.move, { isMouseEvent: !0, on: e });
-    },
-  },
-  view_exports = __exportAll({
-    addModelObserver: () => addModelObserver,
-    addPreloadTexture: () => addPreloadTexture,
-    arabic2roman: () => arabic2roman,
-    children: () => children_exports,
-    displayStatus: () => displayStatus,
-    displayStatusIs: () => displayStatusIs,
-    enableFullScreenModeSupported: () => enableFullScreenModeSupported,
-    events: () => events,
-    extraSize: () => extraSize,
-    forceTriggerMouseMove: () => forceTriggerMouseMove,
-    freezeTextureBeforeResize: () => freezeTextureBeforeResize,
-    getBrowserTexturePath: () => getBrowserTexturePath,
-    getDisplayStatus: () => getDisplayStatus,
-    getExternalPaddingsRem: () => getExternalPaddingsRem,
-    getFontNames: () => getFontNames,
-    getScale: () => getScale,
-    getSize: () => getSize,
-    getViewGlobalPosition: () => getViewGlobalPosition,
-    initExternalPaddings: () => initExternalPaddings,
-    isEventHandled: () => isEventHandled,
-    isFocused: () => isFocused,
-    pxToRem: () => pxToRem,
-    remToPx: () => remToPx,
-    resize: () => resize,
-    sendEvent: () => sendEvent,
-    setAnimateWindow: () => setAnimateWindow,
-    setEventHandled: () => setEventHandled,
-    setInputPaddingsRem: () => setInputPaddingsRem,
-    setSidePaddingsRem: () => setSidePaddingsRem,
-    whenTutorialReady: () => whenTutorialReady,
-  }),
-  ALL_SIDES = 15;
-function addPreloadTexture(e) {
-  viewEnv.addPreloadTexture(e);
-}
-function setInputPaddingsRem(e) {
-  viewEnv.setHitAreaPaddingsRem(e, e, e, e, ALL_SIDES);
-}
-function getBrowserTexturePath(e, t, n, r = 1) {
-  return viewEnv.getWebBrowserTexturePath(e, t, n, r);
-}
-function addModelObserver(e, t, n) {
-  return viewEnv.addDataChangedCallback(e, t, n);
-}
-function setSidePaddingsRem(e) {
-  viewEnv.setHitAreaPaddingsRem(e.top, e.right, e.bottom, e.left, ALL_SIDES);
-}
-function getSize(e = "px") {
-  return "rem" === e ? viewEnv.getViewSizeRem() : viewEnv.getViewSizePx();
-}
-function resize(e, t, n = "px") {
-  return "rem" === n ? viewEnv.resizeViewRem(e, t) : viewEnv.resizeViewPx(e, t);
-}
-function getViewGlobalPosition(e = "rem") {
-  const t = viewEnv.getViewGlobalPositionRem();
-  return "rem" === e ? t : { x: remToPx(t.x), y: remToPx(t.y) };
-}
-function freezeTextureBeforeResize() {
-  viewEnv.freezeTextureBeforeResize();
-}
-function getScale() {
-  return viewEnv.getScale();
-}
-function pxToRem(e) {
-  return viewEnv.pxToRem(e);
-}
-function remToPx(e) {
-  return viewEnv.remToPx(e);
-}
-function setAnimateWindow(e, t) {
-  viewEnv.setAnimateWindow(e, t);
-}
-function isFocused() {
-  return viewEnv.isFocused();
-}
-function setEventHandled() {
-  return viewEnv.setEventHandled();
-}
-function isEventHandled() {
-  return viewEnv.isEventHandled();
-}
-function forceTriggerMouseMove() {
-  viewEnv.forceTriggerMouseMove();
-}
-function getDisplayStatus() {
-  return viewEnv.getShowingStatus();
-}
-var getFontNames = (() => {
-    let e = [];
-    return () => (0 === e.length && (e = Object.keys(viewEnv.getFontsConfig())), e);
-  })(),
-  arabic2roman = arabic2roman$1;
-function getExternalPaddingsRem() {
-  return viewEnv.getExternalPaddingsRem();
-}
-var displayStatusIs = Object.keys(displayStatus).reduce(
-    (e, t) => ((e[t] = () => viewEnv.getShowingStatus() === displayStatus[t]), e),
-    {},
-  ),
-  extraSize = {
-    set: (e, t) => {
-      viewEnv.setExtraSizeRem(e, t);
-    },
-    get: (e, t) => {
-      viewEnv.getExtraSizeRem(e, t);
-    },
-  },
-  whenTutorialReady = Promise.all([
-    new Promise((e) => {
-      window.isDomBuilt ? e() : events.onDomBuilt(e);
-    }),
-    engine.whenReady,
-  ]);
-function enableFullScreenModeSupported() {
-  viewEnv.setFullscreenModeSupported(!0);
-}
-function initExternalPaddings(e) {
-  function t() {
-    const { top: t, right: n, bottom: r, left: a } = viewEnv.getExternalPaddingsRem();
-    (e.style.setProperty("--external-padding-top", `${t}rem`),
-      e.style.setProperty("--external-padding-right", `${n}rem`),
-      e.style.setProperty("--external-padding-bottom", `${r}rem`),
-      e.style.setProperty("--external-padding-left", `${a}rem`));
-  }
-  (t(), engine.on("self.onPaddingsUpdated", () => t()));
-}
-var env = { view: view_exports, client: client_exports, sound: sound_default, intl: intl$2 },
-  DataTracker = class e {
-    _callbacks;
-    _updateHandler;
-    _views;
-    static __instance;
-    constructor() {
-      ((this._callbacks = {}), (this._views = {}), (this._updateHandler = void 0));
-    }
-    static get instance() {
-      return (window.__dataTracker || (window.__dataTracker = new e()), window.__dataTracker);
-    }
-    clear() {
-      (void 0 !== this._updateHandler &&
-        (this._updateHandler.clear(), (this._updateHandler = void 0)),
-        (this._callbacks = {}));
-    }
-    clearViewCallbacks = (e) => {
-      this._views[e] &&
-        (this._views[e].forEach((e) => {
-          delete this._callbacks[e];
-        }),
-        delete this._views[e]);
-    };
-    addCallback(e, t, n = 0, r = !0) {
-      void 0 === this._updateHandler &&
-        (this._updateHandler = engine.on("viewEnv.onDataChanged", this._emmitDataChanged, this));
-      const a = env.view.addModelObserver(e, n, r);
-      return (
-        a > 0
-          ? ((this._callbacks[a] = t),
-            n > 0 && (this._views[n] ? this._views[n].push(a) : (this._views[n] = [a])))
-          : console.error("Can't add callback for model:", e),
-        a
-      );
-    }
-    removeCallback(e, t = 0) {
-      let n = !1;
-      return (
-        void 0 !== e &&
-          void 0 !== this._callbacks[e] &&
-          ((n = viewEnv.removeDataChangedCallback(e, t)), delete this._callbacks[e]),
-        n || console.error("Can't remove callback by id:", e),
-        n
-      );
-    }
-    _emmitDataChanged(e, t, n) {
-      n.forEach((n) => {
-        const r = this._callbacks[n];
-        void 0 !== r && r(e, t);
-      });
-    }
-  };
-function dumpViewModel(e) {
-  const t = {};
-  if ("object" != typeof e) return e;
-  for (const n in e)
-    if (Object.prototype.hasOwnProperty.call(e, n)) {
-      const r = Object.prototype.toString.call(e[n]);
-      if (r.startsWith("[object CoherentArrayProxy]")) {
-        const r = e[n];
-        t[n] = [];
-        for (let e = 0; e < r.length; e++) t[n].push({ value: dumpViewModel(r[e].value) });
-      } else
-        r.startsWith("[object class BW::WULF::ViewModel")
-          ? (t[n] = dumpViewModel(e[n]))
-          : (t[n] = e[n]);
-    }
-  return t;
-}
-var SystemLocale = {
-    getNumberFormat: (e, t) => systemLocale.getNumberFormat(e, t),
-    getRealFormat: (e, t, n = 2) => systemLocale.getRealFormat(e, t, n),
-    getTimeFormat: (e, t) => systemLocale.getTimeFormat(e, t),
-    getDateFormat: (e, t) => systemLocale.getDateFormat(e, t),
-    toUpperCase: (e) => systemLocale.toUpperCase(e),
-    toLowerCase: (e) => systemLocale.toUpperCase(e),
-  },
-  UserLocale = {
-    getNumberFormat: (e) => userLocale.getNumberFormat(e),
-    getTimeFormat: (e, t, n) => userLocale.getTimeFormat(e, t, void 0 === n || n),
-    getTimeString: (e, t, n) => userLocale.getTimeString(e, t, void 0 === n || n),
-  },
-  ViewEventType = (function (e) {
-    return (
-      (e[(e.UNDEFINED = 0)] = "UNDEFINED"),
-      (e[(e.TOOLTIP = 1)] = "TOOLTIP"),
-      (e[(e.POP_OVER = 2)] = "POP_OVER"),
-      (e[(e.CONTEXT_MENU = 4)] = "CONTEXT_MENU"),
-      (e[(e.DROP_DOWN = 8)] = "DROP_DOWN"),
-      (e[(e.MOVE = 16)] = "MOVE"),
-      (e[(e.CLOSE = 32)] = "CLOSE"),
-      (e[(e.MINIMIZE = 64)] = "MINIMIZE"),
-      e
-    );
-  })({}),
-  NumberFormatType = Object.freeze({ INTEGRAL: 0, GOLD: 1 }),
-  RealFormatType = Object.freeze({ FRACTIONAL: 0, WO_ZERO_DIGITS: 1 }),
-  TimeFormatType = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1 }),
-  DateFormatType = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1, YEAR_MONTH: 2 }),
-  KEY_CODES = (function (e) {
-    return (
-      (e[(e.NONE = -1)] = "NONE"),
-      (e[(e.ALT = 165)] = "ALT"),
-      (e[(e.ENTER = 13)] = "ENTER"),
-      (e[(e.ESCAPE = 27)] = "ESCAPE"),
-      (e[(e.SPACE = 32)] = "SPACE"),
-      (e[(e.END = 35)] = "END"),
-      (e[(e.HOME = 36)] = "HOME"),
-      (e[(e.ARROW_LEFT = 37)] = "ARROW_LEFT"),
-      (e[(e.ARROW_UP = 38)] = "ARROW_UP"),
-      (e[(e.ARROW_RIGHT = 39)] = "ARROW_RIGHT"),
-      (e[(e.ARROW_DOWN = 40)] = "ARROW_DOWN"),
-      (e[(e.NUM_PLUS = 107)] = "NUM_PLUS"),
-      (e[(e.NUM_MINUS = 109)] = "NUM_MINUS"),
-      (e[(e.PLUS = 187)] = "PLUS"),
-      (e[(e.MINUS = 189)] = "MINUS"),
-      (e[(e.PAGE_UP = 33)] = "PAGE_UP"),
-      (e[(e.PAGE_DOWN = 34)] = "PAGE_DOWN"),
-      (e[(e.BACKSPACE = 8)] = "BACKSPACE"),
-      (e[(e.DELETE = 46)] = "DELETE"),
-      (e[(e.TAB = 9)] = "TAB"),
-      (e[(e.KEY_N = 78)] = "KEY_N"),
-      (e[(e.KEY_1 = 49)] = "KEY_1"),
-      (e[(e.KEY_2 = 50)] = "KEY_2"),
-      (e[(e.KEY_3 = 51)] = "KEY_3"),
-      (e[(e.KEY_4 = 52)] = "KEY_4"),
-      (e[(e.KEY_5 = 53)] = "KEY_5"),
-      (e[(e.KEY_6 = 54)] = "KEY_6"),
-      (e[(e.KEY_7 = 55)] = "KEY_7"),
-      (e[(e.KEY_8 = 56)] = "KEY_8"),
-      (e[(e.KEY_9 = 57)] = "KEY_9"),
-      e
-    );
-  })({}),
-  makeGlobalBoundingBox = (e) => ({
-    __Type: "GFBoundingBox",
-    x: e.x,
-    y: e.y,
-    width: e.width,
-    height: e.height,
-  }),
-  onBindingsReady = async () =>
-    !(!engine._BindingsReady || !engine._ContentLoaded) ||
-    new Promise((e) => {
-      engine.on("Ready", e);
-    }),
-  onLayoutReady = () =>
-    new Promise((e) => {
-      requestAnimationFrame(() => {
-        requestAnimationFrame(() => {
-          e();
+      (0, import_react.useLayoutEffect)(() => {
+        const e = getSize$2("rem");
+        ((document.body.style.width = `${e.width}rem`),
+          (document.body.style.height = `${e.height}rem`));
+      }, []),
+      useRefResizeObserver(r, (e) => {
+        const t = e.target;
+        if (!(t instanceof HTMLElement)) return;
+        const n = t.scrollWidth,
+          r = t.scrollHeight;
+        (resize$1(n, r),
+          (document.body.style.width = `${n}px`),
+          (document.body.style.height = `${r}px`));
+        const a = window.getComputedStyle(t);
+        setSidePaddingsRem$1({
+          top: parseInt(a.getPropertyValue("padding-top"), 10),
+          left: parseInt(a.getPropertyValue("padding-left"), 10),
+          right: parseInt(a.getPropertyValue("padding-right"), 10),
+          bottom: parseInt(a.getPropertyValue("padding-bottom"), 10),
         });
-      });
-    }),
-  createViewEventArguments = (e) =>
-    Object.entries(e).map(([e, t]) => {
-      const n = { __Type: "GFValueProxy", name: e };
-      switch (typeof t) {
-        case "number":
-          n.number = t;
-          break;
-        case "boolean":
-          n.bool = t;
-          break;
-        default:
-          n.string = t.toString();
-      }
-      return n;
-    }),
-  handleViewEvent$1 = (e, t) => {
-    const n = "GFViewEventProxy";
-    if (void 0 !== t) {
-      const { args: r, ...a } = t;
-      void 0 !== r
-        ? viewEnv.handleViewEvent({
-            __Type: n,
-            type: e,
-            ...a,
-            arguments: createViewEventArguments(r),
-          })
-        : viewEnv.handleViewEvent({ __Type: n, type: e, ...a });
-    } else viewEnv.handleViewEvent({ __Type: n, type: e });
-  },
-  sendMoveEvent = (e) => handleViewEvent$1(ViewEventType.MOVE, { isMouseEvent: !0, on: e }),
-  sendCloseEvent = () => handleViewEvent$1(ViewEventType.CLOSE),
-  sendClosePopOverEvent = () => handleViewEvent$1(ViewEventType.POP_OVER, { on: !1 }),
-  sendShowContextMenuEvent = (e, t, n = 0) => {
-    handleViewEvent$1(ViewEventType.CONTEXT_MENU, {
-      isMouseEvent: !0,
-      contentID: e,
-      on: !0,
-      decoratorID: n,
-      args: t,
-    });
-  },
-  sendShowPopOverEvent = (e, t, n, r, a = R.invalid("resId"), o) => {
-    const i = env.view.getViewGlobalPosition(),
-      { x: s, y: u, width: l, height: c } = n.getBoundingClientRect(),
-      d = {
-        x: env.view.pxToRem(s) + i.x,
-        y: env.view.pxToRem(u) + i.y,
-        width: env.view.pxToRem(l),
-        height: env.view.pxToRem(c),
-      };
-    handleViewEvent$1(ViewEventType.POP_OVER, {
-      isMouseEvent: !0,
-      contentID: e,
-      decoratorID: r || R.invalid("resId"),
-      targetID: a,
-      direction: t,
-      bbox: makeGlobalBoundingBox(d),
-      on: !0,
-      args: o,
-    });
-  },
-  isTooltipShown = () => viewEnv.isWindowShownByViewEvent(ViewEventType.TOOLTIP),
-  isContextMenuShown = () => viewEnv.isWindowShownByViewEvent(ViewEventType.CONTEXT_MENU),
-  isPopOverShown = () => viewEnv.isWindowShownByViewEvent(ViewEventType.POP_OVER),
-  callOnEsc = (e, t) => {
-    e.keyCode === KEY_CODES.ESCAPE && t();
-  },
-  closeOnEsc = (e) => {
-    callOnEsc(e, sendCloseEvent);
-  },
-  addEscapeListener = (e) => {
-    const t = (t) => callOnEsc(t, e);
-    return (window.addEventListener("keydown", t), () => window.removeEventListener("keydown", t));
-  },
-  ViewModel = class {
-    dataTracker;
-    modelPath;
-    callbacks;
-    data;
-    constructor(e, t = []) {
-      ((this.dataTracker = new DataTracker()),
-        (this.modelPath = e),
-        (this.callbacks = new Set()),
-        onBindingsReady().then(() => {
-          (this._addCallback(e),
-            t.forEach((t) => {
-              this._addCallback(e + "." + t);
-            }),
-            this._notifyObservers());
-        }));
-    }
-    subscribe(e) {
-      (this.callbacks.add(e), null !== this.data && void 0 !== this.data && e(this.data));
-    }
-    unsubscribe(e) {
-      this.callbacks.delete(e);
-    }
-    destroy() {
-      (this.dataTracker.clear(), this.callbacks.clear());
-    }
-    _addCallback(e) {
-      this.dataTracker.addCallback(e, this._notifyObservers);
-    }
-    _notifyObservers = () => {
-      ((this.data = eval(this.modelPath)),
-        this.callbacks.forEach((e) => {
-          e(this.data);
-        }));
-    };
-  },
-  ClickOutsideManager = ClickOutsideManager$1.instance,
-  ViewEnvHelper = {
-    DataTracker: DataTracker,
-    ViewModel: ViewModel,
-    ViewEventType: ViewEventType,
-    NumberFormatType: NumberFormatType,
-    RealFormatType: RealFormatType,
-    TimeFormatType: TimeFormatType,
-    DateFormatType: DateFormatType,
-    makeGlobalBoundingBox: makeGlobalBoundingBox,
-    sendMoveEvent: sendMoveEvent,
-    sendCloseEvent: sendCloseEvent,
-    sendClosePopOverEvent: sendClosePopOverEvent,
-    sendShowContextMenuEvent: sendShowContextMenuEvent,
-    sendShowPopOverEvent: sendShowPopOverEvent,
-    addEscapeListener: addEscapeListener,
-    closeOnEsc: closeOnEsc,
-    handleViewEvent: handleViewEvent$1,
-    onBindingsReady: onBindingsReady,
-    onLayoutReady: onLayoutReady,
-    isTooltipShown: isTooltipShown,
-    isContextMenuShown: isContextMenuShown,
-    isPopOverShown: isPopOverShown,
-    dumpViewModel: dumpViewModel,
-    ClickOutsideManager: ClickOutsideManager,
-    SystemLocale: SystemLocale,
-    UserLocale: UserLocale,
-  };
-window.ViewEnvHelper = ViewEnvHelper;
-var SHOW_DELAY_MIN = 100,
-  SHOW_DELAY_DEFAULT = 400;
-function getViewEventArguments(e) {
-  return Object.entries(e || {}).map(([e, t]) => {
-    const n = { __Type: "GFValueProxy", name: e };
-    switch (typeof t) {
-      case "number":
-        n.number = t;
-        break;
-      case "boolean":
-        n.bool = t;
-        break;
-      case "undefined":
-        break;
-      default:
-        n.string = t.toString();
-    }
-    return n;
+      }),
+      (0, import_jsx_runtime.jsx)(Base$6, {
+        ...t,
+        ref: function (e) {
+          ((r.current = e), "function" == typeof n ? n(e) : n && (n.current = e));
+        },
+        children: e,
+      })
+    );
   });
-}
-var handleViewEvent = (e, t, n = {}, r = 0) => {
-    viewEnv.handleViewEvent({
-      __Type: "GFViewEventProxy",
-      type: ViewEventType.TOOLTIP,
-      contentID: e,
-      decoratorID: t,
-      targetID: r,
-      ...n,
-    });
-  },
-  Tooltip = ({
-    children: e,
-    contentId: t,
-    args: n,
-    onMouseEnter: r,
-    onMouseLeave: a,
-    onMouseDown: o,
-    onClick: i,
-    ignoreShowDelay: s = !1,
-    ignoreMouseClick: u = !1,
-    decoratorId: l = 0,
-    isEnabled: c = !0,
-    targetId: d = 0,
-    onShow: f,
-    onHide: p,
-    ...m
-  }) => {
-    const h = (0, import_react.useRef)({
-        timeoutId: 0,
-        isVisible: !1,
-        prevTarget: null,
-        hideTimerId: null,
-      }),
-      _ = (0, import_react.useMemo)(() => d || getFromCallStack().resId, [d]),
-      g = (0, import_react.useCallback)(() => {
-        (h.current.isVisible && h.current.timeoutId) ||
-          (handleViewEvent(
-            t,
-            l,
-            { isMouseEvent: !0, on: !0, arguments: getViewEventArguments(n) },
-            _,
-          ),
-          f && f(),
-          (h.current.isVisible = !0));
-      }, [t, l, n, _, f]),
-      b = (0, import_react.useCallback)(() => {
-        if (h.current.isVisible || h.current.timeoutId) {
-          const e = h.current.timeoutId;
-          (e > 0 && (clearTimeout(e), (h.current.timeoutId = 0)),
-            handleViewEvent(t, l, { on: !1 }, _),
-            h.current.isVisible && p && p(),
-            (h.current.isVisible = !1));
-        }
-      }, [t, l, _, p]),
-      v = (0, import_react.useCallback)((e) => {
-        h.current.isVisible &&
-          ((h.current.prevTarget = document.elementFromPoint(e.clientX, e.clientY)),
-          (h.current.hideTimerId = window.setTimeout(() => {
-            const t = document.elementFromPoint(e.clientX, e.clientY);
-            t && !t.isSameNode(h.current.prevTarget) && b();
-          }, 200)));
-      }, []);
-    ((0, import_react.useEffect)(() => {
-      const e = h.current.hideTimerId;
-      return (
-        document.addEventListener("wheel", v, { capture: !0 }),
-        () => {
-          (document.removeEventListener("wheel", v, { capture: !0 }), e && window.clearTimeout(e));
-        }
-      );
-    }, []),
-      (0, import_react.useEffect)(() => {
-        !1 === c && b();
-      }, [c, b]),
-      (0, import_react.useEffect)(
-        () => (
-          window.addEventListener("mouseleave", b),
-          () => {
-            (window.removeEventListener("mouseleave", b), b());
-          }
-        ),
-        [b],
-      ));
-    return c
-      ? (0, import_react.cloneElement)(e, {
-          onMouseEnter:
-            ((y = e.props.onMouseEnter),
-            (e) => {
-              (e.clientX === window.innerWidth && e.clientY === window.innerHeight) ||
-                (clearTimeout(h.current.timeoutId),
-                (h.current.timeoutId = window.setTimeout(
-                  g,
-                  s ? SHOW_DELAY_MIN : SHOW_DELAY_DEFAULT,
-                )),
-                r && r(e),
-                y && y(e));
-            }),
-          onMouseLeave: ((e) => (t) => {
-            (b(), a?.(t), e?.(t));
-          })(e.props.onMouseLeave),
-          onClick: ((e) => (t) => {
-            (!1 === u && b(), i?.(t), e?.(t));
-          })(e.props.onClick),
-          onMouseDown: ((e) => (t) => {
-            (!1 === u && b(), o?.(t), e?.(t));
-          })(e.props.onMouseDown),
-          ...m,
-        })
-      : e;
-    var y;
-  },
-  UB_SIMPLE_TOOLTIPS = R.views.common.tooltip_window.simple_tooltip_content,
-  getTooltipContentId = (e) =>
-    e
-      ? UB_SIMPLE_TOOLTIPS.SimpleTooltipHtmlContent("resId")
-      : UB_SIMPLE_TOOLTIPS.SimpleTooltipContent("resId"),
-  SimpleTooltip = ({ children: e, body: t, header: n, note: r, alert: a, args: o, ...i }) => {
-    const s = (0, import_react.useMemo)(() => {
-      const e = { ...o, body: t, header: n, note: r, alert: a };
-      for (const t in e) void 0 === e[t] && delete e[t];
-      return e;
-    }, [a, t, n, r, o]);
-    return (0, import_jsx_runtime.jsx)(Tooltip, {
-      contentId: getTooltipContentId(o?.hasHtmlContent),
-      decoratorId: R.views.common.tooltip_window.tooltip_window.TooltipWindow("resId"),
-      args: s,
-      ...i,
-      children: e,
-    });
-  };
-function useResize(e, t) {
-  (0, import_react.useEffect)(
-    () => (window.addEventListener("resize", e), () => window.removeEventListener("resize", e)),
-    t,
-  );
-}
-var useUnmount = (e) => {
-    (0, import_react.useEffect)(() => e, []);
-  },
-  NO_RAF_ID = 0;
-function useSkipFrame() {
-  const e = (0, import_react.useRef)(NO_RAF_ID);
-  return (
-    useUnmount(() => {
-      window.cancelAnimationFrame(e.current);
-    }),
-    (0, import_react.useMemo)(
-      () => ({
-        run: (t) => {
-          (window.cancelAnimationFrame(e.current),
-            (e.current = window.requestAnimationFrame(() => {
-              e.current = window.requestAnimationFrame(() => {
-                ((e.current = NO_RAF_ID), t());
-              });
-            })));
-        },
-        clear: () => {
-          (window.cancelAnimationFrame(e.current), (e.current = NO_RAF_ID));
-        },
-        get isRunning() {
-          return e.current !== NO_RAF_ID;
-        },
-      }),
-      [],
-    )
-  );
-}
+Tooltip$1.Decorator = Decorator;
 var unicodeBlocks = [
     0, 128, 256, 384, 592, 688, 768, 880, 1024, 1280, 1328, 1424, 1536, 1792, 1872, 1920, 1984,
     2048, 2112, 2144, 2208, 2304, 2432, 2560, 2688, 2816, 2944, 3072, 3200, 3328, 3456, 3584, 3712,
@@ -31101,7 +30424,1014 @@ var convertNbsp = (e) => e.replace(/&nbsp;/g, " "),
   },
   formatString = (e, t, n) =>
     e.split(/%\((.*?)\)(?:[sd])?/g).map((e) => (n && e in n ? n[e] : splitWords(e, t))),
-  getCssStyle = (e, t) => window.getComputedStyle(e, null).getPropertyValue(t),
+  base$18 = "Formattext_bb80854d",
+  FormatText_module_default = { base: base$18 },
+  FormatText = ({
+    binding: e,
+    text: t = "",
+    classMix: n,
+    alignment: r = Alignment$1.left,
+    formatWithBrackets: a,
+  }) =>
+    null === t
+      ? (console.error("FormatText was supplied with 'null'"), null)
+      : (0, import_jsx_runtime.jsx)(import_react.Fragment, {
+          children: (a && e ? format(t, e) : t)
+            .split("\n")
+            .map((t, a) =>
+              (0, import_jsx_runtime.jsx)(
+                "div",
+                {
+                  className: (0, import_classnames.default)(FormatText_module_default.base, n),
+                  children: formatString(t, r, e).map((e, t) =>
+                    (0, import_jsx_runtime.jsx)(
+                      import_react.Fragment,
+                      { children: e },
+                      `${t}-${e}`,
+                    ),
+                  ),
+                },
+                `${t}-${a}`,
+              ),
+            ),
+        }),
+  types$2 = {
+    tankXP: "tankXP",
+    freeXP: "freeXP",
+    credits: "credits",
+    gold: "gold",
+    crystal: "crystal",
+    equipCoin: "equipCoin",
+    stpCoin: "stpcoin",
+    brCoin: "brcoin",
+    eliteXp: "eliteXp",
+    depot: "depot",
+    vehicle: "vehicle",
+    crew: "crew",
+    custom: "custom",
+    xp: "xp",
+    brProgressionToken: "brProgressionToken",
+    battlePassPoints: "battlePassPoints",
+  },
+  currencyTypes = Object.values(types$2),
+  sizes$3 = {
+    extraSmall: "extraSmall",
+    small: "small",
+    medium: "medium",
+    large: "large",
+    extraLarge: "extraLarge",
+    xxl: "xxl",
+  },
+  imageSizes$1 = {
+    [sizes$3.extraSmall]: 16,
+    [sizes$3.small]: 24,
+    [sizes$3.medium]: 32,
+    [sizes$3.large]: 48,
+    [sizes$3.extraLarge]: 80,
+    [sizes$3.xxl]: 96,
+  },
+  upscaledImageSizes = {
+    [sizes$3.extraSmall]: 32,
+    [sizes$3.small]: 48,
+    [sizes$3.medium]: 32,
+    [sizes$3.large]: 96,
+    [sizes$3.extraLarge]: 80,
+    [sizes$3.xxl]: 96,
+  },
+  discountSizesConfig = {
+    [sizes$3.extraSmall]: { width: "60rem", height: "36rem" },
+    [sizes$3.small]: { width: "80rem", height: "48rem" },
+    [sizes$3.medium]: { width: "80rem", height: "48rem" },
+    [sizes$3.large]: { width: "106rem", height: "64rem" },
+    [sizes$3.extraLarge]: { width: "140rem", height: "84rem" },
+    [sizes$3.xxl]: { width: "140rem", height: "84rem" },
+  },
+  base$17 = "Currency_72d4be39",
+  base__reverse = "Currency_base__reverse_f12e61b0",
+  base__notEnough = "Currency_base__notEnough_9a7842f",
+  base__credits = "Currency_base__credits_7b9ae721",
+  base__gold$1 = "Currency_base__gold_d6e3cbc",
+  base__freeXP = "Currency_base__freeXP_d29d5a57",
+  base__crystal = "Currency_base__crystal_f830cb47",
+  base__tankXP = "Currency_base__tankXP_1707c68b",
+  currency_module_default = {
+    base: base$17,
+    base__reverse: base__reverse,
+    base__notEnough: base__notEnough,
+    base__credits: base__credits,
+    base__gold: base__gold$1,
+    base__freeXP: base__freeXP,
+    base__crystal: base__crystal,
+    base__tankXP: base__tankXP,
+  },
+  intl$2 = resources.resolve("intl"),
+  Base$5 = defineStyledComponent("Currency", currency_module_default.base, {
+    variants: { reverse: { true: currency_module_default.base__reverse } },
+  });
+function formatCurrencyValue(e, t) {
+  const n = t === types$2.gold ? "gold" : "integral";
+  return Array.isArray(e)
+    ? e.map((e) => ("number" == typeof e ? intl$2.formatNumber(n, e) : e))
+    : "number" == typeof e
+      ? intl$2.formatNumber(n, e)
+      : e;
+}
+function Currency({
+  children: e,
+  type: t,
+  className: n,
+  classNames: r,
+  imagePath: a,
+  size: o = sizes$3.small,
+  enough: i = !0,
+  ...s
+}) {
+  const u = imageSizes$1[o],
+    l = `${t}_${u}x${u}`,
+    c = upscaledImageSizes[o],
+    d = `${t}_${c}x${c}`,
+    f = a || currencyTypes.includes(t),
+    p = useUpscale(`library.currency.${l}`, `library.currency.${d}`);
+  return (0, import_jsx_runtime.jsxs)(Base$5, {
+    ...s,
+    className: clsx(
+      r?.base,
+      i ? currency_module_default[`base__${t}`] : currency_module_default.base__notEnough,
+      n,
+    ),
+    children: [
+      f &&
+        (0, import_jsx_runtime.jsx)(Image$1, {
+          width: u,
+          height: u,
+          path: a ?? p,
+          className: r?.icon,
+        }),
+      formatCurrencyValue(e, t),
+    ],
+  });
+}
+((Currency.sizes = sizes$3), (Currency.types = types$2));
+var getFromCallStack = (e = 1) => {
+    const t = new Error().stack;
+    let n,
+      r = R.invalid("resId"),
+      a = "";
+    return (
+      t &&
+        ((a = t.match(/(coui:\/\/[^\s]+\.js)/)?.[0] || ""),
+        (n = t.split("\n")[e].split(".js")[0].split("/").pop() || ""),
+        window.__feature &&
+          window.__feature !== n &&
+          window.subViews[n] &&
+          (r = window.subViews[n].id)),
+      { callerUrl: a, caller: n, stack: t, resId: r }
+    );
+  },
+  ClickOutsideManager$1 = class e {
+    entries = [];
+    _listenMouse = !1;
+    static __instance;
+    static get instance() {
+      return (e.__instance || (e.__instance = new e()), e.__instance);
+    }
+    register(e, t) {
+      (this.addMouseListener(), this.entries.push({ container: e, callback: t }));
+    }
+    unregister(e, t) {
+      const n = e,
+        r = t;
+      ((this.entries = this.entries.filter(({ container: e, callback: t }) => e !== n || t !== r)),
+        this.removeMouseListener());
+    }
+    addMouseListener() {
+      this._listenMouse ||
+        (document.addEventListener("mousedown", this.onMouseDown), (this._listenMouse = !0));
+    }
+    removeMouseListener() {
+      this._listenMouse &&
+        0 === this.entries.length &&
+        (document.removeEventListener("mousedown", this.onMouseDown), (this._listenMouse = !1));
+    }
+    onMouseDown = (e) => {
+      this.entries.forEach(({ container: t, callback: n }) => {
+        let r = e.target;
+        do {
+          if (r === t) return;
+          r = r.parentNode;
+        } while (r);
+        n();
+      });
+    };
+  };
+function makeEngineEvent(e) {
+  return (t) => (
+    engine.on(e, t),
+    () => {
+      engine.off(e, t);
+    }
+  );
+}
+function setTrackMouseOutside(e) {
+  viewEnv.setTrackMouseOnStage(e);
+}
+var events_exports = __exportAll({
+    mouse: () => mouse,
+    off: () => off,
+    on: () => on,
+    onMinimize: () => onMinimize,
+    onResize: () => onResize,
+    onScaleUpdated: () => onScaleUpdated,
+  }),
+  onResize = makeEngineEvent("clientResized"),
+  onScaleUpdated = makeEngineEvent("self.onScaleUpdated"),
+  onMinimize = makeEngineEvent("clientMinimized"),
+  on = (e, t) => engine.on(e, t),
+  off = (e, t) => engine.off(e, t),
+  internalMouse = {
+    down: makeEngineEvent("mousedown"),
+    up: makeEngineEvent("mouseup"),
+    move: makeEngineEvent("mousemove"),
+  };
+function initMouseEvents() {
+  const e = { listeners: 0, enabled: !0, initialized: !1 };
+  function t() {
+    e.enabled && setTrackMouseOutside(!1);
+  }
+  function n() {
+    e.enabled && setTrackMouseOutside(!0);
+  }
+  function r() {
+    e.enabled
+      ? e.listeners < 1
+        ? ((e.initialized = !1),
+          document.body.removeEventListener("mouseenter", t),
+          document.body.removeEventListener("mouseleave", n))
+        : e.initialized ||
+          ((e.initialized = !0),
+          document.body.addEventListener("mouseenter", t),
+          document.body.addEventListener("mouseleave", n))
+      : setTrackMouseOutside(!1);
+  }
+  return {
+    ...["down", "up", "move"].reduce(
+      (t, n) => (
+        (t[n] = (function (t) {
+          return (n) => {
+            e.listeners += 1;
+            let a = !0;
+            const o = `mouse${t}`,
+              i = internalMouse[t]((e) => n([e, "outside"]));
+            function s(e) {
+              n([e, "inside"]);
+            }
+            return (
+              window.addEventListener(o, s),
+              r(),
+              () => {
+                a && (i(), window.removeEventListener(o, s), (e.listeners -= 1), r(), (a = !1));
+              }
+            );
+          };
+        })(n)),
+        t
+      ),
+      {},
+    ),
+    disable() {
+      ((e.enabled = !1), r());
+    },
+    enable() {
+      ((e.enabled = !0), r());
+    },
+    enableOutside() {
+      e.enabled && setTrackMouseOutside(!0);
+    },
+    disableOutside() {
+      e.enabled && setTrackMouseOutside(!1);
+    },
+  };
+}
+var mouse = initMouseEvents();
+function playSound$1(e) {
+  engine.call("PlaySound", e).catch((t) => {
+    console.error(`playSound('${e}'): `, t);
+  });
+}
+function setRTPC(e, t) {
+  engine.call("SetRTPCGlobal", e, t).catch((n) => {
+    console.error(`setRTPC('${e}', '${t}'): `, n);
+  });
+}
+var client_exports = __exportAll({
+  events: () => events_exports,
+  getMouseGlobalPosition: () => getMouseGlobalPosition,
+  getSize: () => getSize$1,
+  graphicsQuality: () => graphicsQuality,
+  playSound: () => playSound$1,
+  setRTPC: () => setRTPC,
+});
+function getSize$1(e = "px") {
+  return "rem" === e ? viewEnv.getClientSizeRem() : viewEnv.getClientSizePx();
+}
+function getMouseGlobalPosition(e = "px") {
+  return "rem" === e ? viewEnv.getMouseGlobalPositionRem() : viewEnv.getMouseGlobalPositionPx();
+}
+var graphicsQuality = {
+    isLow: () => 1 === viewEnv.getGraphicsQuality(),
+    isHigh: () => 0 === viewEnv.getGraphicsQuality(),
+    get: () => viewEnv.getGraphicsQuality(),
+  },
+  intl$1 = {
+    toUpperCase: (e) => window.systemLocale.toUpperCase(e),
+    toLowerCase: (e) => window.systemLocale.toLowerCase(e),
+  },
+  sounds = { highlight: "highlight", click: "play", yes1: "yes1" },
+  plays = Object.keys(sounds).reduce((e, t) => ((e[t] = () => playSound$1(sounds[t])), e), {}),
+  play = { ...plays, sound: playSound$1 },
+  sound_default = { play: play, setRTPC: setRTPC },
+  ROMAN = ["I", "IV", "V", "IX", "X", "XL", "L", "XC", "C", "CD", "D", "CM", "M"],
+  ARABIC = [1, 4, 5, 9, 10, 40, 50, 90, 100, 400, 500, 900, 1e3];
+function arabic2roman$1(e) {
+  let t = "";
+  for (let n = ARABIC.length - 1; n >= 0; n--)
+    for (; e >= ARABIC[n];) ((t += ROMAN[n]), (e -= ARABIC[n]));
+  return t;
+}
+var ROMAN_FORBIDDEN_LANGUAGE_CODES = ["ko", "no"],
+  IS_ROMAN_FORBIDDEN = ROMAN_FORBIDDEN_LANGUAGE_CODES.includes(R.strings.settings.LANGUAGE_CODE()),
+  children_exports = __exportAll({ getBgUrl: () => getBgUrl, getTextureUrl: () => getTextureUrl });
+function getTextureUrl(e, t, n = 1) {
+  return viewEnv.getChildTexturePath(e, t.width, t.height, n);
+}
+function getBgUrl(e, t, n) {
+  return `url(${getTextureUrl(e, t, n)})`;
+}
+var displayStatus = { showing: 0, shown: 1, hiding: 2, hidden: 3 },
+  events = {
+    onTextureFrozen: makeEngineEvent("self.onTextureFrozen"),
+    onTextureReady: makeEngineEvent("self.onTextureReady"),
+    onDomBuilt: makeEngineEvent("self.onDomBuilt"),
+    onLoaded: makeEngineEvent("self.onLoaded"),
+    onDisplayChanged: makeEngineEvent("self.onShowingStatusChanged"),
+    onFocusUpdated: makeEngineEvent("self.onFocusChanged"),
+    children: {
+      onAdded: makeEngineEvent("children.onAdded"),
+      onLoaded: makeEngineEvent("children.onLoaded"),
+      onRemoved: makeEngineEvent("children.onRemoved"),
+      onAttached: makeEngineEvent("children.onAttached"),
+      onTextureReady: makeEngineEvent("children.onTextureReady"),
+      onRequestPosition: makeEngineEvent("children.requestPosition"),
+    },
+  },
+  viewEventTypes = { closePopover: 2, move: 16, close: 32, minimize: 64 },
+  createViewEventArguments$1 = (e) =>
+    Object.entries(e).map(([e, t]) => {
+      const n = "GFValueProxy";
+      switch (typeof t) {
+        case "number":
+          return { __Type: n, name: e, number: t };
+        case "boolean":
+          return { __Type: n, name: e, bool: t };
+        default:
+          return { __Type: n, name: e, string: t.toString() };
+      }
+    }),
+  sendViewEvent = (e, t) => {
+    const n = "GFViewEventProxy";
+    if (void 0 !== t) {
+      const { args: r, ...a } = t;
+      return void 0 !== r
+        ? viewEnv.handleViewEvent({
+            __Type: n,
+            type: e,
+            ...a,
+            arguments: createViewEventArguments$1(r),
+          })
+        : viewEnv.handleViewEvent({ __Type: n, type: e, ...a });
+    }
+    return viewEnv.handleViewEvent({ __Type: n, type: e });
+  },
+  sendEvent = {
+    close(e) {
+      sendViewEvent("popover" === e ? viewEventTypes.closePopover : viewEventTypes.close);
+    },
+    minimize() {
+      sendViewEvent(viewEventTypes.minimize);
+    },
+    move(e) {
+      sendViewEvent(viewEventTypes.move, { isMouseEvent: !0, on: e });
+    },
+  },
+  view_exports = __exportAll({
+    addModelObserver: () => addModelObserver,
+    addPreloadTexture: () => addPreloadTexture,
+    arabic2roman: () => arabic2roman,
+    children: () => children_exports,
+    displayStatus: () => displayStatus,
+    displayStatusIs: () => displayStatusIs,
+    enableFullScreenModeSupported: () => enableFullScreenModeSupported,
+    events: () => events,
+    extraSize: () => extraSize,
+    forceTriggerMouseMove: () => forceTriggerMouseMove,
+    freezeTextureBeforeResize: () => freezeTextureBeforeResize,
+    getBrowserTexturePath: () => getBrowserTexturePath,
+    getDisplayStatus: () => getDisplayStatus,
+    getExternalPaddingsRem: () => getExternalPaddingsRem,
+    getFontNames: () => getFontNames,
+    getScale: () => getScale,
+    getSize: () => getSize,
+    getViewGlobalPosition: () => getViewGlobalPosition,
+    initExternalPaddings: () => initExternalPaddings,
+    isEventHandled: () => isEventHandled,
+    isFocused: () => isFocused,
+    pxToRem: () => pxToRem,
+    remToPx: () => remToPx,
+    resize: () => resize,
+    sendEvent: () => sendEvent,
+    setAnimateWindow: () => setAnimateWindow,
+    setEventHandled: () => setEventHandled,
+    setInputPaddingsRem: () => setInputPaddingsRem,
+    setSidePaddingsRem: () => setSidePaddingsRem,
+    whenTutorialReady: () => whenTutorialReady,
+  }),
+  ALL_SIDES = 15;
+function addPreloadTexture(e) {
+  viewEnv.addPreloadTexture(e);
+}
+function setInputPaddingsRem(e) {
+  viewEnv.setHitAreaPaddingsRem(e, e, e, e, ALL_SIDES);
+}
+function getBrowserTexturePath(e, t, n, r = 1) {
+  return viewEnv.getWebBrowserTexturePath(e, t, n, r);
+}
+function addModelObserver(e, t, n) {
+  return viewEnv.addDataChangedCallback(e, t, n);
+}
+function setSidePaddingsRem(e) {
+  viewEnv.setHitAreaPaddingsRem(e.top, e.right, e.bottom, e.left, ALL_SIDES);
+}
+function getSize(e = "px") {
+  return "rem" === e ? viewEnv.getViewSizeRem() : viewEnv.getViewSizePx();
+}
+function resize(e, t, n = "px") {
+  return "rem" === n ? viewEnv.resizeViewRem(e, t) : viewEnv.resizeViewPx(e, t);
+}
+function getViewGlobalPosition(e = "rem") {
+  const t = viewEnv.getViewGlobalPositionRem();
+  return "rem" === e ? t : { x: remToPx(t.x), y: remToPx(t.y) };
+}
+function freezeTextureBeforeResize() {
+  viewEnv.freezeTextureBeforeResize();
+}
+function getScale() {
+  return viewEnv.getScale();
+}
+function pxToRem(e) {
+  return viewEnv.pxToRem(e);
+}
+function remToPx(e) {
+  return viewEnv.remToPx(e);
+}
+function setAnimateWindow(e, t) {
+  viewEnv.setAnimateWindow(e, t);
+}
+function isFocused() {
+  return viewEnv.isFocused();
+}
+function setEventHandled() {
+  return viewEnv.setEventHandled();
+}
+function isEventHandled() {
+  return viewEnv.isEventHandled();
+}
+function forceTriggerMouseMove() {
+  viewEnv.forceTriggerMouseMove();
+}
+function getDisplayStatus() {
+  return viewEnv.getShowingStatus();
+}
+var getFontNames = (() => {
+    let e = [];
+    return () => (0 === e.length && (e = Object.keys(viewEnv.getFontsConfig())), e);
+  })(),
+  arabic2roman = arabic2roman$1;
+function getExternalPaddingsRem() {
+  return viewEnv.getExternalPaddingsRem();
+}
+var displayStatusIs = Object.keys(displayStatus).reduce(
+    (e, t) => ((e[t] = () => viewEnv.getShowingStatus() === displayStatus[t]), e),
+    {},
+  ),
+  extraSize = {
+    set: (e, t) => {
+      viewEnv.setExtraSizeRem(e, t);
+    },
+    get: (e, t) => {
+      viewEnv.getExtraSizeRem(e, t);
+    },
+  },
+  whenTutorialReady = Promise.all([
+    new Promise((e) => {
+      window.isDomBuilt ? e() : events.onDomBuilt(e);
+    }),
+    engine.whenReady,
+  ]);
+function enableFullScreenModeSupported() {
+  viewEnv.setFullscreenModeSupported(!0);
+}
+function initExternalPaddings(e) {
+  function t() {
+    const { top: t, right: n, bottom: r, left: a } = viewEnv.getExternalPaddingsRem();
+    (e.style.setProperty("--external-padding-top", `${t}rem`),
+      e.style.setProperty("--external-padding-right", `${n}rem`),
+      e.style.setProperty("--external-padding-bottom", `${r}rem`),
+      e.style.setProperty("--external-padding-left", `${a}rem`));
+  }
+  (t(), engine.on("self.onPaddingsUpdated", () => t()));
+}
+var env = { view: view_exports, client: client_exports, sound: sound_default, intl: intl$1 },
+  DataTracker = class e {
+    _callbacks;
+    _updateHandler;
+    _views;
+    static __instance;
+    constructor() {
+      ((this._callbacks = {}), (this._views = {}), (this._updateHandler = void 0));
+    }
+    static get instance() {
+      return (window.__dataTracker || (window.__dataTracker = new e()), window.__dataTracker);
+    }
+    clear() {
+      (void 0 !== this._updateHandler &&
+        (this._updateHandler.clear(), (this._updateHandler = void 0)),
+        (this._callbacks = {}));
+    }
+    clearViewCallbacks = (e) => {
+      this._views[e] &&
+        (this._views[e].forEach((e) => {
+          delete this._callbacks[e];
+        }),
+        delete this._views[e]);
+    };
+    addCallback(e, t, n = 0, r = !0) {
+      void 0 === this._updateHandler &&
+        (this._updateHandler = engine.on("viewEnv.onDataChanged", this._emmitDataChanged, this));
+      const a = env.view.addModelObserver(e, n, r);
+      return (
+        a > 0
+          ? ((this._callbacks[a] = t),
+            n > 0 && (this._views[n] ? this._views[n].push(a) : (this._views[n] = [a])))
+          : console.error("Can't add callback for model:", e),
+        a
+      );
+    }
+    removeCallback(e, t = 0) {
+      let n = !1;
+      return (
+        void 0 !== e &&
+          void 0 !== this._callbacks[e] &&
+          ((n = viewEnv.removeDataChangedCallback(e, t)), delete this._callbacks[e]),
+        n || console.error("Can't remove callback by id:", e),
+        n
+      );
+    }
+    _emmitDataChanged(e, t, n) {
+      n.forEach((n) => {
+        const r = this._callbacks[n];
+        void 0 !== r && r(e, t);
+      });
+    }
+  };
+function dumpViewModel(e) {
+  const t = {};
+  if ("object" != typeof e) return e;
+  for (const n in e)
+    if (Object.prototype.hasOwnProperty.call(e, n)) {
+      const r = Object.prototype.toString.call(e[n]);
+      if (r.startsWith("[object CoherentArrayProxy]")) {
+        const r = e[n];
+        t[n] = [];
+        for (let e = 0; e < r.length; e++) t[n].push({ value: dumpViewModel(r[e].value) });
+      } else
+        r.startsWith("[object class BW::WULF::ViewModel")
+          ? (t[n] = dumpViewModel(e[n]))
+          : (t[n] = e[n]);
+    }
+  return t;
+}
+var SystemLocale = {
+    getNumberFormat: (e, t) => systemLocale.getNumberFormat(e, t),
+    getRealFormat: (e, t, n = 2) => systemLocale.getRealFormat(e, t, n),
+    getTimeFormat: (e, t) => systemLocale.getTimeFormat(e, t),
+    getDateFormat: (e, t) => systemLocale.getDateFormat(e, t),
+    toUpperCase: (e) => systemLocale.toUpperCase(e),
+    toLowerCase: (e) => systemLocale.toUpperCase(e),
+  },
+  UserLocale = {
+    getNumberFormat: (e) => userLocale.getNumberFormat(e),
+    getTimeFormat: (e, t, n) => userLocale.getTimeFormat(e, t, void 0 === n || n),
+    getTimeString: (e, t, n) => userLocale.getTimeString(e, t, void 0 === n || n),
+  },
+  ViewEventType = (function (e) {
+    return (
+      (e[(e.UNDEFINED = 0)] = "UNDEFINED"),
+      (e[(e.TOOLTIP = 1)] = "TOOLTIP"),
+      (e[(e.POP_OVER = 2)] = "POP_OVER"),
+      (e[(e.CONTEXT_MENU = 4)] = "CONTEXT_MENU"),
+      (e[(e.DROP_DOWN = 8)] = "DROP_DOWN"),
+      (e[(e.MOVE = 16)] = "MOVE"),
+      (e[(e.CLOSE = 32)] = "CLOSE"),
+      (e[(e.MINIMIZE = 64)] = "MINIMIZE"),
+      e
+    );
+  })({}),
+  NumberFormatType = Object.freeze({ INTEGRAL: 0, GOLD: 1 }),
+  RealFormatType = Object.freeze({ FRACTIONAL: 0, WO_ZERO_DIGITS: 1 }),
+  TimeFormatType = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1 }),
+  DateFormatType = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1, YEAR_MONTH: 2 }),
+  KEY_CODES = (function (e) {
+    return (
+      (e[(e.NONE = -1)] = "NONE"),
+      (e[(e.ALT = 165)] = "ALT"),
+      (e[(e.ENTER = 13)] = "ENTER"),
+      (e[(e.ESCAPE = 27)] = "ESCAPE"),
+      (e[(e.SPACE = 32)] = "SPACE"),
+      (e[(e.END = 35)] = "END"),
+      (e[(e.HOME = 36)] = "HOME"),
+      (e[(e.ARROW_LEFT = 37)] = "ARROW_LEFT"),
+      (e[(e.ARROW_UP = 38)] = "ARROW_UP"),
+      (e[(e.ARROW_RIGHT = 39)] = "ARROW_RIGHT"),
+      (e[(e.ARROW_DOWN = 40)] = "ARROW_DOWN"),
+      (e[(e.NUM_PLUS = 107)] = "NUM_PLUS"),
+      (e[(e.NUM_MINUS = 109)] = "NUM_MINUS"),
+      (e[(e.PLUS = 187)] = "PLUS"),
+      (e[(e.MINUS = 189)] = "MINUS"),
+      (e[(e.PAGE_UP = 33)] = "PAGE_UP"),
+      (e[(e.PAGE_DOWN = 34)] = "PAGE_DOWN"),
+      (e[(e.BACKSPACE = 8)] = "BACKSPACE"),
+      (e[(e.DELETE = 46)] = "DELETE"),
+      (e[(e.TAB = 9)] = "TAB"),
+      (e[(e.KEY_N = 78)] = "KEY_N"),
+      (e[(e.KEY_1 = 49)] = "KEY_1"),
+      (e[(e.KEY_2 = 50)] = "KEY_2"),
+      (e[(e.KEY_3 = 51)] = "KEY_3"),
+      (e[(e.KEY_4 = 52)] = "KEY_4"),
+      (e[(e.KEY_5 = 53)] = "KEY_5"),
+      (e[(e.KEY_6 = 54)] = "KEY_6"),
+      (e[(e.KEY_7 = 55)] = "KEY_7"),
+      (e[(e.KEY_8 = 56)] = "KEY_8"),
+      (e[(e.KEY_9 = 57)] = "KEY_9"),
+      e
+    );
+  })({}),
+  makeGlobalBoundingBox = (e) => ({
+    __Type: "GFBoundingBox",
+    x: e.x,
+    y: e.y,
+    width: e.width,
+    height: e.height,
+  }),
+  onBindingsReady = async () =>
+    !(!engine._BindingsReady || !engine._ContentLoaded) ||
+    new Promise((e) => {
+      engine.on("Ready", e);
+    }),
+  onLayoutReady = () =>
+    new Promise((e) => {
+      requestAnimationFrame(() => {
+        requestAnimationFrame(() => {
+          e();
+        });
+      });
+    }),
+  createViewEventArguments = (e) =>
+    Object.entries(e).map(([e, t]) => {
+      const n = { __Type: "GFValueProxy", name: e };
+      switch (typeof t) {
+        case "number":
+          n.number = t;
+          break;
+        case "boolean":
+          n.bool = t;
+          break;
+        default:
+          n.string = t.toString();
+      }
+      return n;
+    }),
+  handleViewEvent$1 = (e, t) => {
+    const n = "GFViewEventProxy";
+    if (void 0 !== t) {
+      const { args: r, ...a } = t;
+      void 0 !== r
+        ? viewEnv.handleViewEvent({
+            __Type: n,
+            type: e,
+            ...a,
+            arguments: createViewEventArguments(r),
+          })
+        : viewEnv.handleViewEvent({ __Type: n, type: e, ...a });
+    } else viewEnv.handleViewEvent({ __Type: n, type: e });
+  },
+  sendMoveEvent = (e) => handleViewEvent$1(ViewEventType.MOVE, { isMouseEvent: !0, on: e }),
+  sendCloseEvent = () => handleViewEvent$1(ViewEventType.CLOSE),
+  sendClosePopOverEvent = () => handleViewEvent$1(ViewEventType.POP_OVER, { on: !1 }),
+  sendShowContextMenuEvent = (e, t, n = 0) => {
+    handleViewEvent$1(ViewEventType.CONTEXT_MENU, {
+      isMouseEvent: !0,
+      contentID: e,
+      on: !0,
+      decoratorID: n,
+      args: t,
+    });
+  },
+  sendShowPopOverEvent = (e, t, n, r, a = R.invalid("resId"), o) => {
+    const i = env.view.getViewGlobalPosition(),
+      { x: s, y: u, width: l, height: c } = n.getBoundingClientRect(),
+      d = {
+        x: env.view.pxToRem(s) + i.x,
+        y: env.view.pxToRem(u) + i.y,
+        width: env.view.pxToRem(l),
+        height: env.view.pxToRem(c),
+      };
+    handleViewEvent$1(ViewEventType.POP_OVER, {
+      isMouseEvent: !0,
+      contentID: e,
+      decoratorID: r || R.invalid("resId"),
+      targetID: a,
+      direction: t,
+      bbox: makeGlobalBoundingBox(d),
+      on: !0,
+      args: o,
+    });
+  },
+  isTooltipShown = () => viewEnv.isWindowShownByViewEvent(ViewEventType.TOOLTIP),
+  isContextMenuShown = () => viewEnv.isWindowShownByViewEvent(ViewEventType.CONTEXT_MENU),
+  isPopOverShown = () => viewEnv.isWindowShownByViewEvent(ViewEventType.POP_OVER),
+  callOnEsc = (e, t) => {
+    e.keyCode === KEY_CODES.ESCAPE && t();
+  },
+  closeOnEsc = (e) => {
+    callOnEsc(e, sendCloseEvent);
+  },
+  addEscapeListener = (e) => {
+    const t = (t) => callOnEsc(t, e);
+    return (window.addEventListener("keydown", t), () => window.removeEventListener("keydown", t));
+  },
+  ViewModel = class {
+    dataTracker;
+    modelPath;
+    callbacks;
+    data;
+    constructor(e, t = []) {
+      ((this.dataTracker = new DataTracker()),
+        (this.modelPath = e),
+        (this.callbacks = new Set()),
+        onBindingsReady().then(() => {
+          (this._addCallback(e),
+            t.forEach((t) => {
+              this._addCallback(e + "." + t);
+            }),
+            this._notifyObservers());
+        }));
+    }
+    subscribe(e) {
+      (this.callbacks.add(e), null !== this.data && void 0 !== this.data && e(this.data));
+    }
+    unsubscribe(e) {
+      this.callbacks.delete(e);
+    }
+    destroy() {
+      (this.dataTracker.clear(), this.callbacks.clear());
+    }
+    _addCallback(e) {
+      this.dataTracker.addCallback(e, this._notifyObservers);
+    }
+    _notifyObservers = () => {
+      ((this.data = eval(this.modelPath)),
+        this.callbacks.forEach((e) => {
+          e(this.data);
+        }));
+    };
+  },
+  ClickOutsideManager = ClickOutsideManager$1.instance,
+  ViewEnvHelper = {
+    DataTracker: DataTracker,
+    ViewModel: ViewModel,
+    ViewEventType: ViewEventType,
+    NumberFormatType: NumberFormatType,
+    RealFormatType: RealFormatType,
+    TimeFormatType: TimeFormatType,
+    DateFormatType: DateFormatType,
+    makeGlobalBoundingBox: makeGlobalBoundingBox,
+    sendMoveEvent: sendMoveEvent,
+    sendCloseEvent: sendCloseEvent,
+    sendClosePopOverEvent: sendClosePopOverEvent,
+    sendShowContextMenuEvent: sendShowContextMenuEvent,
+    sendShowPopOverEvent: sendShowPopOverEvent,
+    addEscapeListener: addEscapeListener,
+    closeOnEsc: closeOnEsc,
+    handleViewEvent: handleViewEvent$1,
+    onBindingsReady: onBindingsReady,
+    onLayoutReady: onLayoutReady,
+    isTooltipShown: isTooltipShown,
+    isContextMenuShown: isContextMenuShown,
+    isPopOverShown: isPopOverShown,
+    dumpViewModel: dumpViewModel,
+    ClickOutsideManager: ClickOutsideManager,
+    SystemLocale: SystemLocale,
+    UserLocale: UserLocale,
+  };
+window.ViewEnvHelper = ViewEnvHelper;
+var SHOW_DELAY_MIN = 100,
+  SHOW_DELAY_DEFAULT = 400;
+function getViewEventArguments(e) {
+  return Object.entries(e || {}).map(([e, t]) => {
+    const n = { __Type: "GFValueProxy", name: e };
+    switch (typeof t) {
+      case "number":
+        n.number = t;
+        break;
+      case "boolean":
+        n.bool = t;
+        break;
+      case "undefined":
+        break;
+      default:
+        n.string = t.toString();
+    }
+    return n;
+  });
+}
+var handleViewEvent = (e, t, n = {}, r = 0) => {
+    viewEnv.handleViewEvent({
+      __Type: "GFViewEventProxy",
+      type: ViewEventType.TOOLTIP,
+      contentID: e,
+      decoratorID: t,
+      targetID: r,
+      ...n,
+    });
+  },
+  Tooltip = ({
+    children: e,
+    contentId: t,
+    args: n,
+    onMouseEnter: r,
+    onMouseLeave: a,
+    onMouseDown: o,
+    onClick: i,
+    ignoreShowDelay: s = !1,
+    ignoreMouseClick: u = !1,
+    decoratorId: l = 0,
+    isEnabled: c = !0,
+    targetId: d = 0,
+    onShow: f,
+    onHide: p,
+    ...m
+  }) => {
+    const h = (0, import_react.useRef)({
+        timeoutId: 0,
+        isVisible: !1,
+        prevTarget: null,
+        hideTimerId: null,
+      }),
+      _ = (0, import_react.useMemo)(() => d || getFromCallStack().resId, [d]),
+      g = (0, import_react.useCallback)(() => {
+        (h.current.isVisible && h.current.timeoutId) ||
+          (handleViewEvent(
+            t,
+            l,
+            { isMouseEvent: !0, on: !0, arguments: getViewEventArguments(n) },
+            _,
+          ),
+          f && f(),
+          (h.current.isVisible = !0));
+      }, [t, l, n, _, f]),
+      b = (0, import_react.useCallback)(() => {
+        if (h.current.isVisible || h.current.timeoutId) {
+          const e = h.current.timeoutId;
+          (e > 0 && (clearTimeout(e), (h.current.timeoutId = 0)),
+            handleViewEvent(t, l, { on: !1 }, _),
+            h.current.isVisible && p && p(),
+            (h.current.isVisible = !1));
+        }
+      }, [t, l, _, p]),
+      v = (0, import_react.useCallback)((e) => {
+        h.current.isVisible &&
+          ((h.current.prevTarget = document.elementFromPoint(e.clientX, e.clientY)),
+          (h.current.hideTimerId = window.setTimeout(() => {
+            const t = document.elementFromPoint(e.clientX, e.clientY);
+            t && !t.isSameNode(h.current.prevTarget) && b();
+          }, 200)));
+      }, []);
+    ((0, import_react.useEffect)(() => {
+      const e = h.current.hideTimerId;
+      return (
+        document.addEventListener("wheel", v, { capture: !0 }),
+        () => {
+          (document.removeEventListener("wheel", v, { capture: !0 }), e && window.clearTimeout(e));
+        }
+      );
+    }, []),
+      (0, import_react.useEffect)(() => {
+        !1 === c && b();
+      }, [c, b]),
+      (0, import_react.useEffect)(
+        () => (
+          window.addEventListener("mouseleave", b),
+          () => {
+            (window.removeEventListener("mouseleave", b), b());
+          }
+        ),
+        [b],
+      ));
+    return c
+      ? (0, import_react.cloneElement)(e, {
+          onMouseEnter:
+            ((y = e.props.onMouseEnter),
+            (e) => {
+              (e.clientX === window.innerWidth && e.clientY === window.innerHeight) ||
+                (clearTimeout(h.current.timeoutId),
+                (h.current.timeoutId = window.setTimeout(
+                  g,
+                  s ? SHOW_DELAY_MIN : SHOW_DELAY_DEFAULT,
+                )),
+                r && r(e),
+                y && y(e));
+            }),
+          onMouseLeave: ((e) => (t) => {
+            (b(), a?.(t), e?.(t));
+          })(e.props.onMouseLeave),
+          onClick: ((e) => (t) => {
+            (!1 === u && b(), i?.(t), e?.(t));
+          })(e.props.onClick),
+          onMouseDown: ((e) => (t) => {
+            (!1 === u && b(), o?.(t), e?.(t));
+          })(e.props.onMouseDown),
+          ...m,
+        })
+      : e;
+    var y;
+  },
+  UB_SIMPLE_TOOLTIPS = R.views.common.tooltip_window.simple_tooltip_content,
+  getTooltipContentId = (e) =>
+    e
+      ? UB_SIMPLE_TOOLTIPS.SimpleTooltipHtmlContent("resId")
+      : UB_SIMPLE_TOOLTIPS.SimpleTooltipContent("resId"),
+  SimpleTooltip = ({ children: e, body: t, header: n, note: r, alert: a, args: o, ...i }) => {
+    const s = (0, import_react.useMemo)(() => {
+      const e = { ...o, body: t, header: n, note: r, alert: a };
+      for (const t in e) void 0 === e[t] && delete e[t];
+      return e;
+    }, [a, t, n, r, o]);
+    return (0, import_jsx_runtime.jsx)(Tooltip, {
+      contentId: getTooltipContentId(o?.hasHtmlContent),
+      decoratorId: R.views.common.tooltip_window.tooltip_window.TooltipWindow("resId"),
+      args: s,
+      ...i,
+      children: e,
+    });
+  };
+function useResize(e, t) {
+  (0, import_react.useEffect)(
+    () => (window.addEventListener("resize", e), () => window.removeEventListener("resize", e)),
+    t,
+  );
+}
+var useUnmount = (e) => {
+    (0, import_react.useEffect)(() => e, []);
+  },
+  NO_RAF_ID = 0;
+function useSkipFrame() {
+  const e = (0, import_react.useRef)(NO_RAF_ID);
+  return (
+    useUnmount(() => {
+      window.cancelAnimationFrame(e.current);
+    }),
+    (0, import_react.useMemo)(
+      () => ({
+        run: (t) => {
+          (window.cancelAnimationFrame(e.current),
+            (e.current = window.requestAnimationFrame(() => {
+              e.current = window.requestAnimationFrame(() => {
+                ((e.current = NO_RAF_ID), t());
+              });
+            })));
+        },
+        clear: () => {
+          (window.cancelAnimationFrame(e.current), (e.current = NO_RAF_ID));
+        },
+        get isRunning() {
+          return e.current !== NO_RAF_ID;
+        },
+      }),
+      [],
+    )
+  );
+}
+var getCssStyle = (e, t) => window.getComputedStyle(e, null).getPropertyValue(t),
   makeCanvasFont = (e) =>
     `${getCssStyle(e, "font-weight")} ${getCssStyle(e, "font-size")} ${getCssStyle(e, "font-family")}`,
   getTextWidth = (e, t, n) => {
@@ -31118,21 +31448,21 @@ var convertNbsp = (e) => e.replace(/&nbsp;/g, " "),
       ? calculateFitLength({ ...e, start: t })
       : calculateFitLength({ ...e, end: t });
   },
-  base$19 = "Multilineoverflow_c23f658d",
+  base$16 = "Multilineoverflow_c23f658d",
   base__truncated = "Multilineoverflow_base__truncated_da38b33f",
   text = "Multilineoverflow_text_224088b3",
   truncatedContent = "Multilineoverflow_truncatedContent_a6e0cfa",
   singleLine = "Multilineoverflow_singleLine_17832ee4",
   line$1 = "Multilineoverflow_line_e6b06631",
   MultilineOverflow_module_default = {
-    base: base$19,
+    base: base$16,
     base__truncated: base__truncated,
     text: text,
     truncatedContent: truncatedContent,
     singleLine: singleLine,
     line: line$1,
   },
-  MultilineOverflow$1 = (0, import_react.forwardRef)(function (
+  MultilineOverflow = (0, import_react.forwardRef)(function (
     {
       text: e,
       lines: t,
@@ -31236,7 +31566,7 @@ var convertNbsp = (e) => e.replace(/&nbsp;/g, " "),
     return (0, import_jsx_runtime.jsx)(SimpleTooltip, {
       isEnabled: n,
       body: e.text,
-      children: (0, import_jsx_runtime.jsx)(MultilineOverflow$1, { ...e, ref: t, onChange: r }),
+      children: (0, import_jsx_runtime.jsx)(MultilineOverflow, { ...e, ref: t, onChange: r }),
     });
   }),
   multiValueTypes = [
@@ -31458,338 +31788,8 @@ var convertNbsp = (e) => e.replace(/&nbsp;/g, " "),
       default:
         return e;
     }
-  };
-function isSerializableReactNode(e) {
-  return (
-    !(null != e && !["string", "number", "boolean"].includes(typeof e)) ||
-    (!(0, import_react.isValidElement)(e) && !!Array.isArray(e) && e.every(isSerializableReactNode))
-  );
-}
-var base$18 = "MultilineOverflow_ec9f8e47",
-  content$2 = "MultilineOverflow_content_b539970d",
-  multiline_overflow_module_default = { base: base$18, content: content$2 };
-function isSerializableParams(e) {
-  return !e || Object.values(e).every(isSerializableReactNode);
-}
-function cloneNode(e) {
-  return e instanceof HTMLElement
-    ? e.cloneNode(!0)
-    : e.nodeType === Node.TEXT_NODE
-      ? document.createTextNode(e.nodeValue ?? "")
-      : void 0;
-}
-var MultilineOverflow = (0, import_react.forwardRef)(function (
-  {
-    text: e,
-    brackets: t,
-    params: n,
-    formatters: r,
-    upgradeLegacy: a,
-    split: o = !0,
-    onMouseEnter: i,
-    onMouseLeave: s,
-    onClick: u,
-    tooltipDisabled: l = !1,
-    tooltip: c,
-    className: d,
-    classNames: f,
-    style: p,
-    styleBase: m,
-    styleText: h,
-    ..._
   },
-  g,
-) {
-  const b = (0, import_react.useRef)(null),
-    v = (0, import_react.useRef)(null),
-    [y, E] = (0, import_react.useState)(!1);
-  (0, import_react.useEffect)(() => {
-    if (0 === e.length) return;
-    const t = b.current,
-      n = v.current;
-    if (!t || !n) return;
-    const r = document.createElement("div");
-    function a() {
-      if (!t || !n) return;
-      const e = t.children[0];
-      if (!e) return console.warn("MultilineOverflow can't get first child to handle it", t);
-      (r.remove(),
-        (r.className = clsx(multiline_overflow_module_default.content, t.children[0].className)),
-        (r.innerHTML = ""),
-        e instanceof HTMLElement && (r.style.cssText = e.style.cssText));
-      const a = e.childNodes.length - 1;
-      let o = a;
-      for (; o >= 0; o--) {
-        const n = e.childNodes[o];
-        if (n instanceof HTMLElement && !(n.offsetTop + n.offsetHeight > t.clientHeight)) break;
-      }
-      if (o === a) E(!1);
-      else {
-        E(!0);
-        const a = relativeOffset(t.getBoundingClientRect(), e.getBoundingClientRect());
-        for (
-          r.style.visibility = "", r.style.left = `${a.x}px`, r.style.top = `${a.y}px`;
-          o >= 0;
-          o--
-        ) {
-          const t = e.childNodes[o];
-          if (
-            t instanceof HTMLElement &&
-            !(t.offsetLeft + t.offsetWidth + n.offsetWidth > e.clientWidth)
-          )
-            break;
-        }
-        for (let t = 0; t <= o; t++) {
-          const n = e.childNodes[t];
-          if (!(n instanceof HTMLElement)) continue;
-          const a = cloneNode(n);
-          a ? r.appendChild(a) : console.warn("Unexpected type of target node", n);
-        }
-        const i = n.cloneNode(!0);
-        (i.removeAttribute("style"), r.appendChild(i), t.appendChild(r));
-      }
-    }
-    const o = new ResizeObserver(a);
-    return (
-      o.observe(t),
-      new DisposeBuilder()
-        .add(addEventListener$1(window, "resize", a))
-        .add(o.disconnect.bind(o))
-        .add(r.remove.bind(r)).dispose
-    );
-  }, [g, e]);
-  const A = isSerializableParams(n),
-    S = useParamTooltip(
-      "format_text",
-      (0, import_react.useMemo)(
-        () => ({
-          text: e,
-          params: A ? n : void 0,
-          split: o,
-          upgradeLegacy: a,
-          brackets: t,
-          resId: resources.resolve("views").read((e) => e.mono.tooltips.tooltips("resId")),
-        }),
-        [e, t, o, a, n, A],
-      ),
-    ),
-    w = c ?? S;
-  if (
-    ((0, import_react.useEffect)(() => {
-      l || y || w.onMouseLeave();
-    }, [y, w, c, l, A]),
-    0 === e.length)
-  )
-    return null;
-  return (0, import_jsx_runtime.jsxs)("div", {
-    ..._,
-    onMouseEnter: function (e) {
-      (i?.(e), y && !l && w.onMouseEnter(e));
-    },
-    onClick: function (e) {
-      (u?.(e), l || w.onClick());
-    },
-    onMouseLeave: function (e) {
-      (s?.(e), l || w.onMouseLeave());
-    },
-    ref: assignRefs([g, b]),
-    className: clsx(multiline_overflow_module_default.base, d, f?.base),
-    style: { ...p, ...m },
-    children: [
-      (0, import_jsx_runtime.jsx)(FormatText$1, {
-        text: e,
-        brackets: t,
-        params: n,
-        upgradeLegacy: a,
-        split: o,
-        formatters: r,
-        className: f?.text,
-        style: { ...h, visibility: y ? "hidden" : void 0 },
-      }),
-      (0, import_jsx_runtime.jsx)("div", {
-        ref: v,
-        style: { visibility: "hidden", position: "absolute" },
-        children: "...",
-      }),
-    ],
-  });
-});
-function FormatTextSplited({ className: e, ...t }) {
-  return (0, import_jsx_runtime.jsx)("div", {
-    className: e,
-    children: t.text
-      .split("\n")
-      .map((e) => (0, import_jsx_runtime.jsx)(FormatText$1, { ...t, text: e }, e)),
-  });
-}
-function ExtendedText(e) {
-  return (
-    void 0 !== e.onSizeChanged &&
-      console.warn('[ExtendedText Adapter] Property "onSizeChanged" doesn\'t support'),
-    void 0 !== e.targetId &&
-      console.warn('[ExtendedText Adapter] Property "targetId" doesn\'t support'),
-    (0, import_jsx_runtime.jsx)(
-      e.isTruncationAvailable || e.truncateIdentify ? MultilineOverflow : FormatTextSplited,
-      {
-        split: e.split ?? !0,
-        text: e.text,
-        params: e.binding,
-        style: { alignContent: e.alignContent, justifyContent: e.justifyContent },
-        upgradeLegacy: !0,
-        className: clsx(e.className, e.classMix),
-      },
-    )
-  );
-}
-var base$17 = "Formattext_bb80854d",
-  FormatText_module_default = { base: base$17 },
-  FormatText = ({
-    binding: e,
-    text: t = "",
-    classMix: n,
-    alignment: r = Alignment$1.left,
-    formatWithBrackets: a,
-  }) =>
-    null === t
-      ? (console.error("FormatText was supplied with 'null'"), null)
-      : (0, import_jsx_runtime.jsx)(import_react.Fragment, {
-          children: (a && e ? format(t, e) : t)
-            .split("\n")
-            .map((t, a) =>
-              (0, import_jsx_runtime.jsx)(
-                "div",
-                {
-                  className: (0, import_classnames.default)(FormatText_module_default.base, n),
-                  children: formatString(t, r, e).map((e, t) =>
-                    (0, import_jsx_runtime.jsx)(
-                      import_react.Fragment,
-                      { children: e },
-                      `${t}-${e}`,
-                    ),
-                  ),
-                },
-                `${t}-${a}`,
-              ),
-            ),
-        }),
-  types$2 = {
-    tankXP: "tankXP",
-    freeXP: "freeXP",
-    credits: "credits",
-    gold: "gold",
-    crystal: "crystal",
-    equipCoin: "equipCoin",
-    stpCoin: "stpcoin",
-    brCoin: "brcoin",
-    eliteXp: "eliteXp",
-    depot: "depot",
-    vehicle: "vehicle",
-    crew: "crew",
-    custom: "custom",
-    xp: "xp",
-    brProgressionToken: "brProgressionToken",
-    battlePassPoints: "battlePassPoints",
-  },
-  currencyTypes = Object.values(types$2),
-  sizes$3 = {
-    extraSmall: "extraSmall",
-    small: "small",
-    medium: "medium",
-    large: "large",
-    extraLarge: "extraLarge",
-    xxl: "xxl",
-  },
-  imageSizes$1 = {
-    [sizes$3.extraSmall]: 16,
-    [sizes$3.small]: 24,
-    [sizes$3.medium]: 32,
-    [sizes$3.large]: 48,
-    [sizes$3.extraLarge]: 80,
-    [sizes$3.xxl]: 96,
-  },
-  upscaledImageSizes = {
-    [sizes$3.extraSmall]: 32,
-    [sizes$3.small]: 48,
-    [sizes$3.medium]: 32,
-    [sizes$3.large]: 96,
-    [sizes$3.extraLarge]: 80,
-    [sizes$3.xxl]: 96,
-  },
-  discountSizesConfig = {
-    [sizes$3.extraSmall]: { width: "60rem", height: "36rem" },
-    [sizes$3.small]: { width: "80rem", height: "48rem" },
-    [sizes$3.medium]: { width: "80rem", height: "48rem" },
-    [sizes$3.large]: { width: "106rem", height: "64rem" },
-    [sizes$3.extraLarge]: { width: "140rem", height: "84rem" },
-    [sizes$3.xxl]: { width: "140rem", height: "84rem" },
-  },
-  base$16 = "Currency_72d4be39",
-  base__reverse = "Currency_base__reverse_f12e61b0",
-  base__notEnough = "Currency_base__notEnough_9a7842f",
-  base__credits = "Currency_base__credits_7b9ae721",
-  base__gold$1 = "Currency_base__gold_d6e3cbc",
-  base__freeXP = "Currency_base__freeXP_d29d5a57",
-  base__crystal = "Currency_base__crystal_f830cb47",
-  base__tankXP = "Currency_base__tankXP_1707c68b",
-  currency_module_default = {
-    base: base$16,
-    base__reverse: base__reverse,
-    base__notEnough: base__notEnough,
-    base__credits: base__credits,
-    base__gold: base__gold$1,
-    base__freeXP: base__freeXP,
-    base__crystal: base__crystal,
-    base__tankXP: base__tankXP,
-  },
-  intl$1 = resources.resolve("intl"),
-  Base$5 = defineStyledComponent("Currency", currency_module_default.base, {
-    variants: { reverse: { true: currency_module_default.base__reverse } },
-  });
-function formatCurrencyValue(e, t) {
-  const n = t === types$2.gold ? "gold" : "integral";
-  return Array.isArray(e)
-    ? e.map((e) => ("number" == typeof e ? intl$1.formatNumber(n, e) : e))
-    : "number" == typeof e
-      ? intl$1.formatNumber(n, e)
-      : e;
-}
-function Currency({
-  children: e,
-  type: t,
-  className: n,
-  classNames: r,
-  imagePath: a,
-  size: o = sizes$3.small,
-  enough: i = !0,
-  ...s
-}) {
-  const u = imageSizes$1[o],
-    l = `${t}_${u}x${u}`,
-    c = upscaledImageSizes[o],
-    d = `${t}_${c}x${c}`,
-    f = a || currencyTypes.includes(t),
-    p = useUpscale(`library.currency.${l}`, `library.currency.${d}`);
-  return (0, import_jsx_runtime.jsxs)(Base$5, {
-    ...s,
-    className: clsx(
-      r?.base,
-      i ? currency_module_default[`base__${t}`] : currency_module_default.base__notEnough,
-      n,
-    ),
-    children: [
-      f &&
-        (0, import_jsx_runtime.jsx)(Image$1, {
-          width: u,
-          height: u,
-          path: a ?? p,
-          className: r?.icon,
-        }),
-      formatCurrencyValue(e, t),
-    ],
-  });
-}
-((Currency.sizes = sizes$3), (Currency.types = types$2));
-var base__s24x24 = "Reward_base__s24x24_954b5cee",
+  base__s24x24 = "Reward_base__s24x24_954b5cee",
   base__s48x48 = "Reward_base__s48x48_21f091ec",
   base__small$2 = "Reward_base__small_3eddf28d",
   base__s80x80 = "Reward_base__s80x80_21f091ec",
@@ -33572,146 +33572,146 @@ var base$1 = "Bubble_df22310d",
     );
   });
 export {
-  useScrollByDragElements as $,
+  Bar$1 as $,
   observable$1 as $t,
-  getRewardValueType as A,
+  Tooltip$1 as A,
   ImagesRClassProvider as An,
   useSkipFrame$1 as At,
-  Specials$1 as B,
+  NotificationWrapper as B,
   useMount as Bt,
-  types$2 as C,
+  getRewardTooltipConfig as C,
   toMillis as Cn,
   useSounds as Ct,
-  getOverlay as D,
+  sizes$3 as D,
   require_react as Dn,
   useSimpleTooltip as Dt,
-  MultilineOverflow as E,
+  Currency as E,
   clsx as En,
   useParamTooltip as Et,
-  types$3 as F,
+  ExtendedText as F,
   useSprings as Ft,
-  sizes$6 as G,
+  Area as G,
   useAdaptive as Gt,
-  sizes$5 as H,
+  ImageSize$1 as H,
   useEmitterSubscribe as Ht,
-  Tooltip$1 as I,
+  MultilineOverflow$1 as I,
   useTransition$2 as It,
-  MaskArea as J,
+  useVerticalScroll as J,
   breakpointsByType as Jt,
-  Base$9 as K,
+  MaskArea as K,
   useMedia as Kt,
-  NotificationWrapper as L,
+  Button as L,
   useCallbackOnEsc as Lt,
-  Timer as M,
+  formats as M,
   concatWithPath as Mn,
   useSpring as Mt,
-  formats as N,
+  sizes$4 as N,
   resources as Nn,
   useSpringRef as Nt,
-  getRewardImage as O,
+  types$2 as O,
   SoundsRClassProvider as On,
   useTooltip as Ot,
-  sizes$4 as P,
+  types$3 as P,
   asFunction as Pn,
   useSpringValue as Pt,
-  dragDirections as Q,
+  Area$1 as Q,
   computed as Qt,
-  getOverlay$1 as R,
+  sizes$5 as R,
   useCloseOnEsc as Rt,
-  sizes$3 as S,
+  getRewardImage as S,
   subtract as Sn,
   initializeModelWithContext as St,
-  ExtendedText as T,
+  MultilineOverflowWithTooltip as T,
   easings$1 as Tn,
   createSoundPlay as Tt,
-  themes as U,
+  Specials$1 as U,
   useEvent as Ut,
-  Button as V,
+  getOverlay$1 as V,
   useEmitter as Vt,
-  Tabs as W,
+  Base$7 as W,
   usePrevious as Wt,
-  useVerticalScroll as X,
+  dragDirections as X,
   createLayoutReadyInEffect as Xt,
-  Bar as Y,
+  Base$8 as Y,
   assert$1 as Yt,
-  Base$10 as Z,
+  useScrollByDragElements as Z,
   action as Zt,
   Alignment as _,
   format$2 as _n,
-  string as _t,
+  observer as _t,
   sizes$1 as a,
   map as an,
-  sizes$7 as at,
+  useLoadPlugin as at,
   Reward as b,
   now$1 as bn,
   JSXBuilder as bt,
   VehicleLevel as c,
   toArray$1 as cn,
-  Image$1 as ct,
+  FormatText$1 as ct,
   cloneModel as d,
   remToPx$1 as dn,
-  UIProvider as dt,
+  number as dt,
   reaction as en,
-  Area$1 as et,
+  useScrollBounding as et,
   CardSingle as f,
   sendEvent$2 as fn,
-  injectGFPlugins as ft,
+  object as ft,
   ProgressBar as g,
   ONE_DAY as gn,
-  object as gt,
+  sizes$7 as gt,
   Delta as h,
   normalizeResource as hn,
-  number as ht,
+  Tabs as ht,
   VehicleInfo as i,
   get$1 as in,
-  CloseButton as it,
-  MultilineOverflowWithTooltip as j,
+  isReactComponent as it,
+  Timer as j,
   logBySeverity as jn,
   animated as jt,
-  getRewardTooltipConfig as k,
+  FormatText as k,
   intl$3 as kn,
   useUntilTimer as kt,
   Video as l,
   noop$2 as ln,
-  FormatString as lt,
+  injectGFPlugins as lt,
   Card as m,
   capitalize as mn,
-  array as mt,
+  __vitePreload as mt,
   Bubble as n,
   find as nn,
-  useScrollBounding as nt,
+  CloseButton as nt,
   types$1 as o,
   mapFilter as on,
-  isReactComponent as ot,
+  Image$1 as ot,
   CardsWrapper as p,
   play$1 as pn,
-  __vitePreload as pt,
-  Area as q,
+  string as pt,
+  Bar as q,
   require_jsx_runtime as qt,
   useVerticalDrag as r,
   forEach as rn,
-  useHorizontalScroll as rt,
+  sizes$6 as rt,
   IconButton as s,
   mapNonNullable as sn,
-  useLoadPlugin as st,
+  FormatString as st,
   TruncatedText as t,
   filter as tn,
-  Bar$1 as tt,
+  useHorizontalScroll as tt,
   isEmptyObject as u,
   pipe as un,
-  FormatText$1 as ut,
+  array as ut,
   createParser as v,
   add as vn,
-  observer as vt,
-  FormatText as w,
+  UIProvider as vt,
+  getRewardValueType as w,
   toSeconds as wn,
   useSoundsOptional as wt,
-  Currency as x,
+  getOverlay as x,
   seconds as xn,
   computeds as xt,
   Rewards as y,
   millis as yn,
   runView as yt,
-  ImageSize$1 as z,
+  themes as z,
   useIsFirstRender as zt,
 };

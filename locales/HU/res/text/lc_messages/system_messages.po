@@ -1858,6 +1858,15 @@ msgstr "Szállítás sikeresen bejeződött. %(res)s ipari nyersanyag átszáll�
 msgid "fortification/vacationSet"
 msgstr "Az erődítmény semleges marad %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "A szabad XP gyűjtését felfüggesztettük."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "A szabad XP-tartalék jelenleg nem elérhető"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "A szabad XP-tartalék elérhető"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Művelet nem elérhető."
 
@@ -3252,6 +3261,9 @@ msgstr "A Jól megérdemelt jutalom esemény karbantartás miatt átmenetileg sz
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Hiba a jutalmak átvételekor. A művelet átmenetileg nem érhető el."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "A művelet átmenetileg nem érhető el. Próbálkozz újra később."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Hiba a jutalom megszerzése során. Kérjük, lépj kapcsolatba az Ügyfélszolgálattal."

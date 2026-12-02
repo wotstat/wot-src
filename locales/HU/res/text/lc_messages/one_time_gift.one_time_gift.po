@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "added/attachment"
+msgstr "Hozzáadott 3D-kiegészítők:"
+
+msgid "added/battle_bonus_x5"
+msgstr "5x XP-t adó küldetések hozzáadva: %(amount)s"
+
+msgid "added/credits"
+msgstr "Kredit: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Átképzési parancs hozzáadva: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "3x legénységi XP-t adó küldetések hozzáadva: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Kötvények: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Hozzáadott fizetőeszközök:"
+
+msgid "added/emblem"
+msgstr "„%(element_name)s” embléma hozzáadva"
+
+msgid "added/equipment"
+msgstr "Felszerelés hozzáadva:"
+
+msgid "added/gold"
+msgstr "Arany: %(amount)s"
+
+msgid "added/inscription"
+msgstr "„%(element_name)s” felirat hozzáadva"
+
+msgid "added/medal"
+msgstr "„%(element_name)s” medál hozzáadva"
+
+msgid "added/pm_token"
+msgstr "Küldetéssorozat hozzáadva"
+
+msgid "added/premium"
+msgstr "WoT prémium fiók nap hozzáadva: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Hozzáadott prémium járművek:"
+
+msgid "added/projectionDecal"
+msgstr "„%(element_name)s” matrica hozzáadva"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (%(days)s napra)"
+
+msgid "added/slots"
+msgstr "Hozzáadott helyek:"
+
+msgid "added/style"
+msgstr "„%(element_name)s” 2D-stílus hozzáadva"
+
+msgid "added/universalManual"
+msgstr "Univerzális kézikönyv hozzáadva: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Hozzáadott járművek:"
+
+msgid "added/vehiclesRented"
+msgstr "Hozzáadott bérelhető prémium járművek:"
+
+msgid "addedCollector/badge"
+msgstr "%(element_name)s hozzáadva"
+
+msgid "addedCollector/medal"
+msgstr "„%(element_name)s” medál hozzáadva"
+
+msgid "addedCollector/stripe"
+msgstr "„%(element_name)s” sáv hozzáadva"
+
+msgid "additionReward/title"
+msgstr "Ugyancsak megkaptad:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Medál: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Sáv: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Ugyancsak megkaptad:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Értettem!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Küldetéssorozat"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "JUTALMAK MEGSZEREZVE!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Több jutalom!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "BÓNUSZ JUTALOM"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}PRÉMIUM JÁRMŰVEKET{gold_Close}&nbsp;KAPTÁL!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Értettem!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Több jutalom!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Még több jármű!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Válassz másik ágat"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "A Boltba"
+
+msgid "awards/branchReward/title"
+msgstr "JÁRMŰÁGAT KAPTÁL!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Értettem!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Több jutalom!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "GRATULÁLUNK"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "EGY IGAZI {gold_Open}GYŰJTŐ VAGY!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Minden VI–X-es szintű járművet kifejlesztettél és megvásároltál – ez valóban figyelemre méltó teljesítmény. A játék iránti elkötelezettséged és lelkesedésed példaértékű. Elismerésül megajándékozunk a Gyűjtő címmel. Viseld büszkén – megérdemled!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "VÁLASSZ EGY OLYAN ÁGAT, AMELYET MEG SZERETNÉL KAPNI"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Ág:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Válassz ki egy olyan fejlesztési ágat, amelyet meg szeretnél kapni"
+
+msgid "branchSelection/claimButton/text"
+msgstr "A jutalom átvétele"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Az adott nemzet összes elérhető járműve már megtalálható a garázsodban."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "A JUTALOM ÁTVÉTELE"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Kattints, hogy többet is megtudhass az eseményről"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Később választok"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Ezt fogod kapni:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) jármű"
+msgstr[1] "%(value) jármű"
+msgstr[2] "%(value) jármű"
+
+msgid "branchSelection/title"
+msgstr "A jól megérdemelt ingyenes ágad"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Válassz másik ágat"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "ÁG KIVÁLASZTÁSA"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Már minden jármű a birtokodban van erről a listáról"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "VÁLASSZ EGY OLYAN ÁGAT, AMELYET MEG SZERETNÉL KAPNI"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Felszereléskészlet (%(count)s elem)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Felszereléskészlet:"
+
+msgid "introPage/button/confirm"
+msgstr "A jutalom átvétele"
+
+msgid "introPage/button/youtube"
+msgstr "Bővebben a jutalomról"
+
+msgid "introPage/content/section1/description"
+msgstr "A kiválasztott ág VI–X-es szintű járműveit kifejlesztjük és jóváírjuk a fiókodon, kivéve azokat, amelyekkel már rendelkezel."
+
+msgid "introPage/content/section1/title"
+msgstr "Fejlesztési ág"
+
+msgid "introPage/content/section2/description"
+msgstr "Megkapod a kiválasztott járművek összes modulját, valamint egy bőséges harcierőforrás-ellátmányt is."
+
+msgid "introPage/content/section2/title"
+msgstr "Harcra készen"
+
+msgid "introPage/content/section3/description"
+msgstr "Ha december 3. után csatlakoztál a játékhoz, kiválaszthatsz még egy ágat, amelyet meg szeretnél kapni."
+
+msgid "introPage/content/section3/title"
+msgstr "Fejlesztési ág újoncoknak"
+
+msgid "introPage/deadline"
+msgstr "Gyűjtsd be a jutalmat eddig: %(datetime)"
+
+msgid "introPage/title"
+msgstr "VISSZATÉRT A WOT 2.0-JUTALOM!"
+
+msgid "nations/china"
+msgstr "Kína"
+
+msgid "nations/czech"
+msgstr "Csehszlovákia"
+
+msgid "nations/france"
+msgstr "Franciaország"
+
+msgid "nations/germany"
+msgstr "Németország"
+
+msgid "nations/italy"
+msgstr "Olaszország"
+
+msgid "nations/japan"
+msgstr "Japán"
+
+msgid "nations/poland"
+msgstr "Lengyelország"
+
+msgid "nations/sweden"
+msgstr "Svédország"
+
+msgid "nations/uk"
+msgstr "Egyesült Királyság"
+
+msgid "nations/usa"
+msgstr "Egyesült Államok"
+
+msgid "nations/ussr"
+msgstr "Szovjetunió"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Ezt a járművet az esemény ideje alatt nem lehet megszerezni"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Szint: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Nem érhető el"
+
+msgid "notification/claimButton/text"
+msgstr "A jutalom átvétele"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Ez a funkció nem érhető el, ha szakaszban vagy, sorban állsz egy csatához vagy gyakorlószobában vagy."
+
+msgid "notification/title"
+msgstr "Vedd át a\njól megérdemelt ingyenes ágadat!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Értettem!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "A Boltba"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Váltsd be a tokenjeidet jutalmakra a Boltban!"
+
+msgid "rewardCompensation/subTitle"
+msgstr "GRATULÁLUNK!"
+
+msgid "rewardCompensation/text"
+msgstr "Elképesztő mérföldkövet értél el azzal, hogy megszerezted az összes kifejleszthető VI–X-es szintű járművet. Az elhivatottságod és az elkötelezettséged a játék iránt a World of Tanks igazi legendájává tesz. Köszönjük, hogy a közösségünk tagja vagy!"
+
+msgid "rewardCompensation/title"
+msgstr "FIGYELEMRE MÉLTÓ TELJESÍTMÉNY"
+
+msgid "rewardReceived/title"
+msgstr "Jutalom megszerezve"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Mégse"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "A jutalom átvétele"
+
+msgid "selectionConfirm/description"
+msgstr "A megerősítés után nem lesz lehetőséged módosítani a választásodon"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Begyűjtöd a(z) %(count) járművet a(z) %(branchName) ágról?"
+msgstr[1] "Begyűjtöd a(z) %(count) járművet a(z) %(branchName) ágról?"
+msgstr[2] "Begyűjtöd a(z) %(count) járművet a(z) %(branchName) ágról?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} járművek már a garázsodban vannak, ezért nem lesznek jóváírva vagy kompenzálva"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} jármű már a garázsodban van, ezért nem lesz jóváírva vagy kompenzálva"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Ingyenes fejlesztési ág"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Szerezz meg egy VI–X-es szintű járművekből álló teljes járműágat egy általad választott nemzethez a Garázsodba teljesen ingyen! Nyisd meg a legerősebb járművek felé vezető utat anélkül, hogy minden egyes járművet ki kellene fejlesztened!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Ingyenes fejlesztési ág"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}A küldetések{whiteSpanish_Close} {whiteSpanish_Open}%(month)s %(day)s-ig lesznek elérhetők{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 személyes tartalék"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 nap WoT prémium fiók"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 küldetés, amely 3x legénységi XP-t ad"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 küldetés, amely 5x XP-t ad"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Egy küldetéssorozatot ad, melynek teljesítésével további jutalmakat szerezhetsz:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Küldetéssorozat"
+
+msgid "tooltips/event_banner/description"
+msgstr "Szerezd meg a WoT történetének legnagyobb jutalmát, ha lemaradtál róla a 2.0-s frissítés során! Ezenkívül ingyenesen begyűjthetsz egy extra fejlesztési ágat a Jól megérdemelt jutalom részeként."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Ez a funkció nem érhető el, ha szakaszban vagy, sorban állsz egy csatához, éppen testre szabod a járművedet, vagy gyakorlószobában vagy."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Az esemény végéig hátravan: {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "WoT 2.0-jutalom"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Az idei év Jól megérdemelt jutalmai között egy teljes járműágat is találsz VI–X-es szintig, amely elérhető lesz a következő játékfrissítésig."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "A fejlesztési ágat eddig veheted át: {{timer}}"

@@ -1238,13 +1238,13 @@ msgid "crystals/info/tab/earn/events/title"
 msgstr "BONAI UŽ RENGINIUS"
 
 msgid "crystals/info/tab/earn/level/description"
-msgstr "Bonai uždirbami %(level10And11) mašinomis ir %(level9) Premium mašinomis\nsu aktyviu indikatoriumi šiuose režimuose:"
+msgstr "Bonai uždirbami su %(level10And11) mašinomis ir su %(level9And10) Premium mašinomis\nsu aktyviu indikatoriumi šiuose režimuose:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "X-XI lygiai"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "IX lygio"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "IX–X lygio"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr "Atsitiktinis\nmūšis"
@@ -1283,10 +1283,16 @@ msgid "crystals/info/tab/get/card/win"
 msgstr "Pergalė"
 
 msgid "crystals/info/tab/get/description"
-msgstr "Kovokite Atsitiktiniuose mūšiuose su mašinomis, kurios turi aktyvų bonų uždirbimo indikatorių. Kuo aukštesnę vietą pagal bazinę patirtį užimsite, tau daugiau bonų gausite už mūšį."
+msgstr "Kovokite %(randomBattles)s su mašinomis, kurios turi aktyvų bonų uždirbimo indikatorių. Kuo aukštesnę vietą pagal bazinę patirtį užimsite, tau daugiau bonų gausite už mūšį."
 
-msgid "crystals/info/tab/get/random"
-msgstr "ATSITIKTINIS MŪŠIS"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Atsitiktiniuose mūšiuose"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "IX lygio Premium ir X–XI lygio išrandamos mašinos"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "X lygio Premium mašinos"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Gavimo sąlygos"

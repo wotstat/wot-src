@@ -1,0 +1,107 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "currency_reserves/buttonText"
+msgstr "Osta"
+
+msgid "currency_reserves/description/credit"
+msgstr "WoT Premium-tilin etu"
+
+msgid "currency_reserves/description/freeXP"
+msgstr "Tason X premium-vaunun etu"
+
+msgid "currency_reserves/description/gold"
+msgstr "WoT Plussan etu"
+
+msgid "currency_reserves/header/active"
+msgstr "Varasto avautuu samaan aikaan {{@ style (color #EDE6D9E5)}}joka 7. päivä{{/}}"
+
+msgid "currency_reserves/header/inactive"
+msgstr "Paikka, jonen valuttaa varastoidaan väliaikaisesti ennen sen antamista pelaajalle. Varasto aukeaa samaan aikaan {{@ style (color #EDE6D9E5)}}joka 7. päivä{{/}}."
+
+msgid "currency_reserves/inactive/common/description/credit"
+msgstr "WoT Premium-tili"
+
+msgid "currency_reserves/inactive/common/description/freeXP"
+msgstr "Tason X premium-vaunu"
+
+msgid "currency_reserves/inactive/common/description/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/description/credit"
+msgstr "Aktivoi {{@ style (color #FFE4C0)}}WoT Premium-tili{{/}} ja saat joka seitsemäs päivä jopa {{currency}}"
+
+msgid "currency_reserves/inactive/description/freeXP"
+msgstr "Hanki {{@ style (color #FFE4C0)}}Tason X premium-vaunu{{/}} ja saat joka seitsemäs päivä jopa {{currency}}"
+
+msgid "currency_reserves/inactive/description/gold"
+msgstr "Aktivoi {{@ style (color #FFE4C0)}}WoT Plus{{/}} ja saat joka seitsemäs päivä jopa {{currency}}"
+
+msgid "currency_reserves/inactive/link/credit"
+msgstr "WoT Premium-tili"
+
+msgid "currency_reserves/inactive/link/gold"
+msgstr "WoT Plus"
+
+msgid "currency_reserves/inactive/text/credit"
+msgstr "Krediittivarasto täydentyy, vain jos seuraava tuote on aktiivinen: {{link}}"
+
+msgid "currency_reserves/inactive/text/freeXP"
+msgstr "Hanki tason X premium-vaunu"
+
+msgid "currency_reserves/inactive/text/gold"
+msgstr "Kultavarasto täydentyy, vain jos seuraava tilaus on aktiivinen: {{link}}"
+
+msgid "currency_reserves/notifications/freXP_reserve/button"
+msgstr "Varastoon"
+
+msgid "currency_reserves/notifications/freXP_reserve/description"
+msgstr "Hankit vaunun, joka käy vapaan kokemuksen kerryttämiseen valuuttavarastoon."
+
+msgid "currency_reserves/notifications/freXP_reserve/title"
+msgstr "Ansaitse vapaata kokemusta valuuttavarastoon!"
+
+msgid "currency_reserves/title/credit"
+msgstr "Krediittivarasto"
+
+msgid "currency_reserves/title/freeXP"
+msgstr "Vapaan kokemuksen varasto"
+
+msgid "currency_reserves/title/gold"
+msgstr "Kultavarasto"
+
+msgid "currency_reserves/tooltips/freeXP/description"
+msgstr "Taistele tason X premium-vaunuilla ansaitaksesi vapaata kokemusta ja varastoidaksesi sitä valuuttavarastoon. Kerran viikossa kaikki kertynyt vapaa kokemus toimitetaan automaattisesti tilillesi."
+
+msgid "currency_reserves/tooltips/freeXP/title"
+msgstr "Kaikki tason X premium-vaunut ansaitsevat vapaata kokemusta valuuttavarastoon"
+
+msgid "currency_reserves/unavailable"
+msgstr "Väliakaisesti pois käytöstä"
+
+msgid "currency_reserves/zero"
+msgstr "0"
+
+msgid "rewards/footer"
+msgstr "Selvä!"
+
+msgid "rewards/title"
+msgstr "VALUUTTAVARASTO ON AUKI!"
+
+msgid "rewards/warning/credits/link"
+msgstr "WoT Premium-tili"
+
+msgid "rewards/warning/credits/text"
+msgstr "Krediittien kerryttäminen tauolla. Aktivoi {{link}} jatkaaksesi."
+
+msgid "rewards/warning/freeXP/link"
+msgstr "tason X premium-vaunuilla"
+
+msgid "rewards/warning/freeXP/text"
+msgstr "Taistele {{link}} kerryttääksesi lisää vapaata kokemusta."
+
+msgid "rewards/warning/gold/link"
+msgstr "WoT Plus"
+
+msgid "rewards/warning/gold/text"
+msgstr "Kullan kerryttäminen tauolla. Aktivoi {{link}} jatkaaksesi."

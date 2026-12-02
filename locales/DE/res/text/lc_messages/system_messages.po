@@ -1858,6 +1858,15 @@ msgstr "Transport erfolgreich abgeschlossen. %(res)s Industrieressourcen von Str
 msgid "fortification/vacationSet"
 msgstr "Festung behält die Neutralität %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Das Ansammeln von Freien EP wurde ausgesetzt."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Freie-EP-Reserve ist derzeit nicht verfügbar"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Freie-EP-Reserve ist verfügbar"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Aktion nicht verfügbar."
 
@@ -3252,6 +3261,9 @@ msgstr "Das Event „Wohlverdiente Belohnung“ ist aus Wartungsgründen vorübe
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Fehler beim Erhalten der Belohnungen: Der Vorgang ist vorübergehend nicht verfügbar."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Aktion ist vorübergehend nicht verfügbar. Versuchen Sie es später noch einmal."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Fehler beim Erhalt der Belohnung. Bitte wenden Sie sich an den Spieler-Support."

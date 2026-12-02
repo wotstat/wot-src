@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Vyvolá sněhovou bouři kolem vašeho vozidla, která po dobu %duration% s poškozuje a zmrazuje nepřátele, čímž jim brání v pohybu a v používání schopností."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Mráz"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Vystřelí lepidlo, které po dobu %duration% s deaktivuje všechny schopnosti a průběžně způsobuje poškození. Lze použít i při aktivní schopnosti „Maskování“."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Lepidlo"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Vaše vozidlo vyskočí ve směru kamery, aniž by ztratilo rychlost."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Skok"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Po uzamčení cíle, které trvá %duration% s, vystřelí řízenou střelu. Střela sleduje cíl, dokud ho nezasáhne, nebo se cíl neztratí z dohledu."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Střela"
+
+msgid "abilityTooltip/rage/body"
+msgstr "Po dobu %duration% s bude vaše vozidlo rychleji nabíjet, rychleji otáčet věží, získá větší výkon motoru, ale každou sekundu bude poškozeno. Během doby, kdy je schopnost aktivní, nemůže být vozidlo zničeno."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Zuřivost"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Po dobu %duration% s aktivuje raketové trysky, snižuje poškození způsobené nárazem a ruší navádění řízené střely."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Zrychlení"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Opravuje pásy vašeho vozidla a obnovuje malý počet bodů výdrže."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Lepicí páska"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Standardní dělo s pomalými, vysoce ničivými papírovými koulemi."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Papírová koule"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Dělo se zásobníkem s pomalými, pancíř probíjejícími papírovými střelami."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Papírové střely"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Rychlopalný kulomet nabitý papírovými hroty. Palba je ze začátku přesná, ale přesnost se rychle ztrácí."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Papírové hroty"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Snímá oblast před vozidlem a po dobu %duration% s poškozuje a označuje nepřátele. Označené cíle zůstanou odhalené a obdrží větší poškození."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Snímač"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Po dobu %duration% s budete neodhalitelní. První výstřel způsobí bonusové poškození."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Maskování"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Umístí věž, která vyhledává nepřátele a útočí na ně. Současně mohou být aktivní pouze dvě věže – při umístění třetí věže je nejstarší věž odstraněna."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Věž"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Uplynula maximální doba čekání ve frontě na bitvu. Vyberte si jiný server nebo to zkuste později."
+
+msgid "banner/eventLasts"
+msgstr "Do %(day)s. %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "Akce bude brzy aktivní"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Akce bude brzy aktivní"
+
+msgid "banner/new"
+msgstr "NOVÉ"
+
+msgid "banner/pause"
+msgstr "Bitvy kapitoly „%(chapter)s“\n začnou %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Bitvy akce skončily\nJe dostupný postup"
+
+msgid "banner/postmortem_until"
+msgstr "Do %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Začíná za %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Sváteční herní režim"
+
+msgid "banner/title"
+msgstr "ZIMNÍ NÁJEZD"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Aktivní hráči:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "OSTROV OBSAZEN"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Nepřítel v zóně obsazení"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Zničte nepřátelské věže"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Obsazeno!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Není k dispozici"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Seberte dárky a dovezte je do základny svého týmu"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "V určitých oblastech mapy se objeví dárky – ujistěte se, že je váš tým na místě, aby je mohl sebrat."
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Dárky můžete také krást z nepřátelských základen"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Pro vypadnutí dárků ničte nepřátelská vozidla"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Seberte dárky a dovezte je do základny svého týmu"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "V určitých oblastech mapy se objeví dárky – ujistěte se, že je váš tým na místě, aby je mohl sebrat."
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Dárky můžete také krást z nepřátelských základen"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Pro vypadnutí dárků ničte nepřátelská vozidla"
+
+msgid "battle/helpView/title"
+msgstr "Jak hrát"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Sbírejte dárky a vyhrajte. Najdete je roztroušené po mapě nebo v nepřátelských základnách a můžete je sbírat po zničení nepřátelských vozidel."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Získejte dárky!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Buďte ve střehu, protože ostatní týmy se vám budou snažit dárky ukrást. Zabraňte jim v tom – nebo jim dárky ukradněte jako první!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "Zimní nájezd"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Pokud nejste pod nepřátelskou palbou, základna vašeho týmu vám postupem času obnoví body výdrže."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Domove, sladký domove"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Zvolte správný typ vozidla, abyste dosáhli maximálního výkonu. Carriery jsou supernenápadné, Defendery mohou odhalovat a lovit nepřátele a Assaulty způsobují obrovské poškození."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Jaký typ preferujete?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Vystřelit"
+
+msgid "battle/settings/disabled"
+msgstr "V tomto herním režimu nemůžete toto nastavení změnit"
+
+msgid "common/teams/blue"
+msgstr "Modrý"
+
+msgid "common/teams/magenta"
+msgstr "Fialový"
+
+msgid "common/teams/yellow"
+msgstr "Žlutý"
+
+msgid "entryPointTooltip/complete"
+msgstr "Další odměny, které lze získat"
+
+msgid "entryPointTooltip/description"
+msgstr "Ve vesničce Sváteční operace se objevil záhadný obchod plný kuriozit. Uvnitř se mezi spoustou podivných a úžasných věcí nachází neobvyklá stolní hra. Při bližším pohledu se na ní objeví miniaturní zimní svět z papíru a... počkat, ty figurky se hýbou? Hrací deska přímo láká k ponoření se do sváteční výzvy, prožití nezapomenutelného dobrodružství a otevření hromady dárků!"
+
+msgid "entryPointTooltip/header"
+msgstr "ZIMNÍ NÁJEZD"
+
+msgid "entryPointTooltip/mode"
+msgstr "REŽIM"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr " – přepínání do jiného režimu hry"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Akce bude brzy aktivní"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Výkon vašeho počítače není pro tento režim hry dostačující. Budete mít potíže s grafikou a pohybem vozidla. Možné jsou také pády herního klienta."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Tento režim hry vyžaduje vysoký výkon počítače. Budete mít potíže s načítáním mapy, grafikou a pohybem vozidla. V případě nedostatečného výkonu zkuste v nastavení snížit kvalitu grafiky."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Nízký výkon"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Snížený výkon"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Všechny bitvy Zimního nájezdu skončily"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Bitvy jsou nedostupné"
+
+msgid "npc"
+msgstr "Strážný tank"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Odměna za skóre bitvy"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Asistence schopností"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Základna ubráněna"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Způsobené poškození"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Doručeno"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Zničeno"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Nárazy"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Odhalování/asistence"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Modrý"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Fialový"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Žlutý"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1."
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2."
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3."
+
+msgid "postBattle/captionSubtitle"
+msgstr "Bitva skončila: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Zimní nájezd: %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "ZAVŘÍT"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Přidat na seznam hodných"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Přidat na seznam zlobivých"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Hrát znovu společně"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Odstranit ze seznamu hodných"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Odstranit ze seznamu zlobivých"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Poslat sváteční veselí"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Doklady hráče"
+
+msgid "postBattle/continueButton"
+msgstr "Pokračovat"
+
+msgid "postBattle/place"
+msgstr "Umístění"
+
+msgid "postBattle/placeInTeam"
+msgstr "Umístění v týmu"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Výsledek bitvy"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Skóre bitvy"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "Na základě umístění vašeho týmu a vašeho osobního výkonu jste získali"
+
+msgid "postBattle/team"
+msgstr "Tým"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Vaše celková odměna"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Dárkové mince"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Asistence schopností"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Asistence schopností"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Asistence schopností"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Základna ubráněna"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Způsobené poškození"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Obdržené poškození"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Obdržené poškození"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Obdržené poškození"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Způsobené poškození"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Způsobené poškození"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Obdržené poškození"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Doručeno"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Obdržené poškození"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Obdržené poškození"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Způsobené poškození"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Způsobené poškození"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Věž zničena"

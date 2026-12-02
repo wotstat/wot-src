@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Megtaláltad az összes elrejtett falusi díszletdarabot."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Gratulálunk!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Hiba a kedvezmény aktiválásakor: Szerverhiba."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Hiba a kedvezmény aktiválásakor: Már aktív a kedvezmény erre a járműre."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Hiba a kedvezmény aktiválásakor: Már megvásároltad a járművet."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Hiba a kedvezmény aktiválásakor: Nem található kedvezmény a járműre."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Hiba a kedvezmény aktiválásakor: Nem található kedvezmény."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "%(discount)s%% kedvezményt aktiváltál erre: %(vehName)s."
+
+msgid "holidayOps/bought/credits"
+msgstr "Elköltött kredit: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Elköltött arany: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Megvásárolva"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Hiba a vásárláskor: Nincs elég nyersanyagod."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Hiba: A vásárlás átmenetileg nem érhető el."
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Vásárlási hiba: A szolgáltatás átmenetileg nem érhető el."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Teljesítetted az Ünnepi hadművelet kihívás összes kiválósági küldetését."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Az Ünnepi hadművelet kihívás teljesített kiválósági küldetései: %(count)s / %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Az Ünnepi hadművelet kihívás összes küldetése teljesítve."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "%(discount)s%% vételárkedvezmény a mesteri jutalomból"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Az Ünnepi hadművelet kihívás teljesített küldetései: %(count)s / %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "%(name)s parancsnok hozzáadva"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Hiba a terminál aktiválásakor. Szerverhiba."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Hiba a terminál aktiválásakor. Várd meg, amíg az előző műveletet végrehajtjuk."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Hiba a terminál aktiválásakor. Szerverhiba."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Hiba a terminál aktiválásakor. Szerverhiba."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Hiba a tokenek vásárlásakor. A vásárolni kívánt tokenek mennyisége hibás."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Hiba a tokenek vásárlásakor. A fizetéshez használt nyersanyag típusa hibás."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Hiba a tokenek vásárlásakor. Nincs elég nyersanyag."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Hiba a terminál aktiválásakor. Szerverhiba."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Hiba a tokenek vásárlásakor. A vásárlás átmenetileg nem érhető el."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Nyersanyagok begyűjtve"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Hiba a nyersanyagok begyűjtésekor: A szolgáltatás átmenetileg nem érhető el."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Nyersanyagok átváltva.\nElköltve: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Nyersanyag-tranzakció"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Hiba a nyersanyagok átváltásakor: A szolgáltatás átmenetileg nem érhető el."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Nyersanyagok átváltva.\nKaptál: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Nyersanyag-tranzakció"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Hiba az ünnepi hangulat szintjének növeléséért járó ajándékok fogadása során."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Elköltve: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Megvásárolt ajándékterminál-tokenek: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Hiba a dísz elhelyezésekor: Szerverhiba."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Megvásároltad a jutalmakat tartalmazó csomagot."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Hiba a csomag megvásárlásakor. A vásárlás átmenetileg nem érhető el."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Gratulálunk!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "Sikeresen megvásároltad ezt a kedvencet: %(petName)s."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "Sikeresen megvásároltad ezt a 3D-stílust: %(style)s."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "Sikeresen megvásároltad ezt a járművet: %(vehName)s."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Emelkedett a vásár szintje. Jelenlegi szint: %(level)s. Jutalmul %(items)s új díszt kaptál a vásárhoz."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Emelkedett a karácsonyfa szintje. Jelenlegi szint: %(level)s. Jutalmul %(items)s új díszt kaptál a karácsonyfához."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Emelkedett az installáció szintje. Jelenlegi szint: %(level)s. Jutalmul %(items)s új díszt kaptál az installációhoz."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Hiba a szint növelésekor."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Gratulálunk!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "A vásárod elérte a maximális szintet."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "A karácsonyfád elérte a maximális szintet."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Az installációd elérte a maximális szintet."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "Jutalmat kaptál"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Jutalmak a nyersanyagok begyűjtéséért a barátaidtól az Ünnepi hadművelet során."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Kapott jutalmak"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Hiba a jutalmak fogadásakor.\nA művelet átmenetileg nem érhető el."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Meleg borostyán: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Kőzetkristály: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Tiszta smaragd: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Meteoritvas: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "%(setName)s sikeresen megvásárolva."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "A vásárlás technikai okokból átmenetileg nem érhető el. Próbáld meg újra később."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Nem vásárolható meg"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Megnövelt csomag"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Kiváló csomag"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Király csomag"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Fantasztikus csomag"

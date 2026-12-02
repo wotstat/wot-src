@@ -1858,6 +1858,15 @@ msgstr "Transport succesvol afgerond. %(res)s industriële grondstoffen getransp
 msgid "fortification/vacationSet"
 msgstr "Vesting behoudt de neutraliteit %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Inzameling van Vrije XP is opgeschort."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Vrije XP-reserve is tijdelijk onbeschikbaar"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Vrije XP-reserve is beschikbaar"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Operatie is niet beschikbaar."
 
@@ -3252,6 +3261,9 @@ msgstr "Het welverdiende beloning evenement is wegens onderhoud tijdelijk onbesc
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Fout bij het ontvangen van beloningen. De handeling is tijdelijk niet beschikbaar."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Handeling is tijdelijk onbeschikbaar. Probeer het later alsjeblieft opnieuw."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Fout bij het ontvangen van de beloning. Neem alsjeblieft contact op met Player Support."

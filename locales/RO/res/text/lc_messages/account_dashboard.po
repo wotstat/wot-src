@@ -178,11 +178,32 @@ msgstr "Fă upgrade la\nCont Premium WoT"
 msgid "premiumQuests/heading"
 msgstr "Misiuni Premium"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Rezerva de credite"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Rezerva de EXP liberă"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Necesită un vehicul premium din generația X"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Rezerva de aur"
+
+msgid "reserveStock/premiumRequired"
+msgstr "Este necesar Cont Premium WoT"
+
+msgid "reserveStock/reserveFull"
+msgstr "Rezerva e plină"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Indisponibil temporar"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "Este necesar WoT Plus"
 
 msgid "temporarilyUnavailable"
 msgstr "Temporar indisponibil"

@@ -1238,13 +1238,13 @@ msgid "crystals/info/tab/earn/events/title"
 msgstr "BONAS PAR PASĀKUMIEM"
 
 msgid "crystals/info/tab/earn/level/description"
-msgstr "Obligācijas tiek iegūtas ar %(level10And11) izpētes tankiem un %(level9) premium tankiem\n, ja ir aktīvs indikators šādā režīmā:"
+msgstr "Bonas var nopelnīt %(level10And11) izpētāmajos tankos un %(level9And10) Premium tankos,\nkuriem attiecīgajā režīmā ir aktīvs indikators:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "X-XI līmenis"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "IX Līmenis"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "IX–X līmenis"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr "Nejauša\nKauja"
@@ -1283,10 +1283,16 @@ msgid "crystals/info/tab/get/card/win"
 msgstr "Uzvara"
 
 msgid "crystals/info/tab/get/description"
-msgstr "Cīnies nejaušās kaujās ar tankiem, kuriem ir aktīvs obligāciju pelnīšanas indikators. Jo augstāka tava vieta kaujas rezultātos pēc bāzes pieredzes, jo vairāk obligāciju tu saņemsi par kauju."
+msgstr "Cīnieties %(randomBattles)s tankos ar aktīvu bonu pelnīšanas indikatoru. Jo augstāku vietu ieņemsiet kaujas rezultātos pēc iegūtās pamata pieredzes, jo vairāk bonu saņemsiet par kauju."
 
-msgid "crystals/info/tab/get/random"
-msgstr "NEJAUŠĀ KAUJA"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Nejaušas Kaujas"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "IX līmeņa Premium tanki un X–XI līmeņa izpētāmie tanki"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "X līmeņa premium klases tanki"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Saņemšanas nosacījumi"

@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "added/attachment"
+msgstr "Atașamente 3D adăugate:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Misiuni pentru 5x EXP adăugate: %(amount)s"
+
+msgid "added/credits"
+msgstr "Credite: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Ordine de recalificare adăugate: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Misiuni pentru 3x EXP de echipaj adăugate: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Bonduri: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Monede adăugate:"
+
+msgid "added/emblem"
+msgstr "Emblema „%(element_name)s” adăugată"
+
+msgid "added/equipment"
+msgstr "Echipament adăugat:"
+
+msgid "added/gold"
+msgstr "Aur: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Inscripția „%(element_name)s” adăugată"
+
+msgid "added/medal"
+msgstr "Medalia „%(element_name)s” adăugată"
+
+msgid "added/pm_token"
+msgstr "Serii de misiuni adăugate"
+
+msgid "added/premium"
+msgstr "Zile de Cont Premium WoT adăugate: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Vehicule premium adăugate:"
+
+msgid "added/projectionDecal"
+msgstr "Autocolantul „%(element_name)s” adăugat"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (pentru %(days)s zile)"
+
+msgid "added/slots"
+msgstr "Locașuri adăugate:"
+
+msgid "added/style"
+msgstr "Stilul 2D „%(element_name)s” adăugat"
+
+msgid "added/universalManual"
+msgstr "Manuale universale adăugate: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Vehicule adăugate:"
+
+msgid "added/vehiclesRented"
+msgstr "Vehicule premium de închiriat adăugate:"
+
+msgid "addedCollector/badge"
+msgstr "%(element_name)s adăugat(ă)"
+
+msgid "addedCollector/medal"
+msgstr "Medalia „%(element_name)s” adăugată"
+
+msgid "addedCollector/stripe"
+msgstr "Bandiera „%(element_name)s” adăugată"
+
+msgid "additionReward/title"
+msgstr "S-au mai obținut:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Medalie: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Bandieră: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "S-au mai obținut:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Recepționat!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Serii de misiuni"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "RECOMPENSE OBȚINUTE!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Mai multe recompense!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "RECOMPENSĂ BONUS"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "S-AU OBȚINUT&nbsp;{gold_Open}VEHICULE PREMIUM{gold_Close}!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Recepționat!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Mai multe recompense!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Mai multe vehicule!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Alege altă ramură"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Spre Magazin"
+
+msgid "awards/branchReward/title"
+msgstr "RAMURĂ OBȚINUTĂ!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Recepționat!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Mai multe recompense!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "FELICITĂRI"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "EȘTI UN {gold_Open}COLECȚIONAR!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Ai cercetat și cumpărat toate vehiculele din generațiile VI-X, o reușită cu adevărat remarcabilă. Dedicarea și pasiunea ta pentru joc sunt demne de admirație. Drept mulțumire, îți conferim titlul de Colecționar. Poartă-l cu mândrie: îl meriți!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "ALEGE RAMURA PENTRU A OBȚINE"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Ramură:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Alege o ramură din Arborele tehnologic pentru a obține"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Revendică recompensa"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Toate vehiculele disponibile din această națiune se află deja în Garajul tău."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "REVENDICĂ RECOMPENSA"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Clic pentru a afla mai multe despre eveniment"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Selectează mai târziu"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Vei obține:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) vehicul"
+msgstr[1] "%(value) vehicule"
+msgstr[2] "%(value) vehicule"
+
+msgid "branchSelection/title"
+msgstr "Ramura ta gratuită, bine-meritată"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Alege altă ramură"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "SELECTAREA RAMURII"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Deții deja toate vehiculele din această listă"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "ALEGE RAMURA PENTRU A OBȚINE"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Set de echipament (%(count)s articole)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Set de echipament:"
+
+msgid "introPage/button/confirm"
+msgstr "Revendică recompensa"
+
+msgid "introPage/button/youtube"
+msgstr "Despre recompensă"
+
+msgid "introPage/content/section1/description"
+msgstr "Vehiculele din generațiile VI-X din ramura selectată vor fi cercetate și creditate contului tău, cu excepția celor deținute deja."
+
+msgid "introPage/content/section1/title"
+msgstr "Ramura tehnologică"
+
+msgid "introPage/content/section2/description"
+msgstr "Vei obține toate modulele pentru vehiculele selectate, împreună cu provizii generoase de resurse pentru lupte."
+
+msgid "introPage/content/section2/title"
+msgstr "Gata de luptă"
+
+msgid "introPage/content/section3/description"
+msgstr "Dacă te-ai alăturat jocului după 3 decembrie, poți alege o ramură suplimentară pe care să o obții."
+
+msgid "introPage/content/section3/title"
+msgstr "Ramură pentru noi-veniți"
+
+msgid "introPage/deadline"
+msgstr "Revendică recompensa până pe %(datetime)"
+
+msgid "introPage/title"
+msgstr "RECOMPENSA WOT 2.0 REVINE!"
+
+msgid "nations/china"
+msgstr "China"
+
+msgid "nations/czech"
+msgstr "Cehoslovacia"
+
+msgid "nations/france"
+msgstr "Franța"
+
+msgid "nations/germany"
+msgstr "Germania"
+
+msgid "nations/italy"
+msgstr "Italia"
+
+msgid "nations/japan"
+msgstr "Japonia"
+
+msgid "nations/poland"
+msgstr "Polonia"
+
+msgid "nations/sweden"
+msgstr "Suedia"
+
+msgid "nations/uk"
+msgstr "UK"
+
+msgid "nations/usa"
+msgstr "SUA"
+
+msgid "nations/ussr"
+msgstr "URSS"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Acest vehicul nu poate fi obținut pe perioada acestui eveniment"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Generația: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Indisponibile"
+
+msgid "notification/claimButton/text"
+msgstr "Revendică recompensa"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Această caracteristică este indisponibilă când te afli în pluton, în coada pentru intrarea în luptă sau într-o cameră de antrenament."
+
+msgid "notification/title"
+msgstr "Revendică\nramura binemeritată!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Recepționat!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Spre Magazin"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Schimbă jetoane contra recompense în Magazin"
+
+msgid "rewardCompensation/subTitle"
+msgstr "FELICITĂRI"
+
+msgid "rewardCompensation/text"
+msgstr "Colecționarea de către tine a tuturor tancurilor cercetabile din generațiile VI-X este o realizare incredibilă. Dedicarea și angajamentul tău față de joc te transformă într-o adevărată legendă a World of Tanks. Îți mulțumim că faci parte din comunitatea noastră!"
+
+msgid "rewardCompensation/title"
+msgstr "O REALIZARE REMARCABILĂ"
+
+msgid "rewardReceived/title"
+msgstr "Recompensă obținută"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Anulează"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Revendică recompensa"
+
+msgid "selectionConfirm/description"
+msgstr "Nu-ți vei putea schimba selecția după confirmare"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Revendici %(count) vehicul din ramura %(branchName)?"
+msgstr[1] "Revendici %(count) vehicule din ramura %(branchName)?"
+msgstr[2] "Revendici %(count) vehicule din ramura %(branchName)?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} se află deja în Garajul tău și nu vor fi creditate sau compensate"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} se află deja în Garajul tău și nu va fi creditat sau compensat"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Ramură gratuită a Arborelui tehnologic"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Adaugă gratuit în Garaj o întreagă ramură de vehicule din generațiile VI–X ale unei națiuni la alegere. Deschide calea către mașinării și mai puternice fără să fie nevoie să cercetezi fiecare vehicul pe rând!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Ramură gratuită a Arborelui tehnologic"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "Sunt disponibile {whiteSpanish_Open}misiuni{whiteSpanish_Close} {whiteSpanish_Open}până pe %(day)s %(month)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 de rezerve personale"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 de zile de Cont Premium WoT"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 de misiuni pentru 3x EXP de echipaj"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 de misiuni pentru 5x EXP"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Conferă acces la o serie de misiuni cu recompense suplimentare la finalizare:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Serii de misiuni"
+
+msgid "tooltips/event_banner/description"
+msgstr "Revendică cea mai mare recompensă din istoria WoT dacă ai ratat-o la lansarea versiunii 2.0! Poți, de asemenea, revendica gratuit o ramură suplimentară ca parte a Recompensei bine-meritate."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Această caracteristică este indisponibilă când te afli în pluton, în coada pentru intrarea în luptă, în personalizarea vehiculului sau într-o cameră de antrenament."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Eveniment disponibil timp de {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "Recompensă WoT 2.0"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Recompensa bine-meritată a acestui an conține și o ramură întreagă din Arborele tehnologic cu generațiile VI-X, disponibilă până la următoarea actualizare a jocului."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Ramura din Arborele tehnologic poate fi revendicată timp de: {{timer}}"

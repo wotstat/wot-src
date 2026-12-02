@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Ten szybkostrzelny karabin maszynowy, będący szczytem osiągnięć inżynierii origami, wystrzeliwuje salwy papierowych kolców. Jego penetracja nie jest najwyższa, ale sama ilość papieru robi wrażenie! Karabin jest początkowo bardzo celny, ale im dłużej strzela, tym bardziej traci na celności."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Idealnie złożone działo z magazynkiem, które strzela powolnymi, ale przebijającymi pancerz pociskami. Zostało stworzone z precyzją godną origami i pomoże Ci zniszczyć przeciwników w dobrym stylu."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Starannie skonstruowane standardowe działo z papieru wyposażone w powolną, ale niezwykle niszczycielską kulę. Zadaje ogromne uszkodzenia, pomagając wyeliminować przeciwników z mocą i elegancją."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Tworzy atak obszarowy w postaci burzy śnieżnej w promieniu %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s wokół Twojego pojazdu. Efekt zadaje uszkodzenia co sekundę i zamraża przeciwników na %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s. Zamrożone cele nie mogą się poruszać ani używać zdolności."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Wystrzeliwuje w wybrane miejsce kulę kleju omijającą pancerz. Klej zadaje niewielkie uszkodzenia z upływem czasu i pozbawia cel wszystkich zdolności na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Klej można wystrzelić z ukrycia, nie ujawniając swojej pozycji, co sprawia, że jest wyjątkowo przydatny na przeciwników używających Wściekłości."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Zaznacza wszystkie cele w promieniu %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Zaznaczone cele otrzymują zwiększone uszkodzenia, pozostają stale widoczne dla wszystkich innych drużyn i są częściej atakowane przez boty."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Leczy i inspiruje wszystkich sojuszników w promieniu %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s wokół Twojego pojazdu na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Zainspirowani sojusznicy przeładowują szybciej i mają większą prędkość ruchu."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Kiedy potrzebujesz dodatkowej mocy, aby wydostać się z trudnej sytuacji lub rzucić się w wir walki, Twój pojazd wykonuje szybki skok w kierunku patrzenia kamery, nie tracąc przy tym prędkości."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Wystrzeliwuje pocisk kierowany, który zadaje ogromne uszkodzenia i podąża za celem, dopóki nie straci go z pola widzenia lub nie trafi w przeszkodę. Rakiety trzeba namierzać przez %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s przed wystrzeleniem."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "Przez %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s pojazd będzie miał poprawioną szybkość przeładowania, prędkość obrotu wieży i moc silnika, ale będzie też co sekundę otrzymywać uszkodzenia. Pojazdu nie da się zniszczyć, gdy zdolność jest aktywna. Tę zdolność można skontrować zdolnościami Mróz szturmowca i Klej przewoźnika."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Aktywuje rakietowe doładowanie na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, zmniejszając uszkodzenia odniesione od taranowania i zakłócając namierzanie pocisku kierowanego."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Kiedy Twój precyzyjnie wykonany papierowy czołg zostanie trafiony, z pomocą przyjdzie taśma naprawcza: to poręczne narzędzie naprawia gąsienice i moduły, jednocześnie przywracając niewielką liczbę PW, co pozwala kontynuować walkę."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Wykonuje skan wokół wybranej pozycji. Przeciwnicy w tym obszarze otrzymują niewielkie uszkodzenia i są zaznaczani na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Zaznaczone cele otrzymują zwiększone uszkodzenia, pozostają stale widoczne dla wszystkich innych drużyn i są częściej atakowane przez boty."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Po krótkiej chwili znikasz w chmurze konfetti na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s i nie można Cię aktywnie wykryć. Efekt jest anulowany po wystrzale, odniesieniu uszkodzeń lub zaznaczeniu. Pierwszy strzał z ukrycia zadaje dodatkowe uszkodzenia."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Rozmieszcza wieżyczkę, która samodzielnie wykrywa i uszkadza przeciwników. W pojeździe można przewozić maksymalnie dwie wieżyczki i również dwie mogą się jednocześnie znajdować na mapie. Kiedy rozmieścisz trzecią wieżyczkę, najstarsza jest niszczona."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Papierowe kolce"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Papierowe pociski"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Papierowa kula"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Mróz"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Klej"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Flara"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Aura leczenia"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Skok"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Rakieta"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Wściekłość"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Doładowanie"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Taśma naprawcza"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Skanowanie"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Skrytość"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Wieżyczka"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Zdolność"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Działo"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s – %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Możesz też zdobyć więcej monet podarunkowych za wypełnianie specjalnych misji dziennych w bitwach losowych."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Rozdział 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Rozdział 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Rozdział 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Harmonogram Zimowego najazdu"
+
+msgid "common/yes"
+msgstr "Tak jest!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} dzień"
+msgstr[1] "{days} dni"
+msgstr[2] "{days} dni"
+
+msgid "duration/hours"
+msgstr "{hours} godz."
+
+msgid "duration/minutes"
+msgstr "{minutes} min"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "DO GARAŻU"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s – %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "Zimowy najazd"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "O ZIMOWYM NAJEŹDZIE"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "WSZYSTKIE TRYBY"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "ZIMOWY NAJAZD"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "MISJA\nSZTURMOWCA"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "MISJA\nPRZEWOŹNIKA"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "MISJA\nOBROŃCY"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "LOSOWA\nMISJA"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Następna misja będzie dostępna za"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Misje:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Zatwierdź"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Misje trzeba wypełniać jedna po drugiej."
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "SZTURMOWIEC"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "PRZEWOŹNIK"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "OBROŃCA"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "LOSOWA"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Pojazdy poziomów IV–XI. Bitwy losowe."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Dostępne misje"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Zobacz misje dostępne dla trybu gry Zimowy najazd"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Misje Zimowego najazdu"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Zobacz misje dostępne dla bitew losowych"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Misje losowe"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Ukończyłeś wszystkie misje na dzisiaj. Wróć jutro."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Świetna robota! Ukończyłeś wszystkie misje."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Kliknij {T3}, aby wyświetlić dostępne misje!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Zobacz swoje misje dla bitew losowych i zdobądź monety podarunkowe!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Wszystkie misje w bitwach losowych są przeznaczone dla pojazdów poziomów IV–XI."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "BL"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "ZN"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Misja Szturmowca"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Misja Przewoźnika"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Bitwy losowe"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Misja Obrońcy"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Kliknij {T1} lub {T2}, aby wyświetlić dostępne misje!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Monety podarunkowe"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Zdobywaj monety podarunkowe w pełnych akcji bitwach na tematycznych, świątecznych mapach. Wypełniaj misje w Zimowym najeździe i bitwach losowych, aby przyspieszyć postępy i odblokować unikalne nagrody, dążąc do finałowej epickiej nagrody, a następnie zbierz jeszcze więcej dodatkowych przedmiotów dzięki nagrodzie powtarzalnej!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "Styl 2D"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Epicki dodatek 3D"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Rzadki dodatek 3D"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Odbierz"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Nagroda"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Zdobądź wszystkie nagrody na mapie, aby odblokować jeszcze więcej skarbów dzięki Karcie nagród!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Ukończono wszystko!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Ukończono wszystko!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "W bitwie"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "W jednostce taktycznej"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Nie nadaje się"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "ATAK I ZAJMOWANIE"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "SKRYTOŚĆ I WYKRADANIE"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "WYKRYWANIE I POLOWANIE"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "SZTURMOWIEC"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "PRZEWOŹNIK"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "OBROŃCA"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "W bitwie"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "W jednostce taktycznej"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "ROZEGRAJ BITWĘ, ABY ZDOBYĆ MONETY PODARUNKOWE"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "UŻYWAJ MONET PODARUNKOWYCH, ABY WYKONYWAĆ RUCHY I ODBIERAĆ NAGRODY"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "WYPEŁNIAJ MISJE, ABY ZDOBYĆ DODATKOWE MONETY"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "MASZ WYSTARCZAJĄCO DUŻO MONET PODARUNKOWYCH, ABY WYKONAĆ RUCH I ODEBRAĆ NAGRODĘ"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "WYBIERZ POJAZD, ABY WZIĄĆ UDZIAŁ W WYDARZENIU"
+
+msgid "infoView/backButton"
+msgstr "POWRÓT"
+
+msgid "infoView/continueButton"
+msgstr "Kontynuuj"
+
+msgid "infoView/description"
+msgstr "Wybierzcie jeden z trzech unikalnych pojazdów i dołączcie do świątecznej zabawy w Zimowym najeździe! Świąteczne wyzwania i cenne nagrody czekają w pełnych akcji bitwach od {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} do {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Zbieranie monet podarunkowych przesuwa Twój papierowy czołg po planszy Zimowego najazdu i zapewnia Ci unikalne nagrody – tylko nie zapomnij ich odebrać!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Zdobywaj monety podarunkowe, grając w Zimowym najeździe i bitwach losowych. Dzienne misje Zimowego najazdu zapewnią Ci najwięcej monet podarunkowych, więc postaraj się wypełnić jak najwięcej z nich!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Ukończ postępy Zimowego najazdu, aby odblokować epicką nagrodę – ekskluzywne elementy personalizacji 3D, które zapewnią świąteczną magię w każdej bitwie!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Podbij planszę"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Zbieraj monety podarunkowe"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Epicka nagroda"
+
+msgid "infoView/title"
+msgstr "ZIMOWY NAJAZD"
+
+msgid "infoView/toPortal"
+msgstr "Szczegóły wydarzenia"
+
+msgid "infoView/toWinterRaid"
+msgstr "DO ZIMOWEGO NAJAZDU"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Otrzymane monety podarunkowe:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Misja ukończona"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Odebrano nagrodę"
+
+msgid "notification/button/toStyle"
+msgstr "Do stylu"
+
+msgid "notification/header/itemReceived"
+msgstr "Otrzymano %(itemName)s"
+
+msgid "notification/reward/error"
+msgstr "Działanie jest tymczasowo niedostępne. Spróbuj ponownie później."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Ten żeton jest nagrodą, której można użyć do ukończenia pewnej misji."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Specjalna waluta używana w postępach wydarzenia Zimowy najazd. Zdobywaj monety podarunkowe, grając i wypełniając misje w Zimowym najeździe i bitwach losowych."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Żeton Zimowego najazdu"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Monety podarunkowe"

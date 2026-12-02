@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "bonusName/ny_gp"
+msgstr "Gavemynter"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Bruk ressurser til å åpne luker med gaver hver dag frem til {{date}}. Du vil kunne åpne\nden siste luken for 31. desember gratis."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Ressurser kan fås ved å fullføre oppdrag, daglig innsamling fra landsbyen din og i dine venners landsbyer, eller få dem i store esker."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Ikke nok ressurser"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Åpne gjenværende luker i julekalenderen ved å benytte deg av ressurser til Høytidsoperasjoner innen {{date}}."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Gaveterminalpollett lagt til"
+
+msgid "notification/ny_gp/title"
+msgstr "Gavemynter lagt til"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D vedheng"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Tre tilfeldige farger"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Credits"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Gull"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Kjøretøy på nivå 8–10"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Tilfeldige ressurser"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Premiumkjøretøy på nivå 2–5"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Varm rav"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Steinkrystall"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Ren smaragd"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Meteorittjern"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Dager med WoT premiumkonto"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Tilfeldig dekorasjon"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "3D stiler til kjøretøy på nivå 9-10"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Stor nyttårseske"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "HVER ESKE INNEHOLDER"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Slippsjanse for enheter fra listen: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Åpne {{@ style (color #FFE4C0)}} {{count}} kalenderluke{{/}} for å få denne gaven."
+msgstr[1] "Åpne {{@ style (color #FFE4C0)}} {{count}} flere kalenderluker {{/}} for å få denne gaven."
+msgstr[2] "Åpne {{@ style (color #FFE4C0)}} {{count}} flere kalenderluker {{/}} for å få denne gaven."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Gaven ble ikke hentet tidsnok"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Ikke mottatt"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Få den foregående gaven i fremgangen for å åpne."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Mottatt"
+
+msgid "purchaseView/cancel"
+msgstr "Avbryt"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Ressurser kan fås ved å fullføre oppdrag,\nsamle daglig fra landsbyen din og i dine venners landsbyer, eller få dem i store esker."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Ikke nok ressurser"
+
+msgid "purchaseView/open"
+msgstr "Åpne"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Til esker"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Klikk for å gå til store esker"
+
+msgid "server_error"
+msgstr "Denne funksjonaliteten er midlertidig utilgjengelig av tekniske årsaker. Vennligst prøv igjen senere."

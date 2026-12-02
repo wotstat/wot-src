@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Vrh origami inženjeringa, ovaj brzometni mitraljez ispaljuje rafale papirnih šiljaka. Njegova probojnost nije najveća, ali sama količina papira je impresivna! Veoma precizno u početku, oružije postepeno gubi preciznost što duže puca."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Savršeno presavijen top sa šaržerom koji puca spore ali oklopno probojne projektile. Napravljen sa origami preciznošću pomoćiće ti da pocepaš svoje neprijatelje sa stilom."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Pažljivo konstruisani standardni papirni top opremljen veoma sporim ali veoma razornim loptama. Nanosi razarajuću štetu da ti pomogne da eliminišeš svoje neprijatelje sa snagom i elegancijom."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Stvara mećavu, oblasni napad u %(ffaf5e_Open)s%(radius)s m krugu%(ffaf5e_Close)s oko tvog vozila. Efekat nanosi štetu svake sekunde i zamrzava neprijatelje na %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s. Zamrznute mete ne mogu da se pomeraju ili koriste sposobnosti."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Ispaljuje loptu lepka koja zaobilazi oklop ka ciljanoj lokaciji. Lepak nanosi malu količinu štete tokom vremena i onemogućava sve sposobnosti na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Lepak može biti ispaljen iz pritajenosti bez otkrivanja tvoje pozicije, što ga čini posebno korisnim protiv neprijatelja koji koriste bes."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Obeležava sve mete u %(ffaf5e_Open)s%(radius)s m krugu%(ffaf5e_Close)s na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Obeležene mete primaju povećanu štetu, ostaju konstantno vidljive za sve timove i botovi ih napadaju češće."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Leči i inspiriše sva saveznička vozila u %(ffaf5e_Open)s%(radius)s m krugu%(ffaf5e_Close)s oko tvog vozila na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Inspirisani saveznici pune brže top i imaju povećanu brzinu kretanja."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Kada ti treba dodatna snaga da pobegneš sa nezgodnog mesta ili da uđeš u srce borbe, tvoje vozilo pravi brz skok u pravcu kamere bez gubitka brzine."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Ispaljuje vođenu raketu koja nanosi masivnu štetu i prati svoju metu dok ne izgubi praćenje ili udari u prepreku. Raketa mora biti zaključana tokom %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s pre nego što može biti lansirana."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "Tokom %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, tvoje vozilo ima poboljšanu brzinu punjenja, okretanja kupole i snage motora, ali prima štetu svake sekunde. Tvoje vozilo ne može biti uništeno dok je sposobnost aktivna. Sposobnost se može kontrirati uz sposobnosti Jurišni mraz i Lepak nosač."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Aktivira raketni pojačanje na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, smanjujući štetu pretrpljenu u sudara i ometajući praćenje vođene rakete."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Kada tvoj fino napravljeni papirni tenk primi udarac, selotejp traka spašava stvar: ova korisna alatka popravlja gusenice i module i obnavlja malu količinu poena izdržljivosti da bi te održala u borbi."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Skenira oko ciljane lokacije. Neprijatelji u oblasti trpe malu količinu štete i obeleženi su tokom %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Obeleženi neprijatelji primaju povećanu štetu, ostaju konstantno vidljivi za sve ostale timove i botovi ih napadaju češće."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Nakon kratke zadrške nestaješ na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s u oblaku konfeta i ne možeš biti aktivno uočen. Efekat se poništava nakon pucanja, primanja štete ili nakon što si označen. Prvi hitac iz prikrivenosti nanosi bonus štetu."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Postavlja kupolu koja automatski uočava i napada neprijatelje. Možeš da nosiš do dve u svom vozilu, i da imaš do dve na mapi odjednom. Kada postaviš treću, najstarija kupola se uništava."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Papirni šiljci"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Papirni meci"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Papirna lopta"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Mraz"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Lepak"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Singalna raketa"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Aura lečenja"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Skok"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Raketa"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Bes"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Pojačanje"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Selotejp traka"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Skener"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Pritajenost"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Kupola"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Sposobnost"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Top"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Takođe možeš zaraditi poklon novčiće završavajući specijalne dnevne misije u nasumičnim borbama."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Poglavlje 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Poglavlje 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Poglavlje 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Raspored Zimskog napada"
+
+msgid "common/yes"
+msgstr "Razumem!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} dan"
+msgstr[1] "{days} dana"
+msgstr[2] "{days} dana"
+
+msgid "duration/hours"
+msgstr "{hours} h"
+
+msgid "duration/minutes"
+msgstr "{minutes} min"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "U GARAŽU"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "ZIMSKI NAPAD"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "O ZIMSKOM NAPADU"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "SVI MODELI"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "ZIMSKI NAPAD"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "ASSAULT\nMISIJA"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "CARRIER\nMISIJA"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "DEFENDER\nMISIJA"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "NASUMIČNA\nMISIJA"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Sledeća misija će biti dostupna za"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Misije:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Prihvaćeno"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Sve misije moraju biti završene jedna nakon druge"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "NASUMIČNI"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Vozila IV - XI nivoa. Nasumične borbe."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Dostupne misije"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Pogledaj misije dostupne za režim igre Zimski napad"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Zimski napad misije"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Pogledaj misije dostupne za nasumične borbe"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Nasumične misije"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Završio si sve misije za danas. Vrati se sutra."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Sjajan posao! Završio si sve misije."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Klikni {T3} da vidiš dostupne misije!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Pogledaj svoje misije za nasumične borbe i dobij poklon novčiće!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Sve misije u slučajnim borbama su za vozila IV-XI nivoa."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "R"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "W"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Assault misije"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Carrier misije"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Nasumične borbe"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Defender misije"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Klikni {T1} ili {T2} da pogledaš dostupne misije!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Nagradni novčići"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Zaradi poklon novčiće u akcijom nabijenim borbama na tematskim prazničnim mapama. Završi misije u Zimskom napadu i nasumičnim borbama da ubrzaš svoj progres i otključaš jedinstvene nagrade dok napreduješ ka finalnoj legendarnoj nagradi - potom, sakupi još više bonus stvari uz ponavljajuće nagrade!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2D stil"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Epski 3D dodatak"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Redak 3D dodatak"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Preuzmi"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Nagrada"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Preuzmi sve nagrade na mapi da otključaš još više blaga uz nagradnu kartu!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Sve je završeno!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Sve je završeno!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "U borbi"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "U taktičkoj jedinici"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Ne odgovara"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "NAPADNI & ZAUZMI"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "PRIKRADI SE & UKRADI"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "UOČI & ULOVI"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "U borbi"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "U taktičkoj jedinici"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "ODIGRAJ BORBU DA ZARADIŠ POKLON NOVČIĆE"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "UPOTREBI POKLON NOVČIĆE DA ODIGRAŠ POTEZE & SAKUPIŠ NAGRADE"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "ZAVRŠI MISIJE ZA DODATNE NOVČIĆE"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "IMAŠ DOVOLJNO POKLON NOVČIĆA DA ODIGRAŠ POTEZ I SAKUPIŠ NAGRADU"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "ODABERI VOZILO ZA UČEŠĆE U DOGAĐAJU"
+
+msgid "infoView/backButton"
+msgstr "NAZAD"
+
+msgid "infoView/continueButton"
+msgstr "Nastavi"
+
+msgid "infoView/description"
+msgstr "Izaberi jedno od tri jedinstvena vozila i pridruži se prazničnoj zabavi u Zimskom napadu! Praznični izazovi i vredne nagrade te čekaju u akcijom nabijenim borbama od {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} do {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close}."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Sakupljanje poklon novčića pomera tvoj papirni tenk duž table Zimskog napada i zarađuje ti jedinstvene nagrade - samo nemoj da zaboraviš da ih preuzmeš!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Zaradi nagradne novčiće igrajući Zimski napad ili nasumične borbe. Dnevne misije Zimskog napada će te nagraditi sa najviše nagradnih novčića, zato se postaraj da ih završiš što više možeš!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Završi napredak Zimskog napada da otključaš legendarnu nagradu - ekskluzivne 3D elemente prilagođavanja koji će doneti prazničnu magiju u svaku borbu!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Osvoji tablu"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Sakupi nagradne novčiće"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Epska nagrada"
+
+msgid "infoView/title"
+msgstr "ZIMSKI NAPAD"
+
+msgid "infoView/toPortal"
+msgstr "Detalji događaja"
+
+msgid "infoView/toWinterRaid"
+msgstr "NA ZIMSKI NAPAD"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Primljeni poklon novčići:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Misija je završena"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Primljena nagrada"
+
+msgid "notification/button/toStyle"
+msgstr "Ka stilu"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s primljen"
+
+msgid "notification/reward/error"
+msgstr "Akcija je trenutno nedostupna. Pokušaj ponovo kasnije."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Ovaj token je jedinstvena nagrada koja se koristi za završetak određenih misija."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Specijalna valuta koja se koristi za progres kroz događaj Zimski napad. Zaradi poklon novčiće igranjem i završavanjem misija u Zimskom napadu i Slučajnim borbama."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Token Zimskog napada"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Nagradni novčići"

@@ -1858,6 +1858,15 @@ msgstr "Транспортування виконане. Транспортов�
 msgid "fortification/vacationSet"
 msgstr "Укріпрайон дотримується нейтралітету %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Накопичення вільного досвіду призупинено."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Сховище вільного досвіду недоступне"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Сховище вільного досвіду доступне"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Операція не підтримується."
 
@@ -3252,6 +3261,9 @@ msgstr "Подію «Заслужена нагорода» тимчасово п
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Помилка нарахування нагороди: нарахування тимчасово недоступне."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Операція тимчасово недоступна. Спробуйте пізніше."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Сталася помилка під час отримання нагороди. Будь ласка, зверніться до Центру підтримки користувачів."

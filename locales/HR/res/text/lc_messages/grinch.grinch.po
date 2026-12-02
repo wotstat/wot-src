@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Oslobađa snježnu oluju oko svojeg vozila, oštećuje i zamrzava neprijatelje na %duration% s, onemogućava njihovo kretanje i sposobnosti."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Mraz"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Ispaljuje ljepilo koje onemogućava sve sposobnosti na %duration% s i dijeli štetu tijekom vremena. Može se koristiti iz skrovitosti."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Ljepilo"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Čini da vaše vozilo skače u pravcu kamere bez gubitka brzine."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Skok"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Ispaljuje navođeni projektil nakon zaključavanja na %duration% s. Prati metu do udara ili dok se ne izgubi linija vidljivosti."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Projektil"
+
+msgid "abilityTooltip/rage/body"
+msgstr "Na %duration% s vaše vozilo dobiva brže punjenje, zakretanje kupole i snagu motora, ali prima štetu svake sekunde. Ne može se tijekom tog vremena uništiti."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Bijes"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Aktivira raketni potisak na %duration% s, umanjuje primljenu štetu sudaranja i ometa praćenje navođenog projektila."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Pojačavanje"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Popravlja gusjenice vašeg vozila i obnavlja malu količinu HP."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Flaster"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Standardni top sa sporim papirnatim lopticama velike štete."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Papirnata lopta"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Spremnički top sa sporim probojnim papirnatim mecima."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Papirnati meci"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Brzometna strojnica napunjena s papirnatim šiljcima. Isprva precizna, ali poslije gubi točnost."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Papirnati šiljci"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Skenira područje ispred vozila, oštećuje i označava neprijatelje na %duration% s. Označene mete ostaju vidljive i primaju dodatnu štetu."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Skeniranje"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Postanite nevidljivi na %duration% s. Prvi hitac nanosi dodatnu štetu."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Nevidljivost"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Postavlja kupolu koja otkriva i napada neprijatelj. Odjednom mogu biti aktivne samo dvije kupole-kada se postavi treća, najstarija se uklanja."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Kupola"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Maksimalno vrijeme u redu čekanja za bitku je isteklo. Odaberite drugi server ili pokušajte ponovo kasnije."
+
+msgid "banner/eventLasts"
+msgstr "Do %(day)s %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "Akcija će uskoro biti aktivna"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Akcija će uskoro biti aktivna"
+
+msgid "banner/new"
+msgstr "NOVO"
+
+msgid "banner/pause"
+msgstr "Bitke poglavlja %(chapter)s\npočinju %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Bitke akcije su gotove\nNapredak je dostupan"
+
+msgid "banner/postmortem_until"
+msgstr "Do %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Počinje za %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Praznični režim igre"
+
+msgid "banner/title"
+msgstr "ZIMSKI PREPAD"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Aktivni igrači:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "OTOK ZAUZET"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Neprijatelj u zoni osvajanja"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Uništi neprijateljske kupole"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Osvojeno!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Nedostupno"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Zgrabite poklone i isporučite ih u bazu svojeg tima"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Pokloni se pojavljuju na određenim područjima karte - provjerite je li vaš tim tamo da ih pokupi"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Možete i ukrasti poklone iz neprijateljskih baza"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Uništite neprijateljska vozila da ispuste poklone"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Zgrabite poklone i isporučite ih u bazu svojeg tima"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Pokloni se pojavljuju na određenim područjima karte - provjerite je li vaš tim tamo da ih pokupi"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Možete i ukrasti poklone iz neprijateljskih baza"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Uništite neprijateljska vozila da ispuste poklone"
+
+msgid "battle/helpView/title"
+msgstr "Kako igrati"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Skupite poklone za pobjedu. Možete ih naći razasute na mapi ili u neprijateljskim bazama i pokupiti nakon uništenja neprijateljskih vozila."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Uzmite poklone!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Budite oprezni jer će drugi timovi pokušati od vas ukrasti poklone. Spriječite ih u tome-ili vi prvi njima ukradite poklone!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "Zimski prepad"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Baza vašeg tima će tijekom vremena obnoviti HP osim ako ste pod neprijateljskom paljbom."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Dome, slatki dome"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Odaberite ispravno vozilo za maksimiziranje vaše izvedbe. Nosači su vrlo skriveni, Branitelji mogu liječiti saveznike, a Juriši nanose golemu štetu."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Koji je vaš tip?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Pucaj"
+
+msgid "battle/settings/disabled"
+msgstr "Ove postavke ne možete promjeniti u ovom režimu igre"
+
+msgid "common/teams/blue"
+msgstr "Plavi"
+
+msgid "common/teams/magenta"
+msgstr "Ljubičasti"
+
+msgid "common/teams/yellow"
+msgstr "Žuti"
+
+msgid "entryPointTooltip/complete"
+msgstr "Dodatne nagrade za osvajanje"
+
+msgid "entryPointTooltip/description"
+msgstr "Tajnoviti dućan sa zanimljivostima se pojavio u selu Prazničnih operacija. Unutra, pored cijele hrpe čudnih i prelijepih stvari, leži neobična društvena igra. Pogled izbliza otkriva minijaturni zimski svijet napravljen od papira i...da li se te figurice kreću? Igra poziva da uronite u praznični izazov za nezaboravnu pustolovinu i gomile poklona!"
+
+msgid "entryPointTooltip/header"
+msgstr "ZIMSKI PREPAD"
+
+msgid "entryPointTooltip/mode"
+msgstr "REŽIM"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "-prebacivanje na drugi režim igre"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Akcija će uskoro biti aktivna"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Performanse vašeg računala su nedovoljne za ovaj režim. Imat ćete poteškoća s grafikom i kretanjem vozila. Moguće je i rušenje klijenta igre."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Ovaj režim zahtjeva visoke performanse računala. Imat ćete poteškoća s učitavanjem mape, grafikom i kretanjem vozila. U slučaju nedovoljnih performansi, pokušajte s nižom kvalitetom grafike u postavkama."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Niske performanse"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Umanjene performanse"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Sve bitke Zimskog prepada su završile"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Bitke nisu dostupne"
+
+msgid "npc"
+msgstr "Tenk gardijac"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Nagrada borbenog rezultata"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Pomaganje sposobnošćšu"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Baza obranjena"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Nanešena šteta"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Isporučeno"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Uništen"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Sudaranje"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Otkrivanje / Pomaganje"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Plavi"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Ljubičasti"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Žuti"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1."
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2."
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3."
+
+msgid "postBattle/captionSubtitle"
+msgstr "Bitka završila: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Zimski prepad %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "ZATVORI"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Dodaj na Spisak dobrih"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Dodaj na Spisak zločestih"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Igraj opet zajedno"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Ukloni sa svojeg Spiska dobrih"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Ukloni sa svojeg Spiska zločestih"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Pošalji praznično veselje"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Igračevi papiri"
+
+msgid "postBattle/continueButton"
+msgstr "Nastavi"
+
+msgid "postBattle/place"
+msgstr "Mjesto"
+
+msgid "postBattle/placeInTeam"
+msgstr "Mjesto u timu"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Rezultat bitke"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Borbeni rezultat"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "Na osnovi plasmana vašeg tima i vašoj osobnoj izvedbi, zaradili ste"
+
+msgid "postBattle/team"
+msgstr "Tim"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Vaša ukupna nagrada"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Darovni novčići"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Pomaganje sposobnošćšu"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Pomaganje sposobnošćšu"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Pomaganje sposobnošćšu"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Baza obranjena"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Nanešena šteta"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Primljena šteta"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Primljena šteta"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Primljena šteta"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Nanešena šteta"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Nanešena šteta"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Primljena šteta"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Isporučeno"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Primljena šteta"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Primljena šteta"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Nanešena šteta"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Nanešena šteta"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Kupola uništena"

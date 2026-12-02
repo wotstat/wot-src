@@ -1858,6 +1858,15 @@ msgstr "Transportēšana veiksmīgi pabeigta. %(res)s industriālie resursi pār
 msgid "fortification/vacationSet"
 msgstr "Cietoksnis ievēro neitralitāti %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Brīvās pieredzes uzkrāšana ir apturēta."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Brīvās pieredzes rezerve pašlaik nav pieejama"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Brīvās pieredzes rezerve ir pieejama"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Operācija nav pieejama."
 
@@ -3252,6 +3261,9 @@ msgstr "Labi Pelnītas Balvas pasākums īslaicīgi ir apturēts apkopes dēļ."
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Kļūda saņemot balvas. Darbība īslaicīgi nav pieejama."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Darbība pagaidām nav pieejama. Lūdzu, mēģiniet vēlreiz vēlāk."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Kļūda saņemot balvu. Lūdzu sazinieties ar Spēlētāju Atbalstu."

@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Rezervele de credite și aur sunt deschise!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Rezerva de monede este deschisă!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Licitație"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Jetoane primite"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Credite primite"
+msgstr "Credite obținute"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Bonduri primite"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Monede aniversare primite"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Experienţă liberă primită"
+msgstr "Experienţă liberă obținută"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Aur primit"
+msgstr "Aur obținut"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Decorația ”Erou al vremurilor noastre”"
@@ -2541,6 +2544,9 @@ msgstr "Fortul tău şi-a declarat Neutralitatea \nCelelalte clanuri nu vă mai 
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s unităţi de Resurse industriale au fost adăugate în depozitul Centrului de comandă."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Rezerva de experiență liberă e plină. Nu mai poți acumula experiență liberă"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Spre eveniment"

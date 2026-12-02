@@ -1238,13 +1238,13 @@ msgid "crystals/info/tab/earn/events/title"
 msgstr "BONOVI ZA DOGADJAJE"
 
 msgid "crystals/info/tab/earn/level/description"
-msgstr "Bonovi se zarađuju na %(level10And11) istraživim vozilima i %(level9) Premium vozilima\nsa aktivnim indikatorom u sledećim režimima:"
+msgstr "Bonovi se zarađuju u %(level10And11) istraživim vozilima i %(level9And10) premijum vozilima\nsa aktivnim indikatorom u sledećem režimu:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "Nivo X - XI"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "nivo IX"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "Nivo IX - X"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr "Slučajne\nBorbe"
@@ -1283,10 +1283,16 @@ msgid "crystals/info/tab/get/card/win"
 msgstr "Pobeda"
 
 msgid "crystals/info/tab/get/description"
-msgstr "Borba u slučajnim borbama u vozilu sa aktivnim indikatorom za zaradu bonova. Što je veća pozicija na rezultatima borbe po osnovnom iskustvu, više bonova ćeš zaraditi za borbu."
+msgstr "Bori se u %(randomBattles)s vozilima sa aktivnim indikatorom da zaradiš bonove. Što je tvoja pozicija viša u borbenim rezultatima po zarađenom osnovnom iskustvu, to ćeš više dobiti bonova za borbu."
 
-msgid "crystals/info/tab/get/random"
-msgstr "SLUČAJNA BORBA"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Nasumične borbe"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "Premijum vozila IX nivoa i izučiva vozila X - XI nivoa"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "Premijum vozila X nivoa"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Uslovi za dobijanje"

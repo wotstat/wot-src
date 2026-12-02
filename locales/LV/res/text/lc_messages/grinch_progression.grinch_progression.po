@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Origami inženierijas virsotne—šis ātras šaušanas ložmetējs izšauj papīra smailes. Iekļūšana nav pati lielākā, bet papīra apjoms ir iespaidīgs! Sākumā ļoti precīzs, šaušanas ilgumā precizitāte samazinās."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Nevainojami salocīts žurnāla lielgabals, kas šauj lēnus, bet bruņcaururbjošus lādiņus. Radīts ar origami precizitāti, tas palīdzēs tev iznīcināt ienaidniekus ar stilu."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Rūpīgi izgatavots standarta papīra lielgabals, kas aprīkots ar lēnu, taču ārkārtīgi postošu lodi. Tas nodara milzīgus postījumus, ļaujot tev iznīcināt ienaidniekus gan ar spēku, gan eleganci."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "Izveido teritorijas uzbrukuma sniegvētru %(ffaf5e_Open)s%(radius)s m rādiusā%(ffaf5e_Close)s ap tavu tanku. Efekts katru sekundi nodara bojājumus un sasaldē ienaidniekus uz %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s. Sasalušie mērķi nevar kustēties vai lietot spējas."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Izšauj bruņas apejošu līmes bumbu uz mērķi. Līme nodara nelielus ilgstošus bojājumus un atslēdz visas mērķa spējas uz %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Līmi var izšaut no slēpņa, neatklājot savu pozīciju—īpaši noder pret ienaidniekiem ar Niknumu."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "Atzīmē visus mērķus %(ffaf5e_Open)s%(radius)s m rādiusā%(ffaf5e_Close)s uz %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Atzīmētie mērķi saņem palielinātus bojājumus, paliek redzami visām komandām un biežāk tiek iesaistīti cīņā ar botiem."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "Dziedē un iedvesmo visus sabiedrotos %(ffaf5e_Open)s%(radius)s m rādiusā%(ffaf5e_Close)s ap tavu tanku uz %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Iedvesmotie sabiedrotie ātrāk pārlādē un pārvietojas ar lielāku ātrumu."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Kad tev vajadzīgs spēka grūdiens, lai izkļūtu no grūtas situācijas vai ielēktu kaujas karstumā, tavs tanks veic strauju lēcienu kameras virzienā, nezaudējot ātrumu."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Izšauj vadāmu raķeti, kas nodara milzīgus bojājumus un seko mērķim, līdz tas tiek pazaudēts vai trāpa šķērslim. Raķetes jānofiksē %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s pirms izšaušanas."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "Uz %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s tavam tankam būs palielināts pārlādēšanas ātrums, torņa griešanās ātrums un dzinēja jauda, taču tas arī ik sekundi saņems bojājumus. Kamēr spēja ir aktīva, tavu tanku nevar iznīcināt. Šo spēju var neitralizēt ar Uzbrucēja spēju “Sarma” un Nesēja spēju “Līme”."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Aktivizē raķešpaātrinājumu uz %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, samazinot tarāna bojājumus un traucējot vadāmu raķešu izsekošanu."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Kad tavs rūpīgi veidotais papīra tanks tiek trāpīts, talkā nāk Lāpīšanas Lente: šis noderīgais rīks salabo kāpurķēdes un moduļus, atjaunojot nelielu HP daudzumu, lai noturētos cīņā."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Izsūta skenējumu ap mērķa pozīciju. Ienaidnieki zonā saņem nelielus bojājumus un tiek atzīmēti uz %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s. Atzīmētie mērķi saņem palielinātus bojājumus, paliek redzami visām komandām un biežāk tiek iesaistīti botu cīņās."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Pēc īsas aiztures tu pazūdi uz %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s, ietīts konfeti mākonī, un tevi nevar aktīvi atklāt. Efekts tiek atcelts pēc šāviena, bojājuma vai atzīmēšanas. Pirmais šāviens no slēpņa nodara papildu bojājumus."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Izvieto torni, kas pats atklāj un apšauda ienaidniekus. Tu vari vest līdz diviem savā tankā un vienlaikus kartē var būt divi. Kad izvieto trešo, vecākais tornis tiek iznīcināts."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Papīra Radzes"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Papīra Lodes"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Papīra Bumba"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Sarma"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Līme"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Signālraķete"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Ārstēšanas Aura"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Lēciens"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Raķete"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Niknums"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Pastiprinātājs"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Plāksteris"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Skenēšana"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Neredzamība"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Robots"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Spēja"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Lielgabals"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s — %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Jūs arī variet nopelnīt Dāvanu Monētas izpildot īpašas ikdienas misijas Nejaušajās Kaujās."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "Nodaļa 1"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "Nodaļa 2"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "Nodaļa 3"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Ziemas Reida grafiks"
+
+msgid "common/yes"
+msgstr "Sapratu!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} diena"
+msgstr[1] "{days} dienas"
+msgstr[2] "{days} dienas"
+
+msgid "duration/hours"
+msgstr "{hours} h"
+
+msgid "duration/minutes"
+msgstr "{minutes} min"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "UZ GARĀŽU"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s — %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "ZIEMAS REIDS"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "PAR ZIEMAS REIDU"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "VISI REŽĪMI"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "ZIEMAS REIDS"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "UZBRUKUMA\nMISIJA"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "NESĒJA\nMISIJA"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "AIZSTĀVJA\nMISIJA"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "NEJAUŠĀ\nMISIJA"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Nākamais uzdevums būs pieejams pēc"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Misijas:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Apstiprināt"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Visas misijas jāizpilda viena pēc otras"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "UZBRUKUMS"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "NESĒJS"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "AIZSTĀVIS"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "NEJAUŠS"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "IV–XI līmeņa tanki. Nejaušas kaujas."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Pieejamās misijas"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Apskati pieejamās misijas Ziemas Reida spēles režīmam"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Ziemas Reida misijas"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Apskati pieejamās misijas Nejaušajam kaujam"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Nejaušas misijas"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Jūs esiet izpildījuši visas misijas šodienai. Atnāciet rīt."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Lieliski padarīts! Jūs izpildījāt visas misijas."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Nospiediet {T3}, lai skatītu pieejamās misijas!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Skatiet jūsu misijas Nejaušajās Kaujām un iegūstiet Dāvanu Monētas!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current} / {target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Visas misijas Nejaušajās kaujās paredzētas IV–XI līmeņa tankiem."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "R"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "Z"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Uzbrukuma misija"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Nesēja misija"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Nejaušas Kaujas"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Aizstāvja misija"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Nospiediet {T1} vai {T2}, lai skatītu pieejamās misijas!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Dāvanu Monētas"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Iegūsti Dāvanu Monētas spraigās cīņās pa tematiskām svētku kartēm. Pildi misijas gan Ziemas Reidā, gan Nejaušajās cīņās, lai paātrinātu progresu un atbloķētu unikālas balvas, virzoties uz Gala Episko Balvu—pēc tam saņem vēl vairāk papildu priekšmetu ar Atkārtoto Balvu!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2D stils"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Episks 3D Pielikums"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Rets 3D Pielikums"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Saņemt"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Balva"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Saņem visas balvas kartē, lai atbloķētu vēl vairāk dārgumu ar Balvu Karti!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Viss pabeigts!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Viss pabeigts!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "Kaujā"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "Taktiskajā vienībā"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Nav piemērots"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "UZBRUKUMS & IEŅEMŠANA"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "SLEPENĪBA & ZĀDZĪBA"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "ATKLĀT & MEDĪT"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "UZBRUKUMS"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "NESĒJS"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "AIZSTĀVIS"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "Kaujā"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "Taktiskajā vienībā"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "SPĒLĒJIET KAUJU LAI NOPELNĪTU DĀVANU MONĒTAS"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "IZMANTOJIET DĀVANU MONĒTAS LAI VEIKTU GĀJIENUS UN SAVĀKTU BALVAS"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "IZPILDIET MISIJAS PRIEKŠ EKSTRA MONĒTĀM"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "JUMS IR PIETIEKAMI DAUDZ DĀVANU MONĒTAS LAI VEIKTU GĀJIENU UN SAVĀKTU BALVU"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "IZVĒLIETIES TANKU LAI PIEDALĪTOS PASĀKUMĀ"
+
+msgid "infoView/backButton"
+msgstr "ATPAKAĻ"
+
+msgid "infoView/continueButton"
+msgstr "Turpināt"
+
+msgid "infoView/description"
+msgstr "Izvēlies vienu no trim unikāliem tankiem un pievienojies svētku jautrībai pasākumā “Ziemas reids”! Spraigās kaujās no {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} līdz {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close} tevi gaida svētku izaicinājumi un vērtīgas balvas."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Vācot Dāvanu Monētas, tavs papīra tanks virzās pa Ziemas Reida laukumu un tev tiek piešķirtas unikālas balvas—tikai neaizmirsti tās saņemt!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Iegūsti Dāvanu Monētas, spēlējot Ziemas Reidu vai Nejaušās cīņas. Ikdienas Ziemas Reida misijas piešķirs visvairāk Dāvanu Monētu, tāpēc pabeidz tik daudz, cik vien vari!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Pabeidz Ziemas Reida Progresiju, lai atbloķētu Episko Balvu—ekskluzīvus 3D pielāgošanas elementus, kas piešķirs svētku maģiju katrai cīņai!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Iekaro Laukumu"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Vāc Dāvanu Monētas"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Episka Balva"
+
+msgid "infoView/title"
+msgstr "ZIEMAS REIDS"
+
+msgid "infoView/toPortal"
+msgstr "Pasākuma Detaļas"
+
+msgid "infoView/toWinterRaid"
+msgstr "UZ ZIEMAS REIDU"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Dāvanu Monētas saņemtas:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Misija izpildīta"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Balva saņemta"
+
+msgid "notification/button/toStyle"
+msgstr "Uz Stilu"
+
+msgid "notification/header/itemReceived"
+msgstr "%(itemName)s saņemts"
+
+msgid "notification/reward/error"
+msgstr "Darbība īslaicīgi nav pieejama. Mēģiniet vēlāk."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Šis tokens ir atlīdzības priekšmets, ko izmanto noteiktas misijas izpildei."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Speciālā valūta, ko izmanto, lai virzītos uz priekšu Ziemas reida pasākumā. Pelni Dāvanu monētas, spēlējot un izpildot misijas Ziemas reidā un Nejaušajās kaujās."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Ziemas reida tokens"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Dāvanu Monētas"

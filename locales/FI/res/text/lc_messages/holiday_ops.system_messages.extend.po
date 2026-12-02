@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Olet löytänyt kaikki piilotetut kylän maiseman palaset."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Onneksi olkoon!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Virhe alennusta aktivoitaessa: palvelinvirhe."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Virhe alennusta aktivoitaessa: tälle vaunulle on jo aktiivinen alennus."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Virhe alennusta aktivoitaessa: vaunu on jo ostettu."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Virhe alennusta aktivoitaessa: tälle vaunulle ei löydy alennusta."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Virhe alennusta aktivoitaessa: alennuksia ei löytynyt."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Aktivoit %(discount)s%% alennuksen %(vehName)s vaunulle."
+
+msgid "holidayOps/bought/credits"
+msgstr "Krediittejä käytetty: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Kultaa käytetty: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Ostettu"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Virhe ostaessa: ei riittävästi resursseja."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Virhe: ostaminen ei hetkellisesti ole mahdollista"
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Virhe ostaessa: palvelu ei ole väliaikaisesti saatavilla."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Kaikki Lomaoperaation haasteen taitotehtävät suoritettu"
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Lomaoperaation haasteen taitotehtäviä suoritettu: %(count)s/%(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Kaikki Lomaoperaation haasteen tehtävät suoritettu."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "%(discount)s%% alennus taitopalkinnon ostohinnasta"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Lomaoperaation haasteen tehtäviä suoritettu: %(count)s/%(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Komentaja %(name)s lisätty"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Virhe terminaalia aktivoitaessa. Palvelinvirhe."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Virhe terminaalia aktivoitaessa. Ole hyvä ja odota, kunnes edellinen toiminto valmistuu."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Virhe terminaalia aktivoitaessa. Palvelinvirhe."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Virhe terminaalia aktivoitaessa. Palvelinvirhe."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Virhe poletteja ostettaessa. Väärä määrä poletteja ostoon."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Virhe poletteja ostettaessa. Väärän tyyppinen resurssi maksuun."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Virhe poletteja ostettaessa. Ei riittävästi resursseja."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Virhe terminaalia aktivoitaessa. Palvelinvirhe."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Virhe poletteja ostettaessa. Ostaminen ei tällä hetkellä ole mahdollista."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Kerätyt resurssit"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Virhe resursseja kerätessä: palvelu ei ole väliaikaisesti saatavilla."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Resursseja muunnettu.\nKäytettiin: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Resurssitransaktio"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Virhe resursseja muunnettaessa: palvelu ei ole väliaikaisesti saatavilla."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Resursseja muunnettu.\nSaatiin: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Resurssitransaktio"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Virhe otettaessa vastaan palkintoja juhlatunnelmasi kohottamisesta."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Käytettiin: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Lahjaterminaalin poletteja ostettu: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Virhe koristeen sijoittelussa: palvelinvirhe."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Paketti, jossa palkintoja, ostettu."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Virhe paketti ostettaessa. Ostaminen ei ole tällä hetkellä mahdollista."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Onneksi olkoon!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "%(petName)s ostettu onnistuneesti."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "Kolmiulotteinen \"%(style)s\" -tyyli ostettiin onnistuneesti."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "%(vehName)s ostettiin onnistuneesti."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Markkinoiden taso kasvoi. Nykyinen taso: %(level)s. Saat palkinnoksi %(items)s uutta markkinoiden koristetta."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Joulukuusen taso kasvoi. Nykyinen taso: %(level)s. Saat palkinnoksi %(items)s uutta joulukuusen koristetta."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Veistoksen taso kasvoi. Nykyinen taso: %(level)s. Saat palkinnoksi %(items)s uutta veistoksen koristetta."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Virhe tasoa kasvatettaessa."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Onneksi olkoon!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Markkinasi saavutti suurimman tason."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Joulukuusesi saavutti suurimman tason."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Veistoksesi saavutti suurimman tason."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "PALKINTO SAATU"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Palkinnot resurssien keräämisestä ystäviltäsi Lomaoperaation aikana."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Palkintoja saatu"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Virhe palkintoja vastaanotettaessa.\nToiminto ei väliaikaisesti ole saatavilla."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Lämmin meripihka: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Kvartsi: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Puhdas smaragdi: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Meteoriittirauta: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "%(setName)s ostettiin onnistuneesti."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "Ostaminen ei hetkellisesti ole mahdollista teknisistä syistä. Yritä myöhemmin uudelleen."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Ostaminen ei onnistu"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Paranneltu paketti"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Loistava paketti"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Mahtava paketti"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Ihmeellinen paketti"

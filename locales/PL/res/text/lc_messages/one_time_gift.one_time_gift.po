@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "added/attachment"
+msgstr "Dodano dodatki 3D:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Dodano misje 5x PD: %(amount)s"
+
+msgid "added/credits"
+msgstr "Kredyty: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Dodano rozkazy przekwalifikowania: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Dodano misje 3x PD załogi: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Obligacje: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Dodano waluty:"
+
+msgid "added/emblem"
+msgstr "Dodano emblemat: „%(element_name)s”"
+
+msgid "added/equipment"
+msgstr "Dodano wyposażenie"
+
+msgid "added/gold"
+msgstr "Złoto: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Dodano napis: „%(element_name)s”"
+
+msgid "added/medal"
+msgstr "Dodano medal: „%(element_name)s”"
+
+msgid "added/pm_token"
+msgstr "Dodano serię misji"
+
+msgid "added/premium"
+msgstr "Dodano dni konta premium WoT: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Dodano pojazdy premium:"
+
+msgid "added/projectionDecal"
+msgstr "Dodano naklejkę: „%(element_name)s”"
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (na %(days)s dni)"
+
+msgid "added/slots"
+msgstr "Dodano miejsca:"
+
+msgid "added/style"
+msgstr "Dodano styl 2D: „%(element_name)s”"
+
+msgid "added/universalManual"
+msgstr "Dodano podręczniki uniwersalne: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Dodano pojazdy:"
+
+msgid "added/vehiclesRented"
+msgstr "Dodano pojazdy premium do wypożyczenia:"
+
+msgid "addedCollector/badge"
+msgstr "Dodano %(element_name)s"
+
+msgid "addedCollector/medal"
+msgstr "Dodano medal: „%(element_name)s”"
+
+msgid "addedCollector/stripe"
+msgstr "Dodano pasek: „%(element_name)s”"
+
+msgid "additionReward/title"
+msgstr "Otrzymano również:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Medal: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Pasek: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Otrzymano również:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Tak jest!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Seria misji"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "OTRZYMANO NAGRODY!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Więcej nagród!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "NAGRODA BONUSOWA"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "OTRZYMANO&nbsp;{gold_Open}POJAZDY PREMIUM{gold_Close}"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Tak jest!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Więcej nagród!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Więcej pojazdów!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Wybierz inną gałąź"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Do Sklepu"
+
+msgid "awards/branchReward/title"
+msgstr "OTRZYMANO GAŁĄŹ!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Tak jest!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Więcej nagród!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "GRATULACJE"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "JESTEŚ {gold_Open}KOLEKCJONEREM!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Zbadałeś i kupiłeś wszystkie pojazdy poziomów VI–X – to naprawdę niezwykły wyczyn. Twoje poświęcenie i pasja do gry są godne pochwały. W dowód naszego uznania przyznajemy Ci tytuł Kolekcjonera. Noś go z dumą – zasłużyłeś na niego!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "WYBIERZ GAŁĄŹ, KTÓRĄ CHCESZ OTRZYMAĆ"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Gałąź:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Wybierz gałąź w drzewie technologicznym, aby ją otrzymać"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Odbierz nagrodę"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Wszystkie dostępne pojazdy tej nacji są już w Twoim garażu."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "ODBIERZ NAGRODĘ"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Kliknij, aby dowiedzieć się więcej o wydarzeniu"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Wybierz później"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Otrzymasz:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) pojazd"
+msgstr[1] "%(value) pojazdy"
+msgstr[2] "%(value) pojazdów"
+
+msgid "branchSelection/title"
+msgstr "Twoja zasłużona, darmowa gałąź"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Wybierz inną gałąź"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "WYBÓR GAŁĘZI"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Już masz wszystkie pojazdy z tej listy"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "WYBIERZ GAŁĄŹ, KTÓRĄ CHCESZ OTRZYMAĆ"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Zestaw wyposażenia (%(count)s szt.)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Zestaw wyposażenia:"
+
+msgid "introPage/button/confirm"
+msgstr "Odbierz nagrodę"
+
+msgid "introPage/button/youtube"
+msgstr "O nagrodzie"
+
+msgid "introPage/content/section1/description"
+msgstr "Pojazdy poziomów VI–X z wybranej gałęzi zostaną zbadane i przyznane na Twoje konto z wyjątkiem tych, które już masz."
+
+msgid "introPage/content/section1/title"
+msgstr "Gałąź z drzewa technologicznego"
+
+msgid "introPage/content/section2/description"
+msgstr "Otrzymasz wszystkie moduły do wybranych pojazdów, a także hojny zapas zasobów bitewnych."
+
+msgid "introPage/content/section2/title"
+msgstr "Gotowy do bitwy"
+
+msgid "introPage/content/section3/description"
+msgstr "Jeśli dołączyłeś do gry po 3 grudnia, możesz wybrać dodatkową gałąź do odbioru."
+
+msgid "introPage/content/section3/title"
+msgstr "Gałąź dla nowych graczy"
+
+msgid "introPage/deadline"
+msgstr "Odbierz nagrodę do %(datetime)"
+
+msgid "introPage/title"
+msgstr "NAGRODA WOT 2.0 POWRACA!"
+
+msgid "nations/china"
+msgstr "Chiny"
+
+msgid "nations/czech"
+msgstr "Czechosłowacja"
+
+msgid "nations/france"
+msgstr "Francja"
+
+msgid "nations/germany"
+msgstr "Niemcy"
+
+msgid "nations/italy"
+msgstr "Włochy"
+
+msgid "nations/japan"
+msgstr "Japonia"
+
+msgid "nations/poland"
+msgstr "Polska"
+
+msgid "nations/sweden"
+msgstr "Szwecja"
+
+msgid "nations/uk"
+msgstr "Wielka Brytania"
+
+msgid "nations/usa"
+msgstr "USA"
+
+msgid "nations/ussr"
+msgstr "ZSRR"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Tego pojazdu nie można otrzymać w trakcie tego wydarzenia"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Poziom: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Niedostępne"
+
+msgid "notification/claimButton/text"
+msgstr "Odbierz nagrodę"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Ta funkcjonalność jest niedostępna, gdy jesteś w plutonie, w kolejce do bitwy lub w pokoju szkoleniowym."
+
+msgid "notification/title"
+msgstr "Odbierz swoją\nZasłużoną darmową gałąź!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Tak jest!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Do Sklepu"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Wymień swoje żetony na nagrody w Sklepie"
+
+msgid "rewardCompensation/subTitle"
+msgstr "GRATULACJE"
+
+msgid "rewardCompensation/text"
+msgstr "Osiągnąłeś niesamowity kamień milowy, zbierając każdy dostępny do zbadania pojazd poziomów VI–X. Twoje oddanie i poświęcenie dla gry tworzą prawdziwą legendę World of Tanks. Dziękujemy, że jesteś częścią społeczności!"
+
+msgid "rewardCompensation/title"
+msgstr "NIEZWYKŁE OSIĄGNIĘCIE"
+
+msgid "rewardReceived/title"
+msgstr "Otrzymano nagrodę"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Anuluj"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Odbierz nagrodę"
+
+msgid "selectionConfirm/description"
+msgstr "Po potwierdzeniu nie będzie można zmienić wyboru"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Odebrać %(count) pojazd z gałęzi %(branchName)?"
+msgstr[1] "Odebrać %(count) pojazdy z gałęzi %(branchName)?"
+msgstr[2] "Odebrać %(count) pojazdów z gałęzi %(branchName)?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} już są w Twoim garażu i nie zostaną przyznane ani zrekompensowane"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} już jest w Twoim garażu i nie zostanie przyznany ani zrekompensowany"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Darmowa gałąź drzewa technologicznego"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Dodaj do swojego Garażu całą gałąź pojazdów poziomów VI–X wybranego kraju, całkowicie za darmo. Otwórz sobie drogę do jeszcze potężniejszych maszyn bez konieczności badania każdego pojazdu po drodze!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Darmowa gałąź drzewa technologicznego"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Misje{whiteSpanish_Close} są dostępne {whiteSpanish_Open}do %(day)s %(month)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 rezerw osobistych"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 dni konta premium WoT"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 misji 3x PD załogi"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 misji 5x PD"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Przyznaje dostęp do serii misji z dodatkowymi nagrodami po ukończeniu:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Seria misji"
+
+msgid "tooltips/event_banner/description"
+msgstr "Odbierz największą nagrodę w historii WoT, jeśli przegapiłeś ją w aktualizacji 2.0! Możesz też odebrać dodatkową gałąź drzewa technologicznego za darmo jako część zasłużonej nagrody."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Ta funkcjonalność jest niedostępna, gdy jesteś w plutonie, w kolejce do bitwy, w trakcie personalizacji pojazdu lub w pokoju szkoleniowym."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Wydarzenie będzie dostępne przez: {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "Nagroda WoT 2.0"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Tegoroczna Zasłużona nagroda zawiera również pełną gałąź drzewa technologicznego poziomów VI–X, dostępną do kolejnej aktualizacji gry."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Gałąź drzewa technologicznego do odebrania przez: {{timer}}"

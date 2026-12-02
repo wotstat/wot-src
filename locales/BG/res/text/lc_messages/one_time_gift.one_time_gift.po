@@ -1,0 +1,377 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "added/attachment"
+msgstr "Добавени триизмерни приставки:"
+
+msgid "added/battle_bonus_x5"
+msgstr "Добавени мисии за x5 опит: %(amount)s"
+
+msgid "added/credits"
+msgstr "Кредити: %(amount)s"
+
+msgid "added/crewRetraining"
+msgstr "Добавени заповеди за преобучение: %(amount)s"
+
+msgid "added/crew_bonus_x3"
+msgstr "Добавени мисии за x3 опит на екипажа: %(amount)s"
+
+msgid "added/crystal"
+msgstr "Бонове: %(amount)s"
+
+msgid "added/currencies"
+msgstr "Добавени валути:"
+
+msgid "added/emblem"
+msgstr "Добавена емблема \"%(element_name)s\""
+
+msgid "added/equipment"
+msgstr "Добавено оборудване:"
+
+msgid "added/gold"
+msgstr "Злато: %(amount)s"
+
+msgid "added/inscription"
+msgstr "Добавен надпис \"%(element_name)s\""
+
+msgid "added/medal"
+msgstr "Добавен медал \"%(element_name)s\""
+
+msgid "added/pm_token"
+msgstr "Добавена поредица от мисии"
+
+msgid "added/premium"
+msgstr "Добавени дни Танков премиум акаунт: %(amount)s"
+
+msgid "added/premiumVehicles"
+msgstr "Добавени Премиум машини:"
+
+msgid "added/projectionDecal"
+msgstr "Добавен декал \"%(element_name)s\""
+
+msgid "added/rentedDays"
+msgstr "%(vehName)s (за %(days)s дни)"
+
+msgid "added/slots"
+msgstr "Добавени слотове:"
+
+msgid "added/style"
+msgstr "Добавен двуизмерен стил \"%(element_name)s\""
+
+msgid "added/universalManual"
+msgstr "Добавени универсални инструкции: %(amount)s"
+
+msgid "added/vehicles"
+msgstr "Добавени машини:"
+
+msgid "added/vehiclesRented"
+msgstr "Добавени Премиум машини под наем:"
+
+msgid "addedCollector/badge"
+msgstr "Добавени %(element_name)s"
+
+msgid "addedCollector/medal"
+msgstr "Добавен медал \"%(element_name)s\""
+
+msgid "addedCollector/stripe"
+msgstr "Добавен банер \"%(element_name)s\""
+
+msgid "additionReward/title"
+msgstr "Също така получени:"
+
+msgid "awardNameTemplate/badge"
+msgstr "{name}"
+
+msgid "awardNameTemplate/medal"
+msgstr "Медал: {name}"
+
+msgid "awardNameTemplate/stripe"
+msgstr "Банер: {name}"
+
+msgid "awards/additionalRewardFull/bottomNote"
+msgstr "Също така получени:"
+
+msgid "awards/additionalRewardFull/button/submit"
+msgstr "Тъй вярно!"
+
+msgid "awards/additionalRewardFull/reward/missions"
+msgstr "Поредица от мисии"
+
+msgid "awards/additionalRewardFull/title"
+msgstr "ПОЛУЧЕНИ СА НАГРАДИ!"
+
+msgid "awards/bonusVehiclesReward/button/submit"
+msgstr "Още награди!"
+
+msgid "awards/bonusVehiclesReward/subTitle"
+msgstr "БОНУС НАГРАДА"
+
+msgid "awards/bonusVehiclesReward/title"
+msgstr "{gold_Open}ПРЕМИУМ МАШИНИ{gold_Close}&nbsp;ПОЛУЧЕНИ!"
+
+msgid "awards/branchReward/button/affirmative"
+msgstr "Тъй вярно!"
+
+msgid "awards/branchReward/button/moreRewards"
+msgstr "Още награди!"
+
+msgid "awards/branchReward/button/moreVehicles"
+msgstr "Още машини!"
+
+msgid "awards/branchReward/button/selectAnotherBranch"
+msgstr "Избери друг клон"
+
+msgid "awards/branchReward/button/toStore"
+msgstr "Към Магазина"
+
+msgid "awards/branchReward/title"
+msgstr "ПОЛУЧЕН Е КЛОН!"
+
+msgid "awards/collectorsCompensation/button/affirmative"
+msgstr "Тъй вярно!"
+
+msgid "awards/collectorsCompensation/button/moreRewards"
+msgstr "Още награди!"
+
+msgid "awards/collectorsCompensation/subTitle"
+msgstr "ПОЗДРАВЛЕНИЯ"
+
+msgid "awards/collectorsCompensation/title"
+msgstr "ВИЕ СТЕ {gold_Open}КОЛЕКЦИОНЕР!{gold_Close}"
+
+msgid "awards/collectorsCompensation/underTitle"
+msgstr "Изследвахте и закупихте всяка машина от ниво VI до X – наистина забележително постижение. Вашата отдаденост и страст към играта са похвални. В знак на нашата признателност ви присъждаме титлата \"Колекционер\". Носете я с гордост – заслужили сте я!"
+
+msgid "branchSelection/basic/subtitle"
+msgstr "ИЗБЕРЕТЕ КЛОН ЗА ПОЛУЧАВАНЕ"
+
+msgid "branchSelection/branchCounter/progress"
+msgstr "%(value) / %(maxValue)"
+
+msgid "branchSelection/branchCounter/text"
+msgstr "Клон:"
+
+msgid "branchSelection/claimButton/disabledTooltip/text"
+msgstr "Изберете клон на технологичното дърво, който да получите"
+
+msgid "branchSelection/claimButton/text"
+msgstr "Получи награда"
+
+msgid "branchSelection/disabledNationFlagTooltip/text"
+msgstr "Всички налични машини на тази нация вече са в Парка ви."
+
+msgid "branchSelection/navigationPanel/pageTitle"
+msgstr "ПОЛУЧИ НАГРАДА"
+
+msgid "branchSelection/navigationPanel/tooltip"
+msgstr "Натиснете, за да научите повече за събитието"
+
+msgid "branchSelection/selectLaterButton/text"
+msgstr "Избери по-късно"
+
+msgid "branchSelection/selectionIndicator/text"
+msgstr "Ще получите:"
+
+msgid "branchSelection/selectionIndicator/vehiclesCounter"
+msgid_plural "plural/branchSelection/selectionIndicator/vehiclesCounter"
+msgstr[0] "%(value) машина"
+msgstr[1] "%(value) машини"
+msgstr[2] "%(value) машини"
+
+msgid "branchSelection/title"
+msgstr "Вашият заслужен безплатен клон"
+
+msgid "branchSelection/vehiclesObtained/button/text"
+msgstr "Избери друг клон"
+
+msgid "branchSelection/vehiclesObtained/header/text"
+msgstr "ИЗБОР НА КЛОН"
+
+msgid "branchSelection/vehiclesObtained/text"
+msgstr "Вече притежавате всички машини от този списък"
+
+msgid "branchSelection/wdr/subtitle"
+msgstr "ИЗБЕРЕТЕ КЛОН ЗА ПОЛУЧАВАНЕ"
+
+msgid "equipmentSet/rewards/label"
+msgstr "Комплект оборудване (%(count)s артикула)"
+
+msgid "equipmentSet/tooltip/header"
+msgstr "Комплект оборудване:"
+
+msgid "introPage/button/confirm"
+msgstr "Получи награда"
+
+msgid "introPage/button/youtube"
+msgstr "За наградата"
+
+msgid "introPage/content/section1/description"
+msgstr "Машините ниво VI–X от избрания от вас клон ще бъдат изследвани и добавени към вашия акаунт, с изключение на тези, които вече притежавате."
+
+msgid "introPage/content/section1/title"
+msgstr "Технологичен клон"
+
+msgid "introPage/content/section2/description"
+msgstr "Ще получите всички модули за избраните от вас машини, както и щедро количество бойни ресурси."
+
+msgid "introPage/content/section2/title"
+msgstr "Готов за битка"
+
+msgid "introPage/content/section3/description"
+msgstr "Ако сте се присъединили към играта след 3 декември, можете да изберете допълнителен клон, който да получите."
+
+msgid "introPage/content/section3/title"
+msgstr "Клон за начинаещи"
+
+msgid "introPage/deadline"
+msgstr "Вземете награда от %(datetime)"
+
+msgid "introPage/title"
+msgstr "НАГРАДАТА WOT 2.0 СЕ ЗАВРЪЩА!"
+
+msgid "nations/china"
+msgstr "Китай"
+
+msgid "nations/czech"
+msgstr "Чехословакия"
+
+msgid "nations/france"
+msgstr "Франция"
+
+msgid "nations/germany"
+msgstr "Германия"
+
+msgid "nations/italy"
+msgstr "Италия"
+
+msgid "nations/japan"
+msgstr "Япония"
+
+msgid "nations/poland"
+msgstr "Полша"
+
+msgid "nations/sweden"
+msgstr "Швеция"
+
+msgid "nations/uk"
+msgstr "Великобритания"
+
+msgid "nations/usa"
+msgstr "САЩ"
+
+msgid "nations/ussr"
+msgstr "СССР"
+
+msgid "notAvailableVehicleTooltip/description"
+msgstr "Тази машина не може да бъде получена по време на това събитие"
+
+msgid "notAvailableVehicleTooltip/level_and_type"
+msgstr "Ниво: %(vehicleLevel) %(vehicleType)"
+
+msgid "notAvailableVehicleTooltip/title"
+msgstr "Недостъпно"
+
+msgid "notification/claimButton/text"
+msgstr "Получи награда"
+
+msgid "notification/disabledClaimButtonTooltip/text"
+msgstr "Тази функция не е налична, когато сте във взвод, на опашка за присъединяване към битка или в тренировъчна зала."
+
+msgid "notification/title"
+msgstr "Вземи си\nнапълно заслужения безплатен клон!"
+
+msgid "rewardCompensation/button/label"
+msgstr "Тъй вярно!"
+
+msgid "rewardCompensation/button/toStore"
+msgstr "Към Магазина"
+
+msgid "rewardCompensation/exchangeNote"
+msgstr "Обменете вашите жетони за награди в Магазина"
+
+msgid "rewardCompensation/subTitle"
+msgstr "ПОЗДРАВЛЕНИЯ"
+
+msgid "rewardCompensation/text"
+msgstr "Достигнахте невероятен етап, като събрахте всички машини от VI до X ниво, които могат да бъдат изследвани. Вашата всеотдайност и ангажираност към играта ви правят истинска легенда на World of Tanks. Благодарим ви, че сте част от нашата общност!"
+
+msgid "rewardCompensation/title"
+msgstr "ЗАБЕЛЕЖИТЕЛНО ПОСТИЖЕНИЕ"
+
+msgid "rewardReceived/title"
+msgstr "Наградата е получена"
+
+msgid "selectionConfirm/cancelButton/text"
+msgstr "Отмени"
+
+msgid "selectionConfirm/claimButton/text"
+msgstr "Получи награда"
+
+msgid "selectionConfirm/description"
+msgstr "Няма да можете да промените избора си след потвърждение"
+
+msgid "selectionConfirm/title"
+msgid_plural "plural/selectionConfirm/title"
+msgstr[0] "Вземете %(count) машина от клон %(branchName)?"
+msgstr[1] "Вземете %(count) машини от клон %(branchName)?"
+msgstr[2] "Вземете %(count) машини от клон %(branchName)?"
+
+msgid "selectionConfirm/vehiclesDivider"
+msgstr ", "
+
+msgid "selectionConfirm/warning/moreThanOneVehicle"
+msgstr "{{vehiclesList}} вече са в Парка ви и няма да бъдат кредитирани или компенсоирани"
+
+msgid "selectionConfirm/warning/oneVehicle"
+msgstr "{{vehiclesList}} вече е в Парка ви и няма да бъде кредитиран или компенсоиран"
+
+msgid "seniorityAwards/freeBranch/label"
+msgstr "Безплатен клон от технологичното дърво"
+
+msgid "seniorityAwards/freeBranch/tooltip/body"
+msgstr "Добавете в Парка си цял клон машини ниво VI–X за избрана от вас нация – напълно безплатно. Открийте път към още по-мощни машини, без да се налага да изследвате всяка машина по веригата!"
+
+msgid "seniorityAwards/freeBranch/tooltip/header"
+msgstr "Безплатен клон от технологичното дърво"
+
+msgid "tooltips/OTGQuestTooltip/expireTime"
+msgstr "{whiteSpanish_Open}Мисиите{whiteSpanish_Close} са налични {whiteSpanish_Open}до %(month)s %(day)s{whiteSpanish_Close}"
+
+msgid "tooltips/OTGQuestTooltip/rewards/personalReserves"
+msgstr "30 лични резерва"
+
+msgid "tooltips/OTGQuestTooltip/rewards/premium"
+msgstr "30 дни Танков премиум акаунт"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x3CrewExperience"
+msgstr "30 мисии за x3 опит на екипажа"
+
+msgid "tooltips/OTGQuestTooltip/rewards/x5BattleExperience"
+msgstr "30 мисии за x5 опит"
+
+msgid "tooltips/OTGQuestTooltip/rewardsTitle"
+msgstr "Предоставя достъп до поредица от мисии с допълнителни награди след завършване:"
+
+msgid "tooltips/OTGQuestTooltip/title"
+msgstr "Поредица от мисии"
+
+msgid "tooltips/event_banner/description"
+msgstr "Вземете най-голямата награда в историята на WoT, ако сте я пропуснали по време на Актуализация 2.0! Можете също така да получите допълнителен клон от Технологичното дърво безплатно като част от Заслужената награда."
+
+msgid "tooltips/event_banner/inactive/text"
+msgstr "Тази функция не е налична, когато сте във взвод, на опашка за присъединяване към битка, персонализирате машината или в тренировъчна зала."
+
+msgid "tooltips/event_banner/timer/text"
+msgstr "Събитието е налично за {{timer}}"
+
+msgid "tooltips/event_banner/title"
+msgstr "Награда за WoT 2.0"
+
+msgid "tooltips/wdr_event_banner/claim/text"
+msgstr "Тазгодишната заслужена награда включва и пълно разклонение ниво VI–X на технологичното дърво, достъпно до следващата актуализация на играта."
+
+msgid "tooltips/wdr_event_banner/timer/text"
+msgstr "Клон от технологичното дърво може да бъде взет след: {{timer}}"

@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=2; plural=(n != 1);"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "Получи награди"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Избери"
 
 msgid "notifications/selectVehicles/title"
-msgstr "Налична е машина за години\nслужба"
+msgstr "Налична е машина за години служба"
 
 msgid "notifications/tokens/button"
 msgstr "Към Магазина"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "Тъй вярно!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Обменете вашите жетони за награди в Магазина."
+msgstr "Обменете вашите жетони за награди в Магазина"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "Покажи в Парка"
@@ -40,20 +40,17 @@ msgstr "Покажи в Парка"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "Към Магазина"
 
-msgid "rewardsView/info"
-msgstr "Повече за ранговете"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "Още награди!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "Още награди! ({count})"
+msgstr "Още награди! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "{{count}} машина, налична за години служба"
 
-msgid "rewardsView/selection/received"
-msgstr "ПОЛУЧЕНА Е НАГРАДА"
+msgid "rewardsView/subTitle/info"
+msgstr "Вече прекарахте известно време на бойното поле и се радваме, че сте с нас. За да отбележим изминатия от вас път, подготвихме няколко награди специално за вас. Насладете им се – и нека предстоят още много епични битки, мощни машини и вълнуващи моменти. Успех!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "Получихте и:"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "ЛЕГЕНДА"
 
 msgid "rewardsView/subTitle/text"
-msgstr "ПОСТИГНАТ РАНГ {rank}"
+msgstr "ПОСТИГНАТ РАНГ {{rank}}"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "ДОБРЕ ДОШЛИ В WORLD OF TANKS!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "ГОДИНА СЛУЖБА"
+msgstr[1] "ГОДИНИ СЛУЖБА"
+msgstr[2] "ГОДИНИ СЛУЖБА"
 
 msgid "rewardsView/textButton/select"
 msgstr "Избери"
@@ -85,8 +91,14 @@ msgstr "Избери"
 msgid "rewardsView/title"
 msgstr "ПОЗДРАВЛЕНИЯ!"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "Към избора на клон!"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "Към наградите!"
 
 msgid "specialItem/body"
 msgstr "Присъждат се за бойни заслуги. След като събитието приключи, всички останали жетони ще бъдат премахнати."
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10-14 години"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 години"
+msgstr "15+ години"
+
+msgid "tooltip/umg/description/main"
+msgstr "Получавайте ежегодни награди въз основа на годините си служба, включително жетони, ценни предмети в играта и чисто нова немска ПТ-САУ ниво VII: Jagdpanzer 7 Pfanne."
+
+msgid "tooltip/umg/inactive/text"
+msgstr "Получаването не е налично, когато сте във взвод, на опашка за присъединяване към битка, персонализирате машината или в тренировъчна зала."
+
+msgid "tooltip/umg/title"
+msgstr "Заслужена награда"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "Легендарен лек танк, който се отличава с голяма маневреност. Машината причинява прилично количество поражения в минута и има добри ъгли на наклон и издигане, което й позволява да използва неравностите на терена в своя полза в битка."
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "Машината е въоръжена с оръдие с голям калибър и има добра броня, въпреки че това се отразява на динамиката и маневреността. Танкът е малко тромав, което го прави изключително ефективен при таран на лека бронирана техника."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "Този среден танк с умерена мобилност разполага с мощно оръдие, което има добър максимален ъгъл на наклон и е способно да пробие бронята дори на най-силните противници при челен сблъсък."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "Този повратлив лек танк разполага с уникална касета за четири снаряда и бързо презареждане. Изключителната му мобилност и сериозният потенциал за нанасяне на поражения го правят идеален за тактиката \"удари и бягай\"."
 
 msgid "vehicle/R160_T_50_2"
 msgstr "Лек танк, идеален за активно разузнаване на всички етапи от битката. Неговият малък силует и висока скорост му позволяват да избегне попадение, което е изключително важно предвид скромната му огнева мощ."

@@ -178,11 +178,32 @@ msgstr "Αναβαθμίστε σε\nΠρονομιακό Λογαριασμό W
 msgid "premiumQuests/heading"
 msgstr "Προνομιακές Αποστολές"
 
+msgid "reserveStock/counter"
+msgstr "%(current)s / %(total)s"
+
 msgid "reserveStock/creditBlockTitle"
 msgstr "Ταμιευτήριο Credits"
 
+msgid "reserveStock/freeXPBlockTitle"
+msgstr "Ταμιευτήριο Free XP"
+
+msgid "reserveStock/freeXPVehicleRequired"
+msgstr "Απαιτείται Προνομιακό Όχημα Βαθμίδας X"
+
 msgid "reserveStock/goldBlockTitle"
 msgstr "Ταμιευτήριο Gold"
+
+msgid "reserveStock/premiumRequired"
+msgstr "Απαιτείται Προνομιακός Λογαριασμός WoT"
+
+msgid "reserveStock/reserveFull"
+msgstr "Το Ταμιευτήριο Γέμισε"
+
+msgid "reserveStock/temporarilyUnavailable"
+msgstr "Προσωρινή μη διαθεσιμότητα"
+
+msgid "reserveStock/wotPlusRequired"
+msgstr "Απαιτείται WoT Plus"
 
 msgid "temporarilyUnavailable"
 msgstr "Προσωρινά μη διαθέσιμο"

@@ -5,7 +5,7 @@ msgid "#PluralForms"
 msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && (n%100<10 || n%100>=20) ? 1 : 2);"
 
 msgid "notifications/count"
-msgstr "×{count}"
+msgstr "×{{count}}"
 
 msgid "notifications/manualClaim/button"
 msgstr "Gauti apdovanojimus"
@@ -17,7 +17,7 @@ msgid "notifications/selectVehicles/button"
 msgstr "Pasirinkti"
 
 msgid "notifications/selectVehicles/title"
-msgstr "Už tarnybos metus\nsuteikiama mašina"
+msgstr "Mašinos už metų tarnybą"
 
 msgid "notifications/tokens/button"
 msgstr "Į parduotuvę"
@@ -32,7 +32,7 @@ msgid "rewardsView/applyBtn"
 msgstr "Tikrai taip!"
 
 msgid "rewardsView/exchangeCoins"
-msgstr "Iškeiskite savo žetonus parduotuvėje."
+msgstr "Iškeiskite savo žetonus parduotuvėje"
 
 msgid "rewardsView/gotoHangarBtn"
 msgstr "Peržiūrėti garaže"
@@ -40,20 +40,17 @@ msgstr "Peržiūrėti garaže"
 msgid "rewardsView/gotoRewardsBtn"
 msgstr "Į parduotuvę"
 
-msgid "rewardsView/info"
-msgstr "Daugiau apie rangus"
-
 msgid "rewardsView/moreRewardsBtn"
 msgstr "Daugiau prizų!"
 
 msgid "rewardsView/moreRewardsWithCountBtn"
-msgstr "Daugiau apdovanojimų: ({count})"
+msgstr "Daugiau apdovanojimų! ({{count}})"
 
 msgid "rewardsView/selection/available"
 msgstr "Už jūsų tarnybos metus jums suteikiama {{count}} mašina"
 
-msgid "rewardsView/selection/received"
-msgstr "GAUTAS APDOVANOJIMAS"
+msgid "rewardsView/subTitle/info"
+msgstr "Jūs jau praleidote nemažai laiko mūšio lauke ir mes džiaugiamės, kad esate kartu. Džiaugdamiesi jūsų kelione mes paruošėme jums apdovanojimų. Mėgaukitės jais, nes jie simbolizuoja jūsų laukiančius neužmirštamus mūšius, galingas mašinas ir jaudinančias akimirkas. Linkime sėkmės!"
 
 msgid "rewardsView/subTitle/otherRewards"
 msgstr "Jūs dar gavote:"
@@ -77,7 +74,16 @@ msgid "rewardsView/subTitle/rank/ctg6"
 msgstr "LEGENDA"
 
 msgid "rewardsView/subTitle/text"
-msgstr "GAUTAS RANGAS {rank}"
+msgstr "PASIEKTAS RANGAS {{rank}}"
+
+msgid "rewardsView/subTitle/welcome"
+msgstr "SVEIKI ATVYKĘ Į WORLD OF TANKS!"
+
+msgid "rewardsView/subTitle/years"
+msgid_plural "plural/rewardsView/subTitle/years"
+msgstr[0] "METŲ TARNYBA"
+msgstr[1] "METŲ TARNYBA"
+msgstr[2] "METŲ TARNYBA"
 
 msgid "rewardsView/textButton/select"
 msgstr "Pasirinkti"
@@ -85,8 +91,14 @@ msgstr "Pasirinkti"
 msgid "rewardsView/title"
 msgstr "SVEIKINAME!"
 
+msgid "rewardsView/toBranchSelectionBtn"
+msgstr "Pasirinkite šaką!"
+
 msgid "rewardsView/wdrcoin/counter"
-msgstr "×%(count)s"
+msgstr "×{{count}}"
+
+msgid "rewardsView/welcomeContinueBtn"
+msgstr "Į apdovanojimus!"
 
 msgid "specialItem/body"
 msgstr "Suteikiami už nuopelnus mūšyje. Pasibaigus renginiui visi likę žetonai bus panaikinti."
@@ -161,13 +173,28 @@ msgid "tooltip/segment/ctg5"
 msgstr "10–14 metų"
 
 msgid "tooltip/segment/ctg6"
-msgstr "15 metų"
+msgstr "15+ metų"
+
+msgid "tooltip/umg/description/main"
+msgstr "Atsiimkite kasmetinius apdovanojimus už jūsų atitarnautus metus, tarp kurių yra žetonų, vertingų žaidimo daiktų ir naujas vokiečių VII lygio prieštankinis: Jagdpanzer 7 Pfanne."
+
+msgid "tooltip/umg/inactive/text"
+msgstr "Atsiimti negalite, jei esate būryje, laukiate mūšio pradžios, puošiate savo mašiną ar esate treniruočių kambaryje."
+
+msgid "tooltip/umg/title"
+msgstr "Užsitarnautas apdovanojimas"
 
 msgid "vehicle/A134_M24E2_SuperChaffee"
 msgstr "Legendinis lengvasis tankas, pasižymintis puikiu manevringumu. Mašina daro nemažai žalos per minutę ir turi puikius ginklo pakėlimo ir nuleidimo kampus, kurie leidžia pasinaudoti vietovės nelygumais ir įgyti pranašumą mūšio lauke."
 
 msgid "vehicle/G158_VK2801_105_SPXXI"
 msgstr "Ši mašina turi stambaus kalibro pabūklą ir gerus šarvus, tačiau tai ženkliai veikia dinamiškumą ir manevringumą. Tankas gana gremėzdiškas, todėl jis gali efektyviai taranuoti lengvąsias mašinas."
+
+msgid "vehicle/G170_PzKpfwIV_Ausf_F2"
+msgstr "Vidutinis tankas su patenkinamu mobilumu ir galingu pabūklu su žemu nusileidimo kampu, galinčiu iš priekio pramušti net ir galingiausių varžovų šarvus."
+
+msgid "vehicle/GB146_Gabler_s_Destroyer"
+msgstr "Šis vikrus lengvasis tankas talpina greitai užsitaisančias keturių sviedinių apkabas. Jo nuostabus mobilumas ir didelė daroma žala geriausiai išnaudojamas priešui pasirodant tik trumpam."
 
 msgid "vehicle/R160_T_50_2"
 msgstr "Lengvasis tankas, kuris puikiai tinka aktyviai žvalgybai bet kuriame mūšio etape. Jo mažas siluetas ir didelis greitis leidžia išvengti šūvių, kas yra labai svarbu su šio tanko kuklia ginkluote."

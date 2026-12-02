@@ -1,0 +1,3191 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "activityReward/tooltip/body/action"
+msgstr "Гостът ще направи нещо с предмета, който сте донесли."
+
+msgid "activityReward/tooltip/body/decoration"
+msgstr "Красива украса за вашето празнично село."
+
+msgid "activityReward/tooltip/body/story"
+msgstr "Една невероятна история, която Стив е развълнуван да сподели с вас."
+
+msgid "activityReward/tooltip/header/action"
+msgstr "Действие"
+
+msgid "activityReward/tooltip/header/decoration"
+msgstr "Украса за селото"
+
+msgid "activityReward/tooltip/header/story"
+msgstr "История"
+
+msgid "allTown/defaultHangar"
+msgstr "Използвайте ресурси, за да повишите нивата на коледното си дърво, панаира и инсталацията."
+
+msgid "allTown/hello"
+msgstr "Добре дошли!"
+
+msgid "allTown/maxLevel"
+msgstr "Вашето село е подобрено до максимум. Насладете се на чистата красота на вашия екран!"
+
+msgid "applyDiscountWindow/infoText"
+msgstr "Изберете машина ниво %(level)s, за да приложите %(discount)s%% кредитна отстъпка. Списъкът не показва машини, които вече имат същата или по-голяма отстъпка."
+
+msgid "applyDiscountWindow/title"
+msgstr "Изберете машина ниво %(level)s"
+
+msgid "backButton/NewYearCelebrityView"
+msgstr "КЪМ МИСИИТЕ"
+
+msgid "backButton/NyFriendCelebrityView"
+msgstr "КЪМ МИСИИТЕ"
+
+msgid "backButton/NyFriendGladeView"
+msgstr "КЪМ ПЛОЩАДА НА ПРИЯТЕЛ"
+
+msgid "backButton/NyFriendsView"
+msgstr "КЪМ ПРИЯТЕЛИ"
+
+msgid "backButton/NyGiftMachineView"
+msgstr "КЪМ ТЕРМИНАЛА"
+
+msgid "backButton/NyGladeView"
+msgstr "КЪМ ПЛОЩАДА"
+
+msgid "backButton/NyInfoView"
+msgstr "КЪМ СЪБИТИЕТО"
+
+msgid "backButton/NyMarketplaceView"
+msgstr "КЪМ МАГАЗИНА"
+
+msgid "backButton/NyRewardsInfoView"
+msgstr "КЪМ НАГРАДИТЕ"
+
+msgid "backButton/capitalizedLabel"
+msgstr "Назад"
+
+msgid "bonusPercentage"
+msgstr "%(operand) %(value)%"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level2"
+msgstr "Комплектът за персонализация на Фердинанд ще бъде наличен само за по-малко от 1 ден, но надписите остават ваши!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level3"
+msgstr "Комплектът за персонализация на Фердинанд ще бъде наличен само за по-малко от 1 ден, но декалите остават ваши!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level4"
+msgstr "Комплектът за персонализация на Чафи ще бъде наличен само за по-малко от 1 ден, но двуизмерния стил остава ваш!"
+
+msgid "bundlePurchaseDialog/content/customization/description/lastDay/level5"
+msgstr "Комплектът за персонализация на Фердинанд ще бъде наличен само за по-малко от 1 ден, но другите екстри остават ваши!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level1"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level1"
+msgstr[0] "?empty?"
+msgstr[1] "?empty?"
+msgstr[2] "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/description/level2"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level2"
+msgstr[0] "Комплектът за персонализация на Фердинанд ще бъде наличен само за {{daysCount}} ден, но надписите остават ваши!"
+msgstr[1] "Комплектът за персонализация на Фердинанд ще бъде наличен само за {{daysCount}} дни, но надписите остават ваши!"
+msgstr[2] "Комплектът за персонализация на Фердинанд ще бъде наличен само за {{daysCount}} дни, но надписите остават ваши!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level3"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level3"
+msgstr[0] "Комплектът за персонализация на Фердинанд ще бъде наличен само за {{daysCount}} ден, но декалите остават ваши!"
+msgstr[1] "Комплектът за персонализация на Фердинанд ще бъде наличен само за {{daysCount}} дни, но декалите остават ваши!"
+msgstr[2] "Комплектът за персонализация на Фердинанд ще бъде наличен само за {{daysCount}} дни, но декалите остават ваши!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level4"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level4"
+msgstr[0] "Комплектът за персонализация на Фердинанд ще бъде наличен само за {{daysCount}} ден, но двуизмерния стил остава ваш!"
+msgstr[1] "Комплектът за персонализация на Фердинанд ще бъде наличен само за {{daysCount}} дни, но двуизмерния стил остава ваш!"
+msgstr[2] "Комплектът за персонализация на Фердинанд ще бъде наличен само за {{daysCount}} дни, но двуизмерния стил остава ваш!"
+
+msgid "bundlePurchaseDialog/content/customization/description/level5"
+msgid_plural "bundlePurchaseDialog/content/customization/description/level5"
+msgstr[0] "Комплектът за персонализация на Фердинанд ще бъде наличен само за {{daysCount}} ден, но другите екстри остават ваши!"
+msgstr[1] "Комплектът за персонализация на Фердинанд ще бъде наличен само за {{daysCount}} дни, но другите екстри остават ваши!"
+msgstr[2] "Комплектът за персонализация на Фердинанд ще бъде наличен само за {{daysCount}} дни, но другите екстри остават ваши!"
+
+msgid "bundlePurchaseDialog/content/customization/title/level1"
+msgstr "?empty?"
+
+msgid "bundlePurchaseDialog/content/customization/title/level2"
+msgstr "Разширен набор за персонализация и {{amount}} надписи"
+
+msgid "bundlePurchaseDialog/content/customization/title/level3"
+msgstr "Отличен комплект за персонализация и {{amount}} декали"
+
+msgid "bundlePurchaseDialog/content/customization/title/level4"
+msgstr "Страхотен комплект за персонализация и двуизмерен стил"
+
+msgid "bundlePurchaseDialog/content/customization/title/level5"
+msgstr "Превъзходен комплект за персонализация, комплект триизмерни приставки, двуизмерен стил и още!"
+
+msgid "bundlePurchaseDialog/content/label"
+msgstr "Този чувал е активен."
+
+msgid "bundlePurchaseDialog/content/rewards/title/level1"
+msgstr "От основния чувал ще се падне един от следните предмети:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level2"
+msgstr "От всеки подобрен чувал ще се падне един от следните предмети:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level3"
+msgstr "От всеки отличен чувал ще се падне един от следните предмети:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level4"
+msgstr "От всеки невероятен чувал ще се падне един от следните предмети:"
+
+msgid "bundlePurchaseDialog/content/rewards/title/level5"
+msgstr "От всеки превъзходен чувал ще се падне един от следните предмети:"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level1"
+msgstr "Основен пакет"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level2"
+msgstr "Добър пакет"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level3"
+msgstr "Отличен пакет"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level4"
+msgstr "Невероятен пакет"
+
+msgid "bundlePurchaseDialog/logo/subtitle/level5"
+msgstr "Превъзходен пакет"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level3"
+msgstr "Купете Добър пакет, за да отключите Отличен пакет."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level4"
+msgstr "Купете Отличен пакет, за да отключите Невероятен пакет."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/body/level5"
+msgstr "Купете Страхотен пакет, за да отключите Превъзходен пакет."
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level3"
+msgstr "Купете Добър пакет"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level4"
+msgstr "Купете Отличен пакет"
+
+msgid "bundlePurchaseDialog/purchase/tooltip/locked/header/level5"
+msgstr "Купете Страхотен пакет"
+
+msgid "celebrityChallenge/backLabel"
+msgstr "КЪМ ЗАДАЧИТЕ"
+
+msgid "celebrityGuestQuest/confirm/acceptButtonText"
+msgstr "Купи"
+
+msgid "celebrityGuestQuest/confirm/cancelButtonText"
+msgstr "Отмени"
+
+msgid "celebrityGuestQuest/confirm/content"
+msgstr "Закупуване на артикула %(questId)s?"
+
+msgid "celebrityGuestQuest/confirm/price"
+msgstr "Цена:"
+
+msgid "challenge/celebrityAnimation/button"
+msgstr "Към задачите"
+
+msgid "challenge/dialogs/discount/apply"
+msgstr "Приложи"
+
+msgid "challenge/dialogs/discount/reject"
+msgstr "Отмени"
+
+msgid "challenge/dialogs/discount/text"
+msgstr "Приложи {{@ style (color $color)}}{{percent}} % отстъпка в кредити{{/}} за {{vehicleIcon}} {{vehicleName}}?"
+
+msgid "challengeTokenTooltip/description_1/ho_mastery_challenge_token"
+msgstr "Дава се за завършване на {{@ style (color $color)}}двете{{/}} мисии от етапите на предизвикателството на Новогодишно настъпление."
+
+msgid "challengeTokenTooltip/description_1/ho_simple_challenge_token"
+msgstr "Дава се за завършване на {{@ style (color $color)}}една{{/}} от двете мисии в предизвикателството на Новогодишно настъпление."
+
+msgid "challengeTokenTooltip/description_2/ho_mastery_challenge_token"
+msgstr "Съберете {{missionsAmount}}, за да овладеете предизвикателството на Новогодишно настъпление!"
+
+msgid "challengeTokenTooltip/description_2/ho_simple_challenge_token"
+msgstr "Събирайте, за да преминете през предизвикателството на Новогодишно настъпление."
+
+msgid "challengeTokenTooltip/title/ho_mastery_challenge_token"
+msgstr "Печат за майсторство"
+
+msgid "challengeTokenTooltip/title/ho_simple_challenge_token"
+msgstr "Печат за предизвикателство"
+
+msgid "collectedResourceRewardScreen/button/accept"
+msgstr "Тъй вярно!"
+
+msgid "collectedResourceRewardScreen/button/toStyle"
+msgstr "Към стила"
+
+msgid "collectedResourceRewardScreen/header/subtitle/multiReward"
+msgstr "Награди, получени за събиране на ресурси от най-добрите приятели"
+
+msgid "collectedResourceRewardScreen/header/subtitle/singleReward"
+msgstr "Награда, получена за събиране на ресурси от най-добрите приятели %(whiteSpanish_Open)s%(numberOfRewards)s пъти%(whiteSpanish_Close)s"
+
+msgid "collectedResourceRewardScreen/header/title"
+msgstr "ПОЗДРАВЛЕНИЯ!"
+
+msgid "collectedResourceRewardScreen/stylePreview/backLabel"
+msgstr "КЪМ НАГРАДИТЕ"
+
+msgid "common/dashes"
+msgstr "- - -"
+
+msgid "common/resources"
+msgid_plural "plural/common/resources"
+msgstr[0] "%(amount)s ресурс"
+msgstr[1] "%(amount)s ресурса"
+msgstr[2] "%(amount)s ресурса"
+
+msgid "customizationObject/marker/nonUpgradable"
+msgstr "!"
+
+msgid "customizationObjectTooltip/conjunction"
+msgstr "и"
+
+msgid "customizationObjectTooltip/costToUpgrade"
+msgstr "Необходимо за {{@ style (color $color)}} ниво {{level}}{{/}}: {{cost}}"
+
+msgid "customizationObjectTooltip/description/finished/Fair"
+msgstr "Достигнахте максималното ниво на панаира."
+
+msgid "customizationObjectTooltip/description/finished/Fir"
+msgstr "Достигнахте максималното ниво на коледната елха."
+
+msgid "customizationObjectTooltip/description/finished/Installation"
+msgstr "Достигнахте максималното ниво на инсталацията."
+
+msgid "customizationObjectTooltip/description/headquartersChallenge"
+msgstr "Влезте в щаба, изпълнете мисиите и Задачите на Стив и получете награди.\n\nЩе получите икономически бонуси за изпълнение на Задачите на Стив."
+
+msgid "customizationObjectTooltip/description/progress/Fair"
+msgstr "Подобрете Панаира, за да увеличите нивото на празничната атмосфера. За всяко достигнато ново ниво на Панаира ще отключите нови слотове на Панаира и ще получите украси във всеки от тях."
+
+msgid "customizationObjectTooltip/description/progress/Fir"
+msgstr "Подобрете Елхата, за да увеличите нивото на празничната атмосфера. За всяко достигнато ново ниво на Елхата ще отключите нови слотове на Елхата и ще получите украси във всеки от тях (с изключение на слотовете за цветове)."
+
+msgid "customizationObjectTooltip/description/progress/Installation"
+msgstr "Подобрете Инсталацията, за да увеличите нивото на празничната атмосфера. За всяко достигнато ново ниво на Инсталацията ще отключите нови слотове на Инсталацията и ще получите украси във всеки от тях."
+
+msgid "customizationObjectTooltip/description/resources/default"
+msgstr "Използвайте ресурси, за да изпълните задачи, да повишите нивата на коледната елха, инсталацията и панаира, както и да извършвате други действия.{{br}}Можете да събирате {{@ style (color $color)}} {{collectAmount}} ресурси {{/}}от всеки вид веднъж на ден.{{br}}Ако пропуснете един или повече дни, ще можете да съберете {{@ style (color $color)}} {{collectAmountExtra}} ресурса{{/}} от всеки вид. Ресурсите се компенсират само за {{@ style (color $color)}}един {{/}}пропуснат ден."
+
+msgid "customizationObjectTooltip/description/resources/finished"
+msgstr "Събрали сте всички ресурси, достъпни в селото тази година!{{br}}Вижте другите начини за получаване на още ресурси."
+
+msgid "customizationObjectTooltip/objectName/Fair"
+msgstr "Панаир"
+
+msgid "customizationObjectTooltip/objectName/Fir"
+msgstr "Елха"
+
+msgid "customizationObjectTooltip/objectName/Installation"
+msgstr "Инсталация"
+
+msgid "customizationObjectTooltip/objectName/Resources"
+msgstr "Ресурси"
+
+msgid "customizationObjectTooltip/objectName/headquartersChallenge"
+msgstr "Щаб"
+
+msgid "customizationObjectTooltip/objectStatus/headquartersChallenge"
+msgstr "Резиденцията на Стив"
+
+msgid "customizationObjectTooltip/objectStatus/initial"
+msgstr "Нивото не е достигнато."
+
+msgid "customizationObjectTooltip/objectStatus/progress"
+msgstr "Ниво %(currentLvl)s от %(maxLvl)s"
+
+msgid "customizationObjectTooltip/objectStatus/resources/available"
+msgstr "Налично за вземане"
+
+msgid "customizationObjectTooltip/objectStatus/resources/collected"
+msgstr "Събрани"
+
+msgid "customizations/inscription"
+msgstr "Надпис \"%(name)s\""
+
+msgid "customizations/projectionDecal"
+msgstr "Декал \"%(name)s\""
+
+msgid "customizations/style"
+msgstr "Двуизмерен стил \"%(name)s\""
+
+msgid "dailyQuests/info/buttons/submit"
+msgstr "Тъй вярно!"
+
+msgid "dailyQuests/info/description"
+msgstr "По време на Новогодишно настъпление ще получите {{@ style (color $color)}}произволни {{/}}{{@ style (color $color)}}ресурси {{/}}{{@ style (color $color)}}за събитие {{/}}за изпълнение на стандартни и бонус ежедневни мисии, в допълнение към други награди. Една стандартна мисия ще бъде фиксирана и достъпна за изпълнение всеки ден."
+
+msgid "dailyQuests/info/title"
+msgstr "Произволни ресурси за ежедневни мисии"
+
+msgid "decorationTypes/air_balloon"
+msgstr "Балони с нагорещен въздух"
+
+msgid "decorationTypes/attraction"
+msgstr "Атракцион"
+
+msgid "decorationTypes/ball"
+msgstr "Висулка"
+
+msgid "decorationTypes/bridge"
+msgstr "Гранд Виадукт"
+
+msgid "decorationTypes/castle"
+msgstr "Небелбург"
+
+msgid "decorationTypes/color_fir"
+msgstr "Цвят"
+
+msgid "decorationTypes/exposition"
+msgstr "Науки и технологии"
+
+msgid "decorationTypes/ferris_wheel"
+msgstr "Виенско колело"
+
+msgid "decorationTypes/floor"
+msgstr "Подарък"
+
+msgid "decorationTypes/garland_fair"
+msgstr "Гирлянда: панаир"
+
+msgid "decorationTypes/garland_fir"
+msgstr "Гирлянда: елха"
+
+msgid "decorationTypes/garland_installation"
+msgstr "Гирлянда: инсталация"
+
+msgid "decorationTypes/gift"
+msgstr "Подложка под елхата"
+
+msgid "decorationTypes/ground_light"
+msgstr "Малко осветление"
+
+msgid "decorationTypes/hanging"
+msgstr "Висулка"
+
+msgid "decorationTypes/house_decoration"
+msgstr "Къща"
+
+msgid "decorationTypes/house_lamp"
+msgstr "Малко осветление"
+
+msgid "decorationTypes/kiosk"
+msgstr "Сергия"
+
+msgid "decorationTypes/kitchen"
+msgstr "Кухня"
+
+msgid "decorationTypes/pavilion"
+msgstr "Беседка"
+
+msgid "decorationTypes/pyro"
+msgstr "Пиротехника"
+
+msgid "decorationTypes/random"
+msgstr "Случаен вид украса"
+
+msgid "decorationTypes/sack_owner_bowl"
+msgstr "Котешка купичка"
+
+msgid "decorationTypes/sack_owner_hat"
+msgstr "Котешка шапка"
+
+msgid "decorationTypes/sack_owner_house"
+msgstr "Котешко легло"
+
+msgid "decorationTypes/sack_owner_toy"
+msgstr "Котешка играчка"
+
+msgid "decorationTypes/sculpture"
+msgstr "Скулптура"
+
+msgid "decorationTypes/sculpture_light"
+msgstr "Осветление на скулптура"
+
+msgid "decorationTypes/snow_item"
+msgstr "Снежна скулптура"
+
+msgid "decorationTypes/snowman"
+msgstr "Снежен човек"
+
+msgid "decorationTypes/street_garland"
+msgstr "Външни гирлянди"
+
+msgid "decorationTypes/table"
+msgstr "Маса"
+
+msgid "decorationTypes/top"
+msgstr "Връх"
+
+msgid "decorationTypes/typeDisplay/ball"
+msgstr "ВИСУЛКА"
+
+msgid "decorationTypes/typeDisplay/floor"
+msgstr "ПОДЛОЖКА ПОД ЕЛХАТА"
+
+msgid "decorationTypes/typeDisplay/garland_fir"
+msgstr "ГИРЛЯНДА"
+
+msgid "decorationTypes/typeDisplay/ground_light"
+msgstr "МАЛКО ОСВЕТЛЕНИЕ"
+
+msgid "decorationTypes/typeDisplay/kitchen"
+msgstr "КУХНЯ"
+
+msgid "decorationTypes/typeDisplay/random"
+msgstr "Произволен"
+
+msgid "decorationTypes/typeDisplay/sculpture"
+msgstr "СКУЛПТУРА"
+
+msgid "decorationTypes/typeDisplay/sculpture_light"
+msgstr "ОСВЕТЛЕНИЕ ЗА СКУЛПТУРА"
+
+msgid "decorationTypes/typeDisplay/table"
+msgstr "МАСА"
+
+msgid "decorationTypes/typeDisplay/top"
+msgstr "ВРЪХ"
+
+msgid "decorationTypes/typeDisplay/trees"
+msgstr "ВЪНШНА ГИРЛЯНДА"
+
+msgid "decorations/tooltip/color_fir"
+msgstr "Цветовете не влияят на нивото на празничната атмосфера."
+
+msgid "decorations/tooltip/notaffect"
+msgstr "Цветовете не влияят на нивото на празничната атмосфера."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_1"
+msgstr "За да отключите този артикул, купете Добър пакет."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_2"
+msgstr "За да отключите този артикул, купете Отличния пакет."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_3"
+msgstr "За да отключите този артикул, купете Страхотния пакет."
+
+msgid "decorations/tooltip/sackDecoration/locked/description/sack_4"
+msgstr "За да отключите този артикул, купете Превъзходния пакет."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/base"
+msgid_plural "plural/decorations/tooltip/sackDecoration/rented/description/base"
+msgstr[0] "Този нает артикул ще бъде наличен за {{@ style (color $color)}} {{daysCount}} д.{{/}}, след което ще бъде премахнат от вашия акаунт без компенсация."
+msgstr[1] "Този нает артикул ще бъде наличен за {{@ style (color $color)}} {{daysCount}} д.{{/}}, след което ще бъде премахнат от вашия акаунт без компенсация."
+msgstr[2] "Този нает артикул ще бъде наличен за {{@ style (color $color)}} {{daysCount}} д.{{/}}, след което ще бъде премахнат от вашия акаунт без компенсация."
+
+msgid "decorations/tooltip/sackDecoration/rented/description/lastDay"
+msgstr "Този нает артикул ще бъде наличен за {{@ style (color $color)}}по-малко от 1 д.{{/}}, след което ще бъде премахнат от вашия акаунт без компенсация."
+
+msgid "decorations/tooltip/sackDecoration/subtitle"
+msgstr "%(decorationType)s от %(setName)s"
+
+msgid "decorations/tooltip/source/adventCalendar"
+msgstr "Получава се от Празничния календар."
+
+msgid "decorations/tooltip/source/bigBoxes"
+msgstr "Получава се от големи кутии."
+
+msgid "decorations/tooltip/source/customizationObject/Fair"
+msgstr "Получава се от подобрения на Панаира."
+
+msgid "decorations/tooltip/source/customizationObject/Fir"
+msgstr "Получава се от подобрения на Елхата."
+
+msgid "decorations/tooltip/source/customizationObject/Installation"
+msgstr "Получава се от подобрения на Инсталацията."
+
+msgid "decorations/tooltip/source/guest"
+msgstr "Получава се за изпълнение на определени задачи на Стив."
+
+msgid "decorations/tooltip/source/sackOwner"
+msgstr "Получава се от чували на Фердинанд."
+
+msgid "decorations/tooltip/unavailable/description/adventCalendar"
+msgstr "Може да се падне от Празничния календар."
+
+msgid "decorations/tooltip/unavailable/description/bigBoxes"
+msgstr "Може да се падне от големи кутии и да се постави във всички съответни слотове."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/adventCalendar"
+msgstr "Този цвят може да се падне от Празничния календар."
+
+msgid "decorations/tooltip/unavailable/description/colorFir/bigBoxes"
+msgstr "Цветове за елхата можете да получите от големи кутии."
+
+msgid "decorations/tooltip/unavailable/description/fair"
+msgstr "Увеличете нивото на Зоната за декорация, за да отключите нови слотове и да получите украси от съответната група. Използвайте чист изумруд, за да подобрите Панаира."
+
+msgid "decorations/tooltip/unavailable/description/fir"
+msgstr "Увеличете нивото на Зоната за декорация, за да отключите нови слотове и да получите украси от съответната група, с изключение на цветовете. Използвайте планински кристал, за да подобрите Елхата."
+
+msgid "decorations/tooltip/unavailable/description/guest"
+msgstr "Може да се получи за изпълнение на определени Задачи на Стив."
+
+msgid "decorations/tooltip/unavailable/description/installation"
+msgstr "Увеличете нивото на Зоната за декорация, за да отключите нови слотове и да получите украси от съответната група. Използвайте планински кристал и чист изумруд, за да подобрите Инсталацията."
+
+msgid "decorations/tooltip/unavailable/description/sackOwner"
+msgstr "Може да се падне от чувалите на Фердинанд."
+
+msgid "decorations/tooltip/unavailable/specific/title"
+msgstr "Временно недостъпно %(toyName)s"
+
+msgid "decorations/tooltip/unavailable/title"
+msgstr "Украсата е временно недостъпна"
+
+msgid "dialog/purchase/button/buy"
+msgstr "Купи"
+
+msgid "dialog/purchase/button/notEnoughCredits"
+msgstr "Вземете повече кредити"
+
+msgid "dialog/purchase/button/notEnoughGold"
+msgstr "Вземете повече злато"
+
+msgid "dialog/purchase/tooltip/unavailable/body"
+msgstr "Закупуването е временно недостъпно поради технически причини. Опитайте отново по-късно."
+
+msgid "dialog/purchase/tooltip/unavailable/header"
+msgstr "Закупуването е временно недостъпно"
+
+msgid "economicBonus/bonusName/creditsFactor"
+msgstr "към кредитите"
+
+msgid "economicBonus/bonusName/freeXPFactor"
+msgstr "към свободния опит"
+
+msgid "economicBonus/bonusName/tankmenXPFactor"
+msgstr "към опита на екипажа"
+
+msgid "economicBonus/bonusName/xpFactor"
+msgstr "към бойния опит"
+
+msgid "economicBonusPopover/permanentBonus/title"
+msgstr "Непрекъснат бонус"
+
+msgid "economicBonusPopover/selectableBonus/title"
+msgstr "Избираеми бонуси"
+
+msgid "economicBonuswidget/label/default"
+msgstr "КЪМ ЗАДАЧИТЕ"
+
+msgid "entryPointBannerTooltip/atmosphere/inProgress/description"
+msgstr "Повишете нивото на празничната атмосфера в селото си, за да получите ценни награди."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/description"
+msgstr "Повишете нивото на празничната атмосфера в селото си, за да получите ценни награди."
+
+msgid "entryPointBannerTooltip/atmosphere/intro/title"
+msgstr "Празнична атмосфера"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/description"
+msgstr "Продължавайте да изпълнявате мисиите от Новогодишно настъпление за още повече награди!"
+
+msgid "entryPointBannerTooltip/atmosphere/maxed/title"
+msgstr "Максимално празнична атмосфера"
+
+msgid "entryPointBannerTooltip/description"
+msgstr "Изпълнявайте мисиите от Новогодишно настъпление, събирайте ресурси и повишавайте нивото на празничната атмосфера в селцето си, за да получите ценни награди, валута за събитието и ежедневни бонуси. Можете да събирате ресурси в своето селце и в селата на най-добрите си приятели, да ги печелите чрез ежедневни мисии или да ги получавате от големи кутии."
+
+msgid "entryPointBannerTooltip/timerLabel"
+msgstr "Събитието е налично за"
+
+msgid "entryPointBannerTooltip/title"
+msgstr "Новогодишно настъпление"
+
+msgid "friends/backLabel"
+msgstr "КЪМ СПИСЪКА С ПРИЯТЕЛИ"
+
+msgid "friends/card/collect"
+msgstr "Събирайте ресурси от приятел"
+
+msgid "friends/card/empty/available"
+msgstr "Отбележете най-добрия си приятел със звезда."
+
+msgid "friends/card/empty/cooldown"
+msgstr "След като таймерът спре, ще можете да добавяте приятели към Най-добри приятели."
+
+msgid "friends/card/empty/promo/description"
+msgstr "Можете да събирате до %(value)s ресурси от всеки тип от техните села всеки ден."
+
+msgid "friends/card/empty/promo/title"
+msgstr "Добавете още приятели!"
+
+msgid "friends/card/moveToHangar"
+msgstr "Отиди в селото на приятел"
+
+msgid "friends/card/resourcesCollected"
+msgstr "Събрани ресурси от ваш приятел"
+
+msgid "friends/card/visited"
+msgstr "Брой техни посещения във вашето село"
+
+msgid "friends/failure/message"
+msgstr "Грешка при актуализиране на списъка със селата на вашите приятели. Моля, влезте отново в този раздел или опитайте да проверите отново по-късно, ако тази грешка продължава."
+
+msgid "friends/failure/title"
+msgstr "Грешка при актуализиране на списък"
+
+msgid "friends/glade/welcomeText"
+msgstr "Добре дошли в {{@ style (color $color)}}селото на {{friendName}}{{/}}: {{@ style (color $color)}} {{hangarName}} {{/}}"
+
+msgid "friends/header/best"
+msgstr "Най-добри приятели: {{counter}} {{infoIcon}}"
+
+msgid "friends/header/bestCounter"
+msgstr "{{current}} / {{total}}"
+
+msgid "friends/header/friends"
+msgstr "Приятели: {{amount}}"
+
+msgid "friends/hint"
+msgstr "Отбележете най-добрите си приятели с {{icon}}. Можете да събирате ресурси от всеки от тях веднъж дневно и приятелят няма да загуби нищо. Списъкът с най-добри приятели може да се променя."
+
+msgid "friends/info/banner"
+msgstr "Показват се само приятели, които са избрали име на селото си и участват в събитието \"Новогодишно настъпление 2027\". Актуализирането на вашия списък с приятели може да отнеме до 30 минути."
+
+msgid "friends/loading/message"
+msgstr "Актуализиране на списъка с приятели..."
+
+msgid "friends/noFriends/subtitle/battle"
+msgstr "Ако ви е харесало да играете с играч, можете да го добавите към вашия списък с приятели на екрана с резултати от битката."
+
+msgid "friends/noFriends/subtitle/clan"
+msgstr "Можете да намерите съмишленици в клана, които да добавите към списъка си с приятели."
+
+msgid "friends/noFriends/subtitle/common"
+msgstr "Приятелите ще ви помогнат да съберете до %(value)s ресурса от всеки тип всеки ден."
+
+msgid "friends/noFriends/subtitle/platoon"
+msgstr "Ако обичате да играете във взвод с друг играч, можете да го добавите към списъка си с приятели, за да поддържате връзка."
+
+msgid "friends/noFriends/subtitle/social"
+msgstr "Можете да добавите играч към вашия списък с приятели, като потърсите неговото име в играта. Имената могат да бъдат намерени в социалните мрежи или форуми."
+
+msgid "friends/noFriends/title/battle"
+msgstr "На екрана с резултати от битката"
+
+msgid "friends/noFriends/title/clan"
+msgstr "В кланове"
+
+msgid "friends/noFriends/title/common"
+msgstr "Открийте приятелите си!"
+
+msgid "friends/noFriends/title/platoon"
+msgstr "Във взводове"
+
+msgid "friends/noFriends/title/social"
+msgstr "От социални мрежи"
+
+msgid "friends/search/backToList"
+msgstr "Обратно в списъка"
+
+msgid "friends/search/found"
+msgstr "Намерено: {{count}}"
+
+msgid "friends/search/notFound"
+msgstr "Не е намерен приятел с това име."
+
+msgid "friends/search/placeholder"
+msgstr "Потърси приятел"
+
+msgid "friends/title"
+msgstr "Събирайте ресурси от селцата на приятелите си"
+
+msgid "friends/tooltip/clear"
+msgstr "Изчисти"
+
+msgid "friends/tooltip/search"
+msgstr "Търси"
+
+msgid "friends/tooltips/commonInfo/bestFriends"
+msgstr "Можете да събирате допълнителни ресурси от всеки от най-добрите си приятели веднъж дневно.\n\nТова няма да намали броя на ресурсите, които вашите приятели могат да събират. Вашият списък с най-добри приятели може да бъде променен."
+
+msgid "friends/tooltips/commonInfo/friends"
+msgstr "Можете да влезете в селата само на приятели, които участват в \"Новогодишното настъпление\".\n\nЗа да участвате в събитието, вашият приятел трябва да влезе в играта и да избере име на своето село."
+
+msgid "friends/tooltips/favorite/disabled/max"
+msgstr "Не можете да маркирате повече от {{@ style (color $color)}} {{count}} приятели.{{/}}Отмаркирайте един от приятелите си, за да маркирате този."
+
+msgid "friends/tooltips/favorite/disabled/thisYear"
+msgstr "Събрахте всички ресурси от селото на този най-добър приятел тази година."
+
+msgid "friends/tooltips/favorite/disabled/until"
+msgstr "Отметката ще може да се премахне след {{timer}}"
+
+msgid "friends/tooltips/favorite/markAsBest"
+msgstr "Отбележете приятел като най-добър приятел."
+
+msgid "friends/tooltips/favorite/removeAsBest"
+msgstr "Премахнете от най-добри приятели."
+
+msgid "friends/tooltips/player/status/inBattle"
+msgstr "В битка"
+
+msgid "friends/tooltips/player/status/offline"
+msgstr "Не е на линия"
+
+msgid "friends/tooltips/player/status/online"
+msgstr "На линия"
+
+msgid "friends/tooltips/player/status/withServer"
+msgstr "%(status)s %(serverName)s"
+
+msgid "friends/tooltips/resources/unavailable/until"
+msgstr "Можете да съберете повече ресурси от селото на този приятел след {{timer}}"
+
+msgid "friendsChallenge/challengeName/guest_A"
+msgstr "Задачите на\nСтив"
+
+msgid "friendsChallenge/challengeName/tournament"
+msgstr "Предизвикателство на\nНовогодишно настъпление"
+
+msgid "friendsChallenge/title"
+msgstr "{{@ style (color $color)}} Напредък на {{friendName}}{{/}} в събитието"
+
+msgid "giftMachine/arrow/goToBuyTokens"
+msgstr "ВЗЕМЕТЕ\nЖЕТОНИ"
+
+msgid "giftMachine/arrow/goToGiftMachine"
+msgstr "ИЗПОЛЗВАЙТЕ\nЖЕТОНИ"
+
+msgid "giftMachine/buyTokensBlock/button"
+msgstr "Към покупка"
+
+msgid "giftMachine/buyTokensBlock/description"
+msgstr "Има много различни видове подаръци. Късмет!"
+
+msgid "giftMachine/buyTokensBlock/resourcesTitle"
+msgstr "КУПИ С"
+
+msgid "giftMachine/buyTokensBlock/title"
+msgstr "ПОВЕЧЕ ЖЕТОНИ, ПОВЕЧЕ ПОДАРЪЦИ!"
+
+msgid "giftMachine/error"
+msgstr "Грешка"
+
+msgid "giftMachine/errorType"
+msgstr "Грешка при завършване на операцията."
+
+msgid "giftMachine/hint"
+msgstr "Щракнете два пъти върху червения бутон или натиснете два пъти SPACE, за да пропуснете анимацията."
+
+msgid "giftMachine/idleAnimation/gifts"
+msgstr "Получете подаръци"
+
+msgid "giftMachine/idleAnimation/tokens"
+msgstr "Спечелете жетони"
+
+msgid "giftMachine/idleAnimationWithCoins/button"
+msgstr "Щракнете върху кръглия червен бутон"
+
+msgid "giftMachine/purchaseUnavailable/conditions/button"
+msgstr "КЪМ ЗАДАЧИТЕ"
+
+msgid "giftMachine/purchaseUnavailable/conditions/challengeCompetedGuest"
+msgstr "Изпълнете всички задачи на Стив"
+
+msgid "giftMachine/purchaseUnavailable/conditions/maxAtmosphereLevel"
+msgstr "Достигнете Празнична атмосфера ниво&nbsp;{level}"
+
+msgid "giftMachine/purchaseUnavailable/conditions/title"
+msgstr "УСЛОВИЯ ЗА КУПУВАНЕ НА ЖЕТОНИ"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/button"
+msgstr "КЪМ СЕЛОТО"
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/description"
+msgstr "Можете да получите жетони като награда за завършване на мисиите на празничното предизвикателство и повишаване на нивата на празничната атмосфера в селото ви."
+
+msgid "giftMachine/purchaseUnavailable/infoBlock/title"
+msgstr "ВЗЕМЕТЕ ЖЕТОНИ КАТО НАГРАДА"
+
+msgid "giftMachine/rentBattles"
+msgstr "{{clockIcon}} Битки под наем: {{battles}}"
+
+msgid "giftMachine/rentDays"
+msgstr "{{clockIcon}} Дни под наем: {{days}}"
+
+msgid "giftMachine/retry"
+msgstr "Щракнете отново върху кръглия червен бутон."
+
+msgid "giftMachine/vehiclePreview/button/continueText"
+msgstr "Продължи"
+
+msgid "giftMachine/vehiclePreview/button/goToHangar"
+msgstr "Обратно в Парка"
+
+msgid "giftMachine/vehiclePreview/button/lookInHangar"
+msgstr "Покажи в Парка"
+
+msgid "giftMachine/vehiclePreview/rentBattles"
+msgstr "%(clockIcon)s Битки под наем: %(days)s"
+
+msgid "giftMachine/vehiclePreview/rentDays"
+msgstr "%(clockIcon)s Дни под наем: %(days)s"
+
+msgid "giftMachineLootlistView/description"
+msgstr "Всеки {{icon}} {{@ style (color $color)}}жетон{{/}} може да ви даде един от тези елементи със следната вероятност:"
+
+msgid "giftMachineToken/tooltip/description"
+msgstr "Използвайте жетони, за да активирате терминала с подаръци. Ще получавате по един подарък на жетон."
+
+msgid "giftMachineToken/tooltip/footerText"
+msgstr "Можете да получите жетони като награда за завършване на мисиите на празничното предизвикателство и повишаване на нивата на празничната атмосфера в селото ви."
+
+msgid "giftMachineToken/tooltip/label"
+msgstr "Налични жетони"
+
+msgid "giftMachineToken/tooltip/title"
+msgstr "Жетон за терминала с подаръци"
+
+msgid "giftMachineTokenPurchaseDialog/button/accept"
+msgstr "Купи"
+
+msgid "giftMachineTokenPurchaseDialog/button/cancel"
+msgstr "Отмени"
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/description"
+msgstr "Закупуването е временно недостъпно поради технически причини. Опитайте отново по-късно."
+
+msgid "giftMachineTokenPurchaseDialog/button/disabledTooltip/title"
+msgstr "Закупуването е временно недостъпно"
+
+msgid "giftMachineTokenPurchaseDialog/button/purchasing"
+msgstr "Покупка..."
+
+msgid "giftMachineTokenPurchaseDialog/error"
+msgstr "Грешка при купуването. Опитайте пак по-късно."
+
+msgid "giftMachineTokenPurchaseDialog/price"
+msgstr "Цена: {{price}}"
+
+msgid "giftMachineTokenPurchaseDialog/title"
+msgid_plural "plural/giftMachineTokenPurchaseDialog/title"
+msgstr[0] "Купи {{@ style (color $color)}}{{amount}}{{/}} жетон за терминала с подаръци?"
+msgstr[1] "Купи {{@ style (color $color)}}{{amount}}{{/}} жетона за терминала с подаръци?"
+msgstr[2] "Купи {{@ style (color $color)}}{{amount}}{{/}} жетона за терминала с подаръци?"
+
+msgid "guestQuest/description/gift_a_1"
+msgstr "Купете си тези артикули за свободното време и може би ще откриете новото си любимо занимание."
+
+msgid "guestQuest/description/gift_a_10"
+msgstr "Купете този празничен лифт, за да направите своето селце още по-вълшебно."
+
+msgid "guestQuest/description/gift_a_11"
+msgstr "Купете тази рамка за сложна бродерия – идеална за разпускане през зимата."
+
+msgid "guestQuest/description/gift_a_12"
+msgstr "Купете този малък снежен човек като празничен приятел за селото си."
+
+msgid "guestQuest/description/gift_a_13"
+msgstr "Купете тази кутия с изискани детайли, за да допълните всеки тоалет."
+
+msgid "guestQuest/description/gift_a_14"
+msgstr "Купете тази класическа играчка – количка: идеалният малък подарък за празниците."
+
+msgid "guestQuest/description/gift_a_15"
+msgstr "Купете този празничен трамвай, за да направите своето селце още по-вълшебно."
+
+msgid "guestQuest/description/gift_a_16"
+msgstr "Купете си тези класически градски закуски, за да се заредите с енергия за ден, изпълнен с непрестанни приключения."
+
+msgid "guestQuest/description/gift_a_17"
+msgstr "Закупете тези инструменти за скулптиране, за да създавате леденостудени произведения на изкуството."
+
+msgid "guestQuest/description/gift_a_18"
+msgstr "Купете тези празнични светещи гирлянди, за да придадете на своето селце уютно сияние."
+
+msgid "guestQuest/description/gift_a_19"
+msgstr "Купете този комплект за сглобяване, за да си направите собствена празнична миниатюра."
+
+msgid "guestQuest/description/gift_a_2"
+msgstr "Купете това виенско колело за несравними гледки към вашето празнично селце."
+
+msgid "guestQuest/description/gift_a_20"
+msgstr "Купете тази филмова камера, за да запечатате най-запомнящите се моменти от сезона."
+
+msgid "guestQuest/description/gift_a_3"
+msgstr "Вземи си този стендъп комплект и започни да упражняваш най-остроумните си реплики."
+
+msgid "guestQuest/description/gift_a_4"
+msgstr "Купете този комплект водни бои и влезте в чудния свят на изкуството."
+
+msgid "guestQuest/description/gift_a_5"
+msgstr "Снабдете се с тези задължителни за разследването принадлежности, за да стигнете до дъното на всяка мистерия."
+
+msgid "guestQuest/description/gift_a_6"
+msgstr "Купете тези дрехи в ретро стил и персонален аудиоплейър, за да се върнете назад във времето."
+
+msgid "guestQuest/description/gift_a_7"
+msgstr "Купете това влакче играчка, за да дадете пълна пара на своето селце по пътя към празниците."
+
+msgid "guestQuest/description/gift_a_8"
+msgstr "Купете този комплект за химия и се подгответе за експлозивни експерименти."
+
+msgid "guestQuest/description/gift_a_9"
+msgstr "Купете тази кутия с изискани детайли, за да допълните всеки тоалет."
+
+msgid "guestQuest/mainDescriptionCompleted"
+msgstr "Успех! Вашият гост получи скъпоценния предмет."
+
+msgid "guestQuest/rewardItem/gift_a_1"
+msgstr "Хоби материали"
+
+msgid "guestQuest/rewardItem/gift_a_10"
+msgstr "Лифт"
+
+msgid "guestQuest/rewardItem/gift_a_11"
+msgstr "Рамка за бродерия"
+
+msgid "guestQuest/rewardItem/gift_a_12"
+msgstr "Направи си снежен човек"
+
+msgid "guestQuest/rewardItem/gift_a_13"
+msgstr "Последни щрихи"
+
+msgid "guestQuest/rewardItem/gift_a_14"
+msgstr "Количка играчка"
+
+msgid "guestQuest/rewardItem/gift_a_15"
+msgstr "Зимен трамвай"
+
+msgid "guestQuest/rewardItem/gift_a_16"
+msgstr "Градски закуски"
+
+msgid "guestQuest/rewardItem/gift_a_17"
+msgstr "Комплект за ледена скулптура"
+
+msgid "guestQuest/rewardItem/gift_a_18"
+msgstr "Приказни светлини"
+
+msgid "guestQuest/rewardItem/gift_a_19"
+msgstr "Изграждане на миниатюри"
+
+msgid "guestQuest/rewardItem/gift_a_2"
+msgstr "Виенско колело"
+
+msgid "guestQuest/rewardItem/gift_a_20"
+msgstr "Филмова камера"
+
+msgid "guestQuest/rewardItem/gift_a_3"
+msgstr "Стендъп комплект"
+
+msgid "guestQuest/rewardItem/gift_a_4"
+msgstr "Припаси за рисуване"
+
+msgid "guestQuest/rewardItem/gift_a_5"
+msgstr "Предмети на разследващия"
+
+msgid "guestQuest/rewardItem/gift_a_6"
+msgstr "Вещи от старата школа"
+
+msgid "guestQuest/rewardItem/gift_a_7"
+msgstr "Влакче играчка"
+
+msgid "guestQuest/rewardItem/gift_a_8"
+msgstr "Комплект за химия"
+
+msgid "guestQuest/rewardItem/gift_a_9"
+msgstr "Последни щрихи"
+
+msgid "hangarNameDialog/accept"
+msgstr "Запази"
+
+msgid "hangarNameDialog/cancel"
+msgstr "Отмени"
+
+msgid "hangarNameDialog/descriptionNew"
+msgstr "Няма да можете да промените името на вашето село по-късно. Запазване на това име?"
+
+msgid "hangarNameDialog/descriptionOriginal"
+msgstr "Няма да можете да промените името на вашето село по-късно. Запазване на оригиналното име?"
+
+msgid "hangarNameView/changeBtn/label"
+msgstr "Случайно"
+
+msgid "hangarNameView/saveBtn/label"
+msgstr "Запази оригинално"
+
+msgid "hangarNameView/submitBtn/label"
+msgstr "Запази ново"
+
+msgid "hangarNameView/submitBtn/tooltip"
+msgstr "Не сте променили името на селото си"
+
+msgid "hangarNameView/title"
+msgstr "Изберете и запазете ново име за вашето село или запазете оригиналното име. Не можете да промените името по-късно, така че избирайте разумно!"
+
+msgid "hangarNameView/welcome/description"
+msgstr "Това е името на селото ви. Можете да го промените по-късно."
+
+msgid "hangarNameView/welcome/title"
+msgstr "Добре дошли!"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscription"
+msgstr "Надпис \"%(name)s\""
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/inscriptions"
+msgstr "Надписи"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecal"
+msgstr "Декал \"%(name)s\""
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/projectionDecals"
+msgstr "Декали"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/rewards/achievement/label"
+msgstr "Медал \"%(name)s\""
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style"
+msgstr "Двуизмерен стил \"%(name)s\""
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/style_3d"
+msgstr "Триизмерен стил %(name)s"
+
+msgid "holidayOps/celebrityChallenge/rewardScreen/tmanToken"
+msgstr "%(name)s"
+
+msgid "holidayOps/challenge/card/caption/fullMissions"
+msgstr "Пълно завършване"
+
+msgid "holidayOps/challenge/card/caption/oneMission"
+msgstr "Една мисия"
+
+msgid "holidayOps/challenge/card/lessMinute"
+msgstr "По-малко от минута"
+
+msgid "holidayOps/challenge/card/timerDays"
+msgstr "%(days)s д. %(hours)s ч."
+
+msgid "holidayOps/challenge/card/timerHours"
+msgstr "%(hours)s ч. %(minutes)s мин."
+
+msgid "holidayOps/challenge/card/timerMinutes"
+msgstr "%(minutes)s мин."
+
+msgid "holidayOps/challenge/challengeComplete/allReceived"
+msgstr "Всички награди са получени."
+
+msgid "holidayOps/challenge/challengeComplete/andMore"
+msgstr "И още {{count}}"
+
+msgid "holidayOps/challenge/challengeComplete/button"
+msgstr "ДРУГИ НАГРАДИ"
+
+msgid "holidayOps/challenge/challengeComplete/title"
+msgstr "Изберете машина, която да закупите с отстъпка."
+
+msgid "holidayOps/challenge/logo/counterCaption/quest"
+msgstr "ЗАДАЧИ\nИЗПЪЛНЕНИ%(indent)s"
+
+msgid "holidayOps/challenge/logo/description/guestA"
+msgstr "ВСИЧКИ ЗАДАЧИ\nСЕ ИЗПЪЛНЯВАТ ПОСЛЕДОВАТЕЛНО"
+
+msgid "holidayOps/challenge/logo/description/tournament"
+msgstr "ИЗПЪЛНЕТЕ МИСИИ С МАШИНИ НИВО IV ДО XI\nВ СЛУЧАЙНИ БИТКИ."
+
+msgid "holidayOps/challenge/logo/label/guestA"
+msgstr "Задачите"
+
+msgid "holidayOps/challenge/logo/label/tournament"
+msgstr "Новогодишно настъпление"
+
+msgid "holidayOps/challenge/logo/title/guestA"
+msgstr "на Стив"
+
+msgid "holidayOps/challenge/logo/title/tournament"
+msgstr "Предизвикателство"
+
+msgid "holidayOps/challenge/office/description"
+msgstr "Изпълнете задачите, за да съберете целия набор от предмети за вашите гости и чуйте техните завладяващи истории!"
+
+msgid "holidayOps/challenge/office/story"
+msgstr "Невероятната история\nна Стив"
+
+msgid "holidayOps/challenge/office/storyCounter"
+msgstr "{{availableStories}} / {{totalStories}}"
+
+msgid "holidayOps/challenge/office/tooltips/action/body"
+msgstr "Нашият гост определено ще направи нещо с артикула, който му е донесен."
+
+msgid "holidayOps/challenge/office/tooltips/action/header"
+msgstr "Действие"
+
+msgid "holidayOps/challenge/office/tooltips/story/body"
+msgstr "Невероятни истории, които Стив е развълнуван да сподели с вас."
+
+msgid "holidayOps/challenge/office/tooltips/story/header"
+msgstr "История"
+
+msgid "holidayOps/challenge/quests/bonus/active"
+msgstr "Непрекъснат бонус:"
+
+msgid "holidayOps/challenge/quests/bonus/bonus"
+msgstr "{{currentValue}} / {{totalValue}}%"
+
+msgid "holidayOps/challenge/quests/bonus/choice"
+msgstr "Избираеми бонуси:"
+
+msgid "holidayOps/challenge/quests/tooltip/body/walletDisabled"
+msgstr "Закупуването е временно недостъпно поради технически причини. Работим по отстраняването на проблема. Опитайте отново по-късно."
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/creditsFactor"
+msgstr "към кредитите"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/freeXPFactor"
+msgstr "към свободния опит"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/tankmenXPFactor"
+msgstr "към опита на екипажа"
+
+msgid "holidayOps/challenge/quests/tooltip/bonus/xpFactor"
+msgstr "към бойния опит"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/description"
+msgstr "Икономически бонуси за изпълнението на тази задача:"
+
+msgid "holidayOps/challenge/quests/tooltip/economicBonus/title"
+msgstr "Бонуси"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/description"
+msgstr "Максималният бонус за изпълнение на %(questsValue)s задачи на Стив"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_1"
+msgstr "Само два бонуса работят в битка: Бонусът към кредитите е винаги активен, докато вторият бонус към опита трябва да бъде {{@ style (color $color)}}избран ръчно в Парка{{/}}."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_2"
+msgstr "Избраният бонус към опита се прилага за машини от същото ниво като нивото на празничната атмосфера, както и за всички машини от по-ниско ниво. Бонусът не важи за машини под наем и Премиум машини."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/paragraph_3"
+msgstr "На ниво X в Празничната атмосфера, бонусите ще важат и за машини ниво XI."
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/subTitle"
+msgstr "Приложение на бонусите"
+
+msgid "holidayOps/challenge/quests/tooltip/maxBonus/title"
+msgstr "Максимален бонус"
+
+msgid "holidayOps/challenge/quests/tooltip/title/walletDisabled"
+msgstr "Закупуването е временно недостъпно"
+
+msgid "holidayOps/challenge/stories/gift_a_1"
+msgstr "#1: Открий страстта си{{br}}Животът е странно нещо. Просто сме тук, на тази голяма стара скала, и летим през космоса. Всичко това няма особен смисъл, но от нас се очаква да открием някакъв смисъл сред тази лудост.{{br}}И какво правим тогава? Е, точно в това е хубавото. Правим каквото си поискаме. Спортуваме. Рисуваме. Събираме плочи. Гледаме предавания за истински престъпления и управляваме виртуални танкове. Вършим глупости, които нямат никакво значение. Но ако нещо те кара да се чувстваш жив, значи не е глупост.{{br}}Открий това, което те кара да се усмихваш, и му се отдай с цялото си сърце. А, и никога не позволявай на никого да ти казва, че не си в свои води."
+
+msgid "holidayOps/challenge/stories/gift_a_11"
+msgstr "#7: Движете се в ритъма на сезоните{{br}}Понякога сме толкова погълнати от сериозните си човешки грижи, че забравяме за света около нас. Вместо да се движим в ритъма на сезоните, ние се опитваме да ги изпреварим. Опитваме се да вършим хиляди неща едновременно, без дори да спрем, за да си поемем дъх – дори когато навън е студено и тъмно.{{br}}Но какво правят животните през зимата? Те забавят темпото. Остават си у дома и пестят енергията си. Нима това не ни подсказва нещо?{{br}}Не е нужно винаги да бързаме нанякъде. Промяната в темпото може да ви се отрази добре. Пуснете си приятен филм, захванете се с някое уютно хоби, поиграйте малко Новогодишно настъпление. Някои неща могат да почакат до пролетта."
+
+msgid "holidayOps/challenge/stories/gift_a_13"
+msgstr "#8: Запази самообладание{{br}}Не съм голям почитател на супергероите. Не е в мой стил. Но ако има нещо, което бих нарекъл \"суперсила\" в реалния живот, то това е способността да запазиш самообладание, когато всички около теб изпадат в паника. Разбирам – ние сме ирационални същества. Понякога емоциите вземат връх над нас. Но невинаги трябва да е така.{{br}}Следващия път, когато някой изгуби контрол и ти крещи да направиш нещо, просто си поеми дълбоко дъх. Не позволявай неговата паника да стане твоя. Действай със свое собствено темпо. Може да си помислят, че си луд – нека си мислят. Истината е, че ти ще бъдеш най-разумният човек в стаята."
+
+msgid "holidayOps/challenge/stories/gift_a_14"
+msgstr "#9: Изрази себе си{{br}}Винаги съм уважавал хора, които имат собствен стил и вървят по свой собствен път. Онези, които срещаш на улицата и си казваш: \"Ей, това е страхотно!\"{{br}}Машината, която управляваш, също трябва да отразява това. Да бъде отражение на твоята същност. Трябва да казва нещо за това кой си и какви ценности отстояваш. В главата ти кипи толкова много живот! Бъди ексцентричен. Бъди нестандартен. Добави някакъв шеговит елемент към машината си. Изрази себе си по всякакъв възможен начин. Не се извинявай за това, че си такъв, какъвто си.{{br}}Ти преливаш от живот, характер и индивидуалност. Би било истинска загуба да държиш всичко това скрито дълбоко в себе си."
+
+msgid "holidayOps/challenge/stories/gift_a_16"
+msgstr "#10: Помни корените си{{br}}В живота можеш да избираш много неща – приятелите си, работата си, филмите, които гледаш, и игрите, които играеш. Но не можеш да избираш откъде си. И щеш-не щеш, можеш да напуснеш дома си, но домът никога не те напуска напълно.{{br}}Носиш това място със себе си, където и да отидеш. Може да си на другия край на света и изведнъж да попаднеш на дребни, незначителни неща, които ти напомнят за него: ароматът на прясно кафе от някое квартално магазинче, пекарна, в която продават глазирани понички, купчина вестници до павилион на тротоара.{{br}}Където и да се озовеш, не забравяй откъде си тръгнал."
+
+msgid "holidayOps/challenge/stories/gift_a_17"
+msgstr "#11: Създай бъдещето си{{br}}Къде се виждаш след пет години? Знам, ужасен въпрос. От онези, които може да ти зададат на интервю за работа, която дори не си сигурен, че искаш. Но от време на време се налага да се изправиш пред него. Решенията, които вземаме днес, определят какви ще станем в бъдеще.{{br}}Не се вманиачавай в това всичко да бъде перфектно от първия път – само ще се побъркаш. Но послушай някой, който е влизал в ролята на персонажи, направили куп спорни житейски избори: ще ти се наложи да живееш със своето бъдещо \"аз\". Затова по-добре се постарай да превърнеш това бъдещо \"аз\" в някого, с когото се разбираш добре."
+
+msgid "holidayOps/challenge/stories/gift_a_20"
+msgstr "#12: Бъди режисьор на филма на собствения си живот{{br}}Харесваш ли филми? Добре, значи участваш в такъв. Само че в този филм няма сценарий, който да следваш, нито пък монтажист, който да изреже частите, които не харесваш.{{br}}Затова се налага да импровизираш. Няма винаги да бъде красиво или комфортно. Ще се получи смесица от жанрове: малко екшън тук, щипка комедия там. Да се ​​надяваме – и малко романтика.{{br}}Но не забравяй, че ти държиш творческия контрол. Сюжетът става скучен? Вкарай неочакван обрат, насочи нещата в друга посока. Ти командваш парада. Накъдето и да погледнеш, има нов материал. Просто трябва да се възползваш от него."
+
+msgid "holidayOps/challenge/stories/gift_a_3"
+msgstr "#2: Отдай се напълно{{br}}Виж, ако искаш да станеш наистина добър в нещо, трябва леко да се побъркаш по него. Трябва да си обсебен от идеята и да обръщаш сериозно внимание на най-дребните детайли. Смяташ се за бъдещ стендъп комик? Репетирай програмата си, докато не започнеш да я изпълняваш дори насън. Падаш си по танковете? Разгледай \"инспектор на бронята\" и се задълбочи в тънкостите на ъглите на нормализация.{{br}}Казвам го съвсем сериозно (е, почти). Разбира се, всичко трябва да е с мярка. Но именно интересите ти те правят това, което си. Защо тогава да не им се отдадеш напълно? Колкото по-открито и гордо показваш страстите си, толкова повече ще извлечеш от тях."
+
+msgid "holidayOps/challenge/stories/gift_a_5"
+msgstr "#3: Не пропускайте детайлите{{br}}Не на всеки е писано да бъде водещ на предавания за криминални случаи или частен детектив, разследващ неразкрити престъпления отпреди десетилетия. Не ви казвам да грабвате лупа и бележник и да се впускате стремглаво в дебрите на конспиративните теории.{{br}}Но никога не е излишно да подхождате към нещата по-методично. Да забавите темпото и да обърнете малко повече внимание на детайлите, които обикновено подминавате. Да, дори и в разгара на битка. Дръжте очите си отворени и претеглете всички доказателства, преди да правите прибързани заключения. Може дори да се изненадате от това, което ще откриете."
+
+msgid "holidayOps/challenge/stories/gift_a_6"
+msgstr "#4: Останете млади по дух{{br}}Искаме или не, всички остаряваме. Но това, че годините минават, не означава, че трябва да станете старци. Нещата, на които сме се радвали като деца, са толкова важна част от житейската ни история, че би било жалко просто да ги изоставим. Защо да губим връзка с вътрешното си дете?{{br}}Според мен – не бива. Няма възрастова граница за това да бъдеш себе си. Прави това, което обичаш, обличай се както искаш. Върни се към старите си хобита и опитай неща, които никога преди не си пробвал. Не се страхувай, че може да изглеждаш малко нелепо.{{br}}А всеки, който се опитва да ти каже да се държиш според възрастта си – просто го игнорирай. Така или иначе, ти ще се забавляваш много повече от него."
+
+msgid "holidayOps/challenge/stories/gift_a_8"
+msgstr "#5: Никога не спирайте да експериментирате{{br}}Интересно как всички ние сме учени, когато сме деца, нали? Онези домашни комплекти за химия бяха идеалният отдушник за естественото ни любопитство. Какво ще стане, ако смеся това с онова? Какво мога да направя, за да накарам това нещо да експлодира?{{br}}С напредването на възрастта позволяваме на това чувство на възхищение и жажда за знания да изчезнат. Но какво ще стане, ако не го допуснем?{{br}}Не казвам, че трябва да се превърнете в \"луд учен\" и да създадете биотехнологична лаборатория в гаража си. Просто запазете ума си любопитен, а сърцето – отворено. Животът става много по-забавен, когато започнете да възприемате всеки ден като възможност да научите нещо ново."
+
+msgid "holidayOps/challenge/stories/gift_a_9"
+msgstr "#6: Отнасяйте се сериозно към отговорностите си{{br}}Правете това, което обичате – и то често. Но не забравяйте, че, за съжаление, животът не може да бъде само забавления и игри. Има неща, които трябва да държите под контрол, и важни решения, които се налага да вземете.{{br}}Ще установите, че подходящият външен вид помага в това отношение. Елегантен костюм, качествен ръчен часовник. Цвете в ревера за щипка класа. Всичко това ще ви даде увереността, от която се нуждаете, за да се справите с каквото и да ви поднесе животът.{{br}}Просто поддържайте баланс. Бъдете шеговити, играйте игри, наслаждавайте се на простите неща. Но знайте и кога е време да оставите контролера настрана и да станете сериозни."
+
+msgid "holidayOps/challenge/stories/tooltips/unavailable/body"
+msgstr "Изпълнете задачата на Стив, за да отключите историята."
+
+msgid "holidayOps/challenge/temporaryCard/caption"
+msgstr "Следващи награди:"
+
+msgid "holidayOps/challenge/temporaryCard/description"
+msgstr "Всеки ден ще бъде налична нова двойка мисии."
+
+msgid "holidayOps/challenge/temporaryCard/emptyRewards"
+msgstr "Наградите ще бъдат разкрити когато мисиите бъдат достъпни."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/completed"
+msgstr "Изберете машина за изследване ниво {{@ style (color $color)}}{{level}} {{/}}, за да приложите{{@ style (color $color)}}{{discount}} {{/}}отстъпка в кредити."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/discountApplied"
+msgstr "Цената на машината в кредити е намалена с {{@ style (color $color)}}{{discount}}{{/}}."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/description/inProgress"
+msgstr "Изберете машина за изследване ниво {{@ style (color $color)}}{{level}} {{/}}, за да приложите{{@ style (color $color)}}{{discount}} {{/}}отстъпка в кредити."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/selectedVehicle"
+msgstr "Приложената отстъпка е постоянна."
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/completed"
+msgstr "Изберете машина за отстъпка"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/discountApplied"
+msgstr "Приложена отстъпка: {{@ style (color $color)}}{{vehicle}}{{/}}"
+
+msgid "holidayOps/challenge/variadicDiscount/tooltip/title/inProgress"
+msgstr "{{discount}} Отстъпка за машини ниво {{tier}}"
+
+msgid "infoPage/description"
+msgstr "Празничното игрово събитие ще се проведе от {{fromDate}} до {{toDate}}. Събирайте ресурси, за да украсите и подобрите вашето уютно селце, изпълнявайте ежедневни мисии и Задачи от Стив, за да получите редица ценни награди, увеличете вашите икономически бонуси и посетете селцата на вашите приятели."
+
+msgid "infoPage/descriptions/body/kit"
+msgstr "Всяка голяма кутия може да съдържа Премиум машини, триизмерни стилове, триизмерни приставки или други ценни награди. Осигурява ви също злато и ресурси като подарък."
+
+msgid "infoPage/descriptions/body/kitCN"
+msgstr "Всяка голяма кутия може да съдържа Премиум машини, триизмерни стилове, триизмерни приставки или други ценни награди. Големите кутии ви предоставят също и ресурси като подарък и някои други полезни предмети."
+
+msgid "infoPage/descriptions/body/mining"
+msgstr "Печелете ресурси за изпълнение на ежедневни мисии или ги събирайте във вашето село и селата на вашите най-добри приятели. Ресурси могат да се паднат и от големи кутии."
+
+msgid "infoPage/descriptions/body/resource"
+msgstr "Ресурсите могат да се използват за различни цели, включително развитие на вашето село, изпълнение на задачи от гостите ви и получаване на икономически бонуси."
+
+msgid "infoPage/descriptions/title/kit"
+msgstr "Отваряйте големи кутии и получавайте ценни предмети"
+
+msgid "infoPage/descriptions/title/mining"
+msgstr "Вземете ресурси от различни източници"
+
+msgid "infoPage/descriptions/title/resource"
+msgstr "Използвайте празнична валута: ресурси"
+
+msgid "infoPage/toBuy"
+msgstr "Към покупка"
+
+msgid "infoPage/toPortal"
+msgstr "Подробности за събитието"
+
+msgid "levelUpView/actionButton/toEvent"
+msgstr "Отиди на събитието"
+
+msgid "levelUpView/actionButton/toGiftmachine"
+msgstr "Към терминала"
+
+msgid "levelUpView/actionButton/toMarkertplace"
+msgstr "Към магазина"
+
+msgid "levelUpView/actionButton/toRewards"
+msgstr "Към наградите"
+
+msgid "levelUpView/actionButton/toSackOwner"
+msgstr "Към котарака"
+
+msgid "levelUpView/additionalRewards"
+msgstr "Получихте и:"
+
+msgid "levelUpView/congrats/levelUp"
+msgstr "ПРАЗНИЧНАТА АТМОСФЕРА СЕ ПОВИШИ!"
+
+msgid "levelUpView/congrats/maxLevel"
+msgstr "МАКСИМАЛНО НИВО!"
+
+msgid "levelUpView/level"
+msgstr "НИВО %(level)s"
+
+msgid "levelUpView/okButton/default"
+msgstr "Тъй вярно!"
+
+msgid "levelUpView/okButton/level1"
+msgstr "Към Парка"
+
+msgid "levelUpView/restAdditionalRewards"
+msgstr "И още %(count)s"
+
+msgid "levelUpView/rewards/description/primary"
+msgstr "Получен е слот за машина за \"Празничната операция\" ниво {level}"
+
+msgid "levelUpView/rewards/info/marketplace"
+msgstr "Магазинът за новогодишното настъпление е отключен!"
+
+msgid "levelUpView/rewards/info/sackOwner"
+msgstr "Завършете мисиите на Фердинанд, за да спечелите различни награди и купете пакетите на Фердинанд, за да получите още по-добри екстри и специални подаръци за вашия котешки приятел."
+
+msgid "levelUpView/rewards/level"
+msgstr "НИВО %(level)s"
+
+msgid "levelUpView/rewards/sackOwner"
+msgstr "Котаракът Фердинанд"
+
+msgid "levelUpView/rewards/subtitle"
+msgstr "ПОДАРЪЦИ ЗА {{level}}"
+
+msgid "levelUpView/rewards/title"
+msgstr "ПОЗДРАВЛЕНИЯ!"
+
+msgid "levelsRewards/lock/tooltip/description"
+msgstr "Увеличете нивото на празничната атмосфера, като подобрите коледната елха, панаира и инсталацията във вашето село. За да направите това, използвайте ресурси като планински кристал и чист изумруд."
+
+msgid "levelsRewards/lock/tooltip/header"
+msgstr "Нивото на празнична атмосфера не е достигнато"
+
+msgid "levelsRewards/renderer/tankwomanBtn/label"
+msgstr "Новобранец"
+
+msgid "levelsRewards/tankWoman"
+msgstr "Жена член на екипажа"
+
+msgid "levelsRewards/vehiclesBtn/label"
+msgstr "Машини за \"Новогодишно настъпление\""
+
+msgid "lootBoxAutoOpen/reward/customization/label"
+msgstr "%(name)sx%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/label"
+msgstr "x%(quantity)s"
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/body"
+msgstr "Специален статус на акаунта, който ви носи\nповече кредити и опит, както и достъп до\nдопълнителни опции."
+
+msgid "lootBoxAutoOpen/reward/premiumPlus/tooltip/header"
+msgstr "Дни Танков премиум акаунт: %(quantity)s"
+
+msgid "mainView/balance/convertBtn/tooltip/body"
+msgstr "Обменяйте ресурси, за да имате онези, които ви трябват."
+
+msgid "mainView/balance/convertBtn/tooltip/header"
+msgstr "Конвертор на ресурси"
+
+msgid "marketplace/banner"
+msgstr "Няма ограничения за закупуването на комплекти. Разгледайте отново сетове от предишни години и се сдобийте с допълнителни копия на любимите си елементи за персонализация!"
+
+msgid "marketplace/collectionYear/ho18"
+msgstr "2018"
+
+msgid "marketplace/collectionYear/ho19"
+msgstr "2019"
+
+msgid "marketplace/collectionYear/ho20"
+msgstr "2020"
+
+msgid "marketplace/collectionYear/ho21"
+msgstr "2021"
+
+msgid "marketplace/collectionYear/ho22"
+msgstr "2022"
+
+msgid "marketplace/collectionYear/ho23"
+msgstr "2023"
+
+msgid "marketplace/collectionYear/ho24"
+msgstr "2024"
+
+msgid "marketplace/collectionYear/ho25"
+msgstr "2025"
+
+msgid "marketplace/collectionYear/ho26"
+msgstr "2026"
+
+msgid "marketplace/dialogs/buy/title"
+msgstr "Купи %(name)s?"
+
+msgid "marketplace/dialogs/purchase/acceptBtn"
+msgstr "Купи"
+
+msgid "marketplace/dialogs/purchase/cancelBtn"
+msgstr "Отмени"
+
+msgid "marketplace/dialogs/purchase/toPay"
+msgstr "Общо:"
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/body"
+msgstr "Закупуването е временно недостъпно поради технически причини. Опитайте отново по-късно."
+
+msgid "marketplace/dialogs/purchase/tooltips/acceptBtn/header"
+msgstr "Закупуването е временно недостъпно"
+
+msgid "marketplace/kit/button/buy"
+msgstr "Купи"
+
+msgid "marketplace/kit/button/toStyle"
+msgstr "Към стила"
+
+msgid "marketplace/kit/description/Atm"
+msgstr "Награди за повишаване на нивото на празнична атмосфера през %(year)s. Този пакет може да съдържа стил.\n\nПриложената отстъпка за първа покупка зависи от нивото на празнична атмосфера, достигнато в Новогодишно настъпление %(year)s (с изключение на ниво I)."
+
+msgid "marketplace/kit/description/Bro"
+msgstr "Награди за събиране на ресурси в селата на най-добрите приятели през %(year)s. Този пакет може да съдържа стил, декал и надписи.\n\nПриложената отстъпка за първа покупка зависи от броя на наградите, получени по-рано."
+
+msgid "marketplace/kit/description/Cat"
+msgstr "Награди за изпълнение на задачите на Редширския котарак през %(year)s. Този пакет може да съдържа стилове, декали и надписи.\n\nПриложената отстъпка за първа покупка зависи от броя на вече получените награди."
+
+msgid "marketplace/kit/description/Dog"
+msgstr "Награди за отваряне на чувалите на Чафи в Новогодишно настъпление %(year)s. Този пакет може да съдържа двуизмерен стил, декал или надпис.\n\nПриложената отстъпка за първа покупка зависи от броя на наградите, получени по-рано."
+
+msgid "marketplace/kit/description/Gift2"
+msgstr "Награди за събиране на ресурси в селата на най-добрите приятели през %(year)s. Този пакет може да съдържа стил, декал и надписи.\n\nПриложената отстъпка зависи от броя на наградите, получени по-рано."
+
+msgid "marketplace/kit/description/GiftSystem"
+msgstr "Награди за напредъка в Празнична поща%(year)s. Този пакет може да съдържа стилове, декали и надписи.\n\nПриложената отстъпка за първа покупка зависи от броя на наградите, получени по-рано."
+
+msgid "marketplace/kit/description/Surprise"
+msgstr "Награда-изненада в Новогодишно настъпление %(year)s. Съдържа двуизмерен стил."
+
+msgid "marketplace/kit/description/default"
+msgstr "Награди за завършване на Колекция от %(year)s. Този пакет може да съдържа стилове, декали, емблеми и надписи.\n\nПриложената отстъпка за първа покупка зависи от броя на наградите, получени по-рано."
+
+msgid "marketplace/kit/name/Atm_ho23"
+msgstr "Кутия със стилен комплект декорации"
+
+msgid "marketplace/kit/name/Atm_ho24"
+msgstr "Пакет със стил \"Шоколадов подарък\""
+
+msgid "marketplace/kit/name/Atm_ho25"
+msgstr "Пакет със стил \"Много забавно снежно\""
+
+msgid "marketplace/kit/name/Atm_ho26"
+msgstr "Празниците са тук"
+
+msgid "marketplace/kit/name/Bro_ho24"
+msgstr "Пакет със стил \"Обноските правят човека\""
+
+msgid "marketplace/kit/name/Bro_ho25"
+msgstr "Пакет със стил \"От дълбините\""
+
+msgid "marketplace/kit/name/Bro_ho26"
+msgstr "Нощ на игрите"
+
+msgid "marketplace/kit/name/Cat_ho23"
+msgstr "Небрежен пакет в стил с отпечатък на лапа"
+
+msgid "marketplace/kit/name/Cat_ho24"
+msgstr "Пакет със стил \"Коткутия\""
+
+msgid "marketplace/kit/name/Cat_ho25"
+msgstr "Пакет със стил \"Пухче\""
+
+msgid "marketplace/kit/name/Cat_ho26"
+msgstr "Тест с лапа"
+
+msgid "marketplace/kit/name/Christmas_ho19"
+msgstr "Пакет със стил \"Закалено стъкло\""
+
+msgid "marketplace/kit/name/Christmas_ho20"
+msgstr "Пакет със стил \"Броня от коледни бисквити\""
+
+msgid "marketplace/kit/name/Christmas_ho21"
+msgstr "Пакет със стил \"G, FIS, E, D, C, H, A, G\""
+
+msgid "marketplace/kit/name/Christmas_ho22"
+msgstr "Пакет със стил \"Топлоизолирана броня\""
+
+msgid "marketplace/kit/name/Dog_ho24"
+msgstr "Пакет със стил \"На пост\""
+
+msgid "marketplace/kit/name/Dog_ho25"
+msgstr "Пакет със стил \"Добро момче\""
+
+msgid "marketplace/kit/name/Dog_ho26"
+msgstr "Торба с кокали"
+
+msgid "marketplace/kit/name/Fairytale_ho19"
+msgstr "Пакет със стил \"Тежък подарък\""
+
+msgid "marketplace/kit/name/Fairytale_ho20"
+msgstr "Пакет със стил \"Дук Мандарина\""
+
+msgid "marketplace/kit/name/Fairytale_ho21"
+msgstr "Пакет със стил \"Натална карта\""
+
+msgid "marketplace/kit/name/Fairytale_ho22"
+msgstr "Пакет със стил \"Роботизирана маскировка\""
+
+msgid "marketplace/kit/name/Gift2_ho23"
+msgstr "Напред към пакета \"Детски стил\""
+
+msgid "marketplace/kit/name/GiftSystem_ho22"
+msgstr "Пакет със стил \"Другарство завинаги\""
+
+msgid "marketplace/kit/name/Mega_ho20"
+msgstr "Декал \"Украса за елха\""
+
+msgid "marketplace/kit/name/Mega_ho21"
+msgstr "Декал \"Неудържимо веселие\""
+
+msgid "marketplace/kit/name/Mega_ho22"
+msgstr "Декал \"Вълшебна страна\""
+
+msgid "marketplace/kit/name/NewYear_ho19"
+msgstr "Пакет със стил \"Лош танков ас\""
+
+msgid "marketplace/kit/name/NewYear_ho20"
+msgstr "Пакет със стил \"Килимен човек\""
+
+msgid "marketplace/kit/name/NewYear_ho21"
+msgstr "Пакет със стил \"Зърнеста броня\""
+
+msgid "marketplace/kit/name/NewYear_ho22"
+msgstr "Пакет със стил \"Цитрус\""
+
+msgid "marketplace/kit/name/Oriental_ho19"
+msgstr "Пакет със стил \"Нощ в бенгалски огън\""
+
+msgid "marketplace/kit/name/Oriental_ho20"
+msgstr "Пакет със стил \"Разцъфнала сакура\""
+
+msgid "marketplace/kit/name/Oriental_ho21"
+msgstr "Пакет със стил \"Пандамагия\""
+
+msgid "marketplace/kit/name/Oriental_ho22"
+msgstr "Пакет със стил \"Умилителна броня\""
+
+msgid "marketplace/kit/name/Surprise_ho24"
+msgstr "Пакет със стил \"Впусни се в Коледа\""
+
+msgid "marketplace/kit/name/Surprise_ho25"
+msgstr "Пакет със стил \"Празнично настроение\""
+
+msgid "marketplace/kit/name/Surprise_ho26"
+msgstr "Опаковано до съвършенство"
+
+msgid "marketplace/kit/name/asian_ho18"
+msgstr "Пакет със стил \"Китайска нова година\""
+
+msgid "marketplace/kit/name/modernWestern_ho18"
+msgstr "Пакет със стил \"Съвременна Коледа\""
+
+msgid "marketplace/kit/name/soviet_ho18"
+msgstr "Пакет със стил \"Съветска нова година\""
+
+msgid "marketplace/kit/name/traditionalWestern_ho18"
+msgstr "Пакет със стил \"Традиционна Коледа\""
+
+msgid "marketplace/kit/rewardReceived"
+msgstr "ПОЛУЧЕНА"
+
+msgid "marketplace/kit/status/unavailable"
+msgstr "Необходимо е ниво {{level}} \nна празнична атмосфера за покупка"
+
+msgid "marketplace/kit/subTitle/buy"
+msgstr "НАЧИН НА ПОКУПКА"
+
+msgid "marketplace/kit/subTitle/composition"
+msgstr "СЪДЪРЖАНИЕ НА ПАКЕТА"
+
+msgid "marketplace/kit/subTitle/price"
+msgstr "ЦЕНА"
+
+msgid "marketplace/kit/title/Atm_ho23"
+msgstr "Напредък на празничната атмосфера 2023"
+
+msgid "marketplace/kit/title/Atm_ho24"
+msgstr "Напредък на празничната атмосфера 2024"
+
+msgid "marketplace/kit/title/Atm_ho25"
+msgstr "Напредък на празничната атмосфера 2025"
+
+msgid "marketplace/kit/title/Atm_ho26"
+msgstr "Напредък на празничната атмосфера 2026"
+
+msgid "marketplace/kit/title/Bro_ho24"
+msgstr "Напредък на най-добри приятели 2024"
+
+msgid "marketplace/kit/title/Bro_ho25"
+msgstr "Напредък на най-добри приятели 2025"
+
+msgid "marketplace/kit/title/Bro_ho26"
+msgstr "Напредък на най-добри приятели 2026"
+
+msgid "marketplace/kit/title/Cat_ho23"
+msgstr "Задачите на Редширския котарак 2023"
+
+msgid "marketplace/kit/title/Cat_ho24"
+msgstr "Задачите на Редширския котарак 2024"
+
+msgid "marketplace/kit/title/Cat_ho25"
+msgstr "Задачите на Редширския котарак 2025"
+
+msgid "marketplace/kit/title/Cat_ho26"
+msgstr "Задачите на Редширския котарак 2026"
+
+msgid "marketplace/kit/title/Christmas_ho19"
+msgstr "Албум Коледна колекция 2019"
+
+msgid "marketplace/kit/title/Christmas_ho20"
+msgstr "Албум Коледна колекция 2020"
+
+msgid "marketplace/kit/title/Christmas_ho21"
+msgstr "Албум Коледна колекция 2021"
+
+msgid "marketplace/kit/title/Christmas_ho22"
+msgstr "Албум Коледна колекция 2022"
+
+msgid "marketplace/kit/title/Dog_ho24"
+msgstr "Мисии на Чафи 2024"
+
+msgid "marketplace/kit/title/Dog_ho25"
+msgstr "Мисии на Чафи 2025"
+
+msgid "marketplace/kit/title/Dog_ho26"
+msgstr "Мисии на Чафи 2026"
+
+msgid "marketplace/kit/title/Fairytale_ho19"
+msgstr "Албум Вълшебна колекция 2019"
+
+msgid "marketplace/kit/title/Fairytale_ho20"
+msgstr "Албум Вълшебна колекция 2020"
+
+msgid "marketplace/kit/title/Fairytale_ho21"
+msgstr "Албум Вълшебна колекция 2021"
+
+msgid "marketplace/kit/title/Fairytale_ho22"
+msgstr "Албум Вълшебна колекция 2022"
+
+msgid "marketplace/kit/title/Gift2_ho23"
+msgstr "Напредък на най-добри приятели 2023"
+
+msgid "marketplace/kit/title/GiftSystem_ho22"
+msgstr "Система за подаръци 2022"
+
+msgid "marketplace/kit/title/Mega_ho20"
+msgstr "Албум с голяма украса 2020"
+
+msgid "marketplace/kit/title/Mega_ho21"
+msgstr "Албум с голяма украса 2021"
+
+msgid "marketplace/kit/title/Mega_ho22"
+msgstr "Албум с голяма украса 2022"
+
+msgid "marketplace/kit/title/NewYear_ho19"
+msgstr "Албум Новогодишна колекция 2019"
+
+msgid "marketplace/kit/title/NewYear_ho20"
+msgstr "Албум Новогодишна колекция 2020"
+
+msgid "marketplace/kit/title/NewYear_ho21"
+msgstr "Албум Новогодишна колекция 2021"
+
+msgid "marketplace/kit/title/NewYear_ho22"
+msgstr "Албум Новогодишна колекция 2022"
+
+msgid "marketplace/kit/title/Oriental_ho19"
+msgstr "Албум Лунна колекция 2019"
+
+msgid "marketplace/kit/title/Oriental_ho20"
+msgstr "Албум Лунна колекция 2020"
+
+msgid "marketplace/kit/title/Oriental_ho21"
+msgstr "Албум Лунна колекция 2021"
+
+msgid "marketplace/kit/title/Oriental_ho22"
+msgstr "Албум Лунна колекция 2022"
+
+msgid "marketplace/kit/title/Surprise_ho24"
+msgstr "Специален коледен подарък 2024"
+
+msgid "marketplace/kit/title/Surprise_ho25"
+msgstr "Специален коледен подарък 2025"
+
+msgid "marketplace/kit/title/Surprise_ho26"
+msgstr "Специален коледен подарък 2026"
+
+msgid "marketplace/kit/title/asian_ho18"
+msgstr "Албум Китайска новогодишна колекция 2018"
+
+msgid "marketplace/kit/title/modernWestern_ho18"
+msgstr "Албум Съвременна коледна колекция 2018"
+
+msgid "marketplace/kit/title/soviet_ho18"
+msgstr "Албум Съветска новогодишна колекция 2018"
+
+msgid "marketplace/kit/title/traditionalWestern_ho18"
+msgstr "Албум Традиционна коледна колекция 2018"
+
+msgid "marketplace/tooltips/card/state/available"
+msgstr "Пакетът не е получен"
+
+msgid "marketplace/tooltips/card/state/unavailable"
+msgstr "Достигнете празнична атмосфера ниво {level}, за да получите достъп до покупка."
+
+msgid "marketplace/tooltips/discount/collectionName/Atm"
+msgstr "Напредък на празничната атмосфера"
+
+msgid "marketplace/tooltips/discount/collectionName/Bro"
+msgstr "Напредък на най-добри приятели"
+
+msgid "marketplace/tooltips/discount/collectionName/Cat"
+msgstr "Задачи на Редширския котарак"
+
+msgid "marketplace/tooltips/discount/collectionName/Christmas"
+msgstr "Албум Коледна колекция"
+
+msgid "marketplace/tooltips/discount/collectionName/Dog"
+msgstr "Мисии на Чафи"
+
+msgid "marketplace/tooltips/discount/collectionName/Fairytale"
+msgstr "Албум Вълшебна колекция"
+
+msgid "marketplace/tooltips/discount/collectionName/Gift2"
+msgstr "Напредък на най-добри приятели"
+
+msgid "marketplace/tooltips/discount/collectionName/GiftSystem"
+msgstr "Система за подаръци"
+
+msgid "marketplace/tooltips/discount/collectionName/Mega"
+msgstr "Албум с голяма украса"
+
+msgid "marketplace/tooltips/discount/collectionName/NewYear"
+msgstr "Албум Новогодишна колекция"
+
+msgid "marketplace/tooltips/discount/collectionName/Oriental"
+msgstr "Албум Лунна колекция"
+
+msgid "marketplace/tooltips/discount/collectionName/Surprise"
+msgstr "Специален коледен подарък"
+
+msgid "marketplace/tooltips/discount/collectionName/asian"
+msgstr "Албум Китайска новогодишна колекция"
+
+msgid "marketplace/tooltips/discount/collectionName/modernWestern"
+msgstr "Албум Съвременна коледна колекция"
+
+msgid "marketplace/tooltips/discount/collectionName/soviet"
+msgstr "Албум Съветска новогодишна колекция"
+
+msgid "marketplace/tooltips/discount/collectionName/traditionalWestern"
+msgstr "Албум Традиционна коледна колекция"
+
+msgid "marketplace/tooltips/discount/text/Atm"
+msgstr "Достигнато ниво на празнична атмосфера в Новогодишно настъпление {{year}}: {{level}}"
+
+msgid "marketplace/tooltips/discount/text/default"
+msgstr "{{collectionName}} {{collectionYear}} получени награди: {{currentAmount}}/{{totalAmount}}"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/broken"
+msgstr "Машината се нуждае от ремонт."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/customizationUnavailable"
+msgstr "Промяната на външния вид на избраната машина е недостъпна."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/header/customizationUnavailable"
+msgstr "Недостъпен"
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inBattle"
+msgstr "Машината е в битка."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/inUnit"
+msgstr "Машината е във формирование."
+
+msgid "marketplace/tooltips/goToStyle/unavailable/notInInventory"
+msgstr "Няма подходящи машини."
+
+msgid "marketplace/tooltips/lackTheResources/header"
+msgstr "Недостатъчно ресурси"
+
+msgid "marketplace/tooltips/lackTheResources/notEnough"
+msgstr "Необходимо:"
+
+msgid "marketplace/tooltips/lackTheResources/text"
+msgstr "Събирайте ресурси в своето село и от най-добрите си приятели, печелете ги в битки и ги получавайте в големи кутии."
+
+msgid "marketplace/tooltips/tabs/ho21"
+msgstr "Награди за колекции от 2021."
+
+msgid "marketplace/tooltips/tabs/ho22"
+msgstr "Награди за колекции и празнична поща от 2022."
+
+msgid "marketplace/tooltips/tabs/ho23"
+msgstr "Награди за завършване на напредък в събития и събиране на ресурси от вашите приятели в Новогодишно настъпление 2023."
+
+msgid "marketplace/tooltips/tabs/ho24"
+msgstr "Награди за завършване на напредък в събития и събиране на ресурси от вашите приятели в Новогодишно настъпление 2024."
+
+msgid "marketplace/tooltips/tabs/ho25"
+msgstr "Награди за завършване на напредък в събития и събиране на ресурси от вашите приятели в Новогодишно настъпление 2025."
+
+msgid "marketplace/tooltips/tabs/ho26"
+msgstr "Награди за завършване на напредък в събития и събиране на ресурси от вашите приятели в Новогодишно настъпление 2026."
+
+msgid "marketplace/tooltips/tabs/previous"
+msgstr "Награди за колекции от 2018-2021."
+
+msgid "marketplaceToken/tooltip/condition"
+msgstr "Предлага се за играчи след достигане на празнична атмосфера ниво {level} по време на събитието \"Новогодишното настъпление\"."
+
+msgid "marketplaceToken/tooltip/description"
+msgstr "Можете да използвате ресурси за закупуване на награди от предишни събития в Магазина на Новогодишното настъпление."
+
+msgid "marketplaceToken/tooltip/title"
+msgstr "Специални артикули в Магазина на Новогодишното настъпление"
+
+msgid "masteryProgression/counter/title"
+msgstr "МАЙСТОРСТВО"
+
+msgid "masteryProgression/discountRewardTooltip/description"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/description"
+msgstr[0] "Съберете {{tokens}} печат за майсторство за {{discount}}% отстъпка на наградата за майсторство."
+msgstr[1] "Съберете {{tokens}} печата за майсторство за {{discount}}% отстъпка на наградата за майсторство."
+msgstr[2] "Съберете {{tokens}} печата за майсторство за {{discount}}% отстъпка на наградата за майсторство."
+
+msgid "masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgid_plural "plural/masteryProgression/discountRewardTooltip/fullDiscountDescription"
+msgstr[0] "Съберете {{tokens}} печат за майсторство, за да получите наградата за майсторство безплатно."
+msgstr[1] "Съберете {{tokens}} печата за майсторство, за да получите наградата за майсторство безплатно."
+msgstr[2] "Съберете {{tokens}} печата за майсторство, за да получите наградата за майсторство безплатно."
+
+msgid "masteryProgression/discountRewardTooltip/title"
+msgstr "-{{discount}}% отстъпка"
+
+msgid "masteryProgression/progression/discountLabel"
+msgstr "Отстъпка"
+
+msgid "masteryProgression/rewardDetails/button"
+msgstr "Подробности"
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/body"
+msgstr "Чафи трябва да е във вашето селце, преди да можете да го отключите като домашен любимец.\n\nПодобрете коледната елха, панаира и инсталацията във вашето селце и достигнете ниво II на празнична атмосфера."
+
+msgid "masteryProgression/rewardDetails/disabledTooltip/header"
+msgstr "Чафи е на път"
+
+msgid "masteryProgression/rewardDetails/petButton"
+msgstr "Фрея"
+
+msgid "masteryProgression/rewardDetails/petStatus"
+msgstr "Придобит"
+
+msgid "masteryProgressionOverlay/buttons/affirmative"
+msgstr "Тъй вярно!"
+
+msgid "masteryProgressionOverlay/buttons/cancel"
+msgstr "Отмени"
+
+msgid "masteryProgressionOverlay/buttons/getMoreGold"
+msgstr "Вземете повече злато"
+
+msgid "masteryProgressionOverlay/buttons/previewInDen"
+msgstr "Преглед на бърлогата"
+
+msgid "masteryProgressionOverlay/buttons/purchase"
+msgstr "Купи"
+
+msgid "masteryProgressionOverlay/contentText1/pet"
+msgstr "Домашните любимци не се присъединяват към вас в битка, но внасят нотка индивидуалност в Парка ви и осигуряват полезни икономически бонуси. Хъскито дава +10% към бойния опит във всяка битка, до 10 пъти на ден."
+
+msgid "masteryProgressionOverlay/contentText1/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText1/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentText2/pet"
+msgstr "Съберете {{masterySealsForDiscount}} печата за майсторство за отстъпка на покупката си, или {{masterySealsCountForFree}} печата за майсторство, за да вземете домашният любимец напълно безплатно. Вашият домашен любимец ще остане в Парка ви завинаги, дори след края на събитието."
+
+msgid "masteryProgressionOverlay/contentText2/style_3d"
+msgstr "Съберете {{masterySealsForDiscount}} печата за майсторство за отстъпка за покупката ви или {{masterySealsCountForFree}} печата за майсторство, за да вземете стила напълно безплатно."
+
+msgid "masteryProgressionOverlay/contentText2/vehicles"
+msgstr "Съберете {{masterySealsForDiscount}} печата за майсторство за отстъпка за покупката ви или {{masterySealsCountForFree}} печата за майсторство, за да вземете машината напълно безплатно."
+
+msgid "masteryProgressionOverlay/contentTitle/pet"
+msgstr "Хъски"
+
+msgid "masteryProgressionOverlay/contentTitle/style_3d"
+msgstr " "
+
+msgid "masteryProgressionOverlay/contentTitle/vehicles"
+msgstr " "
+
+msgid "masteryProgressionOverlay/masteryTitle"
+msgstr "Съберете печати за майсторство"
+
+msgid "masteryProgressionOverlay/title/default"
+msgstr "Награда за майсторство"
+
+msgid "masteryProgressionOverlay/title/pet"
+msgstr "Нов любимец за Парка ви"
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableText"
+msgstr "Закупуването е временно недостъпно поради технически причини. Опитайте отново по-късно."
+
+msgid "masteryProgressionOverlay/tooltip/purchasingUnavailableTitle"
+msgstr "Закупуването е временно недостъпно"
+
+msgid "maxLevelReached/buttons/accept/Fair"
+msgstr "Обратно към Панаира"
+
+msgid "maxLevelReached/buttons/accept/Fir"
+msgstr "Обратно към Коледното дърво"
+
+msgid "maxLevelReached/buttons/accept/Installation"
+msgstr "Обратно към Инсталацията"
+
+msgid "maxLevelReached/description"
+msgstr "Като награда сте получили украси за вашето село. Те създават уютна атмосфера и ще останат във вашето село до края на събитието."
+
+msgid "maxLevelReached/title/Fair"
+msgstr "Нивото на Панаира е повишено до %(level)s. Получихте %(toysCount)s украси и една част от пейзаж."
+
+msgid "maxLevelReached/title/Fir"
+msgstr "Нивото на Елхата е повишено до %(level)s. Получихте %(toysCount)s украси и една част от пейзаж."
+
+msgid "maxLevelReached/title/Installation"
+msgstr "Нивото на Инсталацията е повишено до %(level)s. Получихте %(toysCount)s украси и една част от пейзаж."
+
+msgid "menu/backToFriendsList"
+msgstr "КЪМ СПИСЪКА С ПРИЯТЕЛИ"
+
+msgid "menu/backToFriendsListTooltip"
+msgstr "Натиснете, за да се върнете в списъка с приятели."
+
+msgid "menu/close"
+msgstr "КЪМ ПАРКА"
+
+msgid "menu/closeTooltip"
+msgstr "Обратно в Парка"
+
+msgid "menu/showGiftMachineLootList"
+msgstr "Вероятности на терминала"
+
+msgid "messages/quotes"
+msgstr "\"%(text)s\""
+
+msgid "navigation/widget/hangarName/friendView/tooltip/body"
+msgstr "Име на селото на приятеля ви."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/body"
+msgstr "Приятелите, които посетят вашето село, ще виждат уникалното му име по време на цялото събитие."
+
+msgid "navigation/widget/hangarName/mainView/tooltip/header"
+msgstr "Име на селото ви"
+
+msgid "navigation/widget/progressBar/friendView/tooltip/body"
+msgstr "Ниво на празнична атмосфера в селото на вашия приятел."
+
+msgid "notification/attached3D/button/toExterior"
+msgstr "Към външния вид"
+
+msgid "notification/attached3D/button/toGarage"
+msgstr "Към Парка"
+
+msgid "notification/attached3D/description"
+msgstr "Проверете в раздел \"Триизмерни приставки\" във \"Външен вид\""
+
+msgid "notification/attached3D/subtitle"
+msgstr "%(rarity)s ТРИИЗМЕРНА ПРИСТАВКА"
+
+msgid "notification/cityNameChanged"
+msgstr "Името на селото е запазено."
+
+msgid "notification/cityNameChanged/error"
+msgstr "Не може да се запази името на селото. Опитайте отново по-късно."
+
+msgid "notification/cityNameChanged/header"
+msgstr "Поздравления!"
+
+msgid "notification/finish"
+msgstr "Новогодишното настъпление завърши. Благодарим ви за участието и ще се видим на бойното поле!"
+
+msgid "notification/friendService/collectFriendResources/header"
+msgstr "Събрани ресурси от %(friendName)s!"
+
+msgid "notification/friendService/collectFriendResources/requestError"
+msgstr "Грешка при завършване на операцията."
+
+msgid "notification/friendService/disabled"
+msgstr "Секцията Приятели не е достъпна по технически причини."
+
+msgid "notification/friendService/requestError"
+msgstr "Грешка при завършване на операцията."
+
+msgid "notification/fullCityName"
+msgstr "%(description)s %(name)s"
+
+msgid "notification/giftMachine/available/body"
+msgstr "Вече можете да закупите жетони за терминала с подаръци."
+
+msgid "notification/giftMachine/available/button"
+msgstr "Към терминала"
+
+msgid "notification/giftMachine/available/header"
+msgstr "Поздравления!"
+
+msgid "notification/levelUp/congrats/header"
+msgstr "Достигнато ниво на празничната атмосфера: %(level)s от %(maxLevel)s"
+
+msgid "notification/levelUp/rewards/header"
+msgstr "Получени награди!"
+
+msgid "notification/lootBox/suspend/body"
+msgstr "Действията с кутии са временно преустановени."
+
+msgid "notification/lootBox/suspend/header"
+msgstr "Внимание!"
+
+msgid "notification/marketplace/available/body"
+msgstr "Артикулите са налични за закупуване в Магазина на Новогодишното настъпление."
+
+msgid "notification/marketplace/available/button"
+msgstr "Към Магазина"
+
+msgid "notification/marketplace/available/header"
+msgstr "Поздравления!"
+
+msgid "notification/piggyBank/button/default"
+msgstr "Тъй вярно!"
+
+msgid "notification/piggyBank/button/style"
+msgstr "Към стила"
+
+msgid "notification/piggyBank/button/toFriends"
+msgstr "Към приятелите"
+
+msgid "notification/piggyBank/title/multiple"
+msgstr "Получени са награди за най-добри приятели!"
+
+msgid "notification/piggyBank/title/single"
+msgstr "%(reward)s е получена!"
+
+msgid "notification/resourcesReminder/button/FindFriends"
+msgstr "Към приятелите"
+
+msgid "notification/resourcesReminder/button/Friends"
+msgstr "Събери ресурси"
+
+msgid "notification/resourcesReminder/button/Personal"
+msgstr "Към ресурсите"
+
+msgid "notification/resourcesReminder/description/FindFriends"
+msgstr "Намерете приятели и те ще споделят ресурси с вас!"
+
+msgid "notification/resourcesReminder/description/extraCollection"
+msgstr "Пропуснахте един ден, така че не забравяйте да съберете повече ресурси днес!"
+
+msgid "notification/resourcesReminder/title/FindFriends"
+msgstr "Искате ли да взимате до {{@ style (color $color)}} {{resourcesCount}} ресурса{{/}} от всеки вид всеки ден?"
+
+msgid "notification/resourcesReminder/title/Friends"
+msgstr "Събирайте {{@ style (color $color)}} {{resourcesCount}} ресурси{{/}} от всеки вид от {{@ style (color $color)}}{{friendName}}!{{/}}"
+
+msgid "notification/resourcesReminder/title/Personal"
+msgstr "Събирайте {{@ style (color $color)}} {{resourcesCount}} ресурси{{/}} от всеки вид!"
+
+msgid "notification/resume"
+msgstr "Новогодишното настъпление е възобновено."
+
+msgid "notification/rewardsReminder"
+msgstr "Имате някои неизползвани награди. Не забравяйте да ги активирате до средата на март!"
+
+msgid "notification/suspend"
+msgstr "Новогодишното настъпление е временно спряно."
+
+msgid "notifications/atmosphereLevelUp/button/more"
+msgstr "И още %(amount)s"
+
+msgid "notifications/atmosphereLevelUp/button/toEvent"
+msgstr "Отиди на събитието"
+
+msgid "notifications/atmosphereLevelUp/title"
+msgstr "Достигнато ниво на празнична атмосфера: {{@ style (color $color)}}{{level}}{{/}} от {{@ style (color $color)}}{{maxLevel}}{{/}}"
+
+msgid "notifications/challenge/completed/title"
+msgstr "Всички мисии от предизвикателството \"Новогодишно настъпление\" са изпълнени"
+
+msgid "notifications/challenge/inProgress/title"
+msgstr "Изпълнени мисии от предизвикателството \"Новогодишно настъпление\": {{@ style (color $color)}}{{completedAssignments}}{{/}} of {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/challenge/label/attachment"
+msgstr "%(rarity)s ТРИИЗМЕРНА ПРИСТАВКА"
+
+msgid "notifications/challenge/label/discount"
+msgstr "Отстъпка на машина ниво %(level)s"
+
+msgid "notifications/guestQuests/completed/title"
+msgstr "Всички задачи на {{guestName}} са изпълнени!"
+
+msgid "notifications/guestQuests/guestA"
+msgstr "Стив"
+
+msgid "notifications/guestQuests/inProgress/title"
+msgstr "Изпълнени задачи на {{guestName}}: {{@ style (color $color)}}{{completedAssignments}}{{/}} от {{@ style (color $color)}}{{allAssignments}}{{/}}"
+
+msgid "notifications/hoNewRewardKit/button"
+msgstr "Към кутиите"
+
+msgid "notifications/hoNewRewardKit/title/Christmas"
+msgstr "Получени са Коледни кутии!"
+
+msgid "notifications/hoNewRewardKit/title/Fairytale"
+msgstr "Получени са Вълшебни кутии!"
+
+msgid "notifications/hoNewRewardKit/title/NewYear"
+msgstr "Получени са Новогодишни кутии!"
+
+msgid "notifications/hoNewRewardKit/title/Oriental"
+msgstr "Получени са Лунни кутии!"
+
+msgid "notifications/mastery/title"
+msgstr "Изпълнено предизвикателство \"Новогодишно настъпление\" за майсторство"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/base"
+msgstr "Мисии на Фердинанд {{completed}}"
+
+msgid "notifications/nySackOwnerMissionCompleted/title/completed"
+msgstr "Изпълнено: {{@ style (color $color)}}{{current}}{{/}} / {{@ style (color $color)}}{{total}}{{/}}"
+
+msgid "notifications/nySackRareLoot/title/attachment"
+msgstr "Насладете се на подаръка си: триисмерни приставки и още"
+
+msgid "notifications/nySackRareLoot/title/inscription"
+msgstr "Насладете се на своя подарък: Получени са %(amount)s надписа \"%(itemName)s\""
+
+msgid "notifications/nySackRareLoot/title/projectionDecal"
+msgstr "Насладете се на своя подарък: Получени са %(amount)s декала \"%(itemName)s\""
+
+msgid "notifications/nySackRareLoot/title/style"
+msgstr "Насладете се на своя подарък: Получен е двуизмерен стил \"%(itemName)s\""
+
+msgid "notifications/sackOwnerAchieved/button"
+msgstr "Към Фердинанд"
+
+msgid "notifications/sackOwnerAchieved/description"
+msgstr "Купете пакети, за да вземете подобрени награди и предмети за Фердинанд."
+
+msgid "notifications/sackOwnerAchieved/title"
+msgstr "Фердинанд е тук - с изненада за вас!"
+
+msgid "nyMenuGiftTooltip/coinsCount"
+msgstr "Налични жетони"
+
+msgid "nyMenuGiftTooltip/description"
+msgstr "Разменяйте жетони за награди в специалния терминал с подаръци."
+
+msgid "nyMenuGiftTooltip/note"
+msgstr "Печелете жетони, като изпълнявате мисии от Новогодишни предизвикателства или достигате определени нива на празнична атмосфера. Жетоните се използват за активиране на терминала с подаръци."
+
+msgid "nyMenuGiftTooltip/title"
+msgstr "Подаръчен терминал"
+
+msgid "percentageValue/default"
+msgstr "%(value)s%"
+
+msgid "percentageValue/withMinus"
+msgstr "-{{value}}%"
+
+msgid "percentageValue/withPlus"
+msgstr "+%(value)s%"
+
+msgid "petRewardView/buttonAccept"
+msgstr "Тъй вярно!"
+
+msgid "petRewardView/buttonGoTo"
+msgstr "Отиди в бърлогата"
+
+msgid "petRewardView/rewardDescription"
+msgstr "{{petName}} ще внесе нотка живот в Парка ви между битките.\nПолучете допълнителни награди и достъп до уникални събития!"
+
+msgid "petRewardView/title"
+msgstr "{{petName}} ще остане с вас!"
+
+msgid "postBattleScreen/HOChallenge"
+msgstr "ПРЕДИЗВИКАТЕЛСТВО \"НОВОГОДИШНО НАСТЪПЛЕНИЕ\""
+
+msgid "postBattleScreen/missionCompleted"
+msgstr "МИСИЯ ОТ ПРЕДИЗВИКАТЕЛСТВОТО ИЗПЪЛНЕНА"
+
+msgid "progress/default"
+msgstr "{{value}} / {{maxValue}}"
+
+msgid "promoInfo/challengeBtn"
+msgstr "Към предизвикателството"
+
+msgid "promoInfo/purchaseBtn"
+msgstr "Купи"
+
+msgid "promoInfo/text"
+msgstr "Изпълнете мисиите от предизвикателството \"Новогодишно настъпление\", за да спечелите {{petName}} като постоянно допълнение към Парка си безплатно или купете четириногия приятел със злато. {{petName}} ще остане с вас дори след края на събитието."
+
+msgid "promoInfo/title"
+msgstr "Как да получите"
+
+msgid "purchase/unavailable"
+msgstr "---"
+
+msgid "quests/bonuses/hoCoin/body"
+msgstr "Използвайте жетони, за да активирате терминала с подаръци. Ще получавате по един подарък на жетон."
+
+msgid "quests/bonuses/ho_marketplace/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/ho_sack_owner/title"
+msgstr "?empty?"
+
+msgid "quests/bonuses/nyGuestEconomic/title"
+msgstr "Икономически бонуси"
+
+msgid "randomResourceTooltip/description"
+msgstr "Използвайте ресурси, за да изпълните задачи от гостите си, да увеличите нивата на елхата, инсталацията и панаира и да извършите други действия."
+
+msgid "randomResourceTooltip/subtitle"
+msgstr "{{@ style (color $color)}} {{value}} броя {{/}}от един от следните ресурси:"
+
+msgid "randomResourceTooltip/title"
+msgstr "Произволен ресурс"
+
+msgid "randomReward/description/randomHOBooklet"
+msgstr "Прилага се към целия екипаж. Когато бъде проучена, книгата на екипажа предоставя на всеки член на екипажа 20 000 опит. Може да се получи за изпълнение на мисии и участие в игрови събития."
+
+msgid "randomReward/description/randomHOCrewInstruction"
+msgstr "Директивите действат в рамките на една битка. Те подобряват изучените умения или активират такива, които все още не са изучени."
+
+msgid "randomReward/description/randomHOGuide"
+msgstr "Прилага се към целия екипаж. Когато бъде проучена, книгата на екипажа предоставя на всеки член на екипажа 100 000 опит. Може да се получи за участие в игрови събития."
+
+msgid "randomReward/description/randomHOInstruction"
+msgstr "Директивите подобряват ефекта от оборудването, монтирано на машината за една битка."
+
+msgid "randomReward/description/randomHOToy"
+msgstr "Декорациите не влияят на нивото на празничната атмосфера. Те ще останат с вас до края на събитието и ще направят вашето село приятно и уютно."
+
+msgid "randomReward/subtitle/randomHOBooklet"
+msgstr "Вземете произволна обучителна брошура, за да обучавате членовете на екипажа си по-бързо"
+
+msgid "randomReward/subtitle/randomHOCrewInstruction"
+msgstr "Получавайте произволни директиви за екипажа"
+
+msgid "randomReward/subtitle/randomHOGuide"
+msgstr "Вземете произволна инструкция за обучение, за да обучавате членовете на екипажа си по-бързо"
+
+msgid "randomReward/subtitle/randomHOInstruction"
+msgstr "Получавайте произволни директиви за оборудването"
+
+msgid "randomReward/subtitle/randomHOToy"
+msgstr "Вземете произволна украса за Елхата, Панаира или Инсталацията"
+
+msgid "randomReward/title/randomHOBooklet"
+msgstr "Случайна обучителна брошура"
+
+msgid "randomReward/title/randomHOCrewInstruction"
+msgstr "Директиви за произволен екипаж"
+
+msgid "randomReward/title/randomHOGuide"
+msgstr "Произволна обучителна инструкция"
+
+msgid "randomReward/title/randomHOInstruction"
+msgstr "Директиви за произволно оборудване"
+
+msgid "randomReward/title/randomHOToy"
+msgstr "Случайна украса"
+
+msgid "resource/marker/greaterZeroPrefix"
+msgstr "+"
+
+msgid "resource/type/ny_amber"
+msgstr "Топъл кехлибар"
+
+msgid "resource/type/ny_crystal"
+msgstr "Планински кристал"
+
+msgid "resource/type/ny_emerald"
+msgstr "Чист изумруд"
+
+msgid "resource/type/ny_iron"
+msgstr "Метеоритно желязо"
+
+msgid "resourceBox/label/multiple"
+msgstr "ПОЛУЧИ НАГРАДИ"
+
+msgid "resourceBox/label/single"
+msgstr "ПОЛУЧИ НАГРАДА"
+
+msgid "resourceBox/tooltip/completed/body"
+msgstr "Всички награди са получени."
+
+msgid "resourceBox/tooltip/content/description"
+msgstr "Можете да събирате ресурси от всеки от най-добрите си %(friendsCount)s приятели веднъж на ден. Това няма да намали броя на ресурсите, които могат да събират в своите села."
+
+msgid "resourceBox/tooltip/content/title"
+msgstr "Събиране на ресурси"
+
+msgid "resourceBox/tooltip/footer/label"
+msgstr "Натиснете, за да видите наградите"
+
+msgid "resourceBox/tooltip/header/description"
+msgstr "Можете да получите награди при събиране на ресурси от селата на най-добрите си приятели."
+
+msgid "resourceBox/tooltip/header/title"
+msgstr "Награда за събиране на ресурси от най-добрите приятели"
+
+msgid "resourceCollector/button/collect"
+msgstr "Събери ресурси"
+
+msgid "resourceCollector/button/setFavoriteFriend"
+msgstr "Отбележи като най-добър приятел"
+
+msgid "resourceCollector/button/toFriends"
+msgstr "Към приятелите"
+
+msgid "resourceCollector/status/Available"
+msgstr "Събирайте {{@ style (color $color)}} {{collectAmount}} ресурса{{/}} от всеки вид от селото на приятеля си всеки ден!"
+
+msgid "resourceCollector/status/Finished"
+msgstr "Събрали сте всички ресурси от селото на този най-добър приятел тази година! Вижте другите начини за получаване на още ресурси."
+
+msgid "resourceCollector/status/Limit"
+msgstr "Вече имате {{@ style (color $color)}}двама най-добри приятели{{/}}. За да събирате ресурси от този приятел, маркирайте го като най-добър приятел във вашия списък с приятели."
+
+msgid "resourceCollector/status/LimitTimer"
+msgstr "Надвишехте лимита на {{@ style (color $color)}}най-добри приятели,{{/}} от които можете да събирате допълнителни ресурси. Можете да промените избора си от списъка с приятели след {{icon}} {{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/NotFavorite"
+msgstr "За да събирате {{@ style (color $color)}} {{collectAmount}} ресурси{{/}} от всеки вид всеки ден от селото на този приятел, отбележете го като {{@ style (color $color)}}най-добър приятел.{{/}}"
+
+msgid "resourceCollector/status/Timer"
+msgstr "{{icon}} Можете да съберете {{@ style (color $color)}} {{collectAmount}} ресурса{{/}} от всеки вид от селото на вашия най-добър приятел след{{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/available"
+msgstr "Съберете {{@ style (color $color)}} {{collectAmount}} ресурса {{/}}от всеки вид!"
+
+msgid "resourceCollector/status/availableExtra"
+msgstr "{{icon}} Пропуснати дни н асъбиране: {{skippedDays}}. Днес можете да съберете дневното си количество от {{@ style (color $color)}} {{collectAmount}} ресурса {{/}}и допълнително {{@ style (color $color)}} {{collectAmountExtra}} ресурса {{/}}от всеки вид!"
+
+msgid "resourceCollector/status/collected"
+msgstr "{{icon}} Можете да съберете {{@ style (color $color)}} {{collectAmount}} ресурса {{/}}от всеки вид след {{@ style (color $color)}} {{timer}}.{{/}}"
+
+msgid "resourceCollector/status/finished"
+msgstr "Събрали сте всички ресурси, достъпни в селото тази година! Вижте другите начини за получаване на още ресурси."
+
+msgid "resourceCollector/status/note"
+msgstr "Това няма да намали броя на ресурсите, които вашият приятел може да събере."
+
+msgid "resourceCollectorTooltip/description/available"
+msgstr "Можете да съберете {{@ style (color $color)}} {{collectAmount}} ресурса{{/}} от всеки вид веднъж дневно.{{br}}Ако пропуснете един или повече дни, ще можете да съберете {{@ style (color $color)}} {{collectAmountExtra}} ресурса{{/}} от всеки вид следващия път.{{br}}Ресурсите се компенсират само за {{@ style (color $color)}}един{{/}} пропуснат ден."
+
+msgid "resourceCollectorTooltip/description/availableExtra"
+msgstr "Пропуснали сте един или повече дни и не сте събрали ресурси. Днес можете да съберете {{@ style (color $color)}} {{collectAmountExtra}} ресурса{{/}} от всеки вид.{{br}}Обикновено количество на ден: {{@ style (color $color)}} {{collectAmount}} ресурса{{/}} от всеки вид."
+
+msgid "resourceCollectorTooltip/description/collected"
+msgstr "Можете да съберете {{@ style (color $color)}} {{collectAmount}} ресурса{{/}} от всеки вид веднъж дневно.{{br}}Ако пропуснете един или повече дни, ще можете да съберете {{@ style (color $color)}} {{collectAmountExtra}} ресурса{{/}} от всеки вид следващия път.{{br}}Ресурсите се компенсират само за {{@ style (color $color)}}един{{/}} пропуснат ден."
+
+msgid "resourceCollectorTooltip/description/finished"
+msgstr "Събрали сте всички ресурси, достъпни в селото тази година!{{br}}Вижте другите начини за получаване на още ресурси."
+
+msgid "resourceCollectorTooltip/description/unavailable"
+msgstr "Работим по отстраняване на проблема. Моля опитайте по-късно."
+
+msgid "resourceCollectorTooltip/title/available"
+msgstr "Събиране на ресурси"
+
+msgid "resourceCollectorTooltip/title/availableExtra"
+msgstr "Ресурси за пропуснати дни"
+
+msgid "resourceCollectorTooltip/title/collected"
+msgstr "Ресурсите ще бъдат достъпни след {{timer}}"
+
+msgid "resourceCollectorTooltip/title/finished"
+msgstr "Събиране на ресурси"
+
+msgid "resourceCollectorTooltip/title/unavailable"
+msgstr "Неуспешно събиране"
+
+msgid "resourceListTooltip/title"
+msgstr "Основни ресурси по видове кутии"
+
+msgid "resourceProgression/collectLabel"
+msgstr "Всички награди са събрани"
+
+msgid "resourceProgression/finalLabel"
+msgstr "Всички награди са получени"
+
+msgid "resourceProgression/label"
+msgstr "Събирания на ресурси от най-добри приятели"
+
+msgid "resourceTooltip/available"
+msgstr "В наличност"
+
+msgid "resourceTooltip/description"
+msgstr "Събрано на ден"
+
+msgid "resourceTooltip/footer/ny_amber"
+msgstr "Използвайте топъл кехлибар, за да изпълнявате задачи."
+
+msgid "resourceTooltip/footer/ny_crystal"
+msgstr "Използвайте планински кристал, за да подобрите нивата на Елхата и Инсталацията си."
+
+msgid "resourceTooltip/footer/ny_emerald"
+msgstr "Използвайте чист изумруд, за да подобрите нивата на Панаира и Инсталацията си."
+
+msgid "resourceTooltip/footer/ny_iron"
+msgstr "Използвайте метеоритно желязо, за да завършите задачите."
+
+msgid "resourceTooltip/forShop/description"
+msgstr "Временна игрова валута в Новогодишното настъпление. Използвайте ресурсите, за да изпълнявате задачи от гостите си, да повишавате нивото на коледната елха, инсталацията и панаира, както и за изпълняване на други действия."
+
+msgid "resourceTooltip/forShop/footer"
+msgstr "Всяка кутия съдържа ресурси"
+
+msgid "resourceTooltip/secondaryDescription/ny_amber"
+msgstr "Ако пропуснете един или повече дни, следващия път ще получите повече топъл кехлибар."
+
+msgid "resourceTooltip/secondaryDescription/ny_crystal"
+msgstr "Ако пропуснете един или повече дни, следващия път ще получите повече планински кристал."
+
+msgid "resourceTooltip/secondaryDescription/ny_emerald"
+msgstr "Ако пропуснете един или повече дни, следващия път ще получите повече чист изумруд."
+
+msgid "resourceTooltip/secondaryDescription/ny_iron"
+msgstr "Ако пропуснете един или повече дни, следващия път ще получите повече метеоритно желязо."
+
+msgid "resourceTooltip/unavailable/body"
+msgstr "Работим по отстраняване на проблема. Моля опитайте по-късно."
+
+msgid "resourceTooltip/unavailable/header"
+msgstr "Данните са недостъпни"
+
+msgid "resourcesConvertDialog/button/accept"
+msgstr "Прехвърли"
+
+msgid "resourcesConvertDialog/button/cancel"
+msgstr "Отмени"
+
+msgid "resourcesConvertDialog/button/disabledTooltip/body"
+msgstr "Операцията е временно недостъпна по технически причини. Моля, опитайте отново по-късно."
+
+msgid "resourcesConvertDialog/button/disabledTooltip/header"
+msgstr "Неуспешно конвертиране"
+
+msgid "resourcesConvertDialog/title"
+msgstr "Прехвърли {{from}} в {{to}}?"
+
+msgid "resourcesConvertPopover/button/convert"
+msgstr "Прехвърли"
+
+msgid "resourcesConvertPopover/button/disabledTooltip"
+msgstr "Вие сте посочили по-голяма стойност на ресурсите, отколкото имате във вашия трезор."
+
+msgid "resourcesConvertPopover/convertRate"
+msgstr "Обменен курс: {{from}} към {{to}}"
+
+msgid "resourcesConvertPopover/infoTooltip/from"
+msgstr "Посочете стойност, която е {{@ style (color $color)}}кратна на {{multiple}} {{/}}, за да получите цяло число от необходимия ресурс. Стойностите, които не са кратни на {{multiple}}, {{@ style (color $color)}}автоматично{{/}} се закръглят надолу."
+
+msgid "resourcesConvertPopover/infoTooltip/to"
+msgstr "Посочете стойност, която е {{@ style (color $color)}}кратна на {{multiple}} {{/}}, за да похарчите цяло число от необходимия ресурс. Стойностите, които не са кратни на {{multiple}}, {{@ style (color $color)}}автоматично{{/}} се закръглят надолу."
+
+msgid "resourcesConvertPopover/noResources/button/goToBoxes"
+msgstr "Към големите кутии"
+
+msgid "resourcesConvertPopover/noResources/button/goToQuests"
+msgstr "Към дневните мисии"
+
+msgid "resourcesConvertPopover/noResources/description"
+msgstr "Събирайте ресурси в своето село и от най-добрите си приятели, печелете ги в битки и ги получавайте в големи кутии."
+
+msgid "resourcesConvertPopover/noResources/title"
+msgstr "Недостатъчно ресурси"
+
+msgid "resourcesConvertPopover/resource/tooltip/alreadySelected"
+msgstr "Вече сте избрали първоначалния ресурс."
+
+msgid "resourcesConvertPopover/resource/tooltip/notEnough"
+msgstr "Недостатъчно ресурси за обмяна."
+
+msgid "resourcesConvertPopover/subTitleFrom"
+msgstr "От"
+
+msgid "resourcesConvertPopover/subTitleTo"
+msgstr "До"
+
+msgid "resourcesConvertPopover/title"
+msgstr "Конвертор на ресурси"
+
+msgid "reward/label/premiumDay"
+msgstr "Ден Танков премиум акаунт"
+
+msgid "reward/label/premiumDays"
+msgstr "Дни Танков премиум акаунт: %(count)s"
+
+msgid "reward/tmanToken"
+msgstr "Член на екипажа \"%(name)s\""
+
+msgid "rewardKit/Christmas"
+msgstr "Коледни"
+
+msgid "rewardKit/Fairytale"
+msgstr "Вълшебни"
+
+msgid "rewardKit/NewYear"
+msgstr "Новогодишни"
+
+msgid "rewardKit/Oriental"
+msgstr "Лунни"
+
+msgid "rewardKit/actionsUnavailable"
+msgstr "Покупката и отварянето са временно недостъпни"
+
+msgid "rewardKit/buy"
+msgstr "Купи"
+
+msgid "rewardKit/get"
+msgstr "Получи още"
+
+msgid "rewardKit/name/premium"
+msgstr "Големи кутии"
+
+msgid "rewardKit/open"
+msgstr "Към кутиите"
+
+msgid "rewardKit/unavailable"
+msgstr "Временно недостъпни"
+
+msgid "rewardKit/upper/get"
+msgstr "ВЗЕМИ ОЩЕ"
+
+msgid "rewards/tooltip/condition/ho_sack_owner"
+msgstr "Присъединява се към вас при {{@ style (color $color)}}празнична атмосфера ниво II{{/}}"
+
+msgid "rewards/tooltip/description/ho_sack_owner"
+msgstr "Фердинанд ще ви даде чували за изпълнение на неговите мисии. Можете също да закупите нови, подобрени {{@ style (color $color)}}пакети на Фердинанд{{/}} с подобрени награди."
+
+msgid "rewards/tooltip/info/ho_sack_owner"
+msgstr "Можете да го откриете в щаба"
+
+msgid "rewards/tooltip/subtitle/ho_sack_owner"
+msgstr "Котешки приятел"
+
+msgid "rewards/tooltip/title/ho_sack_owner"
+msgstr "Фердинанд"
+
+msgid "sackOwner/backLabel"
+msgstr "КЪМ ФЕРДИНАНД"
+
+msgid "sackOwner/empty/button"
+msgstr "Към селото"
+
+msgid "sackOwner/empty/description"
+msgstr "Достигнете празнична атмосфера ниво II, като развивате коледната елха, панаира и инсталацията във вашето село. Тогава Фердинанд ще пристигне с мисии, награди и елементи за персонализация!"
+
+msgid "sackOwner/empty/title"
+msgstr "Фердинанд идва"
+
+msgid "sacksActionButtonWidget/description/allPurchased"
+msgstr "?empty?"
+
+msgid "sacksActionButtonWidget/description/level2"
+msgstr "Вземете Подобрения чувал и отключете Подобрения пакет за Фердинанд."
+
+msgid "sacksActionButtonWidget/description/level3"
+msgstr "Вземете Отличния чувал и отключете Отличния пакет за Фердинанд."
+
+msgid "sacksActionButtonWidget/description/level4"
+msgstr "Вземете Страхотния чувал и отключете Страхотния пакет за Фердинанд."
+
+msgid "sacksActionButtonWidget/description/level5"
+msgstr "Вземете Превъзходния чувал и отключете Превъзходния пакет на Фердинанд."
+
+msgid "sacksActionButtonWidget/title"
+msgstr "Повече награди за мисиите на Фердинанд"
+
+msgid "sacksMarker/missionsInfo/description/completed"
+msgstr "{{missionsCompleted}} от {{missionsTotal}} изпълнени мисии на Фердинанд.\nПроверете по-късно за още."
+
+msgid "sacksMarker/missionsInfo/title/completed"
+msgstr "Изпълнени: {{missionsCompleted}} {{@ style (color $color)}}/ {{missionsTotal}} {{/}}"
+
+msgid "sacksMarker/missionsInfo/title/inProgress"
+msgstr "Мисии на Фердинанд {{completed}}"
+
+msgid "sacksTooltip/description/level1"
+msgstr "Ще получите {{@ style (color $color)}}базов чувал{{/}} за изпълнение на мисия на Фердинанд.{{br}}Натиснете \"Покупка\", за да получите повече ценни награди за изпълнение на мисия на Фердинанд."
+
+msgid "sacksTooltip/description/level2"
+msgstr "Ще получите {{@ style (color $color)}}подобрен чувал{{/}} за изпълнение на мисия на Фердинанд.{{br}}Натиснете \"Покупка\", за да получите повече ценни награди за изпълнение на мисия на Фердинанд."
+
+msgid "sacksTooltip/description/level3"
+msgstr "Ще получите {{@ style (color $color)}}отличен чувал{{/}} за изпълнение на мисия на Фердинанд.{{br}}Натиснете \"Покупка\", за да получите повече ценни награди за изпълнение на мисия на Фердинанд."
+
+msgid "sacksTooltip/description/level4"
+msgstr "Ще получите {{@ style (color $color)}}страхотен чувал{{/}} за изпълнение на мисия на Фердинанд.{{br}}Натиснете \"Покупка\", за да получите повече ценни награди за изпълнение на мисия на Фердинанд."
+
+msgid "sacksTooltip/description/level5"
+msgstr "Ще получите {{@ style (color $color)}}превъзходен чувал{{/}} за изпълнение на мисия на Фердинанд.{{br}}Този чувал съдържа най-ценните награди за изпълнение на мисия на Фердинанд. За да научите повече за тях, натиснете бутона \"Информация за чувал\"."
+
+msgid "sacksTooltip/title/level1"
+msgstr "Основен чувал"
+
+msgid "sacksTooltip/title/level2"
+msgstr "Подобрен чувал"
+
+msgid "sacksTooltip/title/level3"
+msgstr "Отличен чувал"
+
+msgid "sacksTooltip/title/level4"
+msgstr "Невероятен чувал"
+
+msgid "sacksTooltip/title/level5"
+msgstr "Превъзходен чувал"
+
+msgid "sceneTooltip/giftMachineBtnDescription"
+msgstr "Можете да получите жетони като награда за завършване на мисиите на празничното предизвикателство и повишаване на нивата на празничната атмосфера в селото ви."
+
+msgid "sceneTooltip/giftMachineBtnTitle"
+msgstr "Няма налични жетони"
+
+msgid "settings/Christmas"
+msgstr "Коледни"
+
+msgid "settings/Fairytale"
+msgstr "Вълшебна Нова година"
+
+msgid "settings/NewYear"
+msgstr "Новогодишни"
+
+msgid "settings/Oriental"
+msgstr "Лунна Нова година"
+
+msgid "settings/asian"
+msgstr "Китайска Нова Година"
+
+msgid "settings/modernWestern"
+msgstr "Съвременна Коледа"
+
+msgid "settings/soviet"
+msgstr "Съветска Нова Година"
+
+msgid "settings/traditionalWestern"
+msgstr "Традиционна Коледа"
+
+msgid "shopOverlay/tooltip/content"
+msgid_plural "plural/shopOverlay/tooltip/content"
+msgstr[0] "{{@ style (color $color)}} {{count}} {{/}}празничен пакет е достъпен днес"
+msgstr[1] "{{@ style (color $color)}} {{count}} {{/}}празнични пакета са достъпни днес"
+msgstr[2] "{{@ style (color $color)}} {{count}} {{/}}празнични пакета са достъпни днес"
+
+msgid "shopOverlay/tooltip/footer"
+msgstr "Не можете да купите повече от %(maxCount)s празнични пакета за 24 часа"
+
+msgid "shopOverlay/tooltip/lastDay"
+msgstr "Днес е последният ден от събитието — вече сте получили всички достъпни празнични пакети."
+
+msgid "shopOverlay/tooltip/lock"
+msgstr "Днес вече сте получили %(maxCount)s празнични пакети. Лимитът ще се нулира след %(hours)s ч.: %(minutes)s мин."
+
+msgid "shopOverlay/tooltip/title"
+msgstr "Покупка на празнични пакети"
+
+msgid "slotLockedTooltip/caption"
+msgstr "Подобрете тази зона за декорация до {{@ style (color $color)}}ниво {{level}}, {{/}}за да отключите този слот."
+
+msgid "surprise/system_massage/claim_failed"
+msgstr "Грешка при получаване на подарък. Операцията е временно недостъпна."
+
+msgid "surpriseBanner/active/description"
+msgstr "Подаръкът е готов за получаване"
+
+msgid "surpriseBanner/inactive/description"
+msgstr "Очаквайте скоро подарък"
+
+msgid "surpriseBanner/title"
+msgstr "Хо, хо, хо, командири!"
+
+msgid "surpriseGift/primaryButton"
+msgstr "Покажи в Парка"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus"
+msgstr "Добавен е бонус +%(value)s%% %(bonusName)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/creditsFactor"
+msgstr "към кредитите"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/freeXPFactor"
+msgstr "към свободния опит"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/tankmenXPFactor"
+msgstr "към опита на екипажа"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/bonus/xpFactor"
+msgstr "към бойния опит"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/guest/guest_A"
+msgstr "Стив"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_token"
+msgstr "Добавен е Печат за майсторство"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_mastery_challenge_tokens"
+msgstr "Добавени са %(count)s печата за майсторство"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_token"
+msgstr "Добавен е Печат за предизвикателство"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/ho_simple_challenge_tokens"
+msgstr "Добавени са %(count)s Печата за предизвикателство"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoin"
+msgstr "Добавен е жетон за подаръчния терминал"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/nyCoins"
+msgstr "Добавен е жетон за подаръчния терминал: %(count)s"
+
+msgid "systemMessage/challenge/guestQuestsCompleted/title"
+msgstr "Задачата на %(guest)s е изпълнена!"
+
+msgid "systemMessage/questsFormatter/sackOwnerUnlock"
+msgstr "Котаракът Фердинанд пристигна"
+
+msgid "systemMessage/sackBundleRewardsMessage/header"
+msgstr "Насладете се на подаръка си!"
+
+msgid "tabBar/Fair"
+msgstr "Панаир"
+
+msgid "tabBar/Fir"
+msgstr "Елха"
+
+msgid "tabBar/FriendFair"
+msgstr "Панаир"
+
+msgid "tabBar/FriendFir"
+msgstr "Елха"
+
+msgid "tabBar/FriendInstallation"
+msgstr "Инсталация"
+
+msgid "tabBar/FriendResources"
+msgstr "Ресурси"
+
+msgid "tabBar/FriendTown"
+msgstr "Изглед на селото"
+
+msgid "tabBar/Installation"
+msgstr "Инсталация"
+
+msgid "tabBar/Resources"
+msgstr "Ресурси"
+
+msgid "tabBar/Town"
+msgstr "Изглед на селото"
+
+msgid "tabBar/body/Fair"
+msgstr "Подобрете панаира, за да увеличите нивото на празничната атмосфера."
+
+msgid "tabBar/body/Fir"
+msgstr "Подобрете елхата, за да увеличите нивото на празничната атмосфера."
+
+msgid "tabBar/body/FriendFair"
+msgstr "Панаирът, украсен от вашия приятел."
+
+msgid "tabBar/body/FriendFir"
+msgstr "Елхата, украсена от вашия приятел."
+
+msgid "tabBar/body/FriendInstallation"
+msgstr "Инсталацията, украсена от вашия приятел."
+
+msgid "tabBar/body/FriendResources"
+msgstr "Събирайте ресурси от селата на най-добрите си приятели и печелете награди."
+
+msgid "tabBar/body/FriendTown"
+msgstr "Изглед на украсените обекти в селото на вашия приятел."
+
+msgid "tabBar/body/Installation"
+msgstr "Подобрете инсталацията, за да увеличите нивото на празничната атмосфера."
+
+msgid "tabBar/body/Resources"
+msgstr "Събирайте ресурси, за да напреднете в събитието Новогодишно настъпление."
+
+msgid "tabBar/body/Town"
+msgstr "Подобрете обектите в селото си, за да увеличите нивото на празничната атмосфера."
+
+msgid "tabBar/body/guestA"
+msgstr "Изпълнете задачите на Стив, за да получите награди, включително икономически бонуси."
+
+msgid "tabBar/body/headquarters"
+msgstr "В централата ще намерите всички гости, както и предметите, които са им подарени."
+
+msgid "tabBar/body/sackOwner"
+msgstr "Изпълнете мисиите на Фердинанд, за да вземете повече награди."
+
+msgid "tabBar/body/tournament"
+msgstr "Изпълнявайте специални мисии и получавайте ценни награди."
+
+msgid "tabBar/guestA"
+msgstr "Задачи"
+
+msgid "tabBar/headquarters"
+msgstr "Щаб"
+
+msgid "tabBar/previous"
+msgstr "Наследство"
+
+msgid "tabBar/sackOwner"
+msgstr "Фердинанд"
+
+msgid "tabBar/title/Fair"
+msgstr "?empty?"
+
+msgid "tabBar/title/Fir"
+msgstr "?empty?"
+
+msgid "tabBar/title/Installation"
+msgstr "?empty?"
+
+msgid "tabBar/title/Resources"
+msgstr "?empty?"
+
+msgid "tabBar/title/Town"
+msgstr "?empty?"
+
+msgid "tabBar/title/guestA"
+msgstr "Задачи"
+
+msgid "tabBar/title/headquarters"
+msgstr "Щаб"
+
+msgid "tabBar/title/sackOwner"
+msgstr "Фердинанд"
+
+msgid "tabBar/title/tournament"
+msgstr "Предизвикателство \"Новогодишно настъпление\""
+
+msgid "tabBar/tournament"
+msgstr "Предизвикателство"
+
+msgid "tankSlot/tooltip/bonus"
+msgstr "+%(value)%"
+
+msgid "tankSlot/tooltip/description"
+msgstr "Можете да изберете всяка машина ниво V–X (без Премиум машини и такива под наем) за слота. Нивото на машината зависи от нивото на празничната атмосфера. Бонусът за всеки слот с машина се избира ръчно:"
+
+msgid "tankSlot/tooltip/freeXPFactor"
+msgstr "към Свободния опит"
+
+msgid "tankSlot/tooltip/header"
+msgstr "Слот за празничната операция"
+
+msgid "tankSlot/tooltip/secondaryDescription"
+msgstr "Максималният бонус към кредитите, активиран по време на акцията, ще се прилага за машините за \"Новогодишното настъпление\" за определен период от време след края на акцията."
+
+msgid "tankSlot/tooltip/tankmenXPFactor"
+msgstr "към опита на екипажа"
+
+msgid "tankSlot/tooltip/xpFactor"
+msgstr "към бойния опит"
+
+msgid "titles/friendHangar"
+msgstr "СЕЛЦЕ НА ПРИЯТЕЛ"
+
+msgid "titles/holidayOps"
+msgstr "НОВОГОДИШНО НАСТЪПЛЕНИЕ"
+
+msgid "tooltip/randomHOToy/description"
+msgstr "Вземете произволна украса за коледната елха, панаира или инсталацията.\n\nДекорациите не влияят на нивото на празнична атмосфера. Те ще останат с вас, докато събитието приключи, и ще направят вашето селце приятно и уютно."
+
+msgid "tooltip/randomHOToy/title"
+msgstr "Случайна украса"
+
+msgid "tooltip/randomHOTreeColor/description"
+msgstr "Вземете произволен цвят за коледната елха във вашето селце.\n\nДекорациите не влияят на нивото на празнична атмосфера. Те ще останат с вас, докато събитието приключи, и ще направят вашето селце приятно и уютно."
+
+msgid "tooltip/randomHOTreeColor/title"
+msgstr "Цветове на дървото"
+
+msgid "totalBonusWidget/pbBonus"
+msgstr "+%(value)s%%"
+
+msgid "tournament/arrowButton/closed"
+msgstr "ВИЖТЕ ПОВЕЧЕ"
+
+msgid "tournament/arrowButton/opened"
+msgstr "ВИЖТЕ ПО-МАЛКО"
+
+msgid "tournament/backLabel"
+msgstr "КЪМ ПРЕДИЗВИКАТЕЛСТВО"
+
+msgid "toy18Infotype/decorLevel"
+msgstr "Ниво на украса"
+
+msgid "triggerHints/DecorationZones"
+msgstr "Увеличете нивото на\nзоната на декорацията!"
+
+msgid "triggerHints/Marketplace"
+msgstr "Неограничена възможност\nза закупуване на пакети"
+
+msgid "triggerHints/Resources"
+msgstr "Събирайте ресурси!"
+
+msgid "triggerHints/guestA"
+msgstr "Изпълнете задачите!"
+
+msgid "triggerHints/tabs/DecorationZones"
+msgstr "Увеличете нивото на\nзоната на декорацията!"
+
+msgid "triggerHints/tabs/Resources"
+msgstr "Събирайте ресурси!"
+
+msgid "triggerHints/tabs/guestA"
+msgstr "Изпълнете задачите!"
+
+msgid "triggerHints/tabs/tournament"
+msgstr "Изпълнявайте мисии!"
+
+msgid "triggerHints/tournament"
+msgstr "Изпълнявайте мисии!"
+
+msgid "upgrade/title/fair"
+msgstr "Повишете нивото на панаира до %(level)s"
+
+msgid "upgrade/title/fir"
+msgstr "Повишете нивото на елхата до %(level)s"
+
+msgid "upgrade/title/installation"
+msgstr "Повишете нивото на инсталацията до %(level)s"
+
+msgid "upgrade/title/notEnough"
+msgstr "Недостатъчно ресурси"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/body"
+msgstr "Показвай/скрий стила за \"Новогодишно настъпление\" върху нанесените елементи за външния вид. Бонусите към маскировката не се сумират."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/body"
+msgstr "Показвай/скрий стила за \"Новогодишно настъпление\" върху нанесените елементи за външния вид. Бонусите към маскировката не се сумират."
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/disabled/header"
+msgstr "Стил за Новогодишно настъпление"
+
+msgid "vehicleBonusPanel/tooltip/setCustomization/header"
+msgstr "Стил за Новогодишно настъпление"
+
+msgid "vehicleDiscountPopover/allPurchased"
+msgstr "Няма подходящи машини. Всички машини ниво {{level}} за изследване вече са придобити."
+
+msgid "vehicleDiscountPopover/category/nation"
+msgstr "Нация"
+
+msgid "vehicleDiscountPopover/category/type"
+msgstr "Вид"
+
+msgid "vehicleDiscountPopover/footerBtn/cancel"
+msgstr "Отмени"
+
+msgid "vehicleDiscountPopover/footerBtn/select"
+msgstr "Избери"
+
+msgid "vehicleDiscountPopover/noSuitableVehicles"
+msgstr "Не са открити подходящи машини, отговарящи на избрания критерий."
+
+msgid "vehicleDiscountPopover/subtitle"
+msgstr "Изберете машина ниво {{level}}, за да приложите {{@ style (color $color)}} {{discount}}% отстъпка в кредити{{/}} към нея. Списъкът не показва машини, които вече имат същата или по-голяма отстъпка."
+
+msgid "vehicleDiscountPopover/title"
+msgstr "Изберете машина ниво {{level}}"
+
+msgid "vehicleDiscountPopover/tooltip"
+msgstr "Линията на тази машина води до:"
+
+msgid "vehiclesView/bonusFormat"
+msgstr "+%(bonus)s%%"
+
+msgid "vehiclesView/bonuses/description"
+msgstr "Бонусът за всеки отключен слот се избира ръчно."
+
+msgid "vehiclesView/bonuses/freeXPFactor"
+msgstr "Към свободния опит"
+
+msgid "vehiclesView/bonuses/levelUp"
+msgstr "Повишавайте вашето ниво на празнична атмосфера, за да избирате машини от по-горни нива за слотовете."
+
+msgid "vehiclesView/bonuses/separator"
+msgstr "ИЛИ"
+
+msgid "vehiclesView/bonuses/tankmenXPFactor"
+msgstr "Към опита на екипажа"
+
+msgid "vehiclesView/bonuses/xpFactor"
+msgstr "Към бойния опит"
+
+msgid "vehiclesView/levelsStr"
+msgstr "%(minLevel)s–%(maxLevel)s"
+
+msgid "vehiclesView/secondSubtitle"
+msgstr "Можете да изберете машина ниво V–X за слота. Нивото на машината зависи от нивото на празничната атмосфера."
+
+msgid "vehiclesView/subtitle"
+msgstr "Изберете която и да е машина (без Премиум машини и такива под наем) и получавайте допълнителни бонуси към избрания опит в Случайни битки."
+
+msgid "vehiclesView/title"
+msgstr "Машини за \"Новогодишно настъпление\""
+
+msgid "widget/description"
+msgstr "Имате три обекта за украсяване. Всеки обект има пет нива. За да подобрите обект, използвайте ресурсите {{@class $nowrap}}{{crystalIcon}} планински{{/}} кристал и {{@class $nowrap}}{{emeraldIcon}}чист{{/}} изумруд. Подобряването на обекти повишава нивото на празничната атмосфера."
+
+msgid "widget/economicBonus/creditTooltip/description"
+msgstr "Постоянно активен. Може да се повишава при изпълнение на задачи от Стив."
+
+msgid "widget/economicBonus/creditTooltip/title"
+msgstr "Бонус към кредитите"
+
+msgid "widget/economicBonus/infoTooltip/description"
+msgstr "Когато изпълнявате задачи от Стив, вие трупате икономически бонуси, които повишават както кредитите, които печелите във всяка битка, така и вид опит по ваш избор."
+
+msgid "widget/economicBonus/infoTooltip/title"
+msgstr "Икономически бонуси"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/disjunction"
+msgstr "или"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/firstDescription"
+msgstr "Повишете нивото на Празничната атмосфера до {{@ style (color $color)}}ниво {{level}}{{/}}"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/secondDescription"
+msgstr "Изберете {{@ style (color $color)}}машина от ниво равно{{/}} или по-ниско от нивото на празничната атмосфера."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/level/thirdDescription"
+msgstr "На ниво X в Празничната атмосфера, бонусите ще важат и за машини ниво XI."
+
+msgid "widget/economicBonus/widgetTooltip/errorType/title"
+msgstr "Не е активен бонус към опита"
+
+msgid "widget/economicBonus/widgetTooltip/errorType/vehicle/description"
+msgstr "Бонусът не се прилага за {{@ style (color $color)}}Премиум{{/}} и {{@ style (color $color)}}машини под наем{{/}}."
+
+msgid "widget/economicBonus/xpInfoTooltip/firstDescription"
+msgstr "Бонус към един от три вида опит по ваш избор."
+
+msgid "widget/economicBonus/xpInfoTooltip/secondDescription"
+msgstr "Активен, ако нивото на машината е равно или по-ниско от нивото на празничната атмосфера. Може да се повишава при изпълнение на задачи от Стив."
+
+msgid "widget/economicBonus/xpInfoTooltip/thirdDescription"
+msgstr "На ниво X в Празничната атмосфера, бонусите ще важат и за машини ниво XI."
+
+msgid "widget/economicBonus/xpInfoTooltip/title"
+msgstr "Бонус към опита"
+
+msgid "widget/menu/challenge/body"
+msgstr "Изпълнете предизвикателството \"Новогодишно настъпление\" и задачите на Стив, за да получите ценни награди, включително икономически бонуси."
+
+msgid "widget/menu/challenge/header"
+msgstr "Мисии"
+
+msgid "widget/menu/challenge/title"
+msgstr "МИСИИ"
+
+msgid "widget/menu/friendChallenge/body"
+msgstr "Следете напредъка на най-добрите си приятели по задачите от госта в събитието \"Новогодишно настъпление\"."
+
+msgid "widget/menu/friendChallenge/header"
+msgstr "Щаб на приятел"
+
+msgid "widget/menu/friendChallenge/title"
+msgstr "ЩАБ НА ПРИЯТЕЛ"
+
+msgid "widget/menu/friendGlade/body"
+msgstr "Събирайте ресурси от селата на вашите най-добри приятели и следете напредъка им в събитието Новогодишно настъпление."
+
+msgid "widget/menu/friendGlade/header"
+msgstr "Село на приятел"
+
+msgid "widget/menu/friendGlade/title"
+msgstr "СЕЛО НА ПРИЯТЕЛ"
+
+msgid "widget/menu/friends/body"
+msgstr "Събирайте ресурси от селата на вашите най-добри приятели и следете напредъка им в събитието Новогодишно настъпление."
+
+msgid "widget/menu/friends/disabledDescription"
+msgstr "Разделът \"Приятели\" в момента е недостъпен поради технически причини."
+
+msgid "widget/menu/friends/header"
+msgstr "Приятели"
+
+msgid "widget/menu/friends/title"
+msgstr "ПРИЯТЕЛИ"
+
+msgid "widget/menu/gift/title"
+msgstr "ТЕРМИНАЛ"
+
+msgid "widget/menu/glade/body"
+msgstr "Подобрете обектите в селото си, за да увеличите нивото на празничната атмосфера."
+
+msgid "widget/menu/glade/header"
+msgstr "Село"
+
+msgid "widget/menu/glade/title"
+msgstr "СЕЛО"
+
+msgid "widget/menu/info/body"
+msgstr "Подробна информация за \"Новогодишно настъпление\"."
+
+msgid "widget/menu/info/header"
+msgstr "За събитието"
+
+msgid "widget/menu/marketplace/body"
+msgstr "Купете наградите от минали събития \"Новогодишно настъпление\"."
+
+msgid "widget/menu/marketplace/header"
+msgstr "Магазин за Новогодишно настъпление"
+
+msgid "widget/menu/marketplace/title"
+msgstr "МАГАЗИН"
+
+msgid "widget/menu/rewards/body"
+msgstr "Списък с наградите за повишаване на нивото на празничната атмосфера."
+
+msgid "widget/menu/rewards/header"
+msgstr "Награди"
+
+msgid "widget/menu/rewards/title"
+msgstr "НАГРАДИ"
+
+msgid "widget/rewardsButton/label"
+msgstr "Награди за нива"
+
+msgid "widget/title"
+msgstr "Празнична атмосфера"
+
+msgid "widgetAtmosphere/editButton"
+msgstr "ПРЕИМЕНУВАНЕ"
+
+msgid "widgetAtmosphere/editTooltip/body"
+msgstr "Можете да изберете и запазите ново име за вашето село или да запазите оригиналното име."
+
+msgid "widgetAtmosphere/editTooltip/header"
+msgstr "Промяна на името на селото ви"
+
+msgid "widgetTooltip/level"
+msgstr "Ниво на атмосфера"
+
+msgid "widgetTooltip/levelsPattern"
+msgstr "{initialPoints} – {finalPoints}"
+
+msgid "widgetTooltip/necessaryPoint"
+msgstr "Точки за атмосфера"
+
+msgid "widgetTooltip/pointLevelStatus"
+msgstr " / {finalPoints}"
+
+msgid "widgetTooltip/title"
+msgstr "Ниво на празнична атмосфера"
+
+msgid "widgetTooltip/titleDescription"
+msgstr "Увеличете нивото на празничната атмосфера, за да получите ценни награди."

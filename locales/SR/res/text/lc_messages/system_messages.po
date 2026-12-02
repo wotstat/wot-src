@@ -1858,6 +1858,15 @@ msgstr "Transport uspešno završen. %(res)s industrijskih resursa transportovan
 msgid "fortification/vacationSet"
 msgstr "Utvrđenje će bit neutralno %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Akumuliranje slobodnog iskustva je suspendovano."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Rezerva slobodnog iskustva je trenutno nedostupna"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Rezerva slobodnog iskustva je dostupna"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Operacija nedostupna."
 
@@ -3252,6 +3261,9 @@ msgstr "Događaj Dobro zaslužena nagrada je trenutno nedostupan zbog održavanj
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Greška pri prijemu poklona. Operacija je trenutno nedostupna."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Operacija je trenutno nedostupna. Molimo pokušaj kasnije."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Greška primanja nagrade. Molim kontaktirajte Korisničku podršku."

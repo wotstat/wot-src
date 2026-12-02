@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Päästää lumimyrskyn valloilleen vaunusi ympärille vahingoittaen ja jäädyttäen vihollisia %duration% s ajan estäen niiden liikkeen ja kyvyt."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Pakkanen"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Ampuu liimaa, joka estää kaikki kyvyt %duration% s ajaksi ja tekee vähitellen vahinkoa. Voidaan käyttää näkymättömistä."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Liima"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Saa vaunusi hyppäämään kameran suuntaan vauhtia menettämättä."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Hyppy"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Ampuu hakeutuvan ohjuksen lukittauduttuaan %duration% s ajan. Seuraa kohdetta osumaan asti tai kunnes näköyhteys menetetään."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Ohjus"
+
+msgid "abilityTooltip/rage/body"
+msgstr "Vanusi saa %duration% s ajaksi nopeamman latausajan, tornin käännön ja lisää moottori tehoa, mutta kärsii vahinkoa joka sekunti. Se ei voi tuhoutua tänä aikana."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Raivo"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Aktivoi rakettitehostimen %duration% s ajaksi vähentäen itse kärsittyä törmäysvahinkoa ja häiriten hakeutuvien ohjusten jäljitystä."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Tehostin"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Korjaa vaunusi telat ja palauttaa pienen määrän kestopisteitä."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Paikkausteippi"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Tavallinen tykki hitailla, reilusti vahinkoa tekevillä paperipalloilla."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Paperipallo"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Lipastykki hitailla, panssarin läpäisevillä paperiluodeilla."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Paperiluodit"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Nopeasti ampuva, paperipiikeillä ladattu konetykki. Aluksi tarkka, mutta menettää nopeasti tarkkuuttaan."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Paperipiikit"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Skannaa aluetta vaunun edessä vahingoittaen ja merkiten vihollisia %duration% s ajan. Merkityt kohteet pysyvät näkyvissä ja kärsivät enemmän vahinkoa."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Skannaus"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Tule näkymättömäksi %duration% s ajaksi. Ensimmäinen laukaus tekee enemmän vahinkoa."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Näkymättömyys"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Sijoittaa tykkitornin, joka havaitsee vihollisia ja hyökkää niiden kimppuun. Vain kaksi tykkitornia voi olla kerrallaan aktiivisena – kun kolmas sijoitetaan, poistetaan vanhin tykkitorni."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Tykkitorni"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Suurin jonotusaika taisteluun on täyttynyt. Valitse toinen palvelin tai yritä myöhemmin uudelleen."
+
+msgid "banner/eventLasts"
+msgstr "%(day)s. %(month)s asti"
+
+msgid "banner/info/disabled"
+msgstr "Tapahtuma tulee aktiiviseksi pian"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Tapahtuma tulee aktiiviseksi pian"
+
+msgid "banner/new"
+msgstr "UUTTA"
+
+msgid "banner/pause"
+msgstr "%(chapter)s luvun taistelut\nalkavat %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Tapahtumataistelut ovat ohi\nEdistyminen on saatavilla"
+
+msgid "banner/postmortem_until"
+msgstr "%(date)s asti"
+
+msgid "banner/startsIn"
+msgstr "Alkaa %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Juhlapelimuoto"
+
+msgid "banner/title"
+msgstr "TALVIRETKI"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Aktiiviset pelaajat:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "SAARI VALLATTU"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Vihollinen on valtausalueella"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Tuhoa vihollisen tykkitornit"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Vallattu!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Ei saatavilla"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Nappaa lahjoja ja toimita niitä joukkueesi tukikohtaan"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Lahjoja syntyy tietyille kartan alueille – pidä huoli, että joukkueesi on siellä keräämässä ne"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Voit myös varastaa lahjoja vihollisjoukkueiden tukikohdista"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Tuhoa vihollisvaunuja saadaksesi ne pudottamaan lahjoja"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Nappaa lahjoja ja toimita niitä joukkueesi tukikohtaan"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Lahjoja syntyy tietyille kartan alueille – pidä huoli, että joukkueesi on siellä keräämässä ne"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Voit myös varastaa lahjoja vihollisjoukkueiden tukikohdista"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Tuhoa vihollisvaunuja saadaksesi ne pudottamaan lahjoja"
+
+msgid "battle/helpView/title"
+msgstr "Kuinka pelata"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Kerää lahjoja voittaaksesi. Löydät niitä hajallaan kartalta tai vihollistukikohdista. Voit myös poimia niitä tuhottuasi vihollisvaunuja."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Hanki lahjoja!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Pysy valppaana sillä toiset joukkueet yrittävät varastaa lahjoja teiltä. Estä niitä tekemästä sitä – tai varasta heidän lahjansa ensin!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "TALVIRETKI"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Joukkueesi tukikohta palauttaa vähitellen kestopisteitäsi ellet ole vihollistulen kohteena."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Oma koti kullan kallis"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Valitse oikean tyyppinen vaunu maksimoimaan suorituksesi. Kantajat ovat superovelia, Puolustajat voivat havaita ja metsästää vihollisia ja Rynnäköijät tekevät valtavasti vahinkoa."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Mikä on tyyppisi?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Ammu"
+
+msgid "battle/settings/disabled"
+msgstr "Et voi vaihtaa näitä asetuksia tässä pelimuodossa"
+
+msgid "common/teams/blue"
+msgstr "Sininen"
+
+msgid "common/teams/magenta"
+msgstr "Violetti"
+
+msgid "common/teams/yellow"
+msgstr "Keltainen"
+
+msgid "entryPointTooltip/complete"
+msgstr "Ylimääräisiä palkintoja ansaittavaksi"
+
+msgid "entryPointTooltip/description"
+msgstr "Lomaoperaation kylään on ilmestynyt mystinen kauppa täynnä outouksia. Sisältä kaiken muun oudon ja ihmeellisen sälän seasta löytyy epätavanomainen lautapeli. Lähempi tarkastelu paljastaa talvisen, paperista tehdyn pienoismaailman ja... liikkuvatko nuo hahmot? Lautapeli kutsuu sukeltavaan juhlahaasteen unohtumattomaan seikkailuun lahjojen toivossa!"
+
+msgid "entryPointTooltip/header"
+msgstr "TALVIRETKI"
+
+msgid "entryPointTooltip/mode"
+msgstr "PELIMUOTO"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "– vaihdetaan toiseen pelimuotoon"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Tapahtuma tulee aktiiviseksi pian"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Tietokoneesi suorituskyky ei riitä tähän pelimuotoon. Kohtaat ongelmia grafiikan ja vaunujen liikkumisen kanssa. Pelin kaatuminen on myös todennäköistä."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Tämä pelimuoto vaatii hyvää suorituskykyä tietokoneelta. Kohtaat ongelmia kartan lataamisen, grafiikoiden ja vaunujen liikkeen kanssa. Mikäli kohtaat ongelmia, koeta heikentää grafiikan laatua asetuksista."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Heikko suorituskyky"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Heikentynyt suorituskyky"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Kaikki Talviretken taistelut ovat ohi"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Taistelut eivät ole saatavilla"
+
+msgid "npc"
+msgstr "Vartija-vaunu"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Taistelupisteiden palkinto"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Kyvyllä avustettu"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Tukikohtaa puolustettu"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Vahinkoa aiheutettu"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Toimitettu"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Tuhottu"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Törmääminen"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Havaitseminen / Avustus"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Sininen"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Violetti"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Keltainen"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1."
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2."
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3."
+
+msgid "postBattle/captionSubtitle"
+msgstr "Taistelu päättyi: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Talviretki %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "SULJE"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Lisää kilttien listallesi"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Lisää tuhmien listallesi"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Pelatkaa uudestaan yhdessä"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Poista kilttien listaltasi"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Poista tuhmien listaltasi"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Lähetä lomatervehdys"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Pelaajan paperit"
+
+msgid "postBattle/continueButton"
+msgstr "Jatka"
+
+msgid "postBattle/place"
+msgstr "Sijoitus"
+
+msgid "postBattle/placeInTeam"
+msgstr "Sijoitus joukkueessa"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Taistelun tulos"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Taistelun pisteet"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "Joukkueesi sijoituksen ja henkilökohtaisen suorituksesi perusteella olet ansainnut"
+
+msgid "postBattle/team"
+msgstr "Joukkue"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Palkintosi yhteensä"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Lahjakolikot"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Kyvyllä avustettu"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Kyvyllä avustettu"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Kyvyllä avustettu"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Tukikohtaa puolustettu"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Vahinkoa aiheutettu"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Vahinkoa otettu"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Vahinkoa otettu"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Vahinkoa otettu"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Vahinkoa aiheutettu"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Vahinkoa aiheutettu"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Vahinkoa otettu"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Toimitettu"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Vahinkoa otettu"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Vahinkoa otettu"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Vahinkoa aiheutettu"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Vahinkoa aiheutettu"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Torni tuhosi"

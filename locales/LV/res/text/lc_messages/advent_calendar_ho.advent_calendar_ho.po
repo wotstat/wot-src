@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n != 0 ? 1 : 2);"
+
+msgid "bonusName/ny_gp"
+msgstr "Dāvanu monētas"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Izmantojiet resursus, lai atvērtu durvis un katru dienu līdz {{date}} saņemtu dāvanas.\n31. decembrī pēdējo durvīti varēsi atvērt bez maksas."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Resursus var iegūt izpildot misijas, savāktus katru dienu no jūsu Ciemata un jūsu labāko draugu Ciematiem, vai saņemot Lielajās kastēs."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Nepietiekami Resursi"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Atveriet atlikušās Adventes kalendāra durtiņas, izmantojot Brīvdienu Operācijas resursus, līdz {{date}}."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Dāvanu termināla Tokens pievienots"
+
+msgid "notification/ny_gp/title"
+msgstr "Dāvanu monētas pievienotas"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D pielikumi"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Nejauša koka krāsa"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Kredīti"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Zelts"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "VIII–X līmeņa tanks"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Nejauši resursi"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "II-V Līmeņa Premium tanks"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Silts dzintars"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Akmens kristāls"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Tīrs smaragds"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Meteorisks dzelzs"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "WoT Premium konta dienas"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Nejauša dekorācija"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "3D stili IX-X līmeņa tankiem"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Lielā Jaunā Gada kaste"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "KATRA KASTE SATUR"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Sarakstā iekļauto priekšmetu izkrišanas iespēja: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Atveriet vēl {{@ style (color #FFE4C0)}} {{count}} kalendāra durtiņas{{/}}, lai saņemtu šo dāvanu."
+msgstr[1] "Atveriet vēl {{@ style (color #FFE4C0)}} {{count}} kalendāra durtiņas{{/}}, lai saņemtu šo dāvanu."
+msgstr[2] "Atveriet vēl {{@ style (color #FFE4C0)}} {{count}} kalendāra durtiņas{{/}}, lai saņemtu šo dāvanu."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Dāvana nav saņemta laikā"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Vēl neiegūtos"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Lai atbloķētu, saņemiet iepriekšējo dāvanu progresa ķēdē."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Saņemts"
+
+msgid "purchaseView/cancel"
+msgstr "Atcelt"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Resursus var iegūt izpildot misijas,\nsavāktus katru dienu no jūsu Ciemata un jūsu labāko draugu Ciematiem, vai saņemot Lielajās kastēs."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Nepietiekami Resursi"
+
+msgid "purchaseView/open"
+msgstr "Atvērt"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Uz kastēm"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Nospiediet, lai ietu uz Lielajām kastēm"
+
+msgid "server_error"
+msgstr "Operācija nav īslaicīgi pieejama tehnisku iemeslu dēļ. Lūdzu mēģiniet vēlreiz vēlāk."

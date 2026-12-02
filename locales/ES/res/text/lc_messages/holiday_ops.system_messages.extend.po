@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Has encontrado todos los decorados ocultos del Pueblo."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "¡Enhorabuena!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "No se ha podido activar el descuento: error del servidor."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Error al activar el descuento: el descuento de este vehículo ya está activado."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Error al activar el descuento: ya has comprado el vehículo."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Error al activar el descuento: no se ha encontrado el descuento de este vehículo."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Error al activar el descuento: no se han encontrado descuentos."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Has activado un descuento del %(discount)s %% en el %(vehName)s."
+
+msgid "holidayOps/bought/credits"
+msgstr "Créditos gastados: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Oro gastado: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Has comprado"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Error al comprar: Recursos insuficientes."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Error: compra no disponible temporalmente."
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Error al comprar. El servicio no está disponible temporalmente."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Has completado todas las misiones por maestría de desafío de Operaciones festivas."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Misiones por maestría de desafío de Operaciones festivas completadas: %(count)s de %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Todas las misiones de desafío de Operaciones festivas completadas."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "%(discount)s %% de descuento en el precio de compra de la recompensa de maestría"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Misiones de desafío de Operaciones festivas completadas: %(count)s de %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Comandante %(name)s añadido"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "No se ha podido activar la estación de regalos. Error del servidor."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Error al activar la estación de regalos. Espera a que se complete la operación anterior."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Error al activar la estación de regalos. Error del servidor."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Error al activar la estación de regalos. Error del servidor."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Error al comprar fichas. Número de fichas erróneo."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Error al comprar fichas. Tipo de recurso de pago erróneo."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Error al comprar fichas. Recursos insuficientes."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "No se ha podido activar la estación de regalos. Error del servidor."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Error al comprar fichas. La compra no está disponible temporalmente."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Recursos reunidos"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Error al recoger recursos. El servicio no está disponible temporalmente."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Recursos convertidos.\nHas gastado: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Transacción de recursos"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Error al convertir recursos. El servicio no está disponible temporalmente."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Recursos convertidos.\nHas recibido: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Transacción de recursos"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "No se han podido recibir las recompensas por subir de nivel la atmósfera festiva."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Has gastado: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Fichas de la estación de regalos compradas: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "No se ha podido colocar la decoración. Error del servidor."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Lote con recompensas comprado."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Error al comprar el lote. La compra no está disponible temporalmente."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "¡Enhorabuena!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "Has comprado %(petName)s con éxito."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr "Has comprado el estilo 3D «%(style)s» con éxito."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "Has comprado %(vehName)s con éxito."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "La feria ha subido de nivel. Nivel actual: %(level)s. Recibes %(items)s ejemplar(es) de decoraciones de feria nuevas."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "El árbol de Navidad ha subido de nivel. Nivel actual: %(level)s. Recibes %(items)s ejemplar(es) de decoraciones del árbol de Navidad nuevas."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "La instalación ha subido de nivel. Nivel actual: %(level)s. Recibes %(items)s ejemplar(es) de decoraciones de instalación nuevas."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Error al subir de nivel."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "¡Enhorabuena!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Tu feria ha alcanzado el nivel máximo."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Tu árbol de Navidad ha alcanzado el nivel máximo."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Tu instalación ha alcanzado el nivel máximo."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "Recompensa recibida"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Recompensas por recoger recursos de tus amigos durante las Operaciones festivas."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Recompensas recibidas"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "No se han podido recibir las recompensas.\nLa operación no está disponible temporalmente."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Ámbar cálido: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Cristal de roca: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Esmeralda pura: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Hierro meteórico: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "Has comprado %(setName)s."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "Compra no disponible temporalmente por problemas técnicos. Inténtalo de nuevo más tarde."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "No se ha podido comprar"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Lote mejorado"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Lote excelente"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Lote impresionante"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Lote asombroso"

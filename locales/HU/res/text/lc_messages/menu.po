@@ -1238,13 +1238,13 @@ msgid "crystals/info/tab/earn/events/title"
 msgstr "KÖTVÉNYEK AZ ESEMÉNYEKÉRT"
 
 msgid "crystals/info/tab/earn/level/description"
-msgstr "Kötvényeket %(level10And11)-es szintű kifejleszthető járművekkel és %(level9)-es szintű prémium járművekkel szerezhetsz,\namelyek aktív indikátorral rendelkeznek, a következő módban:"
+msgstr "Kötvényeket %(level10And11)-es szintű kifejleszthető járművekkel és %(level9And10)-es szintű prémium járművekkel szerezhetsz,\namelyek aktív indikátorral rendelkeznek, a következő módban:"
 
 msgid "crystals/info/tab/earn/level/descriptionContent/level10And11"
 msgstr "X-XI-es szint"
 
-msgid "crystals/info/tab/earn/level/descriptionContent/level9"
-msgstr "IX-es szint"
+msgid "crystals/info/tab/earn/level/descriptionContent/level9And10"
+msgstr "IX-X-es szint"
 
 msgid "crystals/info/tab/earn/level/mod/0"
 msgstr "Normál\ncsata"
@@ -1283,10 +1283,16 @@ msgid "crystals/info/tab/get/card/win"
 msgstr "Győzelem"
 
 msgid "crystals/info/tab/get/description"
-msgstr "Harcolj Normál csatákban aktív indikátorral rendelkező járművekkel, hogy kötvényeket szerezz. Minél jobb helyezést érsz el a csatában a szerzett alap tapasztalat alapján, annál több kötvényt kapsz a csatáért."
+msgstr "Harcolj %(randomBattles)s ban aktív indikátorral rendelkező járművekkel, hogy kötvényeket szerezz. Minél jobb helyezést érsz el a csatában a szerzett alaptapasztalat alapján, annál több kötvényt kapsz a csatáért."
 
-msgid "crystals/info/tab/get/random"
-msgstr "NORMÁL CSATA"
+msgid "crystals/info/tab/get/descriptionContent/randomBattles"
+msgstr "Normál csaták"
+
+msgid "crystals/info/tab/get/levels"
+msgstr "IX-es prémium, valamint X–XI-es kifejleszthető járművek"
+
+msgid "crystals/info/tab/get/vehicles"
+msgstr "X-es szintű prémium járművek"
 
 msgid "crystals/info/tab/getTab"
 msgstr "Megszerzés feltételei"

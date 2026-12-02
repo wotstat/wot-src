@@ -1,0 +1,407 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n==1) ? 0 : (n>=2 && n<=4) ? 1 : 2;"
+
+msgid "abilityTooltip/description/_105mm_AP_DM13_grinch"
+msgstr "Tento rychlopalný kulomet, který představuje vrchol techniky origami, vypouští salvu papírových hrotů. Jeho průbojnost není nejvyšší, ale samotný objem papíru je impozantní! Zpočátku je velmi přesný, ale čím déle střílí, tím více ztrácí přesnost."
+
+msgid "abilityTooltip/description/_105mm_OFL_105_D1504_grinch"
+msgstr "Bezchybně složené dělo se zásobníkem, které střílí pomalu, ale má průbojné náboje. Vyrobené s přesností origami vám pomůže stylově rozstřílet vaše nepřátele."
+
+msgid "abilityTooltip/description/_152mm_AP_T_grinch"
+msgstr "Pečlivě zkonstruované standardní papírové dělo vybavené pomalou, ale vysoce destruktivní koulí. Způsobuje zničující škody, které vám pomohou eliminovat nepřátele s elegancí i silou."
+
+msgid "abilityTooltip/description/builtinGrinchBlizzard"
+msgstr "V okruhu %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s kolem vašeho vozidla vytvoří oblast sněhové bouře. Po dobu %(ffaf5e_Open)s%(debuffDuration)s s%(ffaf5e_Close)s efekt způsobuje každou sekundu poškození a zmrazí nepřátele. Zmrzlé cíle se nemohou pohybovat a používat schopnosti."
+
+msgid "abilityTooltip/description/builtinGrinchDart"
+msgstr "Vystřelí na stanovenou pozici kouli lepidla, která proniká pancířem. Po dobu %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s lepidlo způsobuje průběžně malé poškození a vypíná všechny schopnosti cíle. Lepidlo lze vystřelit po aktivaci schopnosti „Maskování“, aniž byste odhalili svou pozici, díky čemuž je zvlášť užitečné proti cílům s aktivovanou schopností „Zuřivost“."
+
+msgid "abilityTooltip/description/builtinGrinchFlare"
+msgstr "V okruhu %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s označí na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s všechny cíle. Označené cíle obdrží vyšší poškození, zůstávají neustále odhalené pro všechny ostatní týmy a častěji na ně útočí boti."
+
+msgid "abilityTooltip/description/builtinGrinchHeal"
+msgstr "V okruhu %(ffaf5e_Open)s%(radius)s m%(ffaf5e_Close)s kolem vašeho vozidla po dobu %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s léčí a inspiruje všechny spojence. Inspirovaní spojenci rychleji nabíjí a mají vyšší rychlost jízdy."
+
+msgid "abilityTooltip/description/builtinGrinchJump"
+msgstr "Když potřebujete náhlý příval výkonu, abyste se dostali z obtížné situace nebo se vrhli do víru boje, vaše vozidlo rychle vyskočí ve směru kamery, aniž by ztratilo rychlost."
+
+msgid "abilityTooltip/description/builtinGrinchMissiles"
+msgstr "Vystřelí řízenou střelu, která způsobí obrovské škody a sleduje cíl, dokud se nepřeruší navádění nebo nenarazí na překážku. Střely musí být zaměřeny po dobu %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s před tím, než je lze odpálit."
+
+msgid "abilityTooltip/description/builtinGrinchRage"
+msgstr "Po dobu %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s bude mít vaše vozidlo vyšší rychlost nabíjení, rychlost otáčení věže a výkon motoru, ale také každou sekundu obdrží poškození. Dokud bude schopnost aktivní, vaše vozidlo nemůže být zničeno. Tuto schopnost lze zrušit schopností „Mráz“ vozidla Assault nebo schopností „Lepidlo“ vozidla Carrier."
+
+msgid "abilityTooltip/description/builtinGrinchRam"
+msgstr "Na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s aktivuje raketové trysky, snižuje poškození způsobené nárazem a ruší navádění řízené střely."
+
+msgid "abilityTooltip/description/builtinGrinchRepairkit"
+msgstr "Když váš precizně vyrobený papírový tank dostane zásah, na pomoc přichází lepicí páska: tento praktický nástroj opravuje pásy a moduly a zároveň obnovuje malé množství bodů výdrže, abyste mohli pokračovat v boji."
+
+msgid "abilityTooltip/description/builtinGrinchSonar"
+msgstr "Snímá oblast blízko zvolené pozice. Nepřátelé v oblasti obdrží malé poškození a jsou na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s označeni. Označené cíle obdrží vyšší poškození, zůstávají neustále odhalené pro všechny ostatní týmy a častěji na ně útočí boti."
+
+msgid "abilityTooltip/description/builtinGrinchStealth"
+msgstr "Po krátké prodlevě na %(ffaf5e_Open)s%(duration)s s%(ffaf5e_Close)s zmizíte v oblaku konfet a nikdo vás nemůže aktivně odhalit. Efekt se zruší při střelbě, obdržení poškození nebo označení. První výstřel z úkrytu způsobí bonusové poškození."
+
+msgid "abilityTooltip/description/builtinGrinchTurret"
+msgstr "Umístí věž, která nezávisle vyhledává nepřátele a útočí na ně. Ve vozidle můžete přepravovat až dvě věže a na mapě mohou být umístěné současně až dvě věže. Když umístíte třetí věž, nejstarší věž bude zničena."
+
+msgid "abilityTooltip/name/_105mm_AP_DM13_grinch"
+msgstr "Papírové hroty"
+
+msgid "abilityTooltip/name/_105mm_OFL_105_D1504_grinch"
+msgstr "Papírové střely"
+
+msgid "abilityTooltip/name/_152mm_AP_T_grinch"
+msgstr "Papírová koule"
+
+msgid "abilityTooltip/name/builtinGrinchBlizzard"
+msgstr "Mráz"
+
+msgid "abilityTooltip/name/builtinGrinchDart"
+msgstr "Lepidlo"
+
+msgid "abilityTooltip/name/builtinGrinchFlare"
+msgstr "Světlice"
+
+msgid "abilityTooltip/name/builtinGrinchHeal"
+msgstr "Léčivá aura"
+
+msgid "abilityTooltip/name/builtinGrinchJump"
+msgstr "Skok"
+
+msgid "abilityTooltip/name/builtinGrinchMissiles"
+msgstr "Střela"
+
+msgid "abilityTooltip/name/builtinGrinchRage"
+msgstr "Zuřivost"
+
+msgid "abilityTooltip/name/builtinGrinchRam"
+msgstr "Zrychlení"
+
+msgid "abilityTooltip/name/builtinGrinchRepairkit"
+msgstr "Lepicí páska"
+
+msgid "abilityTooltip/name/builtinGrinchSonar"
+msgstr "Snímač"
+
+msgid "abilityTooltip/name/builtinGrinchStealth"
+msgstr "Maskování"
+
+msgid "abilityTooltip/name/builtinGrinchTurret"
+msgstr "Věž"
+
+msgid "abilityTooltip/types/ability"
+msgstr "Schopnost"
+
+msgid "abilityTooltip/types/gun"
+msgstr "Dělo"
+
+msgid "chapterHeaderTooltip/dates"
+msgstr "%(start)s – %(end)s"
+
+msgid "chapterHeaderTooltip/description"
+msgstr "Více dárkových mincí můžete také získat plněním speciálních denních misí v náhodných bitvách."
+
+msgid "chapterHeaderTooltip/subtitle/1"
+msgstr "1. kapitola"
+
+msgid "chapterHeaderTooltip/subtitle/2"
+msgstr "2. kapitola"
+
+msgid "chapterHeaderTooltip/subtitle/3"
+msgstr "3. kapitola"
+
+msgid "chapterHeaderTooltip/title"
+msgstr "Rozvrh Zimního nájezdu"
+
+msgid "common/yes"
+msgstr "Potvrzuji!"
+
+msgid "counter/aboveMaxValue"
+msgstr "+9999"
+
+msgid "duration/days"
+msgid_plural "duration/days"
+msgstr[0] "{days} den"
+msgstr[1] "{days} dny"
+msgstr[2] "{days} dny"
+
+msgid "duration/hours"
+msgstr "{hours} h"
+
+msgid "duration/minutes"
+msgstr "{minutes} min"
+
+msgid "gameBoardView/closeButton/label"
+msgstr "DO GARÁŽE"
+
+msgid "gameBoardView/header/eventDate"
+msgstr "%(start)s – %(end)s"
+
+msgid "gameBoardView/header/title"
+msgstr "Zimní nájezd"
+
+msgid "gameBoardView/infoButton/label"
+msgstr "O ZIMNÍM NÁJEZDU"
+
+msgid "gameBoardView/menu/allModes"
+msgstr "VŠECHNY REŽIMY"
+
+msgid "gameBoardView/menu/modeName"
+msgstr "ZIMNÍ NÁJEZD"
+
+msgid "gameBoardView/missionCard/title/assault"
+msgstr "MISE PRO\nASSAULT"
+
+msgid "gameBoardView/missionCard/title/carrier"
+msgstr "MISE PRO\nCARRIER"
+
+msgid "gameBoardView/missionCard/title/defender"
+msgstr "MISE PRO\nDEFENDER"
+
+msgid "gameBoardView/missionCard/title/random"
+msgstr "NÁHODNÁ\nMISE"
+
+msgid "gameBoardView/missionCard/unavailable"
+msgstr "Další mise bude k dispozici za"
+
+msgid "gameBoardView/missionTotal"
+msgstr "Mise:"
+
+msgid "gameBoardView/missionsDialog/acknowledge"
+msgstr "Potvrdit"
+
+msgid "gameBoardView/missionsDialog/acknowledgeKey"
+msgstr "ESC"
+
+msgid "gameBoardView/missionsDialog/description"
+msgstr "Všechny mise je potřeba splnit jednu po druhé"
+
+msgid "gameBoardView/missionsDialog/filter/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/missionsDialog/filter/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/missionsDialog/filter/defender"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/missionsDialog/filter/random"
+msgstr "NÁHODNÉ"
+
+msgid "gameBoardView/missionsDialog/precondition/random"
+msgstr "Vozidla IV.–XI. úrovně. Náhodné bitvy."
+
+msgid "gameBoardView/missionsDialog/title"
+msgstr "Dostupné mise"
+
+msgid "gameBoardView/missionsTooltip/event/body"
+msgstr "Zobrazit mise dostupné pro herní režim „Zimní nájezd“"
+
+msgid "gameBoardView/missionsTooltip/event/heading"
+msgstr "Mise Zimního nájezdu"
+
+msgid "gameBoardView/missionsTooltip/random/body"
+msgstr "Zobrazit mise dostupné pro náhodné bitvy"
+
+msgid "gameBoardView/missionsTooltip/random/heading"
+msgstr "Náhodné mise"
+
+msgid "gameBoardView/notepadMissions/allMissionsCompleted"
+msgstr "Dokončili jste všechny dnešní mise. Vraťte se zítra."
+
+msgid "gameBoardView/notepadMissions/allMissionsCompletedNoTomorrow"
+msgstr "Skvělá práce! Dokončili jste všechny mise."
+
+msgid "gameBoardView/notepadMissions/oneTypeAvailable"
+msgstr "Pro zobrazení dostupných misí klikněte na {T3}!"
+
+msgid "gameBoardView/notepadMissions/onlyRandomAvailable"
+msgstr "Prohlédněte si své mise pro náhodné bitvy a získejte dárkové mince!"
+
+msgid "gameBoardView/notepadMissions/prize"
+msgstr "+{prize}"
+
+msgid "gameBoardView/notepadMissions/progress"
+msgstr "{current}/{target}"
+
+msgid "gameBoardView/notepadMissions/randomBattlesNote"
+msgstr "Všechny mise v náhodných bitvách lze plnit ve vozidlech IV.–XI. úrovně."
+
+msgid "gameBoardView/notepadMissions/tabs/random"
+msgstr "N"
+
+msgid "gameBoardView/notepadMissions/tabs/weekly"
+msgstr "T"
+
+msgid "gameBoardView/notepadMissions/title/assault"
+msgstr "Mise pro Assault"
+
+msgid "gameBoardView/notepadMissions/title/carrier"
+msgstr "Mise pro Carrier"
+
+msgid "gameBoardView/notepadMissions/title/random"
+msgstr "Náhodné bitvy"
+
+msgid "gameBoardView/notepadMissions/title/support"
+msgstr "Mise pro Defender"
+
+msgid "gameBoardView/notepadMissions/twoTypesAvailable"
+msgstr "Pro zobrazení dostupných misí klikněte na {T1} nebo {T2}!"
+
+msgid "gameBoardView/pointsCounter/label"
+msgstr "Dárkové mince"
+
+msgid "gameBoardView/pointsCounter/tooltip"
+msgstr "Získejte dárkové mince v akcí nabitých bitvách na tematických svátečních mapách. Plňte mise v Zimním nájezdu a v náhodných bitvách, urychlete svůj postup a odemkněte si jedinečné odměny, než se dostanete k finální epické odměně – a poté pomocí opakujících se odměn získejte ještě více bonusových předmětů!"
+
+msgid "gameBoardView/rewardCard/rewardTypeLabel/style"
+msgstr "2D styl"
+
+msgid "gameBoardView/rewardDialog/subHeading/epic"
+msgstr "Epický 3D doplněk"
+
+msgid "gameBoardView/rewardDialog/subHeading/rare"
+msgstr "Vzácný 3D doplněk"
+
+msgid "gameBoardView/rewardMarker/claim"
+msgstr "Vyzvednout"
+
+msgid "gameBoardView/rewardMarker/randomLabel"
+msgstr "Odměna"
+
+msgid "gameBoardView/rewardMarker/randomTooltip"
+msgstr "Získejte všechny odměny na mapě a pomocí karty odměn si odemkněte ještě více pokladů!"
+
+msgid "gameBoardView/statusCard/allCleared"
+msgstr "Vše dokončeno!"
+
+msgid "gameBoardView/statusCard/completed"
+msgstr "Vše dokončeno!"
+
+msgid "gameBoardView/statusCard/inBattle"
+msgstr "V bitvě"
+
+msgid "gameBoardView/statusCard/inTacticalUnit"
+msgstr "V taktické jednotce"
+
+msgid "gameBoardView/statusCard/notSuitable"
+msgstr "Nevhodné"
+
+msgid "gameBoardView/tanks/description/assault"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/carrier"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/description/support"
+msgstr "?empty?"
+
+msgid "gameBoardView/tanks/keyFeature/assault"
+msgstr "ÚTOČTE A OBSAZUJTE"
+
+msgid "gameBoardView/tanks/keyFeature/carrier"
+msgstr "PLIŽTE SE A KRAĎTE"
+
+msgid "gameBoardView/tanks/keyFeature/support"
+msgstr "ODHALUJTE A LOVTE"
+
+msgid "gameBoardView/tanks/name/assault"
+msgstr "ASSAULT"
+
+msgid "gameBoardView/tanks/name/carrier"
+msgstr "CARRIER"
+
+msgid "gameBoardView/tanks/name/support"
+msgstr "DEFENDER"
+
+msgid "gameBoardView/tanks/states/inBattle"
+msgstr "V bitvě"
+
+msgid "gameBoardView/tanks/states/inPlatoon"
+msgstr "V taktické jednotce"
+
+msgid "gameBoardView/tutorial/battle"
+msgstr "PRO ZÍSKÁNÍ DÁRKOVÝCH MINCÍ ODEHRAJTE BITVU"
+
+msgid "gameBoardView/tutorial/coins"
+msgstr "DÁRKOVÉ MINCE VYUŽIJETE K PROVEDENÍ TAHU A SESBÍRÁNÍ ODMĚN"
+
+msgid "gameBoardView/tutorial/missions"
+msgstr "DOKONČETE MISE PRO MINCE NAVÍC"
+
+msgid "gameBoardView/tutorial/move"
+msgstr "MÁTE DOSTATEK DÁRKOVÝCH MINCÍ PRO PROVEDENÍ TAHU A SEBRÁNÍ ODMĚNY"
+
+msgid "gameBoardView/tutorial/vehicle"
+msgstr "PRO ÚČAST V AKCI VYBERTE VOZIDLO"
+
+msgid "infoView/backButton"
+msgstr "ZPĚT"
+
+msgid "infoView/continueButton"
+msgstr "Pokračovat"
+
+msgid "infoView/description"
+msgstr "Vyberte si jedno ze tří jedinečných vozidel a připojte se ke sváteční zábavě v Zimním nájezdu! Od {whiteSpanish_Open}%(startDate)s{whiteSpanish_Close} do {whiteSpanish_Open}%(endDate)s{whiteSpanish_Close} na vás v akcí nabitých bitvách čekají sváteční výzvy a hodnotné odměny."
+
+msgid "infoView/sources/description/eventProgress"
+msgstr "Sbíráním dárkových mincí posouváte svůj papírový tank po desce Zimního nájezdu a získáváte jedinečné odměny – nezapomeňte si je vyzvednout!"
+
+msgid "infoView/sources/description/giftCoins"
+msgstr "Získejte dárkové mince hraním v Zimním nájezdu nebo v náhodných bitvách. Denní mise Zimního nájezdu vám vynesou nejvíce dárkových mincí, takže se jich snažte dokončit co nejvíce můžete!"
+
+msgid "infoView/sources/description/moreCoins"
+msgstr "Dokončete postup Zimním nájezdem a odemkněte si epickou odměnu – exkluzivní 3D prvky na úpravu vzhledu, které do každé bitvy vnesou sváteční kouzlo!"
+
+msgid "infoView/sources/title/eventProgress"
+msgstr "Zdolejte desku"
+
+msgid "infoView/sources/title/giftCoins"
+msgstr "Sbírejte dárkové mince"
+
+msgid "infoView/sources/title/moreCoins"
+msgstr "Epická odměna"
+
+msgid "infoView/title"
+msgstr "ZIMNÍ NÁJEZD"
+
+msgid "infoView/toPortal"
+msgstr "Detaily akce"
+
+msgid "infoView/toWinterRaid"
+msgstr "NA ZIMNÍ NÁJEZD"
+
+msgid "notification/battleMission/claim/body"
+msgstr "Získány dárkové mince:"
+
+msgid "notification/battleMission/claim/header"
+msgstr "Mise splněna"
+
+msgid "notification/board/rewardClaim/header"
+msgstr "Odměna vyzvednuta"
+
+msgid "notification/button/toStyle"
+msgstr "Na styl"
+
+msgid "notification/header/itemReceived"
+msgstr "Získán %(itemName)s"
+
+msgid "notification/reward/error"
+msgstr "Akce je dočasně nedostupná. Zkuste to později."
+
+msgid "tokenTooltip/description/grinch"
+msgstr "Tento žeton je předmět za odměnu, který slouží k dokončení konkrétní mise."
+
+msgid "tokenTooltip/description/ny_gp"
+msgstr "Speciální měna používaná k postupu akcí „Zimní nájezd“. Získejte dárkové mince hraním a plněním misí v Zimním nájezdu a v náhodných bitvách."
+
+msgid "tokenTooltip/name/grinch"
+msgstr "Žeton Zimního nájezdu"
+
+msgid "tokenTooltip/name/ny_gp"
+msgstr "Dárkové mince"

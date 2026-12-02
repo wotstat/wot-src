@@ -37,10 +37,10 @@ msgstr "Näytä uskollinen seuralaisesi maailmalle!"
 msgid "bonus/showoff/title"
 msgstr "Esittely"
 
-msgid "bonus/tankmenXP/description"
-msgstr "Hanki taistelukokemusbonus ansaitseksi enemmän taistelusta!"
+msgid "bonus/tankXP/description"
+msgstr "Hanki taistelukokemusbonus ansaitaksesi enemmän taistelusta!"
 
-msgid "bonus/tankmenXP/title"
+msgid "bonus/tankXP/title"
 msgstr "Taistelukokemus"
 
 msgid "breedName/dog_1"
@@ -48,6 +48,9 @@ msgstr "Saksanpaimenkoira"
 
 msgid "breedName/dog_2"
 msgstr "Labrador"
+
+msgid "breedName/dog_3"
+msgstr "Husky"
 
 msgid "eventView/button"
 msgstr "Selvä"
@@ -87,6 +90,9 @@ msgstr "Saksanpaimenkoira liikkuu hiljaa halki taistelukentän aistit terävinä
 
 msgid "petDescription/dog_2"
 msgstr "Tämä eloisa labrador on aina valmis seikkailuun ja uskollinen seuralainen, joka haukkuu hyväksyvästi ihmisten naurulle ja heiluttaa häntäänsä ystävystyessään. Huhun mukaan hänet on nähty kahdessa paikassa yhtä aikaa, mutta kukaan ei vielä ole saanut selville, miten se tapahtui."
+
+msgid "petDescription/dog_3"
+msgstr "Tämä reipas husky on uskollinen seuralainen, joka on aina valmis seikkailuun... kunhan se on sen ehdoilla. Ansaitse sen luottamus ja sinulla on rinnallasi uskollinen ystävä. Kunhan muistat, että sen saaminen tottelemaan käskyjäsi on jo seikkailu itsessään."
 
 msgid "petEventTooltip/body"
 msgstr "%(petName)s löysi jotain, kun olit poissa! Tutustu siihen!"

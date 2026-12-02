@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Riserve d'oro e di crediti aperte!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "La Riserva di valuta è aperta!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Asta"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Gettoni ricevuti"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Crediti ricevuti"
+msgstr "Crediti guadagnati"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Titoli ricevuti"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Monete dell'anniversario ricevute"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Esperienza tecnica ricevuta"
+msgstr "Exp tecnica guadagnata"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Oro ricevuto"
+msgstr "Oro guadagnato"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Onorificenza Eroe dei nostri tempi"
@@ -2541,6 +2544,9 @@ msgstr "La tua Fortezza ha dichiarato la Neutralità.\nGli altri clan non posson
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s unità di Risorse industriali aggiunte al magazzino del Centro Comando."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "La tua Riserva di Exp tecnica è piena. Non puoi accumulare altra Exp tecnica."
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Vai all'evento"

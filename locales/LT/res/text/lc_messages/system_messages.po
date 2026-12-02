@@ -1858,6 +1858,15 @@ msgstr "Transportavimas pavyko. %(res)s pramoninių išteklių iš %(fromBuildin
 msgid "fortification/vacationSet"
 msgstr "Tvirtovė laikosi neutralumo %(vacationPeriod)s."
 
+msgid "freeXpReserve/switch_off/body"
+msgstr "Laisvosios patirties kaupimas nutrauktas."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Laisvosios patirties saugykla šiuo metu nepasiekiama"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Laisvosios patirties saugykla pasiekiama"
+
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Veiksmas negalimas."
 
@@ -3252,6 +3261,9 @@ msgstr "Renginys Užsitarnautas apdovanojimas laikinai pristabdytas dėl profila
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Nepavyko gauti apdovanojimų. Operacija laikinai nepasiekiama."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Operacija laikinai negalima. Pabandykite vėliau."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Nepavyko gauti prizo. Kreipkitės į žaidėjų aptarnavimą."

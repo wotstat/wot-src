@@ -1,0 +1,209 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-10 19:30+0200\nLast-Translator: i_maliavko <i_maliavko@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "holidayOps/allObjectsCollected/body"
+msgstr "Jūs esiet atraduši visus slēptos Ciemata ainavu gabalus."
+
+msgid "holidayOps/allObjectsCollected/header"
+msgstr "Apsveicam!"
+
+msgid "holidayOps/applyVehicleDiscount/server_error"
+msgstr "Kļūda aktivizējot atlaidi: Servera kļūda."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyActive"
+msgstr "Kļūda aktivizējot atlaidi: Atlaide šim tankam jau ir aktīva."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/alreadyBought"
+msgstr "Kļūda aktivizējot atlaidi: Tanks jau nopirkts."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscountForVehicle"
+msgstr "Kļūda aktivizējot atlaidi: Atlaide šim tankam nav atrasta."
+
+msgid "holidayOps/applyVehicleDiscount/server_error/noDiscounts"
+msgstr "Kļūda aktivizējot atlaidi: Atlaide netika atrasta."
+
+msgid "holidayOps/applyVehicleDiscount/success"
+msgstr "Jūs aktivizējāt %(discount)s%% atlaidi priekš %(vehName)s."
+
+msgid "holidayOps/bought/credits"
+msgstr "Kredīti iztērēti: %(count)s."
+
+msgid "holidayOps/bought/gold"
+msgstr "Zelts iztērēts: %(count)s."
+
+msgid "holidayOps/bought/header"
+msgstr "Nopirkts"
+
+msgid "holidayOps/buying/errors/not_enough_resource"
+msgstr "Kļūda, veicot pirkumu: nepietiek resursu."
+
+msgid "holidayOps/buying/errors/server_error"
+msgstr "Kļūda: Pirkšana īslaicīgi nav pieejama. "
+
+msgid "holidayOps/buying/errors/server_error_centerDown"
+msgstr "Kļūda pērkot: Pakalpojums īslaicīgi nav pieejams."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/final/title"
+msgstr "Visas Brīvdienu Operācija Izaicinājuma misijas meistarībai pabeigtas."
+
+msgid "holidayOps/celebrityChallenge/fullQuestReward/title"
+msgstr "Pabeigtas Brīvdienu Operācija Izaicinājuma Misijas Meistarībai: %(count)s no %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/final/title"
+msgstr "Visi Brīvdienu Operācija Izaicinājuma Misijas ir Pabeigtas."
+
+msgid "holidayOps/celebrityChallenge/questReward/masteryChallengeDiscount/title"
+msgstr "%(discount)s%% atlaide Meistarības atlīdzības iegādes cenai"
+
+msgid "holidayOps/celebrityChallenge/questReward/title"
+msgstr "Pabeigtas Brīvdienu Operācija Izaicinājuma Misijas: %(count)s no %(total)s"
+
+msgid "holidayOps/celebrityChallenge/questReward/tmanBonus/title"
+msgstr "Komandieris %(name)s pievienots"
+
+msgid "holidayOps/coin23/apply/server_error"
+msgstr "Kļūda aktivizējot Terminālu: Servera kļūda."
+
+msgid "holidayOps/coin23/apply/server_error/COOLDOWN"
+msgstr "Kļūda aktivizējot Terminālu: Lūdzu uzgaidiet kamēr iepriekšējā darbība ir pabeigta."
+
+msgid "holidayOps/coin23/apply/server_error/DISABLED"
+msgstr "Kļūda aktivizējot Terminālu: Servera kļūda."
+
+msgid "holidayOps/coin23/apply/server_error/EXCEPTION"
+msgstr "Kļūda aktivizējot Terminālu: Servera kļūda."
+
+msgid "holidayOps/coin23/buying/errors/invalid_coins_count"
+msgstr "Kļūda pērkot Tokenus. Nepareizs pirkšanai paredzēto Tokenu skaits."
+
+msgid "holidayOps/coin23/buying/errors/invalid_resource_type"
+msgstr "Kļūda pērkot Tokenus. Nepareizs resursu veids maksāšanai."
+
+msgid "holidayOps/coin23/buying/errors/not_enough_resource"
+msgstr "Kļūda pērkot Tokenus. Nepietiekami resursi."
+
+msgid "holidayOps/coin23/buying/errors/server_error"
+msgstr "Kļūda aktivizējot Terminālu: Servera kļūda."
+
+msgid "holidayOps/coin23/buying/errors/server_error_centerDown"
+msgstr "Kļūda pērkot Tokenus. Pirkšana īslaicīgi nav pieejama."
+
+msgid "holidayOps/collectingResources/header"
+msgstr "Resursi Savākti"
+
+msgid "holidayOps/collectingResources/server_error/common"
+msgstr "Kļūda vācot resursus: Pakalpojums īslaicīgi nav pieejams."
+
+msgid "holidayOps/convertingResources/decrease/message"
+msgstr "Resursi konvertēti.\nIztērēts: %(value)s"
+
+msgid "holidayOps/convertingResources/decrease/title"
+msgstr "Resursu Darījums"
+
+msgid "holidayOps/convertingResources/error"
+msgstr "Kļūda konvertējot resursus: Pakalpojums īslaicīgi nav pieejams."
+
+msgid "holidayOps/convertingResources/increase/message"
+msgstr "Resursi konvertēti.\nSaņemts: %(value)s"
+
+msgid "holidayOps/convertingResources/increase/title"
+msgstr "Resursu Darījums"
+
+msgid "holidayOps/errorTypes/levelUpRewardsError"
+msgstr "Kļūda saņemot balvas par jūsu Svinīgās Atmosfēras Līmeņa palielināšanu."
+
+msgid "holidayOps/financialOperation/spent"
+msgstr "Iztērēts: %(count)s"
+
+msgid "holidayOps/giftMachine/tokenBought"
+msgstr "Dāvanu Termināla Tokeni nopirkti: %(count)s"
+
+msgid "holidayOps/hangToy/server_error"
+msgstr "Kļūda novietojot dekorāciju: servera kļūda."
+
+msgid "holidayOps/marketplace/collectionBought"
+msgstr "Saišķis ar balvām nopirkts."
+
+msgid "holidayOps/marketplace/errors/server_error"
+msgstr "Kļūda pērkot saišķi. Pirkšana īslaicīgi nav pieejama."
+
+msgid "holidayOps/marketplace/rewards/header"
+msgstr "Apsveicam!"
+
+msgid "holidayOps/mastery/bought/pet"
+msgstr "%(petName)s veiksmīgi iegādāts."
+
+msgid "holidayOps/mastery/bought/style"
+msgstr " %(style)s 3D stils tika veiksmīgi iegādāts."
+
+msgid "holidayOps/mastery/bought/vehicle"
+msgstr "%(vehName)s tika veiksmīgi iegādāts."
+
+msgid "holidayOps/objectLevelUp/Fair"
+msgstr "Tirdziņa Līmenis palielināts. Pašreizējais Līmenis: %(level)s. Jūs tiekat apbalvots ar %(items)s gab. ar jaunām Tirdziņa dekorācijām."
+
+msgid "holidayOps/objectLevelUp/Fir"
+msgstr "Ziemassvētku Eglītes Līmenis palielināts. Pašreizējais Līmenis: %(level)s. Jūs tiekat apbalvots ar %(items)s gab. ar jaunām Ziemassvētku Eglītes dekorācijām."
+
+msgid "holidayOps/objectLevelUp/Installation"
+msgstr "Instalācijas Līmenis palielināts. Pašreizējais Līmenis: %(level)s. Jūs tiekat apbalvots ar %(items)s gab. ar jaunām Instalācijas dekorācijām."
+
+msgid "holidayOps/objectLevelUp/error"
+msgstr "Kļūda palielinot Līmeni."
+
+msgid "holidayOps/objectLevelUp/header"
+msgstr "Apsveicam!"
+
+msgid "holidayOps/objectMaxLevel/Fair"
+msgstr "Jūsu Tirdziņš ir sasniedzis maksimālo Līmeni."
+
+msgid "holidayOps/objectMaxLevel/Fir"
+msgstr "Jūsu Ziemassvētku Eglīte ir sasniegusi maksimālo Līmeni."
+
+msgid "holidayOps/objectMaxLevel/Installation"
+msgstr "Jūsu Instalācija ir sasniegusi maksimālo Līmeni."
+
+msgid "holidayOps/piggyBank/reward/title"
+msgstr "Balva Saņemta"
+
+msgid "holidayOps/piggyBank/rewards/text"
+msgstr "Balvas par resursu savākšanu no jūsu draugiem Brīvdienu Operācijas laikā."
+
+msgid "holidayOps/piggyBank/rewards/title"
+msgstr "Balvas Saņemtas"
+
+msgid "holidayOps/piggyBank/server_error"
+msgstr "Kļūda saņemot balvas.\nDarbība īslaicīgi nav pieejama."
+
+msgid "holidayOps/resources/ny_amber"
+msgstr "Silts Dzintars: %(count)s"
+
+msgid "holidayOps/resources/ny_crystal"
+msgstr "Akmens Kristāls: %(count)s"
+
+msgid "holidayOps/resources/ny_emerald"
+msgstr "Tīrs Smaragds: %(count)s"
+
+msgid "holidayOps/resources/ny_iron"
+msgstr "Meteorisks Dzelzs: %(count)s"
+
+msgid "holidayOps/sack/bought/body"
+msgstr "%(setName)s veiksmīgi nopirkts."
+
+msgid "holidayOps/sack/bought/error/body"
+msgstr "Pirkšana īslaicīgi nav pieejama tehnisku iemeslu dēļ. Lūdzu mēģiniet vēlāk."
+
+msgid "holidayOps/sack/bought/error/header"
+msgstr "Nevar Nopirkt"
+
+msgid "holidayOps/sack/bought/level2"
+msgstr "Uzlabots Saišķis"
+
+msgid "holidayOps/sack/bought/level3"
+msgstr "Izcils Saišķis"
+
+msgid "holidayOps/sack/bought/level4"
+msgstr "Lielisks Saišķis"
+
+msgid "holidayOps/sack/bought/level5"
+msgstr "Apbrīnojamais komplekts"

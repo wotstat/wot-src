@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Kreditų ir aukso saugyklos atidarytos!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Valiutų saugykla atidaryta!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Aukcionas"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Gauta žetonų"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Gauta kreditų"
+msgstr "Uždirbta kreditų"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Gauta bonų"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Gauta Jubiliejinių monetų"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Gauta laisvos patirties"
+msgstr "Uždirbta laisvosios patirties"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Gautas auksas"
+msgstr "Uždirbta aukso"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "Apdovanojimas Mūsų laikų herojus"
@@ -2541,6 +2544,9 @@ msgstr "Tvirtovė laikosi neutralumo\nKiti klanai negali jūsų pulti. Neutralum
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s vnt. pramoninių išteklių pridėta į valdymo centro sandėlį."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Jūsų laisvosios patirties saugykla pilna. Negalite kaupti daugiau laisvosios patirties"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Pareiti į renginį"

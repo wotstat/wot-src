@@ -2224,6 +2224,9 @@ msgstr "%(label)s x%(count)s"
 msgid "serviceChannelMessages/currenciesReserves/smash/title"
 msgstr "Krediitti- ja kultavarastot avautuivat!"
 
+msgid "serviceChannelMessages/currencyReserves/opened/title"
+msgstr "Valuuttavarasto on auki!"
+
 msgid "serviceChannelMessages/currencyUpdate/auction"
 msgstr "Huutokauppa"
 
@@ -2264,7 +2267,7 @@ msgid "serviceChannelMessages/currencyUpdate/received/bpcoin"
 msgstr "Poletteja saatu"
 
 msgid "serviceChannelMessages/currencyUpdate/received/credits"
-msgstr "Krediittejä saatu"
+msgstr "Ansaitut krediitit"
 
 msgid "serviceChannelMessages/currencyUpdate/received/crystal"
 msgstr "Arvopapereita saatu"
@@ -2276,10 +2279,10 @@ msgid "serviceChannelMessages/currencyUpdate/received/eventCoin"
 msgstr "Vuosipäiväkolikoita saatu"
 
 msgid "serviceChannelMessages/currencyUpdate/received/freeXP"
-msgstr "Vapaata kokemusta vastaanotettu"
+msgstr "Ansaittu vapaa kokemus"
 
 msgid "serviceChannelMessages/currencyUpdate/received/gold"
-msgstr "Kultaa saatu"
+msgstr "Ansaittu kulta"
 
 msgid "serviceChannelMessages/dedicationReward/header"
 msgstr "\"Aikamme sankarit\" -palkinto"
@@ -2541,6 +2544,9 @@ msgstr "Linnakkeesi on julistanut puolueettomuuden.\nMuut klaanit eivät voi hy�
 
 msgid "serviceChannelMessages/fortificationStartUp"
 msgstr "%(defResCount)s yksikköä teollisuusresursseja lisätty komentokeskuksen varastoon."
+
+msgid "serviceChannelMessages/freeXpReserve/isFull/title"
+msgstr "Vapaan kokemuksen varastosi on täynnä. Et voi kerryttää enempää vapaata kokemusta"
 
 msgid "serviceChannelMessages/funRandom/newSubModesButton"
 msgstr "Mene tapahtumaan"

@@ -1,0 +1,401 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
+
+msgid "abilityTooltip/blizzard/body"
+msgstr "Skapar en snöstorm runt vagnen som skadar och fryser fiendevagnar under%duration% s. Frysta vagnar kan inte röra sig eller använda förmågor."
+
+msgid "abilityTooltip/blizzard/header"
+msgstr "Frost"
+
+msgid "abilityTooltip/dart/body"
+msgstr "Avfyrar lim som slår ut alla förmågor under %duration% s och åsamkar skada över tid. Kan användas när vagnen är osynlig."
+
+msgid "abilityTooltip/dart/header"
+msgstr "Lim"
+
+msgid "abilityTooltip/jump/body"
+msgstr "Låter vagnen hoppa i kamerans riktning utan att tappa fart."
+
+msgid "abilityTooltip/jump/header"
+msgstr "Hopp"
+
+msgid "abilityTooltip/missiles/body"
+msgstr "Avfyrar en målsökande robot när den låst på målet i %duration% s. Följer målet tills den träffar eller förlorar målet ur sikte."
+
+msgid "abilityTooltip/missiles/header"
+msgstr "Pappersvärnsrobot"
+
+msgid "abilityTooltip/rage/body"
+msgstr "Ger snabbare omladdning, tornrotation och högre motorstyrka i %duration% s, men skadar vagnen varje sekund. Vagnen kan inte förstöras under varaktigheten."
+
+msgid "abilityTooltip/rage/header"
+msgstr "Raseri"
+
+msgid "abilityTooltip/ram/body"
+msgstr "Aktiverar en raketmotor under %duration% s, minskar skadan från rammning och bryter målföljningen för pv-robotar."
+
+msgid "abilityTooltip/ram/header"
+msgstr "Boost"
+
+msgid "abilityTooltip/repairKit/body"
+msgstr "Reparerar vagnens band och återställer en mindre mängd träffpoäng."
+
+msgid "abilityTooltip/repairKit/header"
+msgstr "Reparationstejp"
+
+msgid "abilityTooltip/shellAssault/body"
+msgstr "Standardkanon med långsamma pappersgranater med hög skadeverkan."
+
+msgid "abilityTooltip/shellAssault/header"
+msgstr "Pappersboll"
+
+msgid "abilityTooltip/shellCarrier/body"
+msgstr "Magasinladdad kanon med långsamma pappersgranater med god genomslagsförmåga."
+
+msgid "abilityTooltip/shellCarrier/header"
+msgstr "Pappersgranater"
+
+msgid "abilityTooltip/shellSupport/body"
+msgstr "Snabbskjutande kulspruta med papperstaggar. Träffsäker i början, men tappar fort precisionen."
+
+msgid "abilityTooltip/shellSupport/header"
+msgstr "Papperstaggar"
+
+msgid "abilityTooltip/sonar/body"
+msgstr "Avsöker ett område framför vagnen, skadar och markerar fiender under %duration% s. Markerade mål förblir synliga och tar extra skada."
+
+msgid "abilityTooltip/sonar/header"
+msgstr "Avsökning"
+
+msgid "abilityTooltip/stealth/body"
+msgstr "Vagnen blir osynlig i %duration% s. Första skottet gör extra skada."
+
+msgid "abilityTooltip/stealth/header"
+msgstr "Skyl"
+
+msgid "abilityTooltip/turret/body"
+msgstr "Sätter ut en försvarspjäs som anfaller fienden. Endast två torn kan vara aktiva samtidigt – när en tredje försvarspjäs sätts ut tas den äldsta bort."
+
+msgid "abilityTooltip/turret/header"
+msgstr "Försvarspjäs"
+
+msgid "arena_start_errors/prb/kick/timeout"
+msgstr "Tiden i kön för striden har gått ut. Välj en annan server eller försök igen senare."
+
+msgid "banner/eventLasts"
+msgstr "Till %(day)s %(month)s"
+
+msgid "banner/info/disabled"
+msgstr "Evenemanget aktiveras snart"
+
+msgid "banner/infoSmall/disabled"
+msgstr "Evenemanget aktiveras snart"
+
+msgid "banner/new"
+msgstr "NY"
+
+msgid "banner/pause"
+msgstr "Strider i kapitel %(chapter)s\nbörjar %(date)s"
+
+msgid "banner/postmortem"
+msgstr "Evenemangsstriderna har avslutats\nDelmoment är tillgängliga"
+
+msgid "banner/postmortem_until"
+msgstr "Till %(date)s"
+
+msgid "banner/startsIn"
+msgstr "Börjar om %(start)s"
+
+msgid "banner/subtitle"
+msgstr "Högtidsstrider"
+
+msgid "banner/title"
+msgstr "VINTERRÄD"
+
+msgid "base/A"
+msgstr "A"
+
+msgid "base/B"
+msgstr "B"
+
+msgid "base/C"
+msgstr "C"
+
+msgid "battle/baseCapturing/activePlayers"
+msgstr "Aktiva spelare:"
+
+msgid "battle/baseCapturing/baseCaptured"
+msgstr "Ö ERÖVRAD"
+
+msgid "battle/baseCapturing/blockedByEnemy"
+msgstr "Fiende i erövringszonen"
+
+msgid "battle/baseCapturing/blockedByTurret"
+msgstr "Förstör fiendens försvarspjäser"
+
+msgid "battle/baseCapturing/captured"
+msgstr "Erövrad!"
+
+msgid "battle/baseCapturing/seconds"
+msgstr "%(seconds)s"
+
+msgid "battle/baseCapturing/unavailable"
+msgstr "Ej tillgänglig"
+
+msgid "battle/helpView/giftDefend/hint1"
+msgstr "Plocka upp presenter och leverera dem till lagets bas"
+
+msgid "battle/helpView/giftDefend/hint2"
+msgstr "Presenter dyker på vissa platser på kartan – se till att laget är där för att samla in dem"
+
+msgid "battle/helpView/giftDefend/hint3"
+msgstr "Du kan även stjäla presenter från fiendelagens baser"
+
+msgid "battle/helpView/giftDefend/hint4"
+msgstr "Förstör fiendevagnar så tappar de sina presenter"
+
+msgid "battle/helpView/lastGiftStanding/hint1"
+msgstr "Plocka upp presenter och leverera dem till lagets bas"
+
+msgid "battle/helpView/lastGiftStanding/hint2"
+msgstr "Presenter dyker på vissa platser på kartan – se till att laget är där för att samla in dem"
+
+msgid "battle/helpView/lastGiftStanding/hint3"
+msgstr "Du kan även stjäla presenter från fiendelagens baser"
+
+msgid "battle/helpView/lastGiftStanding/hint4"
+msgstr "Förstör fiendevagnar så tappar de sina presenter"
+
+msgid "battle/helpView/title"
+msgstr "Hur du spelar"
+
+msgid "battle/loadingScreen/hint1/description"
+msgstr "Samla presenter för att vinna. Du kan hitta dem utspridda över kartan eller i fiendebaser samt plocka upp dem när du förstör fiendevagnar."
+
+msgid "battle/loadingScreen/hint1/title"
+msgstr "Ta presenterna!"
+
+msgid "battle/loadingScreen/hint2/description"
+msgstr "Var på din vakt, andra lag kommer försöka stjäla era presenter. Hindra dem eller stjäl deras presenter först!"
+
+msgid "battle/loadingScreen/hint2/title"
+msgstr "VINTERRÄD"
+
+msgid "battle/loadingScreen/hint3/description"
+msgstr "Lagets bas återställer träffpoäng över tid, så länge du inte blir beskjuten."
+
+msgid "battle/loadingScreen/hint3/title"
+msgstr "Hemma bäst"
+
+msgid "battle/loadingScreen/hint4/description"
+msgstr "Välj rätt vagn för att göra mesta möjliga nytta. Plockvagnar smyger superbra, försvarare upptäcker och jagar fienden och stormvagnar åsamkar enorm skada."
+
+msgid "battle/loadingScreen/hint4/title"
+msgstr "Vilken typ är du?"
+
+msgid "battle/missileMarker/shoot"
+msgstr "Skjut"
+
+msgid "battle/settings/disabled"
+msgstr "Du kan inte ändra inställningar för de här striderna"
+
+msgid "common/teams/blue"
+msgstr "Blå"
+
+msgid "common/teams/magenta"
+msgstr "Lila"
+
+msgid "common/teams/yellow"
+msgstr "Gul"
+
+msgid "entryPointTooltip/complete"
+msgstr "Andra belöningar du kan förtjäna"
+
+msgid "entryPointTooltip/description"
+msgstr "En mystisk kuriosabutik har dykt upp i Helg-Opsbyn. Bland massor av fantastiska, mystiska saker ligger ett underligt brädspel. En närmare titt avslöjar ett vinterlandskap gjort av papper och... rör sig figurerna där? Spelbrädet lockar dig att ge dig ut i ett oförglömligt vinteräventyr fullt av utmaningar och presenter!"
+
+msgid "entryPointTooltip/header"
+msgstr "VINTERRÄD"
+
+msgid "entryPointTooltip/mode"
+msgstr "STRIDSLÄGE"
+
+msgid "entryPointTooltip/modeDescription"
+msgstr "– växlar till ett annat spelläge"
+
+msgid "entryPointTooltip/notAvailable"
+msgstr "Evenemanget aktiveras snart"
+
+msgid "entryPointTooltip/performanceRisk/text/highRisk"
+msgstr "Din dators prestanda räcker inte för detta läge. Du kommer uppleva grafikproblem och problem att köra din vagn. Det är även möjligt att spelklienten kommer krascha."
+
+msgid "entryPointTooltip/performanceRisk/text/mediumRisk"
+msgstr "Detta stridsläge kräver hög datorprestanda. Du kommer uppleva att kartorna laddar långsamt, grafikproblem och problem att köra din vagn. Om du upplever att din dator inte klarar av detta bör du sänka kvalitetsinställningarna."
+
+msgid "entryPointTooltip/performanceRisk/title/highRisk"
+msgstr "Låg prestanda"
+
+msgid "entryPointTooltip/performanceRisk/title/mediumRisk"
+msgstr "Reducerad prestanda"
+
+msgid "entryPointTooltip/year"
+msgstr "2026"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/body"
+msgstr "Alla strider i Vinterräd har avslutats"
+
+msgid "headerButtons/fightBtn/tooltip/notAvailable/header"
+msgstr "Strider ej tillgängliga"
+
+msgid "npc"
+msgstr "Försvarsvagn"
+
+msgid "postBattle/battleScore/rewardTitle"
+msgstr "Belöning för stridspoäng"
+
+msgid "postBattle/battleScore/scoreType/ability_assist"
+msgstr "Assistans med förmåga"
+
+msgid "postBattle/battleScore/scoreType/base_defended"
+msgstr "Basförsvar"
+
+msgid "postBattle/battleScore/scoreType/damage_caused"
+msgstr "Åsamkad skada"
+
+msgid "postBattle/battleScore/scoreType/delivered"
+msgstr "Levererade"
+
+msgid "postBattle/battleScore/scoreType/destroyed"
+msgstr "Förstörda"
+
+msgid "postBattle/battleScore/scoreType/ram"
+msgstr "Rammning"
+
+msgid "postBattle/battleScore/scoreType/spot_and_damage_assist"
+msgstr "Observation / Assistans"
+
+msgid "postBattle/battleScore/teamLabel/cyan"
+msgstr "Blå"
+
+msgid "postBattle/battleScore/teamLabel/magenta"
+msgstr "Lila"
+
+msgid "postBattle/battleScore/teamLabel/yellow"
+msgstr "Gul"
+
+msgid "postBattle/battleScore/teamPosition/first"
+msgstr "1:a"
+
+msgid "postBattle/battleScore/teamPosition/second"
+msgstr "2:a"
+
+msgid "postBattle/battleScore/teamPosition/third"
+msgstr "3:e"
+
+msgid "postBattle/captionSubtitle"
+msgstr "Striden över: %(timestamp)s"
+
+msgid "postBattle/captionTitle"
+msgstr "Vinterräd %(nickname)s"
+
+msgid "postBattle/close"
+msgstr "STÄNG"
+
+msgid "postBattle/contextMenu/addFriend"
+msgstr "Lägg till i snälla listan"
+
+msgid "postBattle/contextMenu/addToBlacklist"
+msgstr "Lägg till i stygga listan"
+
+msgid "postBattle/contextMenu/createPlatoon"
+msgstr "Spela tillsammans igen"
+
+msgid "postBattle/contextMenu/removeFriend"
+msgstr "Ta bort från snälla listan"
+
+msgid "postBattle/contextMenu/removeFromBlacklist"
+msgstr "Ta bort från stygga listan"
+
+msgid "postBattle/contextMenu/sendMessage"
+msgstr "Skicka en julhälsning"
+
+msgid "postBattle/contextMenu/serviceRecord"
+msgstr "Spelarpapper"
+
+msgid "postBattle/continueButton"
+msgstr "Fortsätt"
+
+msgid "postBattle/place"
+msgstr "Placering"
+
+msgid "postBattle/placeInTeam"
+msgstr "Placering i laget"
+
+msgid "postBattle/tab/battleResults"
+msgstr "Stridsresultat"
+
+msgid "postBattle/tab/battleScore"
+msgstr "Stridspoäng"
+
+msgid "postBattle/tab/battleScoreDescription"
+msgstr "Baserat på din placering i laget och personliga prestanda har du tjänat"
+
+msgid "postBattle/team"
+msgstr "Lag"
+
+msgid "postBattle/yourTotalreward/headingAbove"
+msgstr "Din totala belöning"
+
+msgid "postBattle/yourTotalreward/textBelow"
+msgstr "Presentmynt"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBlizzard"
+msgstr "Assistans med förmåga"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistBuff"
+msgstr "Assistans med förmåga"
+
+msgid "ribbon/efficiencyRibbons/abilityAssistSonar"
+msgstr "Assistans med förmåga"
+
+msgid "ribbon/efficiencyRibbons/baseDefenderBonus"
+msgstr "Basförsvar"
+
+msgid "ribbon/efficiencyRibbons/blizzardCausedDamage"
+msgstr "Åsamkad skada"
+
+msgid "ribbon/efficiencyRibbons/damageByDart"
+msgstr "Mottagen skada"
+
+msgid "ribbon/efficiencyRibbons/damagedByBlizzard"
+msgstr "Mottagen skada"
+
+msgid "ribbon/efficiencyRibbons/damagedBySnowstorm"
+msgstr "Mottagen skada"
+
+msgid "ribbon/efficiencyRibbons/dartDamageCaused"
+msgstr "Åsamkad skada"
+
+msgid "ribbon/efficiencyRibbons/missileDamageCaused"
+msgstr "Åsamkad skada"
+
+msgid "ribbon/efficiencyRibbons/missileDamageReceived"
+msgstr "Mottagen skada"
+
+msgid "ribbon/efficiencyRibbons/presentsDelivery"
+msgstr "Levererade"
+
+msgid "ribbon/efficiencyRibbons/rageDamage"
+msgstr "Mottagen skada"
+
+msgid "ribbon/efficiencyRibbons/sonarCausedDamage"
+msgstr "Mottagen skada"
+
+msgid "ribbon/efficiencyRibbons/sonarDamage"
+msgstr "Åsamkad skada"
+
+msgid "ribbon/efficiencyRibbons/turretDealtDamage"
+msgstr "Åsamkad skada"
+
+msgid "ribbon/efficiencyRibbons/turretDestroyed"
+msgstr "Förstörda försvarspjäser"

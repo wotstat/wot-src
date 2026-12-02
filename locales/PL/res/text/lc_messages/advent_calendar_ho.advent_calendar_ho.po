@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "bonusName/ny_gp"
+msgstr "Monety podarunkowe"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Używaj zasobów, aby otwierać drzwiczki i otrzymywać prezenty codziennie do {{date}}. Ostatnie drzwiczki za 31 grudnia\nbędzie można otworzyć za darmo."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Zasoby można uzyskać za ukończenie misji, zebrać codziennie ze swojego miasteczka i z miasteczek znajomych lub otrzymać z dużych pudełek."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Za mało zasobów"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Otwórz pozostałe drzwiczki kalendarza adwentowego, używając zasobów Operacji świątecznych do {{date}}."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Dodano żeton do automatu z prezentami"
+
+msgid "notification/ny_gp/title"
+msgstr "Dodano monety podarunkowe"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "Dodatki 3D"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Losowy kolor drzewka"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Kredyty"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Złoto"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Pojazdy poziomów VIII–X"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Losowe zasoby"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Pojazd premium poziomu II–V"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Ciepły bursztyn"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Kryształ górski"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Czysty szmaragd"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Żelazo meteorytowe"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Dni konta premium WoT"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Losowa dekoracja"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "Style 3D dla pojazdów IX–X poziomu"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Duże pudełko noworoczne"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "KAŻDE PUDEŁKO ZAWIERA"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Szansa wylosowania przedmiotów z listy: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Otwórz jeszcze {{@ style (color #FFE4C0)}} {{count}} drzwiczki kalendarza{{/}}, aby otrzymać ten prezent."
+msgstr[1] "Otwórz jeszcze {{@ style (color #FFE4C0)}} {{count}} drzwiczek kalendarza{{/}}, aby otrzymać ten prezent."
+msgstr[2] "Otwórz jeszcze {{@ style (color #FFE4C0)}} {{count}} drzwiczek kalendarza{{/}}, aby otrzymać ten prezent."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Nie odebrano prezentu na czas"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Nie otrzymano"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Otrzymaj poprzedni prezent w postępach, aby odblokować."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Otrzymano"
+
+msgid "purchaseView/cancel"
+msgstr "Anuluj"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Zasoby można uzyskać za ukończenie misji,\nzebrać codziennie ze swojego miasteczka i z miasteczek znajomych lub otrzymać z dużych pudełek."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Za mało zasobów"
+
+msgid "purchaseView/open"
+msgstr "Otwórz"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Do pudełek"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Kliknij, aby przejść do dużych pudełek"
+
+msgid "server_error"
+msgstr "Ta operacja jest tymczasowo niedostępna z powodów technicznych. Spróbuj ponownie później."

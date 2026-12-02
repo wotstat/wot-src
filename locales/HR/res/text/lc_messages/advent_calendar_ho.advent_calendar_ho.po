@@ -1,0 +1,128 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);"
+
+msgid "bonusName/ny_gp"
+msgstr "Darovni novčići"
+
+msgid "mainView/postActivePhase/subTitle"
+msgstr "Iskoristite resurse za otvaranje vrata s i primitak poklona svakog dana do {{date}}. Moći ćete otvoriti\nposljednja vrata 31. prosinca besplatno."
+
+msgid "mainView/tooltip/notEnoughResources/description"
+msgstr "Resursi se mogu dobiti izvršavanjem zadataka koja se skupljaju dnevno iz vašeg sela i u selima vaših najboljih prijatelja ili primitkom velikih kutija."
+
+msgid "mainView/tooltip/notEnoughResources/title"
+msgstr "Nedovoljno resursa"
+
+msgid "notification/adventCalendarDoorsAvailable/postEvent/description"
+msgstr "Otvorite preostala kalendarska vrata korištenjem resursa Prazničnih operacija do {{date}}."
+
+msgid "notification/nyTerminalToken/title"
+msgstr "Token terminala poklona dodan"
+
+msgid "notification/ny_gp/title"
+msgstr "Darovni novčići dodani"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/simple"
+msgstr "{{bonusName}}"
+
+msgid "progressionRewards/tooltip/lootbox/bonus/withValue"
+msgstr "{{bonusName}}:"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/attachment"
+msgstr "3D privitci"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/color_fir"
+msgstr "Nasumična boja stabla"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/credits"
+msgstr "Krediti"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/gold"
+msgstr "Zlato"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/highTierVehicles"
+msgstr "Vozilo razine VIII-X"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/hoRandomResource"
+msgstr "Nasumični resursi"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/lowTierVehicles"
+msgstr "Premium vozilo razine II-V"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_amber"
+msgstr "Topli jantar"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_crystal"
+msgstr "Kristal iz stijene"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_emerald"
+msgstr "Čistog smaragda"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/ny_iron"
+msgstr "Meteorskog željeza"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/premium_plus"
+msgstr "Dana WoT premium računa"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/randomHOToy"
+msgstr "Nasumični ukras"
+
+msgid "progressionRewards/tooltip/lootbox/bonusName/style_3d"
+msgstr "3D stilovi za vozila razine IX-X"
+
+msgid "progressionRewards/tooltip/lootbox/boxName"
+msgstr "Velika Novogodišnja kutija"
+
+msgid "progressionRewards/tooltip/lootbox/necessary/title"
+msgstr "SVAKA KUTIJA SADRŽI"
+
+msgid "progressionRewards/tooltip/lootbox/probability/item/title"
+msgstr "Vjerojatnost dobitka predmeta sa spiska: {{@ style (color #FFE4C0)}}{{probability}}%{{/}}"
+
+msgid "progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgid_plural "plural/progressionRewards/tooltip/lootbox/rewardInProgress/title"
+msgstr[0] "Otvorite još {{@ style (color #FFE4C0)}} {{count}} kalendarska vrata{{/}} za primitak ovog poklona."
+msgstr[1] "Otvorite još {{@ style (color #FFE4C0)}} {{count}} kalendarskih vrata{{/}} za primitak ovog poklona."
+msgstr[2] "Otvorite još {{@ style (color #FFE4C0)}} {{count}} kalendarskih vrata{{/}} za primitak ovog poklona."
+
+msgid "progressionRewards/tooltip/lootbox/separator/comma"
+msgstr ", "
+
+msgid "progressionRewards/tooltip/lootbox/separator/slash"
+msgstr " / "
+
+msgid "progressionRewards/tooltip/rewardExpired/description"
+msgstr "Poklon nije zatražen na vrijeme"
+
+msgid "progressionRewards/tooltip/rewardExpired/title"
+msgstr "Nije primljeno"
+
+msgid "progressionRewards/tooltip/rewardLocked/title"
+msgstr "Primite prethodni poklon u napretku za otključavanje."
+
+msgid "progressionRewards/tooltip/rewardReceived/title"
+msgstr "Primljen"
+
+msgid "purchaseView/cancel"
+msgstr "Odustani"
+
+msgid "purchaseView/notEnoughResources/subTitle"
+msgstr "Resursi se mogu dobiti izvršavanjem zadataka \nkoja se skupljaju dnevno iz vašeg sela i u selima vaših najboljih prijatelja ili primitkom velikih kutija."
+
+msgid "purchaseView/notEnoughResources/title"
+msgstr "Nedovoljno resursa"
+
+msgid "purchaseView/open"
+msgstr "Otvori"
+
+msgid "purchaseView/toBoxes/label"
+msgstr "Na kutije"
+
+msgid "purchaseView/toBoxes/tooltip"
+msgstr "Kliknite za odlazak na velike kutije"
+
+msgid "server_error"
+msgstr "Operacija je privremeno nedostupna zbog tehničkih problema. Pokušajte ponovo kasnije."
