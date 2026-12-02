@@ -110,6 +110,8 @@ class OverviewSubPresenter(SubPresenterBase):
                 benefits.append(BenefitsEnum.CREDITS)
         if veh.isEarnCrystals:
             benefits.append(BenefitsEnum.BONDS)
+        if veh.isFreeXpReserve:
+            benefits.append(BenefitsEnum.FREE_XP_RESERVE)
         if not veh.isCrewLocked:
             benefits.append(BenefitsEnum.CREWS_TRAIN)
         equipmentsMap = {b'builtinRepairkit': (BenefitsEnum.REPAIR_KIT)}

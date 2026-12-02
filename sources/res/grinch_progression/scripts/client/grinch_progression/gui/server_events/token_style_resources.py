@@ -1,0 +1,36 @@
+from __future__ import absolute_import
+import logging, typing
+from gui.impl import backport
+from grinch_progression.gui.utils import GRINCH_TOKEN_STYLES, getGrinchTokenDescription, getGrinchTokenImage, getGrinchTokenName
+_logger = logging.getLogger(__name__)
+if typing.TYPE_CHECKING:
+    from typing import Optional
+
+class GrinchTokenStyleResources(object):
+    __slots__ = (b'_styleID',)
+
+    def __init__(self, styleID):
+        self._styleID = styleID
+        return
+
+    def getImage(self, size):
+        resource = getGrinchTokenImage(size, self._styleID)
+        if resource is None:
+            _logger.warning(b'Token style %s has no image resource for size %s, the icon will not be drawn', self._styleID, size)
+            return
+        else:
+            return backport.image(resource)
+
+    def getTitle(self):
+        return getGrinchTokenName(self._styleID)
+
+    def getDescription(self):
+        return getGrinchTokenDescription(self._styleID)
+
+
+def registerGrinchTokenStyleResources():
+    from gui.shared.system_factory import registerTokenStyleResources
+    for styleID in GRINCH_TOKEN_STYLES:
+        registerTokenStyleResources(styleID, GrinchTokenStyleResources(styleID))
+
+    return

@@ -24527,45 +24527,6 @@ function CloseButton({
   });
 }
 CloseButton.size = sizes;
-var base$1 = "Tooltip_6d997cee",
-  decorator = "Tooltip_decorator_b3486d4e",
-  tooltip_module_default = { base: base$1, decorator: decorator },
-  Base = defineStyledComponent("Base", tooltip_module_default.base),
-  Decorator = defineStyledComponent("Decorator", tooltip_module_default.decorator),
-  Tooltip = (0, import_react.forwardRef)(function ({ children: e, ...t }, n) {
-    const r = (0, import_react.useRef)(null);
-    return (
-      (0, import_react.useLayoutEffect)(() => {
-        const e = getSize$2("rem");
-        ((document.body.style.width = `${e.width}rem`),
-          (document.body.style.height = `${e.height}rem`));
-      }, []),
-      useRefResizeObserver(r, (e) => {
-        const t = e.target;
-        if (!(t instanceof HTMLElement)) return;
-        const n = t.scrollWidth,
-          r = t.scrollHeight;
-        (resize$1(n, r),
-          (document.body.style.width = `${n}px`),
-          (document.body.style.height = `${r}px`));
-        const a = window.getComputedStyle(t);
-        setSidePaddingsRem$1({
-          top: parseInt(a.getPropertyValue("padding-top"), 10),
-          left: parseInt(a.getPropertyValue("padding-left"), 10),
-          right: parseInt(a.getPropertyValue("padding-right"), 10),
-          bottom: parseInt(a.getPropertyValue("padding-bottom"), 10),
-        });
-      }),
-      (0, import_jsx_runtime.jsx)(Base, {
-        ...t,
-        ref: function (e) {
-          ((r.current = e), "function" == typeof n ? n(e) : n && (n.current = e));
-        },
-        children: e,
-      })
-    );
-  });
-Tooltip.Decorator = Decorator;
 var unicodeBlocks = [
     0, 128, 256, 384, 592, 688, 768, 880, 1024, 1280, 1328, 1424, 1536, 1792, 1872, 1920, 1984,
     2048, 2112, 2144, 2208, 2304, 2432, 2560, 2688, 2816, 2944, 3072, 3200, 3328, 3456, 3584, 3712,
@@ -25486,8 +25447,8 @@ var convertNbsp = (e) => e.replace(/&nbsp;/g, " "),
   },
   formatString = (e, t, n) =>
     e.split(/%\((.*?)\)(?:[sd])?/g).map((e) => (n && e in n ? n[e] : splitWords(e, t))),
-  base = "Formattext_bb80854d",
-  FormatText_module_default = { base: base },
+  base$1 = "Formattext_bb80854d",
+  FormatText_module_default = { base: base$1 },
   FormatText = ({
     binding: e,
     text: t = "",
@@ -25516,7 +25477,46 @@ var convertNbsp = (e) => e.replace(/&nbsp;/g, " "),
                 `${t}-${a}`,
               ),
             ),
+        }),
+  base = "Tooltip_6d997cee",
+  decorator = "Tooltip_decorator_b3486d4e",
+  tooltip_module_default = { base: base, decorator: decorator },
+  Base = defineStyledComponent("Base", tooltip_module_default.base),
+  Decorator = defineStyledComponent("Decorator", tooltip_module_default.decorator),
+  Tooltip = (0, import_react.forwardRef)(function ({ children: e, ...t }, n) {
+    const r = (0, import_react.useRef)(null);
+    return (
+      (0, import_react.useLayoutEffect)(() => {
+        const e = getSize$2("rem");
+        ((document.body.style.width = `${e.width}rem`),
+          (document.body.style.height = `${e.height}rem`));
+      }, []),
+      useRefResizeObserver(r, (e) => {
+        const t = e.target;
+        if (!(t instanceof HTMLElement)) return;
+        const n = t.scrollWidth,
+          r = t.scrollHeight;
+        (resize$1(n, r),
+          (document.body.style.width = `${n}px`),
+          (document.body.style.height = `${r}px`));
+        const a = window.getComputedStyle(t);
+        setSidePaddingsRem$1({
+          top: parseInt(a.getPropertyValue("padding-top"), 10),
+          left: parseInt(a.getPropertyValue("padding-left"), 10),
+          right: parseInt(a.getPropertyValue("padding-right"), 10),
+          bottom: parseInt(a.getPropertyValue("padding-bottom"), 10),
         });
+      }),
+      (0, import_jsx_runtime.jsx)(Base, {
+        ...t,
+        ref: function (e) {
+          ((r.current = e), "function" == typeof n ? n(e) : n && (n.current = e));
+        },
+        children: e,
+      })
+    );
+  });
+Tooltip.Decorator = Decorator;
 export {
   convertNbsp$1 as $,
   useKeydownListener as A,
@@ -25561,7 +25561,7 @@ export {
   useScaleState as k,
   useVerticalScroll as l,
   Tooltip$1 as m,
-  Tooltip as n,
+  FormatText as n,
   clsx as nt,
   Base$2 as o,
   Image$1 as p,
@@ -25569,7 +25569,7 @@ export {
   CloseButton as r,
   require_react_dom as rt,
   Area as s,
-  FormatText as t,
+  Tooltip as t,
   toUpperCase as tt,
   useScrollBounding as u,
   getRewardTooltipConfig as v,

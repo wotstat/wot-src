@@ -89,6 +89,13 @@
 			<undamaged>vehicles/german/G198_Kampfpanzer_67/normal/lod0/Hull.model</undamaged>
 			<destroyed>vehicles/german/G198_Kampfpanzer_67/crash/lod0/Hull.model</destroyed>
 			<exploded>vehicles/german/G198_Kampfpanzer_67/crash/lod0/Hull.model</exploded>
+			<sets>
+				<G198_Kampfpanzer_67_HO26_3Dst>
+					<undamaged>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/normal/lod0/Hull.model</undamaged>
+					<destroyed>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/crash/lod0/Hull.model</destroyed>
+					<exploded>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/crash/lod0/Hull.model</exploded>
+				</G198_Kampfpanzer_67_HO26_3Dst>
+			</sets>
 		</models>
 		<swinging>
 			<lodDist>FAR</lodDist>
@@ -116,6 +123,16 @@
 				<rayUp>0 0.34206 -0.939678</rayUp>
 				<size>0.27</size>
 				<hideIfDamaged>true</hideIfDamaged>
+			</slot>
+			<slot>
+				<slotType>clan</slotType>
+				<slotId>10001</slotId>
+				<rayStart>-1.54476595 0.445333987 3.20317793</rayStart>
+				<rayEnd>-1.54476595 0.257402003 3.13476706</rayEnd>
+				<rayUp>0 0.342063 -0.939677</rayUp>
+				<size>0.295</size>
+				<hideIfDamaged>true</hideIfDamaged>
+				<compatibleModels>G198_Kampfpanzer_67_HO26_3Dst</compatibleModels>
 			</slot>
 			<slot>
 				<slotType>paint</slotType>
@@ -335,6 +352,14 @@
 				<applyType>universal</applyType>
 				<size>medium</size>
 			</slot>
+			<slot>
+				<slotType>attachment</slotType>
+				<slotId>18003</slotId>
+				<position>0 0 0</position>
+				<rotation>0 0 0</rotation>
+				<scale>1 1 1</scale>
+				<hiddenForUser>true</hiddenForUser>
+			</slot>
 		</customizationSlots>
 		<customization>
 			<customizableVehicleAreas>
@@ -376,6 +401,13 @@
 				<undamaged>vehicles/german/G198_Kampfpanzer_67/normal/lod0/Chassis.model</undamaged>
 				<destroyed>vehicles/german/G198_Kampfpanzer_67/crash/lod0/Chassis.model</destroyed>
 				<exploded>vehicles/german/G198_Kampfpanzer_67/crash/lod0/Chassis.model</exploded>
+				<sets>
+					<G198_Kampfpanzer_67_HO26_3Dst>
+						<undamaged>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/normal/lod0/Chassis.model</undamaged>
+						<destroyed>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/crash/lod0/Chassis.model</destroyed>
+						<exploded>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/crash/lod0/Chassis.model</exploded>
+					</G198_Kampfpanzer_67_HO26_3Dst>
+				</sets>
 			</models>
 			<traces>
 				<lodDist>MEDIUM</lodDist>
@@ -445,6 +477,12 @@
 								<boxCollider>3.80689001 0 0 0 -0.194962993 -0.228011996 0 0.48743701 -0.416788012 0 1.23026097 3.92604303</boxCollider>
 								<boxCollider>0.300000012 0 0 0 0.784183025 0 0 0 8.04326439 -1.96370697 0.936971009 -0.0251119994</boxCollider>
 							</hullCollider>
+							<hullCollider>
+								<modelsSet>G198_Kampfpanzer_67_HO26_3Dst</modelsSet>
+								<boxCollider>2.12240005 0 0 0 1.27398002 0 0 0 7.7732501 0 1.0115 0</boxCollider>
+								<boxCollider>3.80689001 0 -0 0 0.502888978 0 -0 -0 7.7732501 0 1.51704502 0</boxCollider>
+								<boxCollider>0.300000012 -0 0 -0 0.784183025 0 -0 -0 5.41856194 -1.96370995 0.999405026 -1.05983198</boxCollider>
+							</hullCollider>
 						</physicalParams>
 					</trackDebris>
 					<trackDebris>
@@ -501,6 +539,12 @@
 								<boxCollider>3.80689001 0 0 0 0.0179009996 -0.307832986 0 0.631166995 0.0367030017 -0 0.697919011 -4.15160513</boxCollider>
 								<boxCollider>3.80689001 0 0 0 -0.194962993 -0.228011996 0 0.48743701 -0.416788012 -0 1.23026097 3.92604303</boxCollider>
 								<boxCollider>0.300000012 0 0 0 0.784183025 0 0 0 8.04326439 1.96370697 0.936971009 -0.0251119994</boxCollider>
+							</hullCollider>
+							<hullCollider>
+								<modelsSet>G198_Kampfpanzer_67_HO26_3Dst</modelsSet>
+								<boxCollider>2.12240005 0 0 0 1.27398002 0 0 0 7.7732501 0 1.0115 0</boxCollider>
+								<boxCollider>3.80689001 0 -0 0 0.502888978 0 -0 -0 7.7732501 0 1.51704001 0</boxCollider>
+								<boxCollider>0.300000012 0 0 0 0.784183025 0 -0 -0 5.36042404 1.96399999 0.999405026 -1.04970002</boxCollider>
 							</hullCollider>
 						</physicalParams>
 					</trackDebris>
@@ -1603,6 +1647,13 @@
 						<undamaged>vehicles/german/G198_Kampfpanzer_67/normal/lod0/Gun_01.model</undamaged>
 						<destroyed>vehicles/german/G198_Kampfpanzer_67/crash/lod0/Gun_01.model</destroyed>
 						<exploded>vehicles/german/G198_Kampfpanzer_67/crash/lod0/Gun_01.model</exploded>
+						<sets>
+							<G198_Kampfpanzer_67_HO26_3Dst>
+								<undamaged>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/normal/lod0/Gun_01.model</undamaged>
+								<destroyed>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/crash/lod0/Gun_01.model</destroyed>
+								<exploded>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/crash/lod0/Gun_01.model</exploded>
+							</G198_Kampfpanzer_67_HO26_3Dst>
+						</sets>
 					</models>
 					<hitTester>
 						<collisionModelServer>vehicles/german/G198_Kampfpanzer_67/collision/Gun_01.model</collisionModelServer>
@@ -1673,6 +1724,13 @@
 				<undamaged>vehicles/german/G198_Kampfpanzer_67/normal/lod0/Turret_01.model</undamaged>
 				<destroyed>vehicles/german/G198_Kampfpanzer_67/crash/lod0/Turret_01.model</destroyed>
 				<exploded>vehicles/german/G198_Kampfpanzer_67/crash/lod0/Turret_01.model</exploded>
+				<sets>
+					<G198_Kampfpanzer_67_HO26_3Dst>
+						<undamaged>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/normal/lod0/Turret_01.model</undamaged>
+						<destroyed>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/crash/lod0/Turret_01.model</destroyed>
+						<exploded>vehicles/german/G198_Kampfpanzer_67/_skins/G198_Kampfpanzer_67_HO26_3Dst/crash/lod0/Turret_01.model</exploded>
+					</G198_Kampfpanzer_67_HO26_3Dst>
+				</sets>
 			</models>
 			<hitTester>
 				<collisionModelServer>vehicles/german/G198_Kampfpanzer_67/collision/Turret_01.model</collisionModelServer>

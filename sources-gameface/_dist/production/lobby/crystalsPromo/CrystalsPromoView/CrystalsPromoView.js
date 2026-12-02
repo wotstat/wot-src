@@ -18,13 +18,13 @@
       },
       85: (u, e, t) => {
         "use strict";
-        t.d(e, { O: () => cu });
+        t.d(e, { O: () => Fu });
         var n = {};
         (t.r(n),
           t.d(n, {
             mouse: () => D,
-            off: () => c,
-            on: () => F,
+            off: () => F,
+            on: () => c,
             onMinimize: () => A,
             onResize: () => E,
             onScaleUpdated: () => l,
@@ -34,13 +34,13 @@
           t.d(a, {
             events: () => n,
             getMouseGlobalPosition: () => m,
-            getSize: () => B,
+            getSize: () => _,
             graphicsQuality: () => h,
-            playSound: () => _,
+            playSound: () => B,
             setRTPC: () => C,
           }));
         var r = {};
-        (t.r(r), t.d(r, { getBgUrl: () => y, getTextureUrl: () => T }));
+        (t.r(r), t.d(r, { getBgUrl: () => T, getTextureUrl: () => y }));
         var i = {};
         function s(u) {
           return (e) => (
@@ -55,7 +55,7 @@
         }
         (t.r(i),
           t.d(i, {
-            addModelObserver: () => j,
+            addModelObserver: () => $,
             addPreloadTexture: () => G,
             arabic2roman: () => iu,
             children: () => r,
@@ -66,14 +66,14 @@
             extraSize: () => Eu,
             forceTriggerMouseMove: () => nu,
             freezeTextureBeforeResize: () => Y,
-            getBrowserTexturePath: () => $,
+            getBrowserTexturePath: () => j,
             getDisplayStatus: () => au,
             getExternalPaddingsRem: () => su,
             getFontNames: () => ru,
             getScale: () => X,
             getSize: () => z,
             getViewGlobalPosition: () => q,
-            initExternalPaddings: () => Fu,
+            initExternalPaddings: () => cu,
             isEventHandled: () => tu,
             isFocused: () => uu,
             pxToRem: () => Z,
@@ -89,8 +89,8 @@
         const E = s("clientResized"),
           l = s("self.onScaleUpdated"),
           A = s("clientMinimized"),
-          F = (u, e) => engine.on(u, e),
-          c = (u, e) => engine.off(u, e),
+          c = (u, e) => engine.on(u, e),
+          F = (u, e) => engine.off(u, e),
           d = { down: s("mousedown"), up: s("mouseup"), move: s("mousemove") };
         const D = (function () {
           const u = { listeners: 0, enabled: !0, initialized: !1 };
@@ -152,7 +152,7 @@
             },
           });
         })();
-        function _(u) {
+        function B(u) {
           engine.call("PlaySound", u).catch((e) => {
             console.error(`playSound('${u}'): `, e);
           });
@@ -162,7 +162,7 @@
             console.error(`setRTPC('${u}', '${e}'): `, t);
           });
         }
-        function B(u = "px") {
+        function _(u = "px") {
           return "rem" === u ? viewEnv.getClientSizeRem() : viewEnv.getClientSizePx();
         }
         function m(u = "px") {
@@ -175,13 +175,13 @@
             isHigh: () => 0 === viewEnv.getGraphicsQuality(),
             get: () => viewEnv.getGraphicsQuality(),
           },
-          p = {
+          b = {
             toUpperCase: (u) => window.systemLocale.toUpperCase(u),
             toLowerCase: (u) => window.systemLocale.toLowerCase(u),
           },
           g = { highlight: "highlight", click: "play", yes1: "yes1" },
-          b = Object.keys(g).reduce((u, e) => ((u[e] = () => _(g[e])), u), {}),
-          v = { play: Object.assign({}, b, { sound: _ }), setRTPC: C },
+          p = Object.keys(g).reduce((u, e) => ((u[e] = () => B(g[e])), u), {}),
+          v = { play: Object.assign({}, p, { sound: B }), setRTPC: C },
           f = ["I", "IV", "V", "IX", "X", "XL", "L", "XC", "C", "CD", "D", "CM", "M"],
           w = [1, 4, 5, 9, 10, 40, 50, 90, 100, 400, 500, 900, 1e3];
         function x(u) {
@@ -190,11 +190,11 @@
           return e;
         }
         ["ko", "no"].includes(R.strings.settings.LANGUAGE_CODE());
-        function T(u, e, t = 1) {
+        function y(u, e, t = 1) {
           return viewEnv.getChildTexturePath(u, e.width, e.height, t);
         }
-        function y(u, e, t) {
-          return `url(${T(u, e, t)})`;
+        function T(u, e, t) {
+          return `url(${y(u, e, t)})`;
         }
         const S = { showing: 0, shown: 1, hiding: 2, hidden: 3 },
           L = {
@@ -214,8 +214,8 @@
             },
           },
           O = ["args"];
-        const N = 2,
-          M = 16,
+        const M = 2,
+          N = 16,
           k = 32,
           H = 64,
           P = (u, e) => {
@@ -257,13 +257,13 @@
           },
           I = {
             close(u) {
-              P("popover" === u ? N : k);
+              P("popover" === u ? M : k);
             },
             minimize() {
               P(H);
             },
             move(u) {
-              P(M, { isMouseEvent: !0, on: u });
+              P(N, { isMouseEvent: !0, on: u });
             },
           },
           W = 15;
@@ -273,10 +273,10 @@
         function U(u) {
           viewEnv.setHitAreaPaddingsRem(u, u, u, u, W);
         }
-        function $(u, e, t, n = 1) {
+        function j(u, e, t, n = 1) {
           return viewEnv.getWebBrowserTexturePath(u, e, t, n);
         }
-        function j(u, e, t) {
+        function $(u, e, t) {
           return viewEnv.addDataChangedCallback(u, e, t);
         }
         function K(u) {
@@ -351,7 +351,7 @@
         function Au() {
           viewEnv.setFullscreenModeSupported(!0);
         }
-        function Fu(u) {
+        function cu(u) {
           function e() {
             const e = viewEnv.getExternalPaddingsRem(),
               t = e.top,
@@ -365,7 +365,7 @@
           }
           (e(), engine.on("self.onPaddingsUpdated", () => e()));
         }
-        const cu = { view: i, client: a, sound: v, intl: p };
+        const Fu = { view: i, client: a, sound: v, intl: b };
       },
       20: (u, e, t) => {
         "use strict";
@@ -470,7 +470,7 @@
         a.__instance = void 0;
         const r = a;
       },
-      533: (__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
+      17: (__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
         "use strict";
         __webpack_require__.d(__webpack_exports__, { Z: () => __WEBPACK_DEFAULT_EXPORT__ });
         var _DataTracker__WEBPACK_IMPORTED_MODULE_0__ = __webpack_require__(973),
@@ -515,7 +515,7 @@
       },
       999: (u, e, t) => {
         "use strict";
-        t.d(e, { Sw: () => r.Z, ry: () => B, Sy: () => h });
+        t.d(e, { ry: () => _, Sy: () => h });
         class n {
           constructor() {
             ((this.entries = []),
@@ -588,11 +588,11 @@
         const E = Object.freeze({ INTEGRAL: 0, GOLD: 1 }),
           l = Object.freeze({ FRACTIONAL: 0, WO_ZERO_DIGITS: 1 }),
           A = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1 }),
-          F = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1, YEAR_MONTH: 2 });
-        var c = t(20),
+          c = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1, YEAR_MONTH: 2 });
+        var F = t(20),
           d = t(85);
         const D = ["args"];
-        function _(u, e, t, n, a, r, i) {
+        function B(u, e, t, n, a, r, i) {
           try {
             var s = u[r](i),
               o = s.value;
@@ -608,7 +608,7 @@
             width: u.width,
             height: u.height,
           }),
-          B = (function () {
+          _ = (function () {
             var u,
               e =
                 ((u = function* () {
@@ -625,10 +625,10 @@
                   return new Promise(function (n, a) {
                     var r = u.apply(e, t);
                     function i(u) {
-                      _(r, n, a, i, s, "next", u);
+                      B(r, n, a, i, s, "next", u);
                     }
                     function s(u) {
-                      _(r, n, a, i, s, "throw", u);
+                      B(r, n, a, i, s, "throw", u);
                     }
                     i(void 0);
                   });
@@ -677,11 +677,11 @@
             var n;
           },
           h = () => m(o.CLOSE),
-          p = (u, e) => {
-            u.keyCode === c.n.ESCAPE && e();
+          b = (u, e) => {
+            u.keyCode === F.n.ESCAPE && e();
           };
-        var g = t(533);
-        const b = a.instance,
+        var g = t(17);
+        const p = a.instance,
           v = {
             DataTracker: r.Z,
             ViewModel: g.Z,
@@ -689,7 +689,7 @@
             NumberFormatType: E,
             RealFormatType: l,
             TimeFormatType: A,
-            DateFormatType: F,
+            DateFormatType: c,
             makeGlobalBoundingBox: C,
             sendMoveEvent: (u) => m(o.MOVE, { isMouseEvent: !0, on: u }),
             sendCloseEvent: h,
@@ -709,12 +709,12 @@
                 E = s.x,
                 l = s.y,
                 A = s.width,
-                F = s.height,
-                c = {
+                c = s.height,
+                F = {
                   x: d.O.view.pxToRem(E) + i.x,
                   y: d.O.view.pxToRem(l) + i.y,
                   width: d.O.view.pxToRem(A),
-                  height: d.O.view.pxToRem(F),
+                  height: d.O.view.pxToRem(c),
                 };
               m(o.POP_OVER, {
                 isMouseEvent: !0,
@@ -722,23 +722,23 @@
                 decoratorID: n || R.invalid("resId"),
                 targetID: a,
                 direction: e,
-                bbox: C(c),
+                bbox: C(F),
                 on: !0,
                 args: r,
               });
             },
             addEscapeListener: (u) => {
-              const e = (e) => p(e, u);
+              const e = (e) => b(e, u);
               return (
                 window.addEventListener("keydown", e),
                 () => window.removeEventListener("keydown", e)
               );
             },
             closeOnEsc: (u) => {
-              p(u, h);
+              b(u, h);
             },
             handleViewEvent: m,
-            onBindingsReady: B,
+            onBindingsReady: _,
             onLayoutReady: () =>
               new Promise((u) => {
                 requestAnimationFrame(() => {
@@ -767,16 +767,16 @@
                 }
               return t;
             },
-            ClickOutsideManager: b,
+            ClickOutsideManager: p,
             SystemLocale: i,
             UserLocale: s,
           };
         window.ViewEnvHelper = v;
       },
-      546: (u, e, t) => {
+      491: (u, e, t) => {
         "use strict";
-        const n = React;
-        var a = t.n(n);
+        var n = t(363),
+          a = t.n(n);
         const r = (u, e, t) =>
           e.extraLargeHeight ||
           e.largeHeight ||
@@ -874,30 +874,30 @@
             s = a.large,
             o = a.medium,
             E = a.small,
-            F = a.extraSmall,
-            c = a.extraLargeWidth,
+            c = a.extraSmall,
+            F = a.extraLargeWidth,
             d = a.largeWidth,
             D = a.mediumWidth,
-            _ = a.smallWidth,
+            B = a.smallWidth,
             C = a.extraSmallWidth,
-            B = a.extraLargeHeight,
+            _ = a.extraLargeHeight,
             m = a.largeHeight,
             h = a.mediumHeight,
-            p = a.smallHeight,
+            b = a.smallHeight,
             g = a.extraSmallHeight,
-            b = { extraLarge: B, large: m, medium: h, small: p, extraSmall: g };
+            p = { extraLarge: _, large: m, medium: h, small: b, extraSmall: g };
           if (t.extraLarge || t.large || t.medium || t.small || t.extraSmall) {
             if (t.extraLarge && i) return e;
             if (t.large && s) return e;
             if (t.medium && o) return e;
             if (t.small && E) return e;
-            if (t.extraSmall && F) return e;
+            if (t.extraSmall && c) return e;
           } else {
-            if (t.extraLargeWidth && c) return r(e, t, b);
-            if (t.largeWidth && d) return r(e, t, b);
-            if (t.mediumWidth && D) return r(e, t, b);
-            if (t.smallWidth && _) return r(e, t, b);
-            if (t.extraSmallWidth && C) return r(e, t, b);
+            if (t.extraLargeWidth && F) return r(e, t, p);
+            if (t.largeWidth && d) return r(e, t, p);
+            if (t.mediumWidth && D) return r(e, t, p);
+            if (t.smallWidth && B) return r(e, t, p);
+            if (t.extraSmallWidth && C) return r(e, t, p);
             if (!(
               t.extraLargeWidth ||
               t.largeWidth ||
@@ -905,16 +905,16 @@
               t.smallWidth ||
               t.extraSmallWidth
             )) {
-              if (t.extraLargeHeight && B) return e;
+              if (t.extraLargeHeight && _) return e;
               if (t.largeHeight && m) return e;
               if (t.mediumHeight && h) return e;
-              if (t.smallHeight && p) return e;
+              if (t.smallHeight && b) return e;
               if (t.extraSmallHeight && g) return e;
             }
           }
           return null;
         });
-        const F = ({ children: u }) => {
+        const c = ({ children: u }) => {
           const e = (0, n.useState)(o),
             t = e[0],
             r = e[1],
@@ -943,10 +943,10 @@
             a().createElement(l.Provider, { value: t }, E && u)
           );
         };
-        var c = t(849),
-          d = t.n(c),
+        var F = t(849),
+          d = t.n(F),
           D = t(184),
-          _ = t.n(D);
+          B = t.n(D);
         let C = (function (u) {
             return (
               (u[(u.ExtraSmall = s.extraSmall.width)] = "ExtraSmall"),
@@ -957,7 +957,7 @@
               u
             );
           })({}),
-          B = (function (u) {
+          _ = (function (u) {
             return (
               (u[(u.ExtraSmall = s.extraSmall.width)] = "ExtraSmall"),
               (u[(u.Small = s.small.width)] = "Small"),
@@ -1000,17 +1000,17 @@
               r = ((u) => {
                 switch (!0) {
                   case u.extraLargeWidth:
-                    return B.ExtraLarge;
+                    return _.ExtraLarge;
                   case u.largeWidth:
-                    return B.Large;
+                    return _.Large;
                   case u.mediumWidth:
-                    return B.Medium;
+                    return _.Medium;
                   case u.smallWidth:
-                    return B.Small;
+                    return _.Small;
                   case u.extraSmallWidth:
-                    return B.ExtraSmall;
+                    return _.ExtraSmall;
                   default:
-                    return (console.error("Unreachable media context resolution"), B.ExtraSmall);
+                    return (console.error("Unreachable media context resolution"), _.ExtraSmall);
                 }
               })(u),
               i = ((u) => {
@@ -1037,7 +1037,7 @@
               remScreenHeight: t,
             };
           },
-          p = ["children", "className"];
+          b = ["children", "className"];
         function g() {
           return (
             (g = Object.assign
@@ -1052,26 +1052,26 @@
             g.apply(null, arguments)
           );
         }
-        const b = {
-            [B.ExtraSmall]: "",
-            [B.Small]: _().SMALL_WIDTH,
-            [B.Medium]: `${_().SMALL_WIDTH} ${_().MEDIUM_WIDTH}`,
-            [B.Large]: `${_().SMALL_WIDTH} ${_().MEDIUM_WIDTH} ${_().LARGE_WIDTH}`,
-            [B.ExtraLarge]: `${_().SMALL_WIDTH} ${_().MEDIUM_WIDTH} ${_().LARGE_WIDTH} ${_().EXTRA_LARGE_WIDTH}`,
+        const p = {
+            [_.ExtraSmall]: "",
+            [_.Small]: B().SMALL_WIDTH,
+            [_.Medium]: `${B().SMALL_WIDTH} ${B().MEDIUM_WIDTH}`,
+            [_.Large]: `${B().SMALL_WIDTH} ${B().MEDIUM_WIDTH} ${B().LARGE_WIDTH}`,
+            [_.ExtraLarge]: `${B().SMALL_WIDTH} ${B().MEDIUM_WIDTH} ${B().LARGE_WIDTH} ${B().EXTRA_LARGE_WIDTH}`,
           },
           v = {
             [m.ExtraSmall]: "",
-            [m.Small]: _().SMALL_HEIGHT,
-            [m.Medium]: `${_().SMALL_HEIGHT} ${_().MEDIUM_HEIGHT}`,
-            [m.Large]: `${_().SMALL_HEIGHT} ${_().MEDIUM_HEIGHT} ${_().LARGE_HEIGHT}`,
-            [m.ExtraLarge]: `${_().SMALL_HEIGHT} ${_().MEDIUM_HEIGHT} ${_().LARGE_HEIGHT} ${_().EXTRA_LARGE_HEIGHT}`,
+            [m.Small]: B().SMALL_HEIGHT,
+            [m.Medium]: `${B().SMALL_HEIGHT} ${B().MEDIUM_HEIGHT}`,
+            [m.Large]: `${B().SMALL_HEIGHT} ${B().MEDIUM_HEIGHT} ${B().LARGE_HEIGHT}`,
+            [m.ExtraLarge]: `${B().SMALL_HEIGHT} ${B().MEDIUM_HEIGHT} ${B().LARGE_HEIGHT} ${B().EXTRA_LARGE_HEIGHT}`,
           },
           f = {
             [C.ExtraSmall]: "",
-            [C.Small]: _().SMALL,
-            [C.Medium]: `${_().SMALL} ${_().MEDIUM}`,
-            [C.Large]: `${_().SMALL} ${_().MEDIUM} ${_().LARGE}`,
-            [C.ExtraLarge]: `${_().SMALL} ${_().MEDIUM} ${_().LARGE} ${_().EXTRA_LARGE}`,
+            [C.Small]: B().SMALL,
+            [C.Medium]: `${B().SMALL} ${B().MEDIUM}`,
+            [C.Large]: `${B().SMALL} ${B().MEDIUM} ${B().LARGE}`,
+            [C.ExtraLarge]: `${B().SMALL} ${B().MEDIUM} ${B().LARGE} ${B().EXTRA_LARGE}`,
           },
           w = (u) => {
             let e = u.children,
@@ -1085,30 +1085,30 @@
                     t[n] = u[n];
                   }
                 return t;
-              })(u, p);
+              })(u, b);
             const r = h(),
               i = r.mediaWidth,
               s = r.mediaHeight,
               o = r.mediaSize;
-            return a().createElement("div", g({ className: d()(t, b[i], v[s], f[o]) }, n), e);
+            return a().createElement("div", g({ className: d()(t, p[i], v[s], f[o]) }, n), e);
           },
           x = ["children"];
-        const T = (u) => {
-            let e = u.children,
-              t = (function (u, e) {
-                if (null == u) return {};
-                var t = {};
-                for (var n in u)
-                  if ({}.hasOwnProperty.call(u, n)) {
-                    if (-1 !== e.indexOf(n)) continue;
-                    t[n] = u[n];
-                  }
-                return t;
-              })(u, x);
-            return a().createElement(F, null, a().createElement(w, t, e));
-          },
-          y = ReactDOM;
-        var S = t.n(y);
+        const y = (u) => {
+          let e = u.children,
+            t = (function (u, e) {
+              if (null == u) return {};
+              var t = {};
+              for (var n in u)
+                if ({}.hasOwnProperty.call(u, n)) {
+                  if (-1 !== e.indexOf(n)) continue;
+                  t[n] = u[n];
+                }
+              return t;
+            })(u, x);
+          return a().createElement(c, null, a().createElement(w, t, e));
+        };
+        var T = t(533),
+          S = t.n(T);
         const L = {
             base: "TextButton_base_a231c",
             base__right: "TextButton_base__right_bfac3",
@@ -1141,9 +1141,9 @@
             "soundHover",
             "soundClick",
           ];
-        function N() {
+        function M() {
           return (
-            (N = Object.assign
+            (M = Object.assign
               ? Object.assign.bind()
               : function (u) {
                   for (var e = 1; e < arguments.length; e++) {
@@ -1152,10 +1152,10 @@
                   }
                   return u;
                 }),
-            N.apply(null, arguments)
+            M.apply(null, arguments)
           );
         }
-        const M = (u) => {
+        const N = (u) => {
           let e = u.caption,
             t = u.onClick,
             r = u.goto,
@@ -1164,15 +1164,15 @@
             E = u.onMouseLeave,
             l = u.onMouseDown,
             A = u.onMouseUp,
-            F = u.side,
-            c = void 0 === F ? "left" : F,
+            c = u.side,
+            F = void 0 === c ? "left" : c,
             D = u.type,
-            _ = void 0 === D ? "back" : D,
+            B = void 0 === D ? "back" : D,
             C = u.soundHover,
-            B = void 0 === C ? "highlight" : C,
+            _ = void 0 === C ? "highlight" : C,
             m = u.soundClick,
             h = void 0 === m ? "play" : m,
-            p = (function (u, e) {
+            b = (function (u, e) {
               if (null == u) return {};
               var t = {};
               for (var n in u)
@@ -1184,11 +1184,11 @@
             })(u, O);
           const g = (0, n.useCallback)(
               (u) => {
-                (null == o || o(u), i.O.sound.play.sound(B));
+                (null == o || o(u), i.O.sound.play.sound(_));
               },
-              [o, B],
+              [o, _],
             ),
-            b = (0, n.useCallback)(
+            p = (0, n.useCallback)(
               (u) => {
                 null == E || E(u);
               },
@@ -1208,30 +1208,30 @@
             );
           return a().createElement(
             "div",
-            N(
+            M(
               {
                 className: d()(
                   L.base,
-                  L[`base__${_}`],
-                  L[`base__${c}`],
+                  L[`base__${B}`],
+                  L[`base__${F}`],
                   null == s ? void 0 : s.base,
                 ),
                 onMouseEnter: g,
-                onMouseLeave: b,
+                onMouseLeave: p,
                 onMouseDown: v,
                 onMouseUp: f,
                 onClick: t,
               },
-              p,
+              b,
             ),
-            "info" !== _ && a().createElement("div", { className: L.shine }),
+            "info" !== B && a().createElement("div", { className: L.shine }),
             a().createElement(
               "div",
               {
                 className: d()(
                   L.icon,
-                  L[`icon__${_}`],
-                  L[`icon__${c}`],
+                  L[`icon__${B}`],
+                  L[`icon__${F}`],
                   null == s ? void 0 : s.icon,
                 ),
               },
@@ -1239,7 +1239,7 @@
             ),
             a().createElement(
               "div",
-              { className: d()(L.caption, L[`caption__${_}`], null == s ? void 0 : s.caption) },
+              { className: d()(L.caption, L[`caption__${B}`], null == s ? void 0 : s.caption) },
               e,
             ),
             r &&
@@ -1271,145 +1271,38 @@
         const W = "Header_base_c4579",
           G = "Header_headerBackground_dd092",
           U = "Header_label_b2265",
-          $ = "Header_label__big_cea78",
-          j = "Header_line_bb274",
+          j = "Header_label__big_cea78",
+          $ = "Header_line_bb274",
           K = "Header_line__right_ef5b5",
           z = ({ className: u }) => {
             const e = (0, n.useContext)(l),
               t = e.large || e.extraLarge,
               r = d()(W, u),
-              i = d()(U, t && $);
+              i = d()(U, t && j);
             return a().createElement(
               "div",
               { className: r },
-              a().createElement("span", { className: j }),
+              a().createElement("span", { className: $ }),
               a().createElement("span", { className: i }, R.strings.menu.crystals.info.title()),
-              a().createElement("span", { className: d()(j, K) }),
+              a().createElement("span", { className: d()($, K) }),
               a().createElement("span", { className: G }),
             );
-          },
-          V = (u = 1) => {
-            const e = new Error().stack;
-            let t,
-              n = R.invalid("resId"),
-              a = "";
-            var r;
-            e &&
-              ((a = (null == (r = e.match(/(coui:\/\/[^\s]+\.js)/)) ? void 0 : r[0]) || ""),
-              (t = e.split("\n")[u].split(".js")[0].split("/").pop() || ""),
-              window.__feature &&
-                window.__feature !== t &&
-                window.subViews[t] &&
-                (n = window.subViews[t].id));
-            return { callerUrl: a, caller: t, stack: e, resId: n };
-          },
-          q = (u, e) => u.split(".").reduce((u, e) => u && u[e], e),
-          Y = (u) => {
-            const e = (0, n.useRef)(!1);
-            e.current || (u(), (e.current = !0));
-          },
-          X = (u) => u && "ArrayItem" === u.__proto__.constructor.name,
-          Z = (u, e) => (u.length > 0 ? `${u}.${e}` : e),
-          Q = (u) =>
-            ((u, e) =>
-              u.split(".").reduce((u, t) => {
-                const n = q(`${u}.${t}`, window);
-                return X(n) ? e(u, t, n) : `${u}.${t}`;
-              }))(u, (u, e) => `${u}.${e}.value`),
-          J = (u) => {
-            const e = ((u) => {
-                const e = V(),
-                  t = e.caller,
-                  n = e.resId,
-                  a = window.__feature && window.__feature !== t && t ? `subViews.${t}` : "";
-                return { modelPrefix: a, modelPath: Z(a, u || ""), resId: n };
-              })(),
-              t = e.modelPrefix,
-              n = u.split(".");
-            if (n.length > 0) {
-              const u = [n[0]];
-              return (
-                n.reduce((e, n) => {
-                  const a = q(Z(t, `${e}.${n}`), window);
-                  return X(a) ? (u.push(a.id), `${e}.${n}.value`) : (u.push(n), `${e}.${n}`);
-                }),
-                u.reduce((u, e) => u + "." + e)
-              );
-            }
-            return "";
           };
-        const uu = () => (window.injected || (window.injected = new Map()), window.injected);
-        const eu = H.Sw.instance;
-        let tu = (function (u) {
-          return ((u.None = "None"), (u.Shallow = "Shallow"), (u.Deep = "Deep"), u);
-        })({});
-        const nu = (u = "model", e = tu.Deep) => {
-          const t = (0, n.useState)(0),
-            a = (t[0], t[1]),
-            r = (0, n.useMemo)(() => V(), []),
-            i = r.callerUrl,
-            s = r.caller,
-            o = r.resId,
-            E = (0, n.useMemo)(() => {
-              const e = (function (u) {
-                return uu().has(u);
-              })(i.replace(".js", ".html"));
-              return window.__feature && window.__feature !== s && !e ? `subViews.${s}.${u}` : u;
-            }, [i, s, u]),
-            l = (0, n.useState)(() =>
-              ((u) => {
-                const e = q(u, window);
-                for (const u in e) "function" == typeof e[u] && (e[u] = e[u].bind(e));
-                return X(e) ? e.value : e;
-              })(Q(E)),
-            ),
-            A = l[0],
-            F = l[1],
-            c = (0, n.useRef)(-1);
-          return (
-            Y(() => {
-              if (
-                ("boolean" == typeof e &&
-                  ((e = e ? tu.Deep : tu.None),
-                  console.warn(
-                    'Boolean key for useModel "tracking" param is deprecated. Use ModelTracking enum values instead!',
-                  )),
-                e !== tu.None)
-              ) {
-                const t = (u) => {
-                    ((u) => u && "CoherentArrayProxy" === u.__proto__.constructor.name)(u) &&
-                    e === tu.Deep
-                      ? (u === A && a((u) => u + 1), F(u))
-                      : F(Object.assign([], u));
-                  },
-                  n = J(u);
-                c.current = eu.addCallback(n, t, o, e === tu.Deep);
-              }
-            }),
-            (0, n.useEffect)(() => {
-              if (e !== tu.None)
-                return () => {
-                  eu.removeCallback(c.current, o);
-                };
-            }, [o, e]),
-            A
-          );
-        };
-        function au(u) {
+        function V(u) {
           engine.call("PlaySound", u).catch((e) => {
             console.error("[lib/sounds.js] playSound(", u, "): ", e);
           });
         }
-        const ru = "Tabs_base_a18c6",
-          iu = "Tabs_base__vertical_ed80b",
-          su = "Tabs_list_bb783",
-          ou = "Tabs_list__centered_b2a97",
-          Eu = "Tabs_wrapper_c23cb",
-          lu = "Tabs_wrapper__centered_c4ed4",
-          Au = "Tabs_wrapper__vertical_dea61";
-        function Fu() {
+        const q = "Tabs_base_a18c6",
+          Y = "Tabs_base__vertical_ed80b",
+          X = "Tabs_list_bb783",
+          Z = "Tabs_list__centered_b2a97",
+          Q = "Tabs_wrapper_c23cb",
+          J = "Tabs_wrapper__centered_c4ed4",
+          uu = "Tabs_wrapper__vertical_dea61";
+        function eu() {
           return (
-            (Fu = Object.assign
+            (eu = Object.assign
               ? Object.assign.bind()
               : function (u) {
                   for (var e = 1; e < arguments.length; e++) {
@@ -1418,14 +1311,14 @@
                   }
                   return u;
                 }),
-            Fu.apply(null, arguments)
+            eu.apply(null, arguments)
           );
         }
-        const cu = "tabs-role";
-        var du = (function (u) {
+        const tu = "tabs-role";
+        var nu = (function (u) {
           return ((u.LIST = "tabs-list"), (u.CONTENT = "tab-content"), (u.TAB = "tab-key"), u);
-        })(du || {});
-        class Du extends n.Component {
+        })(nu || {});
+        class au extends n.Component {
           constructor(...u) {
             (super(...u),
               (this.tabsProps = {}),
@@ -1434,8 +1327,8 @@
               (this.state = { activeKey: "", activeElements: [] }),
               (this._getFirstTabKey = (u) => {
                 if (!u) return;
-                const e = u.find((u) => u.props[du.TAB]);
-                return e && e.props[du.TAB];
+                const e = u.find((u) => u.props[nu.TAB]);
+                return e && e.props[nu.TAB];
               }),
               (this.handleSetActiveKey = (u) => {
                 (this.setState({ activeKey: u }),
@@ -1445,7 +1338,7 @@
           }
           componentDidMount() {
             const u = a().Children.toArray(this.props.children),
-              e = u.findIndex((u) => u.props[cu] === du.LIST);
+              e = u.findIndex((u) => u.props[tu] === nu.LIST);
             if (e < 0) return;
             const t =
               this.props.activeKey ||
@@ -1453,7 +1346,7 @@
             ((u[e] = a().cloneElement(u[e], {
               children: a()
                 .Children.toArray(u[e].props.children)
-                .map((u) => a().cloneElement(u, { key: u.props[du.TAB] })),
+                .map((u) => a().cloneElement(u, { key: u.props[nu.TAB] })),
             })),
               (this.elementsList = u),
               (this.tabsListIndex = e),
@@ -1482,16 +1375,16 @@
                 ));
             var i, s;
             const o = d()(
-                Eu,
+                Q,
                 t.props.className,
-                this.props.isTabsCentered && lu,
-                this.props.isVerticalTabs && Au,
+                this.props.isTabsCentered && J,
+                this.props.isVerticalTabs && uu,
               ),
-              E = d()(su, this.props.isTabsCentered && ou);
+              E = d()(X, this.props.isTabsCentered && Z);
             if (e.activeKey !== this.state.activeKey || r) {
               const u = this.elementsList.findIndex((u) => {
-                  if (u.props[cu] === du.CONTENT)
-                    return u.props[du.TAB].includes(this.state.activeKey);
+                  if (u.props[tu] === nu.CONTENT)
+                    return u.props[nu.TAB].includes(this.state.activeKey);
                 }),
                 e = this.elementsList.filter((e, t) => [this.tabsListIndex, u].includes(t)),
                 r = e[0].props.children,
@@ -1501,21 +1394,21 @@
                     Object.assign(
                       {},
                       n[e],
-                      { key: e, isActive: this.state.activeKey === u.props[du.TAB] },
+                      { key: e, isActive: this.state.activeKey === u.props[nu.TAB] },
                       this.props.isVerticalTabs
                         ? {}
                         : { isFirst: 0 === e, isLast: e === r.length - 1 },
                       {
                         onClick: (u) => {
-                          const t = n[e][du.TAB];
+                          const t = n[e][nu.TAB];
                           this.state.activeKey === t ||
                             (n[e].onClick && n[e].onClick(u),
                             this.handleSetActiveKey(t),
-                            this.props.onClickSound && au(this.props.onClickSound));
+                            this.props.onClickSound && V(this.props.onClickSound));
                         },
                         onMouseEnter: (u) => {
                           (n[e].onMouseEnter && n[e].onMouseEnter(u),
-                            this.props.onMouseEnterSound && au(this.props.onMouseEnterSound));
+                            this.props.onMouseEnterSound && V(this.props.onMouseEnterSound));
                         },
                       },
                     ),
@@ -1526,8 +1419,8 @@
                   activeElements: [
                     a().createElement(
                       "div",
-                      { className: E, key: du.LIST },
-                      a().createElement("div", Fu({}, t.props, { className: o }), i),
+                      { className: E, key: nu.LIST },
+                      a().createElement("div", eu({}, t.props, { className: o }), i),
                     ),
                     e[1],
                   ],
@@ -1536,15 +1429,15 @@
           }
           render() {
             const u = this.state.activeElements,
-              e = d()(ru, this.props.isVerticalTabs && iu);
+              e = d()(q, this.props.isVerticalTabs && Y);
             return a().createElement("div", { className: e }, u);
           }
         }
-        Du.defaultProps = {
+        au.defaultProps = {
           onClickSound: R.sounds.play(),
           onMouseEnterSound: R.sounds.highlight(),
         };
-        const _u = [
+        const ru = [
           "children",
           "className",
           "activeKey",
@@ -1552,9 +1445,9 @@
           "onMouseEnterSound",
           "isTabsCentered",
         ];
-        function Cu() {
+        function iu() {
           return (
-            (Cu = Object.assign
+            (iu = Object.assign
               ? Object.assign.bind()
               : function (u) {
                   for (var e = 1; e < arguments.length; e++) {
@@ -1563,10 +1456,10 @@
                   }
                   return u;
                 }),
-            Cu.apply(null, arguments)
+            iu.apply(null, arguments)
           );
         }
-        const Bu = (u) => {
+        const su = (u) => {
             let e = u.children,
               t = u.className,
               n = u.activeKey,
@@ -1582,18 +1475,18 @@
                     t[n] = u[n];
                   }
                 return t;
-              })(u, _u);
+              })(u, ru);
             return a().createElement(
               "div",
-              Cu({ className: t }, o),
+              iu({ className: t }, o),
               a().createElement(
-                Du,
+                au,
                 { activeKey: n, onClickSound: r, onMouseEnterSound: i, isTabsCentered: s },
                 e,
               ),
             );
           },
-          mu = {
+          ou = {
             base: "Counter_base_b457c",
             show: "Counter_show_a62c2",
             base__big: "Counter_base__big_d6a57",
@@ -1609,7 +1502,7 @@
             plus: "Counter_plus_a405c",
             pattern: "Counter_pattern_a4be2",
           },
-          hu = [
+          Eu = [
             "value",
             "isEmpty",
             "className",
@@ -1618,9 +1511,9 @@
             "hide",
             "maximumNumber",
           ];
-        function pu() {
+        function lu() {
           return (
-            (pu = Object.assign
+            (lu = Object.assign
               ? Object.assign.bind()
               : function (u) {
                   for (var e = 1; e < arguments.length; e++) {
@@ -1629,10 +1522,10 @@
                   }
                   return u;
                 }),
-            pu.apply(null, arguments)
+            lu.apply(null, arguments)
           );
         }
-        const gu = (u) => {
+        const Au = (u) => {
             let e = u.value,
               t = u.isEmpty,
               n = void 0 !== t && t,
@@ -1643,8 +1536,8 @@
               E = void 0 !== o && o,
               l = u.hide,
               A = void 0 !== l && l,
-              F = u.maximumNumber,
-              c = void 0 === F ? 99 : F,
+              c = u.maximumNumber,
+              F = void 0 === c ? 99 : c,
               D = (function (u, e) {
                 if (null == u) return {};
                 var t = {};
@@ -1654,49 +1547,49 @@
                     t[n] = u[n];
                   }
                 return t;
-              })(u, hu);
-            const _ = n ? null : e,
-              C = "string" == typeof _;
-            if ((_ && !C && _ < 0) || 0 === _) return null;
-            const B = _ && !C && _ > c,
+              })(u, Eu);
+            const B = n ? null : e,
+              C = "string" == typeof B;
+            if ((B && !C && B < 0) || 0 === B) return null;
+            const _ = B && !C && B > F,
               m = d()(
-                mu.base,
-                mu[`base__${s}`],
-                E && mu.base__animated,
-                A && mu.base__hidden,
-                !_ && mu.base__pattern,
-                n && mu.base__empty,
+                ou.base,
+                ou[`base__${s}`],
+                E && ou.base__animated,
+                A && ou.base__hidden,
+                !B && ou.base__pattern,
+                n && ou.base__empty,
                 r,
               );
             return a().createElement(
               "div",
-              pu({ className: m }, D),
-              a().createElement("div", { className: mu.bg }),
-              a().createElement("div", { className: mu.pattern }),
+              lu({ className: m }, D),
+              a().createElement("div", { className: ou.bg }),
+              a().createElement("div", { className: ou.pattern }),
               a().createElement(
                 "div",
-                { className: d()(mu.value, C && mu.value__text) },
-                B ? c : _,
-                B && a().createElement("span", { className: mu.plus }, "+"),
+                { className: d()(ou.value, C && ou.value__text) },
+                _ ? F : B,
+                _ && a().createElement("span", { className: ou.plus }, "+"),
               ),
             );
           },
-          bu = ({ children: u, component: e, props: t = {} }) =>
+          cu = ({ children: u, component: e, props: t = {} }) =>
             e ? a().createElement(e, t, u) : u || null,
-          vu = "Tab_base_b84ed",
-          fu = "Tab_base__first_dbec5",
-          wu = "Tab_base__last_ccad2",
-          xu = "Tab_base__medium_f2f83",
-          Tu = "Tab_base__active_ac921",
-          yu = "Tab_divider_d8c51",
-          Su = "Tab_divider__show_a4b86",
-          Lu = "Tab_state_e1cec",
-          Ou = "Tab_stateHighlight_fef32",
-          Nu = "Tab_stateBorder_a721a",
-          Mu = "Tab_stateBorder__positionLeft_ce34f",
-          ku = "Tab_stateBorder__positionRight_d2bf9",
-          Ru = "Tab_counter_cd558",
-          Hu = [
+          Fu = "Tab_base_b84ed",
+          du = "Tab_base__first_dbec5",
+          Du = "Tab_base__last_ccad2",
+          Bu = "Tab_base__medium_f2f83",
+          Cu = "Tab_base__active_ac921",
+          _u = "Tab_divider_d8c51",
+          mu = "Tab_divider__show_a4b86",
+          hu = "Tab_state_e1cec",
+          bu = "Tab_stateHighlight_fef32",
+          gu = "Tab_stateBorder_a721a",
+          pu = "Tab_stateBorder__positionLeft_ce34f",
+          vu = "Tab_stateBorder__positionRight_d2bf9",
+          fu = "Tab_counter_cd558",
+          wu = [
             "isActive",
             "isFirst",
             "isLast",
@@ -1706,9 +1599,9 @@
             "wrapper",
             "counter",
           ];
-        function Pu() {
+        function xu() {
           return (
-            (Pu = Object.assign
+            (xu = Object.assign
               ? Object.assign.bind()
               : function (u) {
                   for (var e = 1; e < arguments.length; e++) {
@@ -1717,91 +1610,348 @@
                   }
                   return u;
                 }),
-            Pu.apply(null, arguments)
+            xu.apply(null, arguments)
           );
         }
-        const Iu = (0, n.memo)((u) => {
-            let e = u.isActive,
-              t = void 0 !== e && e,
-              n = u.isFirst,
-              r = void 0 !== n && n,
-              i = u.isLast,
-              s = void 0 !== i && i,
-              o = u.isMedium,
-              E = void 0 !== o && o,
-              l = u.isNotified,
-              A = void 0 !== l && l,
-              F = u.children,
-              c = void 0 === F ? "Tab" : F,
-              D = u.wrapper,
-              _ = void 0 === D ? {} : D,
-              C = u.counter,
-              B = (function (u, e) {
-                if (null == u) return {};
-                var t = {};
-                for (var n in u)
-                  if ({}.hasOwnProperty.call(u, n)) {
-                    if (-1 !== e.indexOf(n)) continue;
-                    t[n] = u[n];
-                  }
-                return t;
-              })(u, Hu);
-            return a().createElement(
-              bu,
-              _,
+        const yu = (0, n.memo)((u) => {
+          let e = u.isActive,
+            t = void 0 !== e && e,
+            n = u.isFirst,
+            r = void 0 !== n && n,
+            i = u.isLast,
+            s = void 0 !== i && i,
+            o = u.isMedium,
+            E = void 0 !== o && o,
+            l = u.isNotified,
+            A = void 0 !== l && l,
+            c = u.children,
+            F = void 0 === c ? "Tab" : c,
+            D = u.wrapper,
+            B = void 0 === D ? {} : D,
+            C = u.counter,
+            _ = (function (u, e) {
+              if (null == u) return {};
+              var t = {};
+              for (var n in u)
+                if ({}.hasOwnProperty.call(u, n)) {
+                  if (-1 !== e.indexOf(n)) continue;
+                  t[n] = u[n];
+                }
+              return t;
+            })(u, wu);
+          return a().createElement(
+            cu,
+            B,
+            a().createElement(
+              "div",
+              xu({ className: d()(Fu, { [Cu]: t }, { [du]: r }, { [Du]: s }, { [Bu]: E }) }, _),
               a().createElement(
-                "div",
-                Pu({ className: d()(vu, { [Tu]: t }, { [fu]: r }, { [wu]: s }, { [xu]: E }) }, B),
-                a().createElement(
-                  "span",
-                  { className: Lu },
-                  a().createElement("span", { className: Ou }),
-                  a().createElement("span", { className: d()(Nu, Mu) }),
-                  a().createElement("span", { className: d()(Nu, ku) }),
-                ),
-                c,
-                !s && !t && a().createElement("span", { className: d()(yu, Su) }),
-                (Boolean(C) || A) &&
-                  a().createElement(
-                    "div",
-                    { className: Ru },
-                    a().createElement(gu, { value: C, isEmpty: A }),
-                  ),
+                "span",
+                { className: hu },
+                a().createElement("span", { className: bu }),
+                a().createElement("span", { className: d()(gu, pu) }),
+                a().createElement("span", { className: d()(gu, vu) }),
               ),
-            );
-          }),
-          Wu = "Description_base_f719d",
-          Gu = "Description_description_ab47c",
-          Uu = ({ text: u, className: e }) => {
-            const t = d()(Wu, e);
+              F,
+              !s && !t && a().createElement("span", { className: d()(_u, mu) }),
+              (Boolean(C) || A) &&
+                a().createElement(
+                  "div",
+                  { className: fu },
+                  a().createElement(Au, { value: C, isEmpty: A }),
+                ),
+            ),
+          );
+        });
+        var Tu = t(484);
+        function Su() {
+          return !1;
+        }
+        console.log;
+        var Lu = t(305);
+        function Ou(u, e) {
+          var t = ("undefined" != typeof Symbol && u[Symbol.iterator]) || u["@@iterator"];
+          if (t) return (t = t.call(u)).next.bind(t);
+          if (
+            Array.isArray(u) ||
+            (t = (function (u, e) {
+              if (u) {
+                if ("string" == typeof u) return Mu(u, e);
+                var t = {}.toString.call(u).slice(8, -1);
+                return (
+                  "Object" === t && u.constructor && (t = u.constructor.name),
+                  "Map" === t || "Set" === t
+                    ? Array.from(u)
+                    : "Arguments" === t || /^(?:Ui|I)nt(?:8|16|32)(?:Clamped)?Array$/.test(t)
+                      ? Mu(u, e)
+                      : void 0
+                );
+              }
+            })(u)) ||
+            (e && u && "number" == typeof u.length)
+          ) {
+            t && (u = t);
+            var n = 0;
+            return function () {
+              return n >= u.length ? { done: !0 } : { done: !1, value: u[n++] };
+            };
+          }
+          throw new TypeError(
+            "Invalid attempt to iterate non-iterable instance.\nIn order to be iterable, non-array objects must have a [Symbol.iterator]() method.",
+          );
+        }
+        function Mu(u, e) {
+          (null == e || e > u.length) && (e = u.length);
+          for (var t = 0, n = Array(e); t < e; t++) n[t] = u[t];
+          return n;
+        }
+        const Nu = (u) => (0 === u ? window : window.subViews.get(u));
+        const ku = ((u, e) => {
+            const t = (0, n.createContext)({});
+            return [
+              function ({ mode: r = "real", options: s, children: o, mocks: E }) {
+                const l = (0, n.useRef)([]),
+                  A = (t, n, a) => {
+                    var r;
+                    const s = (function ({
+                        initializer: u = !0,
+                        rootId: e = 0,
+                        getRoot: t = Nu,
+                        context: n = "model",
+                      } = {}) {
+                        const a = new Map();
+                        function r(u, e = 0) {
+                          viewEnv.removeDataChangedCallback(u, e)
+                            ? a.delete(u)
+                            : console.error("Can't remove callback by id:", u);
+                        }
+                        engine.whenReady.then(() => {
+                          engine.on("viewEnv.onDataChanged", (u, e, t) => {
+                            t.forEach((e) => {
+                              const t = a.get(e);
+                              void 0 !== t && t(u);
+                            });
+                          });
+                        });
+                        const s = (u) => {
+                          const a = t(e),
+                            r = n.split(".").reduce((u, e) => u[e], a);
+                          return "string" != typeof u || 0 === u.length
+                            ? r
+                            : u.split(".").reduce((u, e) => {
+                                const t = u[e];
+                                return "function" == typeof t ? t.bind(u) : t;
+                              }, r);
+                        };
+                        return {
+                          subscribe: (t, r) => {
+                            const o = "string" == typeof r ? `${n}.${r}` : n,
+                              E = i.O.view.addModelObserver(o, e, !0);
+                            return (a.set(E, t), u && t(s(r)), E);
+                          },
+                          readByPath: s,
+                          createCallback: (u, e) => {
+                            const t = s(e);
+                            return (...e) => {
+                              t(u(...e));
+                            };
+                          },
+                          createCallbackNoArgs: (u) => {
+                            const e = s(u);
+                            return () => {
+                              e();
+                            };
+                          },
+                          dispose: function () {
+                            for (var u, t = Ou(a.keys()); !(u = t()).done;) r(u.value, e);
+                          },
+                          unsubscribe: r,
+                        };
+                      })(n),
+                      o =
+                        "real" === t
+                          ? s
+                          : Object.assign({}, s, {
+                              readByPath:
+                                null != (r = null == a ? void 0 : a.getter) ? r : () => {},
+                            }),
+                      E = (u) =>
+                        "mocks" === t ? (null == a ? void 0 : a.getter(u)) : o.readByPath(u),
+                      A = (u) => l.current.push(u),
+                      c = u({
+                        mode: t,
+                        readByPath: E,
+                        externalModel: o,
+                        observableModel: {
+                          dict: (u) => {
+                            const e = E(u),
+                              n = Lu.LO.box(e, { equals: Su });
+                            return (
+                              "real" === t &&
+                                o.subscribe(
+                                  (0, Lu.aD)((u) => n.set(u)),
+                                  u,
+                                ),
+                              n
+                            );
+                          },
+                          array: (u, e) => {
+                            const n = null != e ? e : E(u),
+                              a = Lu.LO.box(n, { equals: Su });
+                            return (
+                              "real" === t &&
+                                o.subscribe(
+                                  (0, Lu.aD)((u) => a.set(u)),
+                                  u,
+                                ),
+                              a
+                            );
+                          },
+                          object: (u, e) => {
+                            const n = null != e ? e : E(u),
+                              a = Lu.LO.box(n, { equals: Su });
+                            return (
+                              "real" === t &&
+                                o.subscribe(
+                                  (0, Lu.aD)((u) => a.set(u)),
+                                  u,
+                                ),
+                              a
+                            );
+                          },
+                          primitives: (u, e) => {
+                            const n = E(e);
+                            if (Array.isArray(u)) {
+                              const a = u.reduce((u, e) => ((u[e] = Lu.LO.box(n[e], {})), u), {});
+                              return (
+                                "real" === t &&
+                                  o.subscribe(
+                                    (0, Lu.aD)((e) => {
+                                      u.forEach((u) => {
+                                        a[u].set(e[u]);
+                                      });
+                                    }),
+                                    e,
+                                  ),
+                                a
+                              );
+                            }
+                            {
+                              const a = u,
+                                r = Object.entries(a),
+                                i = r.reduce((u, [e, t]) => ((u[t] = Lu.LO.box(n[e], {})), u), {});
+                              return (
+                                "real" === t &&
+                                  o.subscribe(
+                                    (0, Lu.aD)((u) => {
+                                      r.forEach(([e, t]) => {
+                                        i[t].set(u[e]);
+                                      });
+                                    }),
+                                    e,
+                                  ),
+                                i
+                              );
+                            }
+                          },
+                        },
+                        cleanup: A,
+                      }),
+                      F = { mode: t, model: c, externalModel: o, cleanup: A };
+                    return {
+                      model: c,
+                      controls: "mocks" === t && a ? a.controls(F) : e(F),
+                      externalModel: o,
+                      mode: t,
+                    };
+                  },
+                  c = (0, n.useRef)(!1),
+                  F = (0, n.useState)(r),
+                  d = F[0],
+                  D = F[1],
+                  B = (0, n.useState)(() => A(r, s, E)),
+                  C = B[0],
+                  _ = B[1];
+                return (
+                  (0, n.useEffect)(() => {
+                    c.current ? _(A(d, s, E)) : (c.current = !0);
+                  }, [E, d, s]),
+                  (0, n.useEffect)(() => {
+                    D(r);
+                  }, [r]),
+                  (0, n.useEffect)(
+                    () => () => {
+                      (C.externalModel.dispose(), l.current.forEach((u) => u()));
+                    },
+                    [C],
+                  ),
+                  a().createElement(t.Provider, { value: C }, o)
+                );
+              },
+              () => (0, n.useContext)(t),
+            ];
+          })(
+            ({ observableModel: u }) =>
+              Object.assign(
+                {},
+                u.primitives([
+                  "selectedTab",
+                  "isChina",
+                  "equipmentPrice",
+                  "instructionPrice",
+                  "vehiclePrice",
+                ]),
+                { battleTypesByVehicle: u.array("battleTypesByVehicle") },
+              ),
+            ({ externalModel: u }) => ({ goToShop: u.createCallback((u) => u, "goToShop") }),
+          ),
+          Hu = ku[0],
+          Ru = ku[1],
+          Pu = "InfoCard_base_ac975",
+          Iu = "InfoCard_title_bc2e2",
+          Wu = "InfoCard_titleIcon_e19c0",
+          Gu = "InfoCard_content_d6d79",
+          Uu = ({
+            title: u,
+            titleIcon: e,
+            innerContent: t,
+            className: r,
+            iconClassName: i,
+            titleClassName: s,
+          }) => {
+            const o = (0, n.useMemo)(() => ({ backgroundImage: `url('${e}')` }), [e]);
             return a().createElement(
               "div",
-              { className: t },
-              a().createElement("span", { className: Gu }, u),
+              { className: d()(Pu, r) },
+              a().createElement("span", { className: d()(Wu, i), style: o }),
+              a().createElement("span", { className: d()(Iu, s) }, u),
+              a().createElement("span", { className: Gu }, t),
             );
-          };
-        var $u = t(242);
-        let ju = (function (u) {
+          },
+          ju = "HighlightTextWrapper_base_cef11",
+          $u = ({ text: u }) => a().createElement("span", { className: ju }, u);
+        var Ku = t(242);
+        let zu = (function (u) {
           return ((u[(u.left = 0)] = "left"), (u[(u.right = 1)] = "right"), u);
         })({});
-        function Ku(u, e) {
+        function Vu(u, e) {
           return u.replace(/\{\w+\}/g, (u) => String(e[u.slice(1, -1)]));
         }
-        function zu(u, e) {
+        function qu(u, e) {
           return u.replace(/(\{|%\()\w+(\}|\)s)/g, (u) => {
             const t = 0 === u.indexOf("%") ? 2 : 1;
             return String(e[u.slice(t, -t)]);
           });
         }
-        const Vu = (u) => u.replace(/&nbsp;/g, " "),
-          qu = (u, e, t) => {
+        const Yu = (u) => u.replace(/&nbsp;/g, " "),
+          Xu = (u, e, t) => {
             if (t % 2) {
               const t = u.pop();
               return [...u, t + e];
             }
             return [...u, e];
           },
-          Yu = (u, e, t) => {
+          Zu = (u, e, t) => {
             if (0 === t) return [e];
             if (t % 2) return [...u, " " === e ? " " : e];
             {
@@ -1809,8 +1959,8 @@
               return [...u, t + e];
             }
           },
-          Xu = (u, e, t = ju.left) => u.split(e).reduce(t === ju.left ? qu : Yu, []),
-          Zu = (() => {
+          Qu = (u, e, t = zu.left) => u.split(e).reduce(t === zu.left ? Xu : Zu, []),
+          Ju = (() => {
             const u = new RegExp(
               [
                 /[\(\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?[ %\+\x2D-9A-Za-\{\}\xA0\xC0-\u0237\u2013\u2014\u2026]+[\)\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3002\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\uFF01\uFF0C\uFF1A\uFF1B\uFF1F\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?/gmu,
@@ -1828,166 +1978,42 @@
                 .replace(/ /g, " ")
                 .match(u);
           })(),
-          Qu = ["zh_cn", "zh_sg", "zh_tw"],
-          Ju = (u, e = ju.left) => {
+          ue = ["zh_cn", "zh_sg", "zh_tw"],
+          ee = (u, e = zu.left) => {
             const t = R.strings.settings.LANGUAGE_CODE().toLowerCase();
-            if (Qu.includes(t)) return Zu(u);
+            if (ue.includes(t)) return Ju(u);
             if ("ja" === t) {
-              return (0, $u.D4)()
+              return (0, Ku.D4)()
                 .parse(u)
-                .map((u) => Vu(u));
+                .map((u) => Yu(u));
             }
-            return ((u, e = ju.left) => {
+            return ((u, e = zu.left) => {
               let t = [];
               const n =
                   /(?<=[a-z\xB5\xDF-\xF6\xF8-\xFF\u0101\u0103\u0105\u0107\u0109\u010B\u010D\u010F\u0111\u0113\u0115\u0117\u0119\u011B\u011D\u011F\u0121\u0123\u0125\u0127\u0129\u012B\u012D\u012F\u0131\u0133\u0135\u0137\u0138\u013A\u013C\u013E\u0140\u0142\u0144\u0146\u0148\u0149\u014B\u014D\u014F\u0151\u0153\u0155\u0157\u0159\u015B\u015D\u015F\u0161\u0163\u0165\u0167\u0169\u016B\u016D\u016F\u0171\u0173\u0175\u0177\u017A\u017C\u017E-\u0180\u0183\u0185\u0188\u018C\u018D\u0192\u0195\u0199-\u019B\u019E\u01A1\u01A3\u01A5\u01A8\u01AA\u01AB\u01AD\u01B0\u01B4\u01B6\u01B9\u01BA\u01BD-\u01BF\u01C6\u01C9\u01CC\u01CE\u01D0\u01D2\u01D4\u01D6\u01D8\u01DA\u01DC\u01DD\u01DF\u01E1\u01E3\u01E5\u01E7\u01E9\u01EB\u01ED\u01EF\u01F0\u01F3\u01F5\u01F9\u01FB\u01FD\u01FF\u0201\u0203\u0205\u0207\u0209\u020B\u020D\u020F\u0211\u0213\u0215\u0217\u0219\u021B\u021D\u021F\u0221\u0223\u0225\u0227\u0229\u022B\u022D\u022F\u0231\u0233-\u0239\u023C\u023F\u0240\u0242\u0247\u0249\u024B\u024D\u024F-\u0293\u0295-\u02AF\u0371\u0373\u0377\u037B-\u037D\u0390\u03AC-\u03CE\u03D0\u03D1\u03D5-\u03D7\u03D9\u03DB\u03DD\u03DF\u03E1\u03E3\u03E5\u03E7\u03E9\u03EB\u03ED\u03EF-\u03F3\u03F5\u03F8\u03FB\u03FC\u0430-\u045F\u0461\u0463\u0465\u0467\u0469\u046B\u046D\u046F\u0471\u0473\u0475\u0477\u0479\u047B\u047D\u047F\u0481\u048B\u048D\u048F\u0491\u0493\u0495\u0497\u0499\u049B\u049D\u049F\u04A1\u04A3\u04A5\u04A7\u04A9\u04AB\u04AD\u04AF\u04B1\u04B3\u04B5\u04B7\u04B9\u04BB\u04BD\u04BF\u04C2\u04C4\u04C6\u04C8\u04CA\u04CC\u04CE\u04CF\u04D1\u04D3\u04D5\u04D7\u04D9\u04DB\u04DD\u04DF\u04E1\u04E3\u04E5\u04E7\u04E9\u04EB\u04ED\u04EF\u04F1\u04F3\u04F5\u04F7\u04F9\u04FB\u04FD\u04FF\u0501\u0503\u0505\u0507\u0509\u050B\u050D\u050F\u0511\u0513\u0515\u0517\u0519\u051B\u051D\u051F\u0521\u0523\u0525\u0527\u0529\u052B\u052D\u052F\u0560-\u0588\u10D0-\u10FA\u10FD-\u10FF\u13F8-\u13FD\u1C80-\u1C88\u1D00-\u1D2B\u1D6B-\u1D77\u1D79-\u1D9A\u1E01\u1E03\u1E05\u1E07\u1E09\u1E0B\u1E0D\u1E0F\u1E11\u1E13\u1E15\u1E17\u1E19\u1E1B\u1E1D\u1E1F\u1E21\u1E23\u1E25\u1E27\u1E29\u1E2B\u1E2D\u1E2F\u1E31\u1E33\u1E35\u1E37\u1E39\u1E3B\u1E3D\u1E3F\u1E41\u1E43\u1E45\u1E47\u1E49\u1E4B\u1E4D\u1E4F\u1E51\u1E53\u1E55\u1E57\u1E59\u1E5B\u1E5D\u1E5F\u1E61\u1E63\u1E65\u1E67\u1E69\u1E6B\u1E6D\u1E6F\u1E71\u1E73\u1E75\u1E77\u1E79\u1E7B\u1E7D\u1E7F\u1E81\u1E83\u1E85\u1E87\u1E89\u1E8B\u1E8D\u1E8F\u1E91\u1E93\u1E95-\u1E9D\u1E9F\u1EA1\u1EA3\u1EA5\u1EA7\u1EA9\u1EAB\u1EAD\u1EAF\u1EB1\u1EB3\u1EB5\u1EB7\u1EB9\u1EBB\u1EBD\u1EBF\u1EC1\u1EC3\u1EC5\u1EC7\u1EC9\u1ECB\u1ECD\u1ECF\u1ED1\u1ED3\u1ED5\u1ED7\u1ED9\u1EDB\u1EDD\u1EDF\u1EE1\u1EE3\u1EE5\u1EE7\u1EE9\u1EEB\u1EED\u1EEF\u1EF1\u1EF3\u1EF5\u1EF7\u1EF9\u1EFB\u1EFD\u1EFF-\u1F07\u1F10-\u1F15\u1F20-\u1F27\u1F30-\u1F37\u1F40-\u1F45\u1F50-\u1F57\u1F60-\u1F67\u1F70-\u1F7D\u1F80-\u1F87\u1F90-\u1F97\u1FA0-\u1FA7\u1FB0-\u1FB4\u1FB6\u1FB7\u1FBE\u1FC2-\u1FC4\u1FC6\u1FC7\u1FD0-\u1FD3\u1FD6\u1FD7\u1FE0-\u1FE7\u1FF2-\u1FF4\u1FF6\u1FF7\u210A\u210E\u210F\u2113\u212F\u2134\u2139\u213C\u213D\u2146-\u2149\u214E\u2184\u2C30-\u2C5F\u2C61\u2C65\u2C66\u2C68\u2C6A\u2C6C\u2C71\u2C73\u2C74\u2C76-\u2C7B\u2C81\u2C83\u2C85\u2C87\u2C89\u2C8B\u2C8D\u2C8F\u2C91\u2C93\u2C95\u2C97\u2C99\u2C9B\u2C9D\u2C9F\u2CA1\u2CA3\u2CA5\u2CA7\u2CA9\u2CAB\u2CAD\u2CAF\u2CB1\u2CB3\u2CB5\u2CB7\u2CB9\u2CBB\u2CBD\u2CBF\u2CC1\u2CC3\u2CC5\u2CC7\u2CC9\u2CCB\u2CCD\u2CCF\u2CD1\u2CD3\u2CD5\u2CD7\u2CD9\u2CDB\u2CDD\u2CDF\u2CE1\u2CE3\u2CE4\u2CEC\u2CEE\u2CF3\u2D00-\u2D25\u2D27\u2D2D\uA641\uA643\uA645\uA647\uA649\uA64B\uA64D\uA64F\uA651\uA653\uA655\uA657\uA659\uA65B\uA65D\uA65F\uA661\uA663\uA665\uA667\uA669\uA66B\uA66D\uA681\uA683\uA685\uA687\uA689\uA68B\uA68D\uA68F\uA691\uA693\uA695\uA697\uA699\uA69B\uA723\uA725\uA727\uA729\uA72B\uA72D\uA72F-\uA731\uA733\uA735\uA737\uA739\uA73B\uA73D\uA73F\uA741\uA743\uA745\uA747\uA749\uA74B\uA74D\uA74F\uA751\uA753\uA755\uA757\uA759\uA75B\uA75D\uA75F\uA761\uA763\uA765\uA767\uA769\uA76B\uA76D\uA76F\uA771-\uA778\uA77A\uA77C\uA77F\uA781\uA783\uA785\uA787\uA78C\uA78E\uA791\uA793-\uA795\uA797\uA799\uA79B\uA79D\uA79F\uA7A1\uA7A3\uA7A5\uA7A7\uA7A9\uA7AF\uA7B5\uA7B7\uA7B9\uA7BB\uA7BD\uA7BF\uA7C1\uA7C3\uA7C8\uA7CA\uA7D1\uA7D3\uA7D5\uA7D7\uA7D9\uA7F6\uA7FA\uAB30-\uAB5A\uAB60-\uAB68\uAB70-\uABBF\uFB00-\uFB06\uFB13-\uFB17\uFF41-\uFF5A\u{10428}-\u{1044F}\u{104D8}-\u{104FB}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10CC0}-\u{10CF2}\u{118C0}-\u{118DF}\u{16E60}-\u{16E7F}\u{1D41A}-\u{1D433}\u{1D44E}-\u{1D454}\u{1D456}-\u{1D467}\u{1D482}-\u{1D49B}\u{1D4B6}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D4CF}\u{1D4EA}-\u{1D503}\u{1D51E}-\u{1D537}\u{1D552}-\u{1D56B}\u{1D586}-\u{1D59F}\u{1D5BA}-\u{1D5D3}\u{1D5EE}-\u{1D607}\u{1D622}-\u{1D63B}\u{1D656}-\u{1D66F}\u{1D68A}-\u{1D6A5}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6E1}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D71B}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D755}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D78F}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7C9}\u{1D7CB}\u{1DF00}-\u{1DF09}\u{1DF0B}-\u{1DF1E}\u{1E922}-\u{1E943}])(\x2D)(?=[a-z\xB5\xDF-\xF6\xF8-\xFF\u0101\u0103\u0105\u0107\u0109\u010B\u010D\u010F\u0111\u0113\u0115\u0117\u0119\u011B\u011D\u011F\u0121\u0123\u0125\u0127\u0129\u012B\u012D\u012F\u0131\u0133\u0135\u0137\u0138\u013A\u013C\u013E\u0140\u0142\u0144\u0146\u0148\u0149\u014B\u014D\u014F\u0151\u0153\u0155\u0157\u0159\u015B\u015D\u015F\u0161\u0163\u0165\u0167\u0169\u016B\u016D\u016F\u0171\u0173\u0175\u0177\u017A\u017C\u017E-\u0180\u0183\u0185\u0188\u018C\u018D\u0192\u0195\u0199-\u019B\u019E\u01A1\u01A3\u01A5\u01A8\u01AA\u01AB\u01AD\u01B0\u01B4\u01B6\u01B9\u01BA\u01BD-\u01BF\u01C6\u01C9\u01CC\u01CE\u01D0\u01D2\u01D4\u01D6\u01D8\u01DA\u01DC\u01DD\u01DF\u01E1\u01E3\u01E5\u01E7\u01E9\u01EB\u01ED\u01EF\u01F0\u01F3\u01F5\u01F9\u01FB\u01FD\u01FF\u0201\u0203\u0205\u0207\u0209\u020B\u020D\u020F\u0211\u0213\u0215\u0217\u0219\u021B\u021D\u021F\u0221\u0223\u0225\u0227\u0229\u022B\u022D\u022F\u0231\u0233-\u0239\u023C\u023F\u0240\u0242\u0247\u0249\u024B\u024D\u024F-\u0293\u0295-\u02AF\u0371\u0373\u0377\u037B-\u037D\u0390\u03AC-\u03CE\u03D0\u03D1\u03D5-\u03D7\u03D9\u03DB\u03DD\u03DF\u03E1\u03E3\u03E5\u03E7\u03E9\u03EB\u03ED\u03EF-\u03F3\u03F5\u03F8\u03FB\u03FC\u0430-\u045F\u0461\u0463\u0465\u0467\u0469\u046B\u046D\u046F\u0471\u0473\u0475\u0477\u0479\u047B\u047D\u047F\u0481\u048B\u048D\u048F\u0491\u0493\u0495\u0497\u0499\u049B\u049D\u049F\u04A1\u04A3\u04A5\u04A7\u04A9\u04AB\u04AD\u04AF\u04B1\u04B3\u04B5\u04B7\u04B9\u04BB\u04BD\u04BF\u04C2\u04C4\u04C6\u04C8\u04CA\u04CC\u04CE\u04CF\u04D1\u04D3\u04D5\u04D7\u04D9\u04DB\u04DD\u04DF\u04E1\u04E3\u04E5\u04E7\u04E9\u04EB\u04ED\u04EF\u04F1\u04F3\u04F5\u04F7\u04F9\u04FB\u04FD\u04FF\u0501\u0503\u0505\u0507\u0509\u050B\u050D\u050F\u0511\u0513\u0515\u0517\u0519\u051B\u051D\u051F\u0521\u0523\u0525\u0527\u0529\u052B\u052D\u052F\u0560-\u0588\u10D0-\u10FA\u10FD-\u10FF\u13F8-\u13FD\u1C80-\u1C88\u1D00-\u1D2B\u1D6B-\u1D77\u1D79-\u1D9A\u1E01\u1E03\u1E05\u1E07\u1E09\u1E0B\u1E0D\u1E0F\u1E11\u1E13\u1E15\u1E17\u1E19\u1E1B\u1E1D\u1E1F\u1E21\u1E23\u1E25\u1E27\u1E29\u1E2B\u1E2D\u1E2F\u1E31\u1E33\u1E35\u1E37\u1E39\u1E3B\u1E3D\u1E3F\u1E41\u1E43\u1E45\u1E47\u1E49\u1E4B\u1E4D\u1E4F\u1E51\u1E53\u1E55\u1E57\u1E59\u1E5B\u1E5D\u1E5F\u1E61\u1E63\u1E65\u1E67\u1E69\u1E6B\u1E6D\u1E6F\u1E71\u1E73\u1E75\u1E77\u1E79\u1E7B\u1E7D\u1E7F\u1E81\u1E83\u1E85\u1E87\u1E89\u1E8B\u1E8D\u1E8F\u1E91\u1E93\u1E95-\u1E9D\u1E9F\u1EA1\u1EA3\u1EA5\u1EA7\u1EA9\u1EAB\u1EAD\u1EAF\u1EB1\u1EB3\u1EB5\u1EB7\u1EB9\u1EBB\u1EBD\u1EBF\u1EC1\u1EC3\u1EC5\u1EC7\u1EC9\u1ECB\u1ECD\u1ECF\u1ED1\u1ED3\u1ED5\u1ED7\u1ED9\u1EDB\u1EDD\u1EDF\u1EE1\u1EE3\u1EE5\u1EE7\u1EE9\u1EEB\u1EED\u1EEF\u1EF1\u1EF3\u1EF5\u1EF7\u1EF9\u1EFB\u1EFD\u1EFF-\u1F07\u1F10-\u1F15\u1F20-\u1F27\u1F30-\u1F37\u1F40-\u1F45\u1F50-\u1F57\u1F60-\u1F67\u1F70-\u1F7D\u1F80-\u1F87\u1F90-\u1F97\u1FA0-\u1FA7\u1FB0-\u1FB4\u1FB6\u1FB7\u1FBE\u1FC2-\u1FC4\u1FC6\u1FC7\u1FD0-\u1FD3\u1FD6\u1FD7\u1FE0-\u1FE7\u1FF2-\u1FF4\u1FF6\u1FF7\u210A\u210E\u210F\u2113\u212F\u2134\u2139\u213C\u213D\u2146-\u2149\u214E\u2184\u2C30-\u2C5F\u2C61\u2C65\u2C66\u2C68\u2C6A\u2C6C\u2C71\u2C73\u2C74\u2C76-\u2C7B\u2C81\u2C83\u2C85\u2C87\u2C89\u2C8B\u2C8D\u2C8F\u2C91\u2C93\u2C95\u2C97\u2C99\u2C9B\u2C9D\u2C9F\u2CA1\u2CA3\u2CA5\u2CA7\u2CA9\u2CAB\u2CAD\u2CAF\u2CB1\u2CB3\u2CB5\u2CB7\u2CB9\u2CBB\u2CBD\u2CBF\u2CC1\u2CC3\u2CC5\u2CC7\u2CC9\u2CCB\u2CCD\u2CCF\u2CD1\u2CD3\u2CD5\u2CD7\u2CD9\u2CDB\u2CDD\u2CDF\u2CE1\u2CE3\u2CE4\u2CEC\u2CEE\u2CF3\u2D00-\u2D25\u2D27\u2D2D\uA641\uA643\uA645\uA647\uA649\uA64B\uA64D\uA64F\uA651\uA653\uA655\uA657\uA659\uA65B\uA65D\uA65F\uA661\uA663\uA665\uA667\uA669\uA66B\uA66D\uA681\uA683\uA685\uA687\uA689\uA68B\uA68D\uA68F\uA691\uA693\uA695\uA697\uA699\uA69B\uA723\uA725\uA727\uA729\uA72B\uA72D\uA72F-\uA731\uA733\uA735\uA737\uA739\uA73B\uA73D\uA73F\uA741\uA743\uA745\uA747\uA749\uA74B\uA74D\uA74F\uA751\uA753\uA755\uA757\uA759\uA75B\uA75D\uA75F\uA761\uA763\uA765\uA767\uA769\uA76B\uA76D\uA76F\uA771-\uA778\uA77A\uA77C\uA77F\uA781\uA783\uA785\uA787\uA78C\uA78E\uA791\uA793-\uA795\uA797\uA799\uA79B\uA79D\uA79F\uA7A1\uA7A3\uA7A5\uA7A7\uA7A9\uA7AF\uA7B5\uA7B7\uA7B9\uA7BB\uA7BD\uA7BF\uA7C1\uA7C3\uA7C8\uA7CA\uA7D1\uA7D3\uA7D5\uA7D7\uA7D9\uA7F6\uA7FA\uAB30-\uAB5A\uAB60-\uAB68\uAB70-\uABBF\uFB00-\uFB06\uFB13-\uFB17\uFF41-\uFF5A\u{10428}-\u{1044F}\u{104D8}-\u{104FB}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10CC0}-\u{10CF2}\u{118C0}-\u{118DF}\u{16E60}-\u{16E7F}\u{1D41A}-\u{1D433}\u{1D44E}-\u{1D454}\u{1D456}-\u{1D467}\u{1D482}-\u{1D49B}\u{1D4B6}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D4CF}\u{1D4EA}-\u{1D503}\u{1D51E}-\u{1D537}\u{1D552}-\u{1D56B}\u{1D586}-\u{1D59F}\u{1D5BA}-\u{1D5D3}\u{1D5EE}-\u{1D607}\u{1D622}-\u{1D63B}\u{1D656}-\u{1D66F}\u{1D68A}-\u{1D6A5}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6E1}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D71B}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D755}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D78F}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7C9}\u{1D7CB}\u{1DF00}-\u{1DF09}\u{1DF0B}-\u{1DF1E}\u{1E922}-\u{1E943}])/gu,
-                a = Vu(u);
-              return (Xu(a, /( )/, e).forEach((u) => (t = t.concat(Xu(u, n, ju.left)))), t);
+                a = Yu(u);
+              return (Qu(a, /( )/, e).forEach((u) => (t = t.concat(Qu(u, n, zu.left)))), t);
             })(u, e);
           },
-          ue = "InfoCard_base_ac975",
-          ee = "InfoCard_title_bc2e2",
-          te = "InfoCard_titleIcon_e19c0",
-          ne = "InfoCard_content_d6d79",
-          ae = ({
-            title: u,
-            titleIcon: e,
-            innerContent: t,
-            className: r,
-            iconClassName: i,
-            titleClassName: s,
-          }) => {
-            const o = d()(ue, r),
-              E = d()(te, i),
-              l = d()(ee, s),
-              A = (0, n.useMemo)(() => ({ backgroundImage: `url('${e}')` }), [e]);
-            return a().createElement(
-              "div",
-              { className: o },
-              a().createElement("span", { className: E, style: A }),
-              a().createElement("span", { className: l }, u),
-              a().createElement("span", { className: ne }, t),
-            );
-          },
-          re = "Row_base_ab77d",
-          ie = "Row_column_f5af5",
-          se = "Row_column__animated_d54e5",
-          oe = "Row_column__price_f6ed4",
-          Ee = "Row_column__cell_e0496",
-          le = "Row_column__medium_c6124",
-          Ae = "Row_header_a4518",
-          Fe = ({ className: u, position: e, win: t, defeat: n, isHeader: r }) => {
-            const i = d()(re, u),
-              s = d()(ie, r && Ae, !r && se),
-              o = d()(s, Ee, !r && oe),
-              E = d()(o, le);
-            return a().createElement(
-              "div",
-              { className: i },
-              a().createElement("div", { className: s }, e),
-              a().createElement("div", { className: E }, t),
-              a().createElement("div", { className: o }, n),
-            );
-          },
-          ce = "InfoCardCarouselRenderer_base_b5ac9",
-          de = "InfoCardCarouselRenderer_borderedRow_f44f5",
-          De = "InfoCardCarouselRenderer_title_b97fa",
-          _e = "InfoCardCarouselRenderer_titleIcon_e7cb9",
-          Ce = "InfoCardCarouselRenderer_row_d71d6",
-          Be = "InfoCardCarouselRenderer_headerRow_aeadb",
-          me = "InfoCardCarouselRenderer_content_a1736",
-          he = ({ className: u, title: e, icon: t, conditions: n }) => {
-            const r = d()(ce, u),
-              i = n.items.length - 1;
-            return a().createElement(ae, {
-              className: r,
-              title: e,
-              titleIcon: t,
-              titleClassName: De,
-              iconClassName: _e,
-              innerContent: a().createElement(
-                "div",
-                { className: me },
-                a().createElement(Fe, {
-                  className: d()(Ce, Be),
-                  position: R.strings.menu.crystals.info.tab.get.card.condition(),
-                  win: R.strings.menu.crystals.info.tab.get.card.win(),
-                  defeat: R.strings.menu.crystals.info.tab.get.card.defeat(),
-                  isHeader: !0,
-                }),
-                n.items.map((u, e) =>
-                  a().createElement(Fe, {
-                    key: e,
-                    className: d()(Ce, e !== i && de),
-                    position: zu(R.strings.menu.crystals.info.tab.get.card.description(), {
-                      position: u.value.position,
-                    }),
-                    win: u.value.forWin.toString(),
-                    defeat: u.value.forDefeat.toString(),
-                  }),
-                ),
-              ),
-            });
-          },
-          pe = "HowToGet_base_cf9cb",
-          ge = "HowToGet_cardWrapper_b3ec8",
-          be = "HowToGet_cardWrapper__big_d8b2a",
-          ve = "HowToGet_description_bb321",
-          fe = "HowToGet_description__big_ad779",
-          we = "HowToGet_card_ba309";
-        function xe() {
-          return (
-            (xe = Object.assign
-              ? Object.assign.bind()
-              : function (u) {
-                  for (var e = 1; e < arguments.length; e++) {
-                    var t = arguments[e];
-                    for (var n in t) ({}).hasOwnProperty.call(t, n) && (u[n] = t[n]);
-                  }
-                  return u;
-                }),
-            xe.apply(null, arguments)
-          );
-        }
-        const Te = a().memo(() => {
-            const u = nu("model"),
-              e = u.battleType,
-              t = u.syncInitiator,
-              r = (0, n.useContext)(l),
-              i = r.large || r.extraLarge,
-              s = d()(ge, i && be, we),
-              o = d()(ve, i && fe);
-            return a().createElement(
-              "div",
-              { className: pe },
-              a().createElement(Uu, {
-                className: o,
-                text: R.strings.menu.crystals.info.tab.get.description(),
-              }),
-              a().createElement(he, xe({ className: s }, e, { syncInitiator: t })),
-            );
-          }),
-          ye = "HighlightTextWrapper_base_cef11",
-          Se = ({ text: u }) => a().createElement("span", { className: ye }, u),
-          Le = "FormatText_base_f27a4",
-          Oe = ({
+          te = "FormatText_base_f27a4",
+          ne = ({
             binding: u,
             text: e = "",
             classMix: t,
-            alignment: r = ju.left,
+            alignment: r = zu.left,
             formatWithBrackets: i,
           }) => {
             if (null === e) return (console.error("FormatText was supplied with 'null'"), null);
-            const s = i && u ? Ku(e, u) : e;
+            const s = i && u ? Vu(e, u) : e;
             return a().createElement(
               n.Fragment,
               null,
               s.split("\n").map((e, i) =>
                 a().createElement(
                   "div",
-                  { className: d()(Le, t), key: `${e}-${i}` },
+                  { className: d()(te, t), key: `${e}-${i}` },
                   ((u, e, t) =>
-                    u.split(/%\((.*?)\)(?:[sd])?/g).map((u) => (t && u in t ? t[u] : Ju(u, e))))(
+                    u.split(/%\((.*?)\)(?:[sd])?/g).map((u) => (t && u in t ? t[u] : ee(u, e))))(
                     e,
                     r,
                     u,
@@ -1996,98 +2022,213 @@
               ),
             );
           },
-          Ne = "SplitFormatTextWrapper_base_dcd2c",
-          Me = a().memo(({ text: u, binding: e, className: t }) =>
+          ae = "SplitFormatTextWrapper_base_dcd2c",
+          re = a().memo(({ text: u, binding: e, className: t }) =>
             a().createElement(
               "div",
-              { className: d()(Ne, t) },
+              { className: d()(ae, t) },
               String(u)
                 .split("\n")
                 .map((u, t) =>
                   a().createElement(
                     "div",
                     { key: t },
-                    a().createElement(Oe, { text: u, binding: e }),
+                    a().createElement(ne, { text: u, binding: e }),
                   ),
                 ),
             ),
           ),
-          ke = "HowToEarn_base_b1e38",
-          Re = "HowToEarn_layoutContainer_bc6c2",
-          He = "HowToEarn_modsList_a7cfd",
-          Pe = "HowToEarn_card_cc460",
-          Ie = "HowToEarn_card__big_cfba6",
-          We = "HowToEarn_cardHorizontalOffset_a340c",
-          Ge = "HowToEarn_pointsTextStyle_d8533",
-          Ue = "HowToEarn_mod_cb26f",
-          $e = "HowToEarn_mod__random_fba68",
-          je = R.strings.menu.crystals.info.tab.earn,
-          Ke = R.images.gui.maps.icons.crystalsInfo.earn,
-          ze = a().memo(({ className: u }) =>
+          ie = "HowToEarn_base_b1e38",
+          se = "HowToEarn_layoutContainer_bc6c2",
+          oe = "HowToEarn_modsList_a7cfd",
+          Ee = "HowToEarn_card_cc460",
+          le = "HowToEarn_card__big_cfba6",
+          Ae = "HowToEarn_cardHorizontalOffset_a340c",
+          ce = "HowToEarn_pointsTextStyle_d8533",
+          Fe = "HowToEarn_mod_cb26f",
+          de = "HowToEarn_mod__random_fba68",
+          De = R.strings.menu.crystals.info.tab.earn,
+          Be = R.images.gui.maps.icons.crystalsInfo.earn,
+          Ce = a().memo(({ className: u }) =>
             a().createElement(
               "div",
-              { className: d()(ke, u) },
-              a().createElement(ae, {
-                className: d()(Pe, Ie),
-                title: je.level.title(),
-                titleIcon: Ke.infoBlock1(),
+              { className: d()(ie, u) },
+              a().createElement(Uu, {
+                className: d()(Ee, le),
+                title: De.level.title(),
+                titleIcon: Be.infoBlock1(),
                 innerContent: a().createElement(
                   a().Fragment,
                   null,
-                  a().createElement(Me, {
-                    className: Ge,
-                    text: je.level.description(),
+                  a().createElement(re, {
+                    className: ce,
+                    text: De.level.description(),
                     binding: {
-                      level10And11: a().createElement(Se, {
-                        text: je.level.descriptionContent.level10And11(),
+                      level10And11: a().createElement($u, {
+                        text: De.level.descriptionContent.level10And11(),
                       }),
-                      level9: a().createElement(Se, { text: je.level.descriptionContent.level9() }),
+                      level9And10: a().createElement($u, {
+                        text: De.level.descriptionContent.level9And10(),
+                      }),
                     },
                   }),
                   a().createElement(
                     "div",
-                    { className: He },
-                    a().createElement("div", { className: d()(Ue, $e) }, je.level.mod.c_0()),
+                    { className: oe },
+                    a().createElement("div", { className: d()(Fe, de) }, De.level.mod.c_0()),
                   ),
                 ),
               }),
               a().createElement(
                 "div",
-                { className: Re },
-                a().createElement(ae, {
-                  className: d()(Pe, We),
-                  title: je.marker.title(),
-                  titleIcon: Ke.bonds(),
+                { className: se },
+                a().createElement(Uu, {
+                  className: d()(Ee, Ae),
+                  title: De.marker.title(),
+                  titleIcon: Be.bonds(),
                   innerContent: a().createElement(
                     a().Fragment,
                     null,
-                    a().createElement(Me, {
-                      className: Ge,
-                      text: je.marker.description.c_1(),
+                    a().createElement(re, {
+                      className: ce,
+                      text: De.marker.description.c_1(),
                       binding: {
-                        week: a().createElement(Se, { text: je.marker.descriptionContent.week() }),
+                        week: a().createElement($u, { text: De.marker.descriptionContent.week() }),
                       },
                     }),
-                    a().createElement("div", { className: Ge }, je.marker.description.c_2()),
-                    a().createElement("div", { className: Ge }, je.marker.description.c_3()),
+                    a().createElement("div", { className: ce }, De.marker.description.c_2()),
+                    a().createElement("div", { className: ce }, De.marker.description.c_3()),
                   ),
                 }),
-                a().createElement(ae, {
-                  className: Pe,
-                  title: je.events.title(),
-                  titleIcon: Ke.infoBlock2(),
-                  innerContent: a().createElement(Me, {
-                    className: Ge,
-                    text: je.events.description(),
+                a().createElement(Uu, {
+                  className: Ee,
+                  title: De.events.title(),
+                  titleIcon: Be.infoBlock2(),
+                  innerContent: a().createElement(re, {
+                    className: ce,
+                    text: De.events.description(),
                     binding: {
-                      types: a().createElement(Se, { text: je.events.descriptionContent() }),
+                      types: a().createElement($u, { text: De.events.descriptionContent() }),
                     },
                   }),
                 }),
               ),
             ),
           );
-        let Ve = (function (u) {
+        let _e = (function (u) {
+          return ((u.LEVELS = "levels"), (u.VEHICLES = "vehicles"), u);
+        })({});
+        const me = "Row_base_d6cba",
+          he = "Row_animated_ad5bc",
+          be = "Row_cell_b79e1",
+          ge = "Row_position_e00d8",
+          pe = "Row_win_c3d69",
+          ve = "Row_defeat_ca37c",
+          fe = "Row_dim_ce795",
+          we = "Row_price_d8e1e",
+          xe = ({ className: u, position: e = "", win: t, defeat: n, isHeader: r }) => {
+            const i = r ? fe : we;
+            return a().createElement(
+              "div",
+              { className: d()(me, !r && he, u) },
+              a().createElement("div", { className: d()(be, ge, r && fe) }, e),
+              a().createElement("div", { className: d()(be, pe, i) }, t),
+              a().createElement("div", { className: d()(be, ve, i) }, n),
+            );
+          },
+          ye = "Table_base_fc4d5",
+          Te = "Table_base__crown_f7824",
+          Se = "Table_title_acec3",
+          Le = "Table_row_ef34f",
+          Oe = "Table_row__border_fd33d",
+          Me = "Table_headerRow_fffcd",
+          Ne = "Table_content_cb028",
+          ke = ({ title: u, conditions: e, isHeader: t, isCrown: n }) => {
+            const r = e.items.length - 1;
+            return a().createElement(
+              "div",
+              { className: d()(ye, n && Te) },
+              a().createElement("div", { className: Se }, u),
+              a().createElement(
+                "div",
+                { className: Ne },
+                t &&
+                  a().createElement(xe, {
+                    className: d()(Le, Me),
+                    win: R.strings.menu.crystals.info.tab.get.card.win(),
+                    defeat: R.strings.menu.crystals.info.tab.get.card.defeat(),
+                    isHeader: !0,
+                  }),
+                e.items.map((u, e) =>
+                  a().createElement(xe, {
+                    key: e,
+                    className: d()(Le, e !== r && Oe),
+                    position: qu(R.strings.menu.crystals.info.tab.get.card.description(), {
+                      position: u.value.position,
+                    }),
+                    win: u.value.forWin.toString(),
+                    defeat: u.value.forDefeat.toString(),
+                  }),
+                ),
+              ),
+            );
+          },
+          He = "HowToGet_base_cf9cb",
+          Re = "HowToGet_description_bb321",
+          Pe = "HowToGet_highlight_f9f2d",
+          Ie = "HowToGet_tables_f2161",
+          We = R.strings.menu.crystals.info.tab.get,
+          Ge = (0, Tu.Pi)(() => {
+            const u = Ru().model.battleTypesByVehicle.get();
+            return a().createElement(
+              "div",
+              { className: He },
+              a().createElement(ne, {
+                classMix: Re,
+                text: We.description(),
+                binding: {
+                  randomBattles: a().createElement(
+                    "span",
+                    { className: Pe },
+                    We.descriptionContent.randomBattles(),
+                  ),
+                },
+              }),
+              a().createElement(
+                "div",
+                { className: Ie },
+                u.map(({ value: u }, e) => {
+                  const t = u.bonusBattleType === _e.VEHICLES;
+                  return a().createElement(ke, {
+                    key: e,
+                    title: u.title,
+                    conditions: u.conditions,
+                    isHeader: !t,
+                    isCrown: t,
+                  });
+                }),
+              ),
+            );
+          }),
+          Ue = "Description_base_f719d",
+          je = "Description_description_ab47c",
+          $e = ({ text: u, className: e = "" }) => {
+            const t = d()(Ue, e);
+            return a().createElement(
+              "div",
+              { className: t },
+              a().createElement("span", { className: je }, u),
+            );
+          },
+          Ke = "HowToSpend_base_af7e8",
+          ze = "HowToSpend_content_e0648",
+          Ve = "HowToSpend_content__big_d9171",
+          qe = "HowToSpend_description_fb839",
+          Ye = "HowToSpend_description__big_b0828",
+          Xe = "HowToSpend_card_dbc70",
+          Ze = "HowToSpend_cardOffset_c6ed8",
+          Qe = "HowToSpend_container_bd8c8";
+        let Je = (function (u) {
           return (
             (u[(u.LEFT = 0)] = "LEFT"),
             (u[(u.WHEEL = 1)] = "WHEEL"),
@@ -2097,7 +2238,7 @@
             u
           );
         })({});
-        const qe = {
+        const ut = {
           base: "CButton_base_bb13f",
           base__main: "CButton_base__main_dd05d",
           base__primary: "CButton_base__primary_c75a2",
@@ -2120,7 +2261,7 @@
           base__highlightActive: "CButton_base__highlightActive_db27d",
           content: "CButton_content_a99fc",
         };
-        let Ye = (function (u) {
+        let et = (function (u) {
             return (
               (u.main = "main"),
               (u.primary = "primary"),
@@ -2131,7 +2272,7 @@
               u
             );
           })({}),
-          Xe = (function (u) {
+          tt = (function (u) {
             return (
               (u.extraSmall = "extraSmall"),
               (u.small = "small"),
@@ -2140,7 +2281,7 @@
               u
             );
           })({});
-        const Ze = ({
+        const nt = ({
             children: u,
             size: e,
             disabled: t,
@@ -2151,18 +2292,18 @@
             onMouseUp: E,
             onMouseLeave: l,
             onClick: A,
-            isFocused: F = !1,
-            type: c = Ye.primary,
+            isFocused: c = !1,
+            type: F = et.primary,
             soundHover: D = "highlight",
-            soundClick: _ = "play",
+            soundClick: B = "play",
           }) => {
             const C = (0, n.useRef)(null),
-              B = (0, n.useState)(F),
-              m = B[0],
-              h = B[1],
-              p = (0, n.useState)(!1),
-              g = p[0],
-              b = p[1];
+              _ = (0, n.useState)(c),
+              m = _[0],
+              h = _[1],
+              b = (0, n.useState)(!1),
+              g = b[0],
+              p = b[1];
             return (
               (0, n.useEffect)(() => {
                 function u(u) {
@@ -2176,68 +2317,68 @@
                 );
               }, [m]),
               (0, n.useEffect)(() => {
-                h(F);
-              }, [F]),
+                h(c);
+              }, [c]),
               a().createElement(
                 "div",
                 {
                   ref: C,
                   className: d()(
-                    qe.base,
-                    qe[`base__${c}`],
-                    t && qe.base__disabled,
-                    e && qe[`base__${e}`],
-                    m && qe.base__focus,
-                    g && qe.base__highlightActive,
+                    ut.base,
+                    ut[`base__${F}`],
+                    t && ut.base__disabled,
+                    e && ut[`base__${e}`],
+                    m && ut.base__focus,
+                    g && ut.base__highlightActive,
                     r,
                   ),
                   onMouseEnter: function (u) {
-                    t || (null !== D && au(D), i && i(u));
+                    t || (null !== D && V(D), i && i(u));
                   },
                   onMouseMove: function (u) {
                     s && s(u);
                   },
                   onMouseUp: function (u) {
-                    t || (E && E(u), b(!1));
+                    t || (E && E(u), p(!1));
                   },
                   onMouseDown: function (u) {
                     if (t) return;
-                    const e = u.button === Ve.LEFT;
-                    (null !== _ && e && au(_),
+                    const e = u.button === Je.LEFT;
+                    (null !== B && e && V(B),
                       o && o(u),
-                      F && (t || (C.current && (C.current.focus(), h(!0)))),
-                      e && b(!0));
+                      c && (t || (C.current && (C.current.focus(), h(!0)))),
+                      e && p(!0));
                   },
                   onMouseLeave: function (u) {
-                    t || (l && l(u), b(!1));
+                    t || (l && l(u), p(!1));
                   },
                   onClick: function (u) {
                     t || (A && A(u));
                   },
                 },
-                c !== Ye.ghost &&
+                F !== et.ghost &&
                   a().createElement(
                     a().Fragment,
                     null,
-                    a().createElement("div", { className: qe.back }),
-                    a().createElement("span", { className: qe.texture }),
+                    a().createElement("div", { className: ut.back }),
+                    a().createElement("span", { className: ut.texture }),
                   ),
                 a().createElement(
                   "span",
-                  { className: d()(qe.state, qe.state__default) },
-                  a().createElement("span", { className: qe.stateDisabled }),
-                  a().createElement("span", { className: qe.stateHighlightHover }),
-                  a().createElement("span", { className: qe.stateHighlightActive }),
+                  { className: d()(ut.state, ut.state__default) },
+                  a().createElement("span", { className: ut.stateDisabled }),
+                  a().createElement("span", { className: ut.stateHighlightHover }),
+                  a().createElement("span", { className: ut.stateHighlightActive }),
                 ),
                 a().createElement(
                   "span",
-                  { className: qe.content, lang: R.strings.settings.LANGUAGE_CODE() },
+                  { className: ut.content, lang: R.strings.settings.LANGUAGE_CODE() },
                   u,
                 ),
               )
             );
           },
-          Qe = {
+          at = {
             base: "ShopCard_base_db1ed",
             base__big: "ShopCard_base__big_c2766",
             borderColors: "ShopCard_borderColors_be4cf",
@@ -2252,158 +2393,153 @@
             border__right: "ShopCard_border__right_b3a67",
             border__bottom: "ShopCard_border__bottom_ad741",
           },
-          Je = ({
-            className: u,
-            title: e,
-            description: t,
-            price: r,
-            icon: i,
-            tabIndex: s,
-            isBig: o,
-            isHidden: E,
-          }) => {
-            const l = nu("model").goToShop,
-              A = (0, n.useCallback)(() => {
-                l({ tabIndex: s });
-              }, [l, s]),
-              F = d()(Qe.base, o && Qe.base__big, Qe.borderColors, u),
-              c = (0, n.useMemo)(() => ({ backgroundImage: `url('${i}')` }), [i]);
-            return a().createElement(
-              "div",
-              { className: F, style: c, onClick: A },
-              a().createElement(
+          rt = (0, Tu.Pi)(
+            ({
+              className: u,
+              title: e,
+              description: t,
+              price: r,
+              icon: i,
+              tabIndex: s,
+              isBig: o,
+              isHidden: E,
+            }) => {
+              const l = Ru().controls,
+                A = (0, n.useCallback)(() => {
+                  l.goToShop({ tabIndex: s });
+                }, [l, s]),
+                c = d()(at.base, o && at.base__big, at.borderColors, u),
+                F = (0, n.useMemo)(() => ({ backgroundImage: `url('${i}')` }), [i]);
+              return a().createElement(
                 "div",
-                { className: Qe.overlay },
-                a().createElement("div", { className: Qe.title }, e),
-                a().createElement("div", { className: Qe.description }, t),
+                { className: c, style: F, onClick: A },
                 a().createElement(
                   "div",
-                  { className: Qe.buttonContainer },
-                  a().createElement(
-                    Ze,
-                    { type: Ye.primary, size: Xe.small, mixClass: Qe.cButton },
-                    R.strings.menu.crystals.info.tab.spend.card.toShop(),
-                  ),
-                ),
-              ),
-              a().createElement(
-                "div",
-                { className: Qe.info },
-                a().createElement("div", { className: d()(Qe.title, Qe.hideTitle) }, e),
-                !E &&
+                  { className: at.overlay },
+                  a().createElement("div", { className: at.title }, e),
+                  a().createElement("div", { className: at.description }, t),
                   a().createElement(
                     "div",
-                    { className: Qe.price },
-                    zu(R.strings.menu.crystals.info.tab.spend.card.price(), { price: r }),
+                    { className: at.buttonContainer },
+                    a().createElement(
+                      nt,
+                      { type: et.primary, size: tt.small, mixClass: at.cButton },
+                      R.strings.menu.crystals.info.tab.spend.card.toShop(),
+                    ),
                   ),
-              ),
-              a().createElement("span", {
-                className: d()(Qe.border, Qe.borderColors, Qe.border__bottom),
-              }),
-              a().createElement("span", {
-                className: d()(Qe.border, Qe.borderColors, Qe.border__right),
-              }),
-            );
-          },
-          ut = "HowToSpend_base_af7e8",
-          et = "HowToSpend_content_e0648",
-          tt = "HowToSpend_content__big_d9171",
-          nt = "HowToSpend_description_fb839",
-          at = "HowToSpend_description__big_b0828",
-          rt = "HowToSpend_card_dbc70",
-          it = "HowToSpend_cardOffset_c6ed8",
-          st = "HowToSpend_container_bd8c8",
-          ot = a().memo(({ className: u }) => {
-            const e = (0, n.useContext)(l),
-              t = e.large || e.extraLarge,
-              r = nu("model").equipmentPrice,
-              i = nu("model").instructionPrice,
-              s = nu("model").vehiclePrice,
-              o = nu("model").isChina,
-              E = d()(et, t && tt, u),
-              A = d()(nt, t && at),
+                ),
+                a().createElement(
+                  "div",
+                  { className: at.info },
+                  a().createElement("div", { className: d()(at.title, at.hideTitle) }, e),
+                  !E &&
+                    a().createElement(
+                      "div",
+                      { className: at.price },
+                      qu(R.strings.menu.crystals.info.tab.spend.card.price(), { price: r }),
+                    ),
+                ),
+                a().createElement("span", {
+                  className: d()(at.border, at.borderColors, at.border__bottom),
+                }),
+                a().createElement("span", {
+                  className: d()(at.border, at.borderColors, at.border__right),
+                }),
+              );
+            },
+          ),
+          it = (0, Tu.Pi)(({ className: u }) => {
+            const e = Ru().model,
+              t = e.equipmentPrice.get(),
+              r = e.instructionPrice.get(),
+              i = e.vehiclePrice.get(),
+              s = e.isChina.get(),
+              o = (0, n.useContext)(l),
+              E = o.large || o.extraLarge,
+              A = d()(ze, E && Ve, u),
+              c = d()(qe, E && Ye),
               F = R.strings.menu.crystals.info.tab.spend,
-              c = R.images.gui.maps.icons.crystalsInfo.spend;
+              D = R.images.gui.maps.icons.crystalsInfo.spend;
             return a().createElement(
               "div",
-              { className: ut },
-              a().createElement(Uu, { className: A, text: F.description() }),
+              { className: Ke },
+              a().createElement($e, { className: c, text: F.description() }),
               a().createElement(
                 "div",
-                { className: E },
-                a().createElement(Je, {
+                { className: A },
+                a().createElement(rt, {
                   title: F.card.specialTanks.title(),
                   description: F.card.specialTanks.description(),
-                  price: s,
-                  icon: c.tanks(),
-                  className: rt,
+                  price: i,
+                  icon: D.tanks(),
+                  className: Xe,
                   tabIndex: "tanksTab",
                   isBig: !0,
-                  isHidden: o,
+                  isHidden: s,
                 }),
                 a().createElement(
                   "div",
-                  { className: st },
-                  a().createElement(Je, {
+                  { className: Qe },
+                  a().createElement(rt, {
                     title: F.card.specialEquipment.title(),
                     description: F.card.specialEquipment.description(),
-                    price: r,
-                    icon: c.specialEquipment(),
-                    className: d()(rt, it),
+                    price: t,
+                    icon: D.specialEquipment(),
+                    className: d()(Xe, Ze),
                     tabIndex: "equipmentTab",
                   }),
-                  a().createElement(Je, {
+                  a().createElement(rt, {
                     title: F.card.instructions.title(),
                     description: F.card.instructions.description(),
-                    price: i,
-                    icon: c.instructions(),
-                    className: rt,
+                    price: r,
+                    icon: D.instructions(),
+                    className: Xe,
                     tabIndex: "instructionsTab",
                   }),
                 ),
               ),
             );
           }),
-          Et = "Tabs_innerContent_bdd50",
-          lt = ({ className: u }) => {
-            const e = nu("model").selectedTab;
+          st = "Tabs_innerContent_bdd50",
+          ot = (0, Tu.Pi)(({ className: u }) => {
+            const e = Ru().model.selectedTab.get();
             return a().createElement(
               "div",
               { className: u },
               a().createElement(
-                Bu,
+                su,
                 { isTabsCentered: !0, activeKey: String(e) },
                 a().createElement(
                   "div",
-                  { "tabs-role": du.LIST },
+                  { "tabs-role": nu.LIST },
                   a().createElement(
-                    Iu,
-                    { "tabs-role": du.TAB, "tab-key": "0" },
+                    yu,
+                    { "tabs-role": nu.TAB, "tab-key": "0" },
                     R.strings.menu.crystals.info.tab.getTab(),
                   ),
                   a().createElement(
-                    Iu,
-                    { "tabs-role": du.TAB, "tab-key": "1" },
+                    yu,
+                    { "tabs-role": nu.TAB, "tab-key": "1" },
                     R.strings.menu.crystals.info.tab.earnTab(),
                   ),
                   a().createElement(
-                    Iu,
-                    { "tabs-role": du.TAB, "tab-key": "2" },
+                    yu,
+                    { "tabs-role": nu.TAB, "tab-key": "2" },
                     R.strings.menu.crystals.info.tab.spendTab(),
                   ),
                 ),
-                a().createElement(Te, { "tabs-role": du.CONTENT, "tab-key": "0" }),
-                a().createElement(ze, { "tabs-role": du.CONTENT, className: Et, "tab-key": "1" }),
-                a().createElement(ot, { "tabs-role": du.CONTENT, className: Et, "tab-key": "2" }),
+                a().createElement(Ge, { "tabs-role": nu.CONTENT, "tab-key": "0" }),
+                a().createElement(Ce, { "tabs-role": nu.CONTENT, className: st, "tab-key": "1" }),
+                a().createElement(it, { "tabs-role": nu.CONTENT, className: st, "tab-key": "2" }),
               ),
             );
-          },
-          At = "App_base_abd3c",
-          Ft = "App_header_a6d43",
-          ct = "App_header__big_b0a03",
-          dt = "App_tabs_efcbb",
-          Dt = "App_backButton_bbdf3",
-          _t = () => {
+          }),
+          Et = "App_base_abd3c",
+          lt = "App_header_a6d43",
+          At = "App_header__big_b0a03",
+          ct = "App_tabs_efcbb",
+          Ft = "App_backButton_bbdf3",
+          dt = () => {
             I(k.n.ESCAPE, H.Sy);
             const u = (0, n.useContext)(l),
               e = u.large || u.extraLarge,
@@ -2427,17 +2563,17 @@
                   { paddings: e, externalPaddingsExisted: 0 !== e.top || 0 !== e.bottom }
                 );
               })(),
-              r = d()(Ft, e && ct);
+              r = d()(lt, e && At);
             return a().createElement(
               "div",
-              { className: At },
+              { className: Et },
               a().createElement(z, { className: r }),
-              a().createElement(lt, { className: dt }),
+              a().createElement(ot, { className: ct }),
               !t.externalPaddingsExisted &&
                 a().createElement(
                   "div",
-                  { className: Dt },
-                  a().createElement(M, {
+                  { className: Ft },
+                  a().createElement(N, {
                     caption: R.strings.menu.viewHeader.closeBtn.label(),
                     type: "close",
                     side: "right",
@@ -2451,10 +2587,22 @@
           .then(() => i.O.view.initExternalPaddings(document.getElementById("root")))
           .then(() => {
             S().render(
-              a().createElement(T, null, a().createElement(F, null, a().createElement(_t, null))),
+              a().createElement(
+                Hu,
+                null,
+                a().createElement(y, null, a().createElement(c, null, a().createElement(dt, null))),
+              ),
               document.getElementById("root"),
             );
           });
+      },
+      363: (u) => {
+        "use strict";
+        u.exports = React;
+      },
+      533: (u) => {
+        "use strict";
+        u.exports = ReactDOM;
       },
     },
     __webpack_module_cache__ = {},
@@ -2499,6 +2647,14 @@
           !__webpack_require__.o(u, t) &&
           Object.defineProperty(u, t, { enumerable: !0, get: e[t] });
     }),
+    (__webpack_require__.g = (function () {
+      if ("object" == typeof globalThis) return globalThis;
+      try {
+        return this || new Function("return this")();
+      } catch (u) {
+        if ("object" == typeof window) return window;
+      }
+    })()),
     (__webpack_require__.o = (u, e) => Object.prototype.hasOwnProperty.call(u, e)),
     (__webpack_require__.r = (u) => {
       ("undefined" != typeof Symbol &&
@@ -2525,6 +2681,6 @@
         t = (self.webpackChunkgameface = self.webpackChunkgameface || []);
       (t.forEach(e.bind(null, 0)), (t.push = e.bind(null, t.push.bind(t))));
     })());
-  var __webpack_exports__ = __webpack_require__.O(void 0, [306], () => __webpack_require__(546));
+  var __webpack_exports__ = __webpack_require__.O(void 0, [306], () => __webpack_require__(491));
   __webpack_exports__ = __webpack_require__.O(__webpack_exports__);
 })();

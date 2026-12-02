@@ -120,13 +120,14 @@ class NotificationWindowController(INotificationWindowController, IGlobalListene
         self.__tryProcess()
         return
 
-    def releasePostponed(self):
+    def releasePostponed(self, fireReleased=True):
         _logger.debug(b'Releasing the postponed queue.')
         if self.isEnabled():
             self.__activeQueue.extend(self.__postponedQueue)
             del self.__postponedQueue[:]
-            self.__destroyCurrentWindow()
-            self.__processNext()
+            if fireReleased:
+                self.__destroyCurrentWindow()
+                self.__processNext()
             self.__notifyWithPostponedQueueCount()
         else:
             _logger.info(b'Notifications queue is currently disabled.')

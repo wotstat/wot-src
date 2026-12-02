@@ -1087,6 +1087,10 @@ package
       
       public static const BADGE_251_DESCR:String = "#badge:badge_251_descr";
       
+      public static const BADGE_253:String = "#badge:badge_253";
+      
+      public static const BADGE_253_DESCR:String = "#badge:badge_253_descr";
+      
       public function BADGE()
       {
          super();

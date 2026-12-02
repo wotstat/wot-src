@@ -3,9 +3,9 @@ import {
   Nn as s,
   St as e,
   _n as t,
-  ln as o,
-  qt as i,
-  vt as l,
+  _t as o,
+  ln as i,
+  qt as l,
   xn as a,
   yt as n,
 } from "../../chunks/lib.js";
@@ -13,10 +13,10 @@ import "../../chunks/_wg-global-styles.js";
 /* empty css                 */ import { t as m } from "../../chunks/extended_tooltip_decorator.js";
 var [d, p] = e()(
     ({ observableModel: r }) => ({ ...r.primitives(["timeLeft", "rerollInterval"]) }),
-    o,
+    i,
   ),
-  c = r(i(), 1),
-  u = l(function () {
+  c = r(l(), 1),
+  u = o(function () {
     const { model: r } = p(),
       e = s.resolve("strings"),
       [o] = t(a(r.rerollInterval.get()), ["h"]);

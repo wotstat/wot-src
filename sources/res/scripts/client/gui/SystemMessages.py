@@ -105,7 +105,9 @@ SM_TYPE = Enumeration(b'System message type', [
  106, 
  107, 
  108, 
- 109])
+ 109, 
+ 110, 
+ 111])
 CURRENCY_TO_SM_TYPE = {(Currency.CREDITS): (SM_TYPE.PurchaseForCredits), 
    (Currency.GOLD): (SM_TYPE.PurchaseForGold), 
    (Currency.CRYSTAL): (SM_TYPE.PurchaseForCrystal), 

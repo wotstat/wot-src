@@ -6,7 +6,7 @@ class RibbonsPanelMeta(BaseDAAPIComponent):
         self._printOverrideError(b'onShow')
         return
 
-    def onChange(self):
+    def onChange(self, ribbonId):
         self._printOverrideError(b'onChange')
         return
 

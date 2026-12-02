@@ -179,6 +179,7 @@ class VEHICLE_TAGS(CONST_CONTAINER):
     BATTLE_ROYALE = b'battle_royale'
     RENT_PROMOTION = b'rent_promotion'
     EARN_CRYSTALS = b'earn_crystals'
+    FREE_XP_RESERVE = b'freeXP_reserve'
     MAPS_TRAINING = b'maps_training'
     T34_DISCLAIMER = b't34_disclaimer'
     CLAN_WARS_BATTLES = b'clanWarsBattles'
@@ -1591,6 +1592,10 @@ class Vehicle(FittingItem):
     @property
     def isEarnCrystals(self):
         return checkForTags(self.tags, VEHICLE_TAGS.EARN_CRYSTALS)
+
+    @property
+    def isFreeXpReserve(self):
+        return checkForTags(self.tags, VEHICLE_TAGS.FREE_XP_RESERVE)
 
     def getCrystalsEarnedInfo(self):
         limit = 0

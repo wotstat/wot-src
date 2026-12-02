@@ -386,16 +386,6 @@ class WotPlusController(IWotPlusController, _ProBoostMixin, CallbackDelayer):
         self._account._doCmdInt(AccountCommands.CMD_WOT_PLUS_NEW_GAME_DAY, 0, self._onCmdResponseReceived)
         return
 
-    @ifAccount
-    def setReservesDev(self, creditsVal, goldVal):
-        self._account._doCmdInt2(AccountCommands.CMD_SET_RESERVES_PIGGY_BANK_DEV, creditsVal, goldVal, self._onCmdResponseReceived)
-        return
-
-    @ifAccount
-    def smashPiggyBankDev(self):
-        self._account._doCmdInt(AccountCommands.CMD_SMASH_PIGGY_BANK_DEV, 6, self._onCmdResponseReceived)
-        return
-
     def isWotPlusVisible(self):
         settingsStorage = self.getSettingsStorage()
         if not settingsStorage.isRenewableSubscriptionEnabled():

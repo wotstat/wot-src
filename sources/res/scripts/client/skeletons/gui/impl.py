@@ -93,7 +93,7 @@ class INotificationWindowController(IGameController):
         raise NotImplementedError
         return
 
-    def releasePostponed(self):
+    def releasePostponed(self, fireReleased=True):
         raise NotImplementedError
         return
 

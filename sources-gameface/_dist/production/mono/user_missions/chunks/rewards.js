@@ -1,5 +1,5 @@
 import { r as e } from "./rolldown-runtime.js";
-import { Dn as a, En as t, Ot as s, qt as l, ut as r } from "./lib.js";
+import { Dn as a, En as t, Ot as s, ct as l, qt as r } from "./lib.js";
 import { t as n } from "./utils.js";
 import { i, n as o, r as m, t as _ } from "./get_reward_image.js";
 var c = "customization",
@@ -27,9 +27,9 @@ var g = e(a(), 1),
     label__tankXP: "RewardItem_label__tankXP_a2f71600",
     compensation: "RewardItem_compensation_8d198fdb",
   },
-  f = e(l(), 1);
-function p({ reward: e, displayCount: a, isCurrency: l }) {
-  const c = a > 1 && !l,
+  f = e(r(), 1);
+function p({ reward: e, displayCount: a, isCurrency: r }) {
+  const c = a > 1 && !r,
     d = e.overlayType,
     u = s(
       (0, g.useMemo)(
@@ -63,7 +63,7 @@ function p({ reward: e, displayCount: a, isCurrency: l }) {
               style: { backgroundImage: `url(${I})` },
             }),
           c &&
-            (0, f.jsx)(r, {
+            (0, f.jsx)(l, {
               text: R.strings.user_missions.hub.challenge_missions.reward.multi(),
               className: b.count,
               params: { count: a },
@@ -71,8 +71,8 @@ function p({ reward: e, displayCount: a, isCurrency: l }) {
           e.isCompensation && (0, f.jsx)("div", { className: b.compensation }),
         ],
       }),
-      l &&
-        (0, f.jsx)(r, {
+      r &&
+        (0, f.jsx)(l, {
           className: t(b.label, b[`label__${e.name}`]),
           text: n(e.label),
           upgradeLegacy: !0,

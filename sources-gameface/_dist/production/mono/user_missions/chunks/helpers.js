@@ -1,9 +1,9 @@
-import { Nn as e, _t as t, gt as s, ht as a, on as i } from "./lib.js";
+import { Nn as e, dt as t, ft as s, on as a, pt as i } from "./lib.js";
 var o = e.resolve("strings"),
   n = e.resolve("images"),
-  r = s({ id: a(), textPath: t(), iconPath: t() }),
+  r = s({ id: t(), textPath: i(), iconPath: i() }),
   c = (e) =>
-    i(
+    a(
       e,
       (e) => ({
         id: e,

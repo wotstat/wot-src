@@ -812,7 +812,7 @@ class PREM_BONUS_TYPES:
 class PremiumConfigs(object):
     DAILY_BONUS = b'additionalBonus_config'
     PREM_QUESTS = b'premQuests_config'
-    PIGGYBANK = b'piggyBank_config'
+    PIGGY_BANK = b'piggyBank_config'
     IS_PREFERRED_MAPS_ENABLED = b'isPreferredMapsEnabled'
     PREFERRED_MAPS = b'preferredMaps_config'
     PREM_SQUAD = b'premSquad_config'
@@ -1138,6 +1138,7 @@ class EQUIPMENT_STAGES:
      UNAVAILABLE,
      READY,
      PREPARING,
+     WAIT_FOR_CHOICE,
      ACTIVE,
      COOLDOWN,
      SHARED_COOLDOWN,
@@ -1154,7 +1155,9 @@ class EQUIPMENT_STAGES:
            (cls.PREPARING): b'preparing', 
            (cls.ACTIVE): b'active', 
            (cls.COOLDOWN): b'cooldown', 
+           (cls.SHARED_COOLDOWN): b'sharedCooldown', 
            (cls.STARTUP_COOLDOWN): b'startupCooldown', 
+           (cls.WAIT_FOR_CHOICE): b'waitForChoice', 
            (cls.INTERRUPTED): b'interrupted', 
            (cls.EXHAUSTED): b'exhausted'}.get(value)
 
@@ -1296,10 +1299,10 @@ ATTACK_REASON_INDICES = {value: index for index, value in enumerate(ATTACK_REASO
 BOT_RAM_REASONS = (
  ATTACK_REASON.BRANDER_RAM, ATTACK_REASON.CLING_BRANDER_RAM)
 WORLD_ATTACK_REASONS = (ATTACK_REASON.WORLD_COLLISION, ATTACK_REASON.CGF_WORLD)
-BATTLE_FEEDBACK_REASONS_AFTER_DEATH = frozenset((
+BATTLE_FEEDBACK_REASONS_AFTER_DEATH = {
  ATTACK_REASON.SHOT, ATTACK_REASON.FIRE, ATTACK_REASON.RAM, ATTACK_REASON.WORLD_COLLISION,
  ATTACK_REASON.DROWNING, ATTACK_REASON.OVERTURN, ATTACK_REASON.SPAWNED_BOT_EXPLOSION, ATTACK_REASON.BRANDER_RAM,
- ATTACK_REASON.CLING_BRANDER_RAM))
+ ATTACK_REASON.CLING_BRANDER_RAM}
 DEATH_REASON_ALIVE = -1
 
 class REPAIR_TYPE:
@@ -2948,11 +2951,13 @@ class BotNamingType(object):
     CREW_MEMBER = 1
     VEHICLE_MODEL = 2
     CUSTOM = 3
+    MASTER = 4
     DEFAULT = CREW_MEMBER
     CONFIG_TYPE = (b'BotNamingTypeEnumType', b'py::BotNamingTypeEnum')
     _parseDict = {b'crew': CREW_MEMBER, 
        b'vehicle': VEHICLE_MODEL, 
        b'custom': CUSTOM, 
+       b'master': MASTER, 
        b'default': DEFAULT}
     _descriptions = {}
 
@@ -2969,7 +2974,8 @@ BotNamingConfig = namedtuple(b'BotNamingConfig', (b'prefix', b'argTypes', b'argS
 class LocalizableBotName(object):
     CONFIGS = {(BotNamingType.CREW_MEMBER): (BotNamingConfig(b'BotCrew_', (int, int, int), b'_')), 
        (BotNamingType.VEHICLE_MODEL): (BotNamingConfig(b'BotVeh_', (int, int, int), b'_')), 
-       (BotNamingType.CUSTOM): (BotNamingConfig(b'BotLoc_', (int, str), b' '))}
+       (BotNamingType.CUSTOM): (BotNamingConfig(b'BotLoc_', (int, str), b' ')), 
+       (BotNamingType.MASTER): (BotNamingConfig(b'BotMas_', (int, str, str, int), b' '))}
 
     @staticmethod
     def create(namingType, *args):
@@ -2982,7 +2988,12 @@ class LocalizableBotName(object):
             for namingType, cfg in viewitems(LocalizableBotName.CONFIGS):
                 if name.startswith(cfg.prefix):
                     argsStr = name[len(cfg.prefix):]
-                    argTokens = argsStr.split(cfg.argSeparator) if cfg.argSeparator else [argsStr]
+                    if namingType == BotNamingType.MASTER:
+                        botIndex, localizableStringKey, masterNameAndID = argsStr.split(cfg.argSeparator, 2)
+                        masterName, id_ = masterNameAndID.rsplit(cfg.argSeparator, len(cfg.argTypes) - 3)
+                        argTokens = (botIndex, localizableStringKey, masterName, id_)
+                    else:
+                        argTokens = argsStr.split(cfg.argSeparator) if cfg.argSeparator else [argsStr]
                     args = tuple(t(v) for t, v in zip(cfg.argTypes, argTokens))
                     return (
                      namingType, args)

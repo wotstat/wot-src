@@ -1,26 +1,26 @@
 {
   "branch": "wot-cn",
   "client_type": "sd",
-  "commit_subject": "2.4.2.0 #1005",
+  "commit_subject": "2.4.2.1 #1013",
   "counts": {
     "locales": {
-      "ZH_CN": 275
+      "ZH_CN": 309
     },
-    "sources": 16364,
-    "sources_as3": 6446,
-    "sources_gameface": 1694,
+    "sources": 17648,
+    "sources_as3": 6448,
+    "sources_gameface": 1704,
     "stubs": 101
   },
   "default_locale": "ZH_CN",
-  "descriptor_sha256": "03a9e78b704090617f5dc75e2e125f9eafafc232c1c627d762f50a8f0b286b56",
+  "descriptor_sha256": "7a0b9935259c87e9b20b1c29a7d36caa50d7d9b1b5abf67ecbde28bb5d6589a8",
   "languages": [
     "ZH_CN"
   ],
   "publisher": "qihoo",
   "schema_version": 1,
   "snapshot_contract_version": "1.1.0",
-  "snapshot_created_at": "2026-11-26T21:07:38.147423Z",
-  "snapshot_id": "sha256:eec40c09e3db1002330a7c5ddf13e911beaea54ca50cdb2fb8e142430db72296",
+  "snapshot_created_at": "2026-12-02T00:24:18.562395Z",
+  "snapshot_id": "sha256:56d63ae618905995d9277c2c2483ecfdde06809b9d986c332819ec4402a31058",
   "target": "wot-cn",
-  "version_name": "2.4.2.5531"
+  "version_name": "2.4.2.5542"
 }

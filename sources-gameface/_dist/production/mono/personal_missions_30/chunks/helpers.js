@@ -1,4 +1,4 @@
-import { F as o, M as t, N as a, P as e, St as n, ln as i } from "./lib.js";
+import { D as o, E as t, St as a, T as e, ln as n, w as i } from "./lib.js";
 var r = "tooltipId",
   s = (function (o) {
     return (
@@ -10,32 +10,32 @@ var r = "tooltipId",
     );
   })({}),
   l = (o, t) => {
-    const a = n.find((o) => o.name === t);
-    return !!a && o < a.weight;
+    const e = a.find((o) => o.name === t);
+    return !!e && o < e.weight;
   },
-  p = (o, n) => ({
+  p = (o, a) => ({
     ...o,
-    size: n,
-    image: t(o, n),
-    valueType: e(o.name),
+    size: a,
+    image: i(o, a),
+    valueType: t(o.name),
     special: "overlayType" in o ? o.overlayType : void 0,
-    tooltipArgs: a(
+    tooltipArgs: e(
       { [r]: o.tooltipId },
-      i
+      n
         .resolve("views")
         .read((o) =>
           o.common.tooltip_window.backport_tooltip_content.BackportTooltipContent("resId"),
         ),
     ),
   }),
-  c = (a, e = o.Small) => {
-    const { name: n, icon: i } = a;
-    switch (n) {
+  c = (t, a = o.Small) => {
+    const { name: e, icon: n } = t;
+    switch (e) {
       case "completionTokens":
       case "tankwomanBonus":
-        return i.replace("..", "img://gui");
+        return n.replace("..", "img://gui");
       default:
-        return t(a, e);
+        return i(t, a);
     }
   };
 export { s as a, r as i, c as n, l as r, p as t };
