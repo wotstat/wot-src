@@ -16,12 +16,13 @@ REWARDS_DATA_CATEGORY = b'CosmicRewardsData'
 @dependency.replace_none_kwargs(itemsCache=IItemsCache)
 def getUniqueCosmicRewardsData(resultData, itemsCache=None):
     rewardsData = {REWARDS_DATA_CATEGORY: []}
+    openedLootbox = getOpenedLootBoxFromRewards(resultData, itemsCache=itemsCache)
+    if openedLootbox is None or not openedLootbox.getCategory().startswith(COSMIC_LOOTBOX_CATEGORY):
+        return rewardsData
     usedLimits = resultData.get(b'extData', {}).get(b'usedLimits', None)
     for idx, rewards in enumerate(resultData.get(b'bonus', [])):
-        openedLootbox = getOpenedLootBoxFromRewards(rewards, itemsCache=itemsCache)
-        if openedLootbox is not None and openedLootbox.getCategory().startswith(COSMIC_LOOTBOX_CATEGORY):
-            isGuaranteed = isGuaranteedReward(openedLootbox.getGuaranteedFrequencyName(), None if usedLimits is None else usedLimits[idx])
-            processVehicles(rewardsData, rewards.get(b'vehicles', []), isGuaranteed, openedLootbox, rewardsCategory=REWARDS_DATA_CATEGORY)
+        isGuaranteed = isGuaranteedReward(openedLootbox.getGuaranteedFrequencyName(), None if usedLimits is None else usedLimits[idx])
+        processVehicles(rewardsData, rewards.get(b'vehicles', []), isGuaranteed, openedLootbox, rewardsCategory=REWARDS_DATA_CATEGORY)
 
     return rewardsData
 

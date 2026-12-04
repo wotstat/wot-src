@@ -19,7 +19,7 @@ class NyLeaderboardInfoView(ViewImpl):
           self.getViewModel().onClose, self.__onClose),)
 
     def __onClose(self):
-        self.destroy()
+        self.destroyWindow()
         return
 
 
