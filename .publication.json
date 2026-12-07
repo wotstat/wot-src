@@ -1,7 +1,7 @@
 {
   "branch": "mt-ru",
   "client_type": "sd",
-  "commit_subject": "1.47.0.0 #2334",
+  "commit_subject": "1.47.0.0 #2335",
   "counts": {
     "locales": {},
     "sources": 18675,
@@ -9,7 +9,7 @@
     "sources_gameface": 1683,
     "stubs": 68
   },
-  "descriptor_sha256": "0c8bb57ef9a9e3b2154cca9f2defdef4eb1622f0c1a01f10bf96e373ff8959e9",
+  "descriptor_sha256": "862971db1f272b9ad2dfd11e3dceeee05591add74600b16bc3412240962d3243",
   "languages": [
     "BE",
     "RU"
@@ -17,8 +17,8 @@
   "publisher": "lesta",
   "schema_version": 1,
   "snapshot_contract_version": "1.1.0",
-  "snapshot_created_at": "2026-12-04T12:31:51.839824Z",
-  "snapshot_id": "sha256:4921bac402391316f4a6cfa94b05d2c47ae4c34829cd9424f0e670097e0d884b",
+  "snapshot_created_at": "2026-12-07T02:26:42.862920Z",
+  "snapshot_id": "sha256:da4de925dd6071841d5ee352894ed5bdffc06c40de54dc4b43c24e44416b6512",
   "target": "mt-ru",
-  "version_name": "1.47.0.8819"
+  "version_name": "1.47.0.8829"
 }
