@@ -1,4 +1,3 @@
-from datetime import datetime
 import typing, BigWorld
 from CurrentVehicle import g_currentVehicle
 from debug_utils import LOG_ERROR
@@ -1765,11 +1764,11 @@ class ParagonsCoinsCustomMessageDecorator(MessageDecorator):
     _VIEW_TIMEOUT = 6000
     _TEMPLATE = GFNotificationTemplates.CUSTOM_PARAGONS_COINS_NOTIFICATION
 
-    def __init__(self, entityID, count, isParagonsEntryPointAvailable, model=None):
+    def __init__(self, entityID, count, isParagonsEntryPointAvailable, model=None, isPopUp=True):
         self.__count = count
         self.__isParagonsEntryPointAvailable = isParagonsEntryPointAvailable
         entity = self.__makeEntity()
-        settings = NotificationGuiSettings(isNotify=True, priorityLevel=NotificationPriorityLevel.MEDIUM, lifeTime=self._VIEW_TIMEOUT, groupID=NotificationGroup.OFFER)
+        settings = NotificationGuiSettings(isNotify=True, priorityLevel=self.__getPriorityLevel(isPopUp), lifeTime=self._VIEW_TIMEOUT, groupID=NotificationGroup.OFFER)
         super(ParagonsCoinsCustomMessageDecorator, self).__init__(entityID, entity, settings, model=model)
         return
 
@@ -1777,7 +1776,6 @@ class ParagonsCoinsCustomMessageDecorator(MessageDecorator):
         return NOTIFICATION_TYPE.PARAGONS_COINS
 
     def __makeEntity(self):
-        self.__updatedTime = datetime.utcnow()
         return g_settings.msgTemplates.format(self._TEMPLATE, data={b'linkageData': {b'count': (self.__count), 
                             b'isParagonsEntryPointAvailable': (self.__isParagonsEntryPointAvailable)}})
 
@@ -1785,6 +1783,11 @@ class ParagonsCoinsCustomMessageDecorator(MessageDecorator):
         self.__count = count
         self._entity = self.__makeEntity()
         return
+
+    def __getPriorityLevel(self, isPopUp):
+        if isPopUp:
+            return NotificationPriorityLevel.MEDIUM
+        return NotificationPriorityLevel.LOW
 
     def updateAvailability(self, isParagonsEntryPointAvailable):
         self.__isParagonsEntryPointAvailable = isParagonsEntryPointAvailable

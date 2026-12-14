@@ -382,3 +382,8 @@ def addCoolDowns(currTime, listOfCoolDownTimeData, cmdID, cmdName, cmdCooldownTi
 
 VOIP_VIVOX_PROFILE_NAME = b'vivox'
 VOIP_WEBRTC_PROFILE_NAME = b'webrtc'
+
+class VOIP_VCC_ERRORS():
+    __VCC_SERVER_ERRORS_OFFSET = 100
+    VCC_ERR_CREATE_CHANNEL = __VCC_SERVER_ERRORS_OFFSET + 1
+    VCC_ERR_GET_CREDENTIALS = __VCC_SERVER_ERRORS_OFFSET + 2

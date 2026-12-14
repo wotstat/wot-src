@@ -35,11 +35,11 @@
 			<invisibilityBonus>0.07</invisibilityBonus>
 		</trophyUpgradedAdditionalInvisibilityDevice>
 	</optDevsOverrides>
-	<repairCost>6.0</repairCost>
-	<premiumVehicleXPFactor>0.1</premiumVehicleXPFactor>
+	<repairCost>10</repairCost>
+	<premiumVehicleXPFactor>0.05</premiumVehicleXPFactor>
 	<crewXpFactor>1.5</crewXpFactor>
 	<camouflage>
-		<priceFactor>1.6</priceFactor>
+		<priceFactor>1.8</priceFactor>
 		<density>1.11147904 1.11147904</density>
 	</camouflage>
 	<hull>
@@ -60,10 +60,10 @@
 		</armor>
 		<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
 		<weight>22195</weight>
-		<maxHealth>1000</maxHealth>
+		<maxHealth>1200</maxHealth>
 		<ammoBayHealth>
-			<maxHealth>200</maxHealth>
-			<maxRegenHealth>135</maxRegenHealth>
+			<maxHealth>240</maxHealth>
+			<maxRegenHealth>160</maxRegenHealth>
 			<repairCost>1.0</repairCost>
 		</ammoBayHealth>
 		<models>
@@ -836,8 +836,8 @@
 				<vehicleRotation>0.18</vehicleRotation>
 			</shotDispersionFactors>
 			<bulkHealthFactor>3.0</bulkHealthFactor>
-			<maxHealth>200</maxHealth>
-			<maxRegenHealth>150</maxRegenHealth>
+			<maxHealth>220</maxHealth>
+			<maxRegenHealth>160</maxRegenHealth>
 			<repairCost>5.0</repairCost>
 			<armor>
 				<leftTrack>20</leftTrack>
@@ -1754,7 +1754,7 @@
 				<density>108.527138 106.877754</density>
 				<aoTextureSize>1024 512</aoTextureSize>
 			</camouflage>
-			<repairTime>5.71428585</repairTime>
+			<repairTime>4.57142878</repairTime>
 		</Chassis_J53_Ho_Se_I>
 	</chassis>
 	<turrets0>
@@ -1776,17 +1776,17 @@
 			</armor>
 			<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
 			<weight>9000</weight>
-			<maxHealth>250</maxHealth>
-			<rotationSpeed>20</rotationSpeed>
+			<maxHealth>350</maxHealth>
+			<rotationSpeed>28</rotationSpeed>
 			<turretRotatorHealth>
-				<maxHealth>100</maxHealth>
-				<maxRegenHealth>50</maxRegenHealth>
+				<maxHealth>170</maxHealth>
+				<maxRegenHealth>85</maxRegenHealth>
 				<repairCost>1.0</repairCost>
 			</turretRotatorHealth>
-			<circularVisionRadius>380</circularVisionRadius>
+			<circularVisionRadius>390</circularVisionRadius>
 			<surveyingDeviceHealth>
-				<maxHealth>100</maxHealth>
-				<maxRegenHealth>50</maxRegenHealth>
+				<maxHealth>120</maxHealth>
+				<maxRegenHealth>60</maxRegenHealth>
 				<repairCost>1.0</repairCost>
 			</surveyingDeviceHealth>
 			<guns>
@@ -1830,14 +1830,14 @@
 						<maxPitch>0 8 1 8</maxPitch>
 					</pitchLimits>
 					<invisibilityFactorAtShot>0.170</invisibilityFactorAtShot>
-					<reloadTime>14.2</reloadTime>
+					<reloadTime>11.3</reloadTime>
 					<aimingTime>2.0</aimingTime>
 					<shotDispersionFactors>
 						<turretRotation>0.08</turretRotation>
 						<afterShot>3.0</afterShot>
 						<whileGunDamaged>2.0</whileGunDamaged>
 					</shotDispersionFactors>
-					<shotDispersionRadius>0.36</shotDispersionRadius>
+					<shotDispersionRadius>0.34</shotDispersionRadius>
 					<customizationSlots>
 						<slot>
 							<slotType>paint</slotType>
@@ -2563,13 +2563,13 @@
 				<Chassis_J53_Ho_Se_I>
 					<grounds>
 						<soft>
-							<rollingFriction>0.2415</rollingFriction>
+							<rollingFriction>0.2053</rollingFriction>
 						</soft>
 						<medium>
-							<rollingFriction>0.12075</rollingFriction>
+							<rollingFriction>0.1087</rollingFriction>
 						</medium>
 						<firm>
-							<rollingFriction>0.0966</rollingFriction>
+							<rollingFriction>0.0918</rollingFriction>
 						</firm>
 					</grounds>
 					<axleCount>5</axleCount>

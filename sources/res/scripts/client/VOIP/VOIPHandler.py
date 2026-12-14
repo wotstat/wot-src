@@ -30,6 +30,8 @@ MSG_PARTICIPANT_REMOVED = 61
 MESSAGE_IDS[MSG_PARTICIPANT_REMOVED] = b'MSG_PARTICIPANT_REMOVED'
 MSG_PARTICIPANT_UPDATED = 62
 MESSAGE_IDS[MSG_PARTICIPANT_UPDATED] = b'MSG_PARTICIPANT_UPDATED'
+MSG_VCC_ERROR = 63
+MESSAGE_IDS[MSG_VCC_ERROR] = b'MSG_VCC_ERROR'
 
 class VOIPHandler(object):
 
@@ -76,6 +78,9 @@ class VOIPHandler(object):
         return
 
     def onParticipantUpdated(self, data):
+        return
+
+    def onVccError(self, data):
         return
 
     def channelAvailable(self, channel, token, isRejoin, isEchoChannel):
@@ -127,4 +132,6 @@ class VOIPHandler(object):
             self.onParticipantRemoved(data)
         elif message == MSG_PARTICIPANT_UPDATED:
             self.onParticipantUpdated(data)
+        elif message == MSG_VCC_ERROR:
+            self.onVccError(data)
         return

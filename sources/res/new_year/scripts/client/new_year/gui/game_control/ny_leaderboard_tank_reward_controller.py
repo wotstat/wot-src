@@ -24,12 +24,10 @@ class NewYearLeaderboardTankRewardController(EventsHandler):
         return
 
     def onDisconnected(self):
-        self.__isPresenting = False
         self.__unsubscribeSafe()
         return
 
     def onAvatarBecomePlayer(self):
-        self.__isPresenting = False
         self.__unsubscribeSafe()
         return
 

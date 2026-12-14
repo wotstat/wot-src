@@ -1432,10 +1432,10 @@
 			<terrainResistance>1 1.1 2.2</terrainResistance>
 			<brakeForce>44000</brakeForce>
 			<rotationIsAroundCenter>true</rotationIsAroundCenter>
-			<rotationSpeed>38</rotationSpeed>
+			<rotationSpeed>33</rotationSpeed>
 			<shotDispersionFactors>
-				<vehicleMovement>0.16</vehicleMovement>
-				<vehicleRotation>0.16</vehicleRotation>
+				<vehicleMovement>0.21</vehicleMovement>
+				<vehicleRotation>0.21</vehicleRotation>
 			</shotDispersionFactors>
 			<bulkHealthFactor>3.0</bulkHealthFactor>
 			<maxHealth>240</maxHealth>

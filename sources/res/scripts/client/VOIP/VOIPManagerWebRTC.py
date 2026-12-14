@@ -28,6 +28,7 @@ class VOIPManagerWebRTC(VOIPHandler):
         self.__channel = None
         self.__channelToken = None
         self.__testChannel = None
+        self.__reportedVccErrors = set()
         self.__currentChannel = b''
         self.__isChannelRejoin = False
         self.__inTesting = False
@@ -363,6 +364,18 @@ class VOIPManagerWebRTC(VOIPHandler):
         _logger.debug(b'Session added: %r', data)
         self.state = STATE.JOINED_CHANNEL
         self.__setVolume()
+        return
+
+    def onVccError(self, data):
+        logVccError = getattr(BigWorld.player(), b'logVccError', None)
+        channelID = self.__testChannel if self.__inTesting else self.__channel
+        if logVccError is None or not channelID:
+            return
+        errorCode = int(data[VOIPCommon.KEY_STATUS_CODE])
+        report = (channelID, errorCode)
+        if report not in self.__reportedVccErrors:
+            logVccError(errorCode, channelID)
+            self.__reportedVccErrors.add(report)
         return
 
     def onSessionRemoved(self, data):

@@ -2142,7 +2142,7 @@
 					</armor>
 					<pitchLimits>
 						<minPitch>0 -15 1 -15</minPitch>
-						<maxPitch>0 6 0.34 6 0.40 1 0.60 1 0.66 6 1 6</maxPitch>
+						<maxPitch>0 8 0.34 8 0.40 1 0.60 1 0.66 8 1 8</maxPitch>
 					</pitchLimits>
 					<reloadTime>14</reloadTime>
 					<aimingTime>2.5</aimingTime>
@@ -2155,10 +2155,10 @@
 					</shotDispersionFactors>
 					<clip>
 						<count>3</count>
-						<rate>9.23</rate>
+						<rate>8.57</rate>
 					</clip>
 					<autoreload>
-						<reloadTime>13.6 13.2 13</reloadTime>
+						<reloadTime>15 14.6 13.8</reloadTime>
 					</autoreload>
 					<customizationSlots>
 						<slot>
