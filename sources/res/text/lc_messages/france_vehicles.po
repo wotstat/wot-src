@@ -325,6 +325,9 @@ msgstr "潘哈德 EBR 90 II型"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "潘哈德 EBR 75(FL10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "烽轮凌霄"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "霍奇基斯 EBR"
 
@@ -888,6 +891,21 @@ msgstr "潘哈德 EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "潘哈德 EBR 75(FL10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "烽轮凌霄"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "\"珠降陈塘，莲塑仙躯，容如琼玉，气贯苍旻。\n\n少时轻狂，违逆苍穹，搅沧溟而惊水族，历剔骨之惨劫；孰料劫消运转，借荷叶以重凝血肉，超凡入圣，登列仙班。\n\n足踏风火双轮，寄电掣星驰之迅；肩绕混天红绫，呈卷浪缚魔之能；手执火尖锋刃，芒寒九天，曜彩逾日；腕悬乾坤金圈，辉映周身，力敌万钧，器魂相契，内外无间。\n\n镇海除妖，安靖黎元，荡邪诛祟，息乱宁疆。抱赤忱，存铮骨，性桀骜，志凌霄，不惮雷霆威，敢为正道先。\n\n百代相传，宇内共仰，古语有云：\"双轮踏火冲云表，我命由己不由天！\"今兹三坛海会大神，英名赫奕，助君驰骋旷野，战无不胜，奏凯荣归！\""
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "这辆轮式战车拥有4根车轴和2种移动模式: 巡航和快速。出色的速度和动力表现弥补了其观察范围和火力的不足。此外，得益于良好的隐蔽性，该坦克可发挥主动侦察的作用，在侧翼包抄和突破敌方防线时均能发挥奇效。"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "烽轮凌霄"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "应用这款风格，尽显哪吒烈烈风火之英姿。"
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "1954至1955年期间，一些潘哈德 EBR战车配备了AMX 13 75的FL10炮塔来提高火力。这两种型号的坦克具有相同的炮塔环，因此不用调整车体设计。F系军方列装了这种现代化战车。"
@@ -2290,6 +2308,9 @@ msgstr "155mm榴弹炮\n mle.50"
 msgid "Panhard_12H_6000_54"
 msgstr "潘哈德 12H 6000 mle.54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "潘哈德 12H 6000 mle.54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "潘哈德 12H 6000 mle.63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR 528FR"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR 528FR"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "潘哈德 EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "潘哈德 EBR75 (FL10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "烽轮凌霄"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "霍奇基斯 EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle.54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle.54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle.54 (山猫)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle.51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle.54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle.54 (山猫)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle.54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle.54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75mm SA50炮 mle.50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75mm SA50炮 mle.54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75mm SA50炮 mle.54"
 
 msgid "_75mm_Sprg.18"
