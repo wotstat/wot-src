@@ -36,7 +36,6 @@ _LISTENERS = {(OpenLinkEvent.SPECIFIED): b'_handleSpecifiedURL',
    (OpenLinkEvent.WOT_PLUS_STEAM_SHOP): b'_handleWotPlusSteamShopURL', 
    (OpenLinkEvent.WOT_PLUS_SHOP): b'_handleWotPlusShopURL', 
    (OpenLinkEvent.STEAM_SUBSCRIPTION_MANAGEMENT): b'_handleSteamSubscriptionManagementURL', 
-   (OpenLinkEvent.LOOT_BOXES_LIST): b'_handleLootBoxesListURL', 
    (OpenLinkEvent.REPORT_CONTENT): b'_handleReportContentURL', 
    (OpenLinkEvent.OPEN_BUNDLE_STEPS): b'_handleOpenBundleStepsURL'}
 
@@ -206,10 +205,6 @@ class ExternalLinksHandler(IExternalLinksController):
 
     def _handleSteamSubscriptionManagementURL(self, _):
         self.__openParsedUrl(b'steamSubscriptionManagementURL')
-        return
-
-    def _handleLootBoxesListURL(self, _):
-        self.__openParsedUrl(b'lootBoxesListURL')
         return
 
     def _handleReportContentURL(self, _):

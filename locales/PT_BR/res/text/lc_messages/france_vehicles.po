@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Rodas de Vento e Chamas"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Rodas de Vento e Chamas"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "\"Ah... Nezha. Você já ouviu esse nome, não é?\n\n Uma criança indomável demais para o plano mortal; ele desafiou os céus e enfureceu o Rei Dragão do Mar do Leste — o que resultou em um fim trágico... ou pelo menos foi o que pareceu.\n\n Veja bem, criança, ele logo renasceu como uma divindade por mérito próprio.\n\n Ao seu redor dançava a Faixa Armilar — uma fita de um carmesim intenso que aprisionava seus inimigos. Em sua mão, a Lança de Ponta Flamejante, brilhando com mais intensidade que o próprio sol. E, em seu pulso, o Círculo de Qiankun, um artefato dourado de poder ilimitado.\n\n Ah, sua história foi contada de mil maneiras — mas preste atenção à lição que ela traz: nem toda rebelião conduz à ruína.\""
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Um veículo com rodas, quatro eixos e dois modos de movimento: Cruzeiro e Rápido. Seu alcance de visão medíocre e baixo poder de fogo são compensados com velocidade e boa dinâmica. Uma boa ocultação coloca este veículo no papel de um batedor ativo, tornando-o mais adequado para manobras de flanco eficazes para romper as linhas inimigas."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "Rodas V-E-C"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Este estilo de fantasia celebra o espírito flamejante de Nezha."
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "Entre 1954 e 1955, vários veículos blindados Panhard EBR foram equipados com as torres AMX 13 75 FL 10 para melhorar seu poder de fogo. Eles tinham os mesmos anéis de torre e nenhuma alteração foi necessária em termos de design do casco. Os veículos blindados modernizados foram implantados com o exército francês."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Rodas de Vento e Chamas"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

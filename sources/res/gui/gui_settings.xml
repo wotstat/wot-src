@@ -2418,7 +2418,7 @@
 						<type>bool</type>
 						<value>True</value>
 					</item>
-					<item>/$LANGUAGE_CODE/promocontent/21BPIntroVideo/
+					<item>/$LANGUAGE_CODE/promocontent/holiday-ops-battle-pass-december-2026-Video/
 						<name>url</name>
 						<type>url</type>
 					</item>
@@ -2431,7 +2431,7 @@
 					<item>
 						<name>isEnabled</name>
 						<type>bool</type>
-						<value>True</value>
+						<value>False</value>
 					</item>
 					<item>/$LANGUAGE_CODE/promocontent/specialchapterVideo/
 						<name>url</name>
@@ -2443,7 +2443,7 @@
 				<name>infoPage</name>
 				<type>dict</type>
 				<value>
-					<item>/$LANGUAGE_CODE/promocontent/21BPContentPage/
+					<item>/$LANGUAGE_CODE/promocontent/holiday-ops-battle-pass-december-2026/
 						<name>url</name>
 						<type>url</type>
 					</item>
@@ -2508,6 +2508,16 @@
 							</item>
 						</value>
 					</item>
+					<item>
+						<name>retro_ho</name>
+						<type>list</type>
+						<value>
+							<item>
+								<type>int</type>
+								<value>1</value>
+							</item>
+						</value>
+					</item>
 				</value>
 			</item>
 			<item>
@@ -2543,6 +2553,11 @@
 								<type>bool</type>
 								<value>False</value>
 							</item>
+							<item>
+								<name>retro_ho</name>
+								<type>bool</type>
+								<value>False</value>
+							</item>
 						</value>
 					</item>
 				</value>
@@ -2570,6 +2585,21 @@
 								<type>bool</type>
 								<value>False</value>
 							</item>
+							<item>
+								<name>retro_ho</name>
+								<type>bool</type>
+								<value>False</value>
+							</item>
+						</value>
+					</item>
+					<item>
+						<name>lootBoxesListURL</name>
+						<type>dict</type>
+						<value>
+							<item>https://worldoftanks.asia/ko/news/general-news/holiday-ops-2027-large-boxes/
+								<name>newYear_premium</name>
+								<type>url</type>
+							</item>
 						</value>
 					</item>
 				</value>
@@ -2594,6 +2624,10 @@
 								<name>newYear_premium</name>
 								<type>url</type>
 							</item>
+							<item>$PARAMS(/featured/featured)
+								<name>retro_ho</name>
+								<type>url</type>
+							</item>
 						</value>
 					</item>
 					<item>
@@ -2616,16 +2650,6 @@
 			</item>
 		</value>
 	</lootboxSystem>
-	<lootBoxesListURL>
-		<type>macros</type>
-		<macros>AUTH_REALM</macros>
-		<value>
-			<item>https://worldoftanks.asia/ko/news/general-news/holiday-ops-2027-large-boxes/
-				<name>default</name>
-				<type>url</type>
-			</item>
-		</value>
-	</lootBoxesListURL>
 	<dogTagsInfoPage>
 		<type>macros</type>
 		<macros>AUTH_REALM</macros>

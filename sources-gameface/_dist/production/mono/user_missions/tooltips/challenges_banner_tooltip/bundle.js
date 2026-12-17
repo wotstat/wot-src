@@ -14,10 +14,10 @@ import {
   cn as _,
   ct as u,
   j as g,
-  ln as x,
-  qt as j,
-  vt as h,
-  x as v,
+  k as x,
+  ln as j,
+  qt as h,
+  vt as v,
   yt as p,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
@@ -37,14 +37,14 @@ var w = ["gold", "credits", "freeXP", "crystal", "equipCoin", "bptaler"],
       bonuses: e.array("mission.bonuses"),
       conditions: e.object("mission.postBattleCondition"),
     }),
-    x,
+    j,
   ),
   L = "Default_img_81672d94",
-  C = "Default_header_314adb08",
-  k = "Default_description_e8e99be8",
+  k = "Default_header_314adb08",
+  C = "Default_description_e8e99be8",
   O = "Default_separator_4490ce49",
   $ = "Default_timerStatus_b2f607e",
-  E = e(j(), 1),
+  E = e(h(), 1),
   M = n.resolve("strings"),
   B = "hangar_event_banners.event.ChallengeEventBanner.tooltip",
   H = o(function () {
@@ -59,11 +59,11 @@ var w = ["gold", "credits", "freeXP", "crystal", "equipCoin", "bptaler"],
           },
         }),
         (0, E.jsx)("div", {
-          className: C,
+          className: k,
           children: (0, E.jsx)(u, { text: M.readOrEmpty(`${B}.title`) }),
         }),
         (0, E.jsx)("div", {
-          className: k,
+          className: C,
           children: (0, E.jsx)(u, { text: M.readOrEmpty(`${B}.description`) }),
         }),
         s > 0 &&
@@ -158,7 +158,7 @@ var w = ["gold", "credits", "freeXP", "crystal", "equipCoin", "bptaler"],
         }),
         (0, E.jsx)("div", {
           className: V,
-          children: (0, E.jsx)(d, { text: `${a}`, lines: n, className: W }),
+          children: (0, E.jsx)(x, { text: `${a}`, lines: n, className: W }),
         }),
       ],
     });
@@ -203,7 +203,7 @@ var de = "Overlay_7ff640ef",
 function me({ size: e, special: s, className: r }) {
   return (0, E.jsx)("div", {
     className: a(de, r),
-    style: { backgroundImage: `url(${oe.readOrEmpty(`quests.bonuses.${e}.${v(s)}_overlay`)})` },
+    style: { backgroundImage: `url(${oe.readOrEmpty(`quests.bonuses.${e}.${d(s)}_overlay`)})` },
   });
 }
 var _e = "RewardImage_98da984",
@@ -316,13 +316,13 @@ var fe = "TimerBlock_divider_c31a7a65",
   }),
   Le = "App_b3d5c0d8",
   Re = "active",
-  Ce = "default",
-  ke = o(function () {
+  ke = "default",
+  Ce = o(function () {
     const { model: e } = I(),
       s = e.time.get() > 0,
       a = e.conditions.get(),
       r =
-        (e.challengeName.get() ? Re : Ce) === Re
+        (e.challengeName.get() ? Re : ke) === Re
           ? (0, E.jsxs)(E.Fragment, {
               children: [(0, E.jsx)(J, {}), a && (0, E.jsx)(be, {}), s && (0, E.jsx)(Ie, {})],
             })
@@ -330,10 +330,10 @@ var fe = "TimerBlock_divider_c31a7a65",
     return (0, E.jsx)("div", { className: Le, children: r });
   });
 p(
-  (0, E.jsx)(h, {
+  (0, E.jsx)(v, {
     children: (0, E.jsx)(y, {
       children: (0, E.jsx)(s, {
-        children: (0, E.jsx)(s.Decorator, { children: (0, E.jsx)(ke, {}) }),
+        children: (0, E.jsx)(s.Decorator, { children: (0, E.jsx)(Ce, {}) }),
       }),
     }),
   }),

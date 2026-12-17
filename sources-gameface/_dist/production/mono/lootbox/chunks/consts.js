@@ -31,9 +31,9 @@ import {
   p as E,
   tt as O,
 } from "./lib.js";
-import { o as z, s as A } from "./utils.js";
-import { c as T, r as P, s as I } from "./resources.js";
-import { a as V, n as $, r as L, t as D } from "./getRewardImage.js";
+import { o as z, s as T } from "./utils.js";
+import { c as P, r as V, s as I } from "./resources.js";
+import { a as A, n as $, r as L, t as D } from "./getRewardImage.js";
 import { n as F, t as W } from "./sounds.js";
 import { r as H } from "./shield.js";
 import { t as M } from "./vehicle_info.js";
@@ -130,8 +130,8 @@ function se(e) {
 var ne = "gui_lb_video_appear_default_vehicles_wheeled",
   re = "gui_lb_video_appear_default_vehicles_treaded";
 function oe(e, t) {
-  const a = V(R.sounds, e);
-  return a || !z(t) ? a : V(R.sounds, t.isWheeled ? ne : re);
+  const a = A(R.sounds, e);
+  return a || !z(t) ? a : A(R.sounds, t.isWheeled ? ne : re);
 }
 function ie(e, t) {
   const a = t?.specialAwardName;
@@ -139,8 +139,8 @@ function ie(e, t) {
   const s = `lootbox.events.${e}.rarityOverlay.${a}`,
     n = `gui.maps.icons.lootBoxSystem.events.${e}.rarityOverlay.${a}`,
     r = `gui_lb_video_appear_${e}_${a}`,
-    o = V(R.sounds, `${r}_stop`) || V(R.sounds, "gui_lb_video_stop");
-  return { video: V(R.videos, s), image: V(R.images, n), sound: oe(r, t), stopSound: o };
+    o = A(R.sounds, `${r}_stop`) || A(R.sounds, "gui_lb_video_stop");
+  return { video: A(R.videos, s), image: A(R.images, n), sound: oe(r, t), stopSound: o };
 }
 function ce(e, t) {
   return "" !== ie(e, t).video;
@@ -183,17 +183,17 @@ var le = (e) => {
     toWaiting: "toWaiting",
     toOpen: "toOpen",
     toSkip: "toSkip",
-    setAnimationActive: "setAnimationActive",
+    setAnimationComplex: "setAnimationComplex",
     next: "next",
   },
   ve = Y(
     Z({
       id: "animation",
       initial: ue.initial,
-      context: { isAnimationActive: !0 },
+      context: { isAnimationComplex: !0 },
       on: {
-        [_e.setAnimationActive]: {
-          actions: X({ isAnimationActive: (e, t) => t.isAnimationActive }),
+        [_e.setAnimationComplex]: {
+          actions: X({ isAnimationComplex: (e, t) => t.isAnimationComplex }),
         },
       },
       states: {
@@ -207,7 +207,7 @@ var le = (e) => {
           initial: ue.initial,
           states: {
             [me]: {
-              after: { 100: [{ target: pe, cond: (e) => e.isAnimationActive }, { target: fe }] },
+              after: { 100: [{ target: pe, cond: (e) => e.isAnimationComplex }, { target: fe }] },
             },
             [pe]: { on: { [_e.toRewards]: "#animation.rewards" } },
             [fe]: { on: { [_e.toRewards]: "#animation.rewards" } },
@@ -267,69 +267,70 @@ var ye = { opacity: 1, display: "flex", config: { duration: 100, easing: t.easeI
   Ee = "Background_video__hide_d60dcdcb",
   Oe = e(y()),
   ze = "initial",
-  Ae = "video",
-  Te = "image";
-function Pe({ className: e, res: t, enabled: a, minimized: s, onPlay: r, onEnded: o }) {
+  Te = "video",
+  Pe = "image";
+function Ve({ className: e, res: t, enabled: a, minimized: s, onPlay: r, onEnded: o }) {
   const [i, c] = (0, te.useState)(ze),
     l = (0, te.useRef)(null),
     d = xe(ee(ve, (e) => e.value)),
     u = J(I),
     m = () => {
-      (i !== Te && c(Te), ve.send({ type: _e.toRewards }));
+      (i !== Pe && c(Pe), ve.send({ type: _e.toRewards }));
     };
   return (
     (0, te.useEffect)(() => {
       switch (d) {
         case ue.skip:
-          c(Te);
+          c(Pe);
           break;
         case he:
-          (c(Ae), a && (l.current?.play(), n.sound(t.sound)));
+          (c(Te), a && (l.current?.play(), t.sound && n.sound(t.sound)));
           break;
         case ge:
-          (c(Te),
+          (c(Pe),
             a &&
               (() => {
                 const e = setTimeout(m, 400);
               })());
       }
     }, [d]),
-    de(l, a && i === Ae, s),
+    de(l, a && i === Te, s),
     le(l),
     (0, Oe.jsxs)("div", {
       className: f(ke, e),
       children: [
         (0, Oe.jsx)("div", {
-          className: f(Be, i === Te && Ce),
+          className: f(Be, i === Pe && Ce),
           style: { backgroundImage: `url(${t.image})` },
         }),
-        (0, Oe.jsx)(_, {
-          ref: l,
-          className: f(Se, i === Ae && Re, i === Te && Ee),
-          style: u,
-          src: t.video,
-          onEnded: () => {
-            (m(), o());
-          },
-          onPlay: r,
-        }),
+        t.video &&
+          (0, Oe.jsx)(_, {
+            ref: l,
+            className: f(Se, i === Te && Re, i === Pe && Ee),
+            style: u,
+            src: t.video,
+            onEnded: () => {
+              (m(), o());
+            },
+            onPlay: r,
+          }),
       ],
     })
   );
 }
 var Ie = "BackgroundSwitcher_61eb6080",
-  Ve = "BackgroundSwitcher_background_52e8d550",
+  Ae = "BackgroundSwitcher_background_52e8d550",
   $e = "BackgroundSwitcher_background__show_121a5362",
   Le = "BackgroundSwitcher_background__hide_e139ddcb";
-function De({ minimized: e, activeType: t, res: a, onEnded: s, onPlay: n, className: r }) {
+function De({ minimized: e, rarity: t, res: a, onEnded: s, onPlay: n, className: r }) {
   return (0, Oe.jsx)("div", {
     className: f(Ie, r),
     children: Object.keys(a).map((r) => {
       const o = t === r;
       return (0, Oe.jsx)(
-        Pe,
+        Ve,
         {
-          className: f(Ve, o ? $e : Le),
+          className: f(Ae, o ? $e : Le),
           enabled: o,
           minimized: e,
           res: { ...a[r] },
@@ -379,7 +380,7 @@ function et({ children: e, className: t }) {
   }),
   (et.Checkbox = ({ className: e, ...t }) => (0, Oe.jsx)(Q, { ...t, className: f(Xe, e) })),
   (et.PurchaseButton = ({ className: e, ...t }) => (0, Oe.jsx)(F, { ...t, className: f(Ye, e) })),
-  (et.Header = ({ className: e, ...t }) => (0, Oe.jsx)(A, { ...t, className: f(qe, e) })),
+  (et.Header = ({ className: e, ...t }) => (0, Oe.jsx)(T, { ...t, className: f(qe, e) })),
   (et.CloseButton = ({ className: e, ...t }) => (0, Oe.jsx)(m, { ...t, className: f(Ze, e) })));
 var tt = {
   images: { iconEmpty: "entry_point.lootboxEmpty" },
@@ -389,30 +390,38 @@ var tt = {
   },
   sounds: { purchaseHover: W.purchaseHover, purchaseClick: W.purchaseClick },
 };
-function at({ eventName: e, controls: t, isShopVisible: a, isAnimationActive: s, className: n }) {
-  const r = ee(ve, (e) => e.value),
-    { images: o, texts: i, sounds: c } = P(tt, e);
+function at({
+  eventName: e,
+  hasOpeningVideo: t,
+  controls: a,
+  isShopVisible: s,
+  isAnimationActive: n,
+  className: r,
+}) {
+  const o = ee(ve, (e) => e.value),
+    { images: i, texts: c, sounds: l } = V(tt, e);
   return (0, Oe.jsxs)(Oe.Fragment, {
     children: [
-      (0, Oe.jsx)(et.CloseButton, { onClose: t.close, className: n }),
+      (0, Oe.jsx)(et.CloseButton, { onClose: a.close, className: r }),
       d.isHigh() &&
+        t &&
         (0, Oe.jsx)(et.Checkbox, {
-          isActive: s,
+          isActive: n,
           onClick: function () {
-            t.toggleAnimationState(s);
+            a.toggleAnimationState(n);
           },
-          text: i.checkbox,
-          className: n,
+          text: c.checkbox,
+          className: r,
         }),
-      a &&
+      s &&
         (0, Oe.jsx)(et.PurchaseButton, {
-          text: i.footerPurchaseButtonText,
-          image: o.iconEmpty,
-          sounds: c,
+          text: c.footerPurchaseButtonText,
+          image: i.iconEmpty,
+          sounds: l,
           onClick: function () {
-            r === ue.initial && t.buyBoxes();
+            o === ue.initial && a.buyBoxes();
           },
-          className: n,
+          className: r,
         }),
     ],
   });
@@ -483,7 +492,7 @@ function ht({ eventName: e, boxes: t, children: a, className: s }) {
   const { eventName: a } = (0, te.useContext)(G),
     n = h(() => e.openNext(), [e], 1100),
     r = ee(ve, (e) => e.value),
-    { texts: o } = P(dt, a),
+    { texts: o } = V(dt, a),
     i = C({ buttonSize: s.sizes.medium }, { large: { buttonSize: s.sizes.large } }),
     c = t > 0;
   function l() {
@@ -515,7 +524,7 @@ function ht({ eventName: e, boxes: t, children: a, className: s }) {
       u = ee(ve, (e) => e.value),
       { isEnoughMoney: m, attemptsLeft: p, currency: f, price: g } = n,
       _ = f === E.crystal && !m,
-      { texts: v, images: y } = P(dt, i),
+      { texts: v, images: y } = V(dt, i),
       b = C({ buttonSize: s.sizes.medium }, { large: { buttonSize: s.sizes.large } }),
       w = (function (e) {
         return e.hasSpecialReward ? gt : 0 === e.attemptsLeft ? ft : pt;
@@ -604,7 +613,7 @@ var St = "Page_9fc130d7",
 function zt({ children: e, className: t }) {
   return (0, Oe.jsx)("div", { className: f(St, t), children: e });
 }
-function At({ rareBonus: e, texts: t }) {
+function Tt({ rareBonus: e, texts: t }) {
   return e
     ? (0, Oe.jsx)(Oe.Fragment, {
         children: (() => {
@@ -671,10 +680,10 @@ function At({ rareBonus: e, texts: t }) {
   (zt.Close = ({ className: e, ...t }) => (0, Oe.jsx)(m, { ...t, className: f(Rt, e) })),
   (zt.Vehicle = ({ classNames: e, ...t }) =>
     (0, Oe.jsx)(M, { ...t, classNames: { type: f(Et, t.isElite && Ot), ...e } })));
-var Tt = "RewardOverlay_fbbf0c4d",
-  Pt = "RewardOverlay_content_24ee1d81",
+var Pt = "RewardOverlay_fbbf0c4d",
+  Vt = "RewardOverlay_content_24ee1d81",
   It = "RewardOverlay_title_609b1176",
-  Vt = "RewardOverlay_description_32bcddd0",
+  At = "RewardOverlay_description_32bcddd0",
   $t = "RewardOverlay_continueButton_10b5f10a",
   Lt = "RewardOverlay_close_b07c6e27",
   Dt = "RewardOverlay_media_1a313407",
@@ -705,7 +714,7 @@ function Wt({
       if (d.isLow()) return w(() => m(!0), 300);
     }, []),
     (0, Oe.jsxs)(zt, {
-      className: Tt,
+      className: Pt,
       children: [
         (0, Oe.jsx)(zt.Media, {
           className: Dt,
@@ -719,16 +728,16 @@ function Wt({
           (0, Oe.jsxs)(Oe.Fragment, {
             children: [
               (0, Oe.jsxs)(zt.Content, {
-                className: Pt,
+                className: Vt,
                 children: [
                   (0, Oe.jsx)(zt.Title, {
                     className: It,
-                    children: (0, Oe.jsx)(At, { rareBonus: t, texts: r }),
+                    children: (0, Oe.jsx)(Tt, { rareBonus: t, texts: r }),
                   }),
                   t &&
                     t.name === Ft.customizations &&
                     (0, Oe.jsx)(zt.Description, {
-                      className: Vt,
+                      className: At,
                       children: (0, Oe.jsx)(a, {
                         text: r.rareOverlayStyleDescription,
                         params: {
@@ -854,7 +863,7 @@ function Yt({ children: e, className: t = "" }) {
   (Yt.Overlay = function ({ reward: e, size: t, className: a = "" }) {
     const { name: s, overlayType: n } = e;
     return (0, Oe.jsx)("div", {
-      className: f(Ut.base, !T.includes(s) && Ut[`base__${t}`], a),
+      className: f(Ut.base, !P.includes(s) && Ut[`base__${t}`], a),
       style: { backgroundImage: `url(${$(t, s, n)})` },
     });
   }));

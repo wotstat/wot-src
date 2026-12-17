@@ -71,10 +71,12 @@ import {
 import {
   a as Shadow$2,
   c as useCoverSize,
-  d as MODEL_OPTIONS,
-  l as RESOURCE_TYPES,
+  d as hasOpeningVideo,
+  f as RESOURCE_TYPES,
+  m as MODEL_OPTIONS,
   n as BoxPanel,
   o as AnimationCheckbox,
+  p as defineResource,
   r as Line,
   s as Loader,
   t as useVideoLoaded,
@@ -357,13 +359,6 @@ var usePreviousValue = (e) => {
       }, [a, e]),
       s
     );
-  },
-  isCustom = (e) => !!e && !e.includes("customizable/default"),
-  compareResource = (e, t) => (isCustom(t) ? t : isCustom(e) ? e : t || e),
-  prioritizeResourcesByType = (e, t) => compareResource(e, t),
-  defineResource = (e, t) => {
-    const a = prioritizeResourcesByType(e, t);
-    return { src: a, type: a.split(":")[0] };
   },
   RESOURCES_IMAGES$1 = {
     iconEmpty: "entry_point.lootboxEmpty",
@@ -2165,6 +2160,7 @@ function App() {
             }),
             N &&
               graphicsQuality.isHigh() &&
+              hasOpeningVideo(n, i) &&
               (0, import_jsx_runtime.jsx)(AnimationCheckbox, {
                 isActive: o,
                 onClick: t.changeAnimationState,

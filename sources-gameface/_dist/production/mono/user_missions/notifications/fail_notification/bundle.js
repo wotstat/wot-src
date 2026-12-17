@@ -1,22 +1,22 @@
 import { r as s } from "../../chunks/rolldown-runtime.js";
 import {
-  B as e,
-  En as a,
+  En as e,
+  H as a,
   L as l,
-  R as n,
-  St as o,
-  _t as i,
-  ct as c,
-  ln as t,
-  nt as r,
-  qt as p,
-  rt as m,
-  vt as d,
-  yt as _,
-  z as g,
+  St as n,
+  U as o,
+  V as i,
+  _t as c,
+  ct as t,
+  ln as r,
+  nt as p,
+  qt as m,
+  rt as d,
+  vt as _,
+  yt as g,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
-/* empty css                 */ var [h, b] = o()(
+/* empty css                 */ var [h, b] = n()(
     ({ observableModel: s }) => ({ root: s.object() }),
     ({ externalModel: s }) => ({ openChallenge: s.createCallbackNoArgs("onClick") }),
   ),
@@ -28,13 +28,13 @@ import "../../chunks/_wg-global-styles.js";
   N = "App_title_8c05c489",
   k = "App_button_111c82e",
   v = "App_close_654073f5",
-  C = s(p(), 1),
+  C = s(m(), 1),
   y = R.strings.user_missions.hub.challenge_missions.notification.fail,
-  w = i(function () {
-    const { model: s, controls: o } = b(),
-      { challengeName: i, isPopUp: p } = s.root.get();
-    return (0, C.jsxs)(e, {
-      className: a(j, p && x),
+  w = c(function () {
+    const { model: s, controls: n } = b(),
+      { challengeName: c, isPopUp: m } = s.root.get();
+    return (0, C.jsxs)(l, {
+      className: e(j, m && x),
       children: [
         (0, C.jsxs)("div", {
           className: f,
@@ -47,24 +47,24 @@ import "../../chunks/_wg-global-styles.js";
             }),
             (0, C.jsx)("div", {
               className: A,
-              children: (0, C.jsx)(c, {
-                params: { challenge: i },
+              children: (0, C.jsx)(t, {
+                params: { challenge: c },
                 text: y.title(),
                 className: N,
                 upgradeLegacy: !0,
               }),
             }),
-            (0, C.jsx)(l, {
+            (0, C.jsx)(i, {
               className: k,
-              size: n.small,
-              onClick: o.openChallenge,
-              theme: g.primary,
+              size: a.small,
+              onClick: n.openChallenge,
+              theme: o.primary,
               children: y.button(),
             }),
           ],
         }),
-        p && (0, C.jsx)(r, { size: m.small, onClose: t, className: v }),
+        m && (0, C.jsx)(p, { size: d.small, onClose: r, className: v }),
       ],
     });
   });
-_((0, C.jsx)(h, { children: (0, C.jsx)(d, { children: (0, C.jsx)(w, {}) }) }));
+g((0, C.jsx)(h, { children: (0, C.jsx)(_, { children: (0, C.jsx)(w, {}) }) }));

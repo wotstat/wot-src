@@ -2,21 +2,21 @@ import { r as s } from "../../chunks/rolldown-runtime.js";
 import {
   A as e,
   Dn as r,
-  E as t,
-  Nn as a,
-  St as c,
-  _t as n,
-  k as i,
-  ln as o,
-  qt as d,
-  vt as l,
+  Nn as t,
+  St as a,
+  _t as c,
+  ln as n,
+  qt as i,
+  vt as o,
+  w as d,
+  x as l,
   yt as p,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
 /* empty css                 */ r();
-var [m, _] = c()(({ observableModel: s }) => ({ root: s.object() }), o),
-  j = "App_8ee77ed",
-  x = "App_title_f53d8db4",
+var [m, _] = a()(({ observableModel: s }) => ({ root: s.object() }), n),
+  x = "App_8ee77ed",
+  j = "App_title_f53d8db4",
   u = "App_description_c94a25d1",
   b = "App_footer_6954e057",
   h = "App_icon_efac1a20",
@@ -25,19 +25,19 @@ var [m, _] = c()(({ observableModel: s }) => ({ root: s.object() }), o),
   v = "App_currentNumber_d28826b0",
   A = "App_commonNumber_c5925018",
   f = "App_currency_d28826b0",
-  g = s(d(), 1),
-  k = a.resolve("strings"),
-  E = "R.strings.user_missions.tooltip.hub.restart",
-  $ = n(function () {
+  g = s(i(), 1),
+  $ = t.resolve("strings"),
+  k = "R.strings.user_missions.tooltip.hub.restart",
+  E = c(function () {
     const { model: s } = _(),
-      { freeRestarts: e, usedFreeRestarts: r, restartCost: a, currency: c } = s.root.get();
+      { freeRestarts: e, usedFreeRestarts: r, restartCost: t, currency: a } = s.root.get();
     return (0, g.jsxs)("div", {
-      className: j,
+      className: x,
       children: [
-        (0, g.jsx)("div", { className: x, children: k.readOrEmpty(`${E}.title`) }),
+        (0, g.jsx)("div", { className: j, children: $.readOrEmpty(`${k}.title`) }),
         (0, g.jsx)("div", {
           className: u,
-          children: (0, g.jsx)(i, { text: k.readOrEmpty(`${E}.description`) }),
+          children: (0, g.jsx)(d, { text: $.readOrEmpty(`${k}.description`) }),
         }),
         (0, g.jsxs)("div", {
           className: b,
@@ -47,24 +47,24 @@ var [m, _] = c()(({ observableModel: s }) => ({ root: s.object() }), o),
               className: y,
               children: [
                 e - r > 0 &&
-                  (0, g.jsx)(i, {
-                    text: k.readOrEmpty(`${E}.free_restarts_text`),
+                  (0, g.jsx)(d, {
+                    text: $.readOrEmpty(`${k}.free_restarts_text`),
                     binding: {
                       currentNumber: (0, g.jsx)("span", { className: v, children: e - r }),
                       commonNumber: (0, g.jsx)("span", { className: A, children: `/ ${e}` }),
                     },
                   }),
-                (0, g.jsx)(i, {
+                (0, g.jsx)(d, {
                   text:
                     e - r <= 0
-                      ? k.readOrEmpty(`${E}.only_paid_restart`)
-                      : k.readOrEmpty(`${E}.free_restarts_cost`),
+                      ? $.readOrEmpty(`${k}.only_paid_restart`)
+                      : $.readOrEmpty(`${k}.free_restarts_cost`),
                   binding: {
-                    currency: (0, g.jsx)(t, {
-                      type: c,
+                    currency: (0, g.jsx)(l, {
+                      type: a,
                       reverse: !0,
                       classNames: { base: f, icon: h },
-                      children: a,
+                      children: t,
                     }),
                   },
                 }),
@@ -76,10 +76,10 @@ var [m, _] = c()(({ observableModel: s }) => ({ root: s.object() }), o),
     });
   });
 p(
-  (0, g.jsx)(l, {
+  (0, g.jsx)(o, {
     children: (0, g.jsx)(m, {
       children: (0, g.jsx)(e, {
-        children: (0, g.jsx)(e.Decorator, { children: (0, g.jsx)($, {}) }),
+        children: (0, g.jsx)(e.Decorator, { children: (0, g.jsx)(E, {}) }),
       }),
     }),
   }),
