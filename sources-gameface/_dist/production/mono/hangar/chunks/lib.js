@@ -26477,21 +26477,48 @@ function WithDiscount({
     ],
   });
 }
-var UNKNOWN_NATION = "none",
-  list = [
-    "ussr",
-    "germany",
-    "usa",
-    "china",
-    "france",
-    "uk",
-    "japan",
-    "czech",
-    "sweden",
-    "poland",
-    "italy",
-  ],
-  nationById = (e) => list[e] ?? "none",
+var base$42 = "Tooltip_6d997cee",
+  decorator = "Tooltip_decorator_b3486d4e",
+  tooltip_module_default = { base: base$42, decorator: decorator },
+  Base$17 = defineStyledComponent("Base", tooltip_module_default.base),
+  Decorator = defineStyledComponent("Decorator", tooltip_module_default.decorator),
+  Tooltip$2 = (0, import_react.forwardRef)(function ({ children: e, ...t }, n) {
+    const r = (0, import_react.useRef)(null);
+    return (
+      (0, import_react.useLayoutEffect)(() => {
+        const e = getSize$2("rem");
+        ((document.body.style.width = `${e.width}rem`),
+          (document.body.style.height = `${e.height}rem`));
+      }, []),
+      useRefResizeObserver(r, (e) => {
+        const t = e.target;
+        if (!(t instanceof HTMLElement)) return;
+        const n = t.scrollWidth,
+          r = t.scrollHeight;
+        (resize$1(n, r),
+          (document.body.style.width = `${n}px`),
+          (document.body.style.height = `${r}px`));
+        const a = window.getComputedStyle(t);
+        setSidePaddingsRem$1({
+          top: parseInt(a.getPropertyValue("padding-top"), 10),
+          left: parseInt(a.getPropertyValue("padding-left"), 10),
+          right: parseInt(a.getPropertyValue("padding-right"), 10),
+          bottom: parseInt(a.getPropertyValue("padding-bottom"), 10),
+        });
+      }),
+      (0, import_jsx_runtime.jsx)(Base$17, {
+        ...t,
+        ref: function (e) {
+          ((r.current = e), "function" == typeof n ? n(e) : n && (n.current = e));
+        },
+        children: e,
+      })
+    );
+  });
+Tooltip$2.Decorator = Decorator;
+var LEARNING_STATE = "learning",
+  LEARNED_STATE = "learned",
+  IRRELEVANT_STATE = "irrelevant",
   store$4,
   store$3,
   store$2,
@@ -26950,436 +26977,450 @@ function pipe(...e) {
 function createParser(e) {
   return (t) => parse$1(e, JSON.parse(t));
 }
-var formatters = Object.fromEntries(Object.entries(defaultFormatters).map(([e]) => [e, (e) => e]));
-function renderString(e, t = {}) {
-  const n = parse$2(e, defaultBrackets);
-  return String(render$1(n, formatters, t));
+var roles = {
+    commander: "commander",
+    driver: "driver",
+    gunner: "gunner",
+    loader: "loader",
+    radioman: "radioman",
+  },
+  perkStates = {
+    new: "new",
+    learning: LEARNING_STATE,
+    learned: LEARNED_STATE,
+    irrelevant: IRRELEVANT_STATE,
+  },
+  newPerk = { name: "newPerk", state: perkStates.new },
+  PerkSchema = object({
+    name: string(),
+    state: union(Object.values(perkStates).map((e) => literal(e))),
+  }),
+  BonusSkillsModelSchema = object({
+    role: string(),
+    newCount: number(),
+    trainingProgress: number(),
+    skills: array(PerkSchema),
+  }),
+  newPerkSchema = object({ name: literal("newPerk"), state: literal(perkStates.new) }),
+  BonusPerkSchema = object({
+    role: string(),
+    newCount: number(),
+    trainingProgress: number(),
+    skills: array(PerkSchema),
+  }),
+  LearnedSkillsSchema = object({ level: number(), amount: number() }),
+  TankmanVehicleBonusSchema = object({
+    equipment: number(),
+    brotherhood: number(),
+    optionalDevices: number(),
+    commander: number(),
+    battleBooster: number(),
+  }),
+  VehicleBonusDetailSchema = object({ name: string(), type: string(), bonus: number() }),
+  NativeVehicleSchema = object({
+    shortName: string(),
+    type: string(),
+    tier: number(),
+    nation: string(),
+  }),
+  TankmanSchema = object({
+    id: number(),
+    level: number(),
+    maxLevelAchieved: boolean(),
+    crewSkinId: string(),
+    customizedSkin: boolean(),
+    newPerksCount: number(),
+    newBonusPerksCount: number(),
+    trainingProgress: number(),
+    quickTraining: boolean(),
+    perks: array(PerkSchema),
+    bonusPerks: array(BonusPerkSchema),
+    role: string(),
+    fullName: string(),
+    tankmanSuitable: boolean(),
+    insideNativeTank: boolean(),
+    replaceLocked: boolean(),
+    nativeVehicle: NativeVehicleSchema,
+    skillsEfficiency: LearnedSkillsSchema,
+    currentVehicleSkillsEfficiency: number(),
+    vehicleBonus: TankmanVehicleBonusSchema,
+    vehicleBonusDetails: array(VehicleBonusDetailSchema),
+  });
+function fromVehicleBonusModel(e) {
+  return {
+    equipment: e.equipment,
+    brotherhood: e.brotherhood,
+    optionalDevices: e.optDevices,
+    commander: e.commander,
+    battleBooster: e.battleBooster,
+  };
 }
-function renderResolvedString(e, t = {}) {
-  const n = resources.resolve("strings").readOrEmpty(e);
-  return 0 === n.length ? n : renderString(n, t);
+function fromNativeVehicleModel(e) {
+  return { shortName: e.shortName, nation: e.nation, type: e.type, tier: e.tier };
 }
-var contextInstance$1 = (0, import_react.createContext)(null),
-  positions$1 = { left: "left", right: "right", top: "top", bottom: "bottom" },
-  positionList = Object.values(positions$1),
-  verticalPositions = ["top", "bottom"],
-  oppositePositions = { top: "bottom", bottom: "top", left: "right", right: "left" };
-function isVerticalPosition(e) {
-  return verticalPositions.includes(e);
+function fromPerkModel(e) {
+  return { name: e.name, state: e.state };
 }
-function usePopoverOptional() {
-  return (0, import_react.useContext)(contextInstance$1);
+function fromBonusPerkModel(e) {
+  return {
+    role: e.role,
+    newCount: e.newCount,
+    trainingProgress: e.trainingProgress,
+    skills: map$1(e.skills, fromPerkModel),
+  };
 }
-function usePopover() {
-  const e = (0, import_react.useContext)(contextInstance$1);
-  if (!e) throw new Error("usePopover must be used within a Popover");
+function fromVehicleBonusDetailModel(e) {
+  return { name: e.name, type: e.type, bonus: e.bonus };
+}
+function fromModel(e) {
+  return {
+    id: e.id,
+    level: e.level,
+    maxLevelAchieved: e.maxLevelAchieved,
+    crewSkinId: e.crewSkinId,
+    customizedSkin: e.customizedSkin,
+    newPerksCount: e.newPerksCount,
+    newBonusPerksCount: e.newBonusPerksCount,
+    trainingProgress: e.trainingProgress,
+    quickTraining: e.quickTraining,
+    perks: map$1(e.perks, fromPerkModel),
+    bonusPerks: map$1(e.bonusSkills, fromBonusPerkModel),
+    fullName: e.fullName,
+    role: e.role,
+    tankmanSuitable: e.tankmanSuitable,
+    insideNativeTank: e.isInNativeTank,
+    replaceLocked: e.lockedByVehicle,
+    nativeVehicle: fromNativeVehicleModel(e.nativeVehicle),
+    skillsEfficiency: { level: e.skillsEfficiency, amount: e.skillsEfficiencyXP },
+    currentVehicleSkillsEfficiency: e.currentVehicleSkillsEfficiency,
+    vehicleBonus: fromVehicleBonusModel(e.vehicleBonus),
+    vehicleBonusDetails: map$1(e.vehicleBonusDetails, fromVehicleBonusDetailModel),
+  };
+}
+var Context$2 = (0, import_react.createContext)(void 0);
+function useProgressBar() {
+  const e = (0, import_react.useContext)(Context$2);
+  if (!e) throw new Error("useProgressBar must be used within a ProgressBar");
   return e;
 }
-var initialState = { opened: !1 };
-function usePopoverInstance(e) {
-  const [t, n] = (0, import_react.useState)(initialState),
-    r = (0, import_react.useMemo)(() => {
-      const t = observable$1.box(),
-        r = { onBeforeOpen: new Set(), onBeforeClose: new Set() },
-        a = { bounding: observable$1.box(), position: observable$1.box() };
-      function o(e) {
-        n((t) => {
-          const n = e(t);
-          return (
-            t.opened === n.opened ||
-              (n.opened ? r.onBeforeOpen.forEach((e) => e()) : r.onBeforeClose.forEach((e) => e())),
-            n
-          );
-        });
-      }
-      return {
-        id: e,
-        open: () => o((e) => ({ ...e, opened: !0 })),
-        close: () => o((e) => ({ ...e, opened: !1 })),
-        toggle: () => o((e) => ({ ...e, opened: !e.opened })),
-        subscribe: {
-          onBeforeOpen: (e) => (r.onBeforeOpen.add(e), () => r.onBeforeOpen.delete(e)),
-          onBeforeClose: (e) => (r.onBeforeClose.add(e), () => r.onBeforeClose.delete(e)),
-        },
-        portal: {
-          bounding: a.bounding,
-          setBounding: takeAction(a.bounding),
-          position: a.position,
-          setPosition: takeAction(a.position),
-        },
-        trigger: { bounding: t, setBounding: takeAction(t) },
-      };
-    }, [e]);
-  return (0, import_react.useMemo)(() => ({ ...r, ...t }), [r, t]);
-}
-var border$6 = "Popover_border_d0a76717",
-  title$1 = "Popover_title_e4a0437a",
-  subtitle = "Popover_subtitle_1c7535c8",
-  header$1 = "Popover_header_de23fc15",
-  body = "Popover_body_22163d58",
-  divider = "Popover_divider_46fe6f15",
-  decoration$1 = "Popover_decoration_134219d5",
-  close = "Popover_close_ad4a9c7b",
-  popover_module_default = {
-    border: border$6,
-    title: title$1,
-    subtitle: subtitle,
-    header: header$1,
-    body: body,
-    divider: divider,
-    decoration: decoration$1,
-    close: close,
-  },
-  Close = (0, import_react.forwardRef)(({ className: e, children: t, ...n }, r) => {
-    const a = usePopoverOptional(),
-      o = useSounds(),
-      i = useUpscale("ui_kit.close_button.icon_small", "ui_kit.close_button.icon_medium");
-    return (
-      (0, import_react.useEffect)(
-        () =>
-          onResize$1(function () {
-            a?.close();
-          }),
-        [a],
-      ),
-      (0, import_jsx_runtime.jsx)("div", {
-        ...n,
-        onClick: function (e) {
-          (n.onClick?.(e),
-            o.play("close", { target: "react-popover:close", original: e }),
-            a?.close());
-        },
-        onMouseEnter: function (e) {
-          (n.onMouseEnter?.(e),
-            o.play("mouse-enter", { target: "react-popover:close", original: e }));
-        },
-        ref: r,
-        className: clsx(popover_module_default.close, e),
-        children: t ?? (0, import_jsx_runtime.jsx)(Image$1, { path: i, width: 24, height: 24 }),
-      })
-    );
-  }),
-  OPEN_ANIMATION_DURATION = 250,
-  animationTransitionsDefault = {
-    top: "translate(0rem, 50rem) scale(0.9)",
-    bottom: "translate(0rem, -50rem) scale(0.9)",
-    left: "translate(50rem, 0rem) scale(0.9)",
-    right: "translate(-50rem, 0rem) scale(0.9)",
-  },
-  defaultPaddingsRem = { top: 0, bottom: 0, left: 0, right: 0 };
-function Portal$1({
-  children: e,
-  target: t,
-  pivot: n = 0,
-  position: r = "top",
-  paddingsRem: a = {},
-  lazy: o = !1,
-  closeByEscape: i = !0,
-  closeOnAnchorMove: s = !1,
-  onBeforePositionChange: u = noop$2,
-  freeSpaceRem: l = 8,
-  animationTransitions: c,
-  ...d
+var fill = "Filled_fill_32930ca9",
+  filled = "Filled_228d842a",
+  wrapper$1 = "Filled_wrapper_11d7cc85",
+  filled__small = "Filled_filled__small_94d1350d",
+  pattern$3 = "Filled_pattern_6ec8608d",
+  filled__medium = "Filled_filled__medium_94d1350d",
+  filled_module_default = {
+    fill: fill,
+    filled: filled,
+    wrapper: wrapper$1,
+    filled__small: filled__small,
+    pattern: pattern$3,
+    filled__medium: filled__medium,
+  };
+function HeadlessFilled({
+  className: e,
+  classNames: t,
+  size: n,
+  left: r = 0,
+  percentage: a,
+  ref: o,
+  ...i
 }) {
-  const f = usePopover(),
-    p = import_react.useRef(null),
-    m = import_react.useRef(void 0),
-    [_, h] = (0, import_react.useState)(),
-    g = (0, import_react.useMemo)(
-      () => ({
-        top: remToPx$1(a.top || defaultPaddingsRem.top),
-        bottom: remToPx$1(a.bottom || defaultPaddingsRem.bottom),
-        left: remToPx$1(a.left || defaultPaddingsRem.left),
-        right: remToPx$1(a.right || defaultPaddingsRem.right),
-      }),
-      [a.bottom, a.top, a.left, a.right],
-    ),
-    b = remToPx$1(l),
-    v = (0, import_react.useMemo)(() => ({ ...animationTransitionsDefault, ...c }), [c]),
-    y = (0, import_react.useMemo)(
-      () => (t ? (document.querySelector(t) ?? document.body) : document.body),
-      [t],
-    ),
-    [x, E] = useSpring(() => ({
-      from: { opacity: 0, transform: v[r] },
-      config: { easing: easings$1.easeInOutCubic, duration: 250 },
-    }));
-  (0, import_react.useEffect)(() => {
-    m.current = void 0;
-    const e = p.current;
-    if (!e) return;
-    const t = document.querySelector(`[data-popover-trigger-id="${f.id}"]`),
-      a = e.querySelector(`[data-popover-display-id="${f.id}"]`);
-    if (!t || !a) return;
-    const o = watchResizes([t, e, document.body], ([t, a, o]) => {
-      if (!f.opened) return void h(void 0);
-      if (!1 === u(f, { callerBounding: t, containerBounding: a, bodyBounding: o })) return;
-      if (s) {
-        if (m.current && !isEqual(m.current, t)) return (E.set({ opacity: 0 }), void f.close());
-        m.current = t;
-      }
-      const i = getUpdatedPosition(r, g, t, a, o);
-      (h(i),
-        updatePosition(n, b, i, g, t, a, o, e),
-        runInAction(() => {
-          (f.trigger.setBounding(t), f.portal.setBounding(a), f.portal.setPosition(i));
-        }));
-    });
-    return (o.start(), o.stop);
-  }, [f, u, s, E, g, n, b, f.id, f.portal, f.trigger, r, f.opened]);
-  const S = (0, import_react.useCallback)(() => {
-    const e = p.current;
-    e &&
-      document.activeElement &&
-      document.activeElement instanceof HTMLElement &&
-      e.contains(document.activeElement) &&
-      document.activeElement.blur();
-  }, []);
-  ((0, import_react.useEffect)(() => f.subscribe.onBeforeClose(S), [f.subscribe, S]),
-    useHandleKeydown(i && f.opened ? keyCodes.ESCAPE : keyCodes.NONE, () => {
-      f.close();
-    }),
-    (0, import_react.useEffect)(() => {
-      if (!f.opened) return;
-      const e = p.current;
-      if (!e) return;
-      const t = e;
-      function n(e) {
-        const n = e.target;
-        if (!(n instanceof HTMLElement)) return !1;
-        const r = `[data-popover-trigger-id="${f.id}"]`,
-          a = `[data-popover-outside-click-whitelist-id="${f.id}"]`;
-        return !(
-          t === n ||
-          t.contains(n) ||
-          n.matches(r) ||
-          n.matches(a) ||
-          n.closest(r) ||
-          n.closest(a)
-        );
-      }
-      return new DisposeBuilder()
-        .add(
-          addEventListener$1(document, "click", (e) => {
-            n(e) && f.close();
-          }),
-        )
-        .add(
-          mouse$1.down(([e, t]) => {
-            if ("outside" === t) return f.close();
-            const r = e.button;
-            (r !== mouseButtons.right && r !== mouseButtons.wheel) || (n(e) && f.close());
-          }),
-        ).dispose;
-    }, [f]));
-  const w = import_react.useRef(v);
+  const s = (0, import_react.useRef)(null);
   return (
-    (w.current = v),
-    (0, import_react.useEffect)(() => {
-      if (!_) return;
-      const e = { opacity: 0, transform: w.current[_] };
-      E.start({
-        from: f.opened ? e : void 0,
-        to: f.opened ? { opacity: 1, transform: "translate(0rem, 0rem) scale(1)" } : e,
-      });
-    }, [E, _, f.opened]),
-    !f.opened && o
-      ? null
-      : (0, import_jsx_runtime.jsx)(import_jsx_runtime.Fragment, {
-          children: import_react_dom.createPortal(
-            (0, import_jsx_runtime.jsx)(animated.div, {
-              ...d,
-              ref: p,
-              style: {
-                position: "absolute",
-                top: "0",
-                left: "0",
-                pointerEvents: x.opacity.to((e) => (1 === e ? "auto" : "none")),
-                display: x.opacity.to((e) => (0 !== e || f.opened ? "block" : "none")),
-                ...d.style,
-              },
-              children: (0, import_jsx_runtime.jsx)(animated.div, { style: x, children: e }),
-            }),
-            y,
-          ),
-        })
-  );
-}
-function getUpdatedPosition(e, t, n, r, a) {
-  return ("top" === e && n.top - r.height - t.top < 0) ||
-    ("bottom" === e && n.bottom + r.height + t.bottom > a.height) ||
-    ("left" === e && n.left - r.width - t.left < 0) ||
-    ("right" === e && n.right + r.width + t.right > a.width)
-    ? oppositePositions[e]
-    : e;
-}
-function applyTransform(e, t, n, r, a) {
-  ((e = clamp$1(n.left, a.width - r.offsetWidth - n.right, e)),
-    (t = clamp$1(n.top, a.height - r.offsetHeight - n.bottom, t)),
-    (r.style.transform = `translate(${e}px, ${t}px)`));
-}
-function updatePosition(e, t, n, r, a, o, i, s) {
-  if ("top" === n) {
-    const n = (o.width - a.width) * e;
-    applyTransform(a.left - n, a.top - o.height - t, r, s, i);
-  } else if ("bottom" === n) {
-    const n = (o.width - a.width) * e;
-    applyTransform(a.left - n, a.bottom + t, r, s, i);
-  } else if ("left" === n) {
-    const n = a.left - o.width - t,
-      u = (o.height - a.height) * e;
-    applyTransform(n, a.top - u, r, s, i);
-  } else if ("right" === n) {
-    const n = a.right + t,
-      u = (o.height - a.height) * e;
-    applyTransform(n, a.top - u, r, s, i);
-  }
-}
-var base$42 = "PopoverTip_163a336f",
-  arrow$1 = "PopoverTip_arrow_44c7d6a5",
-  glow$1 = "PopoverTip_glow_da3f9be9",
-  popover_tip_module_default = {
-    base: base$42,
-    "base__flip-left": "PopoverTip_base__flip-left_3cc0dadc",
-    "base__flip-right": "PopoverTip_base__flip-right_6a5605b6",
-    "base__flip-top": "PopoverTip_base__flip-top_6bcc69e1",
-    "base__flip-bottom": "PopoverTip_base__flip-bottom_416a1dc4",
-    arrow: arrow$1,
-    "arrow__position-top": "PopoverTip_arrow__position-top_a95d47a6",
-    "arrow__position-bottom": "PopoverTip_arrow__position-bottom_9d75ac12",
-    "arrow__position-left": "PopoverTip_arrow__position-left_ca4ced33",
-    "arrow__position-right": "PopoverTip_arrow__position-right_9dc94f7a",
-    glow: glow$1,
-  },
-  verticals = [positions$1.top, positions$1.bottom],
-  horizontals = [positions$1.left, positions$1.right],
-  rotations = { top: 180, bottom: 0, left: 90, right: -90 },
-  Tip = (0, import_react.forwardRef)(({ ...e }, t) => {
-    const n = (0, import_react.useRef)(null),
-      r = usePopoverOptional(),
-      [a, o] = (0, import_react.useState)(e.size),
-      [i, s] = (0, import_react.useState)(
-        e.position || (r && oppositePositions[r.portal.position.get()]) || "bottom",
-      ),
-      [u, l] = (0, import_react.useState)(e.offset),
-      c = useEvent((t, n, r) => {
-        let a = i;
-        (e.position || ((a = oppositePositions[r]), s(a)),
-          e.size ||
-            o(
-              isVerticalPosition(a)
-                ? `${Math.min(t.width, n.width)}px`
-                : `${Math.min(t.height, n.height)}px`,
-            ),
-          e.offset ||
-            l(
-              isVerticalPosition(a)
-                ? `${Math.max(0, t.left - n.left)}px`
-                : `${Math.max(0, t.top - n.top)}px`,
-            ));
-      });
-    return (
-      (0, import_react.useEffect)(() => {
-        if (n.current && r)
-          return autorun(() => {
-            const e = r.trigger.bounding.get(),
-              t = r.portal.bounding.get(),
-              n = r.portal.position.get();
-            e && n && t && c(e, t, n);
-          });
-      }, [r, c]),
-      (0, import_jsx_runtime.jsxs)("div", {
-        ...e,
-        ref: assignRefs([t, n]),
-        style: {
-          width: (verticals.includes(i) && a) || "1rem",
-          height: (horizontals.includes(i) && a) || "1rem",
-          top: (horizontals.includes(i) && u) || "auto",
-          bottom: "bottom" === i ? "0" : "auto",
-          left: (verticals.includes(i) && u) || "auto",
-          right: "right" === i ? "0" : "auto",
-          ...e.style,
-        },
-        className: clsx(
-          popover_tip_module_default.base,
-          e.flipped && popover_tip_module_default[`base__flipped-${i}`],
-          e.className,
-        ),
+    (0, import_react.useLayoutEffect)(() => {
+      const e = s.current;
+      e &&
+        (e.style.setProperty("--left", 100 * r + "%"),
+        e.style.setProperty("--width", 100 * a + "%"));
+    }, [r, a]),
+    (0, import_jsx_runtime.jsx)("div", {
+      ...i,
+      ref: o,
+      className: clsx(filled_module_default.filled, filled_module_default[`filled__${n}`], e),
+      children: (0, import_jsx_runtime.jsxs)("div", {
+        ref: s,
+        className: clsx(filled_module_default.wrapper, t?.wrapper),
         children: [
           (0, import_jsx_runtime.jsx)("div", {
-            className: clsx(
-              popover_tip_module_default.arrow,
-              popover_tip_module_default[`arrow__position-${i}`],
-              e.classNames?.arrow,
-            ),
-            style: { transform: `translate(-50%, -50%) rotate(${rotations[i]}deg)` },
+            className: clsx(filled_module_default.fill, t?.fill),
           }),
-          !1 === e.noGlow &&
+          (0, import_jsx_runtime.jsx)("div", {
+            className: clsx(filled_module_default.pattern, t?.pattern),
+          }),
+        ],
+      }),
+    })
+  );
+}
+function Filled(e) {
+  const { size: t, percentage: n } = useProgressBar();
+  return (0, import_jsx_runtime.jsx)(HeadlessFilled, { ...e, size: t, percentage: n });
+}
+function ProgressBarProvider(e) {
+  const [t, n] = (0, import_react.useState)(Math.min(e.value, e.maxValue)),
+    [r, a] = (0, import_react.useState)(e.maxValue),
+    o = usePrevious(t),
+    i = usePrevious(r),
+    s = useEvent((t) => n(Math.min(t, e.maxValue)));
+  ((0, import_react.useLayoutEffect)(() => {
+    s(e.value);
+  }, [e.value, s]),
+    (0, import_react.useLayoutEffect)(() => {
+      a(e.maxValue);
+    }, [e.maxValue]));
+  const u = useEvent((t) => e.onValueChange?.(t));
+  (0, import_react.useEffect)(() => {
+    u(t);
+  }, [u, t]);
+  const l = useEvent((t) => e.onMaxValueChange?.(t));
+  (0, import_react.useEffect)(() => {
+    l(r);
+  }, [l, r]);
+  const c = (0, import_react.useMemo)(() => {
+    if (void 0 !== o && void 0 !== i) return { value: o, maxValue: i, percentage: o / i };
+  }, [o, i]);
+  assert(r > 0, "ProgressBar: maxValue must be greater than 0");
+  const d = (0, import_react.useMemo)(
+    () => ({
+      value: t,
+      maxValue: r,
+      setValue: s,
+      setMaxValue: a,
+      size: e.size,
+      previous: c,
+      percentage: t / r,
+      animationEnabled: e.animationEnabled,
+    }),
+    [t, r, s, a, c, e.size, e.animationEnabled],
+  );
+  return (0, import_jsx_runtime.jsx)(Context$2.Provider, { value: d, children: e.children });
+}
+var background$7 = "ProgressBar_background_b40cdfdf",
+  base$41 = "ProgressBar_27c2305c",
+  base__small$7 = "ProgressBar_base__small_61ccd4be",
+  base__medium$5 = "ProgressBar_base__medium_478d985a",
+  base__full$1 = "ProgressBar_base__full_be7f12da",
+  base_full = "ProgressBar_base_full_13ab2776",
+  base_small = "ProgressBar_base_small_13ab2776",
+  backgroundPattern$2 = "ProgressBar_backgroundPattern_7e932276",
+  progress_bar_module_default = {
+    background: background$7,
+    base: base$41,
+    base__small: base__small$7,
+    base__medium: base__medium$5,
+    base__full: base__full$1,
+    base_full: base_full,
+    base_small: base_small,
+    backgroundPattern: backgroundPattern$2,
+  },
+  Base$16 = defineStyledComponent("ProgressBar", progress_bar_module_default.base, {
+    variants: {
+      size: {
+        small: progress_bar_module_default.base__small,
+        medium: progress_bar_module_default.base__medium,
+        full: progress_bar_module_default.base__full,
+      },
+    },
+  });
+function ProgressBar({
+  size: e = "medium",
+  className: t,
+  classNames: n,
+  filledClassName: r,
+  filledClassNames: a,
+  ...o
+}) {
+  return (0, import_jsx_runtime.jsx)(ProgressBarProvider, {
+    size: e,
+    ...o,
+    children: (0, import_jsx_runtime.jsxs)(Base$16, {
+      size: e,
+      className: t,
+      children: [
+        (0, import_jsx_runtime.jsx)("div", {
+          className: clsx(progress_bar_module_default.background, n?.background),
+        }),
+        (0, import_jsx_runtime.jsx)("div", {
+          className: clsx(progress_bar_module_default.backgroundPattern, n?.backgroundPattern),
+        }),
+        (0, import_jsx_runtime.jsx)(Filled, { className: r, classNames: a }),
+        o.children,
+      ],
+    }),
+  });
+}
+var TYPE_PRESTIGE = "prestige",
+  directions$1 = { left: "left", right: "right" },
+  lengths = { short: "short", medium: "medium", long: "long" },
+  iconLength = (e) => (e < 10 ? lengths.short : e < 100 ? lengths.medium : lengths.long),
+  icon$9 = (e, t, n) => ("prestige" === t ? TYPE_PRESTIGE : `${t}.${iconLength(e)}.c_${n}`),
+  base$40 = "VehiclePrestigeLevel_a750cce",
+  icon$8 = "VehiclePrestigeLevel_icon_ef024cc3",
+  base__left$1 = "VehiclePrestigeLevel_base__left_4426b46c",
+  level$1 = "VehiclePrestigeLevel_level_10f410ba",
+  level__short = "VehiclePrestigeLevel_level__short_d1939fb1",
+  base__right$1 = "VehiclePrestigeLevel_base__right_4426b46c",
+  level__medium = "VehiclePrestigeLevel_level__medium_90aed80f",
+  level__long = "VehiclePrestigeLevel_level__long_26625167",
+  base__iron = "VehiclePrestigeLevel_base__iron_4426b46c",
+  base__bronze = "VehiclePrestigeLevel_base__bronze_4426b46c",
+  base__silver = "VehiclePrestigeLevel_base__silver_4426b46c",
+  base__gold = "VehiclePrestigeLevel_base__gold_4426b46c",
+  base__enamel = "VehiclePrestigeLevel_base__enamel_4426b46c",
+  vehicle_prestige_level_module_default = {
+    base: base$40,
+    icon: icon$8,
+    base__left: base__left$1,
+    level: level$1,
+    level__short: level__short,
+    base__right: base__right$1,
+    level__medium: level__medium,
+    level__long: level__long,
+    base__iron: base__iron,
+    base__bronze: base__bronze,
+    base__silver: base__silver,
+    base__gold: base__gold,
+    base__enamel: base__enamel,
+  };
+function PrestigeLevel({ level: e, grade: t, type: n, direction: r, classNames: a, ...o }) {
+  return e < 1 || "undefined" === n
+    ? null
+    : (0, import_jsx_runtime.jsxs)("div", {
+        ...o,
+        className: clsx(
+          vehicle_prestige_level_module_default.base,
+          vehicle_prestige_level_module_default[`base__${n}`],
+          vehicle_prestige_level_module_default[`base__${r}`],
+          o.className,
+          a?.base,
+        ),
+        children: [
+          (0, import_jsx_runtime.jsx)(Image$1, {
+            path: `prestige.tab.${icon$9(e, n, t)}`,
+            className: clsx(vehicle_prestige_level_module_default.icon, a?.icon),
+          }),
+          "prestige" !== n &&
             (0, import_jsx_runtime.jsx)("div", {
-              className: popover_tip_module_default.glow,
-              style: { transform: `translate(-50%, -50%) rotate(${rotations[i]}deg)` },
+              className: clsx(
+                vehicle_prestige_level_module_default.level,
+                vehicle_prestige_level_module_default[`level__${iconLength(e)}`],
+                a?.level,
+              ),
+              children: e,
             }),
         ],
-      })
-    );
-  });
-function Trigger({ children: e }) {
-  const t = usePopover();
-  return e({ onClick: t.toggle, "data-popover-trigger-id": t.id }, t);
+      });
 }
-Tip.positions = positions$1;
-var Title = defineStyledComponent("Title", popover_module_default.title),
-  Subtitle = defineStyledComponent("Subtitle", popover_module_default.subtitle),
-  Header = defineStyledComponent("Header", popover_module_default.header),
-  Divider = defineStyledComponent("Divider", popover_module_default.divider),
-  Body = defineStyledComponent("Body", popover_module_default.body),
-  Decoration$1 = defineStyledComponent("Decoration", popover_module_default.decoration),
-  Display = (0, import_react.forwardRef)((e, t) => {
-    const n = usePopoverOptional();
-    return (0, import_jsx_runtime.jsxs)(Decoration$1, {
-      ...e,
-      ref: t,
-      "data-popover-display-id": n?.id,
-      children: [
-        (0, import_jsx_runtime.jsx)("div", { className: popover_module_default.border }),
-        e.children,
-      ],
+PrestigeLevel.direction = directions$1;
+var base$39 = "VehicleRole_e70537d3",
+  icon__x16x16$1 = "VehicleRole_icon__x16x16_f444f190",
+  icon__x24x24$1 = "VehicleRole_icon__x24x24_cc02d077",
+  icon__x32x32$1 = "VehicleRole_icon__x32x32_2180a099",
+  icon__x48x48$1 = "VehicleRole_icon__x48x48_2a01e86c",
+  vehicle_role_module_default = {
+    base: base$39,
+    icon__x16x16: icon__x16x16$1,
+    icon__x24x24: icon__x24x24$1,
+    icon__x32x32: icon__x32x32$1,
+    icon__x48x48: icon__x48x48$1,
+  },
+  sizes$11 = { x16x16: "x16x16", x24x24: "x24x24", x32x32: "x32x32", x48x48: "x48x48" },
+  images$2 = resources.resolve("images"),
+  VehicleRole = (0, import_react.forwardRef)(function (
+    { roleKey: e, size: t = sizes$11.x24x24, classNames: n, ...r },
+    a,
+  ) {
+    const o = useUpscale(t, sizes$11.x32x32);
+    return (0, import_jsx_runtime.jsx)("div", {
+      ...r,
+      ref: a,
+      className: clsx(vehicle_role_module_default.base, n?.base),
+      children: (0, import_jsx_runtime.jsx)("img", {
+        className: clsx(vehicle_role_module_default[`icon__${t}`], n?.icon),
+        src: images$2.readOrEmpty(`vehicleRoles.${o}.${e}`),
+      }),
     });
   });
-function Popover(e) {
-  const t = (0, import_react.useId)();
-  return (0, import_jsx_runtime.jsx)(contextInstance$1.Provider, {
-    value: usePopoverInstance(e.id ?? t),
-    children: e.children,
+VehicleRole.sizes = sizes$11;
+var base$38 = "VehicleInfo_1732f1f0",
+  name = "VehicleInfo_name_3989ca04",
+  name__premium = "VehicleInfo_name__premium_258b3b93",
+  vehicle_info_module_default = { base: base$38, name: name, name__premium: name__premium },
+  VehicleName = defineStyledComponent("VehicleName", vehicle_info_module_default.name, {
+    variants: { premium: { true: vehicle_info_module_default.name__premium } },
+  }),
+  VehicleInfo = (0, import_react.forwardRef)(function (e, t) {
+    return (0, import_jsx_runtime.jsx)("div", {
+      ...e,
+      ref: t,
+      className: clsx(vehicle_info_module_default.base, e.className),
+    });
   });
+((VehicleInfo.Prestige = PrestigeLevel),
+  (VehicleInfo.Level = VehicleLevel),
+  (VehicleInfo.Type = VehicleType),
+  (VehicleInfo.Name = VehicleName),
+  (VehicleInfo.Role = VehicleRole));
+var DomAction = { Inline: 0, Block: 1, Skip: 2, Break: 3 },
+  domActions = {
+    AREA: DomAction.Skip,
+    BASE: DomAction.Skip,
+    BASEFONT: DomAction.Skip,
+    DATALIST: DomAction.Skip,
+    HEAD: DomAction.Skip,
+    LINK: DomAction.Skip,
+    META: DomAction.Skip,
+    NOEMBED: DomAction.Skip,
+    NOFRAMES: DomAction.Skip,
+    PARAM: DomAction.Skip,
+    RP: DomAction.Skip,
+    SCRIPT: DomAction.Skip,
+    STYLE: DomAction.Skip,
+    TEMPLATE: DomAction.Skip,
+    TITLE: DomAction.Skip,
+    NOSCRIPT: DomAction.Skip,
+    HR: DomAction.Break,
+    LISTING: DomAction.Skip,
+    PLAINTEXT: DomAction.Skip,
+    PRE: DomAction.Skip,
+    XMP: DomAction.Skip,
+    BR: DomAction.Break,
+    RT: DomAction.Skip,
+    INPUT: DomAction.Skip,
+    SELECT: DomAction.Skip,
+    BUTTON: DomAction.Skip,
+    TEXTAREA: DomAction.Skip,
+    ABBR: DomAction.Skip,
+    CODE: DomAction.Skip,
+    IFRAME: DomAction.Skip,
+    TIME: DomAction.Skip,
+    VAR: DomAction.Skip,
+  };
+function format(e, t) {
+  return e.replace(/\{\w+\}/g, (e) => String(t[e.slice(1, -1)]));
 }
-((Popover.Close = Close),
-  (Popover.Title = Title),
-  (Popover.Subtitle = Subtitle),
-  (Popover.Header = Header),
-  (Popover.Divider = Divider),
-  (Popover.Body = Body),
-  (Popover.Tip = Tip),
-  (Popover.Display = Display),
-  (Popover.use = usePopover),
-  (Popover.Portal = Portal$1),
-  (Popover.Trigger = Trigger));
-var getFromCallStack = (e = 1) => {
-    const t = new Error().stack;
-    let n,
-      r = R.invalid("resId"),
-      a = "";
-    return (
-      t &&
-        ((a = t.match(/(coui:\/\/[^\s]+\.js)/)?.[0] || ""),
-        (n = t.split("\n")[e].split(".js")[0].split("/").pop() || ""),
-        window.__feature &&
-          window.__feature !== n &&
-          window.subViews[n] &&
-          (r = window.subViews[n].id)),
-      { callerUrl: a, caller: n, stack: t, resId: r }
+function snakeToCamel(e) {
+  return e.replace(/_\w/g, (e) => e[1].toUpperCase());
+}
+var splitChinese = (() => {
+    const e = new RegExp(
+      [
+        /[\(\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?[ %\+\x2D-9A-Za-\{\}\xA0\xC0-\u0237\u2013\u2014\u2026]+[\)\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3002\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\uFF01\uFF0C\uFF1A\uFF1B\uFF1F\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?/gmu,
+        /[\(\xAB\u201C\u275D][\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}][\0-\u2E7F\u2E9A\u2EF4-\u2EFF\u2FD6-\u3004\u3006\u3008-\u3020\u302A-\u3037\u303C-\u33FF\u4DC0-\u4DFF\uA000-\uF8FF\uFA6E\uFA6F\uFADA-\u{16FE1}\u{16FE4}-\u{16FEF}\u{16FF2}-\u{1FFFF}\u{2A6E0}-\u{2A6FF}\u{2B739}-\u{2B73F}\u{2B81E}\u{2B81F}\u{2CEA2}-\u{2CEAF}\u{2EBE1}-\u{2F7FF}\u{2FA1E}-\u{2FFFF}\u{3134B}-\u{10FFFF}]?|[\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}][\0-\u2E7F\u2E9A\u2EF4-\u2EFF\u2FD6-\u3004\u3006\u3008-\u3020\u302A-\u3037\u303C-\u33FF\u4DC0-\u4DFF\uA000-\uF8FF\uFA6E\uFA6F\uFADA-\u{16FE1}\u{16FE4}-\u{16FEF}\u{16FF2}-\u{1FFFF}\u{2A6E0}-\u{2A6FF}\u{2B739}-\u{2B73F}\u{2B81E}\u{2B81F}\u{2CEA2}-\u{2CEAF}\u{2EBE1}-\u{2F7FF}\u{2FA1E}-\u{2FFFF}\u{3134B}-\u{10FFFF}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?[\)\xBB\u201D\u275E][\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?/gmu,
+        /[A-Za-z\xAA\xB5\xBA\xC0-\xD6\xD8-\xF6\xF8-\u02C1\u02C6-\u02D1\u02E0-\u02E4\u02EC\u02EE\u0370-\u0374\u0376\u0377\u037A-\u037D\u037F\u0386\u0388-\u038A\u038C\u038E-\u03A1\u03A3-\u03F5\u03F7-\u0481\u048A-\u052F\u0531-\u0556\u0559\u0560-\u0588\u05D0-\u05EA\u05EF-\u05F2\u0620-\u064A\u066E\u066F\u0671-\u06D3\u06D5\u06E5\u06E6\u06EE\u06EF\u06FA-\u06FC\u06FF\u0710\u0712-\u072F\u074D-\u07A5\u07B1\u07CA-\u07EA\u07F4\u07F5\u07FA\u0800-\u0815\u081A\u0824\u0828\u0840-\u0858\u0860-\u086A\u0870-\u0887\u0889-\u088E\u08A0-\u08C9\u0904-\u0939\u093D\u0950\u0958-\u0961\u0971-\u0980\u0985-\u098C\u098F\u0990\u0993-\u09A8\u09AA-\u09B0\u09B2\u09B6-\u09B9\u09BD\u09CE\u09DC\u09DD\u09DF-\u09E1\u09F0\u09F1\u09FC\u0A05-\u0A0A\u0A0F\u0A10\u0A13-\u0A28\u0A2A-\u0A30\u0A32\u0A33\u0A35\u0A36\u0A38\u0A39\u0A59-\u0A5C\u0A5E\u0A72-\u0A74\u0A85-\u0A8D\u0A8F-\u0A91\u0A93-\u0AA8\u0AAA-\u0AB0\u0AB2\u0AB3\u0AB5-\u0AB9\u0ABD\u0AD0\u0AE0\u0AE1\u0AF9\u0B05-\u0B0C\u0B0F\u0B10\u0B13-\u0B28\u0B2A-\u0B30\u0B32\u0B33\u0B35-\u0B39\u0B3D\u0B5C\u0B5D\u0B5F-\u0B61\u0B71\u0B83\u0B85-\u0B8A\u0B8E-\u0B90\u0B92-\u0B95\u0B99\u0B9A\u0B9C\u0B9E\u0B9F\u0BA3\u0BA4\u0BA8-\u0BAA\u0BAE-\u0BB9\u0BD0\u0C05-\u0C0C\u0C0E-\u0C10\u0C12-\u0C28\u0C2A-\u0C39\u0C3D\u0C58-\u0C5A\u0C5D\u0C60\u0C61\u0C80\u0C85-\u0C8C\u0C8E-\u0C90\u0C92-\u0CA8\u0CAA-\u0CB3\u0CB5-\u0CB9\u0CBD\u0CDD\u0CDE\u0CE0\u0CE1\u0CF1\u0CF2\u0D04-\u0D0C\u0D0E-\u0D10\u0D12-\u0D3A\u0D3D\u0D4E\u0D54-\u0D56\u0D5F-\u0D61\u0D7A-\u0D7F\u0D85-\u0D96\u0D9A-\u0DB1\u0DB3-\u0DBB\u0DBD\u0DC0-\u0DC6\u0E01-\u0E30\u0E32\u0E33\u0E40-\u0E46\u0E81\u0E82\u0E84\u0E86-\u0E8A\u0E8C-\u0EA3\u0EA5\u0EA7-\u0EB0\u0EB2\u0EB3\u0EBD\u0EC0-\u0EC4\u0EC6\u0EDC-\u0EDF\u0F00\u0F40-\u0F47\u0F49-\u0F6C\u0F88-\u0F8C\u1000-\u102A\u103F\u1050-\u1055\u105A-\u105D\u1061\u1065\u1066\u106E-\u1070\u1075-\u1081\u108E\u10A0-\u10C5\u10C7\u10CD\u10D0-\u10FA\u10FC-\u1248\u124A-\u124D\u1250-\u1256\u1258\u125A-\u125D\u1260-\u1288\u128A-\u128D\u1290-\u12B0\u12B2-\u12B5\u12B8-\u12BE\u12C0\u12C2-\u12C5\u12C8-\u12D6\u12D8-\u1310\u1312-\u1315\u1318-\u135A\u1380-\u138F\u13A0-\u13F5\u13F8-\u13FD\u1401-\u166C\u166F-\u167F\u1681-\u169A\u16A0-\u16EA\u16F1-\u16F8\u1700-\u1711\u171F-\u1731\u1740-\u1751\u1760-\u176C\u176E-\u1770\u1780-\u17B3\u17D7\u17DC\u1820-\u1878\u1880-\u1884\u1887-\u18A8\u18AA\u18B0-\u18F5\u1900-\u191E\u1950-\u196D\u1970-\u1974\u1980-\u19AB\u19B0-\u19C9\u1A00-\u1A16\u1A20-\u1A54\u1AA7\u1B05-\u1B33\u1B45-\u1B4C\u1B83-\u1BA0\u1BAE\u1BAF\u1BBA-\u1BE5\u1C00-\u1C23\u1C4D-\u1C4F\u1C5A-\u1C7D\u1C80-\u1C88\u1C90-\u1CBA\u1CBD-\u1CBF\u1CE9-\u1CEC\u1CEE-\u1CF3\u1CF5\u1CF6\u1CFA\u1D00-\u1DBF\u1E00-\u1F15\u1F18-\u1F1D\u1F20-\u1F45\u1F48-\u1F4D\u1F50-\u1F57\u1F59\u1F5B\u1F5D\u1F5F-\u1F7D\u1F80-\u1FB4\u1FB6-\u1FBC\u1FBE\u1FC2-\u1FC4\u1FC6-\u1FCC\u1FD0-\u1FD3\u1FD6-\u1FDB\u1FE0-\u1FEC\u1FF2-\u1FF4\u1FF6-\u1FFC\u2071\u207F\u2090-\u209C\u2102\u2107\u210A-\u2113\u2115\u2119-\u211D\u2124\u2126\u2128\u212A-\u212D\u212F-\u2139\u213C-\u213F\u2145-\u2149\u214E\u2183\u2184\u2C00-\u2CE4\u2CEB-\u2CEE\u2CF2\u2CF3\u2D00-\u2D25\u2D27\u2D2D\u2D30-\u2D67\u2D6F\u2D80-\u2D96\u2DA0-\u2DA6\u2DA8-\u2DAE\u2DB0-\u2DB6\u2DB8-\u2DBE\u2DC0-\u2DC6\u2DC8-\u2DCE\u2DD0-\u2DD6\u2DD8-\u2DDE\u2E2F\u3005\u3006\u3031-\u3035\u303B\u303C\u3041-\u3096\u309D-\u309F\u30A1-\u30FA\u30FC-\u30FF\u3105-\u312F\u3131-\u318E\u31A0-\u31BF\u31F0-\u31FF\u3400-\u4DBF\u4E00-\uA48C\uA4D0-\uA4FD\uA500-\uA60C\uA610-\uA61F\uA62A\uA62B\uA640-\uA66E\uA67F-\uA69D\uA6A0-\uA6E5\uA717-\uA71F\uA722-\uA788\uA78B-\uA7CA\uA7D0\uA7D1\uA7D3\uA7D5-\uA7D9\uA7F2-\uA801\uA803-\uA805\uA807-\uA80A\uA80C-\uA822\uA840-\uA873\uA882-\uA8B3\uA8F2-\uA8F7\uA8FB\uA8FD\uA8FE\uA90A-\uA925\uA930-\uA946\uA960-\uA97C\uA984-\uA9B2\uA9CF\uA9E0-\uA9E4\uA9E6-\uA9EF\uA9FA-\uA9FE\uAA00-\uAA28\uAA40-\uAA42\uAA44-\uAA4B\uAA60-\uAA76\uAA7A\uAA7E-\uAAAF\uAAB1\uAAB5\uAAB6\uAAB9-\uAABD\uAAC0\uAAC2\uAADB-\uAADD\uAAE0-\uAAEA\uAAF2-\uAAF4\uAB01-\uAB06\uAB09-\uAB0E\uAB11-\uAB16\uAB20-\uAB26\uAB28-\uAB2E\uAB30-\uAB5A\uAB5C-\uAB69\uAB70-\uABE2\uAC00-\uD7A3\uD7B0-\uD7C6\uD7CB-\uD7FB\uF900-\uFA6D\uFA70-\uFAD9\uFB00-\uFB06\uFB13-\uFB17\uFB1D\uFB1F-\uFB28\uFB2A-\uFB36\uFB38-\uFB3C\uFB3E\uFB40\uFB41\uFB43\uFB44\uFB46-\uFBB1\uFBD3-\uFD3D\uFD50-\uFD8F\uFD92-\uFDC7\uFDF0-\uFDFB\uFE70-\uFE74\uFE76-\uFEFC\uFF21-\uFF3A\uFF41-\uFF5A\uFF66-\uFFBE\uFFC2-\uFFC7\uFFCA-\uFFCF\uFFD2-\uFFD7\uFFDA-\uFFDC\u{10000}-\u{1000B}\u{1000D}-\u{10026}\u{10028}-\u{1003A}\u{1003C}\u{1003D}\u{1003F}-\u{1004D}\u{10050}-\u{1005D}\u{10080}-\u{100FA}\u{10280}-\u{1029C}\u{102A0}-\u{102D0}\u{10300}-\u{1031F}\u{1032D}-\u{10340}\u{10342}-\u{10349}\u{10350}-\u{10375}\u{10380}-\u{1039D}\u{103A0}-\u{103C3}\u{103C8}-\u{103CF}\u{10400}-\u{1049D}\u{104B0}-\u{104D3}\u{104D8}-\u{104FB}\u{10500}-\u{10527}\u{10530}-\u{10563}\u{10570}-\u{1057A}\u{1057C}-\u{1058A}\u{1058C}-\u{10592}\u{10594}\u{10595}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10600}-\u{10736}\u{10740}-\u{10755}\u{10760}-\u{10767}\u{10780}-\u{10785}\u{10787}-\u{107B0}\u{107B2}-\u{107BA}\u{10800}-\u{10805}\u{10808}\u{1080A}-\u{10835}\u{10837}\u{10838}\u{1083C}\u{1083F}-\u{10855}\u{10860}-\u{10876}\u{10880}-\u{1089E}\u{108E0}-\u{108F2}\u{108F4}\u{108F5}\u{10900}-\u{10915}\u{10920}-\u{10939}\u{10980}-\u{109B7}\u{109BE}\u{109BF}\u{10A00}\u{10A10}-\u{10A13}\u{10A15}-\u{10A17}\u{10A19}-\u{10A35}\u{10A60}-\u{10A7C}\u{10A80}-\u{10A9C}\u{10AC0}-\u{10AC7}\u{10AC9}-\u{10AE4}\u{10B00}-\u{10B35}\u{10B40}-\u{10B55}\u{10B60}-\u{10B72}\u{10B80}-\u{10B91}\u{10C00}-\u{10C48}\u{10C80}-\u{10CB2}\u{10CC0}-\u{10CF2}\u{10D00}-\u{10D23}\u{10E80}-\u{10EA9}\u{10EB0}\u{10EB1}\u{10F00}-\u{10F1C}\u{10F27}\u{10F30}-\u{10F45}\u{10F70}-\u{10F81}\u{10FB0}-\u{10FC4}\u{10FE0}-\u{10FF6}\u{11003}-\u{11037}\u{11071}\u{11072}\u{11075}\u{11083}-\u{110AF}\u{110D0}-\u{110E8}\u{11103}-\u{11126}\u{11144}\u{11147}\u{11150}-\u{11172}\u{11176}\u{11183}-\u{111B2}\u{111C1}-\u{111C4}\u{111DA}\u{111DC}\u{11200}-\u{11211}\u{11213}-\u{1122B}\u{11280}-\u{11286}\u{11288}\u{1128A}-\u{1128D}\u{1128F}-\u{1129D}\u{1129F}-\u{112A8}\u{112B0}-\u{112DE}\u{11305}-\u{1130C}\u{1130F}\u{11310}\u{11313}-\u{11328}\u{1132A}-\u{11330}\u{11332}\u{11333}\u{11335}-\u{11339}\u{1133D}\u{11350}\u{1135D}-\u{11361}\u{11400}-\u{11434}\u{11447}-\u{1144A}\u{1145F}-\u{11461}\u{11480}-\u{114AF}\u{114C4}\u{114C5}\u{114C7}\u{11580}-\u{115AE}\u{115D8}-\u{115DB}\u{11600}-\u{1162F}\u{11644}\u{11680}-\u{116AA}\u{116B8}\u{11700}-\u{1171A}\u{11740}-\u{11746}\u{11800}-\u{1182B}\u{118A0}-\u{118DF}\u{118FF}-\u{11906}\u{11909}\u{1190C}-\u{11913}\u{11915}\u{11916}\u{11918}-\u{1192F}\u{1193F}\u{11941}\u{119A0}-\u{119A7}\u{119AA}-\u{119D0}\u{119E1}\u{119E3}\u{11A00}\u{11A0B}-\u{11A32}\u{11A3A}\u{11A50}\u{11A5C}-\u{11A89}\u{11A9D}\u{11AB0}-\u{11AF8}\u{11C00}-\u{11C08}\u{11C0A}-\u{11C2E}\u{11C40}\u{11C72}-\u{11C8F}\u{11D00}-\u{11D06}\u{11D08}\u{11D09}\u{11D0B}-\u{11D30}\u{11D46}\u{11D60}-\u{11D65}\u{11D67}\u{11D68}\u{11D6A}-\u{11D89}\u{11D98}\u{11EE0}-\u{11EF2}\u{11FB0}\u{12000}-\u{12399}\u{12480}-\u{12543}\u{12F90}-\u{12FF0}\u{13000}-\u{1342E}\u{14400}-\u{14646}\u{16800}-\u{16A38}\u{16A40}-\u{16A5E}\u{16A70}-\u{16ABE}\u{16AD0}-\u{16AED}\u{16B00}-\u{16B2F}\u{16B40}-\u{16B43}\u{16B63}-\u{16B77}\u{16B7D}-\u{16B8F}\u{16E40}-\u{16E7F}\u{16F00}-\u{16F4A}\u{16F50}\u{16F93}-\u{16F9F}\u{16FE0}\u{16FE1}\u{16FE3}\u{17000}-\u{187F7}\u{18800}-\u{18CD5}\u{18D00}-\u{18D08}\u{1AFF0}-\u{1AFF3}\u{1AFF5}-\u{1AFFB}\u{1AFFD}\u{1AFFE}\u{1B000}-\u{1B122}\u{1B150}-\u{1B152}\u{1B164}-\u{1B167}\u{1B170}-\u{1B2FB}\u{1BC00}-\u{1BC6A}\u{1BC70}-\u{1BC7C}\u{1BC80}-\u{1BC88}\u{1BC90}-\u{1BC99}\u{1D400}-\u{1D454}\u{1D456}-\u{1D49C}\u{1D49E}\u{1D49F}\u{1D4A2}\u{1D4A5}\u{1D4A6}\u{1D4A9}-\u{1D4AC}\u{1D4AE}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D505}\u{1D507}-\u{1D50A}\u{1D50D}-\u{1D514}\u{1D516}-\u{1D51C}\u{1D51E}-\u{1D539}\u{1D53B}-\u{1D53E}\u{1D540}-\u{1D544}\u{1D546}\u{1D54A}-\u{1D550}\u{1D552}-\u{1D6A5}\u{1D6A8}-\u{1D6C0}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6FA}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D734}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D76E}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D7A8}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7CB}\u{1DF00}-\u{1DF1E}\u{1E100}-\u{1E12C}\u{1E137}-\u{1E13D}\u{1E14E}\u{1E290}-\u{1E2AD}\u{1E2C0}-\u{1E2EB}\u{1E7E0}-\u{1E7E6}\u{1E7E8}-\u{1E7EB}\u{1E7ED}\u{1E7EE}\u{1E7F0}-\u{1E7FE}\u{1E800}-\u{1E8C4}\u{1E900}-\u{1E943}\u{1E94B}\u{1EE00}-\u{1EE03}\u{1EE05}-\u{1EE1F}\u{1EE21}\u{1EE22}\u{1EE24}\u{1EE27}\u{1EE29}-\u{1EE32}\u{1EE34}-\u{1EE37}\u{1EE39}\u{1EE3B}\u{1EE42}\u{1EE47}\u{1EE49}\u{1EE4B}\u{1EE4D}-\u{1EE4F}\u{1EE51}\u{1EE52}\u{1EE54}\u{1EE57}\u{1EE59}\u{1EE5B}\u{1EE5D}\u{1EE5F}\u{1EE61}\u{1EE62}\u{1EE64}\u{1EE67}-\u{1EE6A}\u{1EE6C}-\u{1EE72}\u{1EE74}-\u{1EE77}\u{1EE79}-\u{1EE7C}\u{1EE7E}\u{1EE80}-\u{1EE89}\u{1EE8B}-\u{1EE9B}\u{1EEA1}-\u{1EEA3}\u{1EEA5}-\u{1EEA9}\u{1EEAB}-\u{1EEBB}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[ \):;\u2022\u3001\u3002\u300A-\u300D\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]|[\(,1A-Za-\{\}\xAA\xB5\xBA\xC0-\xD6\xD8-\xF6\xF8-\u02C1\u02C6-\u02D1\u02E0-\u02E4\u02EC\u02EE\u0370-\u0374\u0376\u0377\u037A-\u037D\u037F\u0386\u0388-\u038A\u038C\u038E-\u03A1\u03A3-\u03F5\u03F7-\u0481\u048A-\u052F\u0531-\u0556\u0559\u0560-\u0588\u05D0-\u05EA\u05EF-\u05F2\u0620-\u064A\u066E\u066F\u0671-\u06D3\u06D5\u06E5\u06E6\u06EE\u06EF\u06FA-\u06FC\u06FF\u0710\u0712-\u072F\u074D-\u07A5\u07B1\u07CA-\u07EA\u07F4\u07F5\u07FA\u0800-\u0815\u081A\u0824\u0828\u0840-\u0858\u0860-\u086A\u0870-\u0887\u0889-\u088E\u08A0-\u08C9\u0904-\u0939\u093D\u0950\u0958-\u0961\u0971-\u0980\u0985-\u098C\u098F\u0990\u0993-\u09A8\u09AA-\u09B0\u09B2\u09B6-\u09B9\u09BD\u09CE\u09DC\u09DD\u09DF-\u09E1\u09F0\u09F1\u09FC\u0A05-\u0A0A\u0A0F\u0A10\u0A13-\u0A28\u0A2A-\u0A30\u0A32\u0A33\u0A35\u0A36\u0A38\u0A39\u0A59-\u0A5C\u0A5E\u0A72-\u0A74\u0A85-\u0A8D\u0A8F-\u0A91\u0A93-\u0AA8\u0AAA-\u0AB0\u0AB2\u0AB3\u0AB5-\u0AB9\u0ABD\u0AD0\u0AE0\u0AE1\u0AF9\u0B05-\u0B0C\u0B0F\u0B10\u0B13-\u0B28\u0B2A-\u0B30\u0B32\u0B33\u0B35-\u0B39\u0B3D\u0B5C\u0B5D\u0B5F-\u0B61\u0B71\u0B83\u0B85-\u0B8A\u0B8E-\u0B90\u0B92-\u0B95\u0B99\u0B9A\u0B9C\u0B9E\u0B9F\u0BA3\u0BA4\u0BA8-\u0BAA\u0BAE-\u0BB9\u0BD0\u0C05-\u0C0C\u0C0E-\u0C10\u0C12-\u0C28\u0C2A-\u0C39\u0C3D\u0C58-\u0C5A\u0C5D\u0C60\u0C61\u0C80\u0C85-\u0C8C\u0C8E-\u0C90\u0C92-\u0CA8\u0CAA-\u0CB3\u0CB5-\u0CB9\u0CBD\u0CDD\u0CDE\u0CE0\u0CE1\u0CF1\u0CF2\u0D04-\u0D0C\u0D0E-\u0D10\u0D12-\u0D3A\u0D3D\u0D4E\u0D54-\u0D56\u0D5F-\u0D61\u0D7A-\u0D7F\u0D85-\u0D96\u0D9A-\u0DB1\u0DB3-\u0DBB\u0DBD\u0DC0-\u0DC6\u0E01-\u0E30\u0E32\u0E33\u0E40-\u0E46\u0E81\u0E82\u0E84\u0E86-\u0E8A\u0E8C-\u0EA3\u0EA5\u0EA7-\u0EB0\u0EB2\u0EB3\u0EBD\u0EC0-\u0EC4\u0EC6\u0EDC-\u0EDF\u0F00\u0F40-\u0F47\u0F49-\u0F6C\u0F88-\u0F8C\u1000-\u102A\u103F\u1050-\u1055\u105A-\u105D\u1061\u1065\u1066\u106E-\u1070\u1075-\u1081\u108E\u10A0-\u10C5\u10C7\u10CD\u10D0-\u10FA\u10FC-\u1248\u124A-\u124D\u1250-\u1256\u1258\u125A-\u125D\u1260-\u1288\u128A-\u128D\u1290-\u12B0\u12B2-\u12B5\u12B8-\u12BE\u12C0\u12C2-\u12C5\u12C8-\u12D6\u12D8-\u1310\u1312-\u1315\u1318-\u135A\u1380-\u138F\u13A0-\u13F5\u13F8-\u13FD\u1401-\u166C\u166F-\u167F\u1681-\u169A\u16A0-\u16EA\u16F1-\u16F8\u1700-\u1711\u171F-\u1731\u1740-\u1751\u1760-\u176C\u176E-\u1770\u1780-\u17B3\u17D7\u17DC\u1820-\u1878\u1880-\u1884\u1887-\u18A8\u18AA\u18B0-\u18F5\u1900-\u191E\u1950-\u196D\u1970-\u1974\u1980-\u19AB\u19B0-\u19C9\u1A00-\u1A16\u1A20-\u1A54\u1AA7\u1B05-\u1B33\u1B45-\u1B4C\u1B83-\u1BA0\u1BAE\u1BAF\u1BBA-\u1BE5\u1C00-\u1C23\u1C4D-\u1C4F\u1C5A-\u1C7D\u1C80-\u1C88\u1C90-\u1CBA\u1CBD-\u1CBF\u1CE9-\u1CEC\u1CEE-\u1CF3\u1CF5\u1CF6\u1CFA\u1D00-\u1DBF\u1E00-\u1F15\u1F18-\u1F1D\u1F20-\u1F45\u1F48-\u1F4D\u1F50-\u1F57\u1F59\u1F5B\u1F5D\u1F5F-\u1F7D\u1F80-\u1FB4\u1FB6-\u1FBC\u1FBE\u1FC2-\u1FC4\u1FC6-\u1FCC\u1FD0-\u1FD3\u1FD6-\u1FDB\u1FE0-\u1FEC\u1FF2-\u1FF4\u1FF6-\u1FFC\u2071\u207F\u2090-\u209C\u2102\u2107\u210A-\u2113\u2115\u2119-\u211D\u2124\u2126\u2128\u212A-\u212D\u212F-\u2139\u213C-\u213F\u2145-\u2149\u214E\u2183\u2184\u2C00-\u2CE4\u2CEB-\u2CEE\u2CF2\u2CF3\u2D00-\u2D25\u2D27\u2D2D\u2D30-\u2D67\u2D6F\u2D80-\u2D96\u2DA0-\u2DA6\u2DA8-\u2DAE\u2DB0-\u2DB6\u2DB8-\u2DBE\u2DC0-\u2DC6\u2DC8-\u2DCE\u2DD0-\u2DD6\u2DD8-\u2DDE\u2E2F\u3005\u3006\u3031-\u3035\u303B\u303C\u3041-\u3096\u309D-\u309F\u30A1-\u30FA\u30FC-\u30FF\u3105-\u312F\u3131-\u318E\u31A0-\u31BF\u31F0-\u31FF\u3400-\u4DBF\u4E00-\uA48C\uA4D0-\uA4FD\uA500-\uA60C\uA610-\uA61F\uA62A\uA62B\uA640-\uA66E\uA67F-\uA69D\uA6A0-\uA6E5\uA717-\uA71F\uA722-\uA788\uA78B-\uA7CA\uA7D0\uA7D1\uA7D3\uA7D5-\uA7D9\uA7F2-\uA801\uA803-\uA805\uA807-\uA80A\uA80C-\uA822\uA840-\uA873\uA882-\uA8B3\uA8F2-\uA8F7\uA8FB\uA8FD\uA8FE\uA90A-\uA925\uA930-\uA946\uA960-\uA97C\uA984-\uA9B2\uA9CF\uA9E0-\uA9E4\uA9E6-\uA9EF\uA9FA-\uA9FE\uAA00-\uAA28\uAA40-\uAA42\uAA44-\uAA4B\uAA60-\uAA76\uAA7A\uAA7E-\uAAAF\uAAB1\uAAB5\uAAB6\uAAB9-\uAABD\uAAC0\uAAC2\uAADB-\uAADD\uAAE0-\uAAEA\uAAF2-\uAAF4\uAB01-\uAB06\uAB09-\uAB0E\uAB11-\uAB16\uAB20-\uAB26\uAB28-\uAB2E\uAB30-\uAB5A\uAB5C-\uAB69\uAB70-\uABE2\uAC00-\uD7A3\uD7B0-\uD7C6\uD7CB-\uD7FB\uF900-\uFA6D\uFA70-\uFAD9\uFB00-\uFB06\uFB13-\uFB17\uFB1D\uFB1F-\uFB28\uFB2A-\uFB36\uFB38-\uFB3C\uFB3E\uFB40\uFB41\uFB43\uFB44\uFB46-\uFBB1\uFBD3-\uFD3D\uFD50-\uFD8F\uFD92-\uFDC7\uFDF0-\uFDFB\uFE70-\uFE74\uFE76-\uFEFC\uFF21-\uFF3A\uFF41-\uFF5A\uFF66-\uFFBE\uFFC2-\uFFC7\uFFCA-\uFFCF\uFFD2-\uFFD7\uFFDA-\uFFDC\u{10000}-\u{1000B}\u{1000D}-\u{10026}\u{10028}-\u{1003A}\u{1003C}\u{1003D}\u{1003F}-\u{1004D}\u{10050}-\u{1005D}\u{10080}-\u{100FA}\u{10280}-\u{1029C}\u{102A0}-\u{102D0}\u{10300}-\u{1031F}\u{1032D}-\u{10340}\u{10342}-\u{10349}\u{10350}-\u{10375}\u{10380}-\u{1039D}\u{103A0}-\u{103C3}\u{103C8}-\u{103CF}\u{10400}-\u{1049D}\u{104B0}-\u{104D3}\u{104D8}-\u{104FB}\u{10500}-\u{10527}\u{10530}-\u{10563}\u{10570}-\u{1057A}\u{1057C}-\u{1058A}\u{1058C}-\u{10592}\u{10594}\u{10595}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10600}-\u{10736}\u{10740}-\u{10755}\u{10760}-\u{10767}\u{10780}-\u{10785}\u{10787}-\u{107B0}\u{107B2}-\u{107BA}\u{10800}-\u{10805}\u{10808}\u{1080A}-\u{10835}\u{10837}\u{10838}\u{1083C}\u{1083F}-\u{10855}\u{10860}-\u{10876}\u{10880}-\u{1089E}\u{108E0}-\u{108F2}\u{108F4}\u{108F5}\u{10900}-\u{10915}\u{10920}-\u{10939}\u{10980}-\u{109B7}\u{109BE}\u{109BF}\u{10A00}\u{10A10}-\u{10A13}\u{10A15}-\u{10A17}\u{10A19}-\u{10A35}\u{10A60}-\u{10A7C}\u{10A80}-\u{10A9C}\u{10AC0}-\u{10AC7}\u{10AC9}-\u{10AE4}\u{10B00}-\u{10B35}\u{10B40}-\u{10B55}\u{10B60}-\u{10B72}\u{10B80}-\u{10B91}\u{10C00}-\u{10C48}\u{10C80}-\u{10CB2}\u{10CC0}-\u{10CF2}\u{10D00}-\u{10D23}\u{10E80}-\u{10EA9}\u{10EB0}\u{10EB1}\u{10F00}-\u{10F1C}\u{10F27}\u{10F30}-\u{10F45}\u{10F70}-\u{10F81}\u{10FB0}-\u{10FC4}\u{10FE0}-\u{10FF6}\u{11003}-\u{11037}\u{11071}\u{11072}\u{11075}\u{11083}-\u{110AF}\u{110D0}-\u{110E8}\u{11103}-\u{11126}\u{11144}\u{11147}\u{11150}-\u{11172}\u{11176}\u{11183}-\u{111B2}\u{111C1}-\u{111C4}\u{111DA}\u{111DC}\u{11200}-\u{11211}\u{11213}-\u{1122B}\u{11280}-\u{11286}\u{11288}\u{1128A}-\u{1128D}\u{1128F}-\u{1129D}\u{1129F}-\u{112A8}\u{112B0}-\u{112DE}\u{11305}-\u{1130C}\u{1130F}\u{11310}\u{11313}-\u{11328}\u{1132A}-\u{11330}\u{11332}\u{11333}\u{11335}-\u{11339}\u{1133D}\u{11350}\u{1135D}-\u{11361}\u{11400}-\u{11434}\u{11447}-\u{1144A}\u{1145F}-\u{11461}\u{11480}-\u{114AF}\u{114C4}\u{114C5}\u{114C7}\u{11580}-\u{115AE}\u{115D8}-\u{115DB}\u{11600}-\u{1162F}\u{11644}\u{11680}-\u{116AA}\u{116B8}\u{11700}-\u{1171A}\u{11740}-\u{11746}\u{11800}-\u{1182B}\u{118A0}-\u{118DF}\u{118FF}-\u{11906}\u{11909}\u{1190C}-\u{11913}\u{11915}\u{11916}\u{11918}-\u{1192F}\u{1193F}\u{11941}\u{119A0}-\u{119A7}\u{119AA}-\u{119D0}\u{119E1}\u{119E3}\u{11A00}\u{11A0B}-\u{11A32}\u{11A3A}\u{11A50}\u{11A5C}-\u{11A89}\u{11A9D}\u{11AB0}-\u{11AF8}\u{11C00}-\u{11C08}\u{11C0A}-\u{11C2E}\u{11C40}\u{11C72}-\u{11C8F}\u{11D00}-\u{11D06}\u{11D08}\u{11D09}\u{11D0B}-\u{11D30}\u{11D46}\u{11D60}-\u{11D65}\u{11D67}\u{11D68}\u{11D6A}-\u{11D89}\u{11D98}\u{11EE0}-\u{11EF2}\u{11FB0}\u{12000}-\u{12399}\u{12480}-\u{12543}\u{12F90}-\u{12FF0}\u{13000}-\u{1342E}\u{14400}-\u{14646}\u{16800}-\u{16A38}\u{16A40}-\u{16A5E}\u{16A70}-\u{16ABE}\u{16AD0}-\u{16AED}\u{16B00}-\u{16B2F}\u{16B40}-\u{16B43}\u{16B63}-\u{16B77}\u{16B7D}-\u{16B8F}\u{16E40}-\u{16E7F}\u{16F00}-\u{16F4A}\u{16F50}\u{16F93}-\u{16F9F}\u{16FE0}\u{16FE1}\u{16FE3}\u{17000}-\u{187F7}\u{18800}-\u{18CD5}\u{18D00}-\u{18D08}\u{1AFF0}-\u{1AFF3}\u{1AFF5}-\u{1AFFB}\u{1AFFD}\u{1AFFE}\u{1B000}-\u{1B122}\u{1B150}-\u{1B152}\u{1B164}-\u{1B167}\u{1B170}-\u{1B2FB}\u{1BC00}-\u{1BC6A}\u{1BC70}-\u{1BC7C}\u{1BC80}-\u{1BC88}\u{1BC90}-\u{1BC99}\u{1D400}-\u{1D454}\u{1D456}-\u{1D49C}\u{1D49E}\u{1D49F}\u{1D4A2}\u{1D4A5}\u{1D4A6}\u{1D4A9}-\u{1D4AC}\u{1D4AE}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D505}\u{1D507}-\u{1D50A}\u{1D50D}-\u{1D514}\u{1D516}-\u{1D51C}\u{1D51E}-\u{1D539}\u{1D53B}-\u{1D53E}\u{1D540}-\u{1D544}\u{1D546}\u{1D54A}-\u{1D550}\u{1D552}-\u{1D6A5}\u{1D6A8}-\u{1D6C0}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6FA}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D734}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D76E}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D7A8}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7CB}\u{1DF00}-\u{1DF1E}\u{1E100}-\u{1E12C}\u{1E137}-\u{1E13D}\u{1E14E}\u{1E290}-\u{1E2AD}\u{1E2C0}-\u{1E2EB}\u{1E7E0}-\u{1E7E6}\u{1E7E8}-\u{1E7EB}\u{1E7ED}\u{1E7EE}\u{1E7F0}-\u{1E7FE}\u{1E800}-\u{1E8C4}\u{1E900}-\u{1E943}\u{1E94B}\u{1EE00}-\u{1EE03}\u{1EE05}-\u{1EE1F}\u{1EE21}\u{1EE22}\u{1EE24}\u{1EE27}\u{1EE29}-\u{1EE32}\u{1EE34}-\u{1EE37}\u{1EE39}\u{1EE3B}\u{1EE42}\u{1EE47}\u{1EE49}\u{1EE4B}\u{1EE4D}-\u{1EE4F}\u{1EE51}\u{1EE52}\u{1EE54}\u{1EE57}\u{1EE59}\u{1EE5B}\u{1EE5D}\u{1EE5F}\u{1EE61}\u{1EE62}\u{1EE64}\u{1EE67}-\u{1EE6A}\u{1EE6C}-\u{1EE72}\u{1EE74}-\u{1EE77}\u{1EE79}-\u{1EE7C}\u{1EE7E}\u{1EE80}-\u{1EE89}\u{1EE8B}-\u{1EE9B}\u{1EEA1}-\u{1EEA3}\u{1EEA5}-\u{1EEA9}\u{1EEAB}-\u{1EEBB}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]/gmu,
+        /[\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]/gmu,
+      ]
+        .map((e) => e.source)
+        .join("|"),
+      "gum",
     );
-  },
+    return (t) =>
+      t
+        .replace(/&nbsp;/g, " ")
+        .replace(/ /g, " ")
+        .match(e);
+  })(),
   ClickOutsideManager$1 = class e {
     entries = [];
     _listenMouse = !1;
@@ -28040,7 +28081,483 @@ var SystemLocale = {
     UserLocale: UserLocale,
   };
 window.ViewEnvHelper = ViewEnvHelper;
-var SHOW_DELAY_MIN = 100,
+var DAYS_IN_WEEK = 7,
+  HOURS_IN_DAY = 24,
+  MS_IN_SECOND = 1e3,
+  ONE_MINUTE = 60,
+  ONE_HOUR = 3600,
+  ONE_DAY = 24 * ONE_HOUR,
+  ONE_WEEK = 7 * ONE_DAY,
+  NOW_IN_SECONDS = Date.now() / 1e3,
+  getRegionalDateTime = RegionalDateTime.getRegionalDateTime,
+  getFormattedDateTime = RegionalDateTime.getFormattedDateTime;
+function getTimeUnits(e = 0) {
+  let t = e;
+  const n = Math.trunc(t / ONE_DAY);
+  t -= n * ONE_DAY;
+  const r = Math.trunc(t / ONE_HOUR);
+  t -= r * ONE_HOUR;
+  const a = Math.trunc(t / 60);
+  return ((t -= 60 * a), { days: n, hours: r, minutes: a, seconds: t });
+}
+var getRoundedTimeUnitDescription = (e, t = !0) =>
+    e.days > 7 && t
+      ? format(R.strings.common.duration.days(), { days: e.days })
+      : e.days >= 1
+        ? 0 === e.hours
+          ? format(R.strings.common.duration.days(), { days: e.days })
+          : `${format(R.strings.common.duration.days(), { days: e.days })} ${format(R.strings.common.duration.hours(), { hours: e.hours })}`
+        : e.hours >= 1
+          ? 0 === e.minutes
+            ? format(R.strings.common.duration.hours(), { hours: e.hours })
+            : `${format(R.strings.common.duration.hours(), { hours: e.hours })} ${format(R.strings.common.duration.minutes(), { minutes: e.minutes })}`
+          : format(R.strings.common.duration.minutes(), { minutes: e.minutes || 1 }),
+  UNKNOWN_NATION = "none",
+  list = [
+    "ussr",
+    "germany",
+    "usa",
+    "china",
+    "france",
+    "uk",
+    "japan",
+    "czech",
+    "sweden",
+    "poland",
+    "italy",
+  ],
+  nationById = (e) => list[e] ?? "none",
+  formatters = Object.fromEntries(Object.entries(defaultFormatters).map(([e]) => [e, (e) => e]));
+function renderString(e, t = {}) {
+  const n = parse$2(e, defaultBrackets);
+  return String(render$1(n, formatters, t));
+}
+function renderResolvedString(e, t = {}) {
+  const n = resources.resolve("strings").readOrEmpty(e);
+  return 0 === n.length ? n : renderString(n, t);
+}
+var contextInstance$1 = (0, import_react.createContext)(null),
+  positions$1 = { left: "left", right: "right", top: "top", bottom: "bottom" },
+  positionList = Object.values(positions$1),
+  verticalPositions = ["top", "bottom"],
+  oppositePositions = { top: "bottom", bottom: "top", left: "right", right: "left" };
+function isVerticalPosition(e) {
+  return verticalPositions.includes(e);
+}
+function usePopoverOptional() {
+  return (0, import_react.useContext)(contextInstance$1);
+}
+function usePopover() {
+  const e = (0, import_react.useContext)(contextInstance$1);
+  if (!e) throw new Error("usePopover must be used within a Popover");
+  return e;
+}
+var initialState = { opened: !1 };
+function usePopoverInstance(e) {
+  const [t, n] = (0, import_react.useState)(initialState),
+    r = (0, import_react.useMemo)(() => {
+      const t = observable$1.box(),
+        r = { onBeforeOpen: new Set(), onBeforeClose: new Set() },
+        a = { bounding: observable$1.box(), position: observable$1.box() };
+      function o(e) {
+        n((t) => {
+          const n = e(t);
+          return (
+            t.opened === n.opened ||
+              (n.opened ? r.onBeforeOpen.forEach((e) => e()) : r.onBeforeClose.forEach((e) => e())),
+            n
+          );
+        });
+      }
+      return {
+        id: e,
+        open: () => o((e) => ({ ...e, opened: !0 })),
+        close: () => o((e) => ({ ...e, opened: !1 })),
+        toggle: () => o((e) => ({ ...e, opened: !e.opened })),
+        subscribe: {
+          onBeforeOpen: (e) => (r.onBeforeOpen.add(e), () => r.onBeforeOpen.delete(e)),
+          onBeforeClose: (e) => (r.onBeforeClose.add(e), () => r.onBeforeClose.delete(e)),
+        },
+        portal: {
+          bounding: a.bounding,
+          setBounding: takeAction(a.bounding),
+          position: a.position,
+          setPosition: takeAction(a.position),
+        },
+        trigger: { bounding: t, setBounding: takeAction(t) },
+      };
+    }, [e]);
+  return (0, import_react.useMemo)(() => ({ ...r, ...t }), [r, t]);
+}
+var border$6 = "Popover_border_d0a76717",
+  title$1 = "Popover_title_e4a0437a",
+  subtitle = "Popover_subtitle_1c7535c8",
+  header$1 = "Popover_header_de23fc15",
+  body = "Popover_body_22163d58",
+  divider = "Popover_divider_46fe6f15",
+  decoration$1 = "Popover_decoration_134219d5",
+  close = "Popover_close_ad4a9c7b",
+  popover_module_default = {
+    border: border$6,
+    title: title$1,
+    subtitle: subtitle,
+    header: header$1,
+    body: body,
+    divider: divider,
+    decoration: decoration$1,
+    close: close,
+  },
+  Close = (0, import_react.forwardRef)(({ className: e, children: t, ...n }, r) => {
+    const a = usePopoverOptional(),
+      o = useSounds(),
+      i = useUpscale("ui_kit.close_button.icon_small", "ui_kit.close_button.icon_medium");
+    return (
+      (0, import_react.useEffect)(
+        () =>
+          onResize$1(function () {
+            a?.close();
+          }),
+        [a],
+      ),
+      (0, import_jsx_runtime.jsx)("div", {
+        ...n,
+        onClick: function (e) {
+          (n.onClick?.(e),
+            o.play("close", { target: "react-popover:close", original: e }),
+            a?.close());
+        },
+        onMouseEnter: function (e) {
+          (n.onMouseEnter?.(e),
+            o.play("mouse-enter", { target: "react-popover:close", original: e }));
+        },
+        ref: r,
+        className: clsx(popover_module_default.close, e),
+        children: t ?? (0, import_jsx_runtime.jsx)(Image$1, { path: i, width: 24, height: 24 }),
+      })
+    );
+  }),
+  OPEN_ANIMATION_DURATION = 250,
+  animationTransitionsDefault = {
+    top: "translate(0rem, 50rem) scale(0.9)",
+    bottom: "translate(0rem, -50rem) scale(0.9)",
+    left: "translate(50rem, 0rem) scale(0.9)",
+    right: "translate(-50rem, 0rem) scale(0.9)",
+  },
+  defaultPaddingsRem = { top: 0, bottom: 0, left: 0, right: 0 };
+function Portal$1({
+  children: e,
+  target: t,
+  pivot: n = 0,
+  position: r = "top",
+  paddingsRem: a = {},
+  lazy: o = !1,
+  closeByEscape: i = !0,
+  closeOnAnchorMove: s = !1,
+  onBeforePositionChange: u = noop$2,
+  freeSpaceRem: l = 8,
+  animationTransitions: c,
+  ...d
+}) {
+  const f = usePopover(),
+    p = import_react.useRef(null),
+    m = import_react.useRef(void 0),
+    [_, h] = (0, import_react.useState)(),
+    g = (0, import_react.useMemo)(
+      () => ({
+        top: remToPx$1(a.top || defaultPaddingsRem.top),
+        bottom: remToPx$1(a.bottom || defaultPaddingsRem.bottom),
+        left: remToPx$1(a.left || defaultPaddingsRem.left),
+        right: remToPx$1(a.right || defaultPaddingsRem.right),
+      }),
+      [a.bottom, a.top, a.left, a.right],
+    ),
+    b = remToPx$1(l),
+    v = (0, import_react.useMemo)(() => ({ ...animationTransitionsDefault, ...c }), [c]),
+    y = (0, import_react.useMemo)(
+      () => (t ? (document.querySelector(t) ?? document.body) : document.body),
+      [t],
+    ),
+    [x, E] = useSpring(() => ({
+      from: { opacity: 0, transform: v[r] },
+      config: { easing: easings$1.easeInOutCubic, duration: 250 },
+    }));
+  (0, import_react.useEffect)(() => {
+    m.current = void 0;
+    const e = p.current;
+    if (!e) return;
+    const t = document.querySelector(`[data-popover-trigger-id="${f.id}"]`),
+      a = e.querySelector(`[data-popover-display-id="${f.id}"]`);
+    if (!t || !a) return;
+    const o = watchResizes([t, e, document.body], ([t, a, o]) => {
+      if (!f.opened) return void h(void 0);
+      if (!1 === u(f, { callerBounding: t, containerBounding: a, bodyBounding: o })) return;
+      if (s) {
+        if (m.current && !isEqual(m.current, t)) return (E.set({ opacity: 0 }), void f.close());
+        m.current = t;
+      }
+      const i = getUpdatedPosition(r, g, t, a, o);
+      (h(i),
+        updatePosition(n, b, i, g, t, a, o, e),
+        runInAction(() => {
+          (f.trigger.setBounding(t), f.portal.setBounding(a), f.portal.setPosition(i));
+        }));
+    });
+    return (o.start(), o.stop);
+  }, [f, u, s, E, g, n, b, f.id, f.portal, f.trigger, r, f.opened]);
+  const S = (0, import_react.useCallback)(() => {
+    const e = p.current;
+    e &&
+      document.activeElement &&
+      document.activeElement instanceof HTMLElement &&
+      e.contains(document.activeElement) &&
+      document.activeElement.blur();
+  }, []);
+  ((0, import_react.useEffect)(() => f.subscribe.onBeforeClose(S), [f.subscribe, S]),
+    useHandleKeydown(i && f.opened ? keyCodes.ESCAPE : keyCodes.NONE, () => {
+      f.close();
+    }),
+    (0, import_react.useEffect)(() => {
+      if (!f.opened) return;
+      const e = p.current;
+      if (!e) return;
+      const t = e;
+      function n(e) {
+        const n = e.target;
+        if (!(n instanceof HTMLElement)) return !1;
+        const r = `[data-popover-trigger-id="${f.id}"]`,
+          a = `[data-popover-outside-click-whitelist-id="${f.id}"]`;
+        return !(
+          t === n ||
+          t.contains(n) ||
+          n.matches(r) ||
+          n.matches(a) ||
+          n.closest(r) ||
+          n.closest(a)
+        );
+      }
+      return new DisposeBuilder()
+        .add(
+          addEventListener$1(document, "click", (e) => {
+            n(e) && f.close();
+          }),
+        )
+        .add(
+          mouse$1.down(([e, t]) => {
+            if ("outside" === t) return f.close();
+            const r = e.button;
+            (r !== mouseButtons.right && r !== mouseButtons.wheel) || (n(e) && f.close());
+          }),
+        ).dispose;
+    }, [f]));
+  const w = import_react.useRef(v);
+  return (
+    (w.current = v),
+    (0, import_react.useEffect)(() => {
+      if (!_) return;
+      const e = { opacity: 0, transform: w.current[_] };
+      E.start({
+        from: f.opened ? e : void 0,
+        to: f.opened ? { opacity: 1, transform: "translate(0rem, 0rem) scale(1)" } : e,
+      });
+    }, [E, _, f.opened]),
+    !f.opened && o
+      ? null
+      : (0, import_jsx_runtime.jsx)(import_jsx_runtime.Fragment, {
+          children: import_react_dom.createPortal(
+            (0, import_jsx_runtime.jsx)(animated.div, {
+              ...d,
+              ref: p,
+              style: {
+                position: "absolute",
+                top: "0",
+                left: "0",
+                pointerEvents: x.opacity.to((e) => (1 === e ? "auto" : "none")),
+                display: x.opacity.to((e) => (0 !== e || f.opened ? "block" : "none")),
+                ...d.style,
+              },
+              children: (0, import_jsx_runtime.jsx)(animated.div, { style: x, children: e }),
+            }),
+            y,
+          ),
+        })
+  );
+}
+function getUpdatedPosition(e, t, n, r, a) {
+  return ("top" === e && n.top - r.height - t.top < 0) ||
+    ("bottom" === e && n.bottom + r.height + t.bottom > a.height) ||
+    ("left" === e && n.left - r.width - t.left < 0) ||
+    ("right" === e && n.right + r.width + t.right > a.width)
+    ? oppositePositions[e]
+    : e;
+}
+function applyTransform(e, t, n, r, a) {
+  ((e = clamp$1(n.left, a.width - r.offsetWidth - n.right, e)),
+    (t = clamp$1(n.top, a.height - r.offsetHeight - n.bottom, t)),
+    (r.style.transform = `translate(${e}px, ${t}px)`));
+}
+function updatePosition(e, t, n, r, a, o, i, s) {
+  if ("top" === n) {
+    const n = (o.width - a.width) * e;
+    applyTransform(a.left - n, a.top - o.height - t, r, s, i);
+  } else if ("bottom" === n) {
+    const n = (o.width - a.width) * e;
+    applyTransform(a.left - n, a.bottom + t, r, s, i);
+  } else if ("left" === n) {
+    const n = a.left - o.width - t,
+      u = (o.height - a.height) * e;
+    applyTransform(n, a.top - u, r, s, i);
+  } else if ("right" === n) {
+    const n = a.right + t,
+      u = (o.height - a.height) * e;
+    applyTransform(n, a.top - u, r, s, i);
+  }
+}
+var base$37 = "PopoverTip_163a336f",
+  arrow$1 = "PopoverTip_arrow_44c7d6a5",
+  glow$1 = "PopoverTip_glow_da3f9be9",
+  popover_tip_module_default = {
+    base: base$37,
+    "base__flip-left": "PopoverTip_base__flip-left_3cc0dadc",
+    "base__flip-right": "PopoverTip_base__flip-right_6a5605b6",
+    "base__flip-top": "PopoverTip_base__flip-top_6bcc69e1",
+    "base__flip-bottom": "PopoverTip_base__flip-bottom_416a1dc4",
+    arrow: arrow$1,
+    "arrow__position-top": "PopoverTip_arrow__position-top_a95d47a6",
+    "arrow__position-bottom": "PopoverTip_arrow__position-bottom_9d75ac12",
+    "arrow__position-left": "PopoverTip_arrow__position-left_ca4ced33",
+    "arrow__position-right": "PopoverTip_arrow__position-right_9dc94f7a",
+    glow: glow$1,
+  },
+  verticals = [positions$1.top, positions$1.bottom],
+  horizontals = [positions$1.left, positions$1.right],
+  rotations = { top: 180, bottom: 0, left: 90, right: -90 },
+  Tip = (0, import_react.forwardRef)(({ ...e }, t) => {
+    const n = (0, import_react.useRef)(null),
+      r = usePopoverOptional(),
+      [a, o] = (0, import_react.useState)(e.size),
+      [i, s] = (0, import_react.useState)(
+        e.position || (r && oppositePositions[r.portal.position.get()]) || "bottom",
+      ),
+      [u, l] = (0, import_react.useState)(e.offset),
+      c = useEvent((t, n, r) => {
+        let a = i;
+        (e.position || ((a = oppositePositions[r]), s(a)),
+          e.size ||
+            o(
+              isVerticalPosition(a)
+                ? `${Math.min(t.width, n.width)}px`
+                : `${Math.min(t.height, n.height)}px`,
+            ),
+          e.offset ||
+            l(
+              isVerticalPosition(a)
+                ? `${Math.max(0, t.left - n.left)}px`
+                : `${Math.max(0, t.top - n.top)}px`,
+            ));
+      });
+    return (
+      (0, import_react.useEffect)(() => {
+        if (n.current && r)
+          return autorun(() => {
+            const e = r.trigger.bounding.get(),
+              t = r.portal.bounding.get(),
+              n = r.portal.position.get();
+            e && n && t && c(e, t, n);
+          });
+      }, [r, c]),
+      (0, import_jsx_runtime.jsxs)("div", {
+        ...e,
+        ref: assignRefs([t, n]),
+        style: {
+          width: (verticals.includes(i) && a) || "1rem",
+          height: (horizontals.includes(i) && a) || "1rem",
+          top: (horizontals.includes(i) && u) || "auto",
+          bottom: "bottom" === i ? "0" : "auto",
+          left: (verticals.includes(i) && u) || "auto",
+          right: "right" === i ? "0" : "auto",
+          ...e.style,
+        },
+        className: clsx(
+          popover_tip_module_default.base,
+          e.flipped && popover_tip_module_default[`base__flipped-${i}`],
+          e.className,
+        ),
+        children: [
+          (0, import_jsx_runtime.jsx)("div", {
+            className: clsx(
+              popover_tip_module_default.arrow,
+              popover_tip_module_default[`arrow__position-${i}`],
+              e.classNames?.arrow,
+            ),
+            style: { transform: `translate(-50%, -50%) rotate(${rotations[i]}deg)` },
+          }),
+          !1 === e.noGlow &&
+            (0, import_jsx_runtime.jsx)("div", {
+              className: popover_tip_module_default.glow,
+              style: { transform: `translate(-50%, -50%) rotate(${rotations[i]}deg)` },
+            }),
+        ],
+      })
+    );
+  });
+function Trigger({ children: e }) {
+  const t = usePopover();
+  return e({ onClick: t.toggle, "data-popover-trigger-id": t.id }, t);
+}
+Tip.positions = positions$1;
+var Title = defineStyledComponent("Title", popover_module_default.title),
+  Subtitle = defineStyledComponent("Subtitle", popover_module_default.subtitle),
+  Header = defineStyledComponent("Header", popover_module_default.header),
+  Divider = defineStyledComponent("Divider", popover_module_default.divider),
+  Body = defineStyledComponent("Body", popover_module_default.body),
+  Decoration$1 = defineStyledComponent("Decoration", popover_module_default.decoration),
+  Display = (0, import_react.forwardRef)((e, t) => {
+    const n = usePopoverOptional();
+    return (0, import_jsx_runtime.jsxs)(Decoration$1, {
+      ...e,
+      ref: t,
+      "data-popover-display-id": n?.id,
+      children: [
+        (0, import_jsx_runtime.jsx)("div", { className: popover_module_default.border }),
+        e.children,
+      ],
+    });
+  });
+function Popover(e) {
+  const t = (0, import_react.useId)();
+  return (0, import_jsx_runtime.jsx)(contextInstance$1.Provider, {
+    value: usePopoverInstance(e.id ?? t),
+    children: e.children,
+  });
+}
+((Popover.Close = Close),
+  (Popover.Title = Title),
+  (Popover.Subtitle = Subtitle),
+  (Popover.Header = Header),
+  (Popover.Divider = Divider),
+  (Popover.Body = Body),
+  (Popover.Tip = Tip),
+  (Popover.Display = Display),
+  (Popover.use = usePopover),
+  (Popover.Portal = Portal$1),
+  (Popover.Trigger = Trigger));
+var getFromCallStack = (e = 1) => {
+    const t = new Error().stack;
+    let n,
+      r = R.invalid("resId"),
+      a = "";
+    return (
+      t &&
+        ((a = t.match(/(coui:\/\/[^\s]+\.js)/)?.[0] || ""),
+        (n = t.split("\n")[e].split(".js")[0].split("/").pop() || ""),
+        window.__feature &&
+          window.__feature !== n &&
+          window.subViews[n] &&
+          (r = window.subViews[n].id)),
+      { callerUrl: a, caller: n, stack: t, resId: r }
+    );
+  },
+  SHOW_DELAY_MIN = 100,
   SHOW_DELAY_DEFAULT = 400;
 function getViewEventArguments(e) {
   return Object.entries(e || {}).map(([e, t]) => {
@@ -28070,7 +28587,7 @@ var handleViewEvent = (e, t, n = {}, r = 0) => {
       ...n,
     });
   },
-  Tooltip$2 = ({
+  Tooltip$1 = ({
     children: e,
     contentId: t,
     args: n,
@@ -28182,7 +28699,7 @@ var handleViewEvent = (e, t, n = {}, r = 0) => {
       for (const t in e) void 0 === e[t] && delete e[t];
       return e;
     }, [a, t, n, r, o]);
-    return (0, import_jsx_runtime.jsx)(Tooltip$2, {
+    return (0, import_jsx_runtime.jsx)(Tooltip$1, {
       contentId: getTooltipContentId(o?.hasHtmlContent),
       decoratorId: R.views.common.tooltip_window.tooltip_window.TooltipWindow("resId"),
       args: s,
@@ -28190,26 +28707,26 @@ var handleViewEvent = (e, t, n = {}, r = 0) => {
       children: e,
     });
   },
-  background$7 = "Checkbox_background_ae1fc797",
+  background$6 = "Checkbox_background_ae1fc797",
   border$5 = "Checkbox_border_e1946121",
   overlay$3 = "Checkbox_overlay_de55e0a5",
-  base$41 = "Checkbox_e00b9a0",
+  base$36 = "Checkbox_e00b9a0",
   base__enabled = "Checkbox_base__enabled_5bfdfae9",
   label$2 = "Checkbox_label_58a00a56",
-  base__small$7 = "Checkbox_base__small_70ef629e",
-  base__medium$5 = "Checkbox_base__medium_70ef629e",
+  base__small$6 = "Checkbox_base__small_70ef629e",
+  base__medium$4 = "Checkbox_base__medium_70ef629e",
   base__checked = "Checkbox_base__checked_70ef629e",
   checkIcon = "Checkbox_checkIcon_968885f3",
   check = "Checkbox_check_8341731a",
   checkbox_module_default = {
-    background: background$7,
+    background: background$6,
     border: border$5,
     overlay: overlay$3,
-    base: base$41,
+    base: base$36,
     base__enabled: base__enabled,
     label: label$2,
-    base__small: base__small$7,
-    base__medium: base__medium$5,
+    base__small: base__small$6,
+    base__medium: base__medium$4,
     base__checked: base__checked,
     checkIcon: checkIcon,
     check: check,
@@ -28233,12 +28750,12 @@ var handleViewEvent = (e, t, n = {}, r = 0) => {
       ],
     });
   }),
-  sizes$11 = { medium: "medium", small: "small" },
-  Base$17 = defineStyledComponent("Checkbox", checkbox_module_default.base, {
+  sizes$10 = { medium: "medium", small: "small" },
+  Base$15 = defineStyledComponent("Checkbox", checkbox_module_default.base, {
     variants: {
       size: {
-        [sizes$11.small]: checkbox_module_default.base__small,
-        [sizes$11.medium]: checkbox_module_default.base__medium,
+        [sizes$10.small]: checkbox_module_default.base__small,
+        [sizes$10.medium]: checkbox_module_default.base__medium,
       },
       checked: { true: checkbox_module_default.base__checked },
       state: { enabled: checkbox_module_default.base__enabled },
@@ -28247,7 +28764,7 @@ var handleViewEvent = (e, t, n = {}, r = 0) => {
   HeadlessCheckbox = (0, import_react.forwardRef)(function (
     {
       checked: e,
-      size: t = sizes$11.medium,
+      size: t = sizes$10.medium,
       disabled: n = !1,
       children: r,
       onMouseEnter: a,
@@ -28258,17 +28775,17 @@ var handleViewEvent = (e, t, n = {}, r = 0) => {
     u,
   ) {
     const l = useSounds();
-    return (0, import_jsx_runtime.jsx)(Base$17, {
+    return (0, import_jsx_runtime.jsx)(Base$15, {
       ...s,
       ref: u,
       size: t,
       checked: e,
       state: n ? void 0 : "enabled",
       onMouseEnter: function (e) {
-        (l.play("mouse-enter", { target: Base$17.displayName, original: e }), a?.(e));
+        (l.play("mouse-enter", { target: Base$15.displayName, original: e }), a?.(e));
       },
       onClick: function (t) {
-        (l.play("click", { target: Base$17.displayName, original: t }), o?.(t), i(!e));
+        (l.play("click", { target: Base$15.displayName, original: t }), o?.(t), i(!e));
       },
       children: r,
     });
@@ -28299,119 +28816,7 @@ var Checkbox = (0, import_react.forwardRef)(function (
       ],
     });
   }),
-  TYPE_PRESTIGE = "prestige",
-  directions$1 = { left: "left", right: "right" },
-  lengths = { short: "short", medium: "medium", long: "long" },
-  iconLength = (e) => (e < 10 ? lengths.short : e < 100 ? lengths.medium : lengths.long),
-  icon$9 = (e, t, n) => ("prestige" === t ? TYPE_PRESTIGE : `${t}.${iconLength(e)}.c_${n}`),
-  base$40 = "VehiclePrestigeLevel_a750cce",
-  icon$8 = "VehiclePrestigeLevel_icon_ef024cc3",
-  base__left$1 = "VehiclePrestigeLevel_base__left_4426b46c",
-  level$1 = "VehiclePrestigeLevel_level_10f410ba",
-  level__short = "VehiclePrestigeLevel_level__short_d1939fb1",
-  base__right$1 = "VehiclePrestigeLevel_base__right_4426b46c",
-  level__medium = "VehiclePrestigeLevel_level__medium_90aed80f",
-  level__long = "VehiclePrestigeLevel_level__long_26625167",
-  base__iron = "VehiclePrestigeLevel_base__iron_4426b46c",
-  base__bronze = "VehiclePrestigeLevel_base__bronze_4426b46c",
-  base__silver = "VehiclePrestigeLevel_base__silver_4426b46c",
-  base__gold = "VehiclePrestigeLevel_base__gold_4426b46c",
-  base__enamel = "VehiclePrestigeLevel_base__enamel_4426b46c",
-  vehicle_prestige_level_module_default = {
-    base: base$40,
-    icon: icon$8,
-    base__left: base__left$1,
-    level: level$1,
-    level__short: level__short,
-    base__right: base__right$1,
-    level__medium: level__medium,
-    level__long: level__long,
-    base__iron: base__iron,
-    base__bronze: base__bronze,
-    base__silver: base__silver,
-    base__gold: base__gold,
-    base__enamel: base__enamel,
-  };
-function PrestigeLevel({ level: e, grade: t, type: n, direction: r, classNames: a, ...o }) {
-  return e < 1 || "undefined" === n
-    ? null
-    : (0, import_jsx_runtime.jsxs)("div", {
-        ...o,
-        className: clsx(
-          vehicle_prestige_level_module_default.base,
-          vehicle_prestige_level_module_default[`base__${n}`],
-          vehicle_prestige_level_module_default[`base__${r}`],
-          o.className,
-          a?.base,
-        ),
-        children: [
-          (0, import_jsx_runtime.jsx)(Image$1, {
-            path: `prestige.tab.${icon$9(e, n, t)}`,
-            className: clsx(vehicle_prestige_level_module_default.icon, a?.icon),
-          }),
-          "prestige" !== n &&
-            (0, import_jsx_runtime.jsx)("div", {
-              className: clsx(
-                vehicle_prestige_level_module_default.level,
-                vehicle_prestige_level_module_default[`level__${iconLength(e)}`],
-                a?.level,
-              ),
-              children: e,
-            }),
-        ],
-      });
-}
-PrestigeLevel.direction = directions$1;
-var base$39 = "VehicleRole_e70537d3",
-  icon__x16x16$1 = "VehicleRole_icon__x16x16_f444f190",
-  icon__x24x24$1 = "VehicleRole_icon__x24x24_cc02d077",
-  icon__x32x32$1 = "VehicleRole_icon__x32x32_2180a099",
-  icon__x48x48$1 = "VehicleRole_icon__x48x48_2a01e86c",
-  vehicle_role_module_default = {
-    base: base$39,
-    icon__x16x16: icon__x16x16$1,
-    icon__x24x24: icon__x24x24$1,
-    icon__x32x32: icon__x32x32$1,
-    icon__x48x48: icon__x48x48$1,
-  },
-  sizes$10 = { x16x16: "x16x16", x24x24: "x24x24", x32x32: "x32x32", x48x48: "x48x48" },
-  images$2 = resources.resolve("images"),
-  VehicleRole = (0, import_react.forwardRef)(function (
-    { roleKey: e, size: t = sizes$10.x24x24, classNames: n, ...r },
-    a,
-  ) {
-    const o = useUpscale(t, sizes$10.x32x32);
-    return (0, import_jsx_runtime.jsx)("div", {
-      ...r,
-      ref: a,
-      className: clsx(vehicle_role_module_default.base, n?.base),
-      children: (0, import_jsx_runtime.jsx)("img", {
-        className: clsx(vehicle_role_module_default[`icon__${t}`], n?.icon),
-        src: images$2.readOrEmpty(`vehicleRoles.${o}.${e}`),
-      }),
-    });
-  });
-VehicleRole.sizes = sizes$10;
-var base$38 = "VehicleInfo_1732f1f0",
-  name = "VehicleInfo_name_3989ca04",
-  name__premium = "VehicleInfo_name__premium_258b3b93",
-  vehicle_info_module_default = { base: base$38, name: name, name__premium: name__premium },
-  VehicleName = defineStyledComponent("VehicleName", vehicle_info_module_default.name, {
-    variants: { premium: { true: vehicle_info_module_default.name__premium } },
-  }),
-  VehicleInfo = (0, import_react.forwardRef)(function (e, t) {
-    return (0, import_jsx_runtime.jsx)("div", {
-      ...e,
-      ref: t,
-      className: clsx(vehicle_info_module_default.base, e.className),
-    });
-  });
-((VehicleInfo.Prestige = PrestigeLevel),
-  (VehicleInfo.Level = VehicleLevel),
-  (VehicleInfo.Type = VehicleType),
-  (VehicleInfo.Name = VehicleName),
-  (VehicleInfo.Role = VehicleRole));
-var require_react_jsx_dev_runtime_production = __commonJSMin((e) => {}),
+  require_react_jsx_dev_runtime_production = __commonJSMin((e) => {}),
   require_jsx_dev_runtime = __commonJSMin((e, t) => {
     t.exports = require_react_jsx_dev_runtime_production();
   }),
@@ -28435,7 +28840,7 @@ var require_react_jsx_dev_runtime_production = __commonJSMin((e) => {}),
     children: () => children,
     createComponent: () => createComponent,
     createComputed: () => createComputed,
-    createContext: () => createContext$10,
+    createContext: () => createContext$9,
     createDeferred: () => createDeferred,
     createEffect: () => createEffect,
     createMemo: () => createMemo,
@@ -28469,7 +28874,7 @@ var require_react_jsx_dev_runtime_production = __commonJSMin((e) => {}),
     splitProps: () => splitProps,
     startTransition: () => startTransition,
     untrack: () => untrack,
-    useContext: () => useContext$10,
+    useContext: () => useContext$9,
     useTransition: () => useTransition,
   }),
   taskIdCounter = 1,
@@ -28660,7 +29065,7 @@ function createRenderEffect(e, t, n) {
 function createEffect(e, t, n) {
   runEffects = runUserEffects;
   const r = createComputation(e, t, !1, STALE),
-    a = SuspenseContext && useContext$10(SuspenseContext);
+    a = SuspenseContext && useContext$9(SuspenseContext);
   (a && (r.suspense = a),
     (n && n.render) || (r.user = !0),
     Effects ? Effects.push(r) : updateComputation(r));
@@ -28675,7 +29080,7 @@ function createReaction(e, t) {
       !1,
       0,
     ),
-    a = SuspenseContext && useContext$10(SuspenseContext);
+    a = SuspenseContext && useContext$9(SuspenseContext);
   return (
     a && (r.suspense = a),
     (r.user = !0),
@@ -28742,7 +29147,7 @@ function createResource(e, t, n) {
     }, !1);
   }
   function w() {
-    const e = SuspenseContext && useContext$10(SuspenseContext),
+    const e = SuspenseContext && useContext$9(SuspenseContext),
       t = m(),
       n = h();
     if (void 0 !== n && !i) throw n;
@@ -28985,11 +29390,11 @@ function useTransition() {
 function resumeEffects(e) {
   (Effects.push.apply(Effects, e), (e.length = 0));
 }
-function createContext$10(e, t) {
+function createContext$9(e, t) {
   const n = Symbol("context");
   return { id: n, Provider: createProvider(n), defaultValue: e };
 }
-function useContext$10(e) {
+function useContext$9(e) {
   let t;
   return Owner && Owner.context && void 0 !== (t = Owner.context[e.id]) ? t : e.defaultValue;
 }
@@ -29005,7 +29410,7 @@ function children(e) {
   );
 }
 function getSuspenseContext() {
-  return SuspenseContext || (SuspenseContext = createContext$10());
+  return SuspenseContext || (SuspenseContext = createContext$9());
 }
 function enableExternalSource(e, t = (e) => e()) {
   if (ExternalSourceConfig) {
@@ -29845,11 +30250,11 @@ function ErrorBoundary(e) {
 }
 var suspenseListEquals = (e, t) =>
     e.showContent === t.showContent && e.showFallback === t.showFallback,
-  SuspenseListContext = createContext$10();
+  SuspenseListContext = createContext$9();
 function SuspenseList(e) {
   let t,
     [n, r] = createSignal(() => ({ inFallback: !1 }));
-  const a = useContext$10(SuspenseListContext),
+  const a = useContext$9(SuspenseListContext),
     [o, i] = createSignal([]);
   a && (t = a.register(createMemo(() => n()().inFallback)));
   const s = createMemo(
@@ -29940,7 +30345,7 @@ function Suspense(e) {
         ));
     }
   }
-  const f = useContext$10(SuspenseListContext);
+  const f = useContext$9(SuspenseListContext);
   let p;
   return (
     f && (t = f.register(c.inFallback)),
@@ -32210,8 +32615,8 @@ function injectGFPlugins() {
       }),
       (injected = !0));
 }
-var base$37 = "AnimatedDetails_c70d3863",
-  animated_details_module_default = { base: base$37 },
+var base$35 = "AnimatedDetails_c70d3863",
+  animated_details_module_default = { base: base$35 },
   AnimatedDetails = (0, import_react.forwardRef)(function (
     { opened: e, children: t, className: n, animationSettings: r = {}, ...a },
     o,
@@ -32255,9 +32660,9 @@ var base$37 = "AnimatedDetails_c70d3863",
       })
     );
   }),
-  Context$2 = (0, import_react.createContext)(void 0);
+  Context$1 = (0, import_react.createContext)(void 0);
 function useAccordion() {
-  const e = (0, import_react.useContext)(Context$2);
+  const e = (0, import_react.useContext)(Context$1);
   if (!e) throw new Error("useAccordion should have Accordion provider");
   return e;
 }
@@ -32297,12 +32702,12 @@ var arrow = "Arrow_f1570a91",
     });
   }),
   headerWrapper = "Summary_headerWrapper_d7c7115",
-  background$6 = "Summary_background_48ba2ab7",
+  background$5 = "Summary_background_48ba2ab7",
   background__scrollable = "Summary_background__scrollable_a41402ee",
   header = "Summary_header_789c868e",
   summary_module_default = {
     headerWrapper: headerWrapper,
-    background: background$6,
+    background: background$5,
     background__scrollable: background__scrollable,
     header: header,
   },
@@ -32329,10 +32734,10 @@ var arrow = "Arrow_f1570a91",
       ],
     });
   }),
-  base$36 = "Accordion_2b56632",
-  accordion_module_default = { base: base$36 },
+  base$34 = "Accordion_2b56632",
+  accordion_module_default = { base: base$34 },
   Accordion = (0, import_react.forwardRef)(function ({ opened: e, ...t }, n) {
-    return (0, import_jsx_runtime.jsx)(Context$2.Provider, {
+    return (0, import_jsx_runtime.jsx)(Context$1.Provider, {
       value: { opened: e },
       children: (0, import_jsx_runtime.jsx)("div", {
         ...t,
@@ -32428,7 +32833,7 @@ function createTooltipComponent(e, t) {
   }
   return ((n.displayName = t), n);
 }
-var Tooltip$1 = createTooltipComponent(useTooltip, "Tooltip"),
+var Tooltip = createTooltipComponent(useTooltip, "Tooltip"),
   SimpleTooltip = createTooltipComponent(useSimpleTooltip, "SimpleTooltip"),
   ParamTooltip = createTooltipComponent(useParamTooltipApadter, "ParamsTooltip"),
   WulfTooltip = createTooltipComponent(useWulfTooltipAdapter, "WulfTooltip"),
@@ -32500,7 +32905,7 @@ function useCardsWrapperContextOptional() {
   return (0, import_react.useContext)(CardsWrapperContext);
 }
 var CardsWrapperContextProvider = CardsWrapperContext.Provider,
-  base$35 = "Content_8eaaf71a",
+  base$33 = "Content_8eaaf71a",
   content$10 = "Content_ab8563af",
   disabledOverlay$2 = "Content_disabledOverlay_af87c441",
   base__multiple = "Content_base__multiple_da09528a",
@@ -32510,7 +32915,7 @@ var CardsWrapperContextProvider = CardsWrapperContext.Provider,
   base__selected$1 = "Content_base__selected_da09528a",
   multipleCorner = "Content_multipleCorner_151c26ee",
   content_module_default = {
-    base: base$35,
+    base: base$33,
     content: content$10,
     disabledOverlay: disabledOverlay$2,
     base__multiple: base__multiple,
@@ -32521,7 +32926,7 @@ var CardsWrapperContextProvider = CardsWrapperContext.Provider,
     multipleCorner: multipleCorner,
   },
   MULTIPLE_CORNER_SIZE = 20,
-  Base$16 = defineStyledComponent("Content", content_module_default.base, {
+  Base$14 = defineStyledComponent("Content", content_module_default.base, {
     variants: {
       multiple: { true: content_module_default.base__multiple },
       selected: { true: content_module_default.base__selected },
@@ -32548,7 +32953,7 @@ var CardsWrapperContextProvider = CardsWrapperContext.Provider,
             }
           });
       }),
-      (0, import_jsx_runtime.jsxs)(Base$16, {
+      (0, import_jsx_runtime.jsxs)(Base$14, {
         multiple: r.multiple,
         selected: r.selected,
         hover: r.hover,
@@ -32573,7 +32978,7 @@ var CardsWrapperContextProvider = CardsWrapperContext.Provider,
       })
     );
   },
-  base$34 = "Status_68bd9bc6",
+  base$32 = "Status_68bd9bc6",
   icon$7 = "Status_icon_cef4536",
   base__done = "Status_base__done_35b9a31c",
   base__doneSmall = "Status_base__doneSmall_35b9a31c",
@@ -32586,7 +32991,7 @@ var CardsWrapperContextProvider = CardsWrapperContext.Provider,
   blur = "Status_blur_5675b854",
   glowBig = "Status_glowBig_5954041c",
   status_module_default = {
-    base: base$34,
+    base: base$32,
     icon: icon$7,
     base__done: base__done,
     base__doneSmall: base__doneSmall,
@@ -32600,7 +33005,7 @@ var CardsWrapperContextProvider = CardsWrapperContext.Provider,
     glowBig: glowBig,
   },
   strings$1 = resources.resolve("strings"),
-  Base$15 = defineStyledComponent("Status", status_module_default.base, {
+  Base$13 = defineStyledComponent("Status", status_module_default.base, {
     variants: {
       status: {
         done: status_module_default.base__done,
@@ -32653,7 +33058,7 @@ var CardsWrapperContextProvider = CardsWrapperContext.Provider,
       ],
     });
   },
-  base$33 = "Card_f0963ece",
+  base$31 = "Card_f0963ece",
   base__wrapped = "Card_base__wrapped_c6eb8737",
   base__disableMouse = "Card_base__disableMouse_5cd80216",
   base__hover = "Card_base__hover_f4c22d1c",
@@ -32666,7 +33071,7 @@ var CardsWrapperContextProvider = CardsWrapperContext.Provider,
   base__selectedHover = "Card_base__selectedHover_f4c22d1c",
   centerBorder = "Card_centerBorder_8a0f28ae",
   card_module_default = {
-    base: base$33,
+    base: base$31,
     base__wrapped: base__wrapped,
     base__disableMouse: base__disableMouse,
     base__hover: base__hover,
@@ -32679,7 +33084,7 @@ var CardsWrapperContextProvider = CardsWrapperContext.Provider,
     base__selectedHover: base__selectedHover,
     centerBorder: centerBorder,
   },
-  Base$14 = defineStyledComponent("Card", card_module_default.base, {
+  Base$12 = defineStyledComponent("Card", card_module_default.base, {
     variants: {
       active: { true: card_module_default.base__active },
       selected: { true: card_module_default.base__selected },
@@ -32712,7 +33117,7 @@ var CardsWrapperContextProvider = CardsWrapperContext.Provider,
       _ = useSounds(),
       h = useCardsWrapperContextOptional(),
       g = a || u;
-    return (0, import_jsx_runtime.jsx)(Base$14, {
+    return (0, import_jsx_runtime.jsx)(Base$12, {
       ...d,
       ref: f,
       hover: p,
@@ -32946,17 +33351,17 @@ var Lines = (0, import_react.memo)(
       );
     },
   ),
-  base$32 = "CardsWrapper_3b6cc4f6",
+  base$30 = "CardsWrapper_3b6cc4f6",
   card = "CardsWrapper_card_c7fc9ee7",
   centerBorderCommon = "CardsWrapper_centerBorderCommon_b4b27a11",
   outerBorderCommon = "CardsWrapper_outerBorderCommon_f4887371",
   cards_wrapper_module_default = {
-    base: base$32,
+    base: base$30,
     card: card,
     centerBorderCommon: centerBorderCommon,
     outerBorderCommon: outerBorderCommon,
   },
-  Base$13 = defineStyledComponent("CardsWrapper", cards_wrapper_module_default.base),
+  Base$11 = defineStyledComponent("CardsWrapper", cards_wrapper_module_default.base),
   CardsWrapper = (0, import_react.forwardRef)(function (
     {
       children: e,
@@ -32995,7 +33400,7 @@ var Lines = (0, import_react.memo)(
         (0, import_react.useCallback)(() => f(), [f]),
       ));
     const p = (0, import_react.useMemo)(() => ({ recalculate: f, enabled: a }), [f, a]);
-    return (0, import_jsx_runtime.jsx)(Base$13, {
+    return (0, import_jsx_runtime.jsx)(Base$11, {
       ...i,
       ref: l,
       children: (0, import_jsx_runtime.jsxs)("div", {
@@ -33033,10 +33438,10 @@ var Lines = (0, import_react.memo)(
     }),
   ),
   statusTypes = { done: "done", locked: "locked", alert: "alert" },
-  base$31 = "Discount_bbbebfd",
+  base$29 = "Discount_bbbebfd",
   percent = "Discount_percent_b7ab402",
   discount_module_default = {
-    base: base$31,
+    base: base$29,
     "base__color-red": "Discount_base__color-red_ce40ab53",
     "base__color-blue": "Discount_base__color-blue_29162735",
     "base__size-medium": "Discount_base__size-medium_50e2ae9a",
@@ -33227,10 +33632,10 @@ function List(e) {
     : (0, import_jsx_runtime.jsx)(VerticalList, { ...e });
 }
 List.displayName = "VirtualList";
-var base$30 = "ScrollVelocityGuardContent_6b5de46d",
+var base$28 = "ScrollVelocityGuardContent_6b5de46d",
   base__disableInteractivity = "ScrollVelocityGuardContent_base__disableInteractivity_e6c30513",
   scroll_velocity_guard_content_module_default = {
-    base: base$30,
+    base: base$28,
     base__disableInteractivity: base__disableInteractivity,
   },
   DEFAULT_VELOCITY_LIMITATION = 1;
@@ -33288,7 +33693,7 @@ var ErrorHandler = class extends import_react.Component {
     base__x380x304: base__x380x304,
   },
   sizes$8 = { x120x96: "x120x96", x190x152: "x190x152", x380x304: "x380x304" },
-  Base$12 = defineStyledComponent("VehicleImage", {
+  Base$10 = defineStyledComponent("VehicleImage", {
     element: Image$1,
     className: vehicle_image_module_default.base,
     cva: {
@@ -33302,7 +33707,7 @@ var ErrorHandler = class extends import_react.Component {
     },
   });
 function UnknownVehicleImage({ size: e = sizes$8.x380x304, ...t }) {
-  return (0, import_jsx_runtime.jsx)(Base$12, { ...t, size: e, path: `vehicle.${e}.tank_empty` });
+  return (0, import_jsx_runtime.jsx)(Base$10, { ...t, size: e, path: `vehicle.${e}.tank_empty` });
 }
 var VehicleImage = (0, import_react.forwardRef)(function (
   { size: e = sizes$8.x380x304, name: t, width: n, height: r, className: a, ...o },
@@ -33311,7 +33716,7 @@ var VehicleImage = (0, import_react.forwardRef)(function (
   const s = resources.resolve("images"),
     u = `vehicle.${e}.${getVehicleImageKey(t)}`;
   return s.has(u)
-    ? (0, import_jsx_runtime.jsx)(Base$12, {
+    ? (0, import_jsx_runtime.jsx)(Base$10, {
         ...o,
         ref: i,
         size: e,
@@ -33351,17 +33756,17 @@ function useCalculateLeftTime(e) {
         : hours(0);
 }
 ((VehicleImage.UnknownVehicleImage = UnknownVehicleImage), (VehicleImage.size = sizes$8));
-var base$29 = "IconCounter_33c660e9",
-  icon_counter_module_default = { base: base$29 };
+var base$27 = "IconCounter_33c660e9",
+  icon_counter_module_default = { base: base$27 };
 function IconCounter({ className: e }) {
   return (0, import_jsx_runtime.jsx)("div", {
     className: clsx(icon_counter_module_default.base, e),
   });
 }
-var base$28 = "ShortCounter_d2d7b370",
+var base$26 = "ShortCounter_d2d7b370",
   text = "ShortCounter_text_ecf2e742",
   count = "ShortCounter_count_d7a74fd8",
-  short_counter_module_default = { base: base$28, text: text, count: count },
+  short_counter_module_default = { base: base$26, text: text, count: count },
   ShortCounter = (0, import_react.forwardRef)(function (
     { time: e, wins: t, battles: n, classNames: r, ...a },
     o,
@@ -33403,130 +33808,6 @@ var base$28 = "ShortCounter_d2d7b370",
   RentalCounter = (0, import_react.forwardRef)(function ({ className: e, ...t }, n) {
     return (0, import_jsx_runtime.jsx)("div", { ...t, ref: n, className: e });
   });
-RentalCounter.ShortCounter = ShortCounter;
-var LEARNING_STATE = "learning",
-  LEARNED_STATE = "learned",
-  IRRELEVANT_STATE = "irrelevant",
-  roles = {
-    commander: "commander",
-    driver: "driver",
-    gunner: "gunner",
-    loader: "loader",
-    radioman: "radioman",
-  },
-  perkStates = {
-    new: "new",
-    learning: LEARNING_STATE,
-    learned: LEARNED_STATE,
-    irrelevant: IRRELEVANT_STATE,
-  },
-  newPerk = { name: "newPerk", state: perkStates.new },
-  PerkSchema = object({
-    name: string(),
-    state: union(Object.values(perkStates).map((e) => literal(e))),
-  }),
-  BonusSkillsModelSchema = object({
-    role: string(),
-    newCount: number(),
-    trainingProgress: number(),
-    skills: array(PerkSchema),
-  }),
-  newPerkSchema = object({ name: literal("newPerk"), state: literal(perkStates.new) }),
-  BonusPerkSchema = object({
-    role: string(),
-    newCount: number(),
-    trainingProgress: number(),
-    skills: array(PerkSchema),
-  }),
-  LearnedSkillsSchema = object({ level: number(), amount: number() }),
-  TankmanVehicleBonusSchema = object({
-    equipment: number(),
-    brotherhood: number(),
-    optionalDevices: number(),
-    commander: number(),
-    battleBooster: number(),
-  }),
-  VehicleBonusDetailSchema = object({ name: string(), type: string(), bonus: number() }),
-  NativeVehicleSchema = object({
-    shortName: string(),
-    type: string(),
-    tier: number(),
-    nation: string(),
-  }),
-  TankmanSchema = object({
-    id: number(),
-    level: number(),
-    maxLevelAchieved: boolean(),
-    crewSkinId: string(),
-    customizedSkin: boolean(),
-    newPerksCount: number(),
-    newBonusPerksCount: number(),
-    trainingProgress: number(),
-    quickTraining: boolean(),
-    perks: array(PerkSchema),
-    bonusPerks: array(BonusPerkSchema),
-    role: string(),
-    fullName: string(),
-    tankmanSuitable: boolean(),
-    insideNativeTank: boolean(),
-    replaceLocked: boolean(),
-    nativeVehicle: NativeVehicleSchema,
-    skillsEfficiency: LearnedSkillsSchema,
-    currentVehicleSkillsEfficiency: number(),
-    vehicleBonus: TankmanVehicleBonusSchema,
-    vehicleBonusDetails: array(VehicleBonusDetailSchema),
-  });
-function fromVehicleBonusModel(e) {
-  return {
-    equipment: e.equipment,
-    brotherhood: e.brotherhood,
-    optionalDevices: e.optDevices,
-    commander: e.commander,
-    battleBooster: e.battleBooster,
-  };
-}
-function fromNativeVehicleModel(e) {
-  return { shortName: e.shortName, nation: e.nation, type: e.type, tier: e.tier };
-}
-function fromPerkModel(e) {
-  return { name: e.name, state: e.state };
-}
-function fromBonusPerkModel(e) {
-  return {
-    role: e.role,
-    newCount: e.newCount,
-    trainingProgress: e.trainingProgress,
-    skills: map$1(e.skills, fromPerkModel),
-  };
-}
-function fromVehicleBonusDetailModel(e) {
-  return { name: e.name, type: e.type, bonus: e.bonus };
-}
-function fromModel(e) {
-  return {
-    id: e.id,
-    level: e.level,
-    maxLevelAchieved: e.maxLevelAchieved,
-    crewSkinId: e.crewSkinId,
-    customizedSkin: e.customizedSkin,
-    newPerksCount: e.newPerksCount,
-    newBonusPerksCount: e.newBonusPerksCount,
-    trainingProgress: e.trainingProgress,
-    quickTraining: e.quickTraining,
-    perks: map$1(e.perks, fromPerkModel),
-    bonusPerks: map$1(e.bonusSkills, fromBonusPerkModel),
-    fullName: e.fullName,
-    role: e.role,
-    tankmanSuitable: e.tankmanSuitable,
-    insideNativeTank: e.isInNativeTank,
-    replaceLocked: e.lockedByVehicle,
-    nativeVehicle: fromNativeVehicleModel(e.nativeVehicle),
-    skillsEfficiency: { level: e.skillsEfficiency, amount: e.skillsEfficiencyXP },
-    currentVehicleSkillsEfficiency: e.currentVehicleSkillsEfficiency,
-    vehicleBonus: fromVehicleBonusModel(e.vehicleBonus),
-    vehicleBonusDetails: map$1(e.vehicleBonusDetails, fromVehicleBonusDetailModel),
-  };
-}
 function Sprite(e) {
   const t = e.sprite.frames[e.icon]?.frame;
   return t
@@ -33546,6 +33827,7 @@ function useHoverState(e) {
   const [t, n] = (0, import_react.useState)(!1);
   return [t ? `${e}_hover` : e, n];
 }
+RentalCounter.ShortCounter = ShortCounter;
 var states = { default: "default", alert: "alert", error: "error", done: "done" },
   messageTypes = { alert: "alert", error: "error" },
   types$2 = {
@@ -33921,30 +34203,30 @@ var Input = (0, import_react.forwardRef)(function (
   (Input.ClearButton = ClearButton));
 var toggleThemes = { primary: "primary", custom: "custom" },
   toggleSizes = { extraSmall: "extraSmall", small: "small", medium: "medium" },
-  base$27 = "Toggle_cdf77db0",
+  base$25 = "Toggle_cdf77db0",
   base__fullSizeContent = "Toggle_base__fullSizeContent_1b52d9ec",
   base__activated = "Toggle_base__activated_d584e080",
   base__disabled$4 = "Toggle_base__disabled_b564a69b",
-  background$5 = "Toggle_background_78cd67c0",
+  background$4 = "Toggle_background_78cd67c0",
   border$4 = "Toggle_border_3d0d0d39",
   bulb = "Toggle_bulb_fe6d0fba",
   overlay$2 = "Toggle_overlay_e2999686",
   content$8 = "Toggle_content_17eff4d2",
   toggle_module_default = {
-    base: base$27,
+    base: base$25,
     "base__size-small": "Toggle_base__size-small_b76142a1",
     "base__size-medium": "Toggle_base__size-medium_a0d408f5",
     base__fullSizeContent: base__fullSizeContent,
     "base__theme-primary": "Toggle_base__theme-primary_3e3de333",
     base__activated: base__activated,
     base__disabled: base__disabled$4,
-    background: background$5,
+    background: background$4,
     border: border$4,
     bulb: bulb,
     overlay: overlay$2,
     content: content$8,
   },
-  Base$11 = defineStyledComponent("Toggle", toggle_module_default.base, {
+  Base$9 = defineStyledComponent("Toggle", toggle_module_default.base, {
     variants: {
       theme: {
         [toggleThemes.primary]: toggle_module_default["base__theme-primary"],
@@ -33962,14 +34244,14 @@ var toggleThemes = { primary: "primary", custom: "custom" },
   }),
   ToggleBase = (0, import_react.forwardRef)(function (e, t) {
     const n = useSounds();
-    return (0, import_jsx_runtime.jsx)(Base$11, {
+    return (0, import_jsx_runtime.jsx)(Base$9, {
       ...e,
       ref: t,
       onMouseEnter: function (t) {
-        (n.play("mouse-enter", { target: Base$11.displayName, original: t }), e.onMouseEnter?.(t));
+        (n.play("mouse-enter", { target: Base$9.displayName, original: t }), e.onMouseEnter?.(t));
       },
       onClick: function (t) {
-        (n.play("click", { target: Base$11.displayName, original: t }), e.onClick?.(t));
+        (n.play("click", { target: Base$9.displayName, original: t }), e.onClick?.(t));
       },
       children: e.children,
     });
@@ -34302,18 +34584,18 @@ function useKeyButtonContext() {
   if (!e) throw new Error("useKeyButtonContext must be used within KeyButtonContext");
   return e;
 }
-var background$4 = "KeyButton_background_8a852f95",
+var background$3 = "KeyButton_background_8a852f95",
   border$3 = "KeyButton_border_b1c50f01",
-  base$26 = "KeyButton_8fd343f8",
+  base$24 = "KeyButton_8fd343f8",
   content$7 = "KeyButton_content_3ab1d990",
   key_button_module_default = {
-    background: background$4,
+    background: background$3,
     border: border$3,
-    base: base$26,
+    base: base$24,
     content: content$7,
   },
   StyledBase = defineStyledComponent("KeyButton", key_button_module_default.base);
-function Base$10({ children: e, onClick: t, onMouseEnter: n, ...r }) {
+function Base$8({ children: e, onClick: t, onMouseEnter: n, ...r }) {
   const a = useSounds(),
     { soundTarget: o, silent: i } = useKeyButtonContext();
   return (0, import_jsx_runtime.jsx)(StyledBase, {
@@ -34373,7 +34655,7 @@ var KeyButton = function ({
     silent: n,
     idle: r,
     soundTarget: a,
-    children: (0, import_jsx_runtime.jsxs)(Base$10, {
+    children: (0, import_jsx_runtime.jsxs)(Base$8, {
       ...u,
       className: clsx(key_button_module_default.base, i, o?.base),
       children: [
@@ -34392,10 +34674,10 @@ var KeyButton = function ({
   });
 };
 KeyButton.Code = Code;
-var base$25 = "Background_39e8f2ed",
-  pattern$3 = "Background_pattern_8cad1521",
+var base$23 = "Background_39e8f2ed",
+  pattern$2 = "Background_pattern_8cad1521",
   noise = "Background_noise_e3254bb3",
-  background_module_default = { base: base$25, pattern: pattern$3, noise: noise };
+  background_module_default = { base: base$23, pattern: pattern$2, noise: noise };
 function Background({ className: e, classNames: t }) {
   return (0, import_jsx_runtime.jsxs)("div", {
     className: clsx(e, background_module_default.base),
@@ -34541,65 +34823,6 @@ var import_classnames = __toESM(require_classnames()),
       e
     );
   })({}),
-  DomAction = { Inline: 0, Block: 1, Skip: 2, Break: 3 },
-  domActions = {
-    AREA: DomAction.Skip,
-    BASE: DomAction.Skip,
-    BASEFONT: DomAction.Skip,
-    DATALIST: DomAction.Skip,
-    HEAD: DomAction.Skip,
-    LINK: DomAction.Skip,
-    META: DomAction.Skip,
-    NOEMBED: DomAction.Skip,
-    NOFRAMES: DomAction.Skip,
-    PARAM: DomAction.Skip,
-    RP: DomAction.Skip,
-    SCRIPT: DomAction.Skip,
-    STYLE: DomAction.Skip,
-    TEMPLATE: DomAction.Skip,
-    TITLE: DomAction.Skip,
-    NOSCRIPT: DomAction.Skip,
-    HR: DomAction.Break,
-    LISTING: DomAction.Skip,
-    PLAINTEXT: DomAction.Skip,
-    PRE: DomAction.Skip,
-    XMP: DomAction.Skip,
-    BR: DomAction.Break,
-    RT: DomAction.Skip,
-    INPUT: DomAction.Skip,
-    SELECT: DomAction.Skip,
-    BUTTON: DomAction.Skip,
-    TEXTAREA: DomAction.Skip,
-    ABBR: DomAction.Skip,
-    CODE: DomAction.Skip,
-    IFRAME: DomAction.Skip,
-    TIME: DomAction.Skip,
-    VAR: DomAction.Skip,
-  };
-function format(e, t) {
-  return e.replace(/\{\w+\}/g, (e) => String(t[e.slice(1, -1)]));
-}
-function snakeToCamel(e) {
-  return e.replace(/_\w/g, (e) => e[1].toUpperCase());
-}
-var splitChinese = (() => {
-    const e = new RegExp(
-      [
-        /[\(\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?[ %\+\x2D-9A-Za-\{\}\xA0\xC0-\u0237\u2013\u2014\u2026]+[\)\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3002\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\uFF01\uFF0C\uFF1A\uFF1B\uFF1F\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?/gmu,
-        /[\(\xAB\u201C\u275D][\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}][\0-\u2E7F\u2E9A\u2EF4-\u2EFF\u2FD6-\u3004\u3006\u3008-\u3020\u302A-\u3037\u303C-\u33FF\u4DC0-\u4DFF\uA000-\uF8FF\uFA6E\uFA6F\uFADA-\u{16FE1}\u{16FE4}-\u{16FEF}\u{16FF2}-\u{1FFFF}\u{2A6E0}-\u{2A6FF}\u{2B739}-\u{2B73F}\u{2B81E}\u{2B81F}\u{2CEA2}-\u{2CEAF}\u{2EBE1}-\u{2F7FF}\u{2FA1E}-\u{2FFFF}\u{3134B}-\u{10FFFF}]?|[\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}][\0-\u2E7F\u2E9A\u2EF4-\u2EFF\u2FD6-\u3004\u3006\u3008-\u3020\u302A-\u3037\u303C-\u33FF\u4DC0-\u4DFF\uA000-\uF8FF\uFA6E\uFA6F\uFADA-\u{16FE1}\u{16FE4}-\u{16FEF}\u{16FF2}-\u{1FFFF}\u{2A6E0}-\u{2A6FF}\u{2B739}-\u{2B73F}\u{2B81E}\u{2B81F}\u{2CEA2}-\u{2CEAF}\u{2EBE1}-\u{2F7FF}\u{2FA1E}-\u{2FFFF}\u{3134B}-\u{10FFFF}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?[\)\xBB\u201D\u275E][\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?/gmu,
-        /[A-Za-z\xAA\xB5\xBA\xC0-\xD6\xD8-\xF6\xF8-\u02C1\u02C6-\u02D1\u02E0-\u02E4\u02EC\u02EE\u0370-\u0374\u0376\u0377\u037A-\u037D\u037F\u0386\u0388-\u038A\u038C\u038E-\u03A1\u03A3-\u03F5\u03F7-\u0481\u048A-\u052F\u0531-\u0556\u0559\u0560-\u0588\u05D0-\u05EA\u05EF-\u05F2\u0620-\u064A\u066E\u066F\u0671-\u06D3\u06D5\u06E5\u06E6\u06EE\u06EF\u06FA-\u06FC\u06FF\u0710\u0712-\u072F\u074D-\u07A5\u07B1\u07CA-\u07EA\u07F4\u07F5\u07FA\u0800-\u0815\u081A\u0824\u0828\u0840-\u0858\u0860-\u086A\u0870-\u0887\u0889-\u088E\u08A0-\u08C9\u0904-\u0939\u093D\u0950\u0958-\u0961\u0971-\u0980\u0985-\u098C\u098F\u0990\u0993-\u09A8\u09AA-\u09B0\u09B2\u09B6-\u09B9\u09BD\u09CE\u09DC\u09DD\u09DF-\u09E1\u09F0\u09F1\u09FC\u0A05-\u0A0A\u0A0F\u0A10\u0A13-\u0A28\u0A2A-\u0A30\u0A32\u0A33\u0A35\u0A36\u0A38\u0A39\u0A59-\u0A5C\u0A5E\u0A72-\u0A74\u0A85-\u0A8D\u0A8F-\u0A91\u0A93-\u0AA8\u0AAA-\u0AB0\u0AB2\u0AB3\u0AB5-\u0AB9\u0ABD\u0AD0\u0AE0\u0AE1\u0AF9\u0B05-\u0B0C\u0B0F\u0B10\u0B13-\u0B28\u0B2A-\u0B30\u0B32\u0B33\u0B35-\u0B39\u0B3D\u0B5C\u0B5D\u0B5F-\u0B61\u0B71\u0B83\u0B85-\u0B8A\u0B8E-\u0B90\u0B92-\u0B95\u0B99\u0B9A\u0B9C\u0B9E\u0B9F\u0BA3\u0BA4\u0BA8-\u0BAA\u0BAE-\u0BB9\u0BD0\u0C05-\u0C0C\u0C0E-\u0C10\u0C12-\u0C28\u0C2A-\u0C39\u0C3D\u0C58-\u0C5A\u0C5D\u0C60\u0C61\u0C80\u0C85-\u0C8C\u0C8E-\u0C90\u0C92-\u0CA8\u0CAA-\u0CB3\u0CB5-\u0CB9\u0CBD\u0CDD\u0CDE\u0CE0\u0CE1\u0CF1\u0CF2\u0D04-\u0D0C\u0D0E-\u0D10\u0D12-\u0D3A\u0D3D\u0D4E\u0D54-\u0D56\u0D5F-\u0D61\u0D7A-\u0D7F\u0D85-\u0D96\u0D9A-\u0DB1\u0DB3-\u0DBB\u0DBD\u0DC0-\u0DC6\u0E01-\u0E30\u0E32\u0E33\u0E40-\u0E46\u0E81\u0E82\u0E84\u0E86-\u0E8A\u0E8C-\u0EA3\u0EA5\u0EA7-\u0EB0\u0EB2\u0EB3\u0EBD\u0EC0-\u0EC4\u0EC6\u0EDC-\u0EDF\u0F00\u0F40-\u0F47\u0F49-\u0F6C\u0F88-\u0F8C\u1000-\u102A\u103F\u1050-\u1055\u105A-\u105D\u1061\u1065\u1066\u106E-\u1070\u1075-\u1081\u108E\u10A0-\u10C5\u10C7\u10CD\u10D0-\u10FA\u10FC-\u1248\u124A-\u124D\u1250-\u1256\u1258\u125A-\u125D\u1260-\u1288\u128A-\u128D\u1290-\u12B0\u12B2-\u12B5\u12B8-\u12BE\u12C0\u12C2-\u12C5\u12C8-\u12D6\u12D8-\u1310\u1312-\u1315\u1318-\u135A\u1380-\u138F\u13A0-\u13F5\u13F8-\u13FD\u1401-\u166C\u166F-\u167F\u1681-\u169A\u16A0-\u16EA\u16F1-\u16F8\u1700-\u1711\u171F-\u1731\u1740-\u1751\u1760-\u176C\u176E-\u1770\u1780-\u17B3\u17D7\u17DC\u1820-\u1878\u1880-\u1884\u1887-\u18A8\u18AA\u18B0-\u18F5\u1900-\u191E\u1950-\u196D\u1970-\u1974\u1980-\u19AB\u19B0-\u19C9\u1A00-\u1A16\u1A20-\u1A54\u1AA7\u1B05-\u1B33\u1B45-\u1B4C\u1B83-\u1BA0\u1BAE\u1BAF\u1BBA-\u1BE5\u1C00-\u1C23\u1C4D-\u1C4F\u1C5A-\u1C7D\u1C80-\u1C88\u1C90-\u1CBA\u1CBD-\u1CBF\u1CE9-\u1CEC\u1CEE-\u1CF3\u1CF5\u1CF6\u1CFA\u1D00-\u1DBF\u1E00-\u1F15\u1F18-\u1F1D\u1F20-\u1F45\u1F48-\u1F4D\u1F50-\u1F57\u1F59\u1F5B\u1F5D\u1F5F-\u1F7D\u1F80-\u1FB4\u1FB6-\u1FBC\u1FBE\u1FC2-\u1FC4\u1FC6-\u1FCC\u1FD0-\u1FD3\u1FD6-\u1FDB\u1FE0-\u1FEC\u1FF2-\u1FF4\u1FF6-\u1FFC\u2071\u207F\u2090-\u209C\u2102\u2107\u210A-\u2113\u2115\u2119-\u211D\u2124\u2126\u2128\u212A-\u212D\u212F-\u2139\u213C-\u213F\u2145-\u2149\u214E\u2183\u2184\u2C00-\u2CE4\u2CEB-\u2CEE\u2CF2\u2CF3\u2D00-\u2D25\u2D27\u2D2D\u2D30-\u2D67\u2D6F\u2D80-\u2D96\u2DA0-\u2DA6\u2DA8-\u2DAE\u2DB0-\u2DB6\u2DB8-\u2DBE\u2DC0-\u2DC6\u2DC8-\u2DCE\u2DD0-\u2DD6\u2DD8-\u2DDE\u2E2F\u3005\u3006\u3031-\u3035\u303B\u303C\u3041-\u3096\u309D-\u309F\u30A1-\u30FA\u30FC-\u30FF\u3105-\u312F\u3131-\u318E\u31A0-\u31BF\u31F0-\u31FF\u3400-\u4DBF\u4E00-\uA48C\uA4D0-\uA4FD\uA500-\uA60C\uA610-\uA61F\uA62A\uA62B\uA640-\uA66E\uA67F-\uA69D\uA6A0-\uA6E5\uA717-\uA71F\uA722-\uA788\uA78B-\uA7CA\uA7D0\uA7D1\uA7D3\uA7D5-\uA7D9\uA7F2-\uA801\uA803-\uA805\uA807-\uA80A\uA80C-\uA822\uA840-\uA873\uA882-\uA8B3\uA8F2-\uA8F7\uA8FB\uA8FD\uA8FE\uA90A-\uA925\uA930-\uA946\uA960-\uA97C\uA984-\uA9B2\uA9CF\uA9E0-\uA9E4\uA9E6-\uA9EF\uA9FA-\uA9FE\uAA00-\uAA28\uAA40-\uAA42\uAA44-\uAA4B\uAA60-\uAA76\uAA7A\uAA7E-\uAAAF\uAAB1\uAAB5\uAAB6\uAAB9-\uAABD\uAAC0\uAAC2\uAADB-\uAADD\uAAE0-\uAAEA\uAAF2-\uAAF4\uAB01-\uAB06\uAB09-\uAB0E\uAB11-\uAB16\uAB20-\uAB26\uAB28-\uAB2E\uAB30-\uAB5A\uAB5C-\uAB69\uAB70-\uABE2\uAC00-\uD7A3\uD7B0-\uD7C6\uD7CB-\uD7FB\uF900-\uFA6D\uFA70-\uFAD9\uFB00-\uFB06\uFB13-\uFB17\uFB1D\uFB1F-\uFB28\uFB2A-\uFB36\uFB38-\uFB3C\uFB3E\uFB40\uFB41\uFB43\uFB44\uFB46-\uFBB1\uFBD3-\uFD3D\uFD50-\uFD8F\uFD92-\uFDC7\uFDF0-\uFDFB\uFE70-\uFE74\uFE76-\uFEFC\uFF21-\uFF3A\uFF41-\uFF5A\uFF66-\uFFBE\uFFC2-\uFFC7\uFFCA-\uFFCF\uFFD2-\uFFD7\uFFDA-\uFFDC\u{10000}-\u{1000B}\u{1000D}-\u{10026}\u{10028}-\u{1003A}\u{1003C}\u{1003D}\u{1003F}-\u{1004D}\u{10050}-\u{1005D}\u{10080}-\u{100FA}\u{10280}-\u{1029C}\u{102A0}-\u{102D0}\u{10300}-\u{1031F}\u{1032D}-\u{10340}\u{10342}-\u{10349}\u{10350}-\u{10375}\u{10380}-\u{1039D}\u{103A0}-\u{103C3}\u{103C8}-\u{103CF}\u{10400}-\u{1049D}\u{104B0}-\u{104D3}\u{104D8}-\u{104FB}\u{10500}-\u{10527}\u{10530}-\u{10563}\u{10570}-\u{1057A}\u{1057C}-\u{1058A}\u{1058C}-\u{10592}\u{10594}\u{10595}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10600}-\u{10736}\u{10740}-\u{10755}\u{10760}-\u{10767}\u{10780}-\u{10785}\u{10787}-\u{107B0}\u{107B2}-\u{107BA}\u{10800}-\u{10805}\u{10808}\u{1080A}-\u{10835}\u{10837}\u{10838}\u{1083C}\u{1083F}-\u{10855}\u{10860}-\u{10876}\u{10880}-\u{1089E}\u{108E0}-\u{108F2}\u{108F4}\u{108F5}\u{10900}-\u{10915}\u{10920}-\u{10939}\u{10980}-\u{109B7}\u{109BE}\u{109BF}\u{10A00}\u{10A10}-\u{10A13}\u{10A15}-\u{10A17}\u{10A19}-\u{10A35}\u{10A60}-\u{10A7C}\u{10A80}-\u{10A9C}\u{10AC0}-\u{10AC7}\u{10AC9}-\u{10AE4}\u{10B00}-\u{10B35}\u{10B40}-\u{10B55}\u{10B60}-\u{10B72}\u{10B80}-\u{10B91}\u{10C00}-\u{10C48}\u{10C80}-\u{10CB2}\u{10CC0}-\u{10CF2}\u{10D00}-\u{10D23}\u{10E80}-\u{10EA9}\u{10EB0}\u{10EB1}\u{10F00}-\u{10F1C}\u{10F27}\u{10F30}-\u{10F45}\u{10F70}-\u{10F81}\u{10FB0}-\u{10FC4}\u{10FE0}-\u{10FF6}\u{11003}-\u{11037}\u{11071}\u{11072}\u{11075}\u{11083}-\u{110AF}\u{110D0}-\u{110E8}\u{11103}-\u{11126}\u{11144}\u{11147}\u{11150}-\u{11172}\u{11176}\u{11183}-\u{111B2}\u{111C1}-\u{111C4}\u{111DA}\u{111DC}\u{11200}-\u{11211}\u{11213}-\u{1122B}\u{11280}-\u{11286}\u{11288}\u{1128A}-\u{1128D}\u{1128F}-\u{1129D}\u{1129F}-\u{112A8}\u{112B0}-\u{112DE}\u{11305}-\u{1130C}\u{1130F}\u{11310}\u{11313}-\u{11328}\u{1132A}-\u{11330}\u{11332}\u{11333}\u{11335}-\u{11339}\u{1133D}\u{11350}\u{1135D}-\u{11361}\u{11400}-\u{11434}\u{11447}-\u{1144A}\u{1145F}-\u{11461}\u{11480}-\u{114AF}\u{114C4}\u{114C5}\u{114C7}\u{11580}-\u{115AE}\u{115D8}-\u{115DB}\u{11600}-\u{1162F}\u{11644}\u{11680}-\u{116AA}\u{116B8}\u{11700}-\u{1171A}\u{11740}-\u{11746}\u{11800}-\u{1182B}\u{118A0}-\u{118DF}\u{118FF}-\u{11906}\u{11909}\u{1190C}-\u{11913}\u{11915}\u{11916}\u{11918}-\u{1192F}\u{1193F}\u{11941}\u{119A0}-\u{119A7}\u{119AA}-\u{119D0}\u{119E1}\u{119E3}\u{11A00}\u{11A0B}-\u{11A32}\u{11A3A}\u{11A50}\u{11A5C}-\u{11A89}\u{11A9D}\u{11AB0}-\u{11AF8}\u{11C00}-\u{11C08}\u{11C0A}-\u{11C2E}\u{11C40}\u{11C72}-\u{11C8F}\u{11D00}-\u{11D06}\u{11D08}\u{11D09}\u{11D0B}-\u{11D30}\u{11D46}\u{11D60}-\u{11D65}\u{11D67}\u{11D68}\u{11D6A}-\u{11D89}\u{11D98}\u{11EE0}-\u{11EF2}\u{11FB0}\u{12000}-\u{12399}\u{12480}-\u{12543}\u{12F90}-\u{12FF0}\u{13000}-\u{1342E}\u{14400}-\u{14646}\u{16800}-\u{16A38}\u{16A40}-\u{16A5E}\u{16A70}-\u{16ABE}\u{16AD0}-\u{16AED}\u{16B00}-\u{16B2F}\u{16B40}-\u{16B43}\u{16B63}-\u{16B77}\u{16B7D}-\u{16B8F}\u{16E40}-\u{16E7F}\u{16F00}-\u{16F4A}\u{16F50}\u{16F93}-\u{16F9F}\u{16FE0}\u{16FE1}\u{16FE3}\u{17000}-\u{187F7}\u{18800}-\u{18CD5}\u{18D00}-\u{18D08}\u{1AFF0}-\u{1AFF3}\u{1AFF5}-\u{1AFFB}\u{1AFFD}\u{1AFFE}\u{1B000}-\u{1B122}\u{1B150}-\u{1B152}\u{1B164}-\u{1B167}\u{1B170}-\u{1B2FB}\u{1BC00}-\u{1BC6A}\u{1BC70}-\u{1BC7C}\u{1BC80}-\u{1BC88}\u{1BC90}-\u{1BC99}\u{1D400}-\u{1D454}\u{1D456}-\u{1D49C}\u{1D49E}\u{1D49F}\u{1D4A2}\u{1D4A5}\u{1D4A6}\u{1D4A9}-\u{1D4AC}\u{1D4AE}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D505}\u{1D507}-\u{1D50A}\u{1D50D}-\u{1D514}\u{1D516}-\u{1D51C}\u{1D51E}-\u{1D539}\u{1D53B}-\u{1D53E}\u{1D540}-\u{1D544}\u{1D546}\u{1D54A}-\u{1D550}\u{1D552}-\u{1D6A5}\u{1D6A8}-\u{1D6C0}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6FA}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D734}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D76E}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D7A8}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7CB}\u{1DF00}-\u{1DF1E}\u{1E100}-\u{1E12C}\u{1E137}-\u{1E13D}\u{1E14E}\u{1E290}-\u{1E2AD}\u{1E2C0}-\u{1E2EB}\u{1E7E0}-\u{1E7E6}\u{1E7E8}-\u{1E7EB}\u{1E7ED}\u{1E7EE}\u{1E7F0}-\u{1E7FE}\u{1E800}-\u{1E8C4}\u{1E900}-\u{1E943}\u{1E94B}\u{1EE00}-\u{1EE03}\u{1EE05}-\u{1EE1F}\u{1EE21}\u{1EE22}\u{1EE24}\u{1EE27}\u{1EE29}-\u{1EE32}\u{1EE34}-\u{1EE37}\u{1EE39}\u{1EE3B}\u{1EE42}\u{1EE47}\u{1EE49}\u{1EE4B}\u{1EE4D}-\u{1EE4F}\u{1EE51}\u{1EE52}\u{1EE54}\u{1EE57}\u{1EE59}\u{1EE5B}\u{1EE5D}\u{1EE5F}\u{1EE61}\u{1EE62}\u{1EE64}\u{1EE67}-\u{1EE6A}\u{1EE6C}-\u{1EE72}\u{1EE74}-\u{1EE77}\u{1EE79}-\u{1EE7C}\u{1EE7E}\u{1EE80}-\u{1EE89}\u{1EE8B}-\u{1EE9B}\u{1EEA1}-\u{1EEA3}\u{1EEA5}-\u{1EEA9}\u{1EEAB}-\u{1EEBB}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[ \):;\u2022\u3001\u3002\u300A-\u300D\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]|[\(,1A-Za-\{\}\xAA\xB5\xBA\xC0-\xD6\xD8-\xF6\xF8-\u02C1\u02C6-\u02D1\u02E0-\u02E4\u02EC\u02EE\u0370-\u0374\u0376\u0377\u037A-\u037D\u037F\u0386\u0388-\u038A\u038C\u038E-\u03A1\u03A3-\u03F5\u03F7-\u0481\u048A-\u052F\u0531-\u0556\u0559\u0560-\u0588\u05D0-\u05EA\u05EF-\u05F2\u0620-\u064A\u066E\u066F\u0671-\u06D3\u06D5\u06E5\u06E6\u06EE\u06EF\u06FA-\u06FC\u06FF\u0710\u0712-\u072F\u074D-\u07A5\u07B1\u07CA-\u07EA\u07F4\u07F5\u07FA\u0800-\u0815\u081A\u0824\u0828\u0840-\u0858\u0860-\u086A\u0870-\u0887\u0889-\u088E\u08A0-\u08C9\u0904-\u0939\u093D\u0950\u0958-\u0961\u0971-\u0980\u0985-\u098C\u098F\u0990\u0993-\u09A8\u09AA-\u09B0\u09B2\u09B6-\u09B9\u09BD\u09CE\u09DC\u09DD\u09DF-\u09E1\u09F0\u09F1\u09FC\u0A05-\u0A0A\u0A0F\u0A10\u0A13-\u0A28\u0A2A-\u0A30\u0A32\u0A33\u0A35\u0A36\u0A38\u0A39\u0A59-\u0A5C\u0A5E\u0A72-\u0A74\u0A85-\u0A8D\u0A8F-\u0A91\u0A93-\u0AA8\u0AAA-\u0AB0\u0AB2\u0AB3\u0AB5-\u0AB9\u0ABD\u0AD0\u0AE0\u0AE1\u0AF9\u0B05-\u0B0C\u0B0F\u0B10\u0B13-\u0B28\u0B2A-\u0B30\u0B32\u0B33\u0B35-\u0B39\u0B3D\u0B5C\u0B5D\u0B5F-\u0B61\u0B71\u0B83\u0B85-\u0B8A\u0B8E-\u0B90\u0B92-\u0B95\u0B99\u0B9A\u0B9C\u0B9E\u0B9F\u0BA3\u0BA4\u0BA8-\u0BAA\u0BAE-\u0BB9\u0BD0\u0C05-\u0C0C\u0C0E-\u0C10\u0C12-\u0C28\u0C2A-\u0C39\u0C3D\u0C58-\u0C5A\u0C5D\u0C60\u0C61\u0C80\u0C85-\u0C8C\u0C8E-\u0C90\u0C92-\u0CA8\u0CAA-\u0CB3\u0CB5-\u0CB9\u0CBD\u0CDD\u0CDE\u0CE0\u0CE1\u0CF1\u0CF2\u0D04-\u0D0C\u0D0E-\u0D10\u0D12-\u0D3A\u0D3D\u0D4E\u0D54-\u0D56\u0D5F-\u0D61\u0D7A-\u0D7F\u0D85-\u0D96\u0D9A-\u0DB1\u0DB3-\u0DBB\u0DBD\u0DC0-\u0DC6\u0E01-\u0E30\u0E32\u0E33\u0E40-\u0E46\u0E81\u0E82\u0E84\u0E86-\u0E8A\u0E8C-\u0EA3\u0EA5\u0EA7-\u0EB0\u0EB2\u0EB3\u0EBD\u0EC0-\u0EC4\u0EC6\u0EDC-\u0EDF\u0F00\u0F40-\u0F47\u0F49-\u0F6C\u0F88-\u0F8C\u1000-\u102A\u103F\u1050-\u1055\u105A-\u105D\u1061\u1065\u1066\u106E-\u1070\u1075-\u1081\u108E\u10A0-\u10C5\u10C7\u10CD\u10D0-\u10FA\u10FC-\u1248\u124A-\u124D\u1250-\u1256\u1258\u125A-\u125D\u1260-\u1288\u128A-\u128D\u1290-\u12B0\u12B2-\u12B5\u12B8-\u12BE\u12C0\u12C2-\u12C5\u12C8-\u12D6\u12D8-\u1310\u1312-\u1315\u1318-\u135A\u1380-\u138F\u13A0-\u13F5\u13F8-\u13FD\u1401-\u166C\u166F-\u167F\u1681-\u169A\u16A0-\u16EA\u16F1-\u16F8\u1700-\u1711\u171F-\u1731\u1740-\u1751\u1760-\u176C\u176E-\u1770\u1780-\u17B3\u17D7\u17DC\u1820-\u1878\u1880-\u1884\u1887-\u18A8\u18AA\u18B0-\u18F5\u1900-\u191E\u1950-\u196D\u1970-\u1974\u1980-\u19AB\u19B0-\u19C9\u1A00-\u1A16\u1A20-\u1A54\u1AA7\u1B05-\u1B33\u1B45-\u1B4C\u1B83-\u1BA0\u1BAE\u1BAF\u1BBA-\u1BE5\u1C00-\u1C23\u1C4D-\u1C4F\u1C5A-\u1C7D\u1C80-\u1C88\u1C90-\u1CBA\u1CBD-\u1CBF\u1CE9-\u1CEC\u1CEE-\u1CF3\u1CF5\u1CF6\u1CFA\u1D00-\u1DBF\u1E00-\u1F15\u1F18-\u1F1D\u1F20-\u1F45\u1F48-\u1F4D\u1F50-\u1F57\u1F59\u1F5B\u1F5D\u1F5F-\u1F7D\u1F80-\u1FB4\u1FB6-\u1FBC\u1FBE\u1FC2-\u1FC4\u1FC6-\u1FCC\u1FD0-\u1FD3\u1FD6-\u1FDB\u1FE0-\u1FEC\u1FF2-\u1FF4\u1FF6-\u1FFC\u2071\u207F\u2090-\u209C\u2102\u2107\u210A-\u2113\u2115\u2119-\u211D\u2124\u2126\u2128\u212A-\u212D\u212F-\u2139\u213C-\u213F\u2145-\u2149\u214E\u2183\u2184\u2C00-\u2CE4\u2CEB-\u2CEE\u2CF2\u2CF3\u2D00-\u2D25\u2D27\u2D2D\u2D30-\u2D67\u2D6F\u2D80-\u2D96\u2DA0-\u2DA6\u2DA8-\u2DAE\u2DB0-\u2DB6\u2DB8-\u2DBE\u2DC0-\u2DC6\u2DC8-\u2DCE\u2DD0-\u2DD6\u2DD8-\u2DDE\u2E2F\u3005\u3006\u3031-\u3035\u303B\u303C\u3041-\u3096\u309D-\u309F\u30A1-\u30FA\u30FC-\u30FF\u3105-\u312F\u3131-\u318E\u31A0-\u31BF\u31F0-\u31FF\u3400-\u4DBF\u4E00-\uA48C\uA4D0-\uA4FD\uA500-\uA60C\uA610-\uA61F\uA62A\uA62B\uA640-\uA66E\uA67F-\uA69D\uA6A0-\uA6E5\uA717-\uA71F\uA722-\uA788\uA78B-\uA7CA\uA7D0\uA7D1\uA7D3\uA7D5-\uA7D9\uA7F2-\uA801\uA803-\uA805\uA807-\uA80A\uA80C-\uA822\uA840-\uA873\uA882-\uA8B3\uA8F2-\uA8F7\uA8FB\uA8FD\uA8FE\uA90A-\uA925\uA930-\uA946\uA960-\uA97C\uA984-\uA9B2\uA9CF\uA9E0-\uA9E4\uA9E6-\uA9EF\uA9FA-\uA9FE\uAA00-\uAA28\uAA40-\uAA42\uAA44-\uAA4B\uAA60-\uAA76\uAA7A\uAA7E-\uAAAF\uAAB1\uAAB5\uAAB6\uAAB9-\uAABD\uAAC0\uAAC2\uAADB-\uAADD\uAAE0-\uAAEA\uAAF2-\uAAF4\uAB01-\uAB06\uAB09-\uAB0E\uAB11-\uAB16\uAB20-\uAB26\uAB28-\uAB2E\uAB30-\uAB5A\uAB5C-\uAB69\uAB70-\uABE2\uAC00-\uD7A3\uD7B0-\uD7C6\uD7CB-\uD7FB\uF900-\uFA6D\uFA70-\uFAD9\uFB00-\uFB06\uFB13-\uFB17\uFB1D\uFB1F-\uFB28\uFB2A-\uFB36\uFB38-\uFB3C\uFB3E\uFB40\uFB41\uFB43\uFB44\uFB46-\uFBB1\uFBD3-\uFD3D\uFD50-\uFD8F\uFD92-\uFDC7\uFDF0-\uFDFB\uFE70-\uFE74\uFE76-\uFEFC\uFF21-\uFF3A\uFF41-\uFF5A\uFF66-\uFFBE\uFFC2-\uFFC7\uFFCA-\uFFCF\uFFD2-\uFFD7\uFFDA-\uFFDC\u{10000}-\u{1000B}\u{1000D}-\u{10026}\u{10028}-\u{1003A}\u{1003C}\u{1003D}\u{1003F}-\u{1004D}\u{10050}-\u{1005D}\u{10080}-\u{100FA}\u{10280}-\u{1029C}\u{102A0}-\u{102D0}\u{10300}-\u{1031F}\u{1032D}-\u{10340}\u{10342}-\u{10349}\u{10350}-\u{10375}\u{10380}-\u{1039D}\u{103A0}-\u{103C3}\u{103C8}-\u{103CF}\u{10400}-\u{1049D}\u{104B0}-\u{104D3}\u{104D8}-\u{104FB}\u{10500}-\u{10527}\u{10530}-\u{10563}\u{10570}-\u{1057A}\u{1057C}-\u{1058A}\u{1058C}-\u{10592}\u{10594}\u{10595}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10600}-\u{10736}\u{10740}-\u{10755}\u{10760}-\u{10767}\u{10780}-\u{10785}\u{10787}-\u{107B0}\u{107B2}-\u{107BA}\u{10800}-\u{10805}\u{10808}\u{1080A}-\u{10835}\u{10837}\u{10838}\u{1083C}\u{1083F}-\u{10855}\u{10860}-\u{10876}\u{10880}-\u{1089E}\u{108E0}-\u{108F2}\u{108F4}\u{108F5}\u{10900}-\u{10915}\u{10920}-\u{10939}\u{10980}-\u{109B7}\u{109BE}\u{109BF}\u{10A00}\u{10A10}-\u{10A13}\u{10A15}-\u{10A17}\u{10A19}-\u{10A35}\u{10A60}-\u{10A7C}\u{10A80}-\u{10A9C}\u{10AC0}-\u{10AC7}\u{10AC9}-\u{10AE4}\u{10B00}-\u{10B35}\u{10B40}-\u{10B55}\u{10B60}-\u{10B72}\u{10B80}-\u{10B91}\u{10C00}-\u{10C48}\u{10C80}-\u{10CB2}\u{10CC0}-\u{10CF2}\u{10D00}-\u{10D23}\u{10E80}-\u{10EA9}\u{10EB0}\u{10EB1}\u{10F00}-\u{10F1C}\u{10F27}\u{10F30}-\u{10F45}\u{10F70}-\u{10F81}\u{10FB0}-\u{10FC4}\u{10FE0}-\u{10FF6}\u{11003}-\u{11037}\u{11071}\u{11072}\u{11075}\u{11083}-\u{110AF}\u{110D0}-\u{110E8}\u{11103}-\u{11126}\u{11144}\u{11147}\u{11150}-\u{11172}\u{11176}\u{11183}-\u{111B2}\u{111C1}-\u{111C4}\u{111DA}\u{111DC}\u{11200}-\u{11211}\u{11213}-\u{1122B}\u{11280}-\u{11286}\u{11288}\u{1128A}-\u{1128D}\u{1128F}-\u{1129D}\u{1129F}-\u{112A8}\u{112B0}-\u{112DE}\u{11305}-\u{1130C}\u{1130F}\u{11310}\u{11313}-\u{11328}\u{1132A}-\u{11330}\u{11332}\u{11333}\u{11335}-\u{11339}\u{1133D}\u{11350}\u{1135D}-\u{11361}\u{11400}-\u{11434}\u{11447}-\u{1144A}\u{1145F}-\u{11461}\u{11480}-\u{114AF}\u{114C4}\u{114C5}\u{114C7}\u{11580}-\u{115AE}\u{115D8}-\u{115DB}\u{11600}-\u{1162F}\u{11644}\u{11680}-\u{116AA}\u{116B8}\u{11700}-\u{1171A}\u{11740}-\u{11746}\u{11800}-\u{1182B}\u{118A0}-\u{118DF}\u{118FF}-\u{11906}\u{11909}\u{1190C}-\u{11913}\u{11915}\u{11916}\u{11918}-\u{1192F}\u{1193F}\u{11941}\u{119A0}-\u{119A7}\u{119AA}-\u{119D0}\u{119E1}\u{119E3}\u{11A00}\u{11A0B}-\u{11A32}\u{11A3A}\u{11A50}\u{11A5C}-\u{11A89}\u{11A9D}\u{11AB0}-\u{11AF8}\u{11C00}-\u{11C08}\u{11C0A}-\u{11C2E}\u{11C40}\u{11C72}-\u{11C8F}\u{11D00}-\u{11D06}\u{11D08}\u{11D09}\u{11D0B}-\u{11D30}\u{11D46}\u{11D60}-\u{11D65}\u{11D67}\u{11D68}\u{11D6A}-\u{11D89}\u{11D98}\u{11EE0}-\u{11EF2}\u{11FB0}\u{12000}-\u{12399}\u{12480}-\u{12543}\u{12F90}-\u{12FF0}\u{13000}-\u{1342E}\u{14400}-\u{14646}\u{16800}-\u{16A38}\u{16A40}-\u{16A5E}\u{16A70}-\u{16ABE}\u{16AD0}-\u{16AED}\u{16B00}-\u{16B2F}\u{16B40}-\u{16B43}\u{16B63}-\u{16B77}\u{16B7D}-\u{16B8F}\u{16E40}-\u{16E7F}\u{16F00}-\u{16F4A}\u{16F50}\u{16F93}-\u{16F9F}\u{16FE0}\u{16FE1}\u{16FE3}\u{17000}-\u{187F7}\u{18800}-\u{18CD5}\u{18D00}-\u{18D08}\u{1AFF0}-\u{1AFF3}\u{1AFF5}-\u{1AFFB}\u{1AFFD}\u{1AFFE}\u{1B000}-\u{1B122}\u{1B150}-\u{1B152}\u{1B164}-\u{1B167}\u{1B170}-\u{1B2FB}\u{1BC00}-\u{1BC6A}\u{1BC70}-\u{1BC7C}\u{1BC80}-\u{1BC88}\u{1BC90}-\u{1BC99}\u{1D400}-\u{1D454}\u{1D456}-\u{1D49C}\u{1D49E}\u{1D49F}\u{1D4A2}\u{1D4A5}\u{1D4A6}\u{1D4A9}-\u{1D4AC}\u{1D4AE}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D505}\u{1D507}-\u{1D50A}\u{1D50D}-\u{1D514}\u{1D516}-\u{1D51C}\u{1D51E}-\u{1D539}\u{1D53B}-\u{1D53E}\u{1D540}-\u{1D544}\u{1D546}\u{1D54A}-\u{1D550}\u{1D552}-\u{1D6A5}\u{1D6A8}-\u{1D6C0}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6FA}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D734}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D76E}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D7A8}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7CB}\u{1DF00}-\u{1DF1E}\u{1E100}-\u{1E12C}\u{1E137}-\u{1E13D}\u{1E14E}\u{1E290}-\u{1E2AD}\u{1E2C0}-\u{1E2EB}\u{1E7E0}-\u{1E7E6}\u{1E7E8}-\u{1E7EB}\u{1E7ED}\u{1E7EE}\u{1E7F0}-\u{1E7FE}\u{1E800}-\u{1E8C4}\u{1E900}-\u{1E943}\u{1E94B}\u{1EE00}-\u{1EE03}\u{1EE05}-\u{1EE1F}\u{1EE21}\u{1EE22}\u{1EE24}\u{1EE27}\u{1EE29}-\u{1EE32}\u{1EE34}-\u{1EE37}\u{1EE39}\u{1EE3B}\u{1EE42}\u{1EE47}\u{1EE49}\u{1EE4B}\u{1EE4D}-\u{1EE4F}\u{1EE51}\u{1EE52}\u{1EE54}\u{1EE57}\u{1EE59}\u{1EE5B}\u{1EE5D}\u{1EE5F}\u{1EE61}\u{1EE62}\u{1EE64}\u{1EE67}-\u{1EE6A}\u{1EE6C}-\u{1EE72}\u{1EE74}-\u{1EE77}\u{1EE79}-\u{1EE7C}\u{1EE7E}\u{1EE80}-\u{1EE89}\u{1EE8B}-\u{1EE9B}\u{1EEA1}-\u{1EEA3}\u{1EEA5}-\u{1EEA9}\u{1EEAB}-\u{1EEBB}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]/gmu,
-        /[\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]/gmu,
-      ]
-        .map((e) => e.source)
-        .join("|"),
-      "gum",
-    );
-    return (t) =>
-      t
-        .replace(/&nbsp;/g, " ")
-        .replace(/ /g, " ")
-        .match(e);
-  })(),
   formats = {
     superCompact: "superCompact",
     compact: "compact",
@@ -34754,7 +34977,7 @@ function compactFormatter(e, t) {
   return ((a.items = [LOCALE_FORMATTERS[MINUTES_FORMAT]?.(DEFAULT_MIN_VALUE)]), a);
 }
 var formatValue = (e, t) => FORMATTER[t]?.(format$2(e, FORMAT_PARTS[t]), t),
-  base$24 = "Timer_dac0a0aa",
+  base$22 = "Timer_dac0a0aa",
   icon$5 = "Timer_icon_a61415df",
   icon__x16x16 = "Timer_icon__x16x16_5bab55e2",
   icon__accent = "Timer_icon__accent_2cf70c3b",
@@ -34772,7 +34995,7 @@ var formatValue = (e, t) => FORMATTER[t]?.(format$2(e, FORMAT_PARTS[t]), t),
   label__accent = "Timer_label__accent_ac7d4f7b",
   label__cooldown = "Timer_label__cooldown_c2349ab9",
   timer_module_default = {
-    base: base$24,
+    base: base$22,
     icon: icon$5,
     icon__x16x16: icon__x16x16,
     icon__accent: icon__accent,
@@ -34876,7 +35099,7 @@ var ButtonType = (function (e) {
       e
     );
   })({}),
-  base$23 = "Cbutton_24fc9a0c",
+  base$21 = "Cbutton_24fc9a0c",
   base__main = "Cbutton_base__main_2f199578",
   base__primary = "Cbutton_base__primary_9da8a692",
   base__primaryGreen = "Cbutton_base__primaryGreen_74301f4e",
@@ -34884,8 +35107,8 @@ var ButtonType = (function (e) {
   base__secondary = "Cbutton_base__secondary_22ff48c2",
   base__ghost = "Cbutton_base__ghost_fd3acf91",
   base__extraSmall = "Cbutton_base__extraSmall_f64ebb9e",
-  base__small$6 = "Cbutton_base__small_a71bc2a9",
-  base__medium$4 = "Cbutton_base__medium_d82a1b14",
+  base__small$5 = "Cbutton_base__small_a71bc2a9",
+  base__medium$3 = "Cbutton_base__medium_d82a1b14",
   base__large = "Cbutton_base__large_f02aee17",
   base__disabled$3 = "Cbutton_base__disabled_96f239bb",
   back = "Cbutton_back_ffaa618f",
@@ -34898,7 +35121,7 @@ var ButtonType = (function (e) {
   base__highlightActive = "Cbutton_base__highlightActive_180a9717",
   content$6 = "Cbutton_content_faaa9067",
   CButton_module_default = {
-    base: base$23,
+    base: base$21,
     base__main: base__main,
     base__primary: base__primary,
     base__primaryGreen: base__primaryGreen,
@@ -34906,8 +35129,8 @@ var ButtonType = (function (e) {
     base__secondary: base__secondary,
     base__ghost: base__ghost,
     base__extraSmall: base__extraSmall,
-    base__small: base__small$6,
-    base__medium: base__medium$4,
+    base__small: base__small$5,
+    base__medium: base__medium$3,
     base__large: base__large,
     base__disabled: base__disabled$3,
     back: back,
@@ -35023,12 +35246,12 @@ var ButtonType = (function (e) {
     );
   },
   CButton = Button,
-  base$22 = "Error_741eaf3c",
+  base$20 = "Error_741eaf3c",
   alertIcon = "Error_alertIcon_e771a05c",
   errorCaption = "Error_errorCaption_89c19a4f",
   button$1 = "Error_button_2d8a41b6",
   Error_module_default = {
-    base: base$22,
+    base: base$20,
     alertIcon: alertIcon,
     errorCaption: errorCaption,
     button: button$1,
@@ -35050,13 +35273,13 @@ var ButtonType = (function (e) {
         }),
       ],
     }),
-  base$21 = "Spinner_9ec19f90",
+  base$19 = "Spinner_9ec19f90",
   caption$1 = "Spinner_caption_a44b585",
   gear = "Spinner_gear_13ca7433",
   spin = "Spinner_spin_88c33ad6",
   logo = "Spinner_logo_22e624b",
   Spinner_module_default = {
-    base: base$21,
+    base: base$19,
     caption: caption$1,
     gear: gear,
     spin: spin,
@@ -35079,9 +35302,9 @@ var ButtonType = (function (e) {
         }),
       ],
     }),
-  base$20 = "Waiting_f97f6e4b",
+  base$18 = "Waiting_f97f6e4b",
   blackOverlay = "Waiting_blackOverlay_e659a6de",
-  Waiting_module_default = { base: base$20, blackOverlay: blackOverlay },
+  Waiting_module_default = { base: base$18, blackOverlay: blackOverlay },
   Waiting = ({
     errorBtnClickHandler: e,
     message: t = "",
@@ -35120,13 +35343,13 @@ function useSwitcherContext() {
   if (!e) throw new Error("useSwitcherChecked must be used within SwitcherCheckedContext");
   return e;
 }
-var background$3 = "Switcher_background_a88161d0",
+var background$2 = "Switcher_background_a88161d0",
   border$2 = "Switcher_border_a19f907",
   overlay$1 = "Switcher_overlay_de650936",
   selectedOverlay$1 = "Switcher_selectedOverlay_959b7a8f",
   selectedItemBackground = "Switcher_selectedItemBackground_f3f7ed7e",
   selectedItemBorder = "Switcher_selectedItemBorder_7a1a3dd5",
-  base$19 = "Switcher_825add0a",
+  base$17 = "Switcher_825add0a",
   base__disabled$2 = "Switcher_base__disabled_863a5f47",
   content$5 = "Switcher_content_c83e02e5",
   content__fontAligned = "Switcher_content__fontAligned_9342bb29",
@@ -35136,13 +35359,13 @@ var background$3 = "Switcher_background_a88161d0",
   selectedItem__moved = "Switcher_selectedItem__moved_5f74b720",
   selectedItemContent = "Switcher_selectedItemContent_34994102",
   switcher_module_default = {
-    background: background$3,
+    background: background$2,
     border: border$2,
     overlay: overlay$1,
     selectedOverlay: selectedOverlay$1,
     selectedItemBackground: selectedItemBackground,
     selectedItemBorder: selectedItemBorder,
-    base: base$19,
+    base: base$17,
     base__disabled: base__disabled$2,
     "base__size-small": "Switcher_base__size-small_df4dee40",
     "base__size-medium": "Switcher_base__size-medium_d287fe48",
@@ -35187,7 +35410,7 @@ function SelectedItem({ children: e, classNames: t }) {
 }
 var sizes$5 = { small: "small", medium: "medium" },
   types = { vertical: "vertical", horizontal: "horizontal" },
-  Base$9 = defineStyledComponent("Button", switcher_module_default.base, {
+  Base$7 = defineStyledComponent("Button", switcher_module_default.base, {
     variants: {
       type: {
         [types.horizontal]: switcher_module_default["base__type-horizontal"],
@@ -35224,7 +35447,7 @@ var sizes$5 = { small: "small", medium: "medium" },
     const g = (0, import_react.useMemo)(() => ({ checked: t }), [t]);
     return (0, import_jsx_runtime.jsx)(SwitcherContext.Provider, {
       value: g,
-      children: (0, import_jsx_runtime.jsxs)(Base$9, {
+      children: (0, import_jsx_runtime.jsxs)(Base$7, {
         ...d,
         ref: f,
         type: e,
@@ -35232,10 +35455,10 @@ var sizes$5 = { small: "small", medium: "medium" },
         state: i ? "disabled" : void 0,
         className: clsx(l, u?.base),
         onMouseEnter: function (e) {
-          (h.play("mouse-enter", { target: Base$9.displayName, original: e }), n?.(e));
+          (h.play("mouse-enter", { target: Base$7.displayName, original: e }), n?.(e));
         },
         onClick: function (e) {
-          (h.play("click", { target: Base$9.displayName, original: e }), r(!t), a?.(e));
+          (h.play("click", { target: Base$7.displayName, original: e }), r(!t), a?.(e));
         },
         children: [
           (0, import_jsx_runtime.jsx)("div", {
@@ -35303,7 +35526,7 @@ var sizes$4 = {
     [sizes$4.s400x300]: { width: 400, height: 300 },
     [sizes$4.s600x450]: { width: 600, height: 450 },
   },
-  Base$8 = defineStyledComponent("LoadoutItem", { element: Image$1 });
+  Base$6 = defineStyledComponent("LoadoutItem", { element: Image$1 });
 function getItemSizeFolderName(e) {
   switch (e) {
     case sizes$4.s80x80:
@@ -35349,7 +35572,7 @@ var LoadoutItem = (0, import_react.forwardRef)(function (
           : void console.error("Item level is not provided, but required!");
     })(),
     m = imageSizes[r];
-  return (0, import_jsx_runtime.jsx)(Base$8, {
+  return (0, import_jsx_runtime.jsx)(Base$6, {
     ...c,
     ref: d,
     path: f,
@@ -35389,7 +35612,7 @@ var selectedOverlay = "Slot_selectedOverlay_5b63484a",
   },
   sizes$3 = { small: "small", medium: "medium", large: "large", extraLarge: "extraLarge" },
   Content$1 = defineStyledComponent("SlotContent"),
-  Base$7 = defineStyledComponent("Slot", slot_module_default.slot, {
+  Base$5 = defineStyledComponent("Slot", slot_module_default.slot, {
     variants: {
       size: {
         [sizes$3.small]: slot_module_default.slot__small,
@@ -35417,7 +35640,7 @@ var selectedOverlay = "Slot_selectedOverlay_5b63484a",
     },
     l,
   ) {
-    return (0, import_jsx_runtime.jsxs)(Base$7, {
+    return (0, import_jsx_runtime.jsxs)(Base$5, {
       ...u,
       ref: l,
       size: t,
@@ -35447,11 +35670,11 @@ var selectedOverlay = "Slot_selectedOverlay_5b63484a",
     });
   });
 ((Slot.sizes = sizes$3), (Slot.Empty = EmptySlot));
-var base$18 = "SceneWrapper_52fcfc1e",
+var base$16 = "SceneWrapper_52fcfc1e",
   base__down = "SceneWrapper_base__down_4ece5089",
   base__moveSpaceDisabled = "SceneWrapper_base__moveSpaceDisabled_1b1cd939",
   scene_wrapper_module_default = {
-    base: base$18,
+    base: base$16,
     base__down: base__down,
     base__moveSpaceDisabled: base__moveSpaceDisabled,
   },
@@ -35541,9 +35764,9 @@ function isSerializableReactNode(e) {
     (!(0, import_react.isValidElement)(e) && !!Array.isArray(e) && e.every(isSerializableReactNode))
   );
 }
-var base$17 = "MultilineOverflow_ec9f8e47",
+var base$15 = "MultilineOverflow_ec9f8e47",
   content$3 = "MultilineOverflow_content_b539970d",
-  multiline_overflow_module_default = { base: base$17, content: content$3 };
+  multiline_overflow_module_default = { base: base$15, content: content$3 };
 function isSerializableParams(e) {
   return !e || Object.values(e).every(isSerializableReactNode);
 }
@@ -35716,159 +35939,6 @@ function ExtendedText(e) {
       },
     )
   );
-}
-var Context$1 = (0, import_react.createContext)(void 0);
-function useProgressBar() {
-  const e = (0, import_react.useContext)(Context$1);
-  if (!e) throw new Error("useProgressBar must be used within a ProgressBar");
-  return e;
-}
-var fill = "Filled_fill_32930ca9",
-  filled = "Filled_228d842a",
-  wrapper$1 = "Filled_wrapper_11d7cc85",
-  filled__small = "Filled_filled__small_94d1350d",
-  pattern$2 = "Filled_pattern_6ec8608d",
-  filled__medium = "Filled_filled__medium_94d1350d",
-  filled_module_default = {
-    fill: fill,
-    filled: filled,
-    wrapper: wrapper$1,
-    filled__small: filled__small,
-    pattern: pattern$2,
-    filled__medium: filled__medium,
-  };
-function HeadlessFilled({
-  className: e,
-  classNames: t,
-  size: n,
-  left: r = 0,
-  percentage: a,
-  ref: o,
-  ...i
-}) {
-  const s = (0, import_react.useRef)(null);
-  return (
-    (0, import_react.useLayoutEffect)(() => {
-      const e = s.current;
-      e &&
-        (e.style.setProperty("--left", 100 * r + "%"),
-        e.style.setProperty("--width", 100 * a + "%"));
-    }, [r, a]),
-    (0, import_jsx_runtime.jsx)("div", {
-      ...i,
-      ref: o,
-      className: clsx(filled_module_default.filled, filled_module_default[`filled__${n}`], e),
-      children: (0, import_jsx_runtime.jsxs)("div", {
-        ref: s,
-        className: clsx(filled_module_default.wrapper, t?.wrapper),
-        children: [
-          (0, import_jsx_runtime.jsx)("div", {
-            className: clsx(filled_module_default.fill, t?.fill),
-          }),
-          (0, import_jsx_runtime.jsx)("div", {
-            className: clsx(filled_module_default.pattern, t?.pattern),
-          }),
-        ],
-      }),
-    })
-  );
-}
-function Filled(e) {
-  const { size: t, percentage: n } = useProgressBar();
-  return (0, import_jsx_runtime.jsx)(HeadlessFilled, { ...e, size: t, percentage: n });
-}
-function ProgressBarProvider(e) {
-  const [t, n] = (0, import_react.useState)(Math.min(e.value, e.maxValue)),
-    [r, a] = (0, import_react.useState)(e.maxValue),
-    o = usePrevious(t),
-    i = usePrevious(r),
-    s = useEvent((t) => n(Math.min(t, e.maxValue)));
-  ((0, import_react.useLayoutEffect)(() => {
-    s(e.value);
-  }, [e.value, s]),
-    (0, import_react.useLayoutEffect)(() => {
-      a(e.maxValue);
-    }, [e.maxValue]));
-  const u = useEvent((t) => e.onValueChange?.(t));
-  (0, import_react.useEffect)(() => {
-    u(t);
-  }, [u, t]);
-  const l = useEvent((t) => e.onMaxValueChange?.(t));
-  (0, import_react.useEffect)(() => {
-    l(r);
-  }, [l, r]);
-  const c = (0, import_react.useMemo)(() => {
-    if (void 0 !== o && void 0 !== i) return { value: o, maxValue: i, percentage: o / i };
-  }, [o, i]);
-  assert(r > 0, "ProgressBar: maxValue must be greater than 0");
-  const d = (0, import_react.useMemo)(
-    () => ({
-      value: t,
-      maxValue: r,
-      setValue: s,
-      setMaxValue: a,
-      size: e.size,
-      previous: c,
-      percentage: t / r,
-      animationEnabled: e.animationEnabled,
-    }),
-    [t, r, s, a, c, e.size, e.animationEnabled],
-  );
-  return (0, import_jsx_runtime.jsx)(Context$1.Provider, { value: d, children: e.children });
-}
-var background$2 = "ProgressBar_background_b40cdfdf",
-  base$16 = "ProgressBar_27c2305c",
-  base__small$5 = "ProgressBar_base__small_61ccd4be",
-  base__medium$3 = "ProgressBar_base__medium_478d985a",
-  base__full$1 = "ProgressBar_base__full_be7f12da",
-  base_full = "ProgressBar_base_full_13ab2776",
-  base_small = "ProgressBar_base_small_13ab2776",
-  backgroundPattern$2 = "ProgressBar_backgroundPattern_7e932276",
-  progress_bar_module_default = {
-    background: background$2,
-    base: base$16,
-    base__small: base__small$5,
-    base__medium: base__medium$3,
-    base__full: base__full$1,
-    base_full: base_full,
-    base_small: base_small,
-    backgroundPattern: backgroundPattern$2,
-  },
-  Base$6 = defineStyledComponent("ProgressBar", progress_bar_module_default.base, {
-    variants: {
-      size: {
-        small: progress_bar_module_default.base__small,
-        medium: progress_bar_module_default.base__medium,
-        full: progress_bar_module_default.base__full,
-      },
-    },
-  });
-function ProgressBar({
-  size: e = "medium",
-  className: t,
-  classNames: n,
-  filledClassName: r,
-  filledClassNames: a,
-  ...o
-}) {
-  return (0, import_jsx_runtime.jsx)(ProgressBarProvider, {
-    size: e,
-    ...o,
-    children: (0, import_jsx_runtime.jsxs)(Base$6, {
-      size: e,
-      className: t,
-      children: [
-        (0, import_jsx_runtime.jsx)("div", {
-          className: clsx(progress_bar_module_default.background, n?.background),
-        }),
-        (0, import_jsx_runtime.jsx)("div", {
-          className: clsx(progress_bar_module_default.backgroundPattern, n?.backgroundPattern),
-        }),
-        (0, import_jsx_runtime.jsx)(Filled, { className: r, classNames: a }),
-        o.children,
-      ],
-    }),
-  });
 }
 var multiValueTypes = [
     RewardType.Items,
@@ -36102,7 +36172,7 @@ var multiValueTypes = [
   base__s600x450 = "Reward_base__s600x450_e27f3852",
   base__s300x300 = "Reward_base__s300x300_b3d79936",
   base__s450x450 = "Reward_base__s450x450_8b0abaf7",
-  base$15 = "Reward_d65e1e12",
+  base$14 = "Reward_d65e1e12",
   base__dynamicBox = "Reward_base__dynamicBox_45d7782b",
   tooltipWrapper = "Reward_tooltipWrapper_75b925a5",
   icon$4 = "Reward_icon_e152f13b",
@@ -36145,7 +36215,7 @@ var multiValueTypes = [
     base__s600x450: base__s600x450,
     base__s300x300: base__s300x300,
     base__s450x450: base__s450x450,
-    base: base$15,
+    base: base$14,
     base__dynamicBox: base__dynamicBox,
     tooltipWrapper: tooltipWrapper,
     icon: icon$4,
@@ -36281,13 +36351,13 @@ var multiValueTypes = [
       ],
     });
   },
-  base$14 = "RewardsList_b956755b",
+  base$13 = "RewardsList_b956755b",
   base__vertical = "RewardsList_base__vertical_59db3c9f",
   reward = "RewardsList_reward_fc200613",
   reward__vertical = "RewardsList_reward__vertical_5f09c6e0",
   boxRewardClassName = "RewardsList_boxRewardClassName_882c908d",
   rewards_list_module_default = {
-    base: base$14,
+    base: base$13,
     base__vertical: base__vertical,
     reward: reward,
     reward__vertical: reward__vertical,
@@ -36435,14 +36505,14 @@ var themes = { primary: "primary", custom: "custom" },
   sizes$2 = { large: "large", medium: "medium", small: "small" },
   background$1 = "HorizontalTabs_background_5e3af03e",
   mainBorderImage = "HorizontalTabs_mainBorderImage_ee367896",
-  base$13 = "HorizontalTabs_69e3c6f3",
+  base$12 = "HorizontalTabs_69e3c6f3",
   outerBorder = "HorizontalTabs_outerBorder_3255d0c5",
   mainBorder = "HorizontalTabs_mainBorder_61e34c2c",
   content$2 = "HorizontalTabs_content_1ae3c4bd",
   horizontal_tabs_module_default = {
     background: background$1,
     mainBorderImage: mainBorderImage,
-    base: base$13,
+    base: base$12,
     "base__size-small": "HorizontalTabs_base__size-small_75fae891",
     "base__size-medium": "HorizontalTabs_base__size-medium_afc0934f",
     "base__size-large": "HorizontalTabs_base__size-large_12c75e24",
@@ -36451,7 +36521,7 @@ var themes = { primary: "primary", custom: "custom" },
     mainBorder: mainBorder,
     content: content$2,
   },
-  Base$5 = defineStyledComponent("Tabs", horizontal_tabs_module_default.base, {
+  Base$4 = defineStyledComponent("Tabs", horizontal_tabs_module_default.base, {
     variants: {
       size: {
         [sizes$2.large]: horizontal_tabs_module_default["base__size-large"],
@@ -36466,7 +36536,7 @@ var themes = { primary: "primary", custom: "custom" },
   }),
   Switcher = (0, import_react.forwardRef)(function ({ children: e, classNames: t, ...n }, r) {
     const a = useTabsContext();
-    return (0, import_jsx_runtime.jsx)(Base$5, {
+    return (0, import_jsx_runtime.jsx)(Base$4, {
       ...n,
       ref: r,
       className: clsx(n.className, t?.base),
@@ -36493,7 +36563,7 @@ var themes = { primary: "primary", custom: "custom" },
   background = "Tab_background_763456",
   backgroundPattern$1 = "Tab_backgroundPattern_32ac7949",
   innerBorderImage = "Tab_innerBorderImage_77cde9e",
-  base$12 = "Tab_806d6908",
+  base$11 = "Tab_806d6908",
   base__active = "Tab_base__active_a872a63f",
   content$1 = "Tab_content_4eefcae7",
   base__inactive = "Tab_base__inactive_0",
@@ -36502,7 +36572,7 @@ var themes = { primary: "primary", custom: "custom" },
     background: background,
     backgroundPattern: backgroundPattern$1,
     innerBorderImage: innerBorderImage,
-    base: base$12,
+    base: base$11,
     "base__theme-primary": "Tab_base__theme-primary_209414fd",
     base__active: base__active,
     content: content$1,
@@ -36511,7 +36581,7 @@ var themes = { primary: "primary", custom: "custom" },
     "base__size-large": "Tab_base__size-large_0",
     base__inactive: base__inactive,
   },
-  Base$4 = defineStyledComponent("Tab", tab_module_default.base, {
+  Base$3 = defineStyledComponent("Tab", tab_module_default.base, {
     variants: {
       size: {
         [sizes$2.large]: tab_module_default["base__size-large"],
@@ -36534,17 +36604,17 @@ var themes = { primary: "primary", custom: "custom" },
     u,
   ) {
     const l = useSounds();
-    return (0, import_jsx_runtime.jsx)(Base$4, {
+    return (0, import_jsx_runtime.jsx)(Base$3, {
       ...s,
       ref: u,
       theme: e,
       size: t,
       state: r === n ? "active" : "inactive",
       onMouseEnter: function (e) {
-        (r !== n && l.play("mouse-enter", { target: Base$4.displayName, original: e }), i?.(e));
+        (r !== n && l.play("mouse-enter", { target: Base$3.displayName, original: e }), i?.(e));
       },
       onClick: function (e) {
-        (r !== n && l.play("click", { target: Base$4.displayName, original: e }), o?.(e));
+        (r !== n && l.play("click", { target: Base$3.displayName, original: e }), o?.(e));
       },
       children: a,
     });
@@ -36691,17 +36761,17 @@ function SliderProvider({
     );
   return (0, import_jsx_runtime.jsx)(Context.Provider, { value: y, children: s });
 }
-var base$11 = "Controls_9c96becc",
+var base$10 = "Controls_9c96becc",
   button = "Controls_button_1d659791",
   button__plus = "Controls_button__plus_f8015a9d",
   button__disabled = "Controls_button__disabled_ebe779af",
   controls_module_default = {
-    base: base$11,
+    base: base$10,
     button: button,
     button__plus: button__plus,
     button__disabled: button__disabled,
   },
-  Base$3 = defineStyledComponent("Controls", controls_module_default.base);
+  Base$2 = defineStyledComponent("Controls", controls_module_default.base);
 function Controls({ classNames: e, ref: t, ...n }) {
   const {
     step: r,
@@ -36713,7 +36783,7 @@ function Controls({ classNames: e, ref: t, ...n }) {
   } = useSlider();
   return o
     ? null
-    : (0, import_jsx_runtime.jsxs)(Base$3, {
+    : (0, import_jsx_runtime.jsxs)(Base$2, {
         ...n,
         ref: t,
         onWheel: i,
@@ -36746,8 +36816,8 @@ function Controls({ classNames: e, ref: t, ...n }) {
         ],
       });
 }
-var base$10 = "CurrentValue_4191c6b5",
-  current_value_module_default = { base: base$10 };
+var base$9 = "CurrentValue_4191c6b5",
+  current_value_module_default = { base: base$9 };
 function CurrentValue({ className: e, children: t }) {
   const { value: n } = useSlider();
   return (0, import_jsx_runtime.jsx)("div", {
@@ -36778,14 +36848,14 @@ function useHideOverlappingIndicators({ dynamicRef: e, staticRefs: t }) {
       });
     }, [n.previousValue, n.value, e, a, t]));
 }
-var base$9 = "Indicators_f2e99d31",
+var base$8 = "Indicators_f2e99d31",
   step = "Indicators_step_e782b546",
   step__above = "Indicators_step__above_37358f97",
   step__below = "Indicators_step__below_bc3fb991",
   indicator = "Indicators_indicator_8484a8c7",
   label = "Indicators_label_f8c7ff1e",
   indicators_module_default = {
-    base: base$9,
+    base: base$8,
     step: step,
     step__above: step__above,
     step__below: step__below,
@@ -36845,8 +36915,8 @@ function Indicators({ position: e = "above", count: t, className: n, classNames:
   });
 }
 ((Indicators.Step = Step), (Indicators.positions = positions));
-var base$8 = "InteractiveArea_8d75e351",
-  interactive_area_module_default = { base: base$8 };
+var base$7 = "InteractiveArea_8d75e351",
+  interactive_area_module_default = { base: base$7 };
 function HeadlessInteractiveArea({
   className: e,
   disabled: t,
@@ -36888,14 +36958,14 @@ function InteractiveArea(e) {
     handleSliderClick: a,
   });
 }
-var base$7 = "LimitationArea_2c45b7ff",
+var base$6 = "LimitationArea_2c45b7ff",
   base__disabled$1 = "LimitationArea_base__disabled_fc664e1d",
   wrapper = "LimitationArea_wrapper_d530fcbf",
   base__small$3 = "LimitationArea_base__small_87cf0441",
   pattern$1 = "LimitationArea_pattern_33f143bb",
   base__medium$2 = "LimitationArea_base__medium_87cf0441",
   limitation_area_module_default = {
-    base: base$7,
+    base: base$6,
     base__disabled: base__disabled$1,
     wrapper: wrapper,
     base__small: base__small$3,
@@ -36942,7 +37012,7 @@ function LimitationArea(e) {
     disabled: a,
   });
 }
-var base$6 = "Thumb_94183346",
+var base$5 = "Thumb_94183346",
   base__small$2 = "Thumb_base__small_ecf8adad",
   thumb = "Thumb_caea3cfd",
   base__medium$1 = "Thumb_base__medium_830942bb",
@@ -36950,7 +37020,7 @@ var base$6 = "Thumb_94183346",
   base__full = "Thumb_base__full_830942bb",
   content = "Thumb_content_efe659d0",
   thumb_module_default = {
-    base: base$6,
+    base: base$5,
     base__small: base__small$2,
     thumb: thumb,
     base__medium: base__medium$1,
@@ -36958,7 +37028,7 @@ var base$6 = "Thumb_94183346",
     base__full: base__full,
     content: content,
   },
-  Base$2 = defineStyledComponent("Base", thumb_module_default.base, {
+  Base$1 = defineStyledComponent("Base", thumb_module_default.base, {
     variants: {
       size: {
         small: thumb_module_default.base__small,
@@ -36980,7 +37050,7 @@ function HeadlessThumb({
   ref: l,
   ...c
 }) {
-  return (0, import_jsx_runtime.jsx)(Base$2, {
+  return (0, import_jsx_runtime.jsx)(Base$1, {
     ...c,
     size: n,
     className: t?.base,
@@ -37013,7 +37083,7 @@ function Thumb(e) {
   });
 }
 var hover = "Slider_hover_9553506b",
-  base$5 = "Slider_2f883184",
+  base$4 = "Slider_2f883184",
   base__disabled = "Slider_base__disabled_913c9ec5",
   base__small$1 = "Slider_base__small_263edf46",
   base__medium = "Slider_base__medium_263edf46",
@@ -37023,7 +37093,7 @@ var hover = "Slider_hover_9553506b",
   border = "Slider_border_4aa39164",
   slider_module_default = {
     hover: hover,
-    base: base$5,
+    base: base$4,
     base__disabled: base__disabled,
     base__small: base__small$1,
     base__medium: base__medium,
@@ -37032,7 +37102,7 @@ var hover = "Slider_hover_9553506b",
     backgroundPattern: backgroundPattern,
     border: border,
   },
-  Base$1 = defineStyledComponent(BASE_COMPONENT_NAME, slider_module_default.base, {
+  Base = defineStyledComponent(BASE_COMPONENT_NAME, slider_module_default.base, {
     variants: {
       size: {
         small: slider_module_default.base__small,
@@ -37060,7 +37130,7 @@ var hover = "Slider_hover_9553506b",
     ..._
   }) {
     const h = (0, import_react.useRef)(null);
-    return (0, import_jsx_runtime.jsxs)(Base$1, {
+    return (0, import_jsx_runtime.jsxs)(Base, {
       className: clsx(d && slider_module_default.base__disabled, u),
       ref: assignRefs([m ?? null, h]),
       size: t,
@@ -37112,77 +37182,7 @@ var hover = "Slider_hover_9553506b",
   (Slider.Controls = Controls),
   (Slider.Indicators = Indicators),
   (Slider.CurrentValue = CurrentValue));
-var base$4 = "Tooltip_6d997cee",
-  decorator = "Tooltip_decorator_b3486d4e",
-  tooltip_module_default = { base: base$4, decorator: decorator },
-  Base = defineStyledComponent("Base", tooltip_module_default.base),
-  Decorator = defineStyledComponent("Decorator", tooltip_module_default.decorator),
-  Tooltip = (0, import_react.forwardRef)(function ({ children: e, ...t }, n) {
-    const r = (0, import_react.useRef)(null);
-    return (
-      (0, import_react.useLayoutEffect)(() => {
-        const e = getSize$2("rem");
-        ((document.body.style.width = `${e.width}rem`),
-          (document.body.style.height = `${e.height}rem`));
-      }, []),
-      useRefResizeObserver(r, (e) => {
-        const t = e.target;
-        if (!(t instanceof HTMLElement)) return;
-        const n = t.scrollWidth,
-          r = t.scrollHeight;
-        (resize$1(n, r),
-          (document.body.style.width = `${n}px`),
-          (document.body.style.height = `${r}px`));
-        const a = window.getComputedStyle(t);
-        setSidePaddingsRem$1({
-          top: parseInt(a.getPropertyValue("padding-top"), 10),
-          left: parseInt(a.getPropertyValue("padding-left"), 10),
-          right: parseInt(a.getPropertyValue("padding-right"), 10),
-          bottom: parseInt(a.getPropertyValue("padding-bottom"), 10),
-        });
-      }),
-      (0, import_jsx_runtime.jsx)(Base, {
-        ...t,
-        ref: function (e) {
-          ((r.current = e), "function" == typeof n ? n(e) : n && (n.current = e));
-        },
-        children: e,
-      })
-    );
-  });
-Tooltip.Decorator = Decorator;
-var DAYS_IN_WEEK = 7,
-  HOURS_IN_DAY = 24,
-  MS_IN_SECOND = 1e3,
-  ONE_MINUTE = 60,
-  ONE_HOUR = 3600,
-  ONE_DAY = 24 * ONE_HOUR,
-  ONE_WEEK = 7 * ONE_DAY,
-  NOW_IN_SECONDS = Date.now() / 1e3,
-  getRegionalDateTime = RegionalDateTime.getRegionalDateTime,
-  getFormattedDateTime = RegionalDateTime.getFormattedDateTime;
-function getTimeUnits(e = 0) {
-  let t = e;
-  const n = Math.trunc(t / ONE_DAY);
-  t -= n * ONE_DAY;
-  const r = Math.trunc(t / ONE_HOUR);
-  t -= r * ONE_HOUR;
-  const a = Math.trunc(t / 60);
-  return ((t -= 60 * a), { days: n, hours: r, minutes: a, seconds: t });
-}
-var getRoundedTimeUnitDescription = (e, t = !0) =>
-    e.days > 7 && t
-      ? format(R.strings.common.duration.days(), { days: e.days })
-      : e.days >= 1
-        ? 0 === e.hours
-          ? format(R.strings.common.duration.days(), { days: e.days })
-          : `${format(R.strings.common.duration.days(), { days: e.days })} ${format(R.strings.common.duration.hours(), { hours: e.hours })}`
-        : e.hours >= 1
-          ? 0 === e.minutes
-            ? format(R.strings.common.duration.hours(), { hours: e.hours })
-            : `${format(R.strings.common.duration.hours(), { hours: e.hours })} ${format(R.strings.common.duration.minutes(), { minutes: e.minutes })}`
-          : format(R.strings.common.duration.minutes(), { minutes: e.minutes || 1 }),
-  DateTime = ({
+var DateTime = ({
     datetime: e,
     format: t = DateTimeFormatsEnum.ShortDate,
     isConvertedToLocal: n = !0,
@@ -37619,278 +37619,278 @@ var base$2 = "Counter_dc10b86a",
     });
   };
 export {
-  roles as $,
+  statusTypes as $,
   toSeconds as $a,
   lastElement as $i,
   FormatString as $n,
   useMount as $r,
   WithDiscount as $t,
-  sizes$4 as A,
+  Timer as A,
   writeClipboard as Aa,
   map as Ai,
   types$4 as An,
   useTooltip as Ar,
-  SimpleTooltip$1 as At,
-  DragAndDrop as B,
+  ProgressBar as At,
+  toggleThemes as B,
   convert as Ba,
   observable$1 as Bi,
   Base$26 as Bn,
   config as Br,
   literal as Bt,
-  ExtendedText as C,
+  SceneWrapper as C,
   initExternalPaddings$1 as Ca,
   calcPercent as Ci,
   mediumTankRoles as Cn,
   createMultipleTargetOverrides as Cr,
-  loadPlugin as Ct,
-  Slot as D,
+  nationById as Ct,
+  sizes$4 as D,
   get$2 as Da,
   NUMBERS_ALPHABET as Di,
   isTypeValidValue as Dn,
   useParamTooltip as Dr,
-  directions$1 as Dt,
-  SceneWrapper as E,
+  VehicleRole as Dt,
+  overlayTypes as E,
   setContentReady as Ea,
   LOWER_ALPHABET as Ei,
   isRentVehicle as En,
   useBackdropTooltip as Er,
-  sizes$10 as Et,
-  sizes$6 as F,
+  VehicleInfo as Et,
+  KeyButton as F,
   normalizeResource as Fa,
   createMockControls as Fi,
   useLazyModel as Fn,
   useThrottle as Fr,
   createParser as Ft,
-  Input as G,
+  Sprite as G,
   hours as Ga,
   filterMap as Gi,
   useVerticalScroll as Gn,
   easings as Gr,
   optional as Gt,
-  Toggle as H,
+  useInput as H,
   fromMs as Ha,
   runInAction as Hi,
   MaskArea as Hn,
   useSpringValue as Hr,
   minValue as Ht,
-  snakeToCamel as I,
+  DragAndDrop as I,
   MS_IN_SECOND$1 as Ia,
   chunks as Ii,
   Button$1 as In,
   useSkipFrame as Ir,
   array as It,
-  useHoverState as J,
+  VehicleImage as J,
   seconds as Ja,
   findIndexLast as Ji,
   useScrollByDragElements as Jn,
   useKeydownListener as Jr,
   pipe as Jt,
-  useInput as K,
+  RentalCounter as K,
   minutes as Ka,
   find as Ki,
   Base$27 as Kn,
   useLoop as Kr,
   parse$1 as Kt,
-  ImageSize as L,
+  useDragAndDrop as L,
   getRealFormat as La,
   makeActions as Li,
   HeadlessButton as Ln,
   useScaleState$1 as Lr,
   boolean as Lt,
-  Waiting as M,
+  sizes$6 as M,
   onRescale as Ma,
   mapRange as Mi,
   __vitePreload as Mn,
   useSpecialPopover as Mr,
-  usePopover as Mt,
-  Timer as N,
+  fromModel as Mt,
+  ImageSize as N,
   getRegionalDateTime$1 as Na,
   assert as Ni,
   LazyModel as Nn,
   useRem as Nr,
-  renderResolvedString as Nt,
-  LoadoutItem as O,
+  perkStates as Nt,
+  Switcher$1 as O,
   sendEvent$2 as Oa,
   createString as Oi,
   normilizeVehicleType as On,
   useSimpleTooltip as Or,
-  Checkbox as Ot,
-  formats as P,
+  sizes$11 as Ot,
+  Background as P,
   capitalize as Pa,
   createLayoutReadyInEffect as Pi,
   createOptionalDLProvider as Pn,
   useTimeout as Pr,
-  renderString as Pt,
-  perkStates as Q,
+  roles as Pt,
+  Discount as Q,
   toMinutes as Qa,
   insertBefore as Qi,
   Bubble as Qn,
   useIsFirstRender as Qr,
-  nationById as Qt,
-  Background as R,
+  Tooltip$2 as Qt,
+  Toggle as R,
   format$2 as Ra,
   action as Ri,
   sizes$18 as Rn,
   useResize as Rr,
   enum_ as Rt,
-  ProgressBar as S,
+  isEmptyObject as S,
   getViewGlobalPosition$1 as Sa,
   MAX_i32 as Si,
   lightTankRoles as Sn,
   useSoundsOptional as Sr,
-  injectGFPlugins as St,
-  isEmptyObject as T,
+  renderString as St,
+  LoadoutItem as T,
   remToPx$1 as Ta,
   roundTo as Ti,
   getVehicleImageKey as Tn,
   createTargetOverrides as Tr,
-  VehicleRole as Tt,
-  toggleSizes as U,
+  snakeToCamel as Tt,
+  placeholderVisibility as U,
   greaterThan as Ua,
   every as Ui,
   DefaultScroll as Un,
   useSprings as Ur,
   number as Ut,
-  useDragAndDrop as V,
+  Input as V,
   days as Va,
   reaction as Vi,
   Area as Vn,
   useSpring as Vr,
   minLength as Vt,
-  toggleThemes as W,
+  useHoverState as W,
   greaterThanOrEqual as Wa,
   filter$1 as Wi,
   Bar as Wn,
   useTransition$2 as Wr,
   object as Wt,
-  TankmanSchema as X,
+  ScrollVelocityGuardContent as X,
   toDays as Xa,
   get$1 as Xi,
   useScrollBounding as Xn,
   useHandleKeyup as Xr,
   transform as Xt,
-  Sprite as Y,
+  ErrorHandler as Y,
   subtract as Ya,
   forEach as Yi,
   Area$1 as Yn,
   useHandleKeydown as Yr,
   string as Yt,
-  fromModel as Z,
+  List as Z,
   toHours as Za,
   groupMapBy as Zi,
   useHorizontalScroll as Zn,
   useInsideEvent as Zr,
   union as Zt,
-  useLoadPlugin as _,
+  formatPrintf as _,
   clamp$1 as _a,
   breakpointsByType as _i,
   vehicleState as _n,
   useExternalPaddings as _r,
-  Tooltip$1 as _t,
+  sizes$10 as _t,
   PrestigeEmblem as a,
   some as aa,
   useSyncSizeTexture as ai,
   types$3 as an,
   intl$4 as ao,
   Image$1 as ar,
-  List as at,
-  getRewardImage as b,
+  require_classnames as at,
+  ExtendedText as b,
   enableFullScreenModeSupported$1 as ba,
   comparer as bi,
   getRoleByKey as bn,
   SoundsProvider as br,
-  asMemoized as bt,
+  usePopover as bt,
   DateTime_default as c,
   unsafeGet as ca,
   usePrevious as ci,
   Route as cn,
   logBySeverity as co,
   observer as cr,
-  CardSingle as ct,
-  Slider as d,
+  SimpleTooltip as ct,
+  Tabs as d,
   keyCodes as da,
   useAdaptive as di,
   GradientText as dn,
   asFunction as do,
   JSXBuilder as dr,
-  useCardsWrapperContext as dt,
+  Slottable as dt,
   map$1 as ea,
   useUnmount as ei,
   Currency as en,
   easings$1 as eo,
   FormatText as er,
-  RentalCounter as et,
-  sizes$1 as f,
+  CardSingle as et,
+  sizes$2 as f,
   promiseWithResolvers as fa,
   useUpscale as fi,
   Video as fn,
   assignRefs as fr,
-  useCardContext as ft,
-  isReactComponent as g,
+  asMemoized as ft,
+  Reward as g,
   noop$2 as ga,
   breakpoints as gi,
   sizes$17 as gn,
   createSimpleGetter as gr,
-  SimpleTooltip as gt,
-  themes as h,
+  Checkbox as gt,
+  useLoadPlugin as h,
   identity as ha,
   require_jsx_runtime as hi,
   VehicleType as hn,
   initializeModelWithContext as hr,
-  BackportTooltip as ht,
+  loadPlugin as ht,
   Counter as i,
   reduce as ia,
   throttle_default as ii,
   sizes$12 as in,
   SoundsRClassProvider as io,
   Atlas as ir,
-  ScrollVelocityGuardContent as it,
-  Switcher$1 as j,
+  useCardContext as it,
+  formats as j,
   mouse$1 as ja,
   delay as ji,
   VehicleLevel as jn,
   useWulfTooltip as jr,
-  Popover as jt,
-  overlayTypes as k,
+  TankmanSchema as jt,
+  Waiting as k,
   play$1 as ka,
   filter as ki,
   sameTanksRemap as kn,
   useSpecialTooltip as kr,
-  sizes$11 as kt,
-  getRegionalDateTime as l,
+  directions$1 as kt,
+  Slider as l,
   isNonNullable as la,
   useAdaptiveWidth as li,
   Switch$1 as ln,
   concatWithPath as lo,
   UIProvider as lr,
-  CardsWrapper as lt,
-  sizes$2 as m,
+  Tooltip as lt,
+  isReactComponent as m,
   addEventListener$1 as ma,
   useMedia as mi,
   useRouter as mn,
   computedFn as mr,
-  BackdropTooltip as mt,
+  injectGFPlugins as mt,
   Countdown_default as n,
   mapFilter as na,
   useDebounce as ni,
   discountTypes as nn,
   require_react_dom as no,
   sizes$19 as nr,
-  VehicleImage as nt,
+  Card as nt,
   grades as o,
   sort as oa,
   useRefResizeObserver as oi,
   PlayerInfo as on,
   DateTimeFormatsEnum as oo,
   ResourceImage as or,
-  Discount as ot,
-  Tabs as p,
+  BackdropTooltip as ot,
+  themes as p,
   DisposeBuilder as pa,
   MediaWrapperElement as pi,
   ModelRouterProvider as pn,
   computeds as pr,
-  require_classnames as pt,
-  placeholderVisibility as q,
+  Accordion as pt,
+  UnknownVehicleImage as q,
   now$1 as qa,
   findIndex$1 as qi,
   dragDirections as qn,
@@ -37902,53 +37902,53 @@ export {
   imageSizes$1 as rn,
   require_react as ro,
   defineStyledComponent as rr,
-  ErrorHandler as rt,
+  useCardsWrapperContext as rt,
   sizes as s,
   toArray$1 as sa,
   useEvent as si,
   TruncatedText as sn,
   ImagesRClassProvider as so,
   useLocalObservable as sr,
-  statusTypes as st,
+  BackportTooltip as st,
   TextButton as t,
   mapExists as ta,
   useEmitter as ti,
   currencyTypes as tn,
   clsx as to,
   upgradeLegacy as tr,
-  UnknownVehicleImage as tt,
-  Tooltip as u,
+  CardsWrapper as tt,
+  sizes$1 as u,
   iter as ua,
   UPSCALE as ui,
   matchPath as un,
   resources as uo,
   runView as ur,
-  Card as ut,
-  Reward as v,
+  Slot$1 as ut,
+  getRewardImage as v,
   compose as va,
   readKey as vi,
   WITHOUT_ROLE as vn,
   useClickOutside as vr,
-  Slot$1 as vt,
-  MultilineOverflow as w,
+  SimpleTooltip$1 as vt,
+  Slot as w,
   pxToRem$1 as wa,
   parseValid as wi,
   roles$1 as wn,
   createSoundPlay as wr,
-  VehicleInfo as wt,
-  getRewardValueType as x,
+  getRegionalDateTime as wt,
+  MultilineOverflow as x,
   forceTriggerMouseMove$1 as xa,
   isNumber as xi,
   heavyTankRoles as xn,
   useSounds as xr,
-  Accordion as xt,
-  formatPrintf as y,
+  renderResolvedString as xt,
+  getRewardValueType as y,
   getKeyNameFromScanCode as ya,
   mouseButtons as yi,
   atSpgRoles as yn,
   useSpecialContextMenu as yr,
-  Slottable as yt,
-  KeyButton as z,
+  Popover as yt,
+  toggleSizes as z,
   compare as za,
   autorun as zi,
   themes$1 as zn,

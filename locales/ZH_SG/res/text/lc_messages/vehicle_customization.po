@@ -325,6 +325,27 @@ msgstr "家族补给"
 msgid "attachment/Mafia_Tommys_story/Cus_184_BP19_RacingKit"
 msgstr "困难的公平竞争"
 
+msgid "attachment/News_Crew"
+msgstr "新闻团队"
+
+msgid "attachment/News_Crew/Cus_319_TVNews_Satellite"
+msgstr "卫星天线"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera"
+msgstr "演播室摄像机"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera/description"
+msgstr "从会议室到客厅，请锁定《最新消息》，收看值得您信赖的新闻内容：每个整点，准时播报。我们第一时间抵达现场，让您第一时间掌握消息。"
+
+msgid "attachment/News_Crew/Cus_321_TVNews_Equipment1"
+msgstr "控制台机架"
+
+msgid "attachment/News_Crew/Cus_322_TVNews_Equipment2"
+msgstr "收音套组"
+
+msgid "attachment/News_Crew/Cus_323_TVNews_Equipment3"
+msgstr "制作人设备"
+
 msgid "attachment/Nostalgia_Overload"
 msgstr "怀旧狂潮"
 
@@ -426,6 +447,27 @@ msgstr "节庆船锚"
 
 msgid "attachment/River_Race_Revelry/Cus_228_DB_Boat"
 msgstr "贡品龙舟"
+
+msgid "attachment/Santa_Rocks"
+msgstr "圣诞超赞"
+
+msgid "attachment/Santa_Rocks/Cus_329_SantaRocks_Husky"
+msgstr "甩头哈士奇"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree"
+msgstr "重金属树"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree/description"
+msgstr "冷冽钢铁的象征，代表着坚不可摧的节日精神，非常适合在“节日大作战”活动期间及之后散播爆炸性的欢乐。"
+
+msgid "attachment/Santa_Rocks/Cus_331_SantaRocks_XmasBoxes"
+msgstr "酷炫圣诞礼物"
+
+msgid "attachment/Santa_Rocks/Cus_332_SantaRocks_Snowman"
+msgstr "膨胀雪人哥"
+
+msgid "attachment/Santa_Rocks/Cus_333_SantaRocks_Candy"
+msgstr "杀手拐杖糖"
 
 msgid "attachment/Search_and_Destroy"
 msgstr "搜敌歼灭"
@@ -3751,6 +3793,12 @@ msgstr "方位角"
 msgid "camouflage/bp2025_s19_usa/label"
 msgstr "电波猎手"
 
+msgid "camouflage/bp2026_december_1/label"
+msgstr "摇滚圣诞"
+
+msgid "camouflage/bp2026_december_2/label"
+msgstr "最新消息"
+
 msgid "camouflage/bp2026_june_1/label"
 msgstr "切比沙丘"
 
@@ -5562,6 +5610,9 @@ msgstr "迷彩样式由形状各一的各色斑点组成，在沙漠环境中能
 
 msgid "camouflage/gift_camouflage_winter/label"
 msgstr "“大斑点”·冬季"
+
+msgid "camouflage/gift_ny_27/label"
+msgstr "节日经典"
 
 msgid "camouflage/girls_und_panzer_2024_jatkosota/description"
 msgstr "?empty?"
@@ -17092,8 +17143,17 @@ msgstr "我这人比较老派"
 msgid "inscription/special/special_898"
 msgstr "别做噩梦"
 
+msgid "inscription/special/special_899"
+msgstr "圣诞超赞！"
+
 msgid "inscription/special/special_90"
 msgstr "2017莫斯科总决赛"
+
+msgid "inscription/special/special_900"
+msgstr "圣诞狂欢"
+
+msgid "inscription/special/special_901"
+msgstr "直播中"
 
 msgid "inscription/special/special_906"
 msgstr "阿罗哈"
@@ -20679,6 +20739,15 @@ msgstr "钢铁争霸史诗胜利"
 
 msgid "projection_decals/special/projection_decal_115/description"
 msgstr "发放给在世界地图钢铁争霸活动中，军团连胜场次最多的成员。"
+
+msgid "projection_decals/special/projection_decal_1153"
+msgstr "圣诞老人炫技"
+
+msgid "projection_decals/special/projection_decal_1154"
+msgstr "百强排行榜"
+
+msgid "projection_decals/special/projection_decal_1155"
+msgstr "称霸收视"
 
 msgid "projection_decals/special/projection_decal_116"
 msgstr "星条旗"
@@ -26947,6 +27016,15 @@ msgstr "工程师的工具箱"
 msgid "special_style/EngineersToolkit_desc"
 msgstr "可在“Waffentrager：审判时刻”活动期间获取的全季节风格。"
 
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst"
+msgstr "风火轮"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc"
+msgstr "奇幻风格，旨在颂扬哪吒的烈火之魂。"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc/long"
+msgstr "“啊…… 哪吒。这名字毫不陌生，对吧？\n\n他生性顽劣，凡间难容，不仅挑战天威，更激怒了东海龙王——最终迎来悲惨结局…… 至少表面上是如此。\n\n孩子，你知道吗，他不久后便重生，成为受人敬奉的神祇。\n\n环绕在他身旁的是混天绫——用来捆绑敌人的一条凶猛绯红彩带。他手中握着火尖枪，其烈焰比太阳还要耀眼。而他的手腕上，则有着力量无边的神器——黄金乾坤圈。\n\n喔，他的故事有千百种版本——但请记取他的教训：并非反抗都会招致毁灭。”"
+
 msgid "special_style/F108_Panhard_EBR_105_MDXXIII4_3DSt"
 msgstr "复古改装车"
 
@@ -29074,6 +29152,24 @@ msgstr "全季节风格，衬托出侦察兵的坚忍不拔。"
 msgid "special_style/bp2025_s19_usa_desc/long"
 msgstr "“我不知道我们在这会发现什么，但我已掌握所有必要情报：有股信号，而我们就是要来追踪它的。装备算是精良，然而地形有些令人不安，天气更是恶中之恶。但这一切都是工作的一部分。我待过更糟的环境，我愿意为团队牺牲生命......但千万别走到那一步。无论如何，不管我们将面对谁，他们正在跟某人通话——我们必须查出这个人的身份才能回家。”"
 
+msgid "special_style/bp2026_december_1"
+msgstr "摇滚圣诞"
+
+msgid "special_style/bp2026_december_1_desc"
+msgstr "喧闹的全季节风格，献给准备在节日嗨翻的玩家。"
+
+msgid "special_style/bp2026_december_1_desc/long"
+msgstr "圣诞前夕的夜晚，屋里静悄悄\n万物都已沉睡，连老鼠也不吵\n小精灵们在炉火边，把音箱小心堆好\n因为摇滚的雷鸣，即将响彻云霄\n一位红衣访客，从壁炉里现身登场\n插上吉他，随即狂飙起独奏声响\n圣诞树在颤抖，拐杖糖也跟着摇晃\n睡眼惺忪的一家人，连忙冲下楼探望\n送礼人弹得正起劲，全家人愣住动也不动\n只听他高声唱出副歌：圣诞万岁，摇滚圣诞老人驾到！"
+
+msgid "special_style/bp2026_december_2"
+msgstr "最新消息"
+
+msgid "special_style/bp2026_december_2_desc"
+msgstr "实用的全季节风格，专为报道前线头条新闻而打造。"
+
+msgid "special_style/bp2026_december_2_desc/long"
+msgstr "有线电视新闻节目《最新消息》今天揭晓其首个“履带上的演播室”：业界首创的转播车与坦克混合体，电视台负责人更承诺将让这个热门节目“以轰动性的方式为今年收官”。\n\n在与媒体分享的一份声明中，首席执行官Hartley表示，这独一无二的战车能让记者在“其他电视台避之唯恐不及”的高风险地区安全进行报道，并呼吁观众每天准时收看，以帮助《最新消息》“称霸收视”，他还誓言这个节日季将“充满爆炸性的独家新闻”。"
+
 msgid "special_style/bp2026_june_1"
 msgstr "切比沙丘"
 
@@ -30687,6 +30783,15 @@ msgstr "一种独特的全季节风格，通过在2019年节日大作战活动�
 
 msgid "special_style/gift_NY_2019_desc/long"
 msgstr "一种独特的全季节风格，通过在2019年节日大作战活动期间完成魔幻新年收藏获得。它会给您的车库带回节日的氛围。没有国家限制。"
+
+msgid "special_style/gift_ny_27"
+msgstr "节日经典"
+
+msgid "special_style/gift_ny_27_desc"
+msgstr "披上典雅的节庆全季节风格，暖意全上心头。"
+
+msgid "special_style/gift_ny_27_desc/long"
+msgstr "啊，就在那里！真是令人赞叹：\n礼盒叠得老高，包装得漂漂亮亮\n点缀着冬青、小精灵和鼓鼓的圣诞袜\n我猜里头藏着数不尽的惊喜\n陀螺、巧克力、成套的小睡衣……\n好是好，却总觉得还少了点东西\n因为你我都心知肚明，最棒的礼物\n要有一门火炮，再配上指挥塔才够酷！\n或许再加上履带和瞄准镜\n里头再塞满银币——但愿这不算太过奢望\n这样的礼物，才能让人永生难忘！"
 
 msgid "special_style/girls_und_panzer"
 msgstr "大洗女子学园"

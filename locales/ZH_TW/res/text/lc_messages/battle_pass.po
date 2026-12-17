@@ -265,6 +265,9 @@ msgstr "戰車遠征"
 msgid "chapter/fullName/10021"
 msgstr "野牛頌"
 
+msgid "chapter/fullName/10071"
+msgstr "聖誕陰謀"
+
 msgid "chapter/fullName/1114"
 msgstr "野牛頌"
 
@@ -282,6 +285,9 @@ msgstr "堅忍鬥士"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "野牛頌"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "聖誕陰謀"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "野牛頌"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "購買遠征通行證"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "購買遠征通行證後，您將立即獲得一輛附帶獨特 3D 風格的加值車輛，並可獲取所有進階獎勵。"
+msgstr "購買遠征通行證，您將立即獲得另一名獨特乘員，亦能獲取所有進階獎勵。"
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "其他獎勵：%(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "戰車遠征賽季 %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "戰車遠征"
+msgstr "戰車遠征：聖誕陰謀"
 
 msgid "navigation/intro"
 msgstr "戰車遠征賽季 %(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "戰車遠征精英循環"
 
 msgid "navigation/progression"
-msgstr "戰車遠征章節"
+msgstr "戰車遠征：聖誕陰謀"
 
 msgid "navigation/tankmenScreen"
 msgstr "獨特乘員"
@@ -1114,11 +1120,17 @@ msgstr "戰車遠征：「%(chapter)s」章節，階段 %(level)s"
 msgid "season/fullName/1002"
 msgstr "野牛頌"
 
+msgid "season/fullName/1007"
+msgstr "聖誕陰謀"
+
 msgid "season/fullName/21"
 msgstr "穩扎穩打"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "野牛頌"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "聖誕陰謀"
 
 msgid "season/fullNameUppercased/21"
 msgstr "穩扎穩打"

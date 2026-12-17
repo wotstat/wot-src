@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "「啊… 哪吒。這名字毫不陌生，對吧？\n\n他生性頑劣，凡間難容，不僅挑戰天威，更激怒了東海龍王 — 最終迎來悲慘結局… 至少表面上是如此。\n\n孩子，你知道嗎，他不久後便重生，成為受人敬奉的神祇。\n\n環繞在他身旁的是混天綾 — 用來綑綁敵人的一條兇猛緋紅彩帶。他手中握著火尖槍，其烈焰比太陽更加耀眼。而他的手腕上，則有著力量無邊的神器 — 黃金乾坤圈。\n\n喔，他的故事有千百種版本 — 但請記取他的教訓：並非反抗都會招致毀滅。」"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "具有四支車軸與兩種移動模式的輪式車輛：巡航及高速。極佳的速度與動力彌補了可視範圍平庸和偏低的火力。此外，良好的隱蔽性讓此車輛能扮演好主動偵察的角色，並在側翼機動與突破敵人戰線時發揮良好效果。"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "W-A-F Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "奇幻風格，旨在頌揚哪吒的烈火之魂。"
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "1954–1955 年間，一些 Panhard EBR 裝甲車配備了 AMX 13 75 FL 10 炮塔以提升其火力。它們有著相同的炮塔環，也不需要變更車身設計。這輛現代化升級後的裝甲車投入了法國陸軍服役。"
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

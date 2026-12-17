@@ -265,6 +265,9 @@ msgstr "배틀 패스"
 msgid "chapter/fullName/10021"
 msgstr "들소의 노래"
 
+msgid "chapter/fullName/10071"
+msgstr "크리스마스를 둘러싼 음모"
+
 msgid "chapter/fullName/1114"
 msgstr "들소의 노래"
 
@@ -282,6 +285,9 @@ msgstr "금욕주의자"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "들소의 노래"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "크리스마스를 둘러싼 음모"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "들소의 노래"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "강화 패스 구매"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "강화 패스 구매 시 프리미엄 전차와 특별 3D 스타일 및 모든 강화 패스 보상을 즉시 획득할 수 있습니다."
+msgstr "강화 패스를 구매하면 또 다른 특별 승무원과 모든 강화 보상을 즉시 획득할 수 있습니다."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "그 외 보상: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "배틀 패스 시즌 %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "배틀 패스"
+msgstr "배틀 패스: 크리스마스를 둘러싼 음모"
 
 msgid "navigation/intro"
 msgstr "배틀 패스 시즌 %(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "배틀 패스 정예 행로"
 
 msgid "navigation/progression"
-msgstr "배틀 패스 챕터"
+msgstr "배틀 패스: 크리스마스를 둘러싼 음모"
 
 msgid "navigation/tankmenScreen"
 msgstr "특별 승무원"
@@ -1114,11 +1120,17 @@ msgstr "배틀 패스: %(chapter)s 챕터 스테이지 %(level)s"
 msgid "season/fullName/1002"
 msgstr "들소의 노래"
 
+msgid "season/fullName/1007"
+msgstr "크리스마스를 둘러싼 음모"
+
 msgid "season/fullName/21"
 msgstr "현실주의자"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "들소의 노래"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "크리스마스를 둘러싼 음모"
 
 msgid "season/fullNameUppercased/21"
 msgstr "현실주의자"

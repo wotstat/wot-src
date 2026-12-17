@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "풍화륜"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "풍화륜"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "\"나타... 한 번쯤 들어본 적 있는 이름이지?\n\n인간 세상조차 감당하지 못할 만큼 거칠었던 아이 말이야. 그는 하늘에 맞서고 동해 용왕의 분노를 사 결국 비참한 최후를 맞이했지.\n\n하지만 얘야, 그는 신으로 다시 태어났단다.\n\n그의 주위에는 적을 휘감는 맹렬한 진홍색 띠 혼천릉이 춤을 추고, 손에는 태양보다 더 밝게 타오르는 화첨창이 들려 있었으며, 손목에는 무한한 힘을 지닌 유물인 황금 건곤권이 채워져 있었어.\n\n아, 그의 이야기는 수천 가지 방식으로 전해져 왔단다. 모든 반항이 파멸로 이어지는 것은 아니라는 교훈을 명심하거라.\""
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "순항, 가속 모드 두 가지를 사용할 수 있으며 차축 4개로 설계된 차륜 전차입니다. 평균적인 관측 범위, 낮은 화력은 엄청난 속력과 기동성으로 상쇄할 수 있습니다. 또한, 위장률이 뛰어나 적극적인 정찰 역할을 소화할 수 있으며 적의 측면을 노리거나 적진으로 빠르게 돌파하는 전술도 구사할 수 있습니다."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "풍화륜"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "나타의 불꽃 같은 기개가 깃든 환상적인 스타일"
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "1954년부터 1955년까지 여러 Panhard EBR 장갑 차량에 AMX 13 75 FL 10 포탑을 장착하여 화력을 강화하였다. 포탑 구동부 크기가 같아 차체 설계를 변경하지 않아도 되었다. 이렇게 현대화 작업을 거친 장갑 차량은 프랑스 육군에 배치되었다."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "풍화륜"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

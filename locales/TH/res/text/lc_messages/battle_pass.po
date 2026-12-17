@@ -265,6 +265,9 @@ msgstr "บัตรผ่านการรบ"
 msgid "chapter/fullName/10021"
 msgstr "บทเพลงแห่งกระทิง"
 
+msgid "chapter/fullName/10071"
+msgstr "การสมคบคิดคริสต์มาส"
+
 msgid "chapter/fullName/1114"
 msgstr "บทเพลงแห่งกระทิง"
 
@@ -282,6 +285,9 @@ msgstr "ผู้สงบนิ่ง"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "บทเพลงแห่งกระทิง"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "การสมคบคิดคริสต์มาส"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "บทเพลงแห่งกระทิง"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "ซื้อบัตรผ่านปรับปรุง"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "เมื่อทำการซื้อบัตรผ่านปรับปรุง คุณจะได้รับพาหนะพิเศษพร้อมรูปแบบสามมิติเพาะและรางวัลบัตรผ่านปรับปรุงทั้งหมดโดยทันที"
+msgstr "ในการซื้อบัตรผ่านปรับปรุง คุณจะได้รับสมาชิกพลรถถังงานรื่นเริงเฉพาะอีกคนทันทีพร้อมกับรางวัลบัตรผ่านปรับปรุงทั้งหมด"
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "รางวัลอื่นๆ: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "บัตรผ่านการรบฤดูกาล %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "บัตรผ่านการรบ"
+msgstr "บัตรผ่านการรบ: การสมคบคิดคริสต์มาส"
 
 msgid "navigation/intro"
 msgstr "บัตรผ่านการรบฤดูกาล %(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "การแข่งชั้นยอดบัตรผ่านการรบ"
 
 msgid "navigation/progression"
-msgstr "บทบัตรผ่านการรบ"
+msgstr "บัตรผ่านการรบ: การสมคบคิดคริสต์มาส"
 
 msgid "navigation/tankmenScreen"
 msgstr "สมาชิกพลรถถังเฉพาะ"
@@ -1114,11 +1120,17 @@ msgstr "บัตรผ่านการรบบทที่ %(chapter)s ด�
 msgid "season/fullName/1002"
 msgstr "บทเพลงแห่งกระทิง"
 
+msgid "season/fullName/1007"
+msgstr "การสมคบคิดคริสต์มาส"
+
 msgid "season/fullName/21"
 msgstr "โดนกักบริเวณ"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "บทเพลงแห่งกระทิง"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "การสมคบคิดคริสต์มาส"
 
 msgid "season/fullNameUppercased/21"
 msgstr "โดนกักบริเวณ"

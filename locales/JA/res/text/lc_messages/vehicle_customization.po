@@ -325,6 +325,27 @@ msgstr "ファミリーからの支給品"
 msgid "attachment/Mafia_Tommys_story/Cus_184_BP19_RacingKit"
 msgstr "本気のフェアプレイ"
 
+msgid "attachment/News_Crew"
+msgstr "報道クルー"
+
+msgid "attachment/News_Crew/Cus_319_TVNews_Satellite"
+msgstr "パラボラ"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera"
+msgstr "放送用カメラ"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera/description"
+msgstr "会議室からリビングまで、『The Update』が信頼できるニュースをお届けします。毎時定時に放送。現場から最速で、誰よりも早く情報をお届け。"
+
+msgid "attachment/News_Crew/Cus_321_TVNews_Equipment1"
+msgstr "コントロールラック"
+
+msgid "attachment/News_Crew/Cus_322_TVNews_Equipment2"
+msgstr "レコーディング・リグ"
+
+msgid "attachment/News_Crew/Cus_323_TVNews_Equipment3"
+msgstr "プロデューサーのセットアップ"
+
 msgid "attachment/Nostalgia_Overload"
 msgstr "溢れ出すノスタルジア"
 
@@ -426,6 +447,27 @@ msgstr "祝祭の錨"
 
 msgid "attachment/River_Race_Revelry/Cus_228_DB_Boat"
 msgstr "祭りに捧ぐ船"
+
+msgid "attachment/Santa_Rocks"
+msgstr "サンタ・ロックス"
+
+msgid "attachment/Santa_Rocks/Cus_329_SantaRocks_Husky"
+msgstr "ヘッドバンガー・ハスキー"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree"
+msgstr "ヘビメタ・ツリー"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree/description"
+msgstr "不屈のお祭り気分を象徴する冷徹な鋼のシンボル。「ホリデー作戦」とその先で爆発的な喜びを広めるのに最適。"
+
+msgid "attachment/Santa_Rocks/Cus_331_SantaRocks_XmasBoxes"
+msgstr "クールなクリスマス・プレゼント"
+
+msgid "attachment/Santa_Rocks/Cus_332_SantaRocks_Snowman"
+msgstr "ビニール・スノーブロ"
+
+msgid "attachment/Santa_Rocks/Cus_333_SantaRocks_Candy"
+msgstr "キラー・キャンディーケイン"
 
 msgid "attachment/Search_and_Destroy"
 msgstr "サーチ・アンド・デストロイ"
@@ -3751,6 +3793,12 @@ msgstr "方位角"
 msgid "camouflage/bp2025_s19_usa/label"
 msgstr "ハム・スピリット"
 
+msgid "camouflage/bp2026_december_1/label"
+msgstr "ロッキン・クリスマス"
+
+msgid "camouflage/bp2026_december_2/label"
+msgstr "ジ・アップデート"
+
 msgid "camouflage/bp2026_june_1/label"
 msgstr "エルグ・シェビ"
 
@@ -5562,6 +5610,9 @@ msgstr "この迷彩パターンは、車輌のシルエットを判別しづら
 
 msgid "camouflage/gift_camouflage_winter/label"
 msgstr "大斑点 冬季"
+
+msgid "camouflage/gift_ny_27/label"
+msgstr "ホリデーの定番"
 
 msgid "camouflage/girls_und_panzer_2024_jatkosota/description"
 msgstr "?empty?"
@@ -17092,8 +17143,17 @@ msgstr "アイム・オールドスクール"
 msgid "inscription/special/special_898"
 msgstr "ドント・ハブ・ナイトメア"
 
+msgid "inscription/special/special_899"
+msgstr "サンタ・ロックス!"
+
 msgid "inscription/special/special_90"
 msgstr "グランドファイナル 2017、モスクワ"
+
+msgid "inscription/special/special_900"
+msgstr "クリスマス・ルールズ!"
+
+msgid "inscription/special/special_901"
+msgstr "オンエア"
 
 msgid "inscription/special/special_906"
 msgstr "アロハ"
@@ -20679,6 +20739,15 @@ msgstr "メタルウォーズ最多連勝記録"
 
 msgid "projection_decals/special/projection_decal_115/description"
 msgstr "グローバルマップ上のイベント「メタルウォーズ」で最多連勝記録を樹立したクランのメンバーに対して授与。"
+
+msgid "projection_decals/special/projection_decal_1153"
+msgstr "名リフ奏者SANTA"
+
+msgid "projection_decals/special/projection_decal_1154"
+msgstr "TOP100"
+
+msgid "projection_decals/special/projection_decal_1155"
+msgstr "視聴率を独占せよ"
 
 msgid "projection_decals/special/projection_decal_116"
 msgstr "星条旗"
@@ -26947,6 +27016,15 @@ msgstr "エンジニア・ツールキット"
 msgid "special_style/EngineersToolkit_desc"
 msgstr "イベント「Waffenträger Reckoning」で入手できるオールシーズンスタイル。"
 
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst"
+msgstr "風火輪"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc"
+msgstr "ナタの燃えるような魂を称えるファンタジースタイル。"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc/long"
+msgstr "「ああ……ナタ。その名は聞いたことがあるだろう?\n\n人の世にはあまりにも奔放すぎる子供でな、天に逆らい、東海龍王を怒らせて……悲惨な最期を遂げた……かに見えた。\n\nだがな、小僧。彼はすぐに神として生まれ変わったのだ。\n\n彼の周りには敵を縛る真紅の獰猛な混天綾が舞い、その手には太陽よりも眩しく燃え盛る火尖槍、そして手首には無限の力を秘めた黄金の乾坤圏が輝いていた。\n\n彼の物語は幾千通りにも語り継がれてきたが、彼の教えに耳を傾けるがいい。すべての反逆が破滅につながるわけではない、とな」"
+
 msgid "special_style/F108_Panhard_EBR_105_MDXXIII4_3DSt"
 msgstr "ホットロッド"
 
@@ -29074,6 +29152,24 @@ msgstr "ストイックな偵察者にふさわしいオールシーズンスタ
 msgid "special_style/bp2025_s19_usa_desc/long"
 msgstr "「この先で何が見つかるかは分からないが、必要な情報はすべて揃っている。信号があり、それを追跡するために僕らはここにいる。装備は万全だが、地形はそうは言えない。天候は僕らの邪魔をしたくてたまらないらしい。だが、それも任務のうちだ。もっとひどい状況も経験してきたし、このチームになら命を預けられる……。そんな事態にはないことを願うけど。いずれにせよ、ここにいる何者かが、誰かと話している。その正体を突き止めるまで、僕らは帰れない」"
 
+msgid "special_style/bp2026_december_1"
+msgstr "ロッキン・クリスマス"
+
+msgid "special_style/bp2026_december_1_desc"
+msgstr "ホリデー・シーズンをロックに盛り上げる者たちのための、派手なオールシーズンスタイル。"
+
+msgid "special_style/bp2026_december_1_desc/long"
+msgstr "クリスマスの前の晩、家の中に\n生き物の気配はなく、ネズミ一匹動かない。\nエルフたちが暖炉のそばにアンプを積み上げた。\nやがてロックの轟音が鳴り響く。\n暖炉から現れたのは、赤い服のゲスト。\nギターを繋ぐと、激しくかき鳴らす。\nクリスマスツリーは震え、キャンディー・ケインは揺れた。\n寝ぼけ眼の家族が、階下へと駆け下りた。\n贈り主の演奏に、彼らは驚き目を見開いた。\n轟くリフレインは、「クリスマス最高、サンタ最高!」"
+
+msgid "special_style/bp2026_december_2"
+msgstr "ジ・アップデート"
+
+msgid "special_style/bp2026_december_2_desc"
+msgstr "前線からスクープを報道するために作られた実用的なオールシーズンスタイル。"
+
+msgid "special_style/bp2026_december_2_desc/long"
+msgstr "ケーブル・ニュース番組『ジ・アップデート』は本日、初の《無限軌道付きスタジオ》を公開しました。これはトラックと戦車を組み合わせた画期的なハイブリッド中継車で、ネットワークのボスはこの人気番組が《衝撃的な形で1年を締めくくる》ことを可能にすると約束しました。\n\n報道機関向けの声明でCEOのHartleyは、この他に類を見ない車輌によって、レポーターは《他のネットワークが敬遠するような》危険な場所からでも安全に取材できると述べました。さらに、ホリデー・シーズン中は《衝撃的な独占スクープが満載》になることを約束し、『ジ・アップデート』が《視聴率を独占》できるよう、毎日の速報を視聴するよう視聴者に呼びかけました。"
+
 msgid "special_style/bp2026_june_1"
 msgstr "エルグ・シェビ"
 
@@ -30687,6 +30783,15 @@ msgstr "この特別オールシーズンスタイルは、イベント「ホリ
 
 msgid "special_style/gift_NY_2019_desc/long"
 msgstr "イベント「ホリデー作戦 2019」で「マジックニューイヤー」コレクションを完成させることで付与された特別オールシーズン迷彩であり、ガレージに華やかな雰囲気が戻ってきます。国は無制限です。"
+
+msgid "special_style/gift_ny_27"
+msgstr "ホリデーの定番"
+
+msgid "special_style/gift_ny_27_desc"
+msgstr "エレガントにお祭り気分を味わえる、心温まるオールシーズンスタイル。"
+
+msgid "special_style/gift_ny_27_desc/long"
+msgstr "ああ、あったぞ! なんと素晴らしい光景か。\n高く積まれた箱の山、綺麗な紙のラッピング、\nヒイラギにエルフ、プレゼントでぱんぱんの靴下も。\n中身はさぞかし素敵なものだろうな。\nコマやチョコ、それに古風なパジャマとか……。\nそれもいいけど、欲しいのは別のものだ。\n最高のプレゼントといえば、ご存知の通り。\n大砲があって、キューポラも付いてるやつ!\n履帯が付いてて、照準器もあればなお良し。\nクレジットも満載なら、言うことなしなんだが……。\nこれこそ、忘れられない最高のプレゼントだ!"
 
 msgid "special_style/girls_und_panzer"
 msgstr "大洗女子学園"

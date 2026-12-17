@@ -265,6 +265,9 @@ msgstr "战令"
 msgid "chapter/fullName/10021"
 msgstr "野牛颂"
 
+msgid "chapter/fullName/10071"
+msgstr "圣诞阴谋"
+
 msgid "chapter/fullName/1114"
 msgstr "野牛颂"
 
@@ -282,6 +285,9 @@ msgstr "坚忍斗士"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "野牛颂"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "圣诞阴谋"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "野牛颂"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "购买进阶战令"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "购买进阶战令后，您将立即获得一辆附带独特3D风格的高级战车，并可获取所有进阶战令奖励。"
+msgstr "购买进阶战令，可立即获得另一名独特乘员和全部进阶战令奖励。"
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "其他奖励：%(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "战令赛季%(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "战令"
+msgstr "战令：圣诞阴谋"
 
 msgid "navigation/intro"
 msgstr "战令赛季%(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "战令精英循环"
 
 msgid "navigation/progression"
-msgstr "战令章节"
+msgstr "战令：圣诞阴谋"
 
 msgid "navigation/tankmenScreen"
 msgstr "独特乘员"
@@ -1114,11 +1120,17 @@ msgstr "战令：“%(chapter)s”章节，阶段%(level)s"
 msgid "season/fullName/1002"
 msgstr "野牛颂"
 
+msgid "season/fullName/1007"
+msgstr "圣诞阴谋"
+
 msgid "season/fullName/21"
 msgstr "稳扎稳打"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "野牛颂"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "圣诞阴谋"
 
 msgid "season/fullNameUppercased/21"
 msgstr "稳扎稳打"

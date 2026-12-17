@@ -1,5 +1,5 @@
 from __future__ import absolute_import
-import json, logging, time, uuid, weakref
+import itertools, json, logging, time, uuid, weakref
 from builtins import range
 from collections import defaultdict
 from functools import partial
@@ -2543,14 +2543,13 @@ class EasyTankEquipStateListener(_NotificationListener):
 
 
 class LootBoxSystemListener(_NotificationListener):
-    __slots__ = (b'__isActive', b'__isLootBoxesWasStarted')
     __lootBoxes = dependency.descriptor(ILootBoxSystemController)
     __nameRes = [b'eventName', b'lowerCase']
-    __START_ENTITY_ID = 0
 
     def __init__(self):
         super(LootBoxSystemListener, self).__init__()
         self.__isAvailable = None
+        self.__startEntityIDs = itertools.count()
         return
 
     def start(self, model):
@@ -2607,7 +2606,7 @@ class LootBoxSystemListener(_NotificationListener):
             eventNameText = backport.text(getTextResource(self.__nameRes, eventName)())
             messageData = {b'header': (backport.text(getTextResource(res + [NotificationPathPart.HEADER], eventName)(), eventName=eventNameText)), 
                b'text': (backport.text(getTextResource(res + [NotificationPathPart.TEXT], eventName)(), date=TimeFormatter.getShortDateFormat(localFinishTime)))}
-            model.addNotification(LootBoxSystemDecorator(message=messageData, entityID=self.__START_ENTITY_ID, model=model, savedData={b'eventName': eventName}))
+            model.addNotification(LootBoxSystemDecorator(message=messageData, entityID=next(self.__startEntityIDs), model=model, savedData={b'eventName': eventName}))
             self.__lootBoxes.setSetting(eventName, LOOT_BOXES_WAS_STARTED, True)
         return
 

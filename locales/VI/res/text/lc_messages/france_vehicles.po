@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "\"À... Na Tra. Con đã từng nghe cái tên ấy rồi, phải không?\n\nMột đứa trẻ quá ngông cuồng đối với cõi phàm trần, cậu chống lại thiên đình và chọc giận Đông Hải Long Vương—chỉ để rồi nhận lấy một kết cục cay đắng... hoặc tưởng chừng là vậy.\n\nCon thấy đấy, chẳng bao lâu sau, cậu đã tái sinh và trở thành một vị thần thực thụ.\n\nQuanh cậu là Hỗn Thiên Lăng tung bay—một dải lụa đỏ thẫm ác liệt dùng để trói chặt kẻ thù. Trong tay cậu là Hỏa Tiêm Thương với mũi lửa rực cháy, chói lọi hơn cả mặt trời. Và quanh cổ tay cậu là chiếc Vòng Càn Khôn bằng vàng, một pháp khí sở hữu sức mạnh vô biên.\n\nỒ, câu chuyện về cậu đã được kể theo muôn vàn cách—nhưng hãy ghi nhớ bài học này: Không phải mọi sự phản kháng đều dẫn đến diệt vong.\""
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Một xe bánh lốp có 4 trục cùng hai chế độ di chuyển: Hành trình và Siêu nhanh. Dù tầm nhìn cùng hỏa lực chỉ ở mức trung bình, nó được bù lại với tốc độ và khả năng cơ động nhanh bậc nhất. Chưa kể, độ ẩn giấu tốt giúp nó trinh sát chủ động hoàn hảo hơn, đặc biệt hợp khi đánh thọc sườn cũng như xuyên phá vào sâu hậu tuyến địch."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "W-A-F Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Kiểu mẫu kỳ ảo này tôn vinh tinh thần rực lửa của Na Tra."
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "Vào năm 1954–1955, một số xe bọc thép Panhard EBR được lắp đặt tháp pháo AMX 13 75 FL 10 để tăng cường hỏa lực. Chúng có cùng vòng đai tháp pháo nên thân xe không cần phải chỉnh sửa gì. Các xe thiết giáp hiện đại này đã được triển khai cùng Lục quân Pháp."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

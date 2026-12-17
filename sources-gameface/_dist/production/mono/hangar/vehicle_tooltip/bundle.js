@@ -1,52 +1,52 @@
 import { r as e } from "../chunks/rolldown-runtime.js";
 import {
   $n as s,
-  An as t,
-  Ba as a,
-  Et as r,
-  Fa as i,
-  Ja as l,
-  N as n,
-  S as c,
-  Tt as o,
-  Ua as m,
-  Va as d,
-  Xi as u,
-  a as _,
-  aa as p,
-  an as h,
-  ao as x,
-  ar as v,
-  bn as g,
-  c as j,
-  cr as f,
-  dr as b,
-  ea as N,
-  en as y,
+  A as t,
+  An as a,
+  At as r,
+  Ba as i,
+  Dt as l,
+  Fa as n,
+  Ja as c,
+  Ot as o,
+  Qt as m,
+  Ua as d,
+  Va as u,
+  Xi as _,
+  a as p,
+  aa as h,
+  an as x,
+  ao as v,
+  ar as g,
+  bn as j,
+  c as f,
+  cr as b,
+  dr as N,
+  ea as y,
+  en as w,
   fi as E,
-  ga as w,
-  gn as P,
-  hi as C,
-  hn as R,
-  hr as O,
-  in as T,
-  jn as S,
+  ga as P,
+  gn as C,
+  hi as R,
+  hn as O,
+  hr as T,
+  in as S,
+  jn as B,
   lr as k,
-  o as B,
-  pr as L,
-  rr as X,
-  s as $,
-  to as F,
-  u as I,
-  uo as M,
-  ur as A,
+  o as L,
+  pr as X,
+  rr as $,
+  s as F,
+  to as A,
+  uo as I,
+  ur as M,
   vn as G,
   wn as z,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
-import { a as V, d as D, f as H, r as W } from "../chunks/common.js";
-import { r as U, t as J } from "../chunks/tankman_role.js";
-var [K, Q] = O("VehicleTooltipModelProvider")(({ observableModel: e }) => {
+import { n as D, r as V } from "../chunks/vehicle_mechanic_model.js";
+import { a as H, d as W, f as Q, r as U } from "../chunks/common2.js";
+var [J, K] = T("VehicleTooltipModelProvider")(({ observableModel: e }) => {
     const s = {
         ...e.primitives(["status", "stateLevel", "bpEntityValid"]),
         statistics: e.object("statistics"),
@@ -56,24 +56,24 @@ var [K, Q] = O("VehicleTooltipModelProvider")(({ observableModel: e }) => {
         slots: e.arrayClone("statistics.slots"),
         mechanics: e.arrayClone("mechanics"),
       },
-      t = L.primitive(() => s.statistics.get().elite),
-      a = L.primitive(
+      t = X.primitive(() => s.statistics.get().elite),
+      a = X.primitive(
         () =>
           (t() && "undefined" !== s.serviceRecords.get().prestigeType) ||
           s.serviceRecords.get().marksOfMastery > 0 ||
           s.serviceRecords.get().marksOnGun > 0 ||
           s.serviceRecords.get().battlesCount > 0,
       ),
-      r = L.primitive(() => s.numberOfCrystalEarned.get()[0] ?? 0),
-      i = L.primitive(() => s.numberOfCrystalEarned.get()[1] ?? 0),
-      l = L.primitive(() => -1 !== s.earnings.get().bonusMultiplier),
-      n = L.primitive(
+      r = X.primitive(() => s.numberOfCrystalEarned.get()[0] ?? 0),
+      i = X.primitive(() => s.numberOfCrystalEarned.get()[1] ?? 0),
+      l = X.primitive(() => -1 !== s.earnings.get().bonusMultiplier),
+      n = X.primitive(
         () =>
           s.earnings.get().bpActive &&
           s.earnings.get().maxBpScore > 0 &&
-          s.status.get() !== W.unsuitableToQueue,
+          s.status.get() !== U.unsuitableToQueue,
       ),
-      c = L.primitive(() => p(s.mechanics.get(), (e) => e.priority >= 1));
+      c = X.primitive(() => h(s.mechanics.get(), (e) => e.priority >= 1));
     return {
       ...s,
       computes: {
@@ -86,7 +86,7 @@ var [K, Q] = O("VehicleTooltipModelProvider")(({ observableModel: e }) => {
         hasSpecialMechanics: c,
       },
     };
-  }, w),
+  }, P),
   Z = "INACTIVE",
   q = "ACTIVE",
   Y = "CANCELLED",
@@ -104,14 +104,14 @@ var [K, Q] = O("VehicleTooltipModelProvider")(({ observableModel: e }) => {
     }
   };
 function re(e) {
-  return "string" == typeof e && e in t;
+  return "string" == typeof e && e in a;
 }
 var ie = {
-    [t.lightTank]: "LT",
-    [t.mediumTank]: "MT",
-    [t.heavyTank]: "HT",
-    [t.SPG]: "SPG",
-    [t["AT-SPG"]]: "ATSPG",
+    [a.lightTank]: "LT",
+    [a.mediumTank]: "MT",
+    [a.heavyTank]: "HT",
+    [a.SPG]: "SPG",
+    [a["AT-SPG"]]: "ATSPG",
   },
   le = "level",
   ne = "role",
@@ -123,10 +123,10 @@ var ie = {
 var _e = "Row_a52ddf2a",
   pe = "Row_title_6c4bc0c8",
   he = "Row_title__colon_6c475686",
-  xe = e(C()),
-  ve = X("Row", _e);
+  xe = e(R()),
+  ve = $("Row", _e);
 function ge({ className: e, title: t, params: a, children: r }) {
-  const i = M.resolve("strings");
+  const i = I.resolve("strings");
   return (0, xe.jsxs)(ve, {
     className: e,
     children: [
@@ -135,7 +135,7 @@ function ge({ className: e, title: t, params: a, children: r }) {
           children: [
             (0, xe.jsx)(s, { className: pe, path: `tooltips.vehicle.${t}`, params: a }),
             (0, xe.jsx)("div", {
-              className: F(pe, he),
+              className: A(pe, he),
               children: i.readOrEmpty("common.common.colon"),
             }),
           ],
@@ -149,8 +149,8 @@ var je = "BattlePassPoints_row__battlePassPoints_4e755749",
   be = "BattlePassPoints_leftColumn_b241ec5",
   Ne = "BattlePassPoints_row_bfb51350",
   ye = "BattlePassPoints_property_c8f33cb7",
-  Ee = "BattlePassPoints_property__limitReached_aee9a154",
-  we = "BattlePassPoints_currency_28a36732",
+  we = "BattlePassPoints_property__limitReached_aee9a154",
+  Ee = "BattlePassPoints_currency_28a36732",
   Pe = "BattlePassPoints_icon_bf5b9876",
   Ce = "BattlePassPoints_text_fe4f3086",
   Re = function ({
@@ -161,25 +161,25 @@ var je = "BattlePassPoints_row__battlePassPoints_4e755749",
     reward: r = !1,
     battlePassPoints: i = !1,
   }) {
-    const l = M.resolve("strings"),
+    const l = I.resolve("strings"),
       n = E(
         "hangar.carousel.cards.bp_points_bonus",
         "hangar.carousel.cards.bp_points_bonus_upscale",
       );
     return (0, xe.jsxs)(ge, {
-      className: F(Ne, r && fe, i && je),
+      className: A(Ne, r && fe, i && je),
       children: [
         (0, xe.jsx)("div", {
-          className: F(be),
-          children: (0, xe.jsxs)(y, {
+          className: A(be),
+          children: (0, xe.jsxs)(w, {
             type: "battlePassPointsBonus",
-            size: T.small,
-            classNames: { base: we },
+            size: S.small,
+            classNames: { base: Ee },
             children: [
               t > 0 &&
                 (0, xe.jsxs)(xe.Fragment, {
                   children: [
-                    (0, xe.jsx)("div", { children: x.formatNumber("integral", t) }),
+                    (0, xe.jsx)("div", { children: v.formatNumber("integral", t) }),
                     (0, xe.jsx)("div", {
                       className: ye,
                       children: l.readOrEmpty("common.common.slash"),
@@ -188,10 +188,10 @@ var je = "BattlePassPoints_row__battlePassPoints_4e755749",
                 }),
               void 0 !== s &&
                 (0, xe.jsx)("div", {
-                  className: F(ye, a && Ee),
-                  children: x.formatNumber("integral", s),
+                  className: A(ye, a && we),
+                  children: v.formatNumber("integral", s),
                 }),
-              (0, xe.jsx)(v, { className: Pe, width: 24, height: 24, path: n }),
+              (0, xe.jsx)(g, { className: Pe, width: 24, height: 24, path: n }),
             ],
           }),
         }),
@@ -202,8 +202,8 @@ var je = "BattlePassPoints_row__battlePassPoints_4e755749",
       ],
     });
   },
-  Oe = f(function () {
-    const { model: e } = Q(),
+  Oe = b(function () {
+    const { model: e } = K(),
       { maxBpScore: s, currentBpScore: t, bpReward: a } = e.earnings.get();
     return (0, xe.jsx)(xe.Fragment, {
       children:
@@ -224,49 +224,49 @@ var je = "BattlePassPoints_row__battlePassPoints_4e755749",
   }),
   Te = "Bonds_row__bonds_34572d0b",
   Se = "Bonds_row__limitReached_34572d0b",
-  ke = "Bonds_leftColumn_a37479d6",
-  Be = "Bonds_row_eedc2ff2",
+  Be = "Bonds_leftColumn_a37479d6",
+  ke = "Bonds_row_eedc2ff2",
   Le = "Bonds_row__displayTimer_34572d0b",
   Xe = "Bonds_timerWrapper_520aac9d",
   $e = "Bonds_timer_49fb046e",
   Fe = "Bonds_currency_e32a6c4d",
-  Ie = "Bonds_icon_4ddeb604",
-  Me = "Bonds_property_57b4db27",
-  Ae = "Bonds_property__limit_e8d508c6",
+  Ae = "Bonds_icon_4ddeb604",
+  Ie = "Bonds_property_57b4db27",
+  Me = "Bonds_property__limit_e8d508c6",
   Ge = "Bonds_property__earningProgress_1dc4f208",
   ze = "Bonds_text_dad80fb6",
-  Ve = f(function () {
-    const { model: e } = Q(),
+  De = b(function () {
+    const { model: e } = K(),
       { crystalTimeout: s } = e.earnings.get(),
-      t = e.computes.maxNumberOfCrystal() <= e.computes.currentNumberOfCrystal(),
-      a = e.computes.currentNumberOfCrystal() <= 0,
-      r = t && s,
-      i = M.resolve("strings");
+      a = e.computes.maxNumberOfCrystal() <= e.computes.currentNumberOfCrystal(),
+      r = e.computes.currentNumberOfCrystal() <= 0,
+      i = a && s,
+      l = I.resolve("strings");
     return (0, xe.jsxs)(ge, {
-      className: F(Be, r && Le, t ? Se : Te),
+      className: A(ke, i && Le, a ? Se : Te),
       children: [
         (0, xe.jsx)("div", {
-          className: ke,
-          children: (0, xe.jsx)(y, {
+          className: Be,
+          children: (0, xe.jsx)(w, {
             reverse: !0,
-            size: T.small,
-            classNames: { base: Fe, icon: Ie },
-            type: t ? "limitReachedCrystal" : h.crystal,
-            children: r
-              ? (0, xe.jsx)(n, { className: Xe, classNames: { icon: $e }, start: s })
+            size: S.small,
+            classNames: { base: Fe, icon: Ae },
+            type: a ? "limitReachedCrystal" : x.crystal,
+            children: i
+              ? (0, xe.jsx)(t, { className: Xe, classNames: { icon: $e }, start: s })
               : (0, xe.jsxs)(xe.Fragment, {
                   children: [
                     (0, xe.jsx)("div", {
-                      className: F(Me, Ae),
-                      children: x.formatNumber("integral", e.computes.maxNumberOfCrystal()),
+                      className: A(Ie, Me),
+                      children: v.formatNumber("integral", e.computes.maxNumberOfCrystal()),
                     }),
                     (0, xe.jsx)("div", {
-                      className: F(Me, !a && Ae),
-                      children: i.readOrEmpty("common.common.slash"),
+                      className: A(Ie, !r && Me),
+                      children: l.readOrEmpty("common.common.slash"),
                     }),
                     (0, xe.jsx)("div", {
-                      className: F(Me, !a && Ge),
-                      children: x.formatNumber("integral", e.computes.currentNumberOfCrystal()),
+                      className: A(Ie, !r && Ge),
+                      children: v.formatNumber("integral", e.computes.currentNumberOfCrystal()),
                     }),
                   ],
                 }),
@@ -274,14 +274,14 @@ var je = "BattlePassPoints_row__battlePassPoints_4e755749",
         }),
         (0, xe.jsx)("div", {
           className: ze,
-          children: i.readOrEmpty(
-            "tooltips.vehicle.bonds." + ("" + (t ? "limitReached" : "earningLimit")),
+          children: l.readOrEmpty(
+            "tooltips.vehicle.bonds." + ("" + (a ? "limitReached" : "earningLimit")),
           ),
         }),
       ],
     });
   }),
-  De = {
+  Ve = {
     row__multiplier: "Earnings_row__multiplier_16fcb8c8",
     leftColumn: "Earnings_leftColumn_940b9a0e",
     earnings: "Earnings_96294922",
@@ -290,76 +290,76 @@ var je = "BattlePassPoints_row__battlePassPoints_4e755749",
     currency: "Earnings_currency_61ac411b",
     text: "Earnings_text_a6c4a45b",
   },
-  He = f(function () {
-    const { model: e } = Q(),
+  He = b(function () {
+    const { model: e } = K(),
       { xp: s } = e.earnings.get(),
-      t = M.resolve("strings");
+      t = I.resolve("strings");
     return (0, xe.jsxs)(ge, {
-      className: De.row,
+      className: Ve.row,
       children: [
         (0, xe.jsx)("div", {
-          className: De.leftColumn,
-          children: (0, xe.jsx)(y, {
+          className: Ve.leftColumn,
+          children: (0, xe.jsx)(w, {
             reverse: !0,
-            classNames: { base: De.currency, icon: De.icon },
-            size: T.small,
-            type: e.computes.elite() ? h.eliteXp : h.tankXP,
-            children: (0, xe.jsx)("div", { children: x.formatNumber("integral", s) }),
+            classNames: { base: Ve.currency, icon: Ve.icon },
+            size: S.small,
+            type: e.computes.elite() ? x.eliteXp : x.tankXP,
+            children: (0, xe.jsx)("div", { children: v.formatNumber("integral", s) }),
           }),
         }),
-        (0, xe.jsx)("div", { className: De.text, children: t.readOrEmpty("tooltips.vehicle.xp") }),
+        (0, xe.jsx)("div", { className: Ve.text, children: t.readOrEmpty("tooltips.vehicle.xp") }),
       ],
     });
   }),
-  We = f(function () {
-    const { model: e } = Q(),
+  We = b(function () {
+    const { model: e } = K(),
       { bonusMultiplier: s } = e.earnings.get(),
-      t = M.resolve("strings"),
+      t = I.resolve("strings"),
       a = E("hangar.carousel.cards.bonus", "hangar.carousel.cards.bonus_upscale");
     return (0, xe.jsxs)(ge, {
-      className: F(De.row, V(s) && De.row__multiplier),
+      className: A(Ve.row, H(s) && Ve.row__multiplier),
       children: [
         (0, xe.jsx)("div", {
-          className: De.leftColumn,
-          children: (0, xe.jsxs)(y, {
+          className: Ve.leftColumn,
+          children: (0, xe.jsxs)(w, {
             type: "bonus",
-            size: T.small,
-            classNames: { base: De.currency },
+            size: S.small,
+            classNames: { base: Ve.currency },
             children: [
               (0, xe.jsx)("div", { children: t.readOrEmpty("common.multiplierSmall") }),
-              (0, xe.jsx)("div", { children: x.formatNumber("integral", s) }),
-              (0, xe.jsx)(v, { path: a, className: De.icon, width: 24, height: 24 }),
+              (0, xe.jsx)("div", { children: v.formatNumber("integral", s) }),
+              (0, xe.jsx)(g, { path: a, className: Ve.icon, width: 24, height: 24 }),
             ],
           }),
         }),
         (0, xe.jsx)("div", {
-          className: De.text,
+          className: Ve.text,
           children: t.readOrEmpty("tooltips.vehicle.dailyXPFactor"),
         }),
       ],
     });
   }),
-  Ue = "FreeXp_row__freeXP_6c82f0cf",
-  Je = "FreeXp_row__limitReached_6c82f0cf",
-  Ke = "FreeXp_leftColumn_8a3724db",
-  Qe = "FreeXp_row_47956847",
+  Qe = "FreeXp_row__freeXP_6c82f0cf",
+  Ue = "FreeXp_row__limitReached_6c82f0cf",
+  Je = "FreeXp_leftColumn_8a3724db",
+  Ke = "FreeXp_row_47956847",
   Ze = "FreeXp_currency_8c987984",
   qe = "FreeXp_icon_4d5fb17d",
   Ye = "FreeXp_text_fbce2f2f",
-  es = f(function () {
-    const { model: e } = Q(),
+  es = b(function () {
+    const { model: e } = K(),
       { isFreeXpLimitReached: s } = e.earnings.get(),
-      t = M.resolve("strings");
+      t = I.resolve("strings");
     return (0, xe.jsxs)(ge, {
-      className: F(Qe, s ? Je : Ue),
+      className: A(Ke, s ? Ue : Qe),
       children: [
         (0, xe.jsx)("div", {
-          className: Ke,
-          children: (0, xe.jsx)(y, {
+          className: Je,
+          children: (0, xe.jsx)(w, {
             reverse: !0,
-            size: T.small,
+            size: S.small,
             classNames: { base: Ze, icon: qe },
-            type: h.freeXP,
+            type: x.freeXP,
           }),
         }),
         (0, xe.jsx)("div", {
@@ -371,25 +371,25 @@ var je = "BattlePassPoints_row__battlePassPoints_4e755749",
       ],
     });
   }),
-  ss = X("Earnings", De.base),
-  ts = f(function ({ className: e }) {
-    const s = H()?.model,
+  ss = $("Earnings", Ve.base),
+  ts = b(function ({ className: e }) {
+    const s = Q()?.model,
       t = !s || s.isCrystalEarnEnabled.get(),
       a = !s || s.isDailyMultipliedXpEnabled.get(),
       r = !s || s.isFreeXpReserveEnabled.get(),
-      { model: i } = Q(),
+      { model: i } = K(),
       { crystalEarning: l, freeXpReserve: n } = i.earnings.get(),
-      c = M.resolve("strings");
+      c = I.resolve("strings");
     return (0, xe.jsxs)(ss, {
       className: e,
       children: [
         (0, xe.jsx)("div", {
-          className: De.earnings,
+          className: Ve.earnings,
           children: c.readOrEmpty("tooltips.tankCaruselTooltip.earnings.header"),
         }),
         a && i.computes.hasBonusMultiplier() && (0, xe.jsx)(We, {}),
         (0, xe.jsx)(He, {}),
-        t && l && (0, xe.jsx)(Ve, {}),
+        t && l && (0, xe.jsx)(De, {}),
         i.bpEntityValid.get() && i.computes.battlePoints() && (0, xe.jsx)(Oe, {}),
         r && n && (0, xe.jsx)(es, {}),
       ],
@@ -399,21 +399,21 @@ var je = "BattlePassPoints_row__battlePassPoints_4e755749",
   rs = "Crew_79af07ed",
   is = "Crew_icon_26258836",
   ls = "Crew_sign_a456f030",
-  ns = f(function ({ className: e }) {
-    const { model: s } = Q(),
+  ns = b(function ({ className: e }) {
+    const { model: s } = K(),
       t = s.slots.get(),
-      a = M.resolve("strings");
+      a = I.resolve("strings");
     return (0, xe.jsx)(ge, {
       title: ce,
       params: { count: t.length },
-      className: F(as, e),
-      children: N(t, (e) =>
+      className: A(as, e),
+      children: y(t, (e) =>
         (0, xe.jsxs)(
           "div",
           {
             className: rs,
             children: [
-              (0, xe.jsx)(J, { role: u(e.roles, 0), className: is }),
+              (0, xe.jsx)(V, { role: _(e.roles, 0), className: is }),
               e.roles.length > 1 &&
                 (0, xe.jsx)("div", {
                   className: ls,
@@ -430,15 +430,15 @@ var je = "BattlePassPoints_row__battlePassPoints_4e755749",
   os = "Rent_rentValue_f91a4efd",
   ms = "Rent_text_94f0c0d7";
 function ds({ rentPeriodLeft: e, rentType: s }) {
-  const t = M.resolve("strings"),
+  const t = I.resolve("strings"),
     a = E("ui_kit.rental_counter.rent_x24x24", "ui_kit.rental_counter.rent_x48x48");
   return (0, xe.jsxs)(ge, {
     children: [
       (0, xe.jsxs)("div", {
         className: cs,
         children: [
-          (0, xe.jsx)("div", { className: os, children: x.formatNumber("integral", Math.ceil(e)) }),
-          (0, xe.jsx)(v, { path: a, width: 24, height: 24 }),
+          (0, xe.jsx)("div", { className: os, children: v.formatNumber("integral", Math.ceil(e)) }),
+          (0, xe.jsx)(g, { path: a, width: 24, height: 24 }),
         ],
       }),
       (0, xe.jsx)("div", {
@@ -448,43 +448,43 @@ function ds({ rentPeriodLeft: e, rentType: s }) {
     ],
   });
 }
-var us = f(function () {
-    const { model: e } = Q(),
-      { rentLeftTime: s, rentLeftBattles: t, rentLeftWins: r } = e.statistics.get(),
-      i = (function (e) {
-        const s = l(e);
-        return m(s, d(1)) ? a(s, de) : a(s, ue);
+var us = b(function () {
+    const { model: e } = K(),
+      { rentLeftTime: s, rentLeftBattles: t, rentLeftWins: a } = e.statistics.get(),
+      r = (function (e) {
+        const s = c(e);
+        return d(s, u(1)) ? i(s, de) : i(s, ue);
       })(s);
     return s > 0
-      ? (0, xe.jsx)(ds, { rentPeriodLeft: i.value, rentType: i.unit })
+      ? (0, xe.jsx)(ds, { rentPeriodLeft: r.value, rentType: r.unit })
       : t > 0
         ? (0, xe.jsx)(ds, { rentPeriodLeft: t, rentType: oe })
-        : r > 0
-          ? (0, xe.jsx)(ds, { rentPeriodLeft: r, rentType: me })
+        : a > 0
+          ? (0, xe.jsx)(ds, { rentPeriodLeft: a, rentType: me })
           : null;
   }),
   _s = "Role_c276c189",
   ps = "Role_vehicleRoleIcon_a0c92760",
   hs = "Role_property_8f6d69d9",
-  xs = f(function ({ className: e }) {
-    const { model: s } = Q(),
+  xs = b(function ({ className: e }) {
+    const { model: s } = K(),
       { type: t, role: a } = s.statistics.get(),
-      i = M.resolve("strings");
+      r = I.resolve("strings");
     return (0, xe.jsxs)(ge, {
-      className: F(_s, e),
+      className: A(_s, e),
       title: ne,
       children: [
-        (0, xe.jsx)(o, { classNames: { icon: ps }, roleKey: g(a), size: r.x16x16 }),
+        (0, xe.jsx)(l, { classNames: { icon: ps }, roleKey: j(a), size: o.x16x16 }),
         re(t) &&
           (0, xe.jsx)("div", {
             className: hs,
-            children: i.readOrEmpty(`menu.roleExp.roleGroupName.role_${ie[t]}_${g(a)}`),
+            children: r.readOrEmpty(`menu.roleExp.roleGroupName.role_${ie[t]}_${j(a)}`),
           }),
       ],
     });
   }),
-  vs = M.resolve("strings"),
-  gs = f(function ({ className: e }) {
+  vs = I.resolve("strings"),
+  gs = b(function ({ className: e }) {
     return (0, xe.jsx)(ge, {
       className: e,
       children: vs.readOrEmpty("tooltips.vehicle.telecomRentalsRenting"),
@@ -495,10 +495,10 @@ var us = f(function () {
     tradeInIcon: "TradeIn_tradeInIcon_2cde5b72",
     text: "TradeIn_text_1e5d2ead",
   },
-  fs = M.resolve("strings"),
-  bs = f(function ({ className: e }) {
+  fs = I.resolve("strings"),
+  bs = b(function ({ className: e }) {
     return (0, xe.jsxs)(ge, {
-      className: F(js.base, e),
+      className: A(js.base, e),
       children: [
         (0, xe.jsx)("div", {
           className: js.leftColumn,
@@ -513,10 +513,10 @@ var us = f(function () {
   }),
   Ns = "WotPlus_wotPlus_c07472c2",
   ys = "WotPlus_wotPlus__timer_fb00f649",
-  Es = f(function ({ className: e }) {
-    const { model: t } = Q(),
+  ws = b(function ({ className: e }) {
+    const { model: t } = K(),
       { wotPlusExpiryTime: a, wotPlusState: r } = t.earnings.get(),
-      i = M.resolve("strings");
+      i = I.resolve("strings");
     return (0, xe.jsxs)(xe.Fragment, {
       children: [
         (0, xe.jsx)(ge, {
@@ -534,13 +534,13 @@ var us = f(function () {
                 case Y:
                   return (0, xe.jsx)(s, {
                     upgradeLegacy: !0,
-                    className: F(Ns, ys),
+                    className: A(Ns, ys),
                     path: "tooltips.vehicle.wotPlusRenting.remainingTime",
-                    params: { time: (0, xe.jsx)(j, { datetime: a, format: "ShortDateTime" }) },
+                    params: { time: (0, xe.jsx)(f, { datetime: a, format: "ShortDateTime" }) },
                   });
                 case Z:
                   return (0, xe.jsx)("div", {
-                    className: F(Ns, ys),
+                    className: A(Ns, ys),
                     children: i.readOrEmpty("tooltips.vehicle.wotPlusRenting.inactive"),
                   });
                 default:
@@ -551,69 +551,69 @@ var us = f(function () {
       ],
     });
   }),
-  ws = "Header_name_154815cc",
+  Es = "Header_name_154815cc",
   Ps = "Header_tier_e0bb96ee",
   Cs = "Header_level_d1428bec",
   Rs = "Header_tierText_ab47090b",
   Os = "Header_row_d4a891e5",
-  Ts = X("Header"),
-  Ss = f(function ({ className: e }) {
-    const { model: t } = Q(),
-      { wotPlus: a, telecomRent: r, tradeIn: l } = t.earnings.get(),
-      { name: n, role: c, type: o, elite: m, level: d } = t.statistics.get(),
-      u = g(c);
+  Ts = $("Header"),
+  Ss = b(function ({ className: e }) {
+    const { model: t } = K(),
+      { wotPlus: a, telecomRent: r, tradeIn: i } = t.earnings.get(),
+      { name: l, role: c, type: o, elite: m, level: d } = t.statistics.get(),
+      u = j(c);
     return (0, xe.jsxs)(Ts, {
       className: e,
       children: [
-        (0, xe.jsx)("div", { className: ws, children: n }),
+        (0, xe.jsx)("div", { className: Es, children: l }),
         (0, xe.jsx)(ge, {
           className: Ps,
           title: le,
           children: (0, xe.jsx)(s, {
             className: Rs,
-            path: `tooltips.tankCaruselTooltip.vehicleType.tier.${m ? "elite" : "normal"}.${i(o)}`,
-            params: { tier: (0, xe.jsx)(S, { value: d, className: Cs }) },
+            path: `tooltips.tankCaruselTooltip.vehicleType.tier.${m ? "elite" : "normal"}.${n(o)}`,
+            params: { tier: (0, xe.jsx)(B, { value: d, className: Cs }) },
           }),
         }),
         "without_role" !== u && u !== z.spg && (0, xe.jsx)(xs, { className: Os }),
         (0, xe.jsx)(ns, { className: Os }),
-        a && (0, xe.jsx)(Es, { className: Os }),
+        a && (0, xe.jsx)(ws, { className: Os }),
         r && (0, xe.jsx)(gs, { className: Os }),
-        l && (0, xe.jsx)(bs, {}),
+        i && (0, xe.jsx)(bs, {}),
         (0, xe.jsx)(us, {}),
       ],
     });
   }),
-  ks = "EliteSystem_leftColumn_6aa7810f",
-  Bs = "EliteSystem_c476a5a0",
+  Bs = "EliteSystem_leftColumn_6aa7810f",
+  ks = "EliteSystem_c476a5a0",
   Ls = "EliteSystem_eliteSystem_5a135969",
   Xs = "EliteSystem_eliteSystem__prestige_2b06b89c",
   $s = "EliteSystem_values_c91f1a15",
   Fs = "EliteSystem_currency_4591b107",
-  Is = "EliteSystem_icon_505ae9fd",
-  Ms = "EliteSystem_slash_f65daa35",
-  As = "EliteSystem_xp_4e0b1db9",
+  As = "EliteSystem_icon_505ae9fd",
+  Is = "EliteSystem_slash_f65daa35",
+  Ms = "EliteSystem_xp_4e0b1db9",
   Gs = "EliteSystem_progressBarBorder_45636892",
-  zs = f(function ({ className: e }) {
-    const s = M.resolve("strings"),
-      { model: t } = Q(),
+  zs = b(function ({ className: e }) {
+    const s = I.resolve("strings"),
+      { model: t } = K(),
       {
         prestigeLevel: a,
-        prestigeGrade: r,
-        prestigeType: i,
-        prestigeXp: l,
-        prestigeXpNextLevel: n,
+        prestigeGrade: i,
+        prestigeType: l,
+        prestigeXp: n,
+        prestigeXpNextLevel: c,
       } = t.serviceRecords.get(),
-      o = i === B.prestige;
+      o = l === L.prestige;
     return (0, xe.jsxs)(ge, {
-      className: F(Bs, e),
+      className: A(ks, e),
       children: [
         (0, xe.jsx)("div", {
-          className: ks,
-          children: (0, xe.jsx)(_, { level: a, grade: r, type: i, size: $.xs }),
+          className: Bs,
+          children: (0, xe.jsx)(p, { level: a, grade: i, type: l, size: F.xs }),
         }),
         (0, xe.jsxs)("div", {
-          className: F(Ls, o && Xs),
+          className: A(Ls, o && Xs),
           children: [
             (0, xe.jsxs)("div", {
               className: $s,
@@ -625,30 +625,30 @@ var us = f(function () {
                   ),
                 }),
                 !o &&
-                  (0, xe.jsxs)(y, {
+                  (0, xe.jsxs)(w, {
                     reverse: !0,
-                    size: T.small,
-                    type: h.tankXP,
-                    classNames: { base: Fs, icon: Is },
+                    size: S.small,
+                    type: x.tankXP,
+                    classNames: { base: Fs, icon: As },
                     children: [
-                      (0, xe.jsx)("div", { children: x.formatNumber("integral", n) }),
+                      (0, xe.jsx)("div", { children: v.formatNumber("integral", c) }),
                       (0, xe.jsx)("div", {
-                        className: Ms,
+                        className: Is,
                         children: s.readOrEmpty("common.common.slash"),
                       }),
                       (0, xe.jsx)("div", {
-                        className: As,
-                        children: x.formatNumber("integral", l),
+                        className: Ms,
+                        children: v.formatNumber("integral", n),
                       }),
                     ],
                   }),
               ],
             }),
             !o &&
-              (0, xe.jsx)(c, {
-                value: l,
+              (0, xe.jsx)(r, {
+                value: n,
                 size: "small",
-                maxValue: n,
+                maxValue: c,
                 classNames: { background: Gs },
               }),
           ],
@@ -656,38 +656,38 @@ var us = f(function () {
       ],
     });
   }),
-  Vs = {
+  Ds = {
     leftColumn: "ServiceRecords_leftColumn_c596dc1b",
     title: "ServiceRecords_title_40d609e8",
     eliteSystem: "ServiceRecords_eliteSystem_aeef0cfd",
     text: "ServiceRecords_text_e426fb24",
   },
-  Ds = f(function () {
-    const { model: e } = Q(),
+  Vs = b(function () {
+    const { model: e } = K(),
       { marksOnGunPercentage: t, marksOnGun: a } = e.serviceRecords.get(),
-      r = M.resolve("strings");
+      r = I.resolve("strings");
     return (0, xe.jsxs)(ge, {
       children: [
         (0, xe.jsxs)("div", {
-          className: Vs.leftColumn,
+          className: Ds.leftColumn,
           children: [
             (0, xe.jsx)(s, {
               upgradeLegacy: !0,
               path: "common.percentValue",
-              params: { value: x.formatReal("woZeroDigits", Number(t)) },
+              params: { value: v.formatReal("woZeroDigits", Number(t)) },
             }),
-            (0, xe.jsx)(v, { path: `library.marksOnGun.mark_${a}`, width: 24, height: 24 }),
+            (0, xe.jsx)(g, { path: `library.marksOnGun.mark_${a}`, width: 24, height: 24 }),
           ],
         }),
         (0, xe.jsx)("div", {
-          className: Vs.text,
+          className: Ds.text,
           children: r.pluralOrEmpty("achievements.marksOnGun.count", a),
         }),
       ],
     });
   }),
-  Hs = f(function () {
-    const { model: e } = Q(),
+  Hs = b(function () {
+    const { model: e } = K(),
       { marksOfMastery: t } = e.serviceRecords.get(),
       a = E(
         `tooltip.proficiency.class_icons_${te[t]}`,
@@ -696,32 +696,32 @@ var us = f(function () {
     return (0, xe.jsxs)(ge, {
       children: [
         (0, xe.jsx)("div", {
-          className: Vs.leftColumn,
-          children: (0, xe.jsx)(v, { path: a, width: 24, height: 24 }),
+          className: Ds.leftColumn,
+          children: (0, xe.jsx)(g, { path: a, width: 24, height: 24 }),
         }),
-        (0, xe.jsx)(s, { className: Vs.text, path: `achievements.markOfMastery${te[t]}` }),
+        (0, xe.jsx)(s, { className: Ds.text, path: `achievements.markOfMastery${te[t]}` }),
       ],
     });
   });
 function Ws({ rate: e }) {
-  const t = M.resolve("strings");
+  const t = I.resolve("strings");
   return (0, xe.jsxs)(ge, {
     children: [
       (0, xe.jsx)(s, {
         upgradeLegacy: !0,
-        className: Vs.leftColumn,
+        className: Ds.leftColumn,
         path: "common.percentValue",
-        params: { value: x.formatNumber("integral", Math.round(e)) },
+        params: { value: v.formatNumber("integral", Math.round(e)) },
       }),
-      (0, xe.jsx)("div", { className: Vs.text, children: t.readOrEmpty("achievements.winRate") }),
+      (0, xe.jsx)("div", { className: Ds.text, children: t.readOrEmpty("achievements.winRate") }),
     ],
   });
 }
-var Us,
-  Js,
-  Ks = X("ServiceRecords", Vs.base),
-  Qs = f(function ({ className: e }) {
-    const { model: s } = Q(),
+var Qs,
+  Us,
+  Js = $("ServiceRecords", Ds.base),
+  Ks = b(function ({ className: e }) {
+    const { model: s } = K(),
       {
         prestigeType: t,
         marksOfMastery: a,
@@ -729,18 +729,18 @@ var Us,
         battlesCount: i,
         marksOnGun: l,
       } = s.serviceRecords.get(),
-      n = M.resolve("strings"),
+      n = I.resolve("strings"),
       c = i > 0 ? (r / i) * 100 : 0;
-    return (0, xe.jsxs)(Ks, {
+    return (0, xe.jsxs)(Js, {
       className: e,
       children: [
         (0, xe.jsx)("div", {
-          className: Vs.title,
+          className: Ds.title,
           children: n.readOrEmpty("tooltips.tankCaruselTooltip.serviceRecords.header"),
         }),
-        s.computes.elite() && "undefined" !== t && (0, xe.jsx)(zs, { className: Vs.eliteSystem }),
+        s.computes.elite() && "undefined" !== t && (0, xe.jsx)(zs, { className: Ds.eliteSystem }),
         a > 0 && (0, xe.jsx)(Hs, {}),
-        l > 0 && (0, xe.jsx)(Ds, {}),
+        l > 0 && (0, xe.jsx)(Vs, {}),
         i > 0 && (0, xe.jsx)(Ws, { rate: c }),
       ],
     });
@@ -753,17 +753,17 @@ var Us,
     icon: "SpecialAbility_icon_eed3b29c",
     text: "SpecialAbility_text_f255c0f5",
   },
-  qs = X("SpecialAbility", Zs.base),
-  Ys = f(function ({ className: e }) {
-    const { model: t } = Q(),
+  qs = $("SpecialAbility", Zs.base),
+  Ys = b(function ({ className: e }) {
+    const { model: t } = K(),
       a = t.mechanics.get(),
-      r = M.resolve("strings"),
-      i = (e) => (e === U.GOLD ? "special" : "common");
+      r = I.resolve("strings"),
+      i = (e) => (e === D.GOLD ? "special" : "common");
     return (0, xe.jsxs)(qs, {
       className: e,
       children: [
         (0, xe.jsx)("div", { className: Zs.gradient }),
-        N(a, (e, t) => {
+        y(a, (e, t) => {
           if (!(e.priority < 1))
             return (0, xe.jsxs)(
               ge,
@@ -771,9 +771,9 @@ var Us,
                 children: [
                   (0, xe.jsx)("div", {
                     className: Zs.leftColumn,
-                    children: (0, xe.jsx)(v, {
+                    children: (0, xe.jsx)(g, {
                       path:
-                        e.rank === U.GOLD
+                        e.rank === D.GOLD
                           ? `vehicle_hub.mechanics.special.x48x48.${e.name}`
                           : `vehicle_hub.mechanics.x48x48.${e.name}`,
                       width: 48,
@@ -816,35 +816,35 @@ var Us,
   lt = "Tooltip_section__header_c649b074",
   nt = "Tooltip_section__earnings_e52798af",
   ct = "Tooltip_status_29b423b3",
-  ot = f(function ({ className: e }) {
-    const { model: t } = Q(),
+  ot = b(function ({ className: e }) {
+    const { model: t } = K(),
       { type: a } = t.statistics.get();
-    return (0, xe.jsx)(I, {
+    return (0, xe.jsx)(m, {
       className: e,
-      children: (0, xe.jsxs)(I.Decorator, {
+      children: (0, xe.jsxs)(m.Decorator, {
         className: et,
         children: [
           re(a) &&
-            (0, xe.jsx)(R, {
+            (0, xe.jsx)(O, {
               type: a,
               premium: t.computes.elite(),
-              size: P.x64x64,
-              className: F(at, t.computes.elite() && rt),
+              size: C.x64x64,
+              className: A(at, t.computes.elite() && rt),
             }),
           (0, xe.jsxs)("div", {
-            className: F(st, t.computes.elite() && tt),
+            className: A(st, t.computes.elite() && tt),
             children: [
-              (0, xe.jsx)(Ss, { className: F(it, lt) }),
+              (0, xe.jsx)(Ss, { className: A(it, lt) }),
               t.computes.hasSpecialMechanics() && (0, xe.jsx)(Ys, { className: it }),
-              (0, xe.jsx)(ts, { className: F(it, nt) }),
-              t.computes.serviceRecords() && (0, xe.jsx)(Qs, { className: it }),
+              (0, xe.jsx)(ts, { className: A(it, nt) }),
+              t.computes.serviceRecords() && (0, xe.jsx)(Ks, { className: it }),
               (0, xe.jsx)(s, {
                 upgradeLegacy: !0,
                 style: { color: ae(t.stateLevel.get()) },
                 className: ct,
                 path: `tooltips.vehicleStatus.${t.status.get()}.header`,
                 params: {
-                  icon: (0, xe.jsx)(v, {
+                  icon: (0, xe.jsx)(g, {
                     path: "library.premium_igr_small",
                     width: 26,
                     height: 16,
@@ -857,16 +857,16 @@ var Us,
       }),
     });
   }),
-  mt = M.resolve("aliases");
-A(
-  new b()
-    .add(K)
+  mt = I.resolve("aliases");
+M(
+  new N()
+    .add(J)
     .add(k)
     .addWithProps(
-      D,
-      ((Us = (e) => e.common.shared.DynamicEconomics("resId")),
-      (Js = mt),
-      { options: { rootId: Js.read(Us) } }),
+      W,
+      ((Qs = (e) => e.common.shared.DynamicEconomics("resId")),
+      (Us = mt),
+      { options: { rootId: Us.read(Qs) } }),
     )
     .render((0, xe.jsx)(ot, {})),
 );

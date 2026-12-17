@@ -325,6 +325,27 @@ msgstr "家族補給"
 msgid "attachment/Mafia_Tommys_story/Cus_184_BP19_RacingKit"
 msgstr "困難的公平競爭"
 
+msgid "attachment/News_Crew"
+msgstr "新聞團隊"
+
+msgid "attachment/News_Crew/Cus_319_TVNews_Satellite"
+msgstr "衛星天線"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera"
+msgstr "直播攝影機"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera/description"
+msgstr "從會議室到客廳，請鎖定《最新消息》，收看值得您信賴的新聞內容：每個整點，準時播報。我們第一時間抵達現場，讓您第一時間掌握消息。"
+
+msgid "attachment/News_Crew/Cus_321_TVNews_Equipment1"
+msgstr "控制台機架"
+
+msgid "attachment/News_Crew/Cus_322_TVNews_Equipment2"
+msgstr "收音套組"
+
+msgid "attachment/News_Crew/Cus_323_TVNews_Equipment3"
+msgstr "製作人設備"
+
 msgid "attachment/Nostalgia_Overload"
 msgstr "懷舊狂潮"
 
@@ -426,6 +447,27 @@ msgstr "節慶船錨"
 
 msgid "attachment/River_Race_Revelry/Cus_228_DB_Boat"
 msgstr "貢品龍舟"
+
+msgid "attachment/Santa_Rocks"
+msgstr "聖誕超讚"
+
+msgid "attachment/Santa_Rocks/Cus_329_SantaRocks_Husky"
+msgstr "甩頭哈士奇"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree"
+msgstr "重金屬樹"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree/description"
+msgstr "冷冽鋼鐵的象徵，代表著堅不可摧的節日精神，非常適合在「節日大作戰」活動期間與過後散播爆炸性的歡樂。"
+
+msgid "attachment/Santa_Rocks/Cus_331_SantaRocks_XmasBoxes"
+msgstr "酷炫聖誕禮物"
+
+msgid "attachment/Santa_Rocks/Cus_332_SantaRocks_Snowman"
+msgstr "膨脹雪人哥"
+
+msgid "attachment/Santa_Rocks/Cus_333_SantaRocks_Candy"
+msgstr "殺手拐杖糖"
 
 msgid "attachment/Search_and_Destroy"
 msgstr "搜敵殲滅"
@@ -3751,6 +3793,12 @@ msgstr "方位角"
 msgid "camouflage/bp2025_s19_usa/label"
 msgstr "電波獵手"
 
+msgid "camouflage/bp2026_december_1/label"
+msgstr "搖滾聖誕"
+
+msgid "camouflage/bp2026_december_2/label"
+msgstr "最新消息"
+
 msgid "camouflage/bp2026_june_1/label"
 msgstr "謝比沙丘"
 
@@ -5562,6 +5610,9 @@ msgstr "此迷彩塗裝是由形狀不規則的多色斑塊所組成，能破壞
 
 msgid "camouflage/gift_camouflage_winter/label"
 msgstr "大型斑塊冬季"
+
+msgid "camouflage/gift_ny_27/label"
+msgstr "節日經典"
 
 msgid "camouflage/girls_und_panzer_2024_jatkosota/description"
 msgstr "?empty?"
@@ -17092,8 +17143,17 @@ msgstr "我這人比較老派"
 msgid "inscription/special/special_898"
 msgstr "別做噩夢"
 
+msgid "inscription/special/special_899"
+msgstr "聖誕超讚！"
+
 msgid "inscription/special/special_90"
 msgstr "2017 年總決賽，莫斯科"
+
+msgid "inscription/special/special_900"
+msgstr "聖誕狂歡"
+
+msgid "inscription/special/special_901"
+msgstr "直播中"
 
 msgid "inscription/special/special_906"
 msgstr "阿羅哈"
@@ -20679,6 +20739,15 @@ msgstr "鋼鐵爭霸的史詩勝利"
 
 msgid "projection_decals/special/projection_decal_115/description"
 msgstr "頒發給在世界地圖的「鋼鐵爭霸」活動中，具有最多連續勝利數的公會之成員。"
+
+msgid "projection_decals/special/projection_decal_1153"
+msgstr "聖誕老人炫技"
+
+msgid "projection_decals/special/projection_decal_1154"
+msgstr "百強排行榜"
+
+msgid "projection_decals/special/projection_decal_1155"
+msgstr "稱霸收視"
 
 msgid "projection_decals/special/projection_decal_116"
 msgstr "星條旗"
@@ -26947,6 +27016,15 @@ msgstr "工程師的工具箱"
 msgid "special_style/EngineersToolkit_desc"
 msgstr "全季節風格，可在「Waffenträger：審判時刻」活動期間獲取。"
 
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst"
+msgstr "風火輪"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc"
+msgstr "奇幻風格，旨在頌揚哪吒的烈火之魂。"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc/long"
+msgstr "「啊… 哪吒。這名字毫不陌生，對吧？\n\n他生性頑劣，凡間難容，不僅挑戰天威，更激怒了東海龍王 — 最終迎來悲慘結局… 至少表面上是如此。\n\n孩子，你知道嗎，他不久後便重生，成為受人敬奉的神祇。\n\n環繞在他身旁的是混天綾 — 用來綑綁敵人的一條兇猛緋紅彩帶。他手中握著火尖槍，其烈焰比太陽更加耀眼。而他的手腕上，則有著力量無邊的神器 — 黃金乾坤圈。\n\n喔，他的故事有千百種版本 — 但請記取他的教訓：並非反抗都會招致毀滅。」"
+
 msgid "special_style/F108_Panhard_EBR_105_MDXXIII4_3DSt"
 msgstr "復古改裝車"
 
@@ -29074,6 +29152,24 @@ msgstr "全季節風格，襯托出偵察兵的堅忍不拔。"
 msgid "special_style/bp2025_s19_usa_desc/long"
 msgstr "「我不知道我們在這會發現什麼，但我已掌握所有必要情報：有股訊號，而我們就是要來追蹤它的。裝備算是精良，然而地形有些令人不安，天氣更是惡中之惡。但這一切都是工作的一部分。我待過更糟的環境，我願意為團隊犧牲生命... 但千萬別走到那一步。無論如何，不管我們將面對誰，他們正在跟某人通話 — 我們必須查出這個人的身分才能回家。」"
 
+msgid "special_style/bp2026_december_1"
+msgstr "搖滾聖誕"
+
+msgid "special_style/bp2026_december_1_desc"
+msgstr "喧鬧的全季節風格，獻給準備在節日嗨翻的玩家。"
+
+msgid "special_style/bp2026_december_1_desc/long"
+msgstr "聖誕前夕的夜晚，屋裡靜悄悄\n萬物都已沉睡，連老鼠也不吵\n小精靈們在爐火邊，把音箱小心堆好\n因為搖滾的雷鳴，即將響徹雲霄\n一位紅衣訪客，從壁爐裡現身登場\n插上吉他，隨即狂飆起獨奏聲響\n聖誕樹在顫抖，拐杖糖也跟著搖晃\n睡眼惺忪的一家人，連忙衝下樓探望\n送禮人彈得正起勁，全家人愣住動也不動\n只聽他高聲唱出副歌：聖誕萬歲，搖滾老公公！"
+
+msgid "special_style/bp2026_december_2"
+msgstr "最新消息"
+
+msgid "special_style/bp2026_december_2_desc"
+msgstr "實用的全季節風格，專為在第一線報導頭條新聞而打造。"
+
+msgid "special_style/bp2026_december_2_desc/long"
+msgstr "有線電視新聞節目《最新消息》今天揭曉其首個「履帶上的攝影棚」：業界首創的攝影轉播車與戰車混合體，電視台老闆更承諾將讓這個熱門節目「為今年劃下一個驚天動地的句點」。\n\n在與媒體分享的一份聲明中，執行長 Hartley 表示，這獨一無二的車輛能讓記者在「其他電視台避之唯恐不及」的高風險地點安全進行報導，並呼籲觀眾每天準時收看，以幫助《最新消息》「稱霸收視」，他還誓言這個節日季節將「充滿爆炸性的獨家新聞」。"
+
 msgid "special_style/bp2026_june_1"
 msgstr "謝比沙丘"
 
@@ -30687,6 +30783,15 @@ msgstr "獨特的全季節風格，在 2019 節日大作戰活動期間完成魔
 
 msgid "special_style/gift_NY_2019_desc/long"
 msgstr "獨特的全季節風格，在 2019 節日大作戰期間完成魔幻新年收藏後獲得。將歡樂氣氛帶回您的車庫。無國家限制。"
+
+msgid "special_style/gift_ny_27"
+msgstr "節日經典"
+
+msgid "special_style/gift_ny_27_desc"
+msgstr "披上典雅的節慶全季節風格，暖意全上心頭。"
+
+msgid "special_style/gift_ny_27_desc/long"
+msgstr "啊，就在那裡！真是好壯觀\n禮盒疊得老高，包装得漂漂亮亮\n點綴著冬青、小精靈，聖誕襪也塞得滿滿\n我猜裡頭的驚喜，多到數不完\n陀螺、巧克力、成套的小睡衣...\n好是好，卻總覺得還少了點東西\n因為你我都心知肚明，最棒的禮物\n要有一門火炮，再配上指揮塔才夠酷！\n或許再加條履帶、一具瞄準鏡增添份量\n裡頭塞滿銀幣 — 但願這不算太過奢望\n這樣的禮物，才能讓人永生難忘！"
 
 msgid "special_style/girls_und_panzer"
 msgstr "大洗女子學園"
