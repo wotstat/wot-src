@@ -323,6 +323,14 @@ class _ParamsCache(object):
         self.__simplifiedParamsCoefficients, self.__bonuses, self.__cache, self.__wheeledChassisParams, self.__noCamouflageVehicles = pdc.load(b'gui_items_params_cache', partial(_readCache, vehiclesCache))
         return
 
+    def fini(self):
+        self.__cache = {}
+        self.__simplifiedParamsCoefficients = {}
+        self.__bonuses = {}
+        self.__noCamouflageVehicles = ()
+        self.__wheeledChassisParams = {}
+        return
+
     def getGunReloadingSystemType(self, itemCD, vehicleCD=None):
         return self.getPrecachedParameters(itemCD).getReloadingType(vehicleCD)
 

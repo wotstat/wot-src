@@ -5,29 +5,31 @@ const __vite__mapDeps = (
     (m.f = [
       "../chunks/lib.css",
       "../chunks/basic_missions.css",
+      "../chunks/condition_separator.css",
       "../chunks/challenge_missions.css",
     ]),
 ) => i.map((i) => d[i]);
 import { r as e } from "../chunks/rolldown-runtime.js";
 import {
-  Dn as s,
-  Gt as t,
-  St as u,
-  Tt as a,
-  Xt as n,
-  _t as _,
-  an as r,
-  bt as l,
-  gt as o,
-  ht as i,
-  ln as h,
-  mt as m,
-  qt as b,
+  Ct as s,
+  Dn as t,
+  Et as u,
+  Jt as a,
+  Kt as n,
+  On as _,
+  Zt as l,
+  _t as o,
+  bt as r,
+  gt as i,
+  ht as h,
+  on as b,
+  un as m,
   vt as c,
-  yt as g,
+  xt as g,
+  yt as d,
 } from "../chunks/lib.js";
 import "../chunks/_wg-global-styles.js";
-/* empty css              */ var d = {
+/* empty css              */ var p = {
     umg_hub_quest_progress: "umg_hub_quest_progress",
     umg_hub_quest_complete: "umg_hub_quest_complete",
     umg_hub_highlight: "umg_hub_highlight",
@@ -35,18 +37,18 @@ import "../chunks/_wg-global-styles.js";
     umg_hub_unlock_premium: "umg_hub_unlock_premium",
     umg_hub_quest_reroll: "umg_hub_quest_reroll",
   },
-  p = {
-    [d.umg_hub_quest_progress]: a(d.umg_hub_quest_progress),
-    [d.umg_hub_quest_complete]: a(d.umg_hub_quest_complete),
-    [d.umg_hub_highlight]: a(d.umg_hub_highlight),
-    [d.umg_hub_unlock_bonus]: a(d.umg_hub_unlock_bonus),
-    [d.umg_hub_unlock_premium]: a(d.umg_hub_unlock_premium),
-    [d.umg_hub_quest_reroll]: a(d.umg_hub_quest_reroll),
+  k = {
+    [p.umg_hub_quest_progress]: u(p.umg_hub_quest_progress),
+    [p.umg_hub_quest_complete]: u(p.umg_hub_quest_complete),
+    [p.umg_hub_highlight]: u(p.umg_hub_highlight),
+    [p.umg_hub_unlock_bonus]: u(p.umg_hub_unlock_bonus),
+    [p.umg_hub_unlock_premium]: u(p.umg_hub_unlock_premium),
+    [p.umg_hub_quest_reroll]: u(p.umg_hub_quest_reroll),
   },
-  k = "basic",
-  C = "challenges",
-  f = e(s(), 1),
-  [v, j] = u()(
+  C = "basic",
+  f = "challenges",
+  v = e(_(), 1),
+  [j, q] = s()(
     ({ observableModel: e }) => ({
       ...e.primitives(["currentTabId"]),
       tabsList: e.arrayClone("tabsList"),
@@ -59,26 +61,31 @@ import "../chunks/_wg-global-styles.js";
       ),
     }),
   ),
-  q = "Hub_a7d012e0",
+  x = "Hub_a7d012e0",
   y = "Hub_tabsContainer_e39aa10a",
-  x = "Hub_tab_5c9743bd",
+  E = "Hub_tab_5c9743bd",
   z = "Hub_content_f95705c3",
-  E = e(b(), 1),
-  L = {
-    [k]: f.lazy(() =>
-      m(() => import("../chunks/basic_missions.js"), __vite__mapDeps([0, 1]), import.meta.url),
+  L = "Hub_content__challenges_5b3abd9a",
+  w = e(a(), 1),
+  T = {
+    [C]: v.lazy(() =>
+      h(() => import("../chunks/basic_missions.js"), __vite__mapDeps([0, 1]), import.meta.url),
     ),
-    [C]: f.lazy(() =>
-      m(() => import("../chunks/challenge_missions.js"), __vite__mapDeps([0, 2]), import.meta.url),
+    [f]: v.lazy(() =>
+      h(
+        () => import("../chunks/challenge_missions.js"),
+        __vite__mapDeps([0, 2, 3]),
+        import.meta.url,
+      ),
     ),
   },
-  w = _(() => {
-    const { controls: e, model: s } = j(),
+  I = c(() => {
+    const { controls: e, model: s } = q(),
       u = s.currentTabId.get(),
-      a = (0, f.useRef)(null),
-      _ = (0, f.useCallback)(() => {
-        n(() =>
-          n(() => {
+      a = (0, v.useRef)(null),
+      _ = (0, v.useCallback)(() => {
+        l(() =>
+          l(() => {
             if (a.current) {
               const s = a.current.getBoundingClientRect(),
                 t = viewEnv.getScale();
@@ -87,7 +94,7 @@ import "../chunks/_wg-global-styles.js";
           }),
         );
       }, [e]);
-    ((0, f.useEffect)(
+    ((0, v.useEffect)(
       () => (
         window.addEventListener("resize", _),
         engine.on("clientResized", _),
@@ -97,42 +104,42 @@ import "../chunks/_wg-global-styles.js";
       ),
       [_],
     ),
-      (0, f.useEffect)(() => {
+      (0, v.useEffect)(() => {
         _();
       }, [a, _]));
-    const l = t({ tabSize: o.small }, { large: { tabSize: o.medium } });
-    return (0, E.jsxs)("div", {
-      className: q,
+    const r = n({ tabSize: o.small }, { large: { tabSize: o.medium } });
+    return (0, w.jsxs)("div", {
+      className: x,
       children: [
-        (0, E.jsx)(i, {
+        (0, w.jsx)(i, {
           active: u,
           theme: "primary",
-          size: l.tabSize,
+          size: r.tabSize,
           onActiveChange: e.onTabChange,
-          children: (0, E.jsx)(i.Switcher, {
+          children: (0, w.jsx)(i.Switcher, {
             classNames: { base: y },
-            children: r(s.tabsList.get(), (e) =>
-              (0, E.jsx)(i.Tab, { tabId: e.id, className: x, children: e.title }, `tab_${e.id}`),
+            children: b(s.tabsList.get(), (e) =>
+              (0, w.jsx)(i.Tab, { tabId: e.id, className: E, children: e.title }, `tab_${e.id}`),
             ),
           }),
         }),
-        (0, E.jsx)("div", {
-          className: z,
+        (0, w.jsx)("div", {
+          className: t(z, "challenges" === u && L),
           ref: a,
           children:
-            L[u] &&
-            (0, E.jsx)(f.Suspense, {
-              fallback: (0, E.jsx)("div", {}),
-              children: f.createElement(L[u]),
+            T[u] &&
+            (0, w.jsx)(v.Suspense, {
+              fallback: (0, w.jsx)("div", {}),
+              children: v.createElement(T[u]),
             }),
         }),
       ],
     });
   });
-g(
-  new l()
-    .addWithProps(c, { soundsOverrides: p })
-    .add(v)
-    .render((0, E.jsx)(w, {})),
-).then(h);
-export { d as t };
+r(
+  new g()
+    .addWithProps(d, { soundsOverrides: k })
+    .add(j)
+    .render((0, w.jsx)(I, {})),
+).then(m);
+export { p as t };

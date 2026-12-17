@@ -2,106 +2,106 @@ import { r as s } from "../chunks/rolldown-runtime.js";
 import {
   $t as _,
   G as o,
-  Ht as i,
-  K as e,
-  Q as a,
-  Zt as t,
-  an as p,
-  cn as r,
-  ct as m,
-  et as d,
-  ln as n,
-  lt as v,
-  mt as l,
-  pt as c,
-  q as u,
-  tt as g,
+  K as i,
+  Q as e,
+  Wt as a,
+  ct as t,
+  dn as p,
+  et as r,
+  lt as m,
+  mt as d,
+  pt as n,
+  q as v,
+  sn as l,
+  tn as c,
+  tt as u,
+  un as g,
   xt as b,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
 import { a as f } from "../chunks/vendor.js";
-var y = s(r(), 1),
+var y = s(g(), 1),
   j = {
     from: { opacity: 0 },
     to: { opacity: 1 },
-    config: { duration: 400, easing: p.easeInCubic },
+    config: { duration: 400, easing: l.easeInCubic },
   },
   h = {
     from: { opacity: 1 },
     to: { opacity: 0 },
-    config: { duration: 300, easing: p.easeInCubic },
+    config: { duration: 300, easing: l.easeInCubic },
   },
-  x = { from: { opacity: 1 }, config: { duration: 200, easing: p.easeInCubic } },
+  x = { from: { opacity: 1 }, config: { duration: 200, easing: l.easeInCubic } },
   I = {
-    vid_pm_o08_s01: g("vid_pm_o08_s01"),
-    vid_pm_o08_s05: g("vid_pm_o08_s05"),
-    vid_pm_o08_s08: g("vid_pm_o08_s08"),
-    vid_pm_o08_s10: g("vid_pm_o08_s10"),
-    vid_pm_o09_s01: g("vid_pm_o09_s01"),
-    vid_pm_o09_s05: g("vid_pm_o09_s05"),
-    vid_pm_o09_s08: g("vid_pm_o09_s08"),
-    vid_pm_o09_s12: g("vid_pm_o09_s12"),
-    vid_pm_o10_s01: g("vid_pm_o10_s01"),
-    vid_pm_o10_s05: g("vid_pm_o10_s05"),
-    vid_pm_o10_s07: g("vid_pm_o10_s07"),
-    vid_pm_o10_s10: g("vid_pm_o10_s10"),
-    vid_pm_o11_s02: g("vid_pm_o11_s02"),
-    vid_pm_o11_s06: g("vid_pm_o11_s06"),
-    vid_pm_o11_s10: g("vid_pm_o11_s10"),
-    vid_pm_o11_s13: g("vid_pm_o11_s13"),
-    vid_pm_resume: g("vid_pm_resume"),
-    vid_pm_pause: g("vid_pm_pause"),
-    stopIntro: g("vid_pm_stop"),
+    vid_pm_o08_s01: u("vid_pm_o08_s01"),
+    vid_pm_o08_s05: u("vid_pm_o08_s05"),
+    vid_pm_o08_s08: u("vid_pm_o08_s08"),
+    vid_pm_o08_s10: u("vid_pm_o08_s10"),
+    vid_pm_o09_s01: u("vid_pm_o09_s01"),
+    vid_pm_o09_s05: u("vid_pm_o09_s05"),
+    vid_pm_o09_s08: u("vid_pm_o09_s08"),
+    vid_pm_o09_s12: u("vid_pm_o09_s12"),
+    vid_pm_o10_s01: u("vid_pm_o10_s01"),
+    vid_pm_o10_s05: u("vid_pm_o10_s05"),
+    vid_pm_o10_s07: u("vid_pm_o10_s07"),
+    vid_pm_o10_s10: u("vid_pm_o10_s10"),
+    vid_pm_o11_s02: u("vid_pm_o11_s02"),
+    vid_pm_o11_s06: u("vid_pm_o11_s06"),
+    vid_pm_o11_s10: u("vid_pm_o11_s10"),
+    vid_pm_o11_s13: u("vid_pm_o11_s13"),
+    vid_pm_resume: u("vid_pm_resume"),
+    vid_pm_pause: u("vid_pm_pause"),
+    stopIntro: u("vid_pm_stop"),
   },
-  [A, N] = a()(
+  [A, N] = e()(
     ({ observableModel: s }) => ({ ...s.primitives(["operationID", "stageNumber"]) }),
     ({ externalModel: s }) => ({ startAssembling: s.createCallbackNoArgs("startAssembling") }),
   ),
   $ = { base: "AssemblingVideo_e9b4126e", video: "AssemblingVideo_video_64714e8e" },
   k = b(),
   w = f(function () {
-    const s = n.resolve("videos"),
-      { model: e, controls: a } = N(),
-      p = e.operationID.get(),
-      r = e.stageNumber.get(),
+    const s = p.resolve("videos"),
+      { model: i, controls: e } = N(),
+      v = i.operationID.get(),
+      l = i.stageNumber.get(),
       u = (0, y.useRef)(null),
       g = (0, y.useRef)(!1),
-      b = d(),
-      [f, I] = v(() => j),
-      [A, w] = v(() => ({ ...x, onRest: t.closeView }));
+      b = r(),
+      [f, I] = m(() => j),
+      [A, w] = m(() => ({ ...x, onRest: _.closeView }));
     function C() {
       g.current ||
         ((g.current = !0),
-        a.startAssembling(),
+        e.startAssembling(),
         b.play("stopIntro", { target: "IntroView" }),
         I.start({ ...h, onRest: () => w.start({ to: { opacity: 0 } }) }));
     }
     return (
-      c(i.ESCAPE, C),
-      l(() => {
+      n(a.ESCAPE, C),
+      d(() => {
         const s = u.current;
         s &&
-          (b.play(`vid_pm_o${p.toString().padStart(2, "0")}_s${r.toString().padStart(2, "0")}`),
+          (b.play(`vid_pm_o${v.toString().padStart(2, "0")}_s${l.toString().padStart(2, "0")}`),
           s.play());
       }),
-      l(() =>
-        _((s) => {
+      d(() =>
+        c((s) => {
           s ? b.play("vid_pm_pause") : b.play("vid_pm_resume");
         }),
       ),
-      (0, k.jsx)(m.div, {
+      (0, k.jsx)(t.div, {
         className: $.base,
         style: A,
-        children: (0, k.jsx)(m.div, {
+        children: (0, k.jsx)(t.div, {
           className: $.wrapper,
           style: f,
           children: (0, k.jsx)(o, {
             ref: u,
             className: $.video,
             src: s.readOrEmpty(
-              15 === r
-                ? `personal_missions_30.rewards_screen.operation_${p}_intro`
-                : `personal_missions_30.assembling_screen.operation_${p}_stage_${r}`,
+              15 === l
+                ? `personal_missions_30.rewards_screen.operation_${v}_intro`
+                : `personal_missions_30.assembling_screen.operation_${v}_stage_${l}`,
             ),
             onEnded: C,
           }),
@@ -109,4 +109,4 @@ var y = s(r(), 1),
       })
     );
   });
-u((0, k.jsx)(e, { soundsOverrides: I, children: (0, k.jsx)(A, { children: (0, k.jsx)(w, {}) }) }));
+v((0, k.jsx)(i, { soundsOverrides: I, children: (0, k.jsx)(A, { children: (0, k.jsx)(w, {}) }) }));

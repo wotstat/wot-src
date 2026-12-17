@@ -59,6 +59,7 @@ class VehicleFiltersDataProvider(ViewComponent[VehicleFilterModel]):
          FILTER_KEYS.PREMIUM,
          FILTER_KEYS.ELITE,
          FILTER_KEYS.CRYSTALS,
+         FILTER_KEYS.FREE_XP_RESERVE,
          FILTER_KEYS.OWN_3D_STYLE,
          FILTER_KEYS.CAN_INSTALL_ATTACHMENTS,
          FILTER_KEYS.RENTED]
@@ -75,6 +76,10 @@ class VehicleFiltersDataProvider(ViewComponent[VehicleFilterModel]):
            (RoleSection.MEDIUMTANK.value): (VEHICLE_ROLES_LABELS_BY_CLASS[VEHICLE_CLASS_NAME.MEDIUM_TANK]), 
            (RoleSection.HEAVYTANK.value): (VEHICLE_ROLES_LABELS_BY_CLASS[VEHICLE_CLASS_NAME.HEAVY_TANK]), 
            (RoleSection.ATSPG.value): (VEHICLE_ROLES_LABELS_BY_CLASS[VEHICLE_CLASS_NAME.AT_SPG])}
+        return
+
+    def _saveCarouselType(self):
+        self.__settingsCore.serverSettings.setSectionSettings(SETTINGS_SECTIONS.GAME_EXTENDED, {(settings_constants.GAME.CAROUSEL_TYPE): (_CAROUSEL_ROW_COUNT_TYPE[self.__rowCount])})
         return
 
     def __onResetFilter(self):
@@ -136,7 +141,7 @@ class VehicleFiltersDataProvider(ViewComponent[VehicleFilterModel]):
 
     def __onCarouselTypeChanged(self, args):
         self.__rowCount = int(args.get(b'rowCount'))
-        self.__settingsCore.serverSettings.setSectionSettings(SETTINGS_SECTIONS.GAME_EXTENDED, {(settings_constants.GAME.CAROUSEL_TYPE): (_CAROUSEL_ROW_COUNT_TYPE[self.__rowCount])})
+        self._saveCarouselType()
         self.__updateCarousel()
         return
 

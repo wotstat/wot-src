@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging
 from gui.shared.utils.decorators import adisp_process
 from exchange.personal_discounts_constants import EXCHANGE_RATE_GOLD_NAME
@@ -20,8 +21,8 @@ class ExchangeGoldView(BaseExchangeWindow):
         return self.getViewModel()
 
     @adisp_process(b'transferMoney')
-    def _onExchange(self, data):
-        gold = data.get(b'gold', 0)
+    def _onExchange(self, event):
+        gold = event.get(b'gold', 0)
         if gold < 1:
             _logger.debug(b"Parameter 'gold' is missed for gold to silver exchange")
             return

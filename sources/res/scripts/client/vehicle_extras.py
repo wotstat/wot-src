@@ -125,7 +125,7 @@ class ShowShooting(EntityExtra):
         return
 
     def __postVehicleShotEvent(self, vehicle, shellType):
-        if BattleReplay.g_replayCtrl.isTimeWarpInProgress:
+        if BattleReplay.isTimeWarpInProgress():
             return
         if not vehicle.appearance.isCompositionReady:
             _logger.debug(b'Composition is not ready to post VehicleShotEvent')

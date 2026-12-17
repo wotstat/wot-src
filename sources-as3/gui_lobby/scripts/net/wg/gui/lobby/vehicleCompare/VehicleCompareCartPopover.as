@@ -3,7 +3,6 @@ package net.wg.gui.lobby.vehicleCompare
    import flash.text.TextField;
    import net.wg.data.ListDAAPIDataProvider;
    import net.wg.data.VO.ButtonPropertiesVO;
-   import net.wg.gui.components.controls.IconTextButton;
    import net.wg.gui.components.controls.interfaces.ISortableTable;
    import net.wg.gui.components.popovers.PopOver;
    import net.wg.gui.interfaces.ISoundButtonEx;
@@ -32,8 +31,6 @@ package net.wg.gui.lobby.vehicleCompare
       
       public var toCmpBtn:ISoundButtonEx;
       
-      public var toCmpWarnBtn:IconTextButton;
-      
       public var clearBtn:ISoundButtonEx;
       
       public var table:ISortableTable;
@@ -60,7 +57,6 @@ package net.wg.gui.lobby.vehicleCompare
       
       override protected function draw() : void
       {
-         var _loc1_:Boolean = false;
          super.draw();
          if(Boolean(this._initData) && Boolean(isInvalid(InvalidationType.DATA)))
          {
@@ -68,18 +64,7 @@ package net.wg.gui.lobby.vehicleCompare
          }
          if(Boolean(this._toCmpBtnProps) && Boolean(isInvalid(INV_TOCMPBTN_PROPS)))
          {
-            _loc1_ = this._toCmpBtnProps.btnIcon != null;
-            this.toCmpBtn.visible = !_loc1_;
-            this.toCmpWarnBtn.visible = _loc1_;
-            if(_loc1_)
-            {
-               updateButtonParams(this.toCmpWarnBtn,this._toCmpBtnProps);
-               this.toCmpWarnBtn.iconSource = this._toCmpBtnProps.btnIcon;
-            }
-            else
-            {
-               updateButtonParams(this.toCmpBtn,this._toCmpBtnProps);
-            }
+            updateButtonParams(this.toCmpBtn,this._toCmpBtnProps);
          }
          if(Boolean(this._clearBtnProps) && Boolean(isInvalid(INV_CLEARBTN_PROPS)))
          {
@@ -95,9 +80,8 @@ package net.wg.gui.lobby.vehicleCompare
          this.table.addEventListener(VehicleCompareCartEvent.DELETE_ITEM,this.onTableDeleteItemHandler);
          this.clearBtn.addEventListener(ButtonEvent.CLICK,this.onClearBtnClickHandler);
          this.toCmpBtn.addEventListener(ButtonEvent.CLICK,this.onToCmpBtnClickHandler);
-         this.toCmpWarnBtn.addEventListener(ButtonEvent.CLICK,this.onToCmpBtnClickHandler);
-         this.toCmpWarnBtn.mouseEnabledOnDisabled = true;
-         this.toCmpWarnBtn.caps = false;
+         this.toCmpBtn.mouseEnabledOnDisabled = true;
+         this.toCmpBtn.useHtmlText = true;
       }
       
       override protected function onPopulate() : void
@@ -115,9 +99,6 @@ package net.wg.gui.lobby.vehicleCompare
          this.toCmpBtn.removeEventListener(ButtonEvent.CLICK,this.onToCmpBtnClickHandler);
          this.toCmpBtn.dispose();
          this.toCmpBtn = null;
-         this.toCmpWarnBtn.removeEventListener(ButtonEvent.CLICK,this.onToCmpBtnClickHandler);
-         this.toCmpWarnBtn.dispose();
-         this.toCmpWarnBtn = null;
          this.clearBtn.removeEventListener(ButtonEvent.CLICK,this.onClearBtnClickHandler);
          this.clearBtn.dispose();
          this.clearBtn = null;

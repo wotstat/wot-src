@@ -1,13 +1,13 @@
-import { Gt as s, Jt as e, Kt as t, Ut as a, Yt as r, j as n, qt as o } from "./lib.js";
-var i = class extends a {
+import { $t as s, M as e, Qt as t, Xt as a, Yt as r, Zt as n, qt as o } from "./lib.js";
+var i = class extends o {
     root;
     prefix;
     constructor(s, e) {
       (super(), (this.root = s), (this.prefix = e));
     }
-    readOr(s, e, a = "silent") {
-      const r = o(this.prefix, s),
-        n = (function (s, e) {
+    readOr(s, e, t = "silent") {
+      const r = n(this.prefix, s),
+        o = (function (s, e) {
           const t = e.split(".");
           if (window.R && window.R.sounds) {
             const e = t[t.length - 1];
@@ -20,7 +20,7 @@ var i = class extends a {
           }
           throw new Error("R class with images field is not defined");
         })(this.root, r);
-      return void 0 === n ? ("silent" !== a && t(`Resource not found: ${r}`, a), e()) : n;
+      return void 0 === o ? ("silent" !== t && a(`Resource not found: ${r}`, t), e()) : o;
     }
     readOrEmpty(s, e = "warn") {
       return this.readOr(s, () => "", e);
@@ -28,12 +28,12 @@ var i = class extends a {
   },
   u = "lootbox_images",
   c = "lootbox_sounds";
-(e.register(u, r(() => new s(window.R.images)).singleton()),
-  e.register(c, r(() => new i(window.R.sounds)).singleton()));
-var m = e.resolve(u),
-  l = e.resolve("videos"),
-  g = e.resolve(c),
-  p = e.resolve("strings"),
+(t.register(u, s(() => new r(window.R.images)).singleton()),
+  t.register(c, s(() => new i(window.R.sounds)).singleton()));
+var m = t.resolve(u),
+  l = t.resolve("videos"),
+  g = t.resolve(c),
+  p = t.resolve("strings"),
   d = (s, e) => {
     switch (s) {
       case R.images:
@@ -101,85 +101,85 @@ var f = {
   },
   k = (s) => {
     switch (s) {
-      case n.S600x450:
+      case e.S600x450:
         return "c_600x450";
-      case n.S180x135:
+      case e.S180x135:
         return "c_180x135";
       default:
         return s;
     }
   },
-  w = (s, e = n.S180x135, t = !1) => {
-    const { name: a, icon: r, value: o } = t ? s.compensation : s,
+  w = (s, t = e.S180x135, a = !1) => {
+    const { name: r, icon: n, value: o } = a ? s.compensation : s,
       { id: i, isRent: u } = s;
-    switch (a) {
+    switch (r) {
       case f.vehicles:
         return u
-          ? `R.images.gui.maps.icons.quests.bonuses.${e}.vehicles_rent`
-          : r
-            ? `R.images.gui.maps.shop.vehicles.${k(e)}.${r}`
-            : `R.images.gui.maps.icons.quests.bonuses.${e}.vehicles`;
+          ? `R.images.gui.maps.icons.quests.bonuses.${t}.vehicles_rent`
+          : n
+            ? `R.images.gui.maps.shop.vehicles.${k(t)}.${n}`
+            : `R.images.gui.maps.icons.quests.bonuses.${t}.vehicles`;
       case f.customizations:
-        return b(e, `${r}_${i}`, r);
+        return b(t, `${n}_${i}`, n);
       case f.attachment:
         return (function (s, e, t) {
           return $(
             `gui.maps.vehicles.attachments.${s}.${e}`,
             `R.images.gui.maps.icons.quests.bonuses.${s}.${t}`,
           );
-        })(e, r, a);
+        })(t, n, r);
       case f.basic:
       case f.plus:
       case f.premium:
       case f.premiumPlus:
       case f.items:
-        return `R.images.gui.maps.icons.quests.bonuses.${e}.${r}`;
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.${n}`;
       case f.blueprints:
       case f.blueprintsAny:
       case f.finalBlueprints:
       case f.randomNationalBlueprint:
-        return `R.images.gui.maps.icons.blueprints.fragment.${e}.${r}`;
+        return `R.images.gui.maps.icons.blueprints.fragment.${t}.${n}`;
       case f.tokens:
       case f.styleProgress:
-        return `R.images.gui.maps.icons.quests.bonuses.${e}.${r}`;
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.${n}`;
       case f.crewBooks:
       case f.randomNationalBrochure:
       case f.randomNationalGuide:
       case f.randomNationalCrewBook:
-        return `R.images.gui.maps.icons.crewBooks.books.${e}.${r}`;
+        return `R.images.gui.maps.icons.crewBooks.books.${t}.${n}`;
       case f.crewSkins:
       case f.goodies:
       case f.groups:
-        return `R.images.gui.maps.icons.quests.bonuses.${e}.${r}`;
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.${n}`;
       case f.dossierBadge:
-        return `R.images.gui.maps.icons.quests.bonuses.badges.${k(e)}.${r}`;
+        return `R.images.gui.maps.icons.quests.bonuses.badges.${k(t)}.${n}`;
       case f.dossierAchievement:
-        return `R.images.gui.maps.icons.achievement.${k(e)}.${r}`;
+        return `R.images.gui.maps.icons.achievement.${k(t)}.${n}`;
       case f.xp:
       case f.xpFactor:
-        return `R.images.gui.maps.icons.quests.bonuses.${e}.exp`;
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.exp`;
       case f.creditsFactor:
-        return `R.images.gui.maps.icons.quests.bonuses.${e}.credits`;
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.credits`;
       case f.crystal:
-        return `R.images.gui.maps.icons.quests.bonuses.${e}.crystal`;
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.crystal`;
       case f.tankmenXPFactor:
-        return `R.images.gui.maps.icons.quests.bonuses.${e}.tankmenXP`;
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.tankmenXP`;
       case f.dailyXPFactor:
       case f.freeXPFactor:
-        return `R.images.gui.maps.icons.quests.bonuses.${e}.freeXP`;
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.freeXP`;
       case f.tmanToken:
       case f.battlePassSelectToken:
-        return b(e, `${r}_${o}`, r);
+        return b(t, `${n}_${o}`, n);
       case f.premiumTank:
-        return `R.images.gui.maps.icons.quests.bonuses.${e}.vehicles`;
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.vehicles`;
       case f.styleProgressToken:
-        return `R.images.gui.maps.icons.quests.bonuses.${e}.style_3d`;
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.style_3d`;
       case f.lootBox:
-        return h(e, r);
+        return h(t, n);
       case f.collectionItem:
-        return `R.images.gui.maps.icons.collectionItems.${k(e)}.${r}`;
+        return `R.images.gui.maps.icons.collectionItems.${k(t)}.${n}`;
       default:
-        return `R.images.gui.maps.icons.quests.bonuses.${e}.${r}`;
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.${n}`;
     }
   },
   y = (s, e, t) =>

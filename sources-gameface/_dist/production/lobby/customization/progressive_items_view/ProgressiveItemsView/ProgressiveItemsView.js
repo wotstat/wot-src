@@ -2472,59 +2472,60 @@
           Nu = "Item_imageContainer_ef956",
           Ou = "Item_imageContainer__small_b74df",
           Ru = "Item_imageContainer__large_d96b7",
-          Mu = "Item_hoverContent_c6018",
-          Iu = "Item_itemProgression_d65ea",
-          Lu = "Item_itemProgression__small_fccbd",
-          zu = "Item_itemProgression__large_d8165",
-          Hu = "Item_itemProgressionWithBar_f17cf",
-          Wu = "Item_itemProgressionWithBar__small_bc4ec",
-          Vu = "Item_itemProgressionWithBar__large_a0877",
-          $u = "Item_itemSeparator_b11fa",
-          ju = "Item_itemSeparator__small_b1a5f",
-          Uu = "Item_itemSeparator__large_e5390",
-          Gu = "ItemBlockDone_base_de429",
-          qu = "ItemBlockDone_base__large_a2b46",
-          Ku = "ItemBlockDone_contentContainer_c2750",
-          Yu = "ItemBlockDone_contentContainer__small_c0c0a",
-          Xu = "ItemBlockDone_contentContainer__large_ffaf1",
-          Zu = ({ levelText: e }) => {
+          Mu = "Item_hoverContentWrapper_bd0bb",
+          Iu = "Item_hoverContent_c6018",
+          Lu = "Item_itemProgression_d65ea",
+          zu = "Item_itemProgression__small_fccbd",
+          Hu = "Item_itemProgression__large_d8165",
+          Wu = "Item_itemProgressionWithBar_f17cf",
+          Vu = "Item_itemProgressionWithBar__small_bc4ec",
+          $u = "Item_itemProgressionWithBar__large_a0877",
+          ju = "Item_itemSeparator_b11fa",
+          Uu = "Item_itemSeparator__small_b1a5f",
+          Gu = "Item_itemSeparator__large_e5390",
+          qu = "ItemBlockDone_base_de429",
+          Ku = "ItemBlockDone_base__large_a2b46",
+          Yu = "ItemBlockDone_contentContainer_c2750",
+          Xu = "ItemBlockDone_contentContainer__small_c0c0a",
+          Zu = "ItemBlockDone_contentContainer__large_ffaf1",
+          Qu = ({ levelText: e }) => {
             const u = (0, o.useContext)(A),
               t = u.small,
               n = u.large || u.extraLarge,
-              r = f()(Gu, n && qu),
-              a = f()(Ku, t && Yu, n && Xu);
+              r = f()(qu, n && Ku),
+              a = f()(Yu, t && Xu, n && Zu);
             return i().createElement(
               "div",
               { className: r },
               i().createElement("div", { className: a }, e),
             );
           },
-          Qu = {
+          Ju = {
             base: "ProgressBar_base_c37bf",
             base__small: "ProgressBar_base__small_af6d6",
             background: "ProgressBar_background_a4e18",
             background__small: "ProgressBar_background__small_e2b95",
             lineWrapper: "ProgressBar_lineWrapper_e670c",
           };
-        let Ju = (function (e) {
+        let et = (function (e) {
             return ((e.Small = "small"), (e.Medium = "medium"), (e.Default = "medium"), e);
           })({}),
-          et = (function (e) {
+          ut = (function (e) {
             return ((e[(e.Simple = 0)] = "Simple"), (e[(e.Growing = 1)] = "Growing"), e);
           })({});
-        const ut = ({ size: e = Ju.Default }) => {
-            const u = f()(Qu.background, Qu[`background__${e}`]);
+        const tt = ({ size: e = et.Default }) => {
+            const u = f()(Ju.background, Ju[`background__${e}`]);
             return i().createElement("div", { className: u });
           },
-          tt = {
+          nt = {
             base: "ProgressBarBlink_base_d7125",
             base__small: "ProgressBarBlink_base__small_b92f8",
           },
-          nt = ({ size: e }) => {
-            const u = f()(tt.base, tt[`base__${e}`]);
+          rt = ({ size: e }) => {
+            const u = f()(nt.base, nt[`base__${e}`]);
             return i().createElement("div", { className: u });
           },
-          rt = {
+          at = {
             base: "ProgressLineImpose_base_a3558",
             base__disabled: "ProgressLineImpose_base__disabled_a9e8e",
             base__finished: "ProgressLineImpose_base__finished_f889e",
@@ -2535,7 +2536,7 @@
             glow: "ProgressLineImpose_glow_f237a",
             glow__left: "ProgressLineImpose_glow__left_b7ffa",
           },
-          at = (0, o.memo)(
+          ot = (0, o.memo)(
             ({
               size: e,
               lineRef: u,
@@ -2545,23 +2546,23 @@
               withoutBounce: a,
             }) => {
               const o = f()(
-                  rt.base,
-                  rt[`base__${e}`],
-                  t && rt.base__disabled,
-                  r && rt.base__finished,
-                  a && rt.base__withoutBounce,
+                  at.base,
+                  at[`base__${e}`],
+                  t && at.base__disabled,
+                  r && at.base__finished,
+                  a && at.base__withoutBounce,
                 ),
                 s = !t && !r;
               return i().createElement(
                 "div",
                 { className: o, style: n, ref: u },
-                i().createElement("div", { className: rt.pattern }),
-                i().createElement("div", { className: rt.gradient }),
-                s && i().createElement(nt, { size: e }),
+                i().createElement("div", { className: at.pattern }),
+                i().createElement("div", { className: at.gradient }),
+                s && i().createElement(rt, { size: e }),
               );
             },
           ),
-          ot = (e, u) => {
+          it = (e, u) => {
             let t;
             const n = setTimeout(() => {
               t = e();
@@ -2570,7 +2571,7 @@
               ("function" == typeof t && t(), clearTimeout(n));
             };
           };
-        let it = (function (e) {
+        let st = (function (e) {
             return (
               (e.Idle = "Idle"),
               (e.Grow = "Grow"),
@@ -2579,16 +2580,16 @@
               e
             );
           })({}),
-          st = (function (e) {
+          lt = (function (e) {
             return ((e.Idle = "Idle"), (e.In = "In"), (e.End = "End"), e);
           })({});
-        const lt = "ProgressBarDeltaGrow_base_f4d46",
-          ct = "ProgressBarDeltaGrow_base__withoutBounce_b1398",
-          Et = "ProgressBarDeltaGrow_glow_c912d",
-          mt = (e) => (e ? { left: 0 } : { right: 0 }),
-          dt = (e, u) => (e ? { right: 100 - u + "%" } : { left: `${u}%` }),
-          At = (e) => ({ transitionDuration: `${e}ms` }),
-          Ft = (0, o.memo)(
+        const ct = "ProgressBarDeltaGrow_base_f4d46",
+          Et = "ProgressBarDeltaGrow_base__withoutBounce_b1398",
+          mt = "ProgressBarDeltaGrow_glow_c912d",
+          dt = (e) => (e ? { left: 0 } : { right: 0 }),
+          At = (e, u) => (e ? { right: 100 - u + "%" } : { left: `${u}%` }),
+          Ft = (e) => ({ transitionDuration: `${e}ms` }),
+          Dt = (0, o.memo)(
             ({
               transitionDuration: e,
               transitionDelay: u,
@@ -2601,13 +2602,13 @@
               className: c,
             }) => {
               const E = a < n,
-                m = (0, o.useState)(it.Idle),
+                m = (0, o.useState)(st.Idle),
                 d = m[0],
                 A = m[1],
-                F = d === it.End,
-                D = d === it.Idle,
-                _ = d === it.Grow,
-                B = d === it.Shrink,
+                F = d === st.End,
+                D = d === st.Idle,
+                _ = d === st.Grow,
+                B = d === st.Shrink,
                 g = (0, o.useCallback)(
                   (e) => {
                     (A(e), l && l(e));
@@ -2616,7 +2617,7 @@
                 ),
                 C = (0, o.useCallback)(
                   (e, u) =>
-                    ot(() => {
+                    it(() => {
                       g(e);
                     }, u),
                   [g],
@@ -2624,40 +2625,40 @@
               (0, o.useEffect)(() => {
                 if (!t)
                   return D
-                    ? C(it.Grow, u)
+                    ? C(st.Grow, u)
                     : _
-                      ? C(it.Shrink, e)
+                      ? C(st.Shrink, e)
                       : B
-                        ? C(it.End, e)
+                        ? C(st.End, e)
                         : void (F && s && s());
               }, [C, t, F, _, D, B, s, u, e]);
               const p = (0, o.useMemo)(
-                  () => Object.assign({ width: "100%" }, At(e), mt(E)),
+                  () => Object.assign({ width: "100%" }, Ft(e), dt(E)),
                   [E, e],
                 ),
-                v = (0, o.useMemo)(() => Object.assign({ width: "0%" }, At(e), mt(E)), [E, e]),
+                v = (0, o.useMemo)(() => Object.assign({ width: "0%" }, Ft(e), dt(E)), [E, e]),
                 h = (0, o.useMemo)(
-                  () => Object.assign({ width: "0%" }, dt(E, n), At(e)),
+                  () => Object.assign({ width: "0%" }, At(E, n), Ft(e)),
                   [n, E, e],
                 ),
                 b = (0, o.useMemo)(
-                  () => Object.assign({ width: `${Math.abs(a - n)}%` }, dt(E, n), At(e)),
+                  () => Object.assign({ width: `${Math.abs(a - n)}%` }, At(E, n), Ft(e)),
                   [n, E, a, e],
                 );
               if (F) return null;
-              const w = f()(lt, c, E && 0 === a && ct);
+              const w = f()(ct, c, E && 0 === a && Et);
               return i().createElement(
                 "div",
                 { style: D ? h : b, className: w },
                 i().createElement(
                   "div",
-                  { style: B ? v : p, className: Et },
-                  i().createElement(nt, { size: r }),
+                  { style: B ? v : p, className: mt },
+                  i().createElement(rt, { size: r }),
                 ),
               );
             },
           ),
-          Dt = (0, o.memo)(
+          _t = (0, o.memo)(
             ({
               to: e,
               size: u,
@@ -2675,7 +2676,7 @@
                 A = m[1],
                 F = (0, o.useCallback)(
                   (e) => {
-                    (e === it.Shrink && A(!0), c && c(e));
+                    (e === st.Shrink && A(!0), c && c(e));
                   },
                   [c],
                 ),
@@ -2687,7 +2688,7 @@
               return i().createElement(
                 i().Fragment,
                 null,
-                i().createElement(at, {
+                i().createElement(ot, {
                   size: u,
                   lineRef: n,
                   disabled: r,
@@ -2696,7 +2697,7 @@
                   baseStyles: d ? _ : D,
                 }),
                 t >= 0 &&
-                  i().createElement(Ft, {
+                  i().createElement(Dt, {
                     transitionDuration: s.delta.duration,
                     transitionDelay: s.delta.delay,
                     onChangeAnimationState: F,
@@ -2710,9 +2711,9 @@
               );
             },
           ),
-          _t = "ProgressBarDeltaSimple_base_cfcd3",
-          Bt = "ProgressBarDeltaSimple_delta_dc2b6",
-          gt = (0, o.memo)(
+          Bt = "ProgressBarDeltaSimple_base_cfcd3",
+          gt = "ProgressBarDeltaSimple_delta_dc2b6",
+          Ct = (0, o.memo)(
             ({
               transitionDuration: e,
               transitionDelay: u,
@@ -2724,12 +2725,12 @@
               onChangeAnimationState: l,
             }) => {
               const c = a < n,
-                E = (0, o.useState)(st.Idle),
+                E = (0, o.useState)(lt.Idle),
                 m = E[0],
                 d = E[1],
-                A = m === st.In,
-                F = m === st.End,
-                D = m === st.Idle,
+                A = m === lt.In,
+                F = m === lt.End,
+                D = m === lt.Idle,
                 _ = (0, o.useCallback)(
                   (e) => {
                     (d(e), l && l(e));
@@ -2738,15 +2739,15 @@
                 );
               ((0, o.useEffect)(() => {
                 if (D && !t) {
-                  return ot(() => {
-                    _(st.In);
+                  return it(() => {
+                    _(lt.In);
                   }, u);
                 }
               }, [_, t, D, u]),
                 (0, o.useEffect)(() => {
                   if (A) {
-                    return ot(() => {
-                      (s && s(), _(st.End));
+                    return it(() => {
+                      (s && s(), _(lt.End));
                     }, e + u);
                   }
                 }, [_, A, s, u, e]));
@@ -2776,16 +2777,16 @@
                 ? null
                 : i().createElement(
                     "div",
-                    { className: _t, style: C },
+                    { className: Bt, style: C },
                     i().createElement(
                       "div",
-                      { style: D ? B : g, className: Bt },
-                      i().createElement(nt, { size: r }),
+                      { style: D ? B : g, className: gt },
+                      i().createElement(rt, { size: r }),
                     ),
                   );
             },
           ),
-          Ct = (0, o.memo)(
+          ft = (0, o.memo)(
             ({
               to: e,
               size: u,
@@ -2808,7 +2809,7 @@
               return i().createElement(
                 i().Fragment,
                 null,
-                i().createElement(at, {
+                i().createElement(ot, {
                   size: u,
                   lineRef: n,
                   disabled: r,
@@ -2816,7 +2817,7 @@
                   baseStyles: E,
                 }),
                 t >= 0 &&
-                  i().createElement(gt, {
+                  i().createElement(Ct, {
                     transitionDuration: s.delta.duration,
                     transitionDelay: s.delta.delay,
                     freezed: s.freezed,
@@ -2829,10 +2830,10 @@
               );
             },
           ),
-          ft = ["onComplete", "onEndAnimation"];
-        function pt() {
+          pt = ["onComplete", "onEndAnimation"];
+        function vt() {
           return (
-            (pt = Object.assign
+            (vt = Object.assign
               ? Object.assign.bind()
               : function (e) {
                   for (var u = 1; u < arguments.length; u++) {
@@ -2841,10 +2842,10 @@
                   }
                   return e;
                 }),
-            pt.apply(null, arguments)
+            vt.apply(null, arguments)
           );
         }
-        const vt = (0, o.memo)((e) => {
+        const ht = (0, o.memo)((e) => {
             let u = e.onComplete,
               t = e.onEndAnimation,
               n = (function (e, u) {
@@ -2856,7 +2857,7 @@
                     t[n] = e[n];
                   }
                 return t;
-              })(e, ft);
+              })(e, pt);
             const r = (0, o.useState)(!1),
               a = r[0],
               s = r[1],
@@ -2865,22 +2866,22 @@
                 (e !== a && s(e), e && u && u(), t && t());
               }, [a, u, t, n.to]);
             switch (n.animationSettings.type) {
-              case et.Simple:
-                return i().createElement(Ct, pt({}, n, { onEndAnimation: l, isComplete: a }));
-              case et.Growing:
-                return i().createElement(Dt, pt({}, n, { onEndAnimation: l, isComplete: a }));
+              case ut.Simple:
+                return i().createElement(ft, vt({}, n, { onEndAnimation: l, isComplete: a }));
+              case ut.Growing:
+                return i().createElement(_t, vt({}, n, { onEndAnimation: l, isComplete: a }));
               default:
                 return null;
             }
           }),
-          ht = ({ size: e, value: u, lineRef: t, disabled: n, onComplete: r }) => {
+          bt = ({ size: e, value: u, lineRef: t, disabled: n, onComplete: r }) => {
             const a = (0, o.useMemo)(() => ({ width: `${u}%`, transitionProperty: "none" }), [u]),
               s = 100 === u;
             return (
               (0, o.useEffect)(() => {
                 s && r && r();
               }, [s, r]),
-              i().createElement(at, {
+              i().createElement(ot, {
                 size: e,
                 disabled: n,
                 baseStyles: a,
@@ -2889,10 +2890,10 @@
               })
             );
           },
-          bt = ["onEndAnimation"];
-        function wt() {
+          wt = ["onEndAnimation"];
+        function yt() {
           return (
-            (wt = Object.assign
+            (yt = Object.assign
               ? Object.assign.bind()
               : function (e) {
                   for (var u = 1; u < arguments.length; u++) {
@@ -2901,10 +2902,10 @@
                   }
                   return e;
                 }),
-            wt.apply(null, arguments)
+            yt.apply(null, arguments)
           );
         }
-        const yt = (0, o.memo)((e) => {
+        const xt = (0, o.memo)((e) => {
           let u = e.onEndAnimation,
             t = (function (e, u) {
               if (null == e) return {};
@@ -2915,7 +2916,7 @@
                   t[n] = e[n];
                 }
               return t;
-            })(e, bt);
+            })(e, wt);
           const n = (0, o.useRef)({}),
             r = (0, o.useCallback)(() => {
               ((n.current.from = void 0), u && u());
@@ -2924,8 +2925,8 @@
           return (
             (n.current.from = a),
             i().createElement(
-              vt,
-              wt({}, t, {
+              ht,
+              yt({}, t, {
                 onEndAnimation: r,
                 key: `${a}-${t.to}-${null == t ? void 0 : t.additionalKey}`,
                 from: a,
@@ -2933,9 +2934,9 @@
             )
           );
         });
-        function xt() {
+        function St() {
           return (
-            (xt = Object.assign
+            (St = Object.assign
               ? Object.assign.bind()
               : function (e) {
                   for (var u = 1; u < arguments.length; u++) {
@@ -2944,10 +2945,10 @@
                   }
                   return e;
                 }),
-            xt.apply(null, arguments)
+            St.apply(null, arguments)
           );
         }
-        const St = (0, o.memo)(
+        const Pt = (0, o.memo)(
             ({
               size: e,
               value: u,
@@ -2961,7 +2962,7 @@
               onComplete: c,
             }) => {
               if (r === u)
-                return i().createElement(ht, {
+                return i().createElement(bt, {
                   key: `${r}-${u}-${a}`,
                   size: e,
                   value: u,
@@ -2982,11 +2983,11 @@
                 onChangeAnimationState: l,
               };
               return o.withStack
-                ? i().createElement(yt, E)
-                : i().createElement(vt, xt({ key: `${r}-${u}-${a}` }, E));
+                ? i().createElement(xt, E)
+                : i().createElement(ht, St({ key: `${r}-${u}-${a}` }, E));
             },
           ),
-          Pt = (e) => {
+          kt = (e) => {
             var u, t, n, r, a, o, i, s, l, c, E, m, d, A, F, D, _, B, g, C;
             return {
               "--progress-base": `url(${e.bgImageBase})`,
@@ -3031,7 +3032,7 @@
               "--progress-delta-shadow": e.delta.shadow,
             };
           },
-          kt = {
+          Tt = {
             bgImageBase: "R.images.gui.maps.icons.components.progress_bar.blue_noise_bg_base",
             bg: { height: "22rem", heightSmall: "4rem" },
             glowSettings: {
@@ -3070,14 +3071,14 @@
                 " 0 0 4px 1px rgba(120, 180, 255, 0.4), 0 0 9px 1px rgba(100, 160, 255, 0.4), 0 0 12px 2px rgba(80, 140, 255, 0.4), 0 0 12px 4px rgba(60, 120, 255, 0.4)",
             },
           },
-          Tt =
-            (Object.assign({}, kt, {
+          Nt =
+            (Object.assign({}, Tt, {
               bgImageBase: "R.images.gui.maps.icons.components.progress_bar.green_noise_bg_base",
-              line: Object.assign({}, kt.line, {
+              line: Object.assign({}, Tt.line, {
                 bgColorBase: "#83C6A5",
                 bgColorFinished: "rgba(10, 230, 72, 0.6)",
               }),
-              pattern: Object.assign({}, kt.pattern, {
+              pattern: Object.assign({}, Tt.pattern, {
                 bgImageBase:
                   "R.images.gui.maps.icons.components.progress_bar.green_noise_pattern_base",
                 bgImageDisabled:
@@ -3092,7 +3093,7 @@
               }
               return e;
             });
-        const Nt = {
+        const Ot = {
             bgImageBase: "R.images.gui.maps.icons.components.progress_bar.pattern_grey",
             line: {
               bgColorBase: "#f50",
@@ -3112,19 +3113,19 @@
                 "0 0 4px 1px #ffaa0066, 0 0 9px 1px #ffaa0066, 0 0 12px 2px #ff550066, 0 0 12px 4px #ff000066",
             },
           },
-          Ot = {
+          Rt = {
             freezed: !1,
             withStack: !1,
-            type: et.Growing,
+            type: ut.Growing,
             delta: { duration: 500, delay: 0 },
             line: { duration: 500, delay: 0 },
           },
-          Rt = (0, o.memo)(
+          Mt = (0, o.memo)(
             ({
               maxValue: e = 100,
-              theme: u = Nt,
-              size: t = Ju.Default,
-              animationSettings: n = Ot,
+              theme: u = Ot,
+              size: t = et.Default,
+              animationSettings: n = Rt,
               disabled: r = !1,
               withoutBackground: a = !1,
               value: s,
@@ -3139,14 +3140,14 @@
               const D = (function (e, u, t) {
                 return (0, o.useMemo)(() => {
                   const n = (v(0, u, e) / u) * 100;
-                  return { value: n, deltaFrom: Tt(n, u, t) };
+                  return { value: n, deltaFrom: Nt(n, u, t) };
                 }, [t, u, e]);
               })(s, e, l);
               return i().createElement(
                 "div",
-                { className: f()(Qu.base, F, Qu[`base__${t}`]), style: Pt(u) },
-                !a && i().createElement(ut, { size: t }),
-                i().createElement(St, {
+                { className: f()(Ju.base, F, Ju[`base__${t}`]), style: kt(u) },
+                !a && i().createElement(tt, { size: t }),
+                i().createElement(Pt, {
                   size: t,
                   lineRef: E,
                   disabled: r,
@@ -3161,14 +3162,14 @@
               );
             },
           ),
-          Mt = "ItemBlockProgression_base_fa852",
-          It = "ItemBlockProgression_base__small_e51a5",
-          Lt = "ItemBlockProgression_text_a1395",
-          zt = "ItemBlockProgression_text__large_a0476",
-          Ht = "ItemBlockProgression_text__score_bcaae",
-          Wt = "ItemBlockProgression_count_a7f6f",
-          Vt = "ItemBlockProgression_description_b84d7",
-          $t = ({
+          It = "ItemBlockProgression_base_fa852",
+          Lt = "ItemBlockProgression_base__small_e51a5",
+          zt = "ItemBlockProgression_text_a1395",
+          Ht = "ItemBlockProgression_text__large_a0476",
+          Wt = "ItemBlockProgression_text__score_bcaae",
+          Vt = "ItemBlockProgression_count_a7f6f",
+          $t = "ItemBlockProgression_description_b84d7",
+          jt = ({
             unlockCondition: e,
             progressionVal: u,
             maxProgressionVal: t,
@@ -3177,8 +3178,8 @@
           }) => {
             const a = (0, o.useMemo)(() => `/ ${t}`, [t]),
               s = (0, o.useContext)(A),
-              l = f()(Mt, (s.small || s.medium || s.large || s.extraLarge) && It, r),
-              c = f()(Lt, (s.large || s.extraLarge) && zt);
+              l = f()(It, (s.small || s.medium || s.large || s.extraLarge) && Lt, r),
+              c = f()(zt, (s.large || s.extraLarge) && Ht);
             return i().createElement(
               "div",
               { className: l },
@@ -3188,37 +3189,37 @@
                   null,
                   i().createElement(
                     "span",
-                    { className: f()(Wt, c) },
-                    i().createElement("span", { className: Ht }, u),
+                    { className: f()(Vt, c) },
+                    i().createElement("span", { className: Wt }, u),
                     a,
                   ),
-                  i().createElement(Rt, { value: u, size: Ju.Small, maxValue: t }),
+                  i().createElement(Mt, { value: u, size: et.Small, maxValue: t }),
                 ),
-              i().createElement("span", { className: f()(Vt, c) }, e),
+              i().createElement("span", { className: f()($t, c) }, e),
             );
           },
-          jt = "Separator_base_c3c58",
-          Ut = "Separator_lock_fd3a0",
-          Gt = "Separator_lockImage_cbf13",
-          qt = "Separator_arrow_e9daf",
-          Kt = ({ unlocked: e, className: u }) =>
+          Ut = "Separator_base_c3c58",
+          Gt = "Separator_lock_fd3a0",
+          qt = "Separator_lockImage_cbf13",
+          Kt = "Separator_arrow_e9daf",
+          Yt = ({ unlocked: e, className: u }) =>
             i().createElement(
               "span",
-              { className: f()(jt, u) },
-              i().createElement("span", { className: qt }),
+              { className: f()(Ut, u) },
+              i().createElement("span", { className: Kt }),
               !e &&
                 i().createElement(
                   "span",
-                  { className: Ut },
+                  { className: Gt },
                   i().createElement("img", {
                     src: "R.images.gui.maps.icons.customization.progeression_screen.lockx2",
-                    className: Gt,
+                    className: qt,
                   }),
                 ),
             );
-        function Yt() {
+        function Xt() {
           return (
-            (Yt = Object.assign
+            (Xt = Object.assign
               ? Object.assign.bind()
               : function (e) {
                   for (var u = 1; u < arguments.length; u++) {
@@ -3227,10 +3228,10 @@
                   }
                   return e;
                 }),
-            Yt.apply(null, arguments)
+            Xt.apply(null, arguments)
           );
         }
-        const Xt = (function (e, u, t) {
+        const Zt = (function (e, u, t) {
             if (!u && !t) throw new Error("You should define at least one helper function");
             return function (n) {
               var r;
@@ -3282,11 +3283,11 @@
                 ),
                 _ = f()(bu, m && wu, d && yu),
                 B = f()(Nu, m && Ou, d && Ru),
-                g = f()($u, m && ju, d && Uu);
+                g = f()(ju, m && Uu, d && Gu);
               let C;
               C = r.hideProgressBarAndString
-                ? f()(Iu, m && Lu, d && zu)
-                : f()(Hu, m && Wu, d && Vu);
+                ? f()(Lu, m && zu, d && Hu)
+                : f()(Wu, m && Vu, d && $u);
               const p = (0, o.useCallback)(() => {
                   (y("cust_progress_exiting"), u(e, s));
                 }, [e, s, u]),
@@ -3305,7 +3306,7 @@
               return i().createElement(
                 "div",
                 { className: F },
-                !c && i().createElement(Kt, { unlocked: n || t, className: g }),
+                !c && i().createElement(Yt, { unlocked: n || t, className: g }),
                 i().createElement(
                   "div",
                   { className: _ },
@@ -3320,23 +3321,23 @@
                         { args: h, isEnabled: -1 !== e },
                         i().createElement(
                           "div",
-                          null,
+                          { className: Mu },
                           i().createElement(Cu, { className: D, src: a || "", onClick: p }),
-                          n && i().createElement(Du, { className: Mu }),
+                          n && i().createElement(Du, { className: Iu }),
                         ),
                       ),
                     ),
                   ),
-                  t && i().createElement($t, Yt({}, r, { className: C })),
-                  n && i().createElement(Zu, { levelText: l }),
+                  t && i().createElement(jt, Xt({}, r, { className: C })),
+                  n && i().createElement(Qu, { levelText: l }),
                 ),
               );
             },
           ),
-          Zt = "List_base_d8cbe";
-        function Qt() {
+          Qt = "List_base_d8cbe";
+        function Jt() {
           return (
-            (Qt = Object.assign
+            (Jt = Object.assign
               ? Object.assign.bind()
               : function (e) {
                   for (var u = 1; u < arguments.length; u++) {
@@ -3345,36 +3346,36 @@
                   }
                   return e;
                 }),
-            Qt.apply(null, arguments)
+            Jt.apply(null, arguments)
           );
         }
-        const Jt = ({ eachLevelInfo: e, itemId: u, scaleFactor: t }) =>
+        const en = ({ eachLevelInfo: e, itemId: u, scaleFactor: t }) =>
             i().createElement(
               "div",
-              { className: Zt },
+              { className: Qt },
               i().createElement(
-                Xt,
-                Qt(
+                Zt,
+                Jt(
                   { key: e.items[0].value.level, itemId: u, scaleFactor: t, isFirst: !0 },
                   e.items[0].value,
                 ),
               ),
               i().createElement(
                 "div",
-                { className: Zt },
+                { className: Qt },
                 e.items.map(
                   ({ value: e }, n) =>
                     0 !== n &&
-                    i().createElement(Xt, Qt({ key: e.level, itemId: u, scaleFactor: t }, e)),
+                    i().createElement(Zt, Jt({ key: e.level, itemId: u, scaleFactor: t }, e)),
                 ),
               ),
             ),
-          en = "ProgressionSequence_base_ab74e",
-          un = "ProgressionSequence_base__small_cd0a5",
-          tn = "ProgressionSequence_base__large_af71b",
-          nn = "ProgressionSequence_header_c99af",
-          rn = ["itemUserString"];
-        const an = (e) => {
+          un = "ProgressionSequence_base_ab74e",
+          tn = "ProgressionSequence_base__small_cd0a5",
+          nn = "ProgressionSequence_base__large_af71b",
+          rn = "ProgressionSequence_header_c99af",
+          an = ["itemUserString"];
+        const on = (e) => {
             let u = e.itemUserString,
               t = (function (e, u) {
                 if (null == e) return {};
@@ -3385,23 +3386,23 @@
                     t[n] = e[n];
                   }
                 return t;
-              })(e, rn);
+              })(e, an);
             const n = (0, o.useContext)(A),
-              r = f()(en, n.small && un, (n.medium || n.large || n.extraLarge) && tn);
+              r = f()(un, n.small && tn, (n.medium || n.large || n.extraLarge) && nn);
             return i().createElement(
               "div",
               { className: r },
-              i().createElement(qe, { title: u, className: nn }),
-              i().createElement(Jt, t),
+              i().createElement(qe, { title: u, className: rn }),
+              i().createElement(en, t),
             );
           },
-          on = "Grid_base_fa105",
-          sn = "Grid_content_cfe1d",
-          ln = "Grid_content__small_a34d2",
-          cn = "Grid_content__large_c40ab";
-        function En() {
+          sn = "Grid_base_fa105",
+          ln = "Grid_content_cfe1d",
+          cn = "Grid_content__small_a34d2",
+          En = "Grid_content__large_c40ab";
+        function mn() {
           return (
-            (En = Object.assign
+            (mn = Object.assign
               ? Object.assign.bind()
               : function (e) {
                   for (var u = 1; u < arguments.length; u++) {
@@ -3410,42 +3411,42 @@
                   }
                   return e;
                 }),
-            En.apply(null, arguments)
+            mn.apply(null, arguments)
           );
         }
-        const mn = ({ items: e }) => {
+        const dn = ({ items: e }) => {
             const u = (0, o.useContext)(A),
-              t = f()(sn, u.small && ln, (u.medium || u.large || u.extraLarge) && cn);
+              t = f()(ln, u.small && cn, (u.medium || u.large || u.extraLarge) && En);
             return i().createElement(
               "div",
-              { className: on },
+              { className: sn },
               i().createElement(
                 "div",
                 { className: t },
-                e.map(({ value: e }) => i().createElement(an, En({ key: e.itemId }, e))),
+                e.map(({ value: e }) => i().createElement(on, mn({ key: e.itemId }, e))),
               ),
             );
           },
-          dn = "Header_base_b1690",
-          An = "Header_tankTypeIcon_caac9",
-          Fn = "Header_contentContainer_bc362",
-          Dn = "Header_spaceAtTheEnd_ad475",
-          _n = ({ name: e, level: u, extraText: t, type: n, className: r }) => {
+          An = "Header_base_b1690",
+          Fn = "Header_tankTypeIcon_caac9",
+          Dn = "Header_contentContainer_bc362",
+          _n = "Header_spaceAtTheEnd_ad475",
+          Bn = ({ name: e, level: u, extraText: t, type: n, className: r }) => {
             const a = t ? t.replace("{tankLevel}", u) : `${u} {tankName}`,
               o = { backgroundImage: `url(${n})` };
             return i().createElement(
               "div",
-              { className: f()(dn, r) },
+              { className: f()(An, r) },
               i().createElement(
                 "div",
-                { className: Fn },
+                { className: Dn },
                 a
                   .split("{tankName}")
                   .map((u, t) =>
                     1 === t
                       ? [
-                          i().createElement("span", { key: "icon", className: An, style: o }),
-                          i().createElement("span", { key: "name", className: Dn }, e),
+                          i().createElement("span", { key: "icon", className: Fn, style: o }),
+                          i().createElement("span", { key: "name", className: _n }, e),
                           i().createElement("span", { key: t }, u),
                         ]
                       : i().createElement("span", { key: t }, u),
@@ -3453,8 +3454,8 @@
               ),
             );
           };
-        _n.defaultProps = { extraText: "" };
-        const Bn = {
+        Bn.defaultProps = { extraText: "" };
+        const gn = {
             base: "ProgressiveItemsViewContent_base_e25cf",
             fadeIn: "ProgressiveItemsViewContent_fadeIn_d53a1",
             overlay: "ProgressiveItemsViewContent_overlay_a69c7",
@@ -3469,13 +3470,13 @@
             lip: "ProgressiveItemsViewContent_lip_df29c",
             lip__show: "ProgressiveItemsViewContent_lip__show_c4878",
           },
-          gn = R.strings.vehicle_customization.progression.about(),
-          Cn = R.strings.menu.viewHeader.closeBtn.label(),
-          fn = R.strings.vehicle_customization.progression.tankHeader(),
-          pn = () => {
+          Cn = R.strings.vehicle_customization.progression.about(),
+          fn = R.strings.menu.viewHeader.closeBtn.label(),
+          pn = R.strings.vehicle_customization.progression.tankHeader(),
+          vn = () => {
             (y(R.sounds.cust_progress_exiting()), (0, he.Sy)());
           },
-          vn = ({ scrollPositionRef: e, onAboutClick: u }) => {
+          hn = ({ scrollPositionRef: e, onAboutClick: u }) => {
             const t = Ie("model"),
               n = t.isRendererPipelineDeferred,
               r = t.itemToScroll,
@@ -3511,7 +3512,7 @@
               (0, o.useEffect)(() => {
                 y(R.sounds.cust_progress_entering());
               }, []),
-              (D = pn),
+              (D = vn),
               we(ve.n.ESCAPE, D),
               (0, o.useEffect)(
                 () =>
@@ -3536,8 +3537,8 @@
                   t = (e) => {
                     d.current &&
                       (0 === e.value.scrollPosition
-                        ? d.current.classList.remove(Bn.lip__show)
-                        : d.current.classList.add(Bn.lip__show));
+                        ? d.current.classList.remove(gn.lip__show)
+                        : d.current.classList.add(gn.lip__show));
                   };
                 return (
                   F.events.on("change", u),
@@ -3551,39 +3552,39 @@
                 i().Fragment,
                 null,
                 i().createElement("div", {
-                  className: f()(Bn.overlay, !n && Bn.overlay__lowSettings),
+                  className: f()(gn.overlay, !n && gn.overlay__lowSettings),
                 }),
                 i().createElement(
                   Ve,
                   { top: A.paddings.top, bottom: A.paddings.bottom },
                   i().createElement(
                     "div",
-                    { className: Bn.base },
+                    { className: gn.base },
                     i().createElement(
                       "div",
-                      { className: Bn.header },
-                      i().createElement(_n, { extraText: fn, name: s, level: l, type: c }),
+                      { className: gn.header },
+                      i().createElement(Bn, { extraText: pn, name: s, level: l, type: c }),
                     ),
-                    i().createElement("div", { ref: d, className: f()(Bn.lip, Bn.lip__hidden) }),
+                    i().createElement("div", { ref: d, className: f()(gn.lip, gn.lip__hidden) }),
                     i().createElement(
                       Be.Vertical.Default,
-                      { className: Bn.scroll, api: F },
+                      { className: gn.scroll, api: F },
                       i().createElement(
                         "div",
-                        { ref: m, className: Bn.grid },
-                        i().createElement(mn, { items: E.items }),
+                        { ref: m, className: gn.grid },
+                        i().createElement(dn, { items: E.items }),
                       ),
                     ),
                     i().createElement(
                       "div",
                       {
                         className: f()(
-                          Bn.infoBtn,
-                          A.externalPaddingsExisted && Bn.infoBtn__externalPaddings,
+                          gn.infoBtn,
+                          A.externalPaddingsExisted && gn.infoBtn__externalPaddings,
                         ),
                       },
                       i().createElement(pe, {
-                        caption: gn,
+                        caption: Cn,
                         type: "info",
                         onClick: u,
                         side: A.externalPaddingsExisted ? "right" : "left",
@@ -3592,12 +3593,12 @@
                     !A.externalPaddingsExisted &&
                       i().createElement(
                         "div",
-                        { className: Bn.closeBtn },
+                        { className: gn.closeBtn },
                         i().createElement(pe, {
-                          caption: Cn,
+                          caption: fn,
                           type: "close",
                           side: "right",
-                          onClick: pn,
+                          onClick: vn,
                         }),
                       ),
                   ),
@@ -3605,19 +3606,19 @@
               )
             );
           },
-          hn = ({ withDescription: e, onClick: u }) =>
+          bn = ({ withDescription: e, onClick: u }) =>
             i().createElement(pe, {
               caption: R.strings.vehicle_customization.customizationHeader.back(),
               goto: e ? R.strings.vehicle_customization.customizationHeader.toDecales() : "",
               onClick: u,
             }),
-          bn = "Tutorial_base_a84c2",
-          wn = "Tutorial_overlay_ec0d2",
-          yn = "Tutorial_overlay__lowSettings_a7d6a",
-          xn = "Tutorial_scroll_f7f47",
-          Sn = "Tutorial_goBackContainer_ae9cb",
-          Pn = "FormatText_base_f27a4",
-          kn = ({
+          wn = "Tutorial_base_a84c2",
+          yn = "Tutorial_overlay_ec0d2",
+          xn = "Tutorial_overlay__lowSettings_a7d6a",
+          Sn = "Tutorial_scroll_f7f47",
+          Pn = "Tutorial_goBackContainer_ae9cb",
+          kn = "FormatText_base_f27a4",
+          Tn = ({
             binding: e,
             text: u = "",
             classMix: t,
@@ -3632,7 +3633,7 @@
               a.split("\n").map((u, r) =>
                 i().createElement(
                   "div",
-                  { className: f()(Pn, t), key: `${u}-${r}` },
+                  { className: f()(kn, t), key: `${u}-${r}` },
                   ((e, u, t) =>
                     e.split(/%\((.*?)\)(?:[sd])?/g).map((e) => (t && e in t ? t[e] : nu(e, u))))(
                     u,
@@ -3643,27 +3644,27 @@
               ),
             );
           },
-          Tn = "PlayVideoButton_base_e3b2d",
-          Nn = "PlayVideoButton_hoverPreload_edb53",
-          On = ({ className: e, onClick: u }) => {
-            const t = f()(e, Tn);
+          Nn = "PlayVideoButton_base_e3b2d",
+          On = "PlayVideoButton_hoverPreload_edb53",
+          Rn = ({ className: e, onClick: u }) => {
+            const t = f()(e, Nn);
             return i().createElement(
               i().Fragment,
               null,
-              i().createElement("div", { className: Nn }),
+              i().createElement("div", { className: On }),
               i().createElement("div", { className: t, onClick: u }),
             );
           },
-          Rn = "TutorialElement_base__small_bf071",
-          Mn = "TutorialElement_base__medium_fc992",
-          In = "TutorialElement_icon__small_ef953",
-          Ln = "TutorialElement_icon__medium_c986d",
-          zn = "TutorialElement_elementTitle_b540a",
-          Hn = "TutorialElement_elementTitle_container_d976c",
-          Wn = "TutorialElement_elementDescription_b81f8",
-          Vn = ({ elementType: e, isSmall: u = !1 }) => {
-            const t = u ? Rn : Mn,
-              n = u ? In : Ln,
+          Mn = "TutorialElement_base__small_bf071",
+          In = "TutorialElement_base__medium_fc992",
+          Ln = "TutorialElement_icon__small_ef953",
+          zn = "TutorialElement_icon__medium_c986d",
+          Hn = "TutorialElement_elementTitle_b540a",
+          Wn = "TutorialElement_elementTitle_container_d976c",
+          Vn = "TutorialElement_elementDescription_b81f8",
+          $n = ({ elementType: e, isSmall: u = !1 }) => {
+            const t = u ? Mn : In,
+              n = u ? Ln : zn,
               r = (0, o.useMemo)(
                 () => ({
                   backgroundImage: `url(R.images.gui.maps.icons.customization.progression_tutorial.${e})`,
@@ -3676,63 +3677,54 @@
               i().createElement("div", { className: n, style: r }),
               i().createElement(
                 "div",
-                { className: Hn },
+                { className: Wn },
                 i().createElement(
                   "div",
-                  { className: zn },
+                  { className: Hn },
                   R.strings.vehicle_customization.progressionTutorial.$dyn(e).title(),
                 ),
               ),
-              i().createElement(kn, {
-                classMix: Wn,
+              i().createElement(Tn, {
+                classMix: Vn,
                 text: R.strings.vehicle_customization.progressionTutorial.$dyn(e).description(),
               }),
             );
           },
-          $n = "TutorialContent_base_e2055",
-          jn = "TutorialContent_main_fb18a",
-          Un = "TutorialContent_mainTitle_c5c6c",
-          Gn = "TutorialContent_mainTitleContainer_e8b75",
-          qn = "TutorialContent_mainDescription_ffbb7",
-          Kn = "TutorialContent_mainDescriptionContainer_d943f",
-          Yn = "TutorialContent_videoBlock_af700",
-          Xn = "TutorialContent_videoContainer_eb327",
-          Zn = "TutorialContent_playBtn_c319a",
-          Qn = "TutorialContent_elementsBlock_dc4f8",
-          Jn = "TutorialContent_elementsTitle_f69aa",
-          er = "TutorialContent_elementsTitleContainer_d21d7",
-          ur = "TutorialContent_elementsDescription_bd592",
-          tr = "TutorialContent_elementsDescriptionContainer_de355",
-          nr = "TutorialContent_elementsContainer_d4b68",
-          rr = "TutorialContent_elementContainer__small_aee04",
-          ar = "TutorialContent_elementContainer__medium_b43a5",
-          or = () => {
+          jn = "TutorialContent_base_e2055",
+          Un = "TutorialContent_main_fb18a",
+          Gn = "TutorialContent_mainTitle_c5c6c",
+          qn = "TutorialContent_mainTitleContainer_e8b75",
+          Kn = "TutorialContent_mainDescription_ffbb7",
+          Yn = "TutorialContent_mainDescriptionContainer_d943f",
+          Xn = "TutorialContent_videoBlock_af700",
+          Zn = "TutorialContent_videoContainer_eb327",
+          Qn = "TutorialContent_playBtn_c319a",
+          Jn = "TutorialContent_elementsBlock_dc4f8",
+          er = "TutorialContent_elementsTitle_f69aa",
+          ur = "TutorialContent_elementsTitleContainer_d21d7",
+          tr = "TutorialContent_elementsDescription_bd592",
+          nr = "TutorialContent_elementsDescriptionContainer_de355",
+          rr = "TutorialContent_elementsContainer_d4b68",
+          ar = "TutorialContent_elementContainer__small_aee04",
+          or = "TutorialContent_elementContainer__medium_b43a5",
+          ir = () => {
             const e = Ie("model.tutorial", Me.None).showVideo,
               u = (0, o.useCallback)(() => {
                 e();
               }, [e]);
             return i().createElement(
               "div",
-              { className: $n },
+              { className: jn },
               i().createElement(
                 "div",
-                { className: jn },
+                { className: Un },
                 i().createElement(
                   "div",
-                  { className: Gn },
+                  { className: qn },
                   i().createElement(
                     "div",
-                    { className: Un },
+                    { className: Gn },
                     R.strings.vehicle_customization.progressionTutorial.title(),
-                  ),
-                ),
-                i().createElement(
-                  "div",
-                  { className: Kn },
-                  i().createElement(
-                    "div",
-                    { className: qn },
-                    R.strings.vehicle_customization.progressionTutorial.description(),
                   ),
                 ),
                 i().createElement(
@@ -3740,81 +3732,90 @@
                   { className: Yn },
                   i().createElement(
                     "div",
-                    { className: Xn },
-                    i().createElement(On, { className: Zn, onClick: u }),
+                    { className: Kn },
+                    R.strings.vehicle_customization.progressionTutorial.description(),
                   ),
                 ),
                 i().createElement(
                   "div",
-                  { className: Qn },
+                  { className: Xn },
                   i().createElement(
                     "div",
-                    { className: er },
+                    { className: Zn },
+                    i().createElement(Rn, { className: Qn, onClick: u }),
+                  ),
+                ),
+                i().createElement(
+                  "div",
+                  { className: Jn },
+                  i().createElement(
+                    "div",
+                    { className: ur },
                     i().createElement(
                       "div",
-                      { className: Jn },
+                      { className: er },
                       R.strings.vehicle_customization.progressionTutorial.howto.title(),
                     ),
                   ),
                   i().createElement(
                     "div",
-                    { className: tr },
-                    i().createElement(kn, {
-                      classMix: ur,
+                    { className: nr },
+                    i().createElement(Tn, {
+                      classMix: tr,
                       text: R.strings.vehicle_customization.progressionTutorial.howto.description(),
                     }),
                   ),
                   i().createElement(
                     "div",
-                    { className: nr },
+                    { className: rr },
                     i().createElement(
                       "div",
-                      { className: ar },
-                      i().createElement(Vn, { elementType: "improvement" }),
+                      { className: or },
+                      i().createElement($n, { elementType: "improvement" }),
                     ),
                     i().createElement(
                       "div",
-                      { className: ar },
-                      i().createElement(Vn, { elementType: "interaction" }),
+                      { className: or },
+                      i().createElement($n, { elementType: "interaction" }),
                     ),
                   ),
                 ),
                 i().createElement(
                   "div",
-                  { className: Qn },
+                  { className: Jn },
                   i().createElement(
                     "div",
-                    { className: er },
+                    { className: ur },
                     i().createElement(
                       "div",
-                      { className: Jn },
+                      { className: er },
                       R.strings.vehicle_customization.progressionTutorial.features.title(),
                     ),
                   ),
                   i().createElement(
                     "div",
-                    { className: nr },
+                    { className: rr },
                     i().createElement(
                       "div",
-                      { className: rr },
-                      i().createElement(Vn, { isSmall: !0, elementType: "vehicles" }),
+                      { className: ar },
+                      i().createElement($n, { isSmall: !0, elementType: "vehicles" }),
                     ),
                     i().createElement(
                       "div",
-                      { className: rr },
-                      i().createElement(Vn, { isSmall: !0, elementType: "quests" }),
+                      { className: ar },
+                      i().createElement($n, { isSmall: !0, elementType: "quests" }),
                     ),
                     i().createElement(
                       "div",
-                      { className: rr },
-                      i().createElement(Vn, { isSmall: !0, elementType: "modes" }),
+                      { className: ar },
+                      i().createElement($n, { isSmall: !0, elementType: "modes" }),
                     ),
                   ),
                 ),
               ),
             );
           },
-          ir = ({ onBackClick: e }) => {
+          sr = ({ onBackClick: e }) => {
             const u = !(0, o.useContext)(A).extraSmall,
               t = Ie("model", Me.None).isRendererPipelineDeferred,
               n = ee();
@@ -3830,28 +3831,28 @@
               ),
               i().createElement(
                 "div",
-                { className: bn },
-                i().createElement("div", { className: f()(wn, !t && yn) }),
+                { className: wn },
+                i().createElement("div", { className: f()(yn, !t && xn) }),
                 i().createElement(
                   Be.Vertical.Default,
-                  { className: xn, api: n },
-                  i().createElement(or, null),
+                  { className: Sn, api: n },
+                  i().createElement(ir, null),
                 ),
                 i().createElement(
                   "div",
-                  { className: Sn },
-                  i().createElement(hn, { onClick: e, withDescription: u }),
+                  { className: Pn },
+                  i().createElement(bn, { onClick: e, withDescription: u }),
                 ),
               )
             );
           },
-          sr = ({ isTutorialShown: e, onBackClick: u, onAboutClick: t }) => {
+          lr = ({ isTutorialShown: e, onBackClick: u, onAboutClick: t }) => {
             const n = (0, o.useRef)(0);
             return e
-              ? i().createElement(ir, { onBackClick: u })
-              : i().createElement(vn, { scrollPositionRef: n, onAboutClick: t });
+              ? i().createElement(sr, { onBackClick: u })
+              : i().createElement(hn, { scrollPositionRef: n, onAboutClick: t });
           },
-          lr = () => {
+          cr = () => {
             const e = (0, o.useState)(!1),
               u = e[0],
               t = e[1],
@@ -3866,7 +3867,7 @@
                 i().createElement(
                   "div",
                   { className: B },
-                  i().createElement(sr, { onBackClick: n, onAboutClick: r, isTutorialShown: u }),
+                  i().createElement(lr, { onBackClick: n, onAboutClick: r, isTutorialShown: u }),
                 ),
                 i().createElement("div", { className: g }),
               ),
@@ -3879,7 +3880,7 @@
             });
           }),
           engine.whenReady.then(() => {
-            l().render(i().createElement(lr, null), document.getElementById("root"));
+            l().render(i().createElement(cr, null), document.getElementById("root"));
           }));
       },
       363: (e) => {

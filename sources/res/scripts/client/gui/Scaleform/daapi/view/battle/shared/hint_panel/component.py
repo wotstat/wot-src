@@ -91,6 +91,10 @@ class BattleHintPanel(BattleHintPanelMeta, IAbstractPeriodView):
     def _createPlugins(self):
         return plugins.createPlugins()
 
+    def _setIsBattleLoaded(self, value):
+        self.__isBattleLoaded = value
+        return
+
     def __getActiveHintData(self):
         return first(sorted(viewitems(self._hints), key=(lambda h: h[1].priority), reverse=False))
 
@@ -118,7 +122,7 @@ class BattleHintPanel(BattleHintPanelMeta, IAbstractPeriodView):
             return
 
     def _onPrebattleEnter(self, _=None, __=None):
-        self.__isBattleLoaded = True
+        self._setIsBattleLoaded(True)
         self.__invalidateBtnHint()
         return
 

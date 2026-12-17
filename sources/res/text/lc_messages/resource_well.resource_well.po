@@ -1,6 +1,9 @@
 msgid ""
 msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2010-06-01 10:00+0300\nPO-Revision-Date: 2010-06-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\n"
 
+msgid "awardView/attachmentInfo"
+msgstr "Style Number"
+
 msgid "awardView/completedProgressionView/received"
 msgstr "Vehicle received"
 
@@ -12,6 +15,9 @@ msgstr "Style Number"
 
 msgid "awardView/toHangar"
 msgstr "View in Garage"
+
+msgid "awardView/vehicleAttachmentNumberTitle"
+msgstr "%(vehicleInfo) with a numbered style"
 
 msgid "awardView/vehicleNumberTitle"
 msgstr "%(vehicleInfo) with a numbered style"
@@ -88,8 +94,14 @@ msgstr "Select Vehicle"
 msgid "eventInfo/description/inParallelEventMode"
 msgstr "You can purchase both vehicles during the event."
 
+msgid "eventInfo/description/oneSerialAttachmentEventMode"
+msgstr "During the event, you will be able to purchase a bundle containing a vehicle with a numbered 3D style."
+
 msgid "eventInfo/description/oneSerialEventMode"
 msgstr "During the event, you will be able to purchase a bundle containing a vehicle with a numbered 3D style."
+
+msgid "eventInfo/description/sequentialAttachmentEventMode"
+msgstr "The first %(styleTanksCount) players will receive a vehicle with a numbered 3D style,{{@ class $br}}{{/}}then %(withoutStyleTanksCount) vehicles will be delivered without the numbered 3D style."
 
 msgid "eventInfo/description/sequentialEventMode"
 msgstr "The first %(styleTanksCount) players will receive a vehicle with a numbered 3D style,{{@ class $br}}{{/}}then %(withoutStyleTanksCount) vehicles will be delivered without the numbered 3D style."
@@ -238,8 +250,14 @@ msgstr "RESOURCES COLLECTING"
 msgid "tankPreview/button"
 msgstr "Select Resources"
 
+msgid "tankPreview/description/oneSerialAttachmentProduct"
+msgstr "During the event, you will be able to purchase a bundle containing a vehicle with a numbered 3D style."
+
 msgid "tankPreview/description/oneSerialProduct"
 msgstr "During the event, you will be able to purchase a bundle containing a vehicle with a numbered 3D style."
+
+msgid "tankPreview/description/sequentialAttachmentProduct"
+msgstr "The first %(topPlayers) players will receive a vehicle with a numbered 3D style,\nthen %(basePlayers) vehicles will be delivered without the numbered 3D style."
 
 msgid "tankPreview/description/sequentialProduct"
 msgstr "The first %(topPlayers) players will receive a vehicle with a numbered 3D style,\nthen %(basePlayers) vehicles will be delivered without the numbered 3D style."
@@ -266,6 +284,9 @@ msgid "tooltips/eventBanner/description/severalVehicles"
 msgstr "Spend resources and receive the %(vehicleName1) and %(vehicleName2). The number of vehicles is limited."
 
 msgid "tooltips/eventBanner/description/singleVehicle"
+msgstr "Spend resources and receive the %(vehicleName) with a numbered 3D style. The number of vehicles is limited."
+
+msgid "tooltips/eventBanner/description/singleVehicleAttachment"
 msgstr "Spend resources and receive the %(vehicleName) with a numbered 3D style. The number of vehicles is limited."
 
 msgid "tooltips/eventBanner/status/announce"
@@ -336,6 +357,12 @@ msgstr "You have collected the required number of resources to get a vehicle. Yo
 
 msgid "tooltips/resourcesLoadingView/resourcesLoaded/header"
 msgstr "Resources Collected"
+
+msgid "tooltips/uniq_attachment/description/secondPart"
+msgstr "The number is displayed on both sides of the gun and on the rear of the hull. Numbers on identical vehicles are never repeated and are limited."
+
+msgid "tooltips/uniq_attachment/moreInfo"
+msgstr "The distinguishing features of your vehicle can be hidden. Remove its numbered 3D style on the Customization screen."
 
 msgid "tooltips/uniq_style/description/firstPart"
 msgstr "This is a unique vehicle with its own number and a special visual modification."

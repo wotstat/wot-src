@@ -565,9 +565,6 @@ class OpenLinkEvent(SharedEvent):
     FORT_DESC = b'fortDescription'
     CLAN_SEARCH = b'clanSearch'
     CLAN_CREATE = b'clanCreate'
-    MEDKIT_HELP = b'medkitHelp'
-    REPAIRKITHELP_HELP = b'repairkitHelp'
-    FIRE_EXTINGUISHERHELP_HELP = b'fireExtinguisherHelp'
     INVIETES_MANAGEMENT = b'invitesManagementURL'
     GLOBAL_MAP_SUMMARY = b'globalMapSummary'
     GLOBAL_MAP_PROMO_SUMMARY = b'globalMapPromoSummary'
@@ -579,7 +576,6 @@ class OpenLinkEvent(SharedEvent):
     WOT_PLUS_STEAM_SHOP = b'wotPlusSteamURL'
     WOT_PLUS_SHOP = b'wotPlusShopURL'
     STEAM_SUBSCRIPTION_MANAGEMENT = b'steamSubscriptionManagementURL'
-    LOOT_BOXES_LIST = b'lootBoxesList'
     REPORT_CONTENT = b'reportContent'
     OPEN_BUNDLE_STEPS = b'openBundleSteps'
 
@@ -641,14 +637,19 @@ class WGNCShowItemEvent(SharedEvent):
 
 class MarkersManagerEvent(SharedEvent):
     MARKERS_CREATED = b'markersCreated'
+    AIMED_AT_MARKER_CHANGED = b'aimedAtMarkerChanged'
 
-    def __init__(self, eventType=None, markersManager=None):
+    def __init__(self, eventType=None, markersManager=None, aimedAtMarker=None):
         super(MarkersManagerEvent, self).__init__(eventType)
         self.__markersManager = markersManager
+        self.__aimedAtMarker = aimedAtMarker
         return
 
     def getMarkersManager(self):
         return self.__markersManager
+
+    def getAimedAtMarker(self):
+        return self.__aimedAtMarker
 
 
 class VehicleBuyEvent(HasCtxEvent):

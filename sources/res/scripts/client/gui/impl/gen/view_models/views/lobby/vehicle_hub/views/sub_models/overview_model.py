@@ -9,6 +9,7 @@ class BenefitsEnum(Enum):
     CREWS_TRAIN = b'crewsTrain'
     REPAIR_KIT = b'repairKit'
     BONDS = b'bonds'
+    FREE_XP_RESERVE = b'freeXpReserve'
 
 
 class OverviewModel(ViewModel):

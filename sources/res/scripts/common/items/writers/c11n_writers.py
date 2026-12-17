@@ -1188,7 +1188,6 @@ def rewriteEmissionParams(section, item):
         emissionSection = findOrCreate(section, b'emission')
         changed |= rewriteString(emissionSection, b'emission_texture', item, b'emissionParams.emissionTexture', b'')
         changed |= rewriteFloat(emissionSection, b'emission_deferred_power', item, b'emissionParams.emissionDeferredPower', 1.0)
-        changed |= rewriteFloat(emissionSection, b'emission_forward_power', item, b'emissionParams.emissionForwardPower', 1.0)
         return changed
 
 

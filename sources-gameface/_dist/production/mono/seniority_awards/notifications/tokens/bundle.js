@@ -1,123 +1,98 @@
-import { n as e } from "../../chunks/rolldown-runtime.js";
 import {
-  $ as t,
-  A as s,
-  D as a,
-  E as n,
+  B as s,
+  Dt as t,
+  F as e,
+  G as a,
   H as o,
-  I as r,
-  L as i,
-  O as l,
-  R as c,
-  U as m,
-  V as d,
-  g as u,
-  n as p,
-  r as _,
-  rt as g,
-  xt as j,
-  z as b,
+  I as n,
+  K as i,
+  L as r,
+  M as c,
+  R as l,
+  V as m,
+  W as d,
+  it as p,
+  k as _,
+  st as u,
+  wt as b,
+  z as j,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
-import { t as f } from "../../chunks/sounds.js";
-import { n as x } from "../../chunks/vendor.js";
-import { n as h, t as y } from "../../chunks/common.module.js";
-var C = e(r(), 1),
-  [k, w] = d()(
-    ({ observableModel: e }) => ({ root: e.object() }),
-    ({ externalModel: e }) => ({
-      submit: e.createCallbackNoArgs("onClick"),
-      close: e.createCallbackNoArgs("onClose"),
+import { t as h } from "../../chunks/sounds.js";
+import { i as x } from "../../chunks/vendor.js";
+import { n as C, t as f } from "../../chunks/common.module.js";
+var [g, k] = d()(
+    ({ observableModel: s }) => ({ root: s.object() }),
+    ({ externalModel: s }) => ({
+      submit: s.createCallbackNoArgs("onClick"),
+      close: s.createCallbackNoArgs("onClose"),
     }),
   ),
-  N = {
-    imageWrapper: "Content_imageWrapper_6f46b305",
+  w = {
+    imageWrapper: "Content_imageWrapper_673d71a6",
+    image: "Content_image_d6e1c064",
+    count: "Content_count_2956b785",
     base__popUp: "Content_base__popUp_da09528a",
     base__withTimer: "Content_base__withTimer_da09528a",
-    glow: "Content_glow_a85ea47f",
-    image: "Content_image_1228470b",
-    count: "Content_count_bea3ba24",
     countValue: "Content_countValue_c534e566",
     title: "Content_title_b1f21cd5",
-    timer: "Content_timer_70ef4d3b",
+    timer: "Content_timer_6a2578c7",
   },
-  v = g(),
-  O = j.resolve("strings"),
-  U = x(function () {
-    const { model: e, controls: r } = w(),
-      { timeLeft: i, count: c, isPopUp: m } = e.root.get(),
-      d = i > 0,
-      _ = o();
+  y = u(),
+  N = t.resolve("strings"),
+  v = x(function () {
+    const { model: s, controls: t } = k(),
+      { timeLeft: o, count: i, isPopUp: m, isDisabled: d } = s.root.get(),
+      u = o > 0,
+      j = a();
     return (
-      t(() => {
-        m && _.play("notificationAppear", { target: "enter" });
+      p(() => {
+        m && j.play("notificationAppear", { target: "enter" });
       }),
-      (0, v.jsxs)(h, {
+      (0, y.jsxs)(C, {
         isPopUp: m,
-        onClose: r.close,
-        className: (0, C.default)(N.base, m && N.base__popUp, d && N.base__withTimer),
+        onClose: t.close,
+        className: b(w.base, m && w.base__popUp, u && w.base__withTimer),
         children: [
-          m &&
-            (0, v.jsxs)(v.Fragment, {
-              children: [
-                (0, v.jsx)(s, {
-                  className: (0, C.default)(y.title, N.title),
-                  text: O.readOrEmpty("seniority_awards.notifications.tokens.title"),
-                  upgradeLegacy: !0,
-                }),
-                d &&
-                  (0, v.jsx)("div", {
-                    className: (0, C.default)(y.timer, N.timer),
-                    children: (0, v.jsx)(p, { start: i }),
-                  }),
-              ],
+          (0, y.jsx)(c, {
+            className: b(f.title, w.title),
+            text: N.readOrEmpty("seniority_awards.notifications.tokens.title"),
+          }),
+          u &&
+            (0, y.jsx)("div", {
+              className: b(f.timer, w.timer),
+              children: (0, y.jsx)(_, { start: o }),
             }),
-          (0, v.jsxs)("div", {
-            className: N.imageWrapper,
+          (0, y.jsxs)("div", {
+            className: w.imageWrapper,
             children: [
-              !m && (0, v.jsx)("div", { className: N.glow }),
-              (0, v.jsx)(u, { className: N.image, path: "seniorityAwards.notifications.tokens" }),
-              (0, v.jsx)(s, {
-                className: (0, C.default)(y.count, N.count),
-                text: O.readOrEmpty("seniority_awards.notifications.count"),
-                params: { count: (0, v.jsx)("span", { className: N.countValue, children: c }) },
-                upgradeLegacy: !0,
+              (0, y.jsx)(l, { className: w.image, path: "seniorityAwards.notifications.tokens" }),
+              (0, y.jsx)(c, {
+                className: b(f.count, w.count),
+                text: N.readOrEmpty("seniority_awards.notifications.count"),
+                params: { count: (0, y.jsx)("span", { className: w.countValue, children: i }) },
               }),
             ],
           }),
-          !m &&
-            (0, v.jsxs)(v.Fragment, {
-              children: [
-                (0, v.jsx)(s, {
-                  className: (0, C.default)(y.title, N.title),
-                  text: O.readOrEmpty("seniority_awards.notifications.tokens.title"),
-                  upgradeLegacy: !0,
-                }),
-                d &&
-                  (0, v.jsx)("div", {
-                    className: (0, C.default)(y.timer, N.timer),
-                    children: (0, v.jsx)(p, { start: i }),
-                  }),
-              ],
-            }),
-          (0, v.jsx)(n, {
-            onClick: r.submit,
-            theme: l.secondary,
-            size: a.small,
-            className: y.button,
-            children: O.readOrEmpty("seniority_awards.notifications.tokens.button"),
+          (0, y.jsx)(e, {
+            onClick: t.submit,
+            disabled: d,
+            theme: r.secondary,
+            size: n.small,
+            className: f.button,
+            children: N.readOrEmpty("seniority_awards.notifications.tokens.button"),
           }),
         ],
       })
     );
   });
-function A() {
-  return (0, v.jsx)(_, { children: (0, v.jsx)(U, {}) });
+function U() {
+  return (0, y.jsx)(j, { children: (0, y.jsx)(v, {}) });
 }
-var E = m(f);
-c(
-  new b()
-    .add(k)
-    .addWithProps(i, { soundsOverrides: E })
-    .render((0, v.jsx)(A, {})),
+var W = i(h);
+m(
+  new o()
+    .add(g)
+    .addWithProps(s, { soundsOverrides: W })
+    .render((0, y.jsx)(U, {})),
 );

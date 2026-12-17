@@ -43,6 +43,18 @@ msgstr "A set of parameters that show the ability of vehicles to cause damage."
 msgid "domain/damageDealing/name"
 msgstr "Causing Damage"
 
+msgid "domain/hotNColdCold/description"
+msgstr "Every vehicle starts the battle Cold and returns to Cold when its Hot state runs out."
+
+msgid "domain/hotNColdCold/name"
+msgstr "Cold State"
+
+msgid "domain/hotNColdHot/description"
+msgstr "Each instance of damage received raises the Hot level, with stronger bonuses at each level."
+
+msgid "domain/hotNColdHot/name"
+msgstr "Hot State"
+
 msgid "domain/mobility/description"
 msgstr "A set of parameters that show the dynamic and speed characteristics of your vehicle."
 
@@ -156,6 +168,12 @@ msgstr "Gun durability"
 
 msgid "modifier/name/gunRotationSpeed"
 msgstr "Gun traverse speed in a stationary cabin"
+
+msgid "modifier/name/hotNColdCold"
+msgstr "Vehicle parameters while Cold"
+
+msgid "modifier/name/hotNColdHot"
+msgstr "Vehicle parameters at each Hot level"
 
 msgid "modifier/name/invisibilityOnMove"
 msgstr "Concealment on the move"

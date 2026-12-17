@@ -172,8 +172,8 @@ function O(e, n) {
   };
 }
 var B,
-  F,
-  $ = l(() => {
+  $,
+  F = l(() => {
     (P(),
       p(),
       (v = { integral: 0, gold: 1 }),
@@ -222,7 +222,7 @@ var z,
   q = l(() => {
     (f(),
       _(),
-      (F = class {
+      ($ = class {
         root;
         prefix;
         constructor(e = window.R.strings, t) {
@@ -319,13 +319,13 @@ var V,
     ((Q = d()),
       p(),
       k(),
-      $(),
+      F(),
       L(),
       q(),
       H(),
       W(),
       t.register({
-        strings: (0, Q.asFunction)(() => new F()).singleton(),
+        strings: (0, Q.asFunction)(() => new $()).singleton(),
         images: (0, Q.asFunction)(() => new g(window.R.images.gui.maps.icons)).singleton(),
         atlases: (0, Q.asFunction)(() => new g(window.R.atlases)).singleton(),
         videos: (0, Q.asFunction)(() => new z(window.R.videos)).singleton(),
@@ -606,8 +606,8 @@ function Oe(e) {
   engine.call("PlaySound", e);
 }
 var Be,
-  Fe,
   $e,
+  Fe,
   Le,
   Ue,
   ze,
@@ -623,8 +623,8 @@ var Be,
   Xe = l(() => {
     (Ye(),
       (Be = { highlight: "highlight", click: "play", yes1: "yes1" }),
-      (Fe = Object.keys(Be).reduce((e, t) => ((e[t] = () => Oe(Be[t])), e), {})),
-      ($e = { ...Fe, sound: Oe }));
+      ($e = Object.keys(Be).reduce((e, t) => ((e[t] = () => Oe(Be[t])), e), {})),
+      (Fe = { ...$e, sound: Oe }));
   }),
   Ze = l(() => {
     (() => {
@@ -1090,10 +1090,10 @@ function Ot() {}
 function Bt(e) {
   return e;
 }
-function Ft() {
+function $t() {
   return !1;
 }
-function $t() {
+function Ft() {
   throw new Error("Unreachable absurd brach");
 }
 var Lt,
@@ -1542,8 +1542,8 @@ var En,
     (ne(), ["ko", "no"].includes(t.resolve("langCode")));
   }),
   Bn = l(() => {}),
-  Fn = l(() => {}),
   $n = l(() => {}),
+  Fn = l(() => {}),
   Ln = l(() => {}),
   Un = l(() => {}),
   zn = l(() => {}),
@@ -1657,8 +1657,8 @@ var Yn,
       Ce(),
       Re(),
       Bn(),
-      Fn(),
       $n(),
+      Fn(),
       Ln(),
       Un(),
       zn(),
@@ -1861,7 +1861,7 @@ var vs = l(() => {
 });
 function ys(e) {
   return () => {
-    $e.sound(e);
+    Fe.sound(e);
   };
 }
 var ws,
@@ -1937,10 +1937,10 @@ var Ss,
         e.forEach((e) => Ss(e, t));
       }));
   }),
-  Fs = l(() => {
+  $s = l(() => {
     /* @__PURE__ */ u(as(), 1);
   }),
-  $s = l(() => {
+  Fs = l(() => {
     /* @__PURE__ */ (u(as(), 1), Kn());
   }),
   Ls = l(() => {
@@ -2128,8 +2128,8 @@ var Ir,
   Dr,
   Or,
   Br,
-  Fr,
   $r,
+  Fr,
   Lr,
   Ur,
   zr,
@@ -2182,8 +2182,8 @@ var Ir,
   Da,
   Oa,
   Ba,
-  Fa,
   $a,
+  Fa,
   La,
   Ua,
   za,
@@ -2440,7 +2440,7 @@ var vo,
       (Br = Object.defineProperty),
       ((e, t) => {
         for (var n in t) Br(e, n, { get: t[n], enumerable: !0 });
-      })((Fr = {}), {
+      })(($r = {}), {
         assign: () => Xr,
         colors: () => Hr,
         createStringInterpolator: () => Gr,
@@ -2448,7 +2448,7 @@ var vo,
         to: () => Qr,
         willAdvance: () => Yr,
       }),
-      ($r = (e, t, n) => Object.defineProperty(e, t, { value: n, writable: !0, configurable: !0 })),
+      (Fr = (e, t, n) => Object.defineProperty(e, t, { value: n, writable: !0, configurable: !0 })),
       (Lr = {
         arr: Array.isArray,
         obj: (e) => !!e && "Object" === e.constructor.name,
@@ -2813,10 +2813,10 @@ var vo,
         const [, n, s] = t;
         return [n, s];
       }),
-      ($a = (e, t, n, s, r) => `rgba(${Math.round(t)}, ${Math.round(n)}, ${Math.round(s)}, ${r})`),
+      (Fa = (e, t, n, s, r) => `rgba(${Math.round(t)}, ${Math.round(n)}, ${Math.round(s)}, ${r})`),
       (La = (e) => {
-        Fa || (Fa = Hr ? new RegExp(`(${Object.keys(Hr).join("|")})(?!\\w)`, "g") : /^\b$/);
-        const t = e.output.map((e) => Ca(e).replace(Da, Oa).replace(Ma, po).replace(Fa, po)),
+        $a || ($a = Hr ? new RegExp(`(${Object.keys(Hr).join("|")})(?!\\w)`, "g") : /^\b$/);
+        const t = e.output.map((e) => Ca(e).replace(Da, Oa).replace(Ma, po).replace($a, po)),
           n = t.map((e) => e.match(Ia).map(Number)),
           s = n[0]
             .map((e, t) =>
@@ -2829,7 +2829,7 @@ var vo,
         return (e) => {
           const n = !Aa.test(t[0]) && t.find((e) => Aa.test(e))?.replace(Ia, "");
           let r = 0;
-          return t[0].replace(Ia, () => `${s[r++](e)}${n || ""}`).replace(ja, $a);
+          return t[0].replace(Ia, () => `${s[r++](e)}${n || ""}`).replace(ja, Fa);
         };
       }),
       (Ua = "react-spring: "),
@@ -2861,10 +2861,10 @@ var vo,
       (Ha = (e) => (0, Dr.useEffect)(e, Wa)),
       (Wa = []));
   });
-function Fo(e) {
+function $o(e) {
   return (go(e) ? Po : ko).create(e);
 }
-function $o(e) {
+function Fo(e) {
   const t = Ro(e);
   return t ? t.constructor : Lr.arr(e) ? Io : go(e) ? Po : ko;
 }
@@ -2919,7 +2919,7 @@ var Lo,
       (wo = Symbol.for("Animated:node")),
       (xo = (e) => !!e && e[wo] === e),
       (Ro = (e) => e && e[wo]),
-      (Eo = (e, t) => $r(e, wo, t)),
+      (Eo = (e, t) => Fr(e, wo, t)),
       (To = (e) => e && e[wo] && e[wo].getPayload()),
       (Co = class {
         constructor() {
@@ -3038,7 +3038,7 @@ var Lo,
           const t = this.getPayload();
           return e.length == t.length
             ? t.map((t, n) => t.setValue(e[n])).some(Boolean)
-            : (super.setValue(e.map(Fo)), !0);
+            : (super.setValue(e.map($o)), !0);
         }
       }),
       (Mo = (e, t) => {
@@ -3160,7 +3160,7 @@ function ji(e) {
     Lr.arr(e)
       ? e.map(ji)
       : go(e)
-        ? Fr.createStringInterpolator({ range: [0, 1], output: [e, e] })(1)
+        ? $r.createStringInterpolator({ range: [0, 1], output: [e, e] })(1)
         : e
   );
 }
@@ -3174,10 +3174,10 @@ function Oi(e) {
 function Bi(e, t) {
   (e.ref?.delete(e), t?.delete(e));
 }
-function Fi(e, t) {
+function $i(e, t) {
   t && e.ref !== t && (e.ref?.delete(e), t.add(e), (e.ref = t));
 }
-function $i(e, t) {
+function Fi(e, t) {
   if (Lr.und(t.decay)) {
     const n = !Lr.und(t.tension) || !Lr.und(t.friction);
     ((!n && Lr.und(t.frequency) && Lr.und(t.damping) && Lr.und(t.mass)) ||
@@ -3202,7 +3202,7 @@ function Li(e, { key: t, props: n, defaultProps: s, state: r, actions: a }) {
       (r.resumeQueue.add(p), r.timeouts.delete(c), c.cancel(), (l = c.time - rr.now()));
     }
     function p() {
-      l > 0 && !Fr.skipAnimation
+      l > 0 && !$r.skipAnimation
         ? ((r.delayed = !0), (c = rr.setTimeout(m, l)), r.pauseQueue.add(d), r.timeouts.add(c))
         : m();
     }
@@ -3236,7 +3236,7 @@ function Ui(e, t, n, s) {
             const a = new ii(),
               o = new li();
             return (async () => {
-              if (Fr.skipAnimation) throw (zi(n), (o.result = ai(s, !1)), d(o), o);
+              if ($r.skipAnimation) throw (zi(n), (o.result = ai(s, !1)), d(o), o);
               m(a);
               const i = Lr.obj(e) ? { ...e } : { ...t, to: e };
               ((i.parentId = r),
@@ -3255,7 +3255,7 @@ function Ui(e, t, n, s) {
             })();
           };
         let h;
-        if (Fr.skipAnimation) return (zi(n), ai(s, !1));
+        if ($r.skipAnimation) return (zi(n), ai(s, !1));
         try {
           let t;
           ((t = Lr.arr(e)
@@ -3481,7 +3481,7 @@ function sl(e, t) {
           Ur(l.current, (e, t) => {
             (r?.add(e), f && e.start({ default: m }));
             const n = c[t];
-            n && (Fi(e, n.ref), e.ref ? e.queue.push(n) : e.start(n));
+            n && ($i(e, n.ref), e.ref ? e.queue.push(n) : e.start(n));
           }));
       }),
         Ha(() => () => {
@@ -3643,7 +3643,7 @@ function rl(e, t, n) {
             p?.add(s),
             k && "enter" == e && s.start({ default: C }),
             t &&
-              (Fi(s, t.ref),
+              ($i(s, t.ref),
               (!s.ref && !p) || T.current
                 ? (s.start(t), T.current && (T.current = !1))
                 : s.update(t)));
@@ -3832,12 +3832,12 @@ var ll,
           return e && e.getValue();
         }
         to(...e) {
-          return Fr.to(this, e);
+          return $r.to(this, e);
         }
         interpolate(...e) {
           return (
             qa(`${Ua}The "interpolate" function is deprecated in v9 (use "to" instead)`),
-            Fr.to(this, e)
+            $r.to(this, e)
           );
         }
         toJSON() {
@@ -4127,7 +4127,7 @@ var ll,
             t.config &&
               !f &&
               (function (e, t, n) {
-                (n && ($i((n = { ...n }), t), (t = { ...n, ...t })), $i(e, t), Object.assign(e, t));
+                (n && (Fi((n = { ...n }), t), (t = { ...n, ...t })), Fi(e, t), Object.assign(e, t));
                 for (const o in Jo) null == e[o] && (e[o] = Jo[o]);
                 let { frequency: s, damping: r } = e;
                 const { mass: a } = e;
@@ -4145,7 +4145,7 @@ var ll,
             x = Lr.num(w) || Lr.arr(w) || go(w),
             R = !f && (!x || Qo(o.immediate || t.immediate, a));
           if (m) {
-            const e = $o(u);
+            const e = Fo(u);
             if (e !== b.constructor) {
               if (!R)
                 throw Error(
@@ -4207,7 +4207,7 @@ var ll,
           if (!Lr.und(n)) {
             const e = Ro(this);
             if (!e || !Za(n, e.getValue())) {
-              const s = $o(n);
+              const s = Fo(n);
               (e && e.constructor == s ? e.setValue(n) : Eo(this, s.create(n)),
                 e &&
                   rr.batchedUpdates(() => {
@@ -4233,7 +4233,7 @@ var ll,
             fi(this) || (gi(this, !0), hi(this) || this._resume()));
         }
         _resume() {
-          Fr.skipAnimation ? this.finish() : ta.start(this);
+          $r.skipAnimation ? this.finish() : ta.start(this);
         }
         _stop(e, t) {
           if (fi(this)) {
@@ -4478,7 +4478,7 @@ var ll,
             (this._active = /* @__PURE__ */ new Set()),
             (this.calc = fa(...t)));
           const n = this._get(),
-            s = $o(n);
+            s = Fo(n);
           Eo(this, s.create(n));
         }
         advance(e) {
@@ -4497,7 +4497,7 @@ var ll,
             Ur(To(this), (e) => {
               e.done = !1;
             }),
-            Fr.skipAnimation
+            $r.skipAnimation
               ? (rr.batchedUpdates(() => this.advance()), il(this))
               : ta.start(this));
         }
@@ -4531,7 +4531,7 @@ var ll,
                 ));
         }
       }),
-      Fr.assign({ createStringInterpolator: La, to: (e, t) => new Si(e, t) }),
+      $r.assign({ createStringInterpolator: La, to: (e, t) => new Si(e, t) }),
       ta.advance);
   }),
   El = /* @__PURE__ */ c((e, t) => {
@@ -4820,7 +4820,7 @@ var kl,
         "text",
         "tspan",
       ]),
-      Fr.assign({
+      $r.assign({
         batchedUpdates: ll.unstable_batchedUpdates,
         createStringInterpolator: La,
         colors: sa,
@@ -4876,8 +4876,8 @@ function Ol() {
   );
 }
 var Bl,
-  Fl,
   $l,
+  Fl,
   Ll,
   Ul = l(() => {
     ((Il = /* @__PURE__ */ u(as(), 1)), hr(), (Ml = 0));
@@ -4919,7 +4919,7 @@ var Bl,
     (Pl(), /* @__PURE__ */ u(as(), 1));
   });
 function ec({
-  resId: e = $l,
+  resId: e = Fl,
   contentId: t,
   decoratorId: n,
   disabled: s,
@@ -4938,7 +4938,7 @@ function ec({
           (o.current.timeoutId = window.setTimeout(c, a)));
       }
       function c() {
-        ((o.current.status = Ll.display), We.tooltip.open(e, t, n, r), i && Fl.set(i, d));
+        ((o.current.status = Ll.display), We.tooltip.open(e, t, n, r), i && $l.set(i, d));
       }
       function u() {
         if (
@@ -4947,10 +4947,10 @@ function ec({
           (o.current.status = Ll.idle),
           i)
         ) {
-          Fl.delete(i);
+          $l.delete(i);
           let e = i.parentElement;
-          for (; e && !Fl.has(e);) e = e.parentElement;
-          (e && Fl.get(e).show(), (i = null));
+          for (; e && !$l.has(e);) e = e.parentElement;
+          (e && $l.get(e).show(), (i = null));
         }
       }
       const d = {
@@ -5007,8 +5007,8 @@ var nc,
       Kn(),
       Hs(),
       hr(),
-      (Fl = /* @__PURE__ */ new WeakMap()),
-      ($l = 0),
+      ($l = /* @__PURE__ */ new WeakMap()),
+      (Fl = 0),
       (Ll = { await: "await", idle: "idle", display: "display" }));
   }),
   pc = l(() => {
@@ -5039,8 +5039,8 @@ var nc,
     /* @__PURE__ */ u(as(), 1);
   }),
   wc = l(() => {
-    (Fs(),
-      $s(),
+    ($s(),
+      Fs(),
       Ls(),
       Us(),
       zs(),
@@ -5218,8 +5218,8 @@ var Pc,
   Dc,
   Oc,
   Bc,
-  Fc,
   $c,
+  Fc,
   Lc,
   Uc = l(() => {
     (Tc(), (cc = /* @__PURE__ */ u(as(), 1)), (uc = is()));
@@ -5227,7 +5227,7 @@ var Pc,
   zc = l(() => {
     ((Pc = cn()),
       Kn(),
-      (Sc = { deep: !1, equals: Ft }),
+      (Sc = { deep: !1, equals: $t }),
       (Nc = { cloneItem: !0 }),
       (Ic = { shallow: !1 }),
       (Mc = class {
@@ -5325,7 +5325,7 @@ function Vc(e, t, n) {
       s.splice(0, s.length);
     }),
   );
-  const r = (r, a, o = $c) => {
+  const r = (r, a, o = Fc) => {
       const i = Oc.observable.box(r(n(a)), o);
       return ("real" === t && e.subscribe((e) => s.push(() => i.set(r(e))), a), i);
     },
@@ -5334,7 +5334,7 @@ function Vc(e, t, n) {
       return ("real" === t && e.subscribe((e, t) => s.push(() => o.update(e, t)), r), o);
     },
     o = (r, a) => {
-      const o = Oc.observable.box(n(r) ?? a, $c);
+      const o = Oc.observable.box(n(r) ?? a, Fc);
       return ("real" === t && e.subscribe((e) => s.push(() => o.set(e)), r), o);
     };
   return {
@@ -5422,9 +5422,9 @@ var Gc,
       wc(),
       zc(),
       qc(),
-      (Fc = is()),
+      ($c = is()),
       qc(),
-      ($c = { equals: Ft, deep: !1 }),
+      (Fc = { equals: $t, deep: !1 }),
       (Lc =
         (e = "DataLayerProvider") =>
         (t, n, s) => {
@@ -5500,7 +5500,7 @@ var Gc,
                 },
                 [v],
               ),
-              /* @__PURE__ */ /* @__PURE__ */ (0, Fc.jsx)(r.Provider, { value: v, children: l })
+              /* @__PURE__ */ /* @__PURE__ */ (0, $c.jsx)(r.Provider, { value: v, children: l })
             );
           }
           return (
@@ -5531,7 +5531,7 @@ var Gc,
       (Qc = Iu()),
       Kn(),
       (Hc = {
-        model: (e, t) => (0, Qc.computedFn)(e, { equals: Ft, ...t }),
+        model: (e, t) => (0, Qc.computedFn)(e, { equals: $t, ...t }),
         primitive: Qc.computedFn,
         shallow: (e, t) => (0, Qc.computedFn)(e, { equals: Gc.comparer.shallow, ...t }),
         structural: (e, t) => (0, Qc.computedFn)(e, { equals: Gc.comparer.structural, ...t }),
@@ -5570,7 +5570,7 @@ var Gc,
   Bu = l(() => {
     Kc = { base: "HeadlessButton_df8536fc" };
   }),
-  Fu = l(() => {
+  $u = l(() => {
     ((Jc = /* @__PURE__ */ u(as())),
       Uc(),
       Os(),
@@ -5603,7 +5603,7 @@ var Gc,
         });
       })));
   }),
-  $u = l(() => {
+  Fu = l(() => {
     su = {
       background: "Button_background_98ebcfb8",
       border: "Button_border_7e6390d7",
@@ -5625,8 +5625,8 @@ var Gc,
     ((ru = /* @__PURE__ */ u(as())),
       Kn(),
       Ou(),
-      Fu(),
       $u(),
+      Fu(),
       (au = is()),
       (ou = (0, ru.forwardRef)(function (
         {
@@ -6176,13 +6176,13 @@ var Nd,
   Bd = l(() => {
     Nd = { base: "AnimatedValue_d9f4b2f0", animatedValue: "AnimatedValue_animatedValue_4c490d83" };
   });
-function Fd(e) {
+function $d(e) {
   return {
     enterElements: document.querySelectorAll(`.js-animated-value-${e}-enter`),
     leftElements: document.querySelectorAll(`.js-animated-value-${e}-leave`),
   };
 }
-function $d({ value: e, transition: t, children: n, className: s, classNames: r }) {
+function Fd({ value: e, transition: t, children: n, className: s, classNames: r }) {
   const a = (0, Id.useMemo)(Jn, []),
     o = rl(e, {
       ...t,
@@ -6194,7 +6194,7 @@ function $d({ value: e, transition: t, children: n, className: s, classNames: r 
         delay: Dd,
         config: { easing: Ad, duration: jd },
         onStart: () => {
-          const { enterElements: e, leftElements: t } = Fd(a);
+          const { enterElements: e, leftElements: t } = $d(a);
           (e.forEach((e) => {
             e instanceof HTMLElement && ((e.style.width = "auto"), (e.style.position = "relative"));
           }),
@@ -6212,7 +6212,7 @@ function $d({ value: e, transition: t, children: n, className: s, classNames: r 
         config: { easing: Ad, duration: jd },
         onStart: () => {
           let e = 0;
-          const { enterElements: t, leftElements: n } = Fd(a);
+          const { enterElements: t, leftElements: n } = $d(a);
           (n.forEach((t) => {
             t instanceof HTMLElement &&
               ((e = Math.max(e, t.offsetWidth)), (t.style.position = "relative"));
@@ -6302,7 +6302,7 @@ function Wd({
       path: "battle_results.progression.completedPointsFrom." + (n ? "withLabel" : "withoutLabel"),
       className: ae(Ld.base, s),
       params: {
-        completed: /* @__PURE__ */ /* @__PURE__ */ (0, zd.jsx)($d, {
+        completed: /* @__PURE__ */ /* @__PURE__ */ (0, zd.jsx)(Fd, {
           className: r?.currentTransitionWrapper,
           value: qd.formatNumber("integral", e),
           transition: {
@@ -6319,7 +6319,7 @@ function Wd({
           },
           children: Bt,
         }),
-        total: /* @__PURE__ */ /* @__PURE__ */ (0, zd.jsx)($d, {
+        total: /* @__PURE__ */ /* @__PURE__ */ (0, zd.jsx)(Fd, {
           className: r?.totalTransitionWrapper,
           value: qd.formatNumber("integral", t),
           transition: {
@@ -6788,8 +6788,8 @@ function jp(e = 0) {
 var Dp,
   Op,
   Bp,
-  Fp,
   $p,
+  Fp,
   Lp,
   Up,
   zp,
@@ -6828,7 +6828,7 @@ var Dp,
       em(),
       tm(),
       (Bp = is()),
-      (Fp = (0, Op.memo)(function ({
+      ($p = (0, Op.memo)(function ({
         from: e,
         growAnimationConfig: t,
         shrinkAnimationConfig: n,
@@ -6918,7 +6918,7 @@ var Dp,
       })));
   }),
   sm = l(() => {
-    $p = {
+    Fp = {
       base: "Fill_d056f825",
       filled: "Fill_filled_c16bdce3",
       done: "Fill_done_4d97d579",
@@ -6977,9 +6977,9 @@ var Dp,
                 path: `ui.progressbar.bg_pattern_base_done_${n.size}`,
                 className: ae(
                   t?.done,
-                  $p.done,
-                  !n.progressCompleted && $p.done__hidden,
-                  n.progressCompleted && (i ? $p.done__doneStatic : $p.done__visible),
+                  Fp.done,
+                  !n.progressCompleted && Fp.done__hidden,
+                  n.progressCompleted && (i ? Fp.done__doneStatic : Fp.done__visible),
                 ),
                 repeat: "repeat",
                 position: "left top",
@@ -6990,8 +6990,8 @@ var Dp,
                   path: `ui.progressbar.bg_pattern_base_done_complete_${n.size}`,
                   className: ae(
                     t?.doneComplete,
-                    $p.complete,
-                    n.progressCompleted && $p.complete__visible,
+                    Fp.complete,
+                    n.progressCompleted && Fp.complete__visible,
                   ),
                   repeat: "repeat",
                   position: "left top",
@@ -7040,9 +7040,9 @@ var Dp,
             path: e || `ui.progressbar.bg_pattern_base_filled_${s.size}`,
             className: ae(
               n,
-              $p.filled,
-              s.status && $p[`filled__${s.status}`],
-              s.progressCompleted && $p.filled__hidden,
+              Fp.filled,
+              s.status && Fp[`filled__${s.status}`],
+              s.progressCompleted && Fp.filled__hidden,
             ),
             repeat: "repeat",
             position: "left top",
@@ -7103,7 +7103,7 @@ var Dp,
             );
           }, [s, m, d, a.animationType, l, c, o, i]),
           /* @__PURE__ */ /* @__PURE__ */ (0, Yp.jsxs)("div", {
-            className: ae($p.base, n),
+            className: ae(Fp.base, n),
             children: [
               /* @__PURE__ */
               /* @__PURE__ */ (0, Yp.jsx)(xl.div, {
@@ -7128,10 +7128,10 @@ var Dp,
               /* @__PURE__ */ (0, Yp.jsx)(xl.div, {
                 className: ae(
                   t?.edge,
-                  $p.edge,
-                  0 === a.percentage && $p.edge__noProgress,
-                  !l.has("previewDelta") && !a.progressCompleted && $p.edge__visible,
-                  a.status && $p[`edge__${a.status}`],
+                  Fp.edge,
+                  0 === a.percentage && Fp.edge__noProgress,
+                  !l.has("previewDelta") && !a.progressCompleted && Fp.edge__visible,
+                  a.status && Fp[`edge__${a.status}`],
                 ),
                 style: { left: p.width.to((e) => `${e}%`) },
               }),
@@ -7341,8 +7341,8 @@ var Rm,
   Dm,
   Om,
   Bm,
-  Fm,
   $m,
+  Fm,
   Lm,
   Um,
   zm,
@@ -7411,7 +7411,7 @@ var Rm,
         });
       }),
       (Cm.Fill = Xp),
-      (Cm.Delta = Fp),
+      (Cm.Delta = $p),
       (Cm.PreviewDelta = bm),
       (Cm.NumberIndicators = pm),
       (Cm.sizes = pp),
@@ -7467,7 +7467,7 @@ var Rm,
           ...s,
           className: ae(Mm.label, e),
           ref: r,
-          children: /* @__PURE__ */ /* @__PURE__ */ (0, jm.jsx)($d, {
+          children: /* @__PURE__ */ /* @__PURE__ */ (0, jm.jsx)(Fd, {
             value: t,
             transition: n,
             children: Bt,
@@ -7482,13 +7482,13 @@ var Rm,
       Kn(),
       Vd(),
       Xm(),
-      (Fm = is()),
-      ($m = (0, Bm.forwardRef)(({ value: e, className: t, total: n, ...s }, r) =>
-        /* @__PURE__ */ /* @__PURE__ */ (0, Fm.jsx)("div", {
+      ($m = is()),
+      (Fm = (0, Bm.forwardRef)(({ value: e, className: t, total: n, ...s }, r) =>
+        /* @__PURE__ */ /* @__PURE__ */ (0, $m.jsx)("div", {
           ...s,
           ref: r,
           className: ae(Mm.receivedInBattle, t),
-          children: /* @__PURE__ */ /* @__PURE__ */ (0, Fm.jsx)(Sd, {
+          children: /* @__PURE__ */ /* @__PURE__ */ (0, $m.jsx)(Sd, {
             path: n ? "battle_results.progression.totalEarned" : "common.plusValueWithSpace",
             params: { value: e },
           }),
@@ -7511,11 +7511,11 @@ var Rm,
             (0, Bm.useEffect)(() => {
               c.current = s;
             }, [s]),
-            /* @__PURE__ */ /* @__PURE__ */ (0, Fm.jsx)("div", {
+            /* @__PURE__ */ /* @__PURE__ */ (0, $m.jsx)("div", {
               ...a,
               ref: o,
               className: ae(Mm.receivedInBattle, t),
-              children: /* @__PURE__ */ /* @__PURE__ */ (0, Fm.jsx)($d, {
+              children: /* @__PURE__ */ /* @__PURE__ */ (0, $m.jsx)(Fd, {
                 value: l,
                 transition: {
                   ...s,
@@ -7529,7 +7529,7 @@ var Rm,
                   },
                 },
                 children: (e) =>
-                  /* @__PURE__ */ /* @__PURE__ */ (0, Fm.jsx)(Sd, {
+                  /* @__PURE__ */ /* @__PURE__ */ (0, $m.jsx)(Sd, {
                     path: e.textPath,
                     params: { value: e.value },
                   }),
@@ -7544,7 +7544,7 @@ var Rm,
       Zm(),
       Km(),
       ((Um = Cc("ProgressStats")).Label = Dm),
-      (Um.ReceivedValue = $m),
+      (Um.ReceivedValue = Fm),
       (Um.AnimatedReceivedValue = Lm),
       (Um.AnimatedLabel = Om));
   });
@@ -7795,8 +7795,8 @@ var bf,
   Df,
   Of,
   Bf,
-  Ff,
   $f,
+  Ff,
   Lf,
   Uf,
   zf,
@@ -7804,7 +7804,7 @@ var bf,
   Vf,
   Gf,
   Qf = l(() => {
-    ($(),
+    (F(),
       Pl(),
       (sf = /* @__PURE__ */ u(as())),
       hp(),
@@ -8188,7 +8188,7 @@ var bf,
             return Rf.ATTACHMENT_LEGENDARY;
         }
       }),
-      (Ff = (e, n) => {
+      ($f = (e, n) => {
         const s = t.resolve("intl");
         if (void 0 === e) return null;
         switch (n) {
@@ -8209,7 +8209,7 @@ var bf,
       }));
   }),
   Xf = l(() => {
-    $f = {
+    Ff = {
       base__s24x24: "Reward_base__s24x24_954b5cee",
       base__s48x48: "Reward_base__s48x48_21f091ec",
       base__small: "Reward_base__small_3eddf28d",
@@ -8286,7 +8286,7 @@ var bf,
         const f = qf.has(r) ? qf.get(r) : r,
           h = Of(r, a),
           g = Bf(a),
-          _ = Ff(o, i),
+          _ = $f(o, i),
           b = ec({
             contentId: p?.contentId ?? 0,
             args: p?.args,
@@ -8295,7 +8295,7 @@ var bf,
           }),
           v = tc({ header: m?.header, body: m?.body }); /* @__PURE__ */ /* @__PURE__ */
         return (0, Uf.jsxs)("div", {
-          className: (0, Lf.default)($f.base, $f[`base__${r}`], !s && $f.base__dynamicBox, u),
+          className: (0, Lf.default)(Ff.base, Ff[`base__${r}`], !s && Ff.base__dynamicBox, u),
           style: c,
           ...b,
           children: [
@@ -8304,26 +8304,26 @@ var bf,
                 /* @__PURE__ */
                 /* @__PURE__ */ (0, Uf.jsxs)("div", {
                   className: (0, Lf.default)(
-                    $f.image,
-                    s ? $f.image__fixedBox : $f[`image__${r}`],
+                    Ff.image,
+                    s ? Ff.image__fixedBox : Ff[`image__${r}`],
                     d?.image,
                   ),
                   children: [
                     h &&
                       /* @__PURE__ */ /* @__PURE__ */ (0, Uf.jsx)("div", {
-                        className: (0, Lf.default)($f.highlight, d?.highlight),
+                        className: (0, Lf.default)(Ff.highlight, d?.highlight),
                         style: {
                           backgroundImage: `url(${zf.readOrEmpty(`quests.bonuses.${f}.${h}_highlight`)})`,
                         },
                       }),
                     t &&
                       /* @__PURE__ */ /* @__PURE__ */ (0, Uf.jsx)("div", {
-                        className: (0, Lf.default)($f.icon, d?.rewardIcon),
+                        className: (0, Lf.default)(Ff.icon, d?.rewardIcon),
                         style: { backgroundImage: `url(${t})` },
                       }),
                     g &&
                       /* @__PURE__ */ /* @__PURE__ */ (0, Uf.jsx)("div", {
-                        className: (0, Lf.default)($f.overlay, d?.overlay),
+                        className: (0, Lf.default)(Ff.overlay, d?.overlay),
                         style: {
                           backgroundImage: `url(${zf.readOrEmpty(`quests.bonuses.${f}.${g}_overlay`)})`,
                         },
@@ -8333,23 +8333,23 @@ var bf,
                 _ &&
                   /* @__PURE__ */ /* @__PURE__ */ (0, Uf.jsx)("div", {
                     className: (0, Lf.default)(
-                      $f.info,
-                      $f[`info__${e}`],
-                      i === yf.MULTI && $f.info__multi,
+                      Ff.info,
+                      Ff[`info__${e}`],
+                      i === yf.MULTI && Ff.info__multi,
                       d?.info,
                     ),
                     children: _,
                   }),
                 l &&
                   /* @__PURE__ */ /* @__PURE__ */ (0, Uf.jsx)("div", {
-                    className: $f.title,
+                    className: Ff.title,
                     children: l,
                   }),
               ],
             }),
             n &&
               /* @__PURE__ */ /* @__PURE__ */ (0, Uf.jsx)("div", {
-                className: (0, Lf.default)($f.timer, d?.periodicIcon),
+                className: (0, Lf.default)(Ff.timer, d?.periodicIcon),
                 ...v,
               }),
           ],
@@ -8364,14 +8364,15 @@ var Kf,
   sh,
   rh,
   ah,
-  oh = l(() => {
+  oh,
+  ih = l(() => {
     (ne(),
       Od(),
       ad(),
       vd(),
       (Gf = Object.fromEntries(Object.entries(sd).map(([e]) => [e, (e) => e]))));
   }),
-  ih = l(() => {
+  lh = l(() => {
     Kf = {
       base: "RewardsList_b956755b",
       base__vertical: "RewardsList_base__vertical_59db3c9f",
@@ -8380,15 +8381,15 @@ var Kf,
       boxRewardClassName: "RewardsList_boxRewardClassName_882c908d",
     };
   }),
-  lh = l(() => {
+  ch = l(() => {
     (ne(),
       (Jf = /* @__PURE__ */ u(Wf(), 1)),
       (eh = /* @__PURE__ */ u(as(), 1)),
-      oh(),
+      ih(),
       Pd(),
       Hf(),
       Zf(),
-      ih(),
+      lh(),
       (th = is()),
       (nh = { [vf.S24x24]: vf.Small, [vf.S48x48]: vf.Small }),
       (sh = (0, eh.memo)(function ({
@@ -8472,10 +8473,10 @@ var Kf,
         });
       })));
   }),
-  ch = l(() => {
-    (Zf(), lh());
+  uh = l(() => {
+    (Zf(), ch());
   });
-function uh({
+function dh({
   bonuses: e,
   size: t,
   resId: n,
@@ -8492,6 +8493,7 @@ function uh({
           image: Af(e, t),
           value: e.value,
           valueType: Sf(e.name),
+          special: "overlayType" in e && oh(e.overlayType) ? e.overlayType : void 0,
           tooltipArgs: {
             ...jf(
               { tooltipId: a ? `${a}:${e.tooltipId}` : e.tooltipId, name: e.name },
@@ -8517,8 +8519,7 @@ function uh({
     ); /* @__PURE__ */ /* @__PURE__ */
   return (0, ah.jsx)(sh, { ...o, data: i, count: l, boxRewardTooltip: c, size: t });
 }
-var dh,
-  ph,
+var ph,
   mh,
   fh,
   hh,
@@ -8526,11 +8527,20 @@ var dh,
   _h,
   bh,
   vh,
-  yh = l(() => {
-    ((rh = /* @__PURE__ */ u(as())), ch(), Yf(), Kn(), (ah = is()));
-  }),
+  yh,
   wh = l(() => {
-    dh = {
+    ((rh = /* @__PURE__ */ u(as())),
+      uh(),
+      Hf(),
+      Yf(),
+      Kn(),
+      (ah = is()),
+      (oh = (e) =>
+        !("string" != typeof e || !Object.values(wf).includes(e)) ||
+        (console.warn(`Invalid overlayType value: ${e}`), !1)));
+  }),
+  xh = l(() => {
+    ph = {
       glowContainer: "AnimatedRewards_glowContainer_82630782",
       base: "AnimatedRewards_c981a355",
       rewardsWrapper: "AnimatedRewards_rewardsWrapper_11b576b3",
@@ -8538,17 +8548,17 @@ var dh,
       glowImage: "AnimatedRewards_glowImage_4ecce597",
     };
   }),
-  xh = l(() => {
+  Rh = l(() => {
     (Pl(),
-      (ph = /* @__PURE__ */ u(as())),
+      (mh = /* @__PURE__ */ u(as())),
       gs(),
       Kn(),
-      yh(),
       wh(),
-      (mh = is()),
-      (fh = oe.cubicBezier(0.33, 0, 0.67, 1)),
-      (hh = oe.cubicBezier(0.23, 0, 0.57, 1)),
-      (gh = (0, ph.forwardRef)(function (
+      xh(),
+      (fh = is()),
+      (hh = oe.cubicBezier(0.33, 0, 0.67, 1)),
+      (gh = oe.cubicBezier(0.23, 0, 0.57, 1)),
+      (_h = (0, mh.forwardRef)(function (
         {
           animationRef: e,
           immediateAnimation: t,
@@ -8566,46 +8576,46 @@ var dh,
             ref: e,
             from: { opacity: 0, scale: 0.6 },
             to: async (e) => {
-              (await e({ opacity: 1, scale: 0.8, config: { duration: 330, easing: fh } }),
+              (await e({ opacity: 1, scale: 0.8, config: { duration: 330, easing: hh } }),
                 c.start(),
-                await e({ opacity: 0, scale: 1, config: { duration: 330, easing: fh } }));
+                await e({ opacity: 0, scale: 1, config: { duration: 330, easing: hh } }));
             },
           })),
           [d] = sl(() => ({
             ref: c,
             immediate: t,
             from: { opacity: 1 },
-            to: { opacity: 0.4, config: { duration: 330, easing: hh } },
+            to: { opacity: 0.4, config: { duration: 330, easing: gh } },
           }));
         return (
-          (0, ph.useEffect)(() => {
+          (0, mh.useEffect)(() => {
             t && (e?.pause(), e?.start({ immediate: !0, to: { opacity: 0, scale: 1 } }), c.start());
           }, [t]),
-          /* @__PURE__ */ /* @__PURE__ */ (0, mh.jsxs)("div", {
+          /* @__PURE__ */ /* @__PURE__ */ (0, fh.jsxs)("div", {
             ref: l,
-            className: ae(dh.base, a),
+            className: ae(ph.base, a),
             children: [
-              /* @__PURE__ */ /* @__PURE__ */ (0, mh.jsx)(xl.div, {
+              /* @__PURE__ */ /* @__PURE__ */ (0, fh.jsx)(xl.div, {
                 style: d,
-                className: ae(dh.rewardsWrapper, o?.rewardsWrapper),
-                children: /* @__PURE__ */ /* @__PURE__ */ (0, mh.jsx)(uh, {
+                className: ae(ph.rewardsWrapper, o?.rewardsWrapper),
+                children: /* @__PURE__ */ /* @__PURE__ */ (0, fh.jsx)(dh, {
                   ...i,
                   maxRewardsCount: n,
                   bonuses: s,
                   boxRewardTooltipArgs: r,
                 }),
               }),
-              /* @__PURE__ */ /* @__PURE__ */ (0, mh.jsx)("div", {
-                className: ae(dh.glowContainer, o?.glowContainer),
+              /* @__PURE__ */ /* @__PURE__ */ (0, fh.jsx)("div", {
+                className: ae(ph.glowContainer, o?.glowContainer),
                 children: xn(n ? Math.min(n, s.length) : s.length, (e) =>
-                  /* @__PURE__ */ /* @__PURE__ */ (0, mh.jsx)(
+                  /* @__PURE__ */ /* @__PURE__ */ (0, fh.jsx)(
                     xl.div,
                     {
                       style: u,
-                      className: dh.glow,
-                      children: /* @__PURE__ */ /* @__PURE__ */ (0, mh.jsx)(
+                      className: ph.glow,
+                      children: /* @__PURE__ */ /* @__PURE__ */ (0, fh.jsx)(
                         ps,
-                        { path: "post_battle.progression.reward_glow", className: dh.glowImage },
+                        { path: "post_battle.progression.reward_glow", className: ph.glowImage },
                         e,
                       ),
                     },
@@ -8618,7 +8628,7 @@ var dh,
         );
       })));
   });
-function Rh({
+function Eh({
   completed: e,
   rewardsGlowRef: t,
   bonuses: n,
@@ -8633,11 +8643,11 @@ function Rh({
   className: d,
   rewardItemClassName: p,
 }) {
-  const m = (0, _h.useMemo)(
+  const m = (0, bh.useMemo)(
       () =>
         (function ({ limit: e, rewardsTooltipResId: t, boxRewardTooltipContentId: n, ...s }) {
           return {
-            contentId: n ?? vh.read((e) => e.lobby.tooltips.AdditionalRewardsTooltip("resId")),
+            contentId: n ?? yh.read((e) => e.lobby.tooltips.AdditionalRewardsTooltip("resId")),
             args: { showFromIndex: e - 1, ...s },
             resId: t,
           };
@@ -8662,17 +8672,16 @@ function Rh({
       rewardItemClassMix: p,
     };
   return e
-    ? /* @__PURE__ */ /* @__PURE__ */ (0, bh.jsx)(gh, {
+    ? /* @__PURE__ */ /* @__PURE__ */ (0, vh.jsx)(_h, {
         ...f,
         animationRef: t,
         immediateAnimation: o,
         className: d,
         classNames: { glowContainer: d },
       })
-    : /* @__PURE__ */ /* @__PURE__ */ (0, bh.jsx)(uh, { ...f, classMix: d });
+    : /* @__PURE__ */ /* @__PURE__ */ (0, vh.jsx)(dh, { ...f, classMix: d });
 }
-var Eh,
-  Th,
+var Th,
   Ch,
   kh,
   Ph,
@@ -8680,30 +8689,31 @@ var Eh,
   Nh,
   Ih,
   Mh,
-  Ah = l(() => {
-    (ne(),
-      (_h = /* @__PURE__ */ u(as())),
-      Hf(),
-      yh(),
-      xh(),
-      (bh = is()),
-      (vh = t.resolve("views")));
-  }),
+  Ah,
   jh = l(() => {
-    Eh = { base: "CompletedMark_fc4eee08", glow: "CompletedMark_glow_33775180" };
+    (ne(),
+      (bh = /* @__PURE__ */ u(as())),
+      Hf(),
+      wh(),
+      Rh(),
+      (vh = is()),
+      (yh = t.resolve("views")));
   }),
   Dh = l(() => {
+    Th = { base: "CompletedMark_fc4eee08", glow: "CompletedMark_glow_33775180" };
+  }),
+  Oh = l(() => {
     (Pl(),
-      (Th = /* @__PURE__ */ u(as())),
-      (Ch = os()),
+      (Ch = /* @__PURE__ */ u(as())),
+      (kh = os()),
       gs(),
       Os(),
       Kn(),
-      jh(),
-      (kh = is()),
-      (Ph = oe.cubicBezier(1, 0, 0.95, 1)),
-      (Sh = oe.cubicBezier(0.45, 0, 0.52, 1)),
-      (Nh = (0, Th.forwardRef)(function (
+      Dh(),
+      (Ph = is()),
+      (Sh = oe.cubicBezier(1, 0, 0.95, 1)),
+      (Nh = oe.cubicBezier(0.45, 0, 0.52, 1)),
+      (Ih = (0, Ch.forwardRef)(function (
         {
           target: e,
           animationRef: t,
@@ -8720,9 +8730,9 @@ var Eh,
         },
         p,
       ) {
-        const m = (0, Th.useRef)(i),
+        const m = (0, Ch.useRef)(i),
           f = Ps(),
-          h = (0, Ch.useAdaptive)(
+          h = (0, kh.useAdaptive)(
             {
               icon: { width: 24, height: 24, path: "post_battle.progression.done_24x24" },
               glow: { width: 48, height: 48, path: "post_battle.progression.done_glow_24x24" },
@@ -8742,7 +8752,7 @@ var Eh,
               {
                 maskSize: "40% 80%",
                 opacity: 0.5,
-                config: { duration: 100, easing: Ph },
+                config: { duration: 100, easing: Sh },
                 immediate: m.current?.immediate,
                 onStart: () => {
                   !0 !== m.current?.immediate &&
@@ -8752,15 +8762,15 @@ var Eh,
               {
                 maskSize: "100% 100%",
                 opacity: 1,
-                config: { duration: 100, easing: Ph },
+                config: { duration: 100, easing: Sh },
                 immediate: m.current?.immediate,
               },
             ],
             onRest: () => {
               _.start({
                 to: [
-                  { opacity: 0.6, config: { duration: 160, easing: Sh } },
-                  { opacity: 0, config: { duration: 160, easing: Sh } },
+                  { opacity: 0.6, config: { duration: 160, easing: Nh } },
+                  { opacity: 0, config: { duration: 160, easing: Nh } },
                 ],
                 onRest: u,
               });
@@ -8768,27 +8778,27 @@ var Eh,
             ...m,
           }));
         return (
-          (0, Th.useEffect)(() => {
+          (0, Ch.useEffect)(() => {
             m.current = i;
           }, [i]),
-          /* @__PURE__ */ /* @__PURE__ */ (0, kh.jsxs)("div", {
-            className: ae(Eh.base, n),
+          /* @__PURE__ */ /* @__PURE__ */ (0, Ph.jsxs)("div", {
+            className: ae(Th.base, n),
             children: [
-              /* @__PURE__ */ /* @__PURE__ */ (0, kh.jsx)(xl.div, {
+              /* @__PURE__ */ /* @__PURE__ */ (0, Ph.jsx)(xl.div, {
                 style: g,
-                className: ae(Eh.glow, c?.glow),
-                children: /* @__PURE__ */ /* @__PURE__ */ (0, kh.jsx)(ps, {
+                className: ae(Th.glow, c?.glow),
+                children: /* @__PURE__ */ /* @__PURE__ */ (0, Ph.jsx)(ps, {
                   width: o?.width ?? h.glow.width,
                   height: o?.height ?? h.glow.height,
                   path: o?.path ?? h.glow.path,
                 }),
               }),
-              /* @__PURE__ */ /* @__PURE__ */ (0, kh.jsx)(xl.div, {
+              /* @__PURE__ */ /* @__PURE__ */ (0, Ph.jsx)(xl.div, {
                 ...d,
                 style: { ...b, ...l },
                 ref: p,
                 className: c?.icon,
-                children: /* @__PURE__ */ /* @__PURE__ */ (0, kh.jsx)(ps, {
+                children: /* @__PURE__ */ /* @__PURE__ */ (0, Ph.jsx)(ps, {
                   width: r ?? h.icon.width,
                   height: a ?? h.icon.height,
                   path: s ?? h.icon.path,
@@ -8798,12 +8808,12 @@ var Eh,
           })
         );
       })),
-      (0, Th.forwardRef)(function ({ path: e, width: t, height: n, ...s }, r) {
-        const a = (0, Ch.useAdaptive)(
+      (0, Ch.forwardRef)(function ({ path: e, width: t, height: n, ...s }, r) {
+        const a = (0, kh.useAdaptive)(
           { size: 24, path: "post_battle.progression.done_24x24" },
           { large: { size: 32, path: "post_battle.progression.done_32x32" } },
         ); /* @__PURE__ */ /* @__PURE__ */
-        return (0, kh.jsx)(ps, {
+        return (0, Ph.jsx)(ps, {
           ...s,
           ref: r,
           width: t ?? a.size,
@@ -8812,8 +8822,8 @@ var Eh,
         });
       }));
   }),
-  Oh = l(() => {
-    Ih = /* @__PURE__ */ (function (e) {
+  Bh = l(() => {
+    Mh = /* @__PURE__ */ (function (e) {
       return (
         (e.EASY = "easy"),
         (e.MEDIUM = "medium"),
@@ -8825,13 +8835,13 @@ var Eh,
       );
     })({});
   });
-function Bh({ value: e, questType: t, className: n }) {
+function $h({ value: e, questType: t, className: n }) {
   return e
-    ? /* @__PURE__ */ /* @__PURE__ */ (0, Mh.jsx)("div", {
+    ? /* @__PURE__ */ /* @__PURE__ */ (0, Ah.jsx)("div", {
         className: ae(
           nf.iconImage,
           nf.iconImage__regular,
-          t === Ih.PREMIUM && nf.iconImage__gold,
+          t === Mh.PREMIUM && nf.iconImage__gold,
           n,
         ),
         style: { backgroundImage: `url(${e})` },
@@ -8839,17 +8849,17 @@ function Bh({ value: e, questType: t, className: n }) {
     : null;
 }
 var Fh,
-  $h,
   Lh,
   Uh,
   zh,
-  qh = l(() => {
-    (Oh(), Kn(), pf(), (Mh = is()));
-  }),
+  qh,
   Vh = l(() => {
+    (Bh(), Kn(), pf(), (Ah = is()));
+  }),
+  Gh = l(() => {
     /* @__PURE__ */ (u(as()),
       (Fh = is()),
-      ($h = (e) =>
+      (Lh = (e) =>
         /* @__PURE__ */ /* @__PURE__ */ (0, Fh.jsx)("svg", {
           width: 13,
           height: 7,
@@ -8863,82 +8873,82 @@ var Fh,
           }),
         })));
   });
-function Gh(e) {
+function Qh(e) {
   return "none" === e.type
-    ? /* @__PURE__ */ /* @__PURE__ */ (0, Uh.jsx)("div", {
+    ? /* @__PURE__ */ /* @__PURE__ */ (0, zh.jsx)("div", {
         className: ae(nf.separator, nf.separator__none, e.className),
       })
     : "union" === e.type
-      ? /* @__PURE__ */ /* @__PURE__ */ (0, Uh.jsx)("div", {
+      ? /* @__PURE__ */ /* @__PURE__ */ (0, zh.jsx)("div", {
           className: ae(nf.separator, nf.separator__union, e.className),
         })
       : "or" === e.type
-        ? /* @__PURE__ */ /* @__PURE__ */ (0, Uh.jsxs)("div", {
+        ? /* @__PURE__ */ /* @__PURE__ */ (0, zh.jsxs)("div", {
             className: ae(nf.separator, nf.separator__or, e.className),
             children: [
               /* @__PURE__ */
-              /* @__PURE__ */ (0, Uh.jsx)($h, {
+              /* @__PURE__ */ (0, zh.jsx)(Lh, {
                 width: 16,
                 height: 16,
                 className: nf.invertedArrow,
               }),
-              zh.readOrEmpty("battle_results.conditions.type.or"),
+              qh.readOrEmpty("battle_results.conditions.type.or"),
               /* @__PURE__ */
-              /* @__PURE__ */ (0, Uh.jsx)($h, { width: 16, height: 16, className: nf.arrow }),
+              /* @__PURE__ */ (0, zh.jsx)(Lh, { width: 16, height: 16, className: nf.arrow }),
             ],
           })
-        : /* @__PURE__ */ /* @__PURE__ */ (0, Uh.jsx)("div", {
+        : /* @__PURE__ */ /* @__PURE__ */ (0, zh.jsx)("div", {
             className: ae(nf.separator, nf.separator__and, e.className),
-            children: zh.readOrEmpty("battle_results.conditions.type.and"),
+            children: qh.readOrEmpty("battle_results.conditions.type.and"),
           });
 }
-function Qh(e) {
+function Hh(e) {
   if (!e.children) return null;
-  const t = Lh.Children.toArray(e.children); /* @__PURE__ */ /* @__PURE__ */
-  return (0, Uh.jsx)(Uh.Fragment, {
+  const t = Uh.Children.toArray(e.children); /* @__PURE__ */ /* @__PURE__ */
+  return (0, zh.jsx)(zh.Fragment, {
     children: rn(
       t,
       (e) => null != e,
       (t, n) =>
-        /* @__PURE__ */ /* @__PURE__ */ (0, Uh.jsxs)(
-          Lh.Fragment,
-          { children: [n > 0 && /* @__PURE__ */ /* @__PURE__ */ (0, Uh.jsx)(Gh, { ...e }), t] },
+        /* @__PURE__ */ /* @__PURE__ */ (0, zh.jsxs)(
+          Uh.Fragment,
+          { children: [n > 0 && /* @__PURE__ */ /* @__PURE__ */ (0, zh.jsx)(Qh, { ...e }), t] },
           n,
         ),
     ),
   });
 }
-var Hh,
-  Wh,
+var Wh,
   Yh,
   Xh,
   Zh,
   Kh,
   Jh,
   eg,
-  tg = l(() => {
+  tg,
+  ng = l(() => {
     (ne(),
-      (Lh = /* @__PURE__ */ u(as())),
+      (Uh = /* @__PURE__ */ u(as())),
       Kn(),
-      Vh(),
+      Gh(),
       pf(),
-      (Uh = is()),
-      (zh = t.resolve("strings")));
+      (zh = is()),
+      (qh = t.resolve("strings")));
   });
-function ng(e) {
-  return "item" === e.type ? 1 : e.groups.reduce((e, t) => e + ng(t), 0);
-}
 function sg(e) {
+  return "item" === e.type ? 1 : e.groups.reduce((e, t) => e + sg(t), 0);
+}
+function rg(e) {
   if ("item" === e.type) return e.condition?.icon;
   for (const t of e.groups) {
-    const e = sg(t);
+    const e = rg(t);
     if (e) return e;
   }
 }
-function rg(e) {
+function ag(e) {
   const t = e.value;
   return "item" === t.type
-    ? /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsx)(
+    ? /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsx)(
         uf.Condition,
         {
           value: t.condition,
@@ -8954,14 +8964,14 @@ function rg(e) {
         },
         t.index,
       )
-    : /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsx)(Qh, {
+    : /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsx)(Hh, {
         type: t.separate,
         children: rn(
           t.groups,
-          (e) => "items" === e.type || e.index < Xh,
+          (e) => "items" === e.type || e.index < Zh,
           (n, s) =>
-            /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsx)(
-              rg,
+            /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsx)(
+              ag,
               {
                 value: n,
                 completed: e.completed,
@@ -8979,69 +8989,69 @@ function rg(e) {
         ),
       });
 }
-var ag,
-  og,
-  ig = l(() => {
+var og,
+  ig,
+  lg = l(() => {
     (Pl(),
-      (Hh = /* @__PURE__ */ u(as())),
-      (Wh = os()),
+      (Wh = /* @__PURE__ */ u(as())),
+      (Yh = os()),
       Kn(),
-      Ah(),
-      Dh(),
+      jh(),
+      Oh(),
       Qf(),
       df(),
-      qh(),
-      tg(),
+      Vh(),
+      ng(),
       pf(),
-      (Yh = is()),
-      (Xh = 5),
-      (Zh = { 1: 5, 2: 5, 3: 3 }),
-      (Jh = {
-        default: { path: `${(Kh = "R.images.gui.maps.icons.post_battle.general_quest")}_32` },
-        medium: { path: Kh },
+      (Xh = is()),
+      (Zh = 5),
+      (Kh = { 1: 5, 2: 5, 3: 3 }),
+      (eg = {
+        default: { path: `${(Jh = "R.images.gui.maps.icons.post_battle.general_quest")}_32` },
+        medium: { path: Jh },
       }),
-      (eg = (0, Hh.memo)(function (e) {
+      (tg = (0, Wh.memo)(function (e) {
         const t = ki(),
           n = ki(),
           { animation: s, immediateAnimation: r } = tf(),
-          { icon: a, questsAmount: o } = (0, Hh.useMemo)(() => {
-            const t = ng(e.value);
-            return { icon: t > 1 ? (e.generalIcon ?? Jh) : (sg(e.value) ?? Jh), questsAmount: t };
+          { icon: a, questsAmount: o } = (0, Wh.useMemo)(() => {
+            const t = sg(e.value);
+            return { icon: t > 1 ? (e.generalIcon ?? eg) : (rg(e.value) ?? eg), questsAmount: t };
           }, [e.generalIcon, e.value]),
-          i = (0, Wh.useAdaptive)(a.default, a),
-          l = Zh[o] ?? 0,
+          i = (0, Yh.useAdaptive)(a.default, a),
+          l = Kh[o] ?? 0,
           c =
             o > 3
               ? "groups__manyQuests"
               : 3 === o
                 ? "groups__threeQuests"
                 : "groups__twoQuests"; /* @__PURE__ */ /* @__PURE__ */
-        return (0, Yh.jsxs)("div", {
-          className: ae(nf.groups, o > Xh - 1 && nf.groups__overflow, o > 1 && nf[c]),
+        return (0, Xh.jsxs)("div", {
+          className: ae(nf.groups, o > Zh - 1 && nf.groups__overflow, o > 1 && nf[c]),
           children: [
-            /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsx)("div", {
+            /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsx)("div", {
               className: nf.iconContainer,
               children: e.completed
-                ? /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsx)(Nh, {
+                ? /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsx)(Ih, {
                     animationRef: t,
                     className: nf.completedMark,
                     classNames: { icon: nf.completedMarkIcon },
                     springProps: { immediate: r, delay: 170 },
                   })
-                : /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsx)(Bh, {
+                : /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsx)($h, {
                     value: i.path,
                     questType: e.questType,
                     className: e.iconClassName,
                   }),
             }),
-            /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsx)("div", {
+            /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsx)("div", {
               className: nf.questsWithRewards,
-              children: /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsxs)(Qh, {
+              children: /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsxs)(Hh, {
                 type: e.separate ?? "none",
                 children: [
-                  /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsx)("div", {
+                  /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsx)("div", {
                     className: nf.questsContainer,
-                    children: /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsx)(rg, {
+                    children: /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsx)(ag, {
                       value: e.value,
                       completed: e.completed,
                       questsAmount: o,
@@ -9053,12 +9063,12 @@ var ag,
                     }),
                   }),
                   l > 1 &&
-                    /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsxs)(Yh.Fragment, {
+                    /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsxs)(Xh.Fragment, {
                       children: [
-                        /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsx)("div", { className: nf.gap }),
-                        /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsx)("div", {
+                        /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsx)("div", { className: nf.gap }),
+                        /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsx)("div", {
                           className: nf.rewardsContainer,
-                          children: /* @__PURE__ */ /* @__PURE__ */ (0, Yh.jsx)(Rh, {
+                          children: /* @__PURE__ */ /* @__PURE__ */ (0, Xh.jsx)(Eh, {
                             completed: e.completed,
                             rewardsGlowRef: n,
                             immediateAnimation: r,
@@ -9079,15 +9089,15 @@ var ag,
         });
       })));
   });
-function lg({ completed: e, progress: t, animation: n, immediateAnimation: s, target: r, ...a }) {
+function cg({ completed: e, progress: t, animation: n, immediateAnimation: s, target: r, ...a }) {
   const o = Ps(),
-    i = (0, ag.useMemo)(
+    i = (0, og.useMemo)(
       () => ({ completed: e, animation: n, immediateAnimation: s }),
       [e, n, s],
     ); /* @__PURE__ */ /* @__PURE__ */
-  return (0, og.jsx)(Vm.Provider, {
+  return (0, ig.jsx)(Vm.Provider, {
     value: i,
-    children: /* @__PURE__ */ /* @__PURE__ */ (0, og.jsx)(Jd, {
+    children: /* @__PURE__ */ /* @__PURE__ */ (0, ig.jsx)(Jd, {
       ...a,
       onMouseEnter: (e) => {
         (a.onMouseEnter?.(e),
@@ -9100,25 +9110,25 @@ function lg({ completed: e, progress: t, animation: n, immediateAnimation: s, ta
     }),
   });
 }
-var cg,
-  ug = l(() => {
-    ((ag = /* @__PURE__ */ u(as())),
+var ug,
+  dg = l(() => {
+    ((og = /* @__PURE__ */ u(as())),
       Os(),
       Kn(),
       tp(),
       Qf(),
       df(),
-      ig(),
-      tg(),
+      lg(),
+      ng(),
       pf(),
-      (og = is()),
+      (ig = is()),
       df(),
-      (lg.Content = uf),
-      (lg.Groups = eg),
-      (lg.Separators = Qh));
+      (cg.Content = uf),
+      (cg.Groups = tg),
+      (cg.Separators = Hh));
   }),
-  dg = l(() => {
-    cg = {
+  pg = l(() => {
+    ug = {
       showCheckMark: { "mission-progress:checkmark": "umg_hub_quest_complete" },
       numbersShown: {
         "mission-progress:received-value": "gui_pbs_missions_progress_stats",
@@ -9126,20 +9136,20 @@ var cg,
       },
     };
   }),
-  pg = /* @__PURE__ */ c((e, t) => {
+  mg = /* @__PURE__ */ c((e, t) => {
     t.exports = globalThis.module_externals.mobxReactLite;
   });
-var mg = l(() => {});
-function fg(e) {
+var fg = l(() => {});
+function hg(e) {
   for (let t = 0; t < document.styleSheets.length; t++) {
     const n = document.styleSheets.item(t);
     if (n.ownerNode === e) return n;
   }
 }
-function hg(e) {
+function gg(e) {
   for (let t = 0; t < e.cssRules.length; t++) e.deleteRule(t);
 }
-function gg(e) {
+function _g(e) {
   const [t, n] = (function (e) {
       const t = `css-plugin-${e.replaceAll("/", "_").replaceAll(":", "").replaceAll(".", "_")}`,
         n = document.querySelector(`#${t}`);
@@ -9155,8 +9165,8 @@ function gg(e) {
       );
     })(e),
     s = (function () {
-      let e = $t,
-        t = $t;
+      let e = Ft,
+        t = Ft;
       const n = new Promise((n, s) => {
         ((t = n), (e = s));
       });
@@ -9181,9 +9191,9 @@ function gg(e) {
       : Qt(e)
           .then((e) => e.text())
           .then((e) => {
-            const n = fg(t);
+            const n = hg(t);
             if (!n) throw new Error(`Can't find sheets for ${t}`);
-            (hg(n),
+            (gg(n),
               (function (e, t) {
                 const n = (function (e) {
                   const t = [];
@@ -9231,35 +9241,35 @@ function gg(e) {
       )
       .add(() => {
         !(function (e, t) {
-          const n = fg(t);
+          const n = hg(t);
           if (!n)
             return console.error(`Can't find sheets for ${t.id} (${e}). Clean rules skipped.`);
-          hg(n);
+          gg(n);
         })(e, t);
       }),
     { promise: s, link: t, cleanup: a.dispose }
   );
 }
-var _g,
-  bg = l(() => {
-    (Kn(), mg());
+var bg,
+  vg = l(() => {
+    (Kn(), fg());
   }),
-  vg = l(() => {});
-function yg(e) {
+  yg = l(() => {});
+function wg(e) {
   /* @__PURE__ */ /* @__PURE__ */
-  return (0, _g.jsx)(_g.Fragment, { children: e.children });
+  return (0, bg.jsx)(bg.Fragment, { children: e.children });
 }
-var wg,
-  xg = l(() => {
-    (vg(), (_g = is()));
-  }),
+var xg,
   Rg = l(() => {
-    xg();
+    (yg(), (bg = is()));
+  }),
+  Eg = l(() => {
+    Rg();
   });
-function Eg(e) {
+function Tg(e) {
   /* @__PURE__ */ /* @__PURE__ */
-  return (0, wg.jsx)(yg, {
-    children: /* @__PURE__ */ /* @__PURE__ */ (0, wg.jsx)(ks, {
+  return (0, xg.jsx)(wg, {
+    children: /* @__PURE__ */ /* @__PURE__ */ (0, xg.jsx)(ks, {
       overrides: e.soundsOverrides,
       severity: e.soundSeverity,
       silent: e.soundsOff,
@@ -9267,23 +9277,23 @@ function Eg(e) {
     }),
   });
 }
-var Tg,
-  Cg,
+var Cg,
   kg,
   Pg,
   Sg,
   Ng,
-  Ig = l(() => {
-    (Os(), Rg(), (wg = is()));
-  }),
+  Ig,
   Mg = l(() => {
+    (Os(), Eg(), (xg = is()));
+  }),
+  Ag = l(() => {
     (ne(),
       Du(),
       Kn(),
-      (Tg = t.resolve("strings")),
-      (Cg = t.resolve("aliases")),
-      (kg = Cg.read((e) => e.battle_results.progression.WeeklyMissions("resId"))),
-      ([Pg, Sg] = Lc()(
+      (Cg = t.resolve("strings")),
+      (kg = t.resolve("aliases")),
+      (Pg = kg.read((e) => e.battle_results.progression.WeeklyMissions("resId"))),
+      ([Sg, Ng] = Lc()(
         ({ observableModel: e }) => {
           const t = { quests: e.arrayClone("weeklyQuests") };
           return {
@@ -9301,7 +9311,7 @@ var Tg,
                         path: `R.images.gui.maps.icons.userMissions.weekly.commonCond.x80x80.c_${e.commonConditionId}`,
                       },
                     },
-                    description: Tg.readOrEmpty(
+                    description: Cg.readOrEmpty(
                       `weekly_quests.condition.common.c_${e.commonConditionId}`,
                     ),
                     progression: {
@@ -9313,7 +9323,7 @@ var Tg,
                 },
                 bonuses: e.bonuses,
                 completed: e.isCompleted,
-                rewardsTooltipResId: kg,
+                rewardsTooltipResId: Pg,
                 questId: e.id,
               })).sort((e, t) => Number(t.completed) - Number(e.completed)),
             ),
@@ -9322,17 +9332,17 @@ var Tg,
         ({ externalModel: e }) => ({ navigateTo: e.createCallbackNoArgs("onNavigate") }),
       )));
   }),
-  Ag = l(() => {
-    Ng = { divider: "WeeklyQuests_divider_dc4e9ffb" };
+  jg = l(() => {
+    Ig = { divider: "WeeklyQuests_divider_dc4e9ffb" };
   });
-var jg = l(() => {}),
-  Dg = /* @__PURE__ */ c((e) => {
-    (ee(), ne(), rs(), vs(), ug(), dg());
-    var n = pg(),
+var Dg = l(() => {}),
+  Og = /* @__PURE__ */ c((e) => {
+    (ee(), ne(), rs(), vs(), dg(), pg());
+    var n = mg(),
       s = /* @__PURE__ */ u(as(), 1);
-    (bg(), Od(), Ig(), Os(), Kn(), Mg(), Ag());
+    (vg(), Od(), Mg(), Os(), Kn(), Ag(), jg());
     var r = is();
-    jg();
+    Dg();
     var a,
       o = "mission-progress:weekly-quests:mission-card",
       i = t.resolve("aliases"),
@@ -9340,9 +9350,9 @@ var jg = l(() => {}),
       c = { rootId: i.read((e) => e.battle_results.progression.WeeklyMissions("resId")) },
       d = (0, n.observer)(function ({ animation: e, immediateAnimation: t }) {
         const n = Ps(),
-          { model: a, controls: i } = Sg(); /* @__PURE__ */ /* @__PURE__ */
+          { model: a, controls: i } = Ng(); /* @__PURE__ */ /* @__PURE__ */
         return (0, r.jsx)(r.Fragment, {
-          children: /* @__PURE__ */ /* @__PURE__ */ (0, r.jsx)(lg, {
+          children: /* @__PURE__ */ /* @__PURE__ */ (0, r.jsx)(cg, {
             target: o,
             title: l.readOrEmpty("user_missions.hub.basic_missions.weekly.title"),
             onButtonAction: i.navigateTo,
@@ -9359,10 +9369,10 @@ var jg = l(() => {}),
                   s.default.Fragment,
                   {
                     children: [
-                      /* @__PURE__ */ /* @__PURE__ */ (0, r.jsx)(lg.Groups, { ...e }),
+                      /* @__PURE__ */ /* @__PURE__ */ (0, r.jsx)(cg.Groups, { ...e }),
                       n.length - 1 !== t &&
                         /* @__PURE__ */ /* @__PURE__ */ (0, r.jsx)(bs, {
-                          classNames: { base: Ng.divider },
+                          classNames: { base: Ig.divider },
                         }),
                     ],
                   },
@@ -9374,15 +9384,15 @@ var jg = l(() => {}),
       });
     function p(e) {
       /* @__PURE__ */ /* @__PURE__ */
-      return (0, r.jsx)(Pg, {
+      return (0, r.jsx)(Sg, {
         options: c,
-        children: /* @__PURE__ */ /* @__PURE__ */ (0, r.jsx)(Eg, {
+        children: /* @__PURE__ */ /* @__PURE__ */ (0, r.jsx)(Tg, {
           soundsOverrides:
-            ((t = cg),
+            ((t = ug),
             Object.entries(t).reduce(
               (e, [t, s]) => (
                 (e[t] = (e) => {
-                  e && e.target in s ? $e.sound(s[e.target]) : n ? n(t, e) : ws[t]?.(e);
+                  e && e.target in s ? Fe.sound(s[e.target]) : n ? n(t, e) : ws[t]?.(e);
                 }),
                 e
               ),
@@ -9469,7 +9479,7 @@ var jg = l(() => {}),
                   },
                 };
               })();
-              const a = gg(
+              const a = _g(
                 `${(function (e, t = "/") {
                   let n = -1;
                   for (let s = 0; s < e.length; s++) {
@@ -9517,4 +9527,4 @@ var jg = l(() => {}),
       }),
       async (e) => ({ ...(await a(e)), id: e.id }));
   });
-export default Dg();
+export default Og();

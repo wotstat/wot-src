@@ -41,7 +41,7 @@ class BattleMattersRewardsView(ViewImpl):
         self.__regularQuestID = b''
         self.__regularRewards = OrderedDict()
         self.__tooltipData = {(RewardType.REGULAR): {}, (RewardType.VEHICLE): {}, (RewardType.INTERMEDIATE): {}}
-        self.__questOrder = ctx.keys()[0]
+        self.__questOrder = next(iter(ctx))
         questData = ctx[self.__questOrder]
         self.__isPairQuest = questData.get(b'isInPair', False)
         self.__isWithDelayed = questData.get(b'isWithDelayedBonus', False)

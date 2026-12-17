@@ -1566,6 +1566,7 @@ html[lang="th"] .mediaExtraLarge .Information_base__double_6e8d4f26 .Information
 .Background_1089bc1c,
 .Background_wotPlus_3cf6035a,
 .Background_crystal_6112fa42,
+.Background_freeXP_6b1a03f6,
 .Background_bpBonus_cf76872,
 .Background_multiplier_284cda6c {
   position: absolute;
@@ -1662,6 +1663,14 @@ html[lang="th"] .mediaExtraLarge .Information_base__double_6e8d4f26 .Information
 }
 .Background_crystal__limit_61072361 {
   background-image: url(R.images.gui.maps.icons.hangar.carousel.cards.corners.crystal_limit);
+}
+
+.Background_freeXP_6b1a03f6 {
+  background: url(R.images.gui.maps.icons.hangar.carousel.cards.corners.freeXP) no-repeat right
+    bottom/contain;
+}
+.Background_freeXP__limit_5753f79d {
+  background-image: url(R.images.gui.maps.icons.hangar.carousel.cards.corners.freeXP_limit);
 }
 
 .Background_bpBonus_cf76872 {

@@ -1,0 +1,47 @@
+/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable selector-no-qualifying-type */
+.ConditionSeparator_79c1539 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: 15rem 0;
+  color: rgb(236, 202, 157);
+  font-size: 18rem;
+  font-weight: 600;
+  line-height: 20rem;
+}
+.mediaLarge .ConditionSeparator_79c1539 {
+  margin: 20rem 0;
+  font-size: 22rem;
+}
+.mediaExtraLarge .ConditionSeparator_79c1539 {
+  margin: 25rem 0;
+}
+.ConditionSeparator_base__and_9f3f2953 {
+  color: rgba(237, 230, 217, 0.9);
+}
+
+.ConditionSeparator_text_1f5774c2 {
+  font-size: 14rem;
+}
+
+.ConditionSeparator_separatorArrow_c21d3c57 {
+  margin-left: 4rem;
+}
+.ConditionSeparator_separatorArrow__rotate_88a3041a {
+  margin-left: 0;
+  margin-right: 4rem;
+  transform: rotate(180deg);
+}
+.ConditionSeparator_separatorArrow__or_9e763bb0 {
+  width: 16rem;
+  height: 16rem;
+  background: url(R.images.gui.maps.icons.userMissions.challenges.icons.arrow) no-repeat
+    center/contain;
+}
+.ConditionSeparator_separatorArrow__and_46b7cfdc {
+  width: 48rem;
+  height: 4rem;
+  background: url(R.images.gui.maps.icons.userMissions.challenges.icons.and_divider) no-repeat
+    center/contain;
+}

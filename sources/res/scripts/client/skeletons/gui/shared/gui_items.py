@@ -98,7 +98,7 @@ class IGuiItemsFactory(object):
         raise NotImplementedError
         return
 
-    def createOutfit(self, strCompactDescr=None, component=None, vehicleCD=b''):
+    def createOutfit(self, strCompactDescr=None, component=None, vehicleCD=b'', vehicleDescr=None):
         raise NotImplementedError
         return
 

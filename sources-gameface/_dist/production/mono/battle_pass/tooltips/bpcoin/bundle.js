@@ -1,9 +1,9 @@
 import { r as s } from "../../chunks/rolldown-runtime.js";
-import { Yn as e, ci as t, fn as n, n as a, pn as c, tn as i } from "../../chunks/lib.js";
+import { Yn as e, ci as n, fn as t, n as a, pn as c, rn as i } from "../../chunks/lib.js";
 import "../../chunks/global.js";
-t();
-var l = "Content_7bb15980",
-  r = "Content_separator_9582cf97",
+n();
+var r = "Content_7bb15980",
+  l = "Content_separator_9582cf97",
   o = "Content_image_2c4b4824",
   d = "Content_section_cf0c3481",
   x = "Content_title_73d62fc4",
@@ -16,20 +16,20 @@ var l = "Content_7bb15980",
   C = h.secondaryText(),
   N = () =>
     (0, _.jsxs)("div", {
-      className: l,
+      className: r,
       children: [
         (0, _.jsx)("div", { className: o }),
         (0, _.jsxs)("div", {
           className: d,
           children: [
-            (0, _.jsx)("div", { className: r }),
+            (0, _.jsx)("div", { className: l }),
             (0, _.jsx)("div", { className: x, children: f }),
             (0, _.jsx)("div", { className: j, children: v }),
-            (0, _.jsx)("div", { className: r }),
+            (0, _.jsx)("div", { className: l }),
           ],
         }),
         (0, _.jsx)("div", { className: m, children: C }),
       ],
     }),
   b = () => (0, _.jsx)(a, { children: (0, _.jsx)(a.Decorator, { children: (0, _.jsx)(N, {}) }) });
-n(new c().add(i).render((0, _.jsx)(b, {})));
+t(new c().add(i).render((0, _.jsx)(b, {})));

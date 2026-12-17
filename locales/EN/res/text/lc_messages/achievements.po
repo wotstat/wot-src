@@ -139,6 +139,15 @@ msgstr "Awarded to players for their invaluable contribution to the evolution of
 msgid "15YearsOfService_descr"
 msgstr "You have been in the game since %(regDate)s"
 
+msgid "16YearsOfService"
+msgstr "For 16 years of service"
+
+msgid "16YearsOfService_condition"
+msgstr "Awarded to players for their invaluable contribution to the evolution of World of Tanks."
+
+msgid "16YearsOfService_descr"
+msgstr "You have been in the game since %(regDate)s"
+
 msgid "BPReserveAchievement_4"
 msgstr "BP Reserve Achievement 4"
 
@@ -933,6 +942,21 @@ msgstr "You completed all missions in the Halloween 2017 event."
 
 msgid "HE17A3_notification"
 msgstr "You completed all missions in the Halloween 2017 event!"
+
+msgid "HO27_AtmsphrLevel"
+msgstr "Sparkle and Shine"
+
+msgid "HO27_AtmsphrLevel_condition"
+msgstr "• You can enhance the Festive Atmosphere by increasing the object Levels in your Village.\n• Awarded to all players who fulfill the respective condition during Holiday Ops 2027."
+
+msgid "HO27_AtmsphrLevel_descr"
+msgstr "Reach Festive Atmosphere Level X by participating in Holiday Ops 2027."
+
+msgid "HO27_CelebChallenge"
+msgstr "Cult Classic"
+
+msgid "HO27_CelebChallenge_descr"
+msgstr "Awarded for completing the corresponding Mission From ++celebrity++ during Holiday Ops 2027."
 
 msgid "LunarNY2026CN"
 msgstr "Auspicious Coin"
@@ -1843,6 +1867,12 @@ msgstr "Azure Spark"
 msgid "comp7_6_1_descr"
 msgstr "Awarded for completing a series of missions in Season of the Azure Phoenix in Onslaught mode."
 
+msgid "comp7_6_2"
+msgstr "Crimson Spark"
+
+msgid "comp7_6_2_descr"
+msgstr "Awarded for completing a series of missions in Season of the Crimson Phoenix in Onslaught mode."
+
 msgid "comp7_6_yearly_bronze"
 msgstr "Bronze Phoenix"
 
@@ -2271,6 +2301,15 @@ msgstr "Awarded to all players who fulfill the required conditions in the specia
 
 msgid "grinch_medal_2026_descr"
 msgstr "Complete the Winter Raid mode Progression."
+
+msgid "grinch_medal_2027"
+msgstr "Festive Frenzy"
+
+msgid "grinch_medal_2027_condition"
+msgstr "Awarded to all players who fulfill the required conditions in the special game event."
+
+msgid "grinch_medal_2027_descr"
+msgstr "Complete the Winter Raid mode Progression during Holiday Ops 2027."
 
 msgid "guardsman"
 msgstr "Guardsman %(rank)s"
@@ -4205,7 +4244,7 @@ msgid "sinai"
 msgstr "The Lion of Sinai"
 
 msgid "sinai_condition"
-msgstr "• IS, IS-M, IS-2, IS-2M, IS-2&nbsp;shielded, IS-2-II, IS-3, IS-3-II, IS-3A, IS-4, IS-5, IS-6, IS-6&nbsp;FL, IS-6&nbsp;B, IS-7, KR-1, Kirovets-1, K-2, T-10\n\n• ISU-122S, ISU-122-2, ISU-130, ISU-152, ISU-152K\n\n• Object&nbsp;252U, Defender, Udarniy, Object&nbsp;260, Object&nbsp;261, Object&nbsp;257, Object&nbsp;263, Object&nbsp;268, Object&nbsp;268&nbsp;Version&nbsp;4, Object&nbsp;268&nbsp;Version&nbsp;5, Object&nbsp;701, Object&nbsp;704\n\n• Only Soviet vehicles are included.\n• The total results for all vehicles are calculated.\n• Newly received awards are added together.\n• Vehicles destroyed in Random Battles, Ranked Battles, Advances, Frontline, and in battles on the Global Map are counted."
+msgstr "• IS, IS-M, IS-2, IS-2M, IS-2&nbsp;shielded, IS-2-II, IS-3, IS-3-II, IS-3A, IS-4, IS-5, IS-6, IS-6&nbsp;FL, IS-6&nbsp;B, IS-7, KR-1, Kirovets-1, K-2, T-10\n\n• ISU-122S, ISU-122-2, ISU-130, ISU-152, ISU-152K\n\n• Object&nbsp;252U, Defender, Udarniy, Object&nbsp;260, Object&nbsp;261, Object&nbsp;257, Object&nbsp;263, Object&nbsp;268, Object&nbsp;268&nbsp;Version&nbsp;4, Object&nbsp;268&nbsp;Version&nbsp;5, Object&nbsp;701, Object&nbsp;704, Object&nbsp;720\n\n• Only Soviet vehicles are included.\n• The total results for all vehicles are calculated.\n• Newly received awards are added together.\n• Vehicles destroyed in Random Battles, Ranked Battles, Advances, Frontline, and in battles on the Global Map are counted."
 
 msgid "sinai_descr"
 msgstr "Destroy at least 100 tanks of the IS series and vehicles based on their chassis, including:"

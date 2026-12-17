@@ -34,7 +34,7 @@ from comp7.gui.impl.lobby.tooltips.last_update_tooltip import LastUpdateTooltip
 from comp7.gui.impl.lobby.tooltips.progression_table_tooltip import ProgressionTableTooltip
 from comp7.gui.impl.lobby.tooltips.rank_inactivity_tooltip import RankInactivityTooltip
 from comp7.gui.impl.lobby.tooltips.sixth_rank_tooltip import SixthRankTooltip
-from comp7.gui.shared.event_dispatcher import showComp7MetaRootTab, showComp7SeasonVehiclesStatisticsView
+from comp7.gui.shared.event_dispatcher import showComp7MetaRootTab, showComp7SeasonStatisticsScreen, showComp7SeasonVehiclesStatisticsView
 from frameworks.wulf.view.array import fillViewModelsArray
 from gui.Scaleform.daapi.view.lobby.customization.shared import CustomizationTabs
 from gui.customization.constants import CustomizationModes
@@ -210,6 +210,8 @@ class ProgressionPage(PageSubModelPresenter):
          (
           vm.onOpenVehicleStats, self.__onOpenVehicleStats),
          (
+          vm.onOpenSeasonStats, self.__onOpenSeasonStats),
+         (
           vm.onRefresh, self.__onRefresh),
          (
           comp7Ctrl.onRankUpdated, self.__updateData),
@@ -326,8 +328,8 @@ class ProgressionPage(PageSubModelPresenter):
                     maxPrestige = dayData.maxPrestigePoints
                     lastRatingPoints = dayData.lastRatingPoints
                     totalBattles = dayData.totalBattles
-                    superPlatoonBattlesCount = dayData.totalSuperPlatoonBattles
-                    soloDuoPlatoonBattlesCount = totalBattles - superPlatoonBattlesCount
+                    soloBattlesCount = dayData.totalSoloBattles
+                    platoonBattlesCount = dayData.totalPlatoonBattles
                     winsCount = dayData.totalWinsCount
                     lossCount = dayData.totalLossCount
                     drawCount = dayData.totalDrawCount
@@ -345,8 +347,8 @@ class ProgressionPage(PageSubModelPresenter):
                     dayStatsModel.setRecordPrestige(maxPrestige)
                     if maxPrestigeVehicle is not None:
                         dayStatsModel.setRecordPrestigeVehicleName(maxPrestigeVehicle.shortUserName)
-                    dayStatsModel.setSoloBattlesCount(soloDuoPlatoonBattlesCount)
-                    dayStatsModel.setSuperPlatoonBattlesCount(superPlatoonBattlesCount)
+                    dayStatsModel.setSoloBattlesCount(soloBattlesCount)
+                    dayStatsModel.setSuperPlatoonBattlesCount(platoonBattlesCount)
                     dayStatsModel.setWinsCount(winsCount)
                     dayStatsModel.setLossCount(lossCount)
                     dayStatsModel.setDrawCount(drawCount)
@@ -531,6 +533,10 @@ class ProgressionPage(PageSubModelPresenter):
 
     def __onOpenVehicleStats(self):
         showComp7SeasonVehiclesStatisticsView()
+        return
+
+    def __onOpenSeasonStats(self):
+        showComp7SeasonStatisticsScreen(seasonNumber=self.__comp7Controller.getActualSeasonNumber(), force=True)
         return
 
     def __onRefresh(self):

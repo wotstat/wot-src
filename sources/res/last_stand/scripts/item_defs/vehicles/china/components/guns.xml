@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<ids>
+		<_152mm_59_152JG_FT_111_Ch37_WZ111G_FT_LS_PLAYER>6000</_152mm_59_152JG_FT_111_Ch37_WZ111G_FT_LS_PLAYER>
+	</ids>
+	<shared>
+		<_152mm_59_152JG_FT_111_Ch37_WZ111G_FT_LS_PLAYER>
+			<userString>#china_vehicles:_152mm_59_152JG_FT_111</userString>
+			<tags></tags>
+			<level>9</level>
+			<price>340000</price>
+			<notInShop>true</notInShop>
+			<impulse>0.62</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>0.34</amplitude>
+				<recoilEffect>huge</recoilEffect>
+			</recoil>
+			<effects>shot_huge_mb</effects>
+			<reloadEffect>reload115_152</reloadEffect>
+			<pitchLimits>
+				<minPitch>0.0 -15.0 1.0 -15.0</minPitch>
+				<maxPitch>0.0 6.0 1.0 6.0</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>20</rotationSpeed>
+			<reloadTime>16.5</reloadTime>
+			<maxAmmo>20</maxAmmo>
+			<aimingTime>3</aimingTime>
+			<weight>3500</weight>
+			<maxHealth>252</maxHealth>
+			<maxRegenHealth>126</maxRegenHealth>
+			<repairCost>10</repairCost>
+			<invisibilityFactorAtShot>0.1</invisibilityFactorAtShot>
+			<shotDispersionRadius>0.4</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>0.08</turretRotation>
+				<afterShot>4.0</afterShot>
+				<whileGunDamaged>2.0</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_152mm_Chuan_bei_547_111_Ch37_WZ111G_FT_LS_PLAYER>
+					<defaultPortion>0.75</defaultPortion>
+					<speed>960</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>290 280</piercingPower>
+				</_152mm_Chuan_bei_547_111_Ch37_WZ111G_FT_LS_PLAYER>
+				<_152mm_Po_152_111_Ch37_WZ111G_FT_LS_PLAYER>
+					<defaultPortion>0.00</defaultPortion>
+					<speed>760</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>350 350</piercingPower>
+				</_152mm_Po_152_111_Ch37_WZ111G_FT_LS_PLAYER>
+				<_152mm_Sha_bao_547_111_Ch37_WZ111G_FT_LS_PLAYER>
+					<defaultPortion>0.25</defaultPortion>
+					<speed>760</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>90 90</piercingPower>
+				</_152mm_Sha_bao_547_111_Ch37_WZ111G_FT_LS_PLAYER>
+			</shots>
+		</_152mm_59_152JG_FT_111_Ch37_WZ111G_FT_LS_PLAYER>
+	</shared>
+</root>

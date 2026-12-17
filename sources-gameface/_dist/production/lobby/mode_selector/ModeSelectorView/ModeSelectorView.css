@@ -3710,14 +3710,17 @@ This bug is reproduced in Google Chrome 81.0.4044.113
   opacity: 1;
 }
 
+/* This file has been edited with the assistance of an AI tool. */
 .FunRandomCard_widgetOverlay_bbcf6 {
   pointer-events: auto;
 }
-
 .FunRandomCard_subtitle_f020f {
   pointer-events: auto;
 }
-
+/* the subtitle covers the upper part of the card, so it must not catch events of a disabled card*/
+.FunRandomCard_subtitle__disabled_a8e65 {
+  pointer-events: none;
+}
 .FunRandomCard_belowStatus_ce3c5 {
   display: flex;
   flex-direction: column;
@@ -3726,15 +3729,15 @@ This bug is reproduced in Google Chrome 81.0.4044.113
   position: relative;
   pointer-events: auto;
 }
-
 .FunRandomCard_belowStatus__hidden_fdc51 {
   display: none;
 }
-
+.FunRandomCard_belowStatus__disabled_c8272 {
+  pointer-events: none;
+}
 .mediaMedium .FunRandomCard_belowStatus_ce3c5 {
   margin-top: 80rem;
 }
-
 .mediaLarge .FunRandomCard_belowStatus_ce3c5 {
   margin-top: 110rem;
 }

@@ -2143,6 +2143,7 @@
               "Feature_base__interactiveStateSelectedFaded_ebed5",
             base__interactiveStateFaded: "Feature_base__interactiveStateFaded_d1286",
             content: "Feature_content_d68ad",
+            contentTooltip: "Feature_contentTooltip_daca4",
             roleCategoryIconWrapper: "Feature_roleCategoryIconWrapper_c5867",
             featureButton: "Feature_featureButton_f8389",
             glow: "Feature_glow_b740e",
@@ -2220,35 +2221,36 @@
               }),
               r().createElement("div", { className: oe.interactiveHighlight }),
               r().createElement(
-                E.u,
-                { contentId: m, args: y },
+                "div",
+                { className: oe.content },
                 r().createElement(
-                  "div",
-                  { className: oe.content },
-                  h &&
-                    r().createElement(
-                      "div",
-                      { className: oe.roleCategoryIconWrapper },
-                      r().createElement(J, {
-                        stepState: t,
-                        actionState: a,
-                        roleCategory: F,
-                        isDisabled: u,
-                      }),
-                    ),
+                  E.u,
+                  { contentId: m, args: y },
+                  r().createElement("div", { className: oe.contentTooltip }),
+                ),
+                h &&
                   r().createElement(
                     "div",
-                    { className: oe.featureButton },
-                    r().createElement(L, {
-                      id: e,
+                    { className: oe.roleCategoryIconWrapper },
+                    r().createElement(J, {
                       stepState: t,
                       actionState: a,
+                      roleCategory: F,
                       isDisabled: u,
-                      isPrebattleSwitchEnabled: g,
-                      isPrebattleSwitchLocked: C,
-                      featureBgImageName: A,
                     }),
                   ),
+                r().createElement(
+                  "div",
+                  { className: oe.featureButton },
+                  r().createElement(L, {
+                    id: e,
+                    stepState: t,
+                    actionState: a,
+                    isDisabled: u,
+                    isPrebattleSwitchEnabled: g,
+                    isPrebattleSwitchLocked: C,
+                    featureBgImageName: A,
+                  }),
                 ),
               ),
               r().createElement(

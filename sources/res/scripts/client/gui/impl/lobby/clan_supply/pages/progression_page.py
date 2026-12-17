@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import logging, typing
+from past.builtins import basestring
 from adisp import adisp_process
 from frameworks.wulf.view.submodel_presenter import SubModelPresenter
 from gui.clans.clan_cache import g_clanCache
@@ -311,7 +313,7 @@ class ProgressionPage(SubModelPresenter):
         for key, value in rewards.items():
             if isinstance(value, dict):
                 value = self.__validateRewards(value)
-            if isinstance(key, (str, unicode)) and key.isdigit():
+            if isinstance(key, basestring) and key.isdigit():
                 result[int(key)] = value
             else:
                 result[key] = value

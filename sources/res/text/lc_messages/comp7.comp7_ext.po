@@ -356,10 +356,10 @@ msgid "battlesIndicatorTooltip/season/heading"
 msgstr "Battles fought (season): %(battlesCount)s"
 
 msgid "battlesIndicatorTooltip/soloBattlesCount"
-msgstr "Solo/Platoon: %(soloBattlesCount)s"
+msgstr "Solo: %(soloBattlesCount)s"
 
 msgid "battlesIndicatorTooltip/superPlatoonBattlesCount"
-msgstr "Super Platoon: %(superPlatoonBattlesCount)s"
+msgstr "Platoon: %(superPlatoonBattlesCount)s"
 
 msgid "calendarDay/serverName"
 msgstr "%(server)s"
@@ -509,19 +509,22 @@ msgid "entryPoint/points"
 msgstr "Rating Points"
 
 msgid "entryPoint/pointsCounter"
-msgstr "%(score)s%(divider)s%(scoreToNextDivision)s"
+msgstr "{{score}}{{divider}}{{scoreToNextDivision}}"
 
 msgid "entryPoint/qualification/battles"
 msgstr "Battles fought"
 
 msgid "entryPoint/qualification/battlesCounter"
-msgstr "%(battleIcon)s%(battlesCount)s%(divider)s%(maxBattlesCount)s"
+msgstr "{{battleIcon}}{{battlesCount}}{{divider}}{{maxBattlesCount}}"
 
 msgid "entryPoint/qualification/waiting"
-msgstr "%(timer)sResults incoming..."
+msgstr "{{timer}}Results incoming..."
 
 msgid "entryPoint/qualification/waitingShort"
-msgstr "%(timer)sResults incoming"
+msgstr "{{timer}}Results incoming"
+
+msgid "entryPoint/seasonEnd"
+msgstr "Season has ended"
 
 msgid "entryPointTooltip/description"
 msgstr "A competitive mode featuring 7v7 battles\nin Tier %(levels)s vehicles. Rise through the ranks to earn unique customization elements, vehicles, bonds, and other valuable rewards."
@@ -581,7 +584,7 @@ msgid "intro/description/draw"
 msgstr "When the timer expires and no team has achieved a clear victory, the battle outcome is decided by tiebreakers in this order: surviving vehicles, damage dealt, and the first vehicle defeated. If no damage is dealt by either team, the battle is declared a draw."
 
 msgid "intro/description/nightMaps"
-msgstr "Night Maps refresh familiar battlefields with nighttime conditions, new Observation Posts, updated POIs, and modified spotting mechanics. The current lineup includes Glacier, Sand River, Outpost, and Steppes."
+msgstr "Night Maps refresh familiar battlefields with nighttime conditions, new Observation Posts, updated POIs, and modified spotting mechanics."
 
 msgid "intro/description/onslaughtModifiers"
 msgstr "The mode has modifiers that change certain parameters of the vehicle, such as vehicle hit points, consumables cooldown time, time remaining visible, and more."
@@ -646,11 +649,14 @@ msgstr "The Leaderboard is updated every %(count)s minutes."
 msgid "lastUpdateNote/tooltip/info"
 msgstr "Last updated: %(date)s"
 
-msgid "leaderboard/currentPosition/body"
-msgstr "My position"
+msgid "leaderboard/currentPosition/eliteRank"
+msgstr "Your position – {{currentRank}} rank"
 
-msgid "leaderboard/currentPosition/none"
-msgstr "Achieve the Champion or Legend rank to enter the Leaderboard."
+msgid "leaderboard/currentPosition/lowRank"
+msgstr "Your position – {{currentRank}} rank. Achieve the Champion or Legend rank to enter the Leaderboard."
+
+msgid "leaderboard/currentPosition/noRank"
+msgstr "No rank. Achieve the Champion or Legend rank to enter the Leaderboard."
 
 msgid "leaderboard/error/buttonText"
 msgstr "Update"
@@ -820,20 +826,29 @@ msgstr "To reach the Legend rank, be among the {ede6d9e5_Open}top %(topPercentag
 msgid "pbs/rankDescription/sixth"
 msgstr "To stay at the Legend rank, be among the {ede6d9e5_Open}top %(topPercentage)%{ede6d9e5_Close} of players on the Leaderboard."
 
-msgid "pbs/tooltip/prestige_points_info_tooltip/bullet"
-msgstr "•"
+msgid "pbs/tooltip/prestigePointsInfoTooltip/description"
+msgstr "This special resource affects the number of Rating Points earned and lost in battle. Prestige Points can be earned for performing combat actions including:"
 
-msgid "pbs/tooltip/prestige_points_info_tooltip/footer"
-msgstr "See the About Onslaught page for details."
+msgid "pbs/tooltip/prestigePointsInfoTooltip/footer"
+msgstr "This data is rounded to whole numbers, so the sum of these values may differ on the Battle Results screen.\nSee the About Onslaught page for details."
 
-msgid "pbs/tooltip/prestige_points_info_tooltip/header"
+msgid "pbs/tooltip/prestigePointsInfoTooltip/header"
 msgstr "Prestige Points"
 
-msgid "pbs/tooltip/prestige_points_info_tooltip/listContent"
-msgstr "Causing damage\nSpotting assists\nDestroying tracks\nCausing critical hits\nDestroying enemy vehicles\nAnd more"
+msgid "pbs/tooltip/prestigePointsInfoTooltip/items/battleAssist"
+msgstr "Battle assistance (immobilizing, stunning, destroying, or causing critical damage to enemy vehicles; using Inspire)"
 
-msgid "pbs/tooltip/prestige_points_info_tooltip/listHeader"
-msgstr "This special resource affects the number of Rating Points earned and lost in battle. Prestige Points can be earned for performing combat actions including:"
+msgid "pbs/tooltip/prestigePointsInfoTooltip/items/causingDamage"
+msgstr "Causing damage (from shots, causing ramming or fire damage, or using abilities)"
+
+msgid "pbs/tooltip/prestigePointsInfoTooltip/items/reconAssist"
+msgstr "Recon assistance (radio, radar, spotting)"
+
+msgid "pbs/tooltip/prestigePointsInfoTooltip/items/support"
+msgstr "Support (using armor, receiving damage, healing allies)"
+
+msgid "pbs/tooltip/prestigePointsInfoTooltip/items/tacticalActivity"
+msgstr "Tactical activity (capturing POIs or bases, defending bases, time spent in battle)"
 
 msgid "percentage"
 msgstr "%(percentageValue)s%"
@@ -855,6 +870,21 @@ msgstr "Maximum Prestige Points earned in battle in the %(vehicleName)s"
 
 msgid "prestigeIndicatorTooltip/prestigeRecord/season/heading"
 msgstr "Seasonal Prestige Points record: %(recordPrestige)s"
+
+msgid "primeTimeScheduleTooltip/header"
+msgstr "Unable to Enter Battle"
+
+msgid "primeTimeScheduleTooltip/schedule"
+msgstr "Schedule"
+
+msgid "primeTimeScheduleTooltip/servers/multiple"
+msgstr "This mode is currently unavailable on all servers. See below for the availability times."
+
+msgid "primeTimeScheduleTooltip/servers/single"
+msgstr "This mode is currently unavailable on your server. See below for the availability times."
+
+msgid "primeTimeScheduleTooltip/timePeriod"
+msgstr "{{start}}-{{end}}"
 
 msgid "primeTimeView/status/seasonDisabled/first"
 msgstr "Season of the Azure Phoenix has ended on the %(server)s server."
@@ -927,6 +957,9 @@ msgstr "Available for recovery in the Depot"
 
 msgid "products/style3d"
 msgstr "%(name)s 3D Style"
+
+msgid "progressionPage/button/seasonStats"
+msgstr "To Season Statistics"
 
 msgid "progressionPage/chartHeader/backToGeneral"
 msgstr "BACK TO SEASON STATISTICS"
@@ -1094,37 +1127,37 @@ msgid "progressionTableTooltip/topRank"
 msgstr "Top %(topPercentage)s% of players in the Leaderboard"
 
 msgid "progressionTooltip/division"
-msgstr "Division %(divisionName)s"
+msgstr "Division {{divisionName}}"
 
 msgid "progressionTooltip/divisionDescription"
-msgstr "This Division is for the players with {eeede9e6_Open}%(fromScore) to %(toScore){eeede9e6_Close} Rating Points."
+msgstr "This Division is for the players with {{@ colorLegacy 'EEEDE9E6'}}{{fromScore}} to {{toScore}}{{/}} Rating Points."
 
 msgid "progressionTooltip/info/fifth"
-msgstr "The Champion rank is awarded to players who earned at least {eeede9e6_Open}%(fromScore){eeede9e6_Close} Rating Points."
+msgstr "The Champion rank is awarded to players who earned at least {{@ colorLegacy 'EEEDE9E6'}}{{fromScore}}{{/}} Rating Points."
 
 msgid "progressionTooltip/info/sixth"
-msgstr "The Legend rank is awarded to the {eeede9e6_Open}top %(topPercentage)%{eeede9e6_Close} of players on the Leaderboard."
+msgstr "The Legend rank is awarded to the {{@ colorLegacy 'EEEDE9E6'}}top {{topPercentage}}%{{/}} of players on the Leaderboard."
 
 msgid "progressionTooltip/qualification/condition"
 msgid_plural "plural/progressionTooltip/qualification/condition"
-msgstr[0] "Fight %(maxBattlesCount)s battle in the mode to determine your skill level and rank."
-msgstr[1] "Fight %(maxBattlesCount)s battles in the mode to determine your skill level and rank."
-msgstr[2] "Fight %(maxBattlesCount)s battles in the mode to determine your skill level and rank."
+msgstr[0] "Fight {{maxBattlesCount}} battle in the mode to determine your skill level and rank."
+msgstr[1] "Fight {{maxBattlesCount}} battles in the mode to determine your skill level and rank."
+msgstr[2] "Fight {{maxBattlesCount}} battles in the mode to determine your skill level and rank."
 
 msgid "progressionTooltip/qualificationName"
 msgstr "Qualification"
 
 msgid "progressionTooltip/rankInactivity/daysLeft"
-msgstr "Days until rating downgrade: {eeede9e6_Open}%(rankInactivityCount)s{eeede9e6_Close}"
+msgstr "Days until rating downgrade: {{@ colorLegacy 'EEEDE9E6'}}{{rankInactivityCount}}{{/}}"
 
 msgid "progressionTooltip/rankInactivity/description/active"
 msgid_plural "plural/progressionTooltip/rankInactivity/description/active"
-msgstr[0] "Not fighting in Onslaught mode will lose you {eeede9e6_Open}%(count)s{eeede9e6_Close} Rating Point."
-msgstr[1] "Not fighting in Onslaught mode will lose you {eeede9e6_Open}%(count)s{eeede9e6_Close} Rating Points."
-msgstr[2] "Not fighting in Onslaught mode will lose you {eeede9e6_Open}%(count)s{eeede9e6_Close} Rating Points."
+msgstr[0] "Not fighting in Onslaught mode will lose you {{@ colorLegacy 'EEEDE9E6'}}{{count}}{{/}} Rating Point."
+msgstr[1] "Not fighting in Onslaught mode will lose you {{@ colorLegacy 'EEEDE9E6'}}{{count}}{{/}} Rating Points."
+msgstr[2] "Not fighting in Onslaught mode will lose you {{@ colorLegacy 'EEEDE9E6'}}{{count}}{{/}} Rating Points."
 
 msgid "progressionTooltip/rankInactivity/header/active"
-msgstr "%(icon)s Your rating is affected by rank inactivity."
+msgstr "{{icon}} Your rating is affected by rank inactivity."
 
 msgid "progressionTooltip/rankInactivity/warning"
 msgstr "Play by the end of the day to maintain your rank."
@@ -1586,10 +1619,10 @@ msgid "seasonStatistics/section/statistics/title"
 msgstr "SEASON STATISTICS"
 
 msgid "seasonStatistics/section/statistics/winSeries/additional"
-msgstr "In a Super Platoon: %(additional)s"
+msgstr "In a Platoon: %(additional)s"
 
 msgid "seasonStatistics/section/statistics/winSeries/main"
-msgstr "Win streak\n(solo/Platoon)"
+msgstr "Win Streak\n(Solo)"
 
 msgid "seasonStatistics/section/vehicles/battles"
 msgstr "Battles"
@@ -1937,7 +1970,7 @@ msgid "tournament/viewFull"
 msgstr "View All"
 
 msgid "tournament/visitShop/description/ols"
-msgstr "If the team you chose wins, you will receive a unique golden OLS 2026 badge. Cheer for your favorites!"
+msgstr "If the team you chose wins, you will receive a unique golden OLS 2027 badge. Cheer for your favorites!"
 
 msgid "tournament/visitShop/description/wci"
 msgstr "Show your esports spirit with exclusive themed customization elements and unique tanks!"
@@ -1967,7 +2000,7 @@ msgid "tournamentsEntryPointTooltip/description/wci"
 msgstr "An epic clash is set to unfold at the World of Tanks Championship International in Chongqing, China, where the fiercest teams from around the globe will face off under Onslaught mode rules, all vying for the prestigious title of World Champion. Experience the thrill as legends are born on the battlefield!"
 
 msgid "tournamentsEntryPointTooltip/heading/ols"
-msgstr "OLS Season 7"
+msgstr "OLS Season 8"
 
 msgid "tournamentsEntryPointTooltip/heading/wci"
 msgstr "WCI'26"
@@ -2096,49 +2129,28 @@ msgid "whatsNewView/banner/heading"
 msgstr "Seize the final moments of the Year of the Phoenix!"
 
 msgid "whatsNewView/banner/title/large"
-msgstr "SEASON OF THE AZURE PHOENIX"
+msgstr "SEASON OF THE CRIMSON PHOENIX"
 
 msgid "whatsNewView/banner/title/small"
 msgstr "ONSLAUGHT. WHAT'S NEW?"
 
 msgid "whatsNewView/button/ok"
-msgstr "Unleash your Flames!"
-
-msgid "whatsNewView/drawConditions/description"
-msgstr "When the timer expires and no team has achieved a clear victory, the battle outcome is decided by tiebreakers in this order: surviving vehicles, damage dealt, and the first vehicle defeated. If no damage is dealt by either team, the battle is declared a draw."
-
-msgid "whatsNewView/drawConditions/heading"
-msgstr "Draw conditions updated {{tag}}"
+msgstr "Ignite this season!"
 
 msgid "whatsNewView/mapChanges/heading"
 msgstr "Maps"
 
-msgid "whatsNewView/newLTRoles/description"
-msgstr "Version 2.4 introduces new light tank roles and a rebalance of vehicle characteristics. Try them in battle!"
-
-msgid "whatsNewView/newLTRoles/heading"
-msgstr "New roles for light tanks {{tag}}"
-
-msgid "whatsNewView/nightMaps/description"
-msgstr "Fresh gameplay on familiar maps. Changes include night conditions, new Observation Posts, new POI locations, and modified spotting mechanics. All of this reshapes the flow of battle, making awareness, timing, and tactical movement matter more than ever."
-
-msgid "whatsNewView/nightMaps/heading"
-msgstr "Night maps are here! {{tag}}"
-
-msgid "whatsNewView/noSuperPlatoons/description"
-msgstr "Due to low player population in battles, Super Platoons have been disabled. We are working on alternative team-based ways to play Onslaught. In the meantime, 7v7 tournaments are available on a regular basis."
-
-msgid "whatsNewView/noSuperPlatoons/heading"
-msgstr "No more super platoons {{tag}}"
+msgid "whatsNewView/newVehicles/heading"
+msgstr "New Vehicles Available in Onslaught"
 
 msgid "whatsNewView/rentalVehicles/heading"
 msgstr "Rental Vehicles"
 
 msgid "whatsNewView/seasonalBalanceChanges/description"
-msgstr "• Maps: Erlenberg has been removed. POIs on Airfield have been repositioned. Minor tweaks to Pilsen.\n• Vehicles: Vz. 60S Dravec has been removed. New German heavy tank Kampfpanzer 67 has been added."
+msgstr "• Updated abilities balance for these roles: Breakthrough HT, Support HT, Versatile HT, Support MT, Sniper MT, Sniper TD.\n• Updated POI balance for: Observation Post. See exact numbers on the event web page."
 
 msgid "whatsNewView/seasonalBalanceChanges/heading"
-msgstr "Seasonal balance changes {{tag}}"
+msgstr "Seasonal Balance Changes {{tag}}"
 
 msgid "whatsNewView/stamp/removed"
 msgstr "EXCLUDED"
@@ -2166,6 +2178,12 @@ msgstr "Revamped"
 
 msgid "whatsNewView/tag/seasonUpdate"
 msgstr "Seasonal Update"
+
+msgid "whatsNewView/turnOver/description"
+msgstr "Vehicles that have been flipped over will right themselves automatically after a short delay. No more helplessly lying on your side till the end of the match!"
+
+msgid "whatsNewView/turnOver/heading"
+msgstr "Automatic Flip Recovery {{tag}}"
 
 msgid "whatsNewView/watchVideo"
 msgstr "Watch Video"
@@ -2258,7 +2276,7 @@ msgid "yearlyRewards/stageDescription/active"
 msgstr "Active stage"
 
 msgid "yearlyStatistics/battles"
-msgstr "Battles (Solo/Platoon)"
+msgstr "Battles (Solo)"
 
 msgid "yearlyStatistics/generationOfStatistics"
 msgstr "Calculating Season statistics..."
@@ -2276,13 +2294,13 @@ msgid "yearlyStatistics/rating"
 msgstr "Rating Points"
 
 msgid "yearlyStatistics/seasonDate/0"
-msgstr "Fall 2025"
+msgstr "Fall 2026"
 
 msgid "yearlyStatistics/seasonDate/1"
-msgstr "Winter 2026"
+msgstr "Winter 2027"
 
 msgid "yearlyStatistics/seasonDate/2"
-msgstr "Spring 2026"
+msgstr "Spring 2027"
 
 msgid "yearlyStatistics/seasonDateInterval"
 msgstr "%(start)s–%(end)s"
@@ -2303,7 +2321,7 @@ msgid "yearlyStatistics/seasonStatus/end"
 msgstr "Finished"
 
 msgid "yearlyStatistics/superPlatoonBattles"
-msgstr "Battles (Super Platoon)"
+msgstr "Battles (Platoon)"
 
 msgid "yearlyStatistics/wins"
 msgstr "Victory Rate"

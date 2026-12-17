@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import viewitems
 import BigWorld, WWISE
 from CurrentVehicle import g_currentVehicle
 from adisp import adisp_process
@@ -207,7 +209,7 @@ class ProgressiveItemsUpgradeView(ViewImpl):
         self.__resetItemNovelty()
         vehicle = self.__vehicle
         modifiedOutfits = {}
-        for season, components in self.__itemsInNeedToUpgrade.iteritems():
+        for season, components in viewitems(self.__itemsInNeedToUpgrade):
             for component in components:
                 component.progressionLevel = 0
 
@@ -215,7 +217,7 @@ class ProgressiveItemsUpgradeView(ViewImpl):
             if outfit is not None:
                 modifiedOutfits.update({season: (outfit.copy())})
 
-        yield OutfitApplier(vehicle, [(outfit, season) for season, outfit in modifiedOutfits.iteritems()]).request()
+        yield OutfitApplier(vehicle, [(outfit, season) for season, outfit in viewitems(modifiedOutfits)]).request()
         return
 
     def __resetItemNovelty(self):

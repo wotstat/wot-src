@@ -9,7 +9,9 @@ if typing.TYPE_CHECKING:
     from frameworks.wulf import PyResAccessor
 _TEXT_PATH_PREFIX = b'open_bundle_lobby_{}'
 _IMAGES_PATH_PREFIX = b'open_bundle.gui.maps.icons.bundles.{}'
+_VIDEOS_PATH_PREFIX = b'open_bundle.{}'
 _DEFAULT_BUNDLE_TYPE = b'default'
+_BANNER_RESOURCE_PATH = (b'hangarEventBanners', b'event', OPEN_BUNDLE_ENTRY_POINT_NAME)
 
 @dependency.replace_none_kwargs(openBundle=IOpenBundleController)
 def getTextResource(bundleID, path, openBundle=None):
@@ -28,12 +30,20 @@ def getDefaultTextResource(path):
 def getBannerImagesPath(bundleID, openBundle=None):
     bundle = openBundle.config.getBundle(bundleID)
     if bundle.type:
-        bannerPath = [
-         b'hangarEventBanners', b'event', OPEN_BUNDLE_ENTRY_POINT_NAME]
         customImages = R.images.open_bundle.gui.maps.icons.bundles.dyn(bundle.type)
-        if _getResourceFromPath(customImages, bannerPath).isValid():
+        if _getResourceFromPath(customImages, _BANNER_RESOURCE_PATH).isValid():
             return _IMAGES_PATH_PREFIX.format(bundle.type)
     return _IMAGES_PATH_PREFIX.format(_DEFAULT_BUNDLE_TYPE)
+
+
+@dependency.replace_none_kwargs(openBundle=IOpenBundleController)
+def getBannerVideosPath(bundleID, openBundle=None):
+    bundle = openBundle.config.getBundle(bundleID)
+    if bundle.type:
+        customVideos = R.videos.open_bundle.dyn(bundle.type)
+        if _getResourceFromPath(customVideos, _BANNER_RESOURCE_PATH).isValid():
+            return _VIDEOS_PATH_PREFIX.format(bundle.type)
+    return b''
 
 
 def _getResourceFromPath(resource, path):

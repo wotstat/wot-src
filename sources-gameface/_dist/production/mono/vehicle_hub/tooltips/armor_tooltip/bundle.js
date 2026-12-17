@@ -1,32 +1,32 @@
 import { r as e } from "../../chunks/rolldown-runtime.js";
 import {
-  $n as a,
-  In as s,
-  Mt as r,
+  Bn as a,
+  It as r,
+  Lt as s,
   Nt as t,
-  Xn as c,
-  cn as l,
-  ct as o,
+  Un as c,
+  er as l,
+  fn as o,
   h as i,
-  kt as m,
-  ot as d,
-  zn as n,
+  ht as m,
+  lt as d,
+  rr as n,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
 import { r as p, t as _ } from "../../chunks/armor_model.js";
 import { t as u } from "../../chunks/vendor.js";
-var v = e(c(), 1),
+var v = e(l(), 1),
   N = e(i(), 1),
   x = "ArmorLayer_94179689",
   j = "ArmorLayer_layer_5ad9db4",
   A = "ArmorLayer_armor_9a7e5b0",
-  f = l(),
-  h = a.resolve("strings"),
+  f = e(o(), 1),
+  h = n.resolve("strings"),
   y = (0, v.memo)(function ({
     layerName: e,
     nominalArmor: a,
-    color: s,
-    count: r,
+    color: r,
+    count: s,
     reductionFactor: t,
     selectedMode: c,
     classNames: l,
@@ -40,10 +40,10 @@ var v = e(c(), 1),
             })
           : "",
       m =
-        r > 1
+        s > 1
           ? h.readOrEmpty("armor_inspector.tooltip.armor.layer.multiple")
           : h.readOrEmpty("armor_inspector.tooltip.armor.layer.single"),
-      n = c === p.NOMINAL ? { color: s } : { filter: "none" };
+      n = c === p.NOMINAL ? { color: r } : { filter: "none" };
     return (0, f.jsx)("div", {
       className: (0, N.default)(x, l?.base),
       style: n,
@@ -60,12 +60,12 @@ var v = e(c(), 1),
             },
           }),
           part: (0, f.jsx)("div", { children: o }),
-          count: r,
+          count: s,
         },
       }),
     });
   }),
-  [g, E] = t()(({ observableModel: e }) => {
+  [g, E] = s()(({ observableModel: e }) => {
     const a = {
         ...e.primitives(["selectedMode", "dccType", "dccValue", "dccColor"]),
         armorLayers: e.arrayClone("armorLayers"),
@@ -76,12 +76,12 @@ var v = e(c(), 1),
       ),
       c = r(() => a.armorLayers.get()[0]?.impactAngle ?? 0);
     return { ...a, computes: { totalNominalArmor: s, totalEffectiveArmor: t, impactAngle: c } };
-  }, s),
+  }, a),
   O = "App_4ddf07be",
   b = "App_content_99d3405e",
   T = "App_section_8d81c223",
-  M = "App_section__nominal_multiple_ccfcd1c9",
-  L = "App_section__angle_0",
+  L = "App_section__nominal_multiple_ccfcd1c9",
+  M = "App_section__angle_0",
   C = "App_section__effective_1febaf50",
   I = "App_section__dcc_4ee5cb89",
   R = "App_section__dcc_no_damage_369f0583",
@@ -91,21 +91,21 @@ var v = e(c(), 1),
   P = "App_image__effective_64e0c709",
   F = "App_image__dcc_7a228b6",
   V = "App_image__no_damage_4a0ce0c5",
-  D = "App_image__ricochet_d9df22db",
-  G = "App_info_c3da088b",
-  H = "App_value_a6176592",
-  z = "App_value__angle_af94c4a7",
-  B = "App_value__dcc_filter_ece5f858",
-  X = "App_value__dcc_e69021c4",
-  q = "App_calculations_f78ad647",
+  B = "App_image__ricochet_d9df22db",
+  D = "App_info_c3da088b",
+  G = "App_value_a6176592",
+  H = "App_value__angle_af94c4a7",
+  U = "App_value__dcc_filter_ece5f858",
+  q = "App_value__dcc_e69021c4",
+  z = "App_calculations_f78ad647",
   J = "App_majorValue_cb0d7c5",
   K = "App_divider_9b66e1ca",
   Q = "App_dividerImage_94ed318e",
   S = "App_layers_ee23ccfe",
-  U = "App_layer_ec0b9703",
-  W = "App_separator_44573a34",
+  W = "App_layer_ec0b9703",
+  X = "App_separator_44573a34",
   Y = "App_line_9b60d064",
-  Z = a.resolve("strings");
+  Z = n.resolve("strings");
 function ee(e) {
   return e === _.RICOCHET
     ? Z.readOrEmpty("armor_inspector.tooltip.dcc.ricochet")
@@ -113,11 +113,11 @@ function ee(e) {
       ? Z.readOrEmpty("armor_inspector.tooltip.dcc.no_damage")
       : Z.readOrEmpty("armor_inspector.tooltip.dcc.penetration");
 }
-var ae = o(function () {
+var ae = m(function () {
   const { model: e } = E(),
     a = (0, v.useRef)(null);
   ((e, a) => {
-    const s = (0, v.useCallback)(
+    const r = (0, v.useCallback)(
       (e) => {
         a && e.width > 0 && e.height > 0 && a(e.width, e.height);
       },
@@ -126,26 +126,26 @@ var ae = o(function () {
     (0, v.useEffect)(() => {
       const a = e.current;
       if (!a) return;
-      const r = new u((e) => {
-        s(a.getBoundingClientRect());
+      const s = new u((e) => {
+        r(a.getBoundingClientRect());
       });
       return (
-        r.observe(a),
+        s.observe(a),
         () => {
-          r.disconnect();
+          s.disconnect();
         }
       );
-    }, [s, e]);
-  })(a, n);
-  const s = e.armorLayers.get(),
-    r = s.length,
+    }, [r, e]);
+  })(a, c);
+  const r = e.armorLayers.get(),
+    s = r.length,
     t = e.computes.impactAngle(),
-    c = e.computes.totalNominalArmor(),
-    l = e.computes.totalEffectiveArmor(),
-    o = l - c,
-    i = r > 1,
-    m = s[0];
-  if (!m) return;
+    l = e.computes.totalNominalArmor(),
+    o = e.computes.totalEffectiveArmor(),
+    i = o - l,
+    m = s > 1,
+    n = r[0];
+  if (!n) return;
   const x = e.dccValue.get(),
     j = e.dccType.get(),
     A = e.selectedMode.get(),
@@ -157,27 +157,27 @@ var ae = o(function () {
       className: b,
       children: [
         (0, f.jsxs)("div", {
-          className: (0, N.default)(T, i && M),
+          className: (0, N.default)(T, m && L),
           children: [
             (0, f.jsx)("div", { className: (0, N.default)(k, $) }),
-            i
+            m
               ? (0, f.jsxs)("div", {
-                  className: G,
+                  className: D,
                   children: [
                     (0, f.jsx)(d, {
-                      className: H,
+                      className: G,
                       text: Z.readOrEmpty("armor_inspector.tooltip.armor.value"),
-                      params: { value: (0, f.jsx)("span", { className: J, children: c }) },
+                      params: { value: (0, f.jsx)("span", { className: J, children: l }) },
                     }),
                     (0, f.jsxs)("div", {
                       className: S,
                       children: [
-                        (0, f.jsx)("div", { className: W }),
-                        s.map((e, a) =>
+                        (0, f.jsx)("div", { className: X }),
+                        r.map((e, a) =>
                           (0, f.jsxs)(
                             "div",
                             {
-                              className: U,
+                              className: W,
                               children: [
                                 (0, f.jsx)("div", { className: Y }),
                                 (0, f.jsx)(y, { ...e, selectedMode: A }),
@@ -191,10 +191,10 @@ var ae = o(function () {
                   ],
                 })
               : (0, f.jsx)("div", {
-                  className: G,
+                  className: D,
                   children: (0, f.jsx)(y, {
-                    ...m,
-                    classNames: { base: H, value: J },
+                    ...n,
+                    classNames: { base: G, value: J },
                     selectedMode: A,
                   }),
                 }),
@@ -202,21 +202,21 @@ var ae = o(function () {
         }),
         (0, f.jsx)("div", { className: K, children: (0, f.jsx)("div", { className: Q }) }),
         (0, f.jsxs)("div", {
-          className: (0, N.default)(T, L),
+          className: (0, N.default)(T, M),
           children: [
             (0, f.jsx)("div", { className: (0, N.default)(k, w) }),
             (0, f.jsxs)("div", {
-              className: G,
+              className: D,
               children: [
                 (0, f.jsx)(d, {
-                  className: (0, N.default)(H, z),
+                  className: (0, N.default)(G, H),
                   text: Z.readOrEmpty("armor_inspector.tooltip.angle.value"),
                   params: { value: (0, f.jsx)("span", { className: J, children: t }) },
                 }),
                 (0, f.jsx)(d, {
-                  className: q,
+                  className: z,
                   text: Z.readOrEmpty("armor_inspector.tooltip.armor.value"),
-                  params: { value: `+${o}` },
+                  params: { value: `+${i}` },
                 }),
               ],
             }),
@@ -228,17 +228,17 @@ var ae = o(function () {
           children: [
             (0, f.jsx)("div", { className: (0, N.default)(k, P) }),
             (0, f.jsxs)("div", {
-              className: G,
+              className: D,
               children: [
                 (0, f.jsx)(d, {
-                  className: H,
+                  className: G,
                   text: Z.readOrEmpty("armor_inspector.tooltip.armor.value"),
-                  params: { value: (0, f.jsx)("span", { className: J, children: l }) },
+                  params: { value: (0, f.jsx)("span", { className: J, children: o }) },
                 }),
                 (0, f.jsx)(d, {
-                  className: q,
+                  className: z,
                   text: Z.readOrEmpty("armor_inspector.tooltip.armor.value"),
-                  params: { value: `(${c} + ${o})` },
+                  params: { value: `(${l} + ${i})` },
                 }),
               ],
             }),
@@ -253,21 +253,21 @@ var ae = o(function () {
                 k,
                 j === _.PENETRATION && F,
                 j === _.NO_DAMAGE && V,
-                j === _.RICOCHET && D,
+                j === _.RICOCHET && B,
               ),
             }),
             (0, f.jsxs)("div", {
-              className: G,
+              className: D,
               children: [
                 j === _.PENETRATION &&
                   (0, f.jsx)(d, {
-                    className: (0, N.default)(H, B),
+                    className: (0, N.default)(G, U),
                     style: h,
                     text: Z.readOrEmpty("armor_inspector.tooltip.dcc.percent"),
                     params: { value: (0, f.jsx)("span", { className: J, style: h, children: x }) },
                   }),
                 (0, f.jsx)("div", {
-                  className: (0, N.default)(H, X, B),
+                  className: (0, N.default)(G, q, U),
                   style: h,
                   children: ee(j),
                 }),
@@ -279,4 +279,4 @@ var ae = o(function () {
     }),
   });
 });
-m((0, f.jsx)(g, { children: (0, f.jsx)(ae, {}) }));
+t((0, f.jsx)(g, { children: (0, f.jsx)(ae, {}) }));

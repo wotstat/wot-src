@@ -53,6 +53,8 @@ package net.wg.gui.battle.components.stats.playersPanel.list
       
       private var _currentPlayerIsAnonymized:Boolean = false;
       
+      private var _currentPlayerIsInClan:Boolean = false;
+      
       private var _toolTipString:String = null;
       
       private var _dogTag:DogtagComponent;
@@ -338,9 +340,9 @@ package net.wg.gui.battle.components.stats.playersPanel.list
                this.addItem(_loc2_);
             }
          }
-         if(this._currentPlayerIsAnonymized && Boolean(_loc2_))
+         if(this._currentPlayerIsAnonymized)
          {
-            this.setSquadTooltipInfo(_loc2_.clanAbbrev != Values.EMPTY_STR);
+            this.setSquadTooltipInfo(this._currentPlayerIsInClan);
          }
          this.updatePlayerNameWidth();
          this.updateVehicleData();
@@ -450,6 +452,7 @@ package net.wg.gui.battle.components.stats.playersPanel.list
          this.renderersContainer = null;
          this._toolTipString = null;
          this._currentPlayerIsAnonymized = false;
+         this._currentPlayerIsInClan = false;
          if(Boolean(this._dogTag))
          {
             this._dogTag.dispose();
@@ -544,9 +547,10 @@ package net.wg.gui.battle.components.stats.playersPanel.list
          }
          if(!this._toolTipString && _loc5_.isCurrentPlayer && param1.isAnonymized)
          {
+            this._currentPlayerIsInClan = param1.clanAbbrev != Values.EMPTY_STR;
             _loc2_.addEventListener(MouseEvent.MOUSE_OVER,this.onHitMouseOverHandler);
             _loc2_.addEventListener(MouseEvent.MOUSE_OUT,this.onHitMouseOutHandler);
-            this.makeTooltipString(param1.playerFakeName,param1.clanAbbrev != Values.EMPTY_STR);
+            this.makeTooltipString(param1.playerFakeName,this._currentPlayerIsInClan);
             this._currentPlayerIsAnonymized = true;
          }
       }

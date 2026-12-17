@@ -871,6 +871,7 @@ class QUESTS(object):
     DETAILS_DOSSIER_PATTONVALLEY = b'#quests:details/dossier/pattonValley'
     DETAILS_DOSSIER_RANDOM_XP = b'#quests:details/dossier/random/xp'
     DETAILS_DOSSIER_RANDOM_MAXXP = b'#quests:details/dossier/random/maxXP'
+    DETAILS_DOSSIER_RANDOM_BATTLESCOUNT = b'#quests:details/dossier/random/battlesCount'
     DETAILS_DOSSIER_RANDOM_WINS = b'#quests:details/dossier/random/wins'
     DETAILS_DOSSIER_RANDOM_LOSSES = b'#quests:details/dossier/random/losses'
     DETAILS_DOSSIER_RANDOM_SURVIVEDBATTLES = b'#quests:details/dossier/random/survivedBattles'
@@ -2117,6 +2118,7 @@ class QUESTS(object):
     DETAILS_DOSSIER_ALL_ENUM = (
      DETAILS_DOSSIER_RANDOM_XP,
      DETAILS_DOSSIER_RANDOM_MAXXP,
+     DETAILS_DOSSIER_RANDOM_BATTLESCOUNT,
      DETAILS_DOSSIER_RANDOM_WINS,
      DETAILS_DOSSIER_RANDOM_LOSSES,
      DETAILS_DOSSIER_RANDOM_SURVIVEDBATTLES,

@@ -12502,6 +12502,9 @@ function resize$1(e, t, n = "px") {
 function getScale$2() {
   return viewEnv.getScale();
 }
+function pxToRem$1(e) {
+  return viewEnv.pxToRem(e);
+}
 function remToPx$1(e) {
   return viewEnv.remToPx(e);
 }
@@ -25435,53 +25438,14 @@ var convertNbsp = (e) => e.replace(/&nbsp;/g, " "),
               ),
             ),
         }),
-  base$1 = "Tooltip_6d997cee",
-  decorator = "Tooltip_decorator_b3486d4e",
-  tooltip_module_default = { base: base$1, decorator: decorator },
-  Base = defineStyledComponent("Base", tooltip_module_default.base),
-  Decorator = defineStyledComponent("Decorator", tooltip_module_default.decorator),
-  Tooltip = (0, import_react.forwardRef)(function ({ children: e, ...t }, n) {
-    const r = (0, import_react.useRef)(null);
-    return (
-      (0, import_react.useLayoutEffect)(() => {
-        const e = getSize$2("rem");
-        ((document.body.style.width = `${e.width}rem`),
-          (document.body.style.height = `${e.height}rem`));
-      }, []),
-      useRefResizeObserver(r, (e) => {
-        const t = e.target;
-        if (!(t instanceof HTMLElement)) return;
-        const n = t.scrollWidth,
-          r = t.scrollHeight;
-        (resize$1(n, r),
-          (document.body.style.width = `${n}px`),
-          (document.body.style.height = `${r}px`));
-        const a = window.getComputedStyle(t);
-        setSidePaddingsRem$1({
-          top: parseInt(a.getPropertyValue("padding-top"), 10),
-          left: parseInt(a.getPropertyValue("padding-left"), 10),
-          right: parseInt(a.getPropertyValue("padding-right"), 10),
-          bottom: parseInt(a.getPropertyValue("padding-bottom"), 10),
-        });
-      }),
-      (0, import_jsx_runtime.jsx)(Base, {
-        ...t,
-        ref: function (e) {
-          ((r.current = e), "function" == typeof n ? n(e) : n && (n.current = e));
-        },
-        children: e,
-      })
-    );
-  });
-Tooltip.Decorator = Decorator;
-var base = "CloseButton_7488a1b8",
+  base$1 = "CloseButton_7488a1b8",
   base__medium = "CloseButton_base__medium_97d04067",
   base__small = "CloseButton_base__small_c1b29bae",
   base__extraSmall = "CloseButton_base__extraSmall_f52764c1",
   base__x96x96 = "CloseButton_base__x96x96_8157b84d",
   base__x32x32 = "CloseButton_base__x32x32_6466ea31",
   close_button_module_default = {
-    base: base,
+    base: base$1,
     base__medium: base__medium,
     base__small: base__small,
     base__extraSmall: base__extraSmall,
@@ -25517,6 +25481,46 @@ function CloseButton({
   });
 }
 CloseButton.size = sizes;
+var base = "Tooltip_6d997cee",
+  decorator = "Tooltip_decorator_b3486d4e",
+  tooltip_module_default = { base: base, decorator: decorator },
+  Base = defineStyledComponent("Base", tooltip_module_default.base),
+  Decorator = defineStyledComponent("Decorator", tooltip_module_default.decorator),
+  Tooltip = (0, import_react.forwardRef)(function ({ children: e, ...t }, n) {
+    const r = (0, import_react.useRef)(null);
+    return (
+      (0, import_react.useLayoutEffect)(() => {
+        const e = getSize$2("rem");
+        ((document.body.style.width = `${e.width}rem`),
+          (document.body.style.height = `${e.height}rem`));
+      }, []),
+      useRefResizeObserver(r, (e) => {
+        const t = e.target;
+        if (!(t instanceof HTMLElement)) return;
+        const n = t.getBoundingClientRect(),
+          r = Math.ceil(pxToRem$1(Math.max(t.scrollWidth, n.width))),
+          a = Math.ceil(pxToRem$1(Math.max(t.scrollHeight, n.height)));
+        (resize$1(r, a, "rem"),
+          (document.body.style.width = `${r}rem`),
+          (document.body.style.height = `${a}rem`));
+        const o = window.getComputedStyle(t);
+        setSidePaddingsRem$1({
+          top: parseInt(o.getPropertyValue("padding-top"), 10),
+          left: parseInt(o.getPropertyValue("padding-left"), 10),
+          right: parseInt(o.getPropertyValue("padding-right"), 10),
+          bottom: parseInt(o.getPropertyValue("padding-bottom"), 10),
+        });
+      }),
+      (0, import_jsx_runtime.jsx)(Base, {
+        ...t,
+        ref: function (e) {
+          ((r.current = e), "function" == typeof n ? n(e) : n && (n.current = e));
+        },
+        children: e,
+      })
+    );
+  });
+Tooltip.Decorator = Decorator;
 export {
   convertNbsp$1 as $,
   useKeydownListener as A,
@@ -25561,7 +25565,7 @@ export {
   useScaleState as k,
   useVerticalScroll as l,
   Tooltip$1 as m,
-  Tooltip as n,
+  CloseButton as n,
   clsx as nt,
   Base$2 as o,
   Image$1 as p,
@@ -25569,7 +25573,7 @@ export {
   FormatText as r,
   require_react_dom as rt,
   Area as s,
-  CloseButton as t,
+  Tooltip as t,
   toUpperCase as tt,
   useScrollBounding as u,
   getRewardTooltipConfig as v,

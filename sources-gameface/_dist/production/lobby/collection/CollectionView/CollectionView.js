@@ -3118,6 +3118,7 @@
                   "div",
                   {
                     className: g()($e.base, t && $e.base__firstAnimation, $e[`base__${He(l, d)}`]),
+                    style: { backgroundColor: c },
                   },
                   a().createElement("div", {
                     className: $e.bg,

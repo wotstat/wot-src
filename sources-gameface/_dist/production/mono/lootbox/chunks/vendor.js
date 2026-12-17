@@ -1,5 +1,5 @@
 import { r as t, t as e } from "./rolldown-runtime.js";
-import { Ht as n } from "./lib.js";
+import { Kt as n } from "./lib.js";
 var i = function () {
   return (
     (i =
@@ -366,8 +366,8 @@ function J(t, e, n) {
 var U = L.Start,
   q = L.Stop,
   $ = L.Raise,
-  H = L.Send,
-  X = L.Cancel,
+  X = L.Send,
+  H = L.Cancel,
   G = L.NullEvent,
   K = L.Assign,
   Q = (L.After, L.DoneState, L.Log),
@@ -414,7 +414,7 @@ function ut(t) {
 function ht(t, e) {
   return {
     to: e ? e.to : void 0,
-    type: H,
+    type: X,
     event: j(t) ? t : R(t),
     delay: e ? e.delay : void 0,
     id: e && void 0 !== e.id ? e.id : j(t) ? t.name : l(t),
@@ -478,7 +478,7 @@ function pt(t, e, n, r, o, c) {
           switch (n.type) {
             case $:
               return { type: $, _event: M(n.event) };
-            case H:
+            case X:
               var u = (function (t, e, n, r) {
                 var o,
                   a = { _event: n },
@@ -1207,7 +1207,7 @@ var It = "",
               (r = t.id),
               (o = r ? "#".concat(r) : ""),
               "".concat(L.After, "(").concat(i, ")").concat(o));
-          return (t.onEntry.push(ht(a, { delay: e })), t.onExit.push({ type: X, sendId: a }), a);
+          return (t.onEntry.push(ht(a, { delay: e })), t.onExit.push({ type: H, sendId: a }), a);
         };
         return (
           P(e)
@@ -1630,7 +1630,7 @@ var It = "",
           E = b[1],
           T = a(
             N(_, function (t) {
-              return t.type === $ || (t.type === H && t.to === I.Internal);
+              return t.type === $ || (t.type === X && t.to === I.Internal);
             }),
             2,
           ),
@@ -2172,10 +2172,10 @@ var Ft = { deferEvents: !1 },
   $t = function (t, e) {
     return (Jt.set(t, e), t);
   },
-  Ht = function (t) {
+  Xt = function (t) {
     return Jt.get(t);
   },
-  Xt = function (t) {
+  Ht = function (t) {
     Jt.delete(t);
   };
 function Gt() {
@@ -2306,7 +2306,7 @@ var Zt = (function () {
           a = o
             ? r.parent
             : V(e)
-              ? r.children.get(e) || Ht(e)
+              ? r.children.get(e) || Xt(e)
               : (n = e) && "function" == typeof n.send
                 ? e
                 : void 0;
@@ -2636,7 +2636,7 @@ var Zt = (function () {
         this.scheduler.clear(),
         (this.initialized = !1),
         (this.status = Wt.Stopped),
-        Xt(this.sessionId),
+        Ht(this.sessionId),
         this
       );
     }),
@@ -2774,12 +2774,12 @@ var Zt = (function () {
           throw (this.parent && this.parent.send({ type: "xstate.error", data: x }), x);
         }
       switch (t.type) {
-        case H:
+        case X:
           var s = t;
           if ("number" == typeof s.delay) return void this.defer(s);
           s.to ? this.sendTo(s._event, s.to) : this.send(s._event);
           break;
-        case X:
+        case H:
           this.cancel(t.sendId);
           break;
         case U:

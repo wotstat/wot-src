@@ -674,6 +674,12 @@ class MENU(object):
     TANK_PARAMS_HEATINGPERSHOT = b'#menu:tank_params/heatingPerShot'
     TANK_PARAMS_OVERHEATDURATION = b'#menu:tank_params/overheatDuration'
     TANK_PARAMS_TIMETOOVERHEAT = b'#menu:tank_params/timeToOverheat'
+    TANK_PARAMS_SELFHPRECOVERYABILITYUSESPERBATTLE = b'#menu:tank_params/selfHPRecoveryAbilityUsesPerBattle'
+    TANK_PARAMS_SELFHPRECOVERYPOINTRESTORE = b'#menu:tank_params/selfHPRecoveryPointRestore'
+    TANK_PARAMS_SELFHPRECOVERYUPTIME = b'#menu:tank_params/selfHPRecoveryUptime'
+    TANK_PARAMS_SELFHPRECOVERYCOOLDOWN = b'#menu:tank_params/selfHPRecoveryCooldown'
+    TANK_PARAMS_SELFHPRECOVERYGUNTRAVERSESPEED = b'#menu:tank_params/selfHPRecoveryGunTraverseSpeed'
+    TANK_PARAMS_SELFHPRECOVERYGUNLOADINGTIME = b'#menu:tank_params/selfHPRecoveryGunLoadingTime'
     TANK_PARAMS_PROPELLANTPRELIMITDAMAGEBONUS = b'#menu:tank_params/propellantPreLimitDamageBonus'
     TANK_PARAMS_PROPELLANTPOSTLIMITDAMAGESPIKE = b'#menu:tank_params/propellantPostLimitDamageSpike'
     TANK_PARAMS_PROPELLANTPOSTLIMITDAMAGEBONUS = b'#menu:tank_params/propellantPostLimitDamageBonus'
@@ -750,6 +756,17 @@ class MENU(object):
     TANK_PARAMS_BUSTLEFEEDSWITCHINGTOEASMMODE = b'#menu:tank_params/bustleFeedSwitchingToEASMMode'
     TANK_PARAMS_BUSTLEFEEDSWITCHINGTOSTANDARDMODE = b'#menu:tank_params/bustleFeedSwitchingToStandardMode'
     TANK_PARAMS_BUSTLEFEEDMAXSPEED = b'#menu:tank_params/bustleFeedMaxSpeed'
+    TANK_PARAMS_MENACINGGAZEAVERAGEDAMAGE = b'#menu:tank_params/menacingGazeAverageDamage'
+    TANK_PARAMS_MENACINGGAZEDISPERSION = b'#menu:tank_params/menacingGazeDispersion'
+    TANK_PARAMS_MENACINGGAZEAVERAGEDAMAGEPERLEVEL = b'#menu:tank_params/menacingGazeAverageDamagePerLevel'
+    TANK_PARAMS_MENACINGGAZEDISPERSIONPERLEVEL = b'#menu:tank_params/menacingGazeDispersionPerLevel'
+    TANK_PARAMS_MENACINGGAZEMAXIMUMLEVEL = b'#menu:tank_params/menacingGazeMaximumLevel'
+    TANK_PARAMS_MENACINGGAZELEVELPERHIT = b'#menu:tank_params/menacingGazeLevelPerHit'
+    TANK_PARAMS_MENACINGGAZEABILITYDURATION = b'#menu:tank_params/menacingGazeAbilityDuration'
+    TANK_PARAMS_MENACINGGAZEABILITYCOOLDOWN = b'#menu:tank_params/menacingGazeAbilityCooldown'
+    TANK_PARAMS_MENACINGGAZELEVELOBTAINTIME = b'#menu:tank_params/menacingGazeLevelObtainTime'
+    TANK_PARAMS_MENACINGGAZELEVELDECREASETIME = b'#menu:tank_params/menacingGazeLevelDecreaseTime'
+    TANK_PARAMS_MENACINGGAZELEVELDECREASEDELAY = b'#menu:tank_params/menacingGazeLevelDecreaseDelay'
     TANK_PARAMS_SIGHTPOINTERDEPLOYTIME = b'#menu:tank_params/sightPointerDeployTime'
     TANK_PARAMS_SIGHTPOINTERRELOADTIME = b'#menu:tank_params/sightPointerReloadTime'
     TANK_PARAMS_SIGHTPOINTERDURATION = b'#menu:tank_params/sightPointerDuration'
@@ -762,6 +779,22 @@ class MENU(object):
     TANK_PARAMS_SIGHTPOINTERCONSEALMENTMOVING = b'#menu:tank_params/sightPointerConsealmentMoving'
     TANK_PARAMS_COMBATTHROTTLEDURATION = b'#menu:tank_params/combatThrottleDuration'
     TANK_PARAMS_COMBATTHROTTLECOOLDOWN = b'#menu:tank_params/combatThrottleCooldown'
+    TANK_PARAMS_MOBILITYRAMMINGINITIALCHARGE = b'#menu:tank_params/mobilityRammingInitialCharge'
+    TANK_PARAMS_MOBILITYRAMMINGTIMETOFULLCHARGE = b'#menu:tank_params/mobilityRammingTimeToFullCharge'
+    TANK_PARAMS_MOBILITYRAMMINGCHARGEPERHIT = b'#menu:tank_params/mobilityRammingChargePerHit'
+    TANK_PARAMS_MOBILITYRAMMINGCHARGEPERPENETRATION = b'#menu:tank_params/mobilityRammingChargePerPenetration'
+    TANK_PARAMS_MOBILITYRAMMINGDURATION = b'#menu:tank_params/mobilityRammingDuration'
+    TANK_PARAMS_MOBILITYRAMMINGTOPSPEED = b'#menu:tank_params/mobilityRammingTopSpeed'
+    TANK_PARAMS_MOBILITYRAMMINGREVERSESPEED = b'#menu:tank_params/mobilityRammingReverseSpeed'
+    TANK_PARAMS_MOBILITYRAMMINGENGINEPOWER = b'#menu:tank_params/mobilityRammingEnginePower'
+    TANK_PARAMS_MOBILITYRAMMINGTRAVERSESPEED = b'#menu:tank_params/mobilityRammingTraverseSpeed'
+    TANK_PARAMS_MOBILITYRAMMINGDAMAGEABSORPTION = b'#menu:tank_params/mobilityRammingDamageAbsorption'
+    TANK_PARAMS_MOBILITYRAMMINGEFFECTDURATION = b'#menu:tank_params/mobilityRammingEffectDuration'
+    TANK_PARAMS_MOBILITYRAMMINGEFFECTTOPSPEED = b'#menu:tank_params/mobilityRammingEffectTopSpeed'
+    TANK_PARAMS_MOBILITYRAMMINGEFFECTREVERSESPEED = b'#menu:tank_params/mobilityRammingEffectReverseSpeed'
+    TANK_PARAMS_MOBILITYRAMMINGEFFECTENGINEPOWER = b'#menu:tank_params/mobilityRammingEffectEnginePower'
+    TANK_PARAMS_MOBILITYRAMMINGEFFECTTRAVERSESPEED = b'#menu:tank_params/mobilityRammingEffectTraverseSpeed'
+    TANK_PARAMS_MOBILITYRAMMINGEFFECTGUNRELOAD = b'#menu:tank_params/mobilityRammingEffectGunReload'
     EXTRAPARAMS_HEADER = b'#menu:extraParams/header'
     EXTRAPARAMS_MULTIDESC = b'#menu:extraParams/multiDesc'
     EXTRAPARAMS_DESC = b'#menu:extraParams/desc'
@@ -995,10 +1028,6 @@ class MENU(object):
     HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7SEASONEND_HEADER = b'#menu:headerButtons/fightBtn/tooltip/comp7SeasonEnd/header'
     HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7QUALIFICATIONCALCULATION_HEADER = b'#menu:headerButtons/fightBtn/tooltip/comp7QualificationCalculation/header'
     HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7QUALIFICATIONCALCULATION_BODY = b'#menu:headerButtons/fightBtn/tooltip/comp7QualificationCalculation/body'
-    HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7NOTSET_HEADER = b'#menu:headerButtons/fightBtn/tooltip/comp7NotSet/header'
-    HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7NOTSET_BODY = b'#menu:headerButtons/fightBtn/tooltip/comp7NotSet/body'
-    HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7DISABLED_HEADER = b'#menu:headerButtons/fightBtn/tooltip/comp7Disabled/header'
-    HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7DISABLED_BODY = b'#menu:headerButtons/fightBtn/tooltip/comp7Disabled/body'
     HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7OFFLINE_HEADER = b'#menu:headerButtons/fightBtn/tooltip/comp7Offline/header'
     HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7OFFLINE_BODY = b'#menu:headerButtons/fightBtn/tooltip/comp7Offline/body'
     HEADERBUTTONS_FIGHTBTN_TOOLTIP_COMP7UNSUITABLEVEHICLE_HEADER = b'#menu:headerButtons/fightBtn/tooltip/comp7UnsuitableVehicle/header'
@@ -2366,7 +2395,7 @@ class MENU(object):
     CRYSTALS_INFO_TAB_EARN_LEVEL_TITLE = b'#menu:crystals/info/tab/earn/level/title'
     CRYSTALS_INFO_TAB_EARN_LEVEL_DESCRIPTION = b'#menu:crystals/info/tab/earn/level/description'
     CRYSTALS_INFO_TAB_EARN_LEVEL_DESCRIPTIONCONTENT_LEVEL10AND11 = b'#menu:crystals/info/tab/earn/level/descriptionContent/level10And11'
-    CRYSTALS_INFO_TAB_EARN_LEVEL_DESCRIPTIONCONTENT_LEVEL9 = b'#menu:crystals/info/tab/earn/level/descriptionContent/level9'
+    CRYSTALS_INFO_TAB_EARN_LEVEL_DESCRIPTIONCONTENT_LEVEL9AND10 = b'#menu:crystals/info/tab/earn/level/descriptionContent/level9And10'
     CRYSTALS_INFO_TAB_EARN_LEVEL_MOD_0 = b'#menu:crystals/info/tab/earn/level/mod/0'
     CRYSTALS_INFO_TAB_EARN_MARKER_TITLE = b'#menu:crystals/info/tab/earn/marker/title'
     CRYSTALS_INFO_TAB_EARN_MARKER_DESCRIPTION_1 = b'#menu:crystals/info/tab/earn/marker/description/1'
@@ -2438,7 +2467,9 @@ class MENU(object):
     ROLEEXP_ACTION_DOGROUPSTUN = b'#menu:roleExp/action/doGroupStun'
     ROLEEXP_ACTION_DOINVISASSIST = b'#menu:roleExp/action/doInvisAssist'
     CRYSTALS_INFO_TAB_GET_DESCRIPTION = b'#menu:crystals/info/tab/get/description'
-    CRYSTALS_INFO_TAB_GET_RANDOM = b'#menu:crystals/info/tab/get/random'
+    CRYSTALS_INFO_TAB_GET_DESCRIPTIONCONTENT_RANDOMBATTLES = b'#menu:crystals/info/tab/get/descriptionContent/randomBattles'
+    CRYSTALS_INFO_TAB_GET_LEVELS = b'#menu:crystals/info/tab/get/levels'
+    CRYSTALS_INFO_TAB_GET_VEHICLES = b'#menu:crystals/info/tab/get/vehicles'
     CRYSTALS_INFO_TAB_GET_CARD_CONDITION = b'#menu:crystals/info/tab/get/card/condition'
     CRYSTALS_INFO_TAB_GET_CARD_WIN = b'#menu:crystals/info/tab/get/card/win'
     CRYSTALS_INFO_TAB_GET_CARD_DEFEAT = b'#menu:crystals/info/tab/get/card/defeat'
@@ -3028,6 +3059,12 @@ class MENU(object):
      TANK_PARAMS_HEATINGPERSHOT,
      TANK_PARAMS_OVERHEATDURATION,
      TANK_PARAMS_TIMETOOVERHEAT,
+     TANK_PARAMS_SELFHPRECOVERYABILITYUSESPERBATTLE,
+     TANK_PARAMS_SELFHPRECOVERYPOINTRESTORE,
+     TANK_PARAMS_SELFHPRECOVERYUPTIME,
+     TANK_PARAMS_SELFHPRECOVERYCOOLDOWN,
+     TANK_PARAMS_SELFHPRECOVERYGUNTRAVERSESPEED,
+     TANK_PARAMS_SELFHPRECOVERYGUNLOADINGTIME,
      TANK_PARAMS_PROPELLANTPRELIMITDAMAGEBONUS,
      TANK_PARAMS_PROPELLANTPOSTLIMITDAMAGESPIKE,
      TANK_PARAMS_PROPELLANTPOSTLIMITDAMAGEBONUS,
@@ -3104,6 +3141,17 @@ class MENU(object):
      TANK_PARAMS_BUSTLEFEEDSWITCHINGTOEASMMODE,
      TANK_PARAMS_BUSTLEFEEDSWITCHINGTOSTANDARDMODE,
      TANK_PARAMS_BUSTLEFEEDMAXSPEED,
+     TANK_PARAMS_MENACINGGAZEAVERAGEDAMAGE,
+     TANK_PARAMS_MENACINGGAZEDISPERSION,
+     TANK_PARAMS_MENACINGGAZEAVERAGEDAMAGEPERLEVEL,
+     TANK_PARAMS_MENACINGGAZEDISPERSIONPERLEVEL,
+     TANK_PARAMS_MENACINGGAZEMAXIMUMLEVEL,
+     TANK_PARAMS_MENACINGGAZELEVELPERHIT,
+     TANK_PARAMS_MENACINGGAZEABILITYDURATION,
+     TANK_PARAMS_MENACINGGAZEABILITYCOOLDOWN,
+     TANK_PARAMS_MENACINGGAZELEVELOBTAINTIME,
+     TANK_PARAMS_MENACINGGAZELEVELDECREASETIME,
+     TANK_PARAMS_MENACINGGAZELEVELDECREASEDELAY,
      TANK_PARAMS_SIGHTPOINTERDEPLOYTIME,
      TANK_PARAMS_SIGHTPOINTERRELOADTIME,
      TANK_PARAMS_SIGHTPOINTERDURATION,
@@ -3115,7 +3163,23 @@ class MENU(object):
      TANK_PARAMS_SIGHTPOINTERCONSEALMENTFOLIAGE,
      TANK_PARAMS_SIGHTPOINTERCONSEALMENTMOVING,
      TANK_PARAMS_COMBATTHROTTLEDURATION,
-     TANK_PARAMS_COMBATTHROTTLECOOLDOWN)
+     TANK_PARAMS_COMBATTHROTTLECOOLDOWN,
+     TANK_PARAMS_MOBILITYRAMMINGINITIALCHARGE,
+     TANK_PARAMS_MOBILITYRAMMINGTIMETOFULLCHARGE,
+     TANK_PARAMS_MOBILITYRAMMINGCHARGEPERHIT,
+     TANK_PARAMS_MOBILITYRAMMINGCHARGEPERPENETRATION,
+     TANK_PARAMS_MOBILITYRAMMINGDURATION,
+     TANK_PARAMS_MOBILITYRAMMINGTOPSPEED,
+     TANK_PARAMS_MOBILITYRAMMINGREVERSESPEED,
+     TANK_PARAMS_MOBILITYRAMMINGENGINEPOWER,
+     TANK_PARAMS_MOBILITYRAMMINGTRAVERSESPEED,
+     TANK_PARAMS_MOBILITYRAMMINGDAMAGEABSORPTION,
+     TANK_PARAMS_MOBILITYRAMMINGEFFECTDURATION,
+     TANK_PARAMS_MOBILITYRAMMINGEFFECTTOPSPEED,
+     TANK_PARAMS_MOBILITYRAMMINGEFFECTREVERSESPEED,
+     TANK_PARAMS_MOBILITYRAMMINGEFFECTENGINEPOWER,
+     TANK_PARAMS_MOBILITYRAMMINGEFFECTTRAVERSESPEED,
+     TANK_PARAMS_MOBILITYRAMMINGEFFECTGUNRELOAD)
     BROWSER_CUSTOMTITLE_ENUM = (
      BROWSER_CUSTOMTITLE_FORT_OFFENSIVERESULT,
      BROWSER_CUSTOMTITLE_FORT_CONGRATULATION)

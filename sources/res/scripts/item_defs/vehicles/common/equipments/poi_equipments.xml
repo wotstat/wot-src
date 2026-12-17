@@ -86,7 +86,7 @@
 					<plan>PointsOfInterest/abilities/illuminate_flare_server</plan>
 				</server>
 			</visualScript>
-			<duration>25
+			<duration>20
 				<exports>vse tooltip</exports>
 			</duration>
 			<delay>2
@@ -107,7 +107,7 @@
 			<unSpotDuration>3
 				<exports>vse tooltip</exports>
 			</unSpotDuration>
-			<damageIncomeFactor>1.1
+			<damageIncomeFactor>1.15
 				<exports>vse tooltip</exports>
 			</damageIncomeFactor>
 			<decayPhaseDuration>4.3

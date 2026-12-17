@@ -27164,18 +27164,18 @@ function bw({ active: e, theme: t, size: n, children: r, onActiveChange: o }) {
   );
 }
 ((bw.Switcher = ow),
-  (bw.Tab = function ({ tabId: e, classNames: t, className: n, children: r, ...o }) {
-    const i = Ky();
+  (bw.Tab = function ({ tabId: e, classNames: t, className: n, children: r, overlay: o, ...i }) {
+    const a = Ky();
     return (0, fl.jsxs)(vw, {
       "data-test-id": `${e}Tab`,
-      ...o,
+      ...i,
       tabId: e,
-      theme: i.theme,
-      size: i.size,
-      active: i.active,
+      theme: a.theme,
+      size: a.size,
+      active: a.active,
       className: de(t?.base, n),
       onClick: (t) => {
-        (o.onClick?.(t), i.change(e));
+        (i.onClick?.(t), a.change(e));
       },
       children: [
         (0, fl.jsx)("div", { className: de(aw, t?.background) }),
@@ -27183,6 +27183,7 @@ function bw({ active: e, theme: t, size: n, children: r, onActiveChange: o }) {
         (0, fl.jsx)("div", { className: de(iw, t?.border) }),
         (0, fl.jsx)("div", { className: de(sw, t?.borderImage) }),
         (0, fl.jsx)("div", { className: de(dw, t?.content), children: r }),
+        o,
       ],
     });
   }),
@@ -32046,22 +32047,23 @@ var Tk = "Tooltip_decorator_b3486d4e",
       Ol(r, (e) => {
         const t = e.target;
         if (!(t instanceof HTMLElement)) return;
-        const n = t.scrollWidth,
-          r = t.scrollHeight;
+        const n = t.getBoundingClientRect(),
+          r = Math.ceil(Xe(Math.max(t.scrollWidth, n.width))),
+          o = Math.ceil(Xe(Math.max(t.scrollHeight, n.height)));
         (!(function (e, t, n = "px") {
           "rem" === n ? viewEnv.resizeViewRem(e, t) : viewEnv.resizeViewPx(e, t);
-        })(n, r),
-          (document.body.style.width = `${n}px`),
-          (document.body.style.height = `${r}px`));
-        const o = window.getComputedStyle(t);
-        var i;
-        ((i = {
-          top: parseInt(o.getPropertyValue("padding-top"), 10),
-          left: parseInt(o.getPropertyValue("padding-left"), 10),
-          right: parseInt(o.getPropertyValue("padding-right"), 10),
-          bottom: parseInt(o.getPropertyValue("padding-bottom"), 10),
+        })(r, o, "rem"),
+          (document.body.style.width = `${r}rem`),
+          (document.body.style.height = `${o}rem`));
+        const i = window.getComputedStyle(t);
+        var a;
+        ((a = {
+          top: parseInt(i.getPropertyValue("padding-top"), 10),
+          left: parseInt(i.getPropertyValue("padding-left"), 10),
+          right: parseInt(i.getPropertyValue("padding-right"), 10),
+          bottom: parseInt(i.getPropertyValue("padding-bottom"), 10),
         }),
-          viewEnv.setHitAreaPaddingsRem(i.top, i.right, i.bottom, i.left, 15));
+          viewEnv.setHitAreaPaddingsRem(a.top, a.right, a.bottom, a.left, 15));
       }),
       (0, fl.jsx)(Nk, {
         ...t,

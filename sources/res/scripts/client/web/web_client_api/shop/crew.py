@@ -136,6 +136,10 @@ class _ShopRecruit(_ShopTankman):
         return
 
     @property
+    def vehicleNativeVehType(self):
+        return
+
+    @property
     def iconRank(self):
         return _EMPTY_STR
 

@@ -248,6 +248,7 @@ class BattleReplay(object):
         self.__enableTimeWarp = False
         self.__isChatPlaybackEnabled = True
         self.__warpTime = -1.0
+        self.__warpStartTime = 0.0
         self.__equipmentId = None
         self.__rewind = False
         self.replayTimeout = 0
@@ -773,6 +774,9 @@ class BattleReplay(object):
         if not (self.isPlaying or self.isRecording):
             return
         self.__replayCtrl.playerVehicleID = player.playerVehicleID
+        if self.isRecording and player.arena.period == ARENA_PERIOD.BATTLE:
+            self.resetArenaPeriod()
+            self.__replayCtrl.arenaLength = player.arena.periodEndTime - BigWorld.serverTime()
         self.__replayCtrl.onClientReady()
         if self.isPlaying:
             if not BigWorld.IS_CONSUMER_CLIENT_BUILD:
@@ -793,7 +797,7 @@ class BattleReplay(object):
                             self.bindToVehicleForServerSideReplay(otherVehicles[-1].id)
                         else:
                             self.bindToVehicleForServerSideReplay(self.__lastObservedVehicleID)
-            if not self.isServerSideReplay:
+            if not self.isServerSideReplay and self.isControllingCamera:
                 self.appLoader.attachCursor(settings.APP_NAME_SPACE.SF_BATTLE, flags=GUI_CTRL_MODE_FLAG.CURSOR_ATTACHED)
         if self.isRecording:
             now = datetime.datetime.now()
@@ -814,18 +818,17 @@ class BattleReplay(object):
         arena = player.arena
         vehicleName = vehicleName or BigWorld.entities[player.playerVehicleID].typeDescriptor.name
         vehicleName = vehicleName.replace(b':', b'-')
-        arenaName = arena.arenaType.geometry
-        i = arenaName.find(b'/')
-        if i != -1:
-            arenaName = arenaName[i + 1:]
+        arenaName = arena.arenaType.geometry.rsplit(b'/', 1)[-1]
         gameplayID = player.arenaTypeID >> 16
+        gameplay = ArenaType.getGameplayName(gameplayID) or gameplayID
+        _logger.info(b'BattleReplay.updateArenaInfo: vehicleName=%s, mapName=%s, gameplay=%s', vehicleName, arenaName, str(gameplay))
         arenaInfo = {b'dateTime': (self.__arenaStartTime), 
            b'playerName': (player.name), 
            b'playerID': (self.__playerDatabaseID), 
            b'playerVehicle': vehicleName, 
            b'mapName': arenaName, 
            b'mapDisplayName': (arena.arenaType.name), 
-           b'gameplayID': (ArenaType.getGameplayName(gameplayID) or gameplayID), 
+           b'gameplayID': gameplay, 
            b'vehicles': (self.__getArenaVehiclesInfo()), 
            b'battleType': (arena.bonusType), 
            b'clientVersionFromExe': (BigWorld.wg_getProductVersion()), 
@@ -1260,6 +1263,7 @@ class BattleReplay(object):
     def __timeWarp(self, time):
         if not self.isPlaying or not self.__enableTimeWarp:
             return
+        self.__warpStartTime = self.currentTime
         isRewind = time < self.__replayCtrl.getTimeMark(REPLAY_TIME_MARK_CURRENT_TIME)
         g_replayEvents.callOnTimeWarpStart(isRewind)
         if self.__isFinished:
@@ -1385,6 +1389,9 @@ class BattleReplay(object):
 
     def __cleanupAfterTimeWarp(self):
         self.__warpTime = -1.0
+        if not g_replayEvents.isLastWarpRewind:
+            passedTime = self.currentTime - self.__warpStartTime
+            BigWorld.wg_advanceTracesTime(passedTime)
         self.__enableInGameEffects(0.0 < self.__playbackSpeedModifiers[self.__playbackSpeedIdx] < 8.0)
         mute = not 0.0 < self.__playbackSpeedModifiers[self.__playbackSpeedIdx] < 8.0
         g_replayEvents.onMuteSound(mute)
@@ -1414,6 +1421,10 @@ def isPlaying():
 
 def isRecording():
     return g_replayCtrl is not None and g_replayCtrl.isRecording
+
+
+def isTimeWarpInProgress():
+    return g_replayCtrl is not None and g_replayCtrl.isTimeWarpInProgress
 
 
 def isServerSideReplay():

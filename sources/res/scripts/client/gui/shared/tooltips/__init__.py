@@ -23,6 +23,7 @@ class TOOLTIP_TYPE(CONST_CONTAINER):
     NOT_RECRUITED_TANKMAN = b'notRecruitedTankman'
     SPECIAL_TANKMAN = b'specialTankman'
     SKILL = b'skill'
+    CHALLENGE_ACCESS_TOKEN = b'challengeAccessToken'
     CREW_SKIN = b'crew_skin'
     CREW_BOOK = b'crew_book'
     CREW_BUNDLE = b'crewBundle'

@@ -1005,8 +1005,6 @@ def readEmissionParams(target, xmlCtx, section):
             target.emissionParams.emissionTexture = emissionSection.readString(b'emission_texture')
         if emissionSection.has_key(b'emission_deferred_power'):
             target.emissionParams.emissionDeferredPower = emissionSection.readFloat(b'emission_deferred_power')
-        if emissionSection.has_key(b'emission_forward_power'):
-            target.emissionParams.emissionForwardPower = emissionSection.readFloat(b'emission_forward_power')
     return
 
 

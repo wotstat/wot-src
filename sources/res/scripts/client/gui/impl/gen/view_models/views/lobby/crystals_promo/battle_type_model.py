@@ -1,7 +1,13 @@
+from enum import Enum
 from frameworks.wulf import ViewModel
 from gui.impl.gen import R
 from gui.impl.wrappers.user_list_model import UserListModel
 from gui.impl.gen.view_models.views.lobby.crystals_promo.condition_model import ConditionModel
+
+class battleTypes(Enum):
+    LEVELS = b'levels'
+    VEHICLES = b'vehicles'
+
 
 class BattleTypeModel(ViewModel):
     __slots__ = ()
@@ -25,16 +31,16 @@ class BattleTypeModel(ViewModel):
         self._setResource(1, value)
         return
 
-    def getIcon(self):
-        return self._getResource(2)
+    def getBonusBattleType(self):
+        return battleTypes(self._getString(2))
 
-    def setIcon(self, value):
-        self._setResource(2, value)
+    def setBonusBattleType(self, value):
+        self._setString(2, value.value)
         return
 
     def _initialize(self):
         super(BattleTypeModel, self)._initialize()
         self._addViewModelProperty(b'conditions', UserListModel())
         self._addResourceProperty(b'title', R.invalid())
-        self._addResourceProperty(b'icon', R.invalid())
+        self._addStringProperty(b'bonusBattleType')
         return

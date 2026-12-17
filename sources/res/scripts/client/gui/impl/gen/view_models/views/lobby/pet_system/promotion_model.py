@@ -3,7 +3,7 @@ from frameworks.wulf import Array, ViewModel
 
 class PromoBonus(Enum):
     BONDS = b'bonds'
-    COMBAT = b'combat'
+    TANKXP = b'tankXP'
     CREDITS = b'credits'
     CREW = b'crew'
     EVENTS = b'events'
@@ -13,7 +13,7 @@ class PromoBonus(Enum):
 class PromotionModel(ViewModel):
     __slots__ = (b'onChallengeSelect', b'onPurchaseSelect')
 
-    def __init__(self, properties=4, commands=2):
+    def __init__(self, properties=5, commands=2):
         super(PromotionModel, self).__init__(properties=properties, commands=commands)
         return
 
@@ -49,12 +49,20 @@ class PromotionModel(ViewModel):
         self._setBool(3, value)
         return
 
+    def getPromotionPluginPath(self):
+        return self._getString(4)
+
+    def setPromotionPluginPath(self, value):
+        self._setString(4, value)
+        return
+
     def _initialize(self):
         super(PromotionModel, self)._initialize()
         self._addBoolProperty(b'isPromotionEnabled', True)
         self._addArrayProperty(b'promotionBonuses', Array())
         self._addBoolProperty(b'isChallengeButtonEnabled', True)
         self._addBoolProperty(b'isPurchaseButtonEnabled', True)
+        self._addStringProperty(b'promotionPluginPath', b'')
         self.onChallengeSelect = self._addCommand(b'onChallengeSelect')
         self.onPurchaseSelect = self._addCommand(b'onPurchaseSelect')
         return

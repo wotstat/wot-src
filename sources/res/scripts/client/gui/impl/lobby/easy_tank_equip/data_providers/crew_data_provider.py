@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import lfilter
 from typing import TYPE_CHECKING
 import nations
 from gui.impl.gen.view_models.views.lobby.easy_tank_equip.common.preset_model import PresetDisableReason
@@ -132,7 +134,7 @@ class CrewDataProvider(BaseDataProvider):
         return self.__tankmenPresets[self.EXPERIENCED_PRESET_NUMBER] != self.__tankmenPresets[self.NEW_CREW_PRESET_NUMBER]
 
     def __getSortedTankmenByRoles(self):
-        crew = [(vehicleSlotIdx, tankman) for vehicleSlotIdx, tankman in enumerate(self.__tankmenPresets[self.NEW_CREW_PRESET_NUMBER])]
+        crew = list(enumerate(self.__tankmenPresets[self.NEW_CREW_PRESET_NUMBER]))
         crew = sortCrew(crew, self.__vehDescrType.crewRoles)
         return crew
 
@@ -202,7 +204,7 @@ class CrewDataProvider(BaseDataProvider):
             experiencedTankmen += self.__tankmenInTank
             tankmenNativeVeh = [self.vehicle] * self.__countTankmenInTank
         else:
-            suitableTankmenWithoutRetraining = filter(self.__getInitialFilterCriteria(), self.__getInventoryTankmen())
+            suitableTankmenWithoutRetraining = lfilter(self.__getInitialFilterCriteria(), self.__getInventoryTankmen())
             for slotIdx, tankman in self.vehicle.crew:
                 role = self.__vehDescrType.crewRoles[slotIdx][0]
                 sortedTankmenByRating = sorted(filter(self.__getFilterByTankmanRoleCriteria(role), suitableTankmenWithoutRetraining), key=(lambda tman: -tman.descriptor.getTotalSkillsProgressPercent(withFree=True)))
@@ -211,8 +213,7 @@ class CrewDataProvider(BaseDataProvider):
                     emptySlotCount += 1
                     tankmanNativeVeh = None
                 else:
-                    vehicleNativeDescr = tankmanCandidate.vehicleNativeDescr.type.compactDescr
-                    tankmanNativeVeh = self.__itemsCache.items.getItemByCD(vehicleNativeDescr)
+                    tankmanNativeVeh = self.__itemsCache.items.getItemByCD(tankmanCandidate.vehicleNativeVehType.compactDescr)
                 experiencedTankmen.append(tankmanCandidate)
                 tankmenNativeVeh.append(tankmanNativeVeh)
 

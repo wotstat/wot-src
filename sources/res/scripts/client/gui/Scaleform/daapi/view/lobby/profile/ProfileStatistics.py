@@ -1,6 +1,5 @@
 from __future__ import absolute_import
 from debug_utils import LOG_ERROR
-from gui.Scaleform.daapi.view.lobby.profile.ProfileSection import BattleTypesDropDownItems
 from gui.Scaleform.daapi.view.lobby.profile.profile_statistics_vos import getStatisticsVO
 from gui.Scaleform.daapi.view.lobby.profile.seasons_manager import makeStatisticsSeasonManagers
 from gui.Scaleform.daapi.view.meta.ProfileStatisticsMeta import ProfileStatisticsMeta
@@ -113,7 +112,6 @@ class ProfileStatistics(ProfileStatisticsMeta):
             self._battlesType = PROFILE_DROPDOWN_KEYS.STATICTEAM
             vo[b'headerText'] = backport.text(R.strings.profile.section.statistics.headerText.staticTeam())
             vo[b'dropdownSeasonLabel'] = text_styles.main(backport.text(R.strings.cyberSport.StaticFormationStatsView.seasonFilter()))
-            self.__updateStaticDropdownData(vo)
         elif self._battlesType in (PROFILE_DROPDOWN_KEYS.RANKED, PROFILE_DROPDOWN_KEYS.RANKED_10X10):
             vo[b'seasonDropdownAttachToTitle'] = True
             vo[b'playersStatsLbl'] = backport.text(R.strings.ranked_battles.statistic.playersRaiting())
@@ -135,13 +133,3 @@ class ProfileStatistics(ProfileStatisticsMeta):
             if self._battlesType == PROFILE_DROPDOWN_KEYS.RANKED:
                 return accountDossier.getSeasonRanked15x15Stats(RankedDossierKeys.ARCHIVE, ARCHIVE_SEASON_ID)
             return super(ProfileStatistics, self)._getNecessaryStats(accountDossier)
-
-    @classmethod
-    def __updateStaticDropdownData(cls, vo):
-        vo[b'showSeasonDropdown'] = True
-        seasonItems = BattleTypesDropDownItems()
-        seasonItems.addWithKeyAndLabel(PROFILE_DROPDOWN_KEYS.STATICTEAM, backport.text(R.strings.profile.profile.seasonsdropdown.all()))
-        vo[b'seasonItems'] = seasonItems
-        vo[b'seasonIndex'] = 0
-        vo[b'seasonEnabled'] = False
-        return

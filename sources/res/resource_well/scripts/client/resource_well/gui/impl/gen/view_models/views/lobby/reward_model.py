@@ -1,4 +1,5 @@
 from enum import Enum
+from resource_well.gui.impl.gen.view_models.views.lobby.enums import ProductType
 from frameworks.wulf import ViewModel
 from gui.impl.gen.view_models.common.vehicle_info_model import VehicleInfoModel
 
@@ -14,7 +15,7 @@ class RewardState(Enum):
 class RewardModel(ViewModel):
     __slots__ = ()
 
-    def __init__(self, properties=7, commands=0):
+    def __init__(self, properties=8, commands=0):
         super(RewardModel, self).__init__(properties=properties, commands=commands)
         return
 
@@ -61,11 +62,18 @@ class RewardModel(ViewModel):
         self._setString(5, value)
         return
 
+    def getProductType(self):
+        return ProductType(self._getString(6))
+
+    def setProductType(self, value):
+        self._setString(6, value.value)
+        return
+
     def getState(self):
-        return RewardState(self._getString(6))
+        return RewardState(self._getString(7))
 
     def setState(self, value):
-        self._setString(6, value.value)
+        self._setString(7, value.value)
         return
 
     def _initialize(self):
@@ -76,5 +84,6 @@ class RewardModel(ViewModel):
         self._addNumberProperty(b'vehiclesLeftCount', 0)
         self._addNumberProperty(b'vehiclesLimit', 0)
         self._addStringProperty(b'personalNumber', b'')
+        self._addStringProperty(b'productType', ProductType.STYLE.value)
         self._addStringProperty(b'state')
         return

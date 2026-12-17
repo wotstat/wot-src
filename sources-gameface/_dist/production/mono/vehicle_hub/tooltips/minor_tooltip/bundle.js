@@ -1,74 +1,75 @@
-import { $n as o, At as r, cn as i, kt as e, l as t, ot as a } from "../../chunks/lib.js";
+import { r as o } from "../../chunks/rolldown-runtime.js";
+import { Nt as r, Pt as i, fn as t, l as e, lt as a, rr as n } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
-var n = "MinorTooltipApp_5b82eb9",
-  s = "MinorTooltipApp_title_f04b2f36",
+var s = "MinorTooltipApp_5b82eb9",
+  m = "MinorTooltipApp_title_f04b2f36",
   p = "MinorTooltipApp_list_ae5b4d0d",
-  m = "MinorTooltipApp_listItem_1ead5cf4",
-  c = "MinorTooltipApp_icon_b368bf7a",
-  l = "MinorTooltipApp_content_be274dc5",
-  d = "MinorTooltipApp_heading_853cca73",
-  _ = "MinorTooltipApp_text_1274dab7",
-  g = i(),
-  b = o.resolve("strings");
-function h() {
+  c = "MinorTooltipApp_listItem_1ead5cf4",
+  l = "MinorTooltipApp_icon_b368bf7a",
+  d = "MinorTooltipApp_content_be274dc5",
+  _ = "MinorTooltipApp_heading_853cca73",
+  g = "MinorTooltipApp_text_1274dab7",
+  b = o(t(), 1),
+  h = n.resolve("strings");
+function y() {
   const o = [
     {
       icon: R.images.gui.maps.icons.lobby.armor_inspector.nominal_armor(),
-      title: b.readOrEmpty("armor_inspector.tooltip.minor.nominal.header"),
-      text: b.readOrEmpty("armor_inspector.tooltip.minor.nominal.description"),
+      title: h.readOrEmpty("armor_inspector.tooltip.minor.nominal.header"),
+      text: h.readOrEmpty("armor_inspector.tooltip.minor.nominal.description"),
     },
     {
       icon: R.images.gui.maps.icons.lobby.armor_inspector.impact_angle(),
-      title: b.readOrEmpty("armor_inspector.tooltip.minor.angle.header"),
-      text: b.readOrEmpty("armor_inspector.tooltip.minor.angle.description"),
+      title: h.readOrEmpty("armor_inspector.tooltip.minor.angle.header"),
+      text: h.readOrEmpty("armor_inspector.tooltip.minor.angle.description"),
     },
     {
       icon: R.images.gui.maps.icons.lobby.armor_inspector.effective_armor(),
-      title: b.readOrEmpty("armor_inspector.tooltip.minor.effective.header"),
-      text: b.readOrEmpty("armor_inspector.tooltip.minor.effective.description"),
+      title: h.readOrEmpty("armor_inspector.tooltip.minor.effective.header"),
+      text: h.readOrEmpty("armor_inspector.tooltip.minor.effective.description"),
     },
     {
       icon: R.images.gui.maps.icons.lobby.armor_inspector.damage_chance(),
-      title: b.readOrEmpty("armor_inspector.tooltip.minor.damage.header"),
-      text: b.readOrEmpty("armor_inspector.tooltip.minor.damage.description"),
+      title: h.readOrEmpty("armor_inspector.tooltip.minor.damage.header"),
+      text: h.readOrEmpty("armor_inspector.tooltip.minor.damage.description"),
     },
     {
       icon: R.images.gui.maps.icons.lobby.armor_inspector.no_damage(),
-      title: b.readOrEmpty("armor_inspector.tooltip.minor.noDamage.header"),
-      text: b.readOrEmpty("armor_inspector.tooltip.minor.noDamage.description"),
+      title: h.readOrEmpty("armor_inspector.tooltip.minor.noDamage.header"),
+      text: h.readOrEmpty("armor_inspector.tooltip.minor.noDamage.description"),
     },
     {
       icon: R.images.gui.maps.icons.lobby.armor_inspector.ricochet(),
-      title: b.readOrEmpty("armor_inspector.tooltip.minor.ricochet.header"),
-      text: b.readOrEmpty("armor_inspector.tooltip.minor.ricochet.description"),
+      title: h.readOrEmpty("armor_inspector.tooltip.minor.ricochet.header"),
+      text: h.readOrEmpty("armor_inspector.tooltip.minor.ricochet.description"),
     },
   ];
-  return (0, g.jsx)(t, {
-    children: (0, g.jsx)(t.Decorator, {
-      children: (0, g.jsxs)("div", {
-        className: n,
+  return (0, b.jsx)(e, {
+    children: (0, b.jsx)(e.Decorator, {
+      children: (0, b.jsxs)("div", {
+        className: s,
         children: [
-          (0, g.jsx)("div", {
-            className: s,
-            children: b.readOrEmpty("armor_inspector.tooltip.minor.header"),
+          (0, b.jsx)("div", {
+            className: m,
+            children: h.readOrEmpty("armor_inspector.tooltip.minor.header"),
           }),
-          (0, g.jsx)("div", {
+          (0, b.jsx)("div", {
             className: p,
             children: o.map((o, r) =>
-              (0, g.jsxs)(
+              (0, b.jsxs)(
                 "div",
                 {
-                  className: m,
+                  className: c,
                   children: [
-                    (0, g.jsx)("div", {
-                      className: c,
+                    (0, b.jsx)("div", {
+                      className: l,
                       style: { backgroundImage: `url(${o.icon})` },
                     }),
-                    (0, g.jsxs)("div", {
-                      className: l,
+                    (0, b.jsxs)("div", {
+                      className: d,
                       children: [
-                        (0, g.jsx)("div", { className: d, children: o.title }),
-                        (0, g.jsx)(a, { className: _, text: o.text }),
+                        (0, b.jsx)("div", { className: _, children: o.title }),
+                        (0, b.jsx)(a, { className: g, text: o.text }),
                       ],
                     }),
                   ],
@@ -82,4 +83,4 @@ function h() {
     }),
   });
 }
-e(new r().render((0, g.jsx)(h, {})));
+r(new i().render((0, b.jsx)(y, {})));

@@ -11,3 +11,13 @@ class Comp7BattleStatisticDataControllerMeta(ClassicStatisticsDataController):
         if self._isDAAPIInited():
             return self.flashObject.as_updatePointOfInterest(data)
         return
+
+    def as_updatePoiSummaryS(self, data):
+        if self._isDAAPIInited():
+            return self.flashObject.as_updatePoiSummary(data)
+        return
+
+    def as_setSpeakingByVehicleIDS(self, vehicleID, isSpeaking):
+        if self._isDAAPIInited():
+            return self.flashObject.as_setSpeakingByVehicleID(vehicleID, isSpeaking)
+        return

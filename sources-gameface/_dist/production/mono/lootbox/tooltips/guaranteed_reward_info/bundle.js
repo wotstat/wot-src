@@ -1,14 +1,14 @@
 import { r as t } from "../../chunks/rolldown-runtime.js";
 import {
-  At as e,
-  B as o,
-  L as r,
+  Ft as e,
+  H as o,
+  Pt as r,
   R as s,
   V as n,
-  ft as i,
-  h as c,
-  jt as a,
-  s as u,
+  pt as i,
+  s as c,
+  u,
+  z as a,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { r as d } from "../../chunks/resources.js";
@@ -24,16 +24,16 @@ var l = {
       count: "guaranteed.tooltip.description.count",
     },
   },
-  [p, h] = n()(({ observableModel: t }) => {
-    const r = { root: t.object() },
-      s = o(() => d(l, r.root.get().eventName), { equals: e });
-    return { ...r, computes: { resources: s } };
-  }, a),
+  [p, h] = o()(({ observableModel: t }) => {
+    const e = { root: t.object() },
+      o = n(() => d(l, e.root.get().eventName), { equals: r });
+    return { ...e, computes: { resources: o } };
+  }, e),
   m = "App_f074c91d",
   g = "App_highlight_a9335078",
   x = "App_text_2f55a205",
   j = t(i(), 1);
-var f = r(function () {
+var f = s(function () {
   const { model: t } = h(),
     { texts: e } = t.computes.resources(),
     o = t.root.get().guaranteedFrequency,
@@ -53,13 +53,13 @@ var f = r(function () {
   return (0, j.jsxs)("div", {
     className: m,
     children: [
-      (0, j.jsx)(c, {
+      (0, j.jsx)(u, {
         text: e.description0,
         binding: {
-          count: (0, j.jsx)(c, {
+          count: (0, j.jsx)(u, {
             classMix: g,
             text: e.count,
-            binding: { count: (0, j.jsx)(c, { text: r, binding: { count: o } }) },
+            binding: { count: (0, j.jsx)(u, { text: r, binding: { count: o } }) },
           }),
           item: (0, j.jsx)("div", { className: g, children: e.item }),
         },
@@ -68,8 +68,8 @@ var f = r(function () {
     ],
   });
 });
-s(
+a(
   (0, j.jsx)(p, {
-    children: (0, j.jsx)(u, { children: (0, j.jsx)(u.Decorator, { children: (0, j.jsx)(f, {}) }) }),
+    children: (0, j.jsx)(c, { children: (0, j.jsx)(c.Decorator, { children: (0, j.jsx)(f, {}) }) }),
   }),
 );

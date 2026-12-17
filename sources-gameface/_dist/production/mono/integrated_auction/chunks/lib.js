@@ -18170,6 +18170,7 @@ var ms = { view: Uu, client: wu, sound: Pu, intl: Eu },
         const t = new ResizeObserver(() => {
           const t = e.scrollWidth,
             n = e.scrollHeight;
+          if (t <= 0 || n <= 0) return;
           (ms.view.resize(t, n),
             (document.body.style.width = `${t}px`),
             (document.body.style.height = `${n}px`));
@@ -18181,7 +18182,7 @@ var ms = { view: Uu, client: wu, sound: Pu, intl: Eu },
             bottom: parseInt(r.getPropertyValue("padding-bottom"), 10),
           });
         });
-        return (t.observe(e), t.disconnect);
+        return (t.observe(e), () => t.disconnect());
       }),
       (0, ue.useEffect)(o, []),
       (0, ki.jsx)("div", {

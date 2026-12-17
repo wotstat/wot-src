@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+
 def getStateMachineRegistrators():
     from gui.impl.lobby.dog_tags.states import registerStates, registerTransitions
     return (

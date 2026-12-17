@@ -5473,7 +5473,7 @@
               }, [a, m, u, t, o, f]),
               (0, r.useEffect)(() => {
                 const e = (e, t = !0) => {
-                  b && m.applyScroll(Math.floor(e / b) * u + c, { immediate: t });
+                  b && m.applyScroll(e > 0 ? Math.floor(e / b) * u + c : 0, { immediate: t });
                 };
                 return (a.events.on("scrollToIndex", e), () => a.events.off("scrollToIndex", e));
               }, [a, u, b, c, m]),

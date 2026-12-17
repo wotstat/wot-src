@@ -24,9 +24,13 @@ class ChallengesStartNotification(NotificationBase):
         with self.viewModel as tx:
             tx.setIsPopUp(self._isPopUp)
             tx.setFirst(data.get(b'first', False))
+            tx.setChallengeID(data.get(b'challengeID', 0))
+            tx.setChallengeName(data.get(b'challengeName', b''))
+            tx.setIsSpecial(data.get(b'isSpecial', False))
         return
 
     def __onClick(self):
-        showChallenges()
+        data = self._getPayload()
+        showChallenges(data.get(b'challengeID') if data.get(b'isSpecial') else None)
         self._closeNotificationCenter()
         return

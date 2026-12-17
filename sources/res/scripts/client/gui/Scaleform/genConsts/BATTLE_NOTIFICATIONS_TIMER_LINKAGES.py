@@ -31,6 +31,7 @@ class BATTLE_NOTIFICATIONS_TIMER_LINKAGES(object):
     GAS_DRAFT_ICON = b'destroyTimerGazDraftUI'
     STUN_ICON = b'secondaryStunIconUI'
     TARGET_DESIGNATOR_ICON = b'secondaryTargetDesignatorIconUI'
+    MOBILITY_RAMMING_ICON = b'secondaryMobilityRammingUI'
     BLOCKED_ICON = b'secondaryBlockedIconUI'
     SMOKE_ICON = b'secondarySmokeIconUI'
     INSPIRE_ICON = b'secondaryInspireIconUI'

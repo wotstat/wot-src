@@ -1,0 +1,149 @@
+msgid ""
+msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2026-04-27 12:00+0300\nPO-Revision-Date: 2026-04-27 12:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n"
+
+msgid "#PluralForms"
+msgstr "nplurals=2; plural=(n != 1);"
+
+msgid "role_passive/battle/LS_passive_agility_boost/description"
+msgstr "Increases hull traverse speed and grants +%(forwardSpeedBonus)s km/h to top speed and +%(engineBonus)s h.p. to engine power when an enemy is within %(radius)s m."
+
+msgid "role_passive/battle/LS_passive_agility_boost/name"
+msgstr "Evasive Maneuvers"
+
+msgid "role_passive/battle/LS_passive_fatal_block/description"
+msgstr "Provides immunity to fatal damage, extinguishes fire, and grants a shield that lasts %(duration)s s, %(count)s&nbsp;time per wave."
+
+msgid "role_passive/battle/LS_passive_fatal_block/name"
+msgstr "Emergency Protocol"
+
+msgid "role_passive/battle/LS_passive_long_range_damage/description"
+msgstr "Increases damage caused to enemies at range, from +%(minDamageFactor)s%% at %(minDistance)s m to +%(maxDamageFactor)s%% at %(maxDistance)s m."
+
+msgid "role_passive/battle/LS_passive_long_range_damage/name"
+msgstr "Long Shot"
+
+msgid "role_passive/battle/LS_passive_mirium_conversion/description"
+msgstr "%(conversionPercent)s%% of damage received is converted into Mirium."
+
+msgid "role_passive/battle/LS_passive_mirium_conversion/name"
+msgstr "Damage Converter"
+
+msgid "role_passive/battle/LS_passive_mirium_power/description"
+msgstr "+%(damageFactor)s%% to damage caused for every %(miriumPortion)s Mirium stored."
+
+msgid "role_passive/battle/LS_passive_mirium_power/name"
+msgstr "Mirium-Infused"
+
+msgid "role_passive/battle/LS_passive_mirium_regeneration/description"
+msgstr "Using a Tactical Device restores %(hpPerMirium)s HP per 1 Mirium of its base cost."
+
+msgid "role_passive/battle/LS_passive_mirium_regeneration/name"
+msgstr "Mirium Repairs"
+
+msgid "role_passive/battle/LS_passive_mirium_reward/description"
+msgstr "+%(miriumGain)s to Mirium received after completing a wave without being destroyed."
+
+msgid "role_passive/battle/LS_passive_mirium_reward/name"
+msgstr "Increased Returns"
+
+msgid "role_passive/battle/LS_passive_obelisk_damage_transfer/description"
+msgstr "+%(percent)s%% to damage transmitted from Obelisks to enemy vehicles."
+
+msgid "role_passive/battle/LS_passive_obelisk_damage_transfer/name"
+msgstr "Transmission Boost"
+
+msgid "role_passive/battle/LS_passive_precision_reward/description"
+msgstr "Your first shot after fully aiming converts %(miriumPerDamage)s%% of its damage into Mirium."
+
+msgid "role_passive/battle/LS_passive_precision_reward/name"
+msgstr "Precision Reward"
+
+msgid "role_passive/battle/LS_passive_reflective_armor/description"
+msgstr "%(percent)s%% of blocked damage is transferred back to the attacker."
+
+msgid "role_passive/battle/LS_passive_reflective_armor/name"
+msgstr "Reflective Armor"
+
+msgid "role_passive/battle/LS_passive_reload_boost/description"
+msgstr "-%(percent)s%% to reload time after causing damage to an enemy."
+
+msgid "role_passive/battle/LS_passive_reload_boost/name"
+msgstr "Follow-Up Shot"
+
+msgid "role_passive/battle/LS_passive_support_repair/description"
+msgstr "Using a Tactical Device restores %(healAmount)s HP to all allied vehicles within a %(radius)s m radius, as well as repairs their damaged modules and extinguishes fires."
+
+msgid "role_passive/battle/LS_passive_support_repair/name"
+msgstr "Support Impulse"
+
+msgid "role_passive/lobby/LS_passive_agility_boost/description"
+msgstr "Increases hull traverse speed and grants {{@ style (color #FFE4C0)}}+%(forwardSpeedBonus)s km/h{{/}} to top speed and {{@ style (color #FFE4C0)}}+%(engineBonus)s h.p. to engine power{{/}} when an enemy is within {{@ style (color #FFE4C0)}}%(radius)s m{{/}}."
+
+msgid "role_passive/lobby/LS_passive_agility_boost/name"
+msgstr "Evasive Maneuvers"
+
+msgid "role_passive/lobby/LS_passive_fatal_block/description"
+msgstr "Provides immunity to fatal damage, extinguishes fire, and grants a shield that lasts {{@ style (color #FFE4C0)}}%(duration)s s{{/}}, {{@ style (color #FFE4C0)}}%(count)s time{{/}} per wave."
+
+msgid "role_passive/lobby/LS_passive_fatal_block/name"
+msgstr "Emergency Protocol"
+
+msgid "role_passive/lobby/LS_passive_long_range_damage/description"
+msgstr "Increases damage caused to enemies at range, from {{@ style (color #FFE4C0)}}+%(minDamageFactor)s%%{{/}} at {{@ style (color #FFE4C0)}}%(minDistance)s m{{/}} to {{@ style (color #FFE4C0)}}+%(maxDamageFactor)s%%{{/}} at {{@ style (color #FFE4C0)}}%(maxDistance)s m{{/}}."
+
+msgid "role_passive/lobby/LS_passive_long_range_damage/name"
+msgstr "Long Shot"
+
+msgid "role_passive/lobby/LS_passive_mirium_conversion/description"
+msgstr "{{@ style (color #FFE4C0)}}%(conversionPercent)s%%{{/}} of damage received is converted into Mirium."
+
+msgid "role_passive/lobby/LS_passive_mirium_conversion/name"
+msgstr "Damage Converter"
+
+msgid "role_passive/lobby/LS_passive_mirium_power/description"
+msgstr "+{{@ style (color #FFE4C0)}}%(damageFactor)s%%{{/}} to damage caused for every {{@ style (color #FFE4C0)}}%(miriumPortion)s{{/}} Mirium stored."
+
+msgid "role_passive/lobby/LS_passive_mirium_power/name"
+msgstr "Mirium-Infused"
+
+msgid "role_passive/lobby/LS_passive_mirium_regeneration/description"
+msgstr "Using a Tactical Device restores {{@ style (color #FFE4C0)}}%(hpPerMirium)s HP{{/}} per 1 Mirium of its base cost."
+
+msgid "role_passive/lobby/LS_passive_mirium_regeneration/name"
+msgstr "Mirium Repairs"
+
+msgid "role_passive/lobby/LS_passive_mirium_reward/description"
+msgstr "{{@ style (color #FFE4C0)}}+%(miriumGain)s{{/}} to Mirium received after completing a wave without being destroyed."
+
+msgid "role_passive/lobby/LS_passive_mirium_reward/name"
+msgstr "Increased Returns"
+
+msgid "role_passive/lobby/LS_passive_obelisk_damage_transfer/description"
+msgstr "{{@ style (color #FFE4C0)}}+%(percent)s%%{{/}} to damage transmitted from Obelisks to enemy vehicles."
+
+msgid "role_passive/lobby/LS_passive_obelisk_damage_transfer/name"
+msgstr "Transmission Boost"
+
+msgid "role_passive/lobby/LS_passive_precision_reward/description"
+msgstr "Your first shot after fully aiming converts {{@ style (color #FFE4C0)}}%(miriumPerDamage)s%%{{/}} of its damage into Mirium."
+
+msgid "role_passive/lobby/LS_passive_precision_reward/name"
+msgstr "Precision Reward"
+
+msgid "role_passive/lobby/LS_passive_reflective_armor/description"
+msgstr "{{@ style (color #FFE4C0)}}%(percent)s%%{{/}} of blocked damage is transferred back to the attacker."
+
+msgid "role_passive/lobby/LS_passive_reflective_armor/name"
+msgstr "Reflective Armor"
+
+msgid "role_passive/lobby/LS_passive_reload_boost/description"
+msgstr "{{@ style (color #FFE4C0)}}-%(percent)s%%{{/}} to reload time after causing damage to an enemy."
+
+msgid "role_passive/lobby/LS_passive_reload_boost/name"
+msgstr "Follow-Up Shot"
+
+msgid "role_passive/lobby/LS_passive_support_repair/description"
+msgstr "Using a Tactical Device restores {{@ style (color #FFE4C0)}}%(healAmount)s HP{{/}} to all allied vehicles within a {{@ style (color #FFE4C0)}}%(radius)s m{{/}} radius, as well as repairs their damaged modules and extinguishes fires."
+
+msgid "role_passive/lobby/LS_passive_support_repair/name"
+msgstr "Support Impulse"

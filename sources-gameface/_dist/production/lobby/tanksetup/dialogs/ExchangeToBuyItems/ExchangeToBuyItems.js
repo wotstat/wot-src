@@ -3931,7 +3931,7 @@
                   }
               }),
               (this.allowOnlyNumbers = (e) => {
-                e.which in It || e.preventDefault();
+                (e.which >= It.ZERO && e.which <= It.NINE) || e.preventDefault();
               }),
               (this.increment = () => {
                 const e = this.props.onIncrement ? this.props.onIncrement() : this.props.stepSize,

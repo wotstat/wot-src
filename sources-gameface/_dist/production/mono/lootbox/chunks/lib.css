@@ -876,6 +876,116 @@ html[lang="th"] .FormatText_db904f12 span {
 .FormatText_colorLegacy__prom {
   color: #a29b70;
 }
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable selector-no-qualifying-type */
+:root {
+  --color-general-primary: #ede6d9;
+  --color-general-primary-rgb: 237, 230, 217;
+  --color-general-secondary: #b2afab;
+  --color-general-secondary-rgb: 178, 175, 171;
+  --color-general-tertiary: #8e867d;
+  --color-general-tertiary-rgb: 142, 134, 125;
+  --color-general-dark: #353638;
+  --color-general-dark-rgb: 53, 54, 56;
+  --color-currency-credits: #c5cccc;
+  --color-currency-credits-rgb: 197, 204, 204;
+  --color-currency-gold: #fecc88;
+  --color-currency-gold-rgb: 254, 204, 136;
+  --color-currency-bond: #baccbf;
+  --color-currency-bond-rgb: 186, 204, 191;
+  --color-currency-combat-experience: #dce0e0;
+  --color-currency-combat-experience-rgb: 220, 224, 224;
+  --color-currency-free-experience: #ecca9d;
+  --color-currency-free-experience-rgb: 236, 202, 157;
+  --color-status-alert: #ee7000;
+  --color-status-alert-rgb: 238, 112, 0;
+  --color-status-error: #f31201;
+  --color-status-error-rgb: 243, 18, 1;
+  --color-status-link: #fcf6eb;
+  --color-status-link-rgb: 252, 246, 235;
+  --color-status-done: #64ba21;
+  --color-status-done-rgb: 100, 186, 33;
+  --color-team-killer: #09e2ff;
+  --color-team-killer-rgb: 9, 226, 255;
+}
+
+/* stylelint-disable selector-no-qualifying-type */
+:root {
+  --color-general-primary: #ede6d9;
+  --color-general-primary-rgb: 237, 230, 217;
+  --color-general-secondary: #b2afab;
+  --color-general-secondary-rgb: 178, 175, 171;
+  --color-general-tertiary: #8e867d;
+  --color-general-tertiary-rgb: 142, 134, 125;
+  --color-general-dark: #353638;
+  --color-general-dark-rgb: 53, 54, 56;
+  --color-currency-credits: #c5cccc;
+  --color-currency-credits-rgb: 197, 204, 204;
+  --color-currency-gold: #fecc88;
+  --color-currency-gold-rgb: 254, 204, 136;
+  --color-currency-bond: #baccbf;
+  --color-currency-bond-rgb: 186, 204, 191;
+  --color-currency-combat-experience: #dce0e0;
+  --color-currency-combat-experience-rgb: 220, 224, 224;
+  --color-currency-free-experience: #ecca9d;
+  --color-currency-free-experience-rgb: 236, 202, 157;
+  --color-status-alert: #ee7000;
+  --color-status-alert-rgb: 238, 112, 0;
+  --color-status-error: #f31201;
+  --color-status-error-rgb: 243, 18, 1;
+  --color-status-link: #fcf6eb;
+  --color-status-link-rgb: 252, 246, 235;
+  --color-status-done: #64ba21;
+  --color-status-done-rgb: 100, 186, 33;
+  --color-team-killer: #09e2ff;
+  --color-team-killer-rgb: 9, 226, 255;
+}
+@keyframes Currency_fadeIn_271064ec {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable selector-no-qualifying-type */
+.Currency_72d4be39 {
+  display: flex;
+  align-items: center;
+  color: var(--color-general-secondary);
+  text-shadow: 0 1rem 7rem rgba(0, 0, 0, 0.3);
+}
+.Currency_base__reverse_f12e61b0 {
+  flex-direction: row-reverse;
+  justify-content: flex-end;
+}
+.Currency_base__notEnough_9a7842f {
+  color: var(--color-status-error);
+}
+.Currency_base__credits_7b9ae721 {
+  color: var(--color-currency-credits);
+}
+.Currency_base__gold_d6e3cbc {
+  color: var(--color-currency-gold);
+}
+.Currency_base__freeXP_d29d5a57 {
+  color: var(--color-currency-free-experience);
+}
+.Currency_base__crystal_f830cb47 {
+  color: var(--color-currency-bond);
+}
+.Currency_base__tankXP_1707c68b {
+  color: var(--color-currency-combat-experience);
+}
 @keyframes FormattedValue_fadeIn_30bfaeef {
   from {
     opacity: 0;
@@ -1062,116 +1172,6 @@ html[lang="th"] .FormatText_db904f12 span {
 .Formattext_bb80854d {
   display: flex;
   flex-wrap: wrap;
-}
-@keyframes Currency_fadeIn_271064ec {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-/* stylelint-disable selector-no-qualifying-type */
-/* stylelint-disable selector-no-qualifying-type */
-.Currency_72d4be39 {
-  display: flex;
-  align-items: center;
-  color: var(--color-general-secondary);
-  text-shadow: 0 1rem 7rem rgba(0, 0, 0, 0.3);
-}
-.Currency_base__reverse_f12e61b0 {
-  flex-direction: row-reverse;
-  justify-content: flex-end;
-}
-.Currency_base__notEnough_9a7842f {
-  color: var(--color-status-error);
-}
-.Currency_base__credits_7b9ae721 {
-  color: var(--color-currency-credits);
-}
-.Currency_base__gold_d6e3cbc {
-  color: var(--color-currency-gold);
-}
-.Currency_base__freeXP_d29d5a57 {
-  color: var(--color-currency-free-experience);
-}
-.Currency_base__crystal_f830cb47 {
-  color: var(--color-currency-bond);
-}
-.Currency_base__tankXP_1707c68b {
-  color: var(--color-currency-combat-experience);
-}
-@keyframes fadeIn {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-/* stylelint-disable selector-no-qualifying-type */
-/* stylelint-disable selector-no-qualifying-type */
-:root {
-  --color-general-primary: #ede6d9;
-  --color-general-primary-rgb: 237, 230, 217;
-  --color-general-secondary: #b2afab;
-  --color-general-secondary-rgb: 178, 175, 171;
-  --color-general-tertiary: #8e867d;
-  --color-general-tertiary-rgb: 142, 134, 125;
-  --color-general-dark: #353638;
-  --color-general-dark-rgb: 53, 54, 56;
-  --color-currency-credits: #c5cccc;
-  --color-currency-credits-rgb: 197, 204, 204;
-  --color-currency-gold: #fecc88;
-  --color-currency-gold-rgb: 254, 204, 136;
-  --color-currency-bond: #baccbf;
-  --color-currency-bond-rgb: 186, 204, 191;
-  --color-currency-combat-experience: #dce0e0;
-  --color-currency-combat-experience-rgb: 220, 224, 224;
-  --color-currency-free-experience: #ecca9d;
-  --color-currency-free-experience-rgb: 236, 202, 157;
-  --color-status-alert: #ee7000;
-  --color-status-alert-rgb: 238, 112, 0;
-  --color-status-error: #f31201;
-  --color-status-error-rgb: 243, 18, 1;
-  --color-status-link: #fcf6eb;
-  --color-status-link-rgb: 252, 246, 235;
-  --color-status-done: #64ba21;
-  --color-status-done-rgb: 100, 186, 33;
-  --color-team-killer: #09e2ff;
-  --color-team-killer-rgb: 9, 226, 255;
-}
-
-/* stylelint-disable selector-no-qualifying-type */
-:root {
-  --color-general-primary: #ede6d9;
-  --color-general-primary-rgb: 237, 230, 217;
-  --color-general-secondary: #b2afab;
-  --color-general-secondary-rgb: 178, 175, 171;
-  --color-general-tertiary: #8e867d;
-  --color-general-tertiary-rgb: 142, 134, 125;
-  --color-general-dark: #353638;
-  --color-general-dark-rgb: 53, 54, 56;
-  --color-currency-credits: #c5cccc;
-  --color-currency-credits-rgb: 197, 204, 204;
-  --color-currency-gold: #fecc88;
-  --color-currency-gold-rgb: 254, 204, 136;
-  --color-currency-bond: #baccbf;
-  --color-currency-bond-rgb: 186, 204, 191;
-  --color-currency-combat-experience: #dce0e0;
-  --color-currency-combat-experience-rgb: 220, 224, 224;
-  --color-currency-free-experience: #ecca9d;
-  --color-currency-free-experience-rgb: 236, 202, 157;
-  --color-status-alert: #ee7000;
-  --color-status-alert-rgb: 238, 112, 0;
-  --color-status-error: #f31201;
-  --color-status-error-rgb: 243, 18, 1;
-  --color-status-link: #fcf6eb;
-  --color-status-link-rgb: 252, 246, 235;
-  --color-status-done: #64ba21;
-  --color-status-done-rgb: 100, 186, 33;
-  --color-team-killer: #09e2ff;
-  --color-team-killer-rgb: 9, 226, 255;
 }
 @keyframes Tooltip_fadeIn_648bdb8d {
   from {

@@ -3725,6 +3725,8 @@ def parse(url_file_stream_or_string, etag=None, modified=None, agent=None, refer
             except xml.sax.SAXParseException as e:
                 result[b'bozo'] = 1
                 result[b'bozo_exception'] = feedparser.exc or e
+                feedparser.exc = None
+                saxparser._parser = None
                 use_strict_parser = 0
 
         if not use_strict_parser and _SGML_AVAILABLE:

@@ -4712,7 +4712,7 @@
                   }
               }),
               (this.allowOnlyNumbers = (e) => {
-                e.which in At || e.preventDefault();
+                (e.which >= At.ZERO && e.which <= At.NINE) || e.preventDefault();
               }),
               (this.increment = () => {
                 const e = this.props.onIncrement ? this.props.onIncrement() : this.props.stepSize,

@@ -714,7 +714,7 @@
 						<isLeft>true</isLeft>
 						<destructionEffect></destructionEffect>
 						<physicalParams>
-							<renderModelOffset>-0.09154</renderModelOffset>
+							<renderModelOffset>-0.0365439989</renderModelOffset>
 							<interpolationsCount>1</interpolationsCount>
 							<lengthwiseSpringLength>0.174932003</lengthwiseSpringLength>
 							<widthwiseSpringLength>0.636811018</widthwiseSpringLength>
@@ -724,7 +724,7 @@
 							<wheelGroups>
 								<wheelGroup>
 									<wheelName>WD_L5</wheelName>
-									<groupRadius>0.4046</groupRadius>
+									<groupRadius>0.371394992</groupRadius>
 									<groupInnerOffset>0.4555</groupInnerOffset>
 									<groupOuterOffset>-0.3555</groupOuterOffset>
 								</wheelGroup>
@@ -743,13 +743,13 @@
 									<wheelName>WD_L3</wheelName>
 									<wheelName>WD_L2</wheelName>
 									<wheelName>WD_L1</wheelName>
-									<groupRadius>0.120511003</groupRadius>
+									<groupRadius>0.125</groupRadius>
 									<groupInnerOffset>0.4555</groupInnerOffset>
 									<groupOuterOffset>-0.3555</groupOuterOffset>
 								</wheelGroup>
 								<wheelGroup>
 									<wheelName>WD_L0</wheelName>
-									<groupRadius>0.37244</groupRadius>
+									<groupRadius>0.347108006</groupRadius>
 									<groupInnerOffset>0.4555</groupInnerOffset>
 									<groupOuterOffset>-0.3555</groupOuterOffset>
 								</wheelGroup>
@@ -768,7 +768,7 @@
 						<isLeft>false</isLeft>
 						<destructionEffect></destructionEffect>
 						<physicalParams>
-							<renderModelOffset>-0.09154</renderModelOffset>
+							<renderModelOffset>-0.0365439989</renderModelOffset>
 							<interpolationsCount>1</interpolationsCount>
 							<lengthwiseSpringLength>0.174933001</lengthwiseSpringLength>
 							<widthwiseSpringLength>0.636811018</widthwiseSpringLength>
@@ -778,7 +778,7 @@
 							<wheelGroups>
 								<wheelGroup>
 									<wheelName>WD_R5</wheelName>
-									<groupRadius>0.4046</groupRadius>
+									<groupRadius>0.371394992</groupRadius>
 									<groupInnerOffset>-0.4555</groupInnerOffset>
 									<groupOuterOffset>0.3555</groupOuterOffset>
 								</wheelGroup>
@@ -797,13 +797,13 @@
 									<wheelName>WD_R3</wheelName>
 									<wheelName>WD_R2</wheelName>
 									<wheelName>WD_R1</wheelName>
-									<groupRadius>0.12051</groupRadius>
+									<groupRadius>0.125</groupRadius>
 									<groupInnerOffset>-0.4555</groupInnerOffset>
 									<groupOuterOffset>0.3555</groupOuterOffset>
 								</wheelGroup>
 								<wheelGroup>
 									<wheelName>WD_R0</wheelName>
-									<groupRadius>0.37244</groupRadius>
+									<groupRadius>0.347108006</groupRadius>
 									<groupInnerOffset>-0.4555</groupInnerOffset>
 									<groupOuterOffset>0.3555</groupOuterOffset>
 								</wheelGroup>
@@ -1039,8 +1039,8 @@
 				<left>
 					<trackPairIdx>0</trackPairIdx>
 					<segmentsCount>83</segmentsCount>
-					<segmentsOuterThickness>0.08</segmentsOuterThickness>
-					<segmentsInnerThickness>-0.03</segmentsInnerThickness>
+					<segmentsOuterThickness>0.073638998</segmentsOuterThickness>
+					<segmentsInnerThickness>0.00055</segmentsInnerThickness>
 					<segmentsPlaneOffset>-1.414</segmentsPlaneOffset>
 					<mainSegment>
 						<model>vehicles/german/G174_Kpz3_GST_Turm/track/segment.model</model>
@@ -1103,6 +1103,22 @@
 						<wheel>
 							<name>WD_L0</name>
 							<radius>0.347108006</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L1</name>
+							<radius>0.125</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L2</name>
+							<radius>0.125</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L3</name>
+							<radius>0.125</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L4</name>
+							<radius>0.125</radius>
 						</wheel>
 					</radiusOverrides>
 					<teethSyncs>
@@ -1214,8 +1230,8 @@
 				<right>
 					<trackPairIdx>0</trackPairIdx>
 					<segmentsCount>83</segmentsCount>
-					<segmentsOuterThickness>0.08</segmentsOuterThickness>
-					<segmentsInnerThickness>-0.03</segmentsInnerThickness>
+					<segmentsOuterThickness>0.073638998</segmentsOuterThickness>
+					<segmentsInnerThickness>0.00055</segmentsInnerThickness>
 					<segmentsPlaneOffset>1.414</segmentsPlaneOffset>
 					<mainSegment>
 						<model>vehicles/german/G174_Kpz3_GST_Turm/track/segment.model</model>
@@ -1278,6 +1294,22 @@
 						<wheel>
 							<name>WD_R0</name>
 							<radius>0.347108006</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R1</name>
+							<radius>0.125</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R2</name>
+							<radius>0.125</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R3</name>
+							<radius>0.125</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R4</name>
+							<radius>0.125</radius>
 						</wheel>
 					</radiusOverrides>
 					<teethSyncs>

@@ -120,7 +120,7 @@ def WGActionCurve(*args: Any, **kwargs: Any) -> Any: ...
 
 def WGAlphaFadeCompoundFashion(arg0: Any = ...) -> float: ...
 
-def WGBaseFashion(*args: Any, **kwargs: Any) -> Any: ...
+def WGBaseFashion(arg0: Any = ...) -> str: ...
 
 def WGBspCollisionModel(*args: Any, **kwargs: Any) -> Any: ...
 
@@ -420,8 +420,6 @@ def isCustomGraphicPreset(arg0: str = ..., arg1: int = ...) -> bool: ...
 def isDRRAutoscalingEnabled() -> bool: ...
 
 def isDynamicDecalEnabled() -> bool: ...
-
-def isForwardPipeline() -> bool: ...
 
 def isKeyDown(arg0: Any) -> bool: ...
 
@@ -783,6 +781,11 @@ def wg_addTempScaleformTexture(arg0: str, arg1: Any) -> None: ...
 
 def wg_addWaterRipples(arg0: Math.Vector3, arg1: float) -> None: ...
 
+@overload
+def wg_advanceTracesTime() -> None: ...
+@overload
+def wg_advanceTracesTime(arg0: float) -> None: ...
+
 def wg_alloc(arg0: int) -> int: ...
 
 def wg_binoculars() -> Any: ...
@@ -1143,7 +1146,6 @@ DrawAll: Any
 DualGunAimingSystem: Any
 DualGunAimingSystemRemote: Any
 Entity: Any
-EventType: Any
 FutureNotReady: Any
 IS_CONSUMER_CLIENT_BUILD: Any
 NULL_CLUSTER_ID: Any
@@ -1205,6 +1207,14 @@ class AvatarSubfilters:
     CAMERA_ARTY_TRANSLATION: ClassVar[AvatarSubfilters]  # native value: 2
     CAMERA_SHOT_POINT: ClassVar[AvatarSubfilters]  # native value: 0
 
+class EventType:
+    LOADING_VIEW: ClassVar[EventType]  # native value: 1
+    LOAD_CANCELLED: ClassVar[EventType]  # native value: 4
+    LOAD_FAILED: ClassVar[EventType]  # native value: 3
+    VIEW_CREATED: ClassVar[EventType]  # native value: 0
+    VIEW_DESTROYED: ClassVar[EventType]  # native value: 5
+    VIEW_LOADED: ClassVar[EventType]  # native value: 2
+
 class FilterInterpolationType:
     ANGLE_RADIANS: ClassVar[FilterInterpolationType]  # native value: 2
     LINEAR: ClassVar[FilterInterpolationType]  # native value: 0
@@ -1234,6 +1244,9 @@ CAMERA_ARTY_TRANSLATION: Final[AvatarSubfilters] = AvatarSubfilters.CAMERA_ARTY_
 CAMERA_SHOT_POINT: Final[AvatarSubfilters] = AvatarSubfilters.CAMERA_SHOT_POINT
 LINEAR: Final[FilterInterpolationType] = FilterInterpolationType.LINEAR
 LIVEKIT: Final[VOIPBackend] = VOIPBackend.LIVEKIT
+LOADING_VIEW: Final[EventType] = EventType.LOADING_VIEW
+LOAD_CANCELLED: Final[EventType] = EventType.LOAD_CANCELLED
+LOAD_FAILED: Final[EventType] = EventType.LOAD_FAILED
 Parent: Final[SpawnTarget] = SpawnTarget.Parent
 REPLAY_ABORTED_CORRUPTED_DATA: Final[ReplayTerminatedReason] = ReplayTerminatedReason.REPLAY_ABORTED_CORRUPTED_DATA
 REPLAY_ABORTED_ENTITYDEF_MISMATCH: Final[ReplayTerminatedReason] = ReplayTerminatedReason.REPLAY_ABORTED_ENTITYDEF_MISMATCH
@@ -1244,4 +1257,7 @@ Root: Final[SpawnTarget] = SpawnTarget.Root
 SLERP_OF_CARTESIAN: Final[FilterInterpolationType] = FilterInterpolationType.SLERP_OF_CARTESIAN
 SPHERICAL_RADIANS: Final[FilterInterpolationType] = FilterInterpolationType.SPHERICAL_RADIANS
 Space: Final[SpawnTarget] = SpawnTarget.Space
+VIEW_CREATED: Final[EventType] = EventType.VIEW_CREATED
+VIEW_DESTROYED: Final[EventType] = EventType.VIEW_DESTROYED
+VIEW_LOADED: Final[EventType] = EventType.VIEW_LOADED
 VIVOX: Final[VOIPBackend] = VOIPBackend.VIVOX

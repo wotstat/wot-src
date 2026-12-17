@@ -18,6 +18,11 @@ class VehicleRootVars(enum.Enum):
     MAX_HEALTH = b'vehicle/maxHealth'
 
 
+class VehicleCompositionRootVars(enum.Enum):
+    CUSTOM_HIGHLIGHT = b'vehicle/highlight/custom'
+    MENACING_GAZE_MARK_BLINK = b'vehicle/menacingGaze/markBlink'
+
+
 class VehicleGunVars(enum.Enum):
     MUZZLE_BRAKE = b'vehicle/gun/muzzleBrake'
     GUN_LENGTH = b'vehicle/gun/gunLength'

@@ -1,46 +1,46 @@
 import { r as e } from "../chunks/rolldown-runtime.js";
 import {
   $r as a,
-  An as s,
-  Br as t,
+  $t as s,
+  An as t,
+  Br as i,
   Er as n,
-  Fn as i,
-  I as r,
+  Fn as r,
+  I as l,
   Jn as o,
-  Mn as l,
-  Pr as d,
-  R as c,
-  Rr as _,
-  Xr as m,
-  Yn as p,
-  Zn as u,
-  _ as w,
-  _n as b,
-  an as h,
-  bt as g,
-  ci as T,
-  cn as f,
-  di as A,
-  dn as x,
-  fn as v,
-  g as P,
-  gn as y,
-  h as S,
-  hr as N,
-  in as B,
-  kn as L,
-  ln as j,
-  o as E,
-  oi as k,
-  on as I,
-  pn as U,
-  qn as C,
-  qr as V,
-  r as W,
-  rn as $,
-  rr as Y,
-  sr as F,
-  tn as O,
+  Jt as d,
+  Mn as c,
+  Pr as _,
+  R as m,
+  Rr as p,
+  Xr as u,
+  Xt as w,
+  Yn as b,
+  Yt as h,
+  Zn as g,
+  Zt as T,
+  _ as f,
+  _n as A,
+  ci as x,
+  di as v,
+  en as P,
+  fn as y,
+  g as S,
+  gn as N,
+  h as B,
+  hr as L,
+  kn as j,
+  ln as E,
+  nn as k,
+  o as I,
+  oi as U,
+  pn as C,
+  qn as V,
+  qr as W,
+  r as $,
+  rn as Y,
+  rr as F,
+  sr as O,
   ur as M,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
@@ -48,8 +48,8 @@ import { h as z } from "../chunks/vendor.js";
 import { i as D, r as G, s as H } from "../chunks/utils.js";
 import { n as q } from "../chunks/filename.js";
 import { n as X, t as J } from "../chunks/useKeyup.js";
-var K = e(T(), 1),
-  Z = (function (e) {
+var Z = e(x(), 1),
+  K = (function (e) {
     return (
       (e.BUY_BATTLE_PASS = "buyBattlePassReason"),
       (e.BUY_BATTLE_PASS_LEVELS = "buyBattlePassLevelsReason"),
@@ -60,7 +60,7 @@ var K = e(T(), 1),
       e
     );
   })({}),
-  [Q, ee] = b()(
+  [Q, ee] = A()(
     ({ observableModel: e }) => {
       const a = {
           root: e.object(),
@@ -68,56 +68,56 @@ var K = e(T(), 1),
           additionalRewards: e.array("additionalRewards.items"),
           packageRewards: e.array("packageRewards.items"),
           starterPackRewards: e.array("starterPackRewards.items"),
-          canToOpenAdditionView: N.box(!1),
+          canToOpenAdditionView: L.box(!1),
         },
-        s = y(() => {
+        s = N(() => {
           const { reason: e } = a.root.get();
-          return e === Z.BUY_BATTLE_PASS;
+          return e === K.BUY_BATTLE_PASS;
         }),
-        i = y(() => {
+        t = N(() => {
           const { reason: e } = a.root.get();
-          return e === Z.BUY_BATTLE_PASS_WITH_LEVELS;
+          return e === K.BUY_BATTLE_PASS_WITH_LEVELS;
         }),
-        r = y(() => {
+        r = N(() => {
           const { reason: e } = a.root.get();
-          return e === Z.BUY_MULTIPLE_BATTLE_PASS;
+          return e === K.BUY_MULTIPLE_BATTLE_PASS;
         }),
-        o = y(() => s() || r() || i()),
-        l = y(() => {
+        l = N(() => s() || r() || t()),
+        o = N(() => {
           const { reason: e } = a.root.get();
-          return e === Z.STYLE_UPGRADE;
+          return e === K.STYLE_UPGRADE;
         }),
-        d = y(
+        d = N(
           () =>
-            o() && !a.canToOpenAdditionView.get()
-              ? [...n(a.starterPackRewards.get(), t), ...n(a.packageRewards.get(), t)]
-              : n(a.additionalRewards.get(), t),
-          { equals: _ },
+            l() && !a.canToOpenAdditionView.get()
+              ? [...n(a.starterPackRewards.get(), i), ...n(a.packageRewards.get(), i)]
+              : n(a.additionalRewards.get(), i),
+          { equals: p },
         ),
-        c = y(() => d().length),
-        m = y(() => c() > 0),
-        p = y(() => n(a.mainRewards.get(), t), { equals: _ }),
-        u = y(() => {
-          const e = p();
+        c = N(() => d().length),
+        _ = N(() => c() > 0),
+        m = N(() => n(a.mainRewards.get(), i), { equals: p }),
+        u = N(() => {
+          const e = m();
           if (1 === e.length) return e;
           const a = [...e],
             s = a[0];
           return a[1] && s ? ((a[0] = a[1]), (a[1] = s), a) : a;
         }),
-        w = y(() => (a.root.get().isFinalReward ? u() : p())),
-        b = y(() => w().length),
-        h = y(() => {
+        w = N(() => (a.root.get().isFinalReward ? u() : m())),
+        b = N(() => w().length),
+        h = N(() => {
           const { isFinalReward: e } = a.root.get();
           return 1 === b() || e;
         }),
-        g = y(() => {
+        g = N(() => {
           const { isFinalReward: e } = a.root.get();
-          return (2 !== w().length && e) || o() || l();
+          return (2 !== w().length && e) || l() || o();
         }),
-        T = [Z.BUY_BATTLE_PASS_LEVELS, Z.BUY_BATTLE_PASS_WITH_LEVELS, Z.DEFAULT].includes(
+        T = [K.BUY_BATTLE_PASS_LEVELS, K.BUY_BATTLE_PASS_WITH_LEVELS, K.DEFAULT].includes(
           a.root.get().reason,
         ),
-        f = y(() => {
+        f = N(() => {
           const { isPostProgressionUnlocked: e, isExtra: s, isFinalReward: t } = a.root.get();
           return e && !s && t && T;
         });
@@ -125,13 +125,13 @@ var K = e(T(), 1),
         ...a,
         computes: {
           isReasonBuy: s,
-          isReasonBuyWithLevels: i,
+          isReasonBuyWithLevels: t,
           isMultiplePurchase: r,
-          isReasonBuyCurrently: o,
-          isReasonStyleUpgrade: l,
+          isReasonBuyCurrently: l,
+          isReasonStyleUpgrade: o,
           getAdditionalRewards: d,
           getAdditionalRewardsLength: c,
-          hasAdditionalRewards: m,
+          hasAdditionalRewards: _,
           getRewards: w,
           getRewardsLength: b,
           hasBigSizeReward: h,
@@ -153,52 +153,52 @@ var K = e(T(), 1),
   ae = "AdditionalRewards_c7f66cac",
   se = "AdditionalRewards_title_3afa6e1a",
   te = "AdditionalRewards_title__updateAnimation_3afa6e1a",
-  ne = "AdditionalRewards_reward_79ca4edb",
-  ie = "AdditionalRewards_rewardsList_532db93b",
-  re = p(),
-  oe = R.strings.battle_pass.battlePassAwardsView,
-  le = z(({ rewards: e, pageNumber: a, className: s }) => {
-    const { model: t } = ee(),
-      n = t.canToOpenAdditionView.get(),
-      { breakpoint: i } = o(),
-      d = i.weight >= u.large.weight ? f.Big : f.Small,
-      c = l(e, {
+  ie = "AdditionalRewards_reward_79ca4edb",
+  ne = "AdditionalRewards_rewardsList_532db93b",
+  re = b(),
+  le = R.strings.battle_pass.battlePassAwardsView,
+  oe = z(({ rewards: e, pageNumber: a, className: t }) => {
+    const { model: i } = ee(),
+      n = i.canToOpenAdditionView.get(),
+      { breakpoint: r } = o(),
+      _ = r.weight >= g.large.weight ? s.Big : s.Small,
+      m = c(e, {
         from: { opacity: 0, y: "20rem" },
         enter: { opacity: 1, y: "0rem" },
         trail: 100,
         config: { duration: 300, easing: G },
-        onStart: () => m.sound(R.sounds.bp_reward()),
+        onStart: () => u.sound(R.sounds.bp_reward()),
         delay: 1 === a ? 1600 - (n ? 800 : 0) : 100,
       });
     return (0, re.jsxs)("div", {
-      className: k(ae, s),
+      className: U(ae, t),
       children: [
-        (0, re.jsx)("div", { className: k(se, n && te), children: oe.additionalRewards.subText() }),
+        (0, re.jsx)("div", { className: U(se, n && te), children: le.additionalRewards.subText() }),
         (0, re.jsx)("div", {
-          className: ie,
-          children: c((e, a) => {
+          className: ne,
+          children: m((e, a) => {
             const s = a.item || a.name,
-              t = $(a, d),
-              n = (() => {
+              t = d(a, _),
+              i = (() => {
                 const e = a.value.split("_");
                 return "universal" === e[0]
-                  ? { value: e[e.length - 1], valueType: x.MULTI }
-                  : { value: a.value, valueType: h(a.name) };
+                  ? { value: e[e.length - 1], valueType: k.MULTI }
+                  : { value: a.value, valueType: w(a.name) };
               })(),
-              i = B({ tooltipId: a.tooltipId }, Number(a.tooltipContentId), {
+              n = h({ tooltipId: a.tooltipId }, Number(a.tooltipContentId), {
                 ignoreShowDelay: !0,
               });
-            return (0, re.jsx)(L.div, {
-              className: ne,
+            return (0, re.jsx)(j.div, {
+              className: ie,
               style: e,
-              children: (0, re.jsx)(r, {
+              children: (0, re.jsx)(l, {
                 name: s,
                 image: t,
                 special: a.overlayType,
-                value: n.value,
-                valueType: n.valueType,
-                size: d,
-                tooltipArgs: i,
+                value: i.value,
+                valueType: i.valueType,
+                size: _,
+                tooltipArgs: n,
               }),
             });
           }),
@@ -218,13 +218,13 @@ var K = e(T(), 1),
   ge = R.strings.battle_pass.battlePassAwardsView.footer,
   Te = z(({ className: e, parentRef: a }) => {
     const { model: s, controls: t } = ee(),
-      { seasonStopped: n, currentLevel: i } = s.root.get();
-    J({ [d.ENTER]: t.buy, [d.SPACE]: t.buy });
+      { seasonStopped: i, currentLevel: n } = s.root.get();
+    J({ [_.ENTER]: t.buy, [_.SPACE]: t.buy });
     const { breakpoint: r } = o(),
-      l = r.weight >= u.medium.weight;
+      l = r.weight >= g.medium.weight;
     return (0, re.jsxs)("div", {
       ref: a,
-      className: k(de, e),
+      className: U(de, e),
       children: [
         (0, re.jsxs)("div", {
           className: ce,
@@ -236,7 +236,7 @@ var K = e(T(), 1),
                 (0, re.jsx)("div", { className: pe, children: ge.bpTitle() }),
                 (0, re.jsx)("div", {
                   className: ue,
-                  children: i >= 45 ? ge.bpLastStagesTitle() : ge.bpInProgressTitle(),
+                  children: n >= 45 ? ge.bpLastStagesTitle() : ge.bpInProgressTitle(),
                 }),
               ],
             }),
@@ -248,10 +248,10 @@ var K = e(T(), 1),
             (0, re.jsx)("div", { className: he }),
             (0, re.jsx)("div", {
               className: be,
-              children: (0, re.jsx)(S, {
-                disabled: n,
-                type: w.main,
-                size: l ? P.medium : P.small,
+              children: (0, re.jsx)(B, {
+                disabled: i,
+                type: f.main,
+                size: l ? S.medium : S.small,
                 onClick: t.buy,
                 children: ge.bpButtonTitle(),
               }),
@@ -272,33 +272,33 @@ var K = e(T(), 1),
   Ne = R.strings.battle_pass.battlePassAwardsView,
   Be = z(({ button: e, className: a }) => {
     const { model: s, controls: t } = ee(),
-      { breakpoint: n } = o(),
-      { reason: i, chapterID: r, isBaseStyleLevel: l, isPostProgressionUnlocked: d } = s.root.get(),
+      { breakpoint: i } = o(),
+      { reason: n, chapterID: r, isBaseStyleLevel: l, isPostProgressionUnlocked: d } = s.root.get(),
       c = s.computes.hasPostProgressionBanner(),
       _ = s.computes.isReasonBuyCurrently(),
       m = ((e, a, s) => {
         switch (e) {
-          case Z.BUY_BATTLE_PASS:
-            return (0, re.jsx)(g, {
+          case K.BUY_BATTLE_PASS:
+            return (0, re.jsx)(E, {
               text: Ne.mainReward.bpBuyAwardsCaption(),
               binding: { chapter: R.strings.battle_pass.chapter.fullName.$num(a) },
             });
-          case Z.BUY_BATTLE_PASS_WITH_LEVELS:
-            return (0, re.jsx)(g, {
+          case K.BUY_BATTLE_PASS_WITH_LEVELS:
+            return (0, re.jsx)(E, {
               text: Ne.mainReward.bpBuyWithLevels(),
               binding: { chapter: R.strings.battle_pass.chapter.fullName.$num(a) },
             });
-          case Z.BUY_MULTIPLE_BATTLE_PASS:
+          case K.BUY_MULTIPLE_BATTLE_PASS:
             return Ne.footer.allChaptersText();
-          case Z.STYLE_UPGRADE:
+          case K.STYLE_UPGRADE:
             return s ? Ne.footer.bpDescriptionGotStyle() : "";
           default:
             return "";
         }
-      })(i, r, l),
-      p = n.weight >= u.medium.weight;
+      })(n, r, l),
+      p = i.weight >= g.medium.weight;
     return (0, re.jsxs)("div", {
-      className: k(fe, a, d && Ae),
+      className: U(fe, a, d && Ae),
       children: [
         c
           ? (0, re.jsxs)("div", {
@@ -308,22 +308,22 @@ var K = e(T(), 1),
                 (0, re.jsx)("div", { children: Ne.footer.postProgressionText() }),
               ],
             })
-          : Boolean(m) && (0, re.jsx)("div", { className: k(ve, _ && Pe), children: m }),
+          : Boolean(m) && (0, re.jsx)("div", { className: U(ve, _ && Pe), children: m }),
         (0, re.jsxs)("div", {
           className: ye,
           "data-test-id": "buttonContainer",
           children: [
-            (0, re.jsx)(S, {
-              type: w.primary,
-              size: p ? P.medium : P.small,
+            (0, re.jsx)(B, {
+              type: f.primary,
+              size: p ? S.medium : S.small,
               onClick: e.onClick,
               children: e.text,
             }),
             c &&
               e.hasPostProgressionButton &&
-              (0, re.jsx)(S, {
-                type: w.secondary,
-                size: p ? P.medium : P.small,
+              (0, re.jsx)(B, {
+                type: f.secondary,
+                size: p ? S.medium : S.small,
                 onClick: t.onShowPostProgression,
                 mixClass: Se,
                 children: Ne.footer.postProgressionButton(),
@@ -359,7 +359,7 @@ var K = e(T(), 1),
   Ue = "Glow_91b75819",
   Ce = ({ className: e }) =>
     (0, re.jsx)("div", {
-      className: k(Ie, e),
+      className: U(Ie, e),
       children: (0, re.jsx)("img", {
         className: Ue,
         src: "swf://gui/flash/animations/battlePass/rays.swf",
@@ -369,19 +369,19 @@ var K = e(T(), 1),
   Ve = "AttachmentOverlay_cb258ef",
   We = ({ overlayType: e, rewardSize: a, className: s }) =>
     (0, re.jsx)("div", {
-      className: k(Ve, s),
+      className: U(Ve, s),
       style: {
         backgroundImage: `url(R.images.gui.maps.icons.customization.rarity.glowWithSign.${a}.${e})`,
       },
     }),
   $e = "Compensation_50897e74",
-  Ye = A.resolve("images"),
+  Ye = v.resolve("images"),
   Fe = ({ className: e }) => {
-    const a = C(
+    const a = V(
       Ye.readOrEmpty("battlePass.icons.compensation"),
       Ye.readOrEmpty("battlePass.icons.compensation_large"),
     );
-    return (0, re.jsx)("div", { className: k($e, e), style: { backgroundImage: `url(${a})` } });
+    return (0, re.jsx)("div", { className: U($e, e), style: { backgroundImage: `url(${a})` } });
   },
   Oe = {
     base: "TankName_6f5fa973",
@@ -399,11 +399,11 @@ var K = e(T(), 1),
   Me = (e, a) => ({
     backgroundImage: `url(R.images.gui.maps.icons.vehicleTypes.big.${e.replace("-", "_")}${a ? "_elite" : ""})`,
   }),
-  ze = ({ isElite: e, vehicleName: a, vehicleType: s, vehicleLvl: t, isWide: n }) =>
+  ze = ({ isElite: e, vehicleName: a, vehicleType: s, vehicleLvl: t, isWide: i }) =>
     (0, re.jsxs)("div", {
-      className: k(Oe.base, n && Oe.base__wide),
+      className: U(Oe.base, i && Oe.base__wide),
       children: [
-        (0, re.jsx)("div", { className: Oe.level, children: Y(t) }),
+        (0, re.jsx)("div", { className: Oe.level, children: F(t) }),
         (0, re.jsx)("div", { className: Oe.type, style: Me(s, e) }),
         (0, re.jsx)("div", { className: Oe.name, children: a }),
       ],
@@ -412,22 +412,24 @@ var K = e(T(), 1),
   Ge = R.strings.battle_pass,
   He = ({ type: e, value: s }) => {
     switch (e) {
-      case j.BattlaPassFinalAchievement:
-        return (0, re.jsx)(g, {
+      case P.BattlaPassFinalAchievement:
+        return (0, re.jsx)(E, {
           text: Ge.battlePassAwardsView.mainReward.reward(),
           binding: { name: s },
         });
-      case j.TmanToken:
-        return (0, re.jsx)(g, {
+      case P.TmanToken:
+        return (0, re.jsx)(E, {
           classMix: De,
           text: Ge.battlePassAwardsView.mainReward.commander(),
           binding: { name: s },
         });
-      case j.Gold:
-      case j.Credits:
-      case j.Crystal:
-      case j.EquipCoin:
-        return (0, re.jsx)(I, { format: "integral", value: Number(s) });
+      case P.Gold:
+      case P.Credits:
+      case P.Crystal:
+      case P.EquipCoin:
+      case P.FreeXp:
+      case P.BattlePassTaler:
+        return (0, re.jsx)(T, { format: "integral", value: Number(s) });
       default:
         return (0, re.jsx)(re.Fragment, { children: a(s) });
     }
@@ -454,35 +456,35 @@ var K = e(T(), 1),
   Je = ({ reward: e, size: a, className: s }) => {
     const {
         name: t,
-        userName: n,
-        vehicleLvl: i,
+        userName: i,
+        vehicleLvl: n,
         vehicleName: r,
-        vehicleType: o,
-        isElite: l,
+        vehicleType: l,
+        isElite: o,
         isCollectionEntity: d,
       } = e,
-      c = t === j.Vehicles;
+      c = t === P.Vehicles;
     return (0, re.jsxs)("div", {
-      className: k(qe.base, qe[`base__${a}`], qe[`base__${t}`], s),
+      className: U(qe.base, qe[`base__${a}`], qe[`base__${t}`], s),
       children: [
         (0, re.jsx)("div", {
           className: qe.title,
           children:
-            c && i && r && o
+            c && n && r && l
               ? (0, re.jsx)(ze, {
-                  vehicleLvl: i,
+                  vehicleLvl: n,
                   vehicleName: r,
-                  vehicleType: o,
-                  isElite: l || !1,
+                  vehicleType: l,
+                  isElite: o || !1,
                   isWide: a === Qe.Wide,
                 })
-              : (0, re.jsx)(He, { type: t, value: n }),
+              : (0, re.jsx)(He, { type: t, value: i }),
         }),
         d && (0, re.jsx)("div", { className: qe.subtitle, children: Xe.common.collectionText() }),
       ],
     });
   },
-  Ke = {
+  Ze = {
     base: "Reward_c14bb065",
     imageWrapper: "Reward_imageWrapper_ee9e0933",
     image: "Reward_image_39bfebdb",
@@ -504,108 +506,108 @@ var K = e(T(), 1),
     windowIn: "Reward_windowIn_21f091ec",
     fadeOut: "Reward_fadeOut_21f091ec",
   },
-  Ze = R.strings.battle_pass,
+  Ke = R.strings.battle_pass,
   Qe = (function (e) {
     return ((e.Normal = "normal"), (e.Wide = "wide"), (e.Small = "small"), e);
   })({}),
-  ea = [j.BattlaPassFinalAchievement, j.TmanToken, j.Vehicles],
+  ea = [P.BattlaPassFinalAchievement, P.TmanToken, P.Vehicles],
   aa = [
-    W.credits,
-    W.gold,
-    W.crystal,
-    W.xp,
-    W.freeXP,
-    W.equipCoin,
-    j.BattlaPassFinalAchievement,
-    j.TmanToken,
-    j.Vehicles,
-    j.PremiumPlus,
-    j.BattlePassTaler,
+    $.credits,
+    $.gold,
+    $.crystal,
+    $.xp,
+    $.freeXP,
+    $.equipCoin,
+    P.BattlaPassFinalAchievement,
+    P.TmanToken,
+    P.Vehicles,
+    P.PremiumPlus,
+    P.BattlePassTaler,
   ],
   sa = z(({ reward: e, rewardListIndex: a }) => {
-    const { model: s } = ee(),
-      t = s.canToOpenAdditionView.get(),
-      n = s.computes.hasBigSizeReward(),
-      i = s.computes.getRewardsLength(),
+    const { model: t } = ee(),
+      i = t.canToOpenAdditionView.get(),
+      n = t.computes.hasBigSizeReward(),
+      r = t.computes.getRewardsLength(),
       {
-        overlayType: r,
+        overlayType: l,
         tooltipContentId: o,
-        tooltipId: l,
-        name: d,
+        tooltipId: d,
+        name: c,
         userName: _,
-        value: m,
-        isCompensation: p,
+        value: p,
+        isCompensation: u,
       } = e,
-      u = (() => {
-        const e = m.split("_");
-        return "universal" === e[0] ? e[e.length - 1] : m;
+      w = (() => {
+        const e = p.split("_");
+        return "universal" === e[0] ? e[e.length - 1] : p;
       })(),
-      w = ((b = d), !aa.includes(b) && Number(u) > 1);
-    var b;
-    const h = ((e) => ea.includes(e))(d) || (_ && _.length > 0),
-      T = n ? (1 === i || 1 === a ? "wide" : "small") : "normal";
+      b = ((h = c), !aa.includes(h) && Number(w) > 1);
+    var h;
+    const g = ((e) => ea.includes(e))(c) || (_ && _.length > 0),
+      T = n ? (1 === r || 1 === a ? "wide" : "small") : "normal";
     return (0, re.jsxs)("div", {
-      className: k(Ke.base, Ke[`base__${T}`], t && Ke.base__updateAnimation),
+      className: U(Ze.base, Ze[`base__${T}`], i && Ze.base__updateAnimation),
       children: [
-        (0, re.jsx)(c, {
+        (0, re.jsx)(m, {
           ignoreShowDelay: !0,
           contentId: Number(o),
-          args: { tooltipId: l },
+          args: { tooltipId: d },
           children: (0, re.jsxs)("div", {
-            className: Ke.imageWrapper,
+            className: Ze.imageWrapper,
             children: [
               (0, re.jsx)("div", {
-                className: Ke.image,
+                className: Ze.image,
                 style: D(e),
                 children:
-                  p && (0, re.jsx)(Fe, { className: k(Ke.compensation, Ke[`compensation__${T}`]) }),
+                  u && (0, re.jsx)(Fe, { className: U(Ze.compensation, Ze[`compensation__${T}`]) }),
               }),
-              H(d) &&
+              H(c) &&
                 (0, re.jsx)(We, {
-                  overlayType: r,
-                  rewardSize: f.S600x450,
-                  className: Ke.attachment,
+                  overlayType: l,
+                  rewardSize: s.S600x450,
+                  className: Ze.attachment,
                 }),
-              w &&
+              b &&
                 (0, re.jsx)("div", {
-                  className: Ke.count,
-                  children: (0, re.jsx)(g, {
-                    text: Ze.common.multiplier(),
-                    binding: { multiplier: u },
+                  className: Ze.count,
+                  children: (0, re.jsx)(E, {
+                    text: Ke.common.multiplier(),
+                    binding: { multiplier: w },
                   }),
                 }),
             ],
           }),
         }),
-        h && (0, re.jsx)(Je, { reward: e, size: T, className: Ke.title }),
+        g && (0, re.jsx)(Je, { reward: e, size: T, className: Ze.title }),
       ],
     });
   }),
   ta = "Rewards_1a8854f",
-  na = "Rewards_base__updateSize_222a87fa",
-  ia = z(() => {
+  ia = "Rewards_base__updateSize_222a87fa",
+  na = z(() => {
     const { model: e } = ee(),
       a = e.canToOpenAdditionView.get(),
       s = e.computes.getRewards();
     return (0, re.jsx)("div", {
-      className: k(ta, a && na),
+      className: U(ta, a && ia),
       children: s.map((e, a) => (0, re.jsx)(sa, { reward: e, rewardListIndex: a }, `reward-${a}`)),
     });
   }),
   ra = "Ribbon_2234841",
-  oa = "Ribbon_base__indentWide_72bb1f1",
-  la = z(() => {
+  la = "Ribbon_base__indentWide_72bb1f1",
+  oa = z(() => {
     const { model: e } = ee(),
       { isBattlePassPurchased: a, chapterID: s } = e.root.get(),
       t = e.computes.hasBigSizeReward(),
-      n = e.computes.isReasonBuyCurrently(),
-      i = t || n,
+      i = e.computes.isReasonBuyCurrently(),
+      n = t || i,
       { breakpoint: r } = o(),
       l = ((e) => {
         switch (e) {
-          case u.small.name:
+          case g.small.name:
             return "small";
-          case u.medium.name:
+          case g.medium.name:
             return "medium";
           default:
             return "large";
@@ -614,37 +616,37 @@ var K = e(T(), 1),
       d = {
         backgroundImage: `url(${Le({ path: R.images.gui.maps.icons.battlePass.logo.ribbon, name: je.Chapter, id: s }, { name: "ribbon", postfix: `${l}${a ? "_with_bp" : ""}` })})`,
       };
-    return (0, re.jsx)("div", { className: k(ra, i && oa), style: d });
+    return (0, re.jsx)("div", { className: U(ra, n && la), style: d });
   }),
   da = "MainRewards_c825d49e",
   ca = "MainRewards_glow_31c8c598",
   _a = "MainRewards_rays_11ac61d3",
   ma = z(({ className: e }) => {
     const { model: a } = ee(),
-      t = a.canToOpenAdditionView.get(),
-      n = a.computes.isReasonBuyCurrently(),
-      i = a.computes.hasGlowAnimation(),
-      [r, o] = (0, K.useState)(!1),
-      { contentOpacity: l } = s({
+      s = a.canToOpenAdditionView.get(),
+      i = a.computes.isReasonBuyCurrently(),
+      n = a.computes.hasGlowAnimation(),
+      [r, l] = (0, Z.useState)(!1),
+      { contentOpacity: o } = t({
         from: { contentOpacity: 1 },
-        contentOpacity: t ? 1 : 0,
+        contentOpacity: s ? 1 : 0,
         config: { duration: 400 },
         onResolve: () => {
-          t && o(!0);
+          s && l(!0);
         },
       });
     return (0, re.jsxs)("div", {
-      className: k(da, e),
+      className: U(da, e),
       children: [
-        i && !t && (0, re.jsx)(Ce, { className: ca }),
+        n && !s && (0, re.jsx)(Ce, { className: ca }),
         (0, re.jsx)("div", { className: _a }),
-        (0, re.jsx)(la, {}),
-        n && !r
-          ? (0, re.jsx)(L.div, {
-              style: { opacity: l.to({ output: [1, 0] }) },
+        (0, re.jsx)(oa, {}),
+        i && !r
+          ? (0, re.jsx)(j.div, {
+              style: { opacity: o.to({ output: [1, 0] }) },
               children: (0, re.jsx)(ke, {}),
             })
-          : (0, re.jsx)(ia, {}),
+          : (0, re.jsx)(na, {}),
       ],
     });
   }),
@@ -672,39 +674,39 @@ var K = e(T(), 1),
   Ia = R.strings.battle_pass,
   Ua = (e) =>
     e
-      ? (0, re.jsx)(g, {
+      ? (0, re.jsx)(E, {
           text: Ia.battlePassAwardsView.header.bpTitle(),
           binding: { chapter: Ia.chapter.fullNameUppercased.$num(e) },
         })
       : Ia.battlePassAwardsView.header.bpTitleWithoutChapter(),
   Ca = (e, a) => {
     switch (e) {
-      case Z.BUY_BATTLE_PASS:
-      case Z.BUY_MULTIPLE_BATTLE_PASS:
-      case Z.BUY_BATTLE_PASS_WITH_LEVELS:
+      case K.BUY_BATTLE_PASS:
+      case K.BUY_MULTIPLE_BATTLE_PASS:
+      case K.BUY_BATTLE_PASS_WITH_LEVELS:
         return Ia.battlePassAwardsView.header.bpTitleWithoutChapter();
-      case Z.BUY_BATTLE_PASS_LEVELS:
-      case Z.STYLE_UPGRADE:
-      case Z.DEFAULT:
+      case K.BUY_BATTLE_PASS_LEVELS:
+      case K.STYLE_UPGRADE:
+      case K.DEFAULT:
         return Ua(a);
     }
     return (console.warn("Unknown title reason: ", e), Ua(a));
   },
   Va = (e, a, s) => {
     switch (e) {
-      case Z.BUY_BATTLE_PASS:
-      case Z.BUY_MULTIPLE_BATTLE_PASS:
-      case Z.BUY_BATTLE_PASS_WITH_LEVELS:
+      case K.BUY_BATTLE_PASS:
+      case K.BUY_MULTIPLE_BATTLE_PASS:
+      case K.BUY_BATTLE_PASS_WITH_LEVELS:
         return Ia.battlePassAwardsView.header.bpBoughtText();
-      case Z.BUY_BATTLE_PASS_LEVELS:
+      case K.BUY_BATTLE_PASS_LEVELS:
         return a
           ? Ia.battlePassAwardsView.header.bpFinalLevelText()
           : Ia.battlePassAwardsView.header.bpLevelsText();
-      case Z.STYLE_UPGRADE:
+      case K.STYLE_UPGRADE:
         return s
           ? Ia.battlePassAwardsView.header.styleReceivedText()
           : Ia.battlePassAwardsView.header.styleUpgradedText();
-      case Z.DEFAULT:
+      case K.DEFAULT:
         return a
           ? Ia.battlePassAwardsView.header.bpFinalLevelText()
           : Ia.battlePassAwardsView.header.bpLevelsText();
@@ -715,7 +717,7 @@ var K = e(T(), 1),
     s
       ? Ia.battlePassAwardsView.additionalRewards.seeMoreButtonText()
       : e
-        ? (0, re.jsx)(g, {
+        ? (0, re.jsx)(E, {
             text: Ia.battlePassAwardsView.additionalRewards.bpRemainLevelsAwardsText(),
             binding: { remainingAwardsCount: a },
           })
@@ -725,11 +727,11 @@ var K = e(T(), 1),
       {
         reason: s,
         chapterID: t,
-        isFinalReward: n,
-        isBaseStyleLevel: r,
-        isNeedToShowOffer: o,
+        isFinalReward: i,
+        isBaseStyleLevel: n,
+        isNeedToShowOffer: l,
       } = e.root.get(),
-      l = e.canToOpenAdditionView.get(),
+      o = e.canToOpenAdditionView.get(),
       d = e.computes.getAdditionalRewards(),
       c = e.computes.getAdditionalRewardsLength(),
       _ = e.computes.hasAdditionalRewards(),
@@ -739,31 +741,31 @@ var K = e(T(), 1),
       w = e.computes.hasPostProgressionBanner(),
       b = e.computes.hasBigSizeReward(),
       h = e.computes.getRewards().length > 0,
-      [g, T] = (0, K.useState)(1),
-      [f, A] = (0, K.useState)(0),
-      [x, v] = (0, K.useState)(!1),
-      P = m && h && !l,
-      y = `${V(f)}rem`;
-    i(a.close);
-    const S = { title: Ca(s, t), subtitle: Va(s, n, r) },
+      [g, T] = (0, Z.useState)(1),
+      [f, A] = (0, Z.useState)(0),
+      [x, v] = (0, Z.useState)(!1),
+      P = m && h && !o,
+      y = `${W(f)}rem`;
+    r(a.close);
+    const S = { title: Ca(s, t), subtitle: Va(s, i, n) },
       N = d.slice(10 * (g - 1), 10 * g),
       B = N.length,
       L = Math.ceil(c / 10),
       j = g < L,
-      I = L > 1,
-      U = o && !u && !j && !w,
-      C = U && I,
-      W = !U || C,
-      $ = (0, K.useRef)(null),
+      E = L > 1,
+      k = l && !u && !j && !w,
+      C = k && E,
+      V = !k || C,
+      $ = (0, Z.useRef)(null),
       Y = () => {
-        F(() => {
+        O(() => {
           $ && $.current && A($.current.offsetHeight);
         });
       };
-    ((0, K.useEffect)(() => {
+    ((0, Z.useEffect)(() => {
       (Y(), v(!1));
-    }, [U, C]),
-      (0, K.useEffect)(() => {
+    }, [k, C]),
+      (0, Z.useEffect)(() => {
         const e = () => {
           (Y(), v(!0));
         };
@@ -774,10 +776,10 @@ var K = e(T(), 1),
           }
         );
       }, []));
-    const O = ((e, a, s, t, n, i) => ({
-        onClick: i,
-        text: Wa(n, a > t * (s + 1) ? 10 : a - t * s, e),
-        hasPostProgressionButton: !e && !n,
+    const F = ((e, a, s, t, i, n) => ({
+        onClick: n,
+        text: Wa(i, a > t * (s + 1) ? 10 : a - t * s, e),
+        hasPostProgressionButton: !e && !i,
       }))(P, c, g, B, j, () => {
         P ? a.enableToOpenAdditionView() : j ? T(g + 1) : a.close();
       }),
@@ -789,16 +791,16 @@ var K = e(T(), 1),
         "--banner-height": y,
       };
     return (0, re.jsxs)("div", {
-      className: k(pa, p && l && Pa),
+      className: U(pa, p && o && Pa),
       style: z,
       children: [
-        (0, re.jsx)("div", { className: k(ua, !t && wa) }),
+        (0, re.jsx)("div", { className: U(ua, !t && wa) }),
         (0, re.jsxs)("div", {
           className: ba,
           children: [
             (0, re.jsx)("div", {
               className: ha,
-              children: (0, re.jsx)(E, {
+              children: (0, re.jsx)(I, {
                 caption: R.strings.menu.viewHeader.closeBtn.label(),
                 type: "close",
                 side: "right",
@@ -813,29 +815,29 @@ var K = e(T(), 1),
                   children: (0, re.jsx)(X, { title: S.title, status: S.subtitle }),
                 }),
                 (0, re.jsxs)("div", {
-                  className: k(fa, M && Aa),
+                  className: U(fa, M && Aa),
                   children: [
-                    (0, re.jsx)(ma, { className: k(ya, C && Sa, C && !x && Na) }),
+                    (0, re.jsx)(ma, { className: U(ya, C && Sa, C && !x && Na) }),
                     _ &&
-                      (0, re.jsx)(le, {
+                      (0, re.jsx)(oe, {
                         rewards: N,
                         pageNumber: g,
-                        className: k(Ra, C && xa, C && !x && va),
+                        className: U(Ra, C && xa, C && !x && va),
                       }),
                   ],
                 }),
               ],
             }),
-            W && (0, re.jsx)(Be, { button: O, className: k(Ba, C && La, !U && ja) }),
-            U && (0, re.jsx)(Te, { className: k(Ea, I && ka), parentRef: $ }),
+            V && (0, re.jsx)(Be, { button: F, className: U(Ba, C && La, !k && ja) }),
+            k && (0, re.jsx)(Te, { className: U(Ea, E && ka), parentRef: $ }),
           ],
         }),
       ],
     });
   });
-v(
-  new U()
-    .add(O)
+y(
+  new C()
+    .add(Y)
     .addWithProps(Q, {})
     .render((0, re.jsx)($a, {})),
 );

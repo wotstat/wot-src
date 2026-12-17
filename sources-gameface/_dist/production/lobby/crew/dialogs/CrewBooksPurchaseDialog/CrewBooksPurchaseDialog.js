@@ -226,7 +226,7 @@
             children: () => r,
             displayStatus: () => i.W,
             displayStatusIs: () => k,
-            enableFullScreenModeSupported: () => N,
+            enableFullScreenModeSupported: () => L,
             events: () => a.U,
             extraSize: () => T,
             forceTriggerMouseMove: () => v,
@@ -249,7 +249,7 @@
             setEventHandled: () => C,
             setInputPaddingsRem: () => l,
             setSidePaddingsRem: () => m,
-            whenTutorialReady: () => L,
+            whenTutorialReady: () => N,
           }));
         var n = t(1308),
           r = t(5544),
@@ -332,13 +332,13 @@
               viewEnv.getExtraSizeRem(e, u);
             },
           },
-          L = Promise.all([
+          N = Promise.all([
             new Promise((e) => {
               window.isDomBuilt ? e() : a.U.onDomBuilt(e);
             }),
             engine.whenReady,
           ]);
-        function N() {
+        function L() {
           viewEnv.setFullscreenModeSupported(!0);
         }
         function P(e) {
@@ -1289,7 +1289,7 @@
         var k = t(1533),
           T = t.n(k);
         t(8354);
-        const L = (e) => e.replace(/&nbsp;/g, " ");
+        const N = (e) => e.replace(/&nbsp;/g, " ");
         (() => {
           const e = new RegExp(
             [
@@ -1303,7 +1303,7 @@
             "gum",
           );
         })();
-        var N = t(828),
+        var L = t(828),
           P = t(6609);
         (Date.now(), P.Ew.getRegionalDateTime, P.Ew.getFormattedDateTime);
         const M = (e = 1) => {
@@ -1357,7 +1357,7 @@
             return "";
           };
         const $ = () => (window.injected || (window.injected = new Map()), window.injected);
-        const j = N.Sw.instance;
+        const j = L.Sw.instance;
         let G = (function (e) {
           return ((e.None = "None"), (e.Shallow = "Shallow"), (e.Deep = "Deep"), e);
         })({});
@@ -1413,7 +1413,7 @@
             _
           );
         };
-        N.Sw.instance;
+        L.Sw.instance;
         var z = t(4020);
         const q = (e) => {
           console.error(e.type + ": useKeydownListener hook :: Callback is not defined");
@@ -1538,7 +1538,7 @@
                       ((t.onreadystatechange = () => {
                         4 === t.readyState &&
                           (200 === t.status
-                            ? (0, N.Eu)().then(() => {
+                            ? (0, L.Eu)().then(() => {
                                 (console.info(`Sub view ${u} loaded: ${e}`),
                                   engine.TriggerEvent(`subView:inject->${u}`, t.responseText));
                               })
@@ -1889,7 +1889,7 @@
               Object.assign(
                 {
                   __Type: "GFViewEventProxy",
-                  type: N.B0.TOOLTIP,
+                  type: L.B0.TOOLTIP,
                   contentID: e,
                   decoratorID: u,
                   targetID: n,
@@ -2125,10 +2125,10 @@
             )
           );
         };
-        let Le = (function (e) {
+        let Ne = (function (e) {
           return ((e.backport = "backport"), (e.normal = "normal"), (e.absent = "absent"), e);
         })({});
-        const Ne = "DialogTemplateButton_base_aad71",
+        const Le = "DialogTemplateButton_base_aad71",
           Pe = "DialogTemplateButton_label_e6dd2",
           Me = "DialogTemplateButton_label__noTooltip_b14f4",
           Ie = (0, n.memo)(
@@ -2149,26 +2149,26 @@
                     (e = s.type),
                     (u = { buttonID: t }),
                     {
-                      isEnabled: e !== Le.absent,
+                      isEnabled: e !== Ne.absent,
                       args: u,
                       contentId: R.views.dialogs.common.DialogTemplateGenericTooltip("resId"),
                       decoratorId:
-                        e === Le.normal
+                        e === Ne.normal
                           ? R.views.common.tooltip_window.tooltip_window.TooltipWindow("resId")
                           : void 0,
-                      ignoreShowDelay: e === Le.backport,
+                      ignoreShowDelay: e === Ne.backport,
                       ignoreMouseClick: !0,
                     }
                   );
                   var e, u;
                 }, [s.type, t]),
-                _ = p()(Pe, s.type !== Le.absent && Me);
+                _ = p()(Pe, s.type !== Ne.absent && Me);
               return r().createElement(
                 Ce,
                 l,
                 r().createElement(
                   "div",
-                  { className: Ne },
+                  { className: Le },
                   r().createElement(
                     ge,
                     {
@@ -2325,9 +2325,9 @@
         });
         const Ge = ({ value: e, format: u = "integral" }) => {
             const t = (function (e) {
-                return "gold" === e ? N.B3.GOLD : N.B3.INTEGRAL;
+                return "gold" === e ? L.B3.GOLD : L.B3.INTEGRAL;
               })(u),
-              n = N.Z5.getNumberFormat(e, t);
+              n = L.Z5.getNumberFormat(e, t);
             return void 0 !== e && void 0 !== n ? n : null;
           },
           Xe = {
@@ -2592,7 +2592,7 @@
                   document.removeEventListener("mouseup", this.handleMouseUp));
               }),
               (this.formatValue = (e) =>
-                this.props.currencyType ? N.Z5.getNumberFormat(e, N.B3.GOLD) : e.toString()),
+                this.props.currencyType ? L.Z5.getNumberFormat(e, L.B3.GOLD) : e.toString()),
               (this.getValidValue = (e) => {
                 const u = Math.min(this.props.maximum, Math.max(this.props.minimum, e)),
                   t = this.props.stepSize;
@@ -2623,7 +2623,7 @@
                   u && 1 === r && 1 === a.length && (a = "0"));
                 const c = Number(a.trim().replace(/\D/g, "")),
                   l = Number.isSafeInteger(c) ? c : Number.MAX_SAFE_INTEGER,
-                  _ = this.props.currencyType ? N.Z5.getNumberFormat(l, N.B3.GOLD) : l.toString(),
+                  _ = this.props.currencyType ? L.Z5.getNumberFormat(l, L.B3.GOLD) : l.toString(),
                   d = !isNaN(Number(a.replace(" ", "")));
                 n.value = _;
                 const m = new RegExp(/\d/g);
@@ -2768,7 +2768,7 @@
                   }
               }),
               (this.allowOnlyNumbers = (e) => {
-                e.which in Ze || e.preventDefault();
+                (e.which >= Ze.ZERO && e.which <= Ze.NINE) || e.preventDefault();
               }),
               (this.increment = () => {
                 const e = Math.min(
@@ -2854,7 +2854,7 @@
           }
           get formattedValue() {
             return this.props.currencyType
-              ? N.Z5.getNumberFormat(this.state.value, N.B3.GOLD)
+              ? L.Z5.getNumberFormat(this.state.value, L.B3.GOLD)
               : this.state.value.toString();
           }
           get buttonIncrementIsDisabled() {
@@ -3344,13 +3344,13 @@
                   ),
                   n
                 );
-              })(L(e).replace(/&zwnbsp;/g, "\ufeff"), u, t),
+              })(N(e).replace(/&zwnbsp;/g, "\ufeff"), u, t),
             );
             return bu(n);
           },
           ku = (e, u) => !e || e.offsetTop + e.offsetHeight > u,
           Tu = (e, u) => e.offsetLeft + e.offsetWidth - u,
-          Lu = (e, u, t) => {
+          Nu = (e, u, t) => {
             if (!e || !e.textContent) return [!1, 0];
             if (e.offsetLeft > u) return [!1, 0];
             const n = Tu(e, u),
@@ -3364,7 +3364,7 @@
             const s = Math.max(t + a, 0);
             return r < s ? [!1, 0] : [!0, s];
           },
-          Nu = (e, u, t, n, i, a) => {
+          Lu = (e, u, t, n, i, a) => {
             let s = -1,
               o = null;
             for (let c = t; c >= 0; c--) {
@@ -3373,7 +3373,7 @@
               if (l === su.LineBreak || l === su.NewLine || l === su.Binding) continue;
               const _ = t.textContent || "";
               if (!(t.childElementCount > 1)) {
-                const e = Lu(t, n, i),
+                const e = Nu(t, n, i),
                   l = e[0],
                   d = e[1];
                 if (!l) {
@@ -3389,7 +3389,7 @@
                 const e = t.children,
                   l = u[c],
                   d = l.props.children,
-                  m = Nu(e, d, e.length - 1, n, i, a),
+                  m = Lu(e, d, e.length - 1, n, i, a),
                   E = m[0],
                   p = m[1];
                 if (!(E < 0)) {
@@ -3421,7 +3421,7 @@
                 return t - 1;
               })(c, a);
             if (l < 0) return [r, !1];
-            const _ = Nu(c, r, l, s, n.length, n),
+            const _ = Lu(c, r, l, s, n.length, n),
               d = _[0],
               m = _[1];
             return (m && (r.splice(d, 1, m), r.splice(d + 1)), [r, !0]);

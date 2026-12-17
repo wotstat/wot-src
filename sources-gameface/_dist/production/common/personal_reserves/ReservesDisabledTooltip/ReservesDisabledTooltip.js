@@ -408,6 +408,7 @@
                 const n = new ResizeObserver(() => {
                   const n = e.scrollWidth,
                     t = e.scrollHeight;
+                  if (n <= 0 || t <= 0) return;
                   (ye.view.resize(n, t),
                     (document.body.style.width = `${n}px`),
                     (document.body.style.height = `${t}px`));
@@ -419,7 +420,7 @@
                     bottom: parseInt(o.getPropertyValue("padding-bottom"), 10),
                   });
                 });
-                return (n.observe(e), n.disconnect);
+                return (n.observe(e), () => n.disconnect());
               }),
               (0, s.useEffect)(u, []),
               l().createElement(

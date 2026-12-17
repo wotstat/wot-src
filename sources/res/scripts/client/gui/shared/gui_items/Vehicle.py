@@ -179,6 +179,7 @@ class VEHICLE_TAGS(CONST_CONTAINER):
     BATTLE_ROYALE = b'battle_royale'
     RENT_PROMOTION = b'rent_promotion'
     EARN_CRYSTALS = b'earn_crystals'
+    FREE_XP_RESERVE = b'freeXP_reserve'
     MAPS_TRAINING = b'maps_training'
     T34_DISCLAIMER = b't34_disclaimer'
     CLAN_WARS_BATTLES = b'clanWarsBattles'
@@ -665,8 +666,7 @@ class Vehicle(FittingItem):
             outfitComponent = self.__getCustomOutfitComponent(proxy, season)
             if commonOutfitComponent:
                 outfitComponent = outfitComponent.applyDiff(commonOutfitComponent)
-            outfitData = customizations.makeCompDescr(outfitComponent)
-            self._outfitComponents[season] = camouflages.getOutfitComponent(outfitData or commonOutfitData, self.descriptor, season)
+            self._outfitComponents[season] = camouflages.applyStyleToOutfitComponent(outfitComponent, self.descriptor, season)
 
         return
 
@@ -1253,7 +1253,7 @@ class Vehicle(FittingItem):
 
         return newItems
 
-    def getState(self, isCurrentPlayer=True):
+    def getState(self, isCurrentPlayer=True, checkPrebattle=True):
         ms = self.modelState
         if not self.isInInventory and isCurrentPlayer:
             ms = Vehicle.VEHICLE_STATE.NOT_PRESENT
@@ -1271,11 +1271,11 @@ class Vehicle(FittingItem):
                     ms = Vehicle.VEHICLE_STATE.WOT_PLUS_EXCLUSIVE_VEHICLE_DISABLED
         elif self.isDisabledInPremIGR:
             ms = Vehicle.VEHICLE_STATE.IN_PREMIUM_IGR_ONLY
-        elif self.isInPrebattle:
+        elif checkPrebattle and self.isInPrebattle:
             ms = Vehicle.VEHICLE_STATE.IN_PREBATTLE
         elif self.isDisabled:
             ms = Vehicle.VEHICLE_STATE.DISABLED
-        elif self.isLocked:
+        elif self.isLocked and (checkPrebattle or not self.isInPrebattle):
             ms = Vehicle.VEHICLE_STATE.LOCKED
         elif self.isDisabledInRoaming:
             ms = Vehicle.VEHICLE_STATE.SERVER_RESTRICTION
@@ -1592,6 +1592,10 @@ class Vehicle(FittingItem):
     def isEarnCrystals(self):
         return checkForTags(self.tags, VEHICLE_TAGS.EARN_CRYSTALS)
 
+    @property
+    def isFreeXpReserve(self):
+        return checkForTags(self.tags, VEHICLE_TAGS.FREE_XP_RESERVE)
+
     def getCrystalsEarnedInfo(self):
         limit = 0
         stats = self.itemsCache.items.stats
@@ -1891,7 +1895,7 @@ class Vehicle(FittingItem):
             if vehTankman:
                 levelsByIndexes[tankmanIdx] = tankmen.MAX_SKILL_LEVEL
                 skillsEfficiencyByIndexes[tankmanIdx] = vehTankman.skillsEfficiencyXP
-                nativeVehsByIdxs[tankmanIdx] = self.itemsCache.items.getItemByCD(vehTankman.vehicleNativeDescr.type.compactDescr)
+                nativeVehsByIdxs[tankmanIdx] = self.itemsCache.items.getItemByCD(vehTankman.vehicleNativeVehType.compactDescr)
             else:
                 levelsByIndexes[tankmanIdx] = None
                 skillsEfficiencyByIndexes[tankmanIdx] = None

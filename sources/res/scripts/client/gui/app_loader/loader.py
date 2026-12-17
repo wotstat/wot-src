@@ -94,6 +94,7 @@ class AppLoader(IAppLoader):
         return
 
     def fini(self):
+        self.__space.fini()
         if self.__appFactory:
             self.__appFactory.destroy()
             self.__appFactory = None

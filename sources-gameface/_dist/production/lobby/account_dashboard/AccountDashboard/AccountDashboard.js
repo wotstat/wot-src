@@ -18,20 +18,20 @@
       },
       85: (e, u, t) => {
         "use strict";
-        t.d(u, { O: () => me });
+        t.d(u, { O: () => Ee });
         var a = {};
         (t.r(a),
           t.d(a, {
             mouse: () => A,
-            off: () => m,
-            on: () => E,
+            off: () => E,
+            on: () => m,
             onMinimize: () => d,
             onResize: () => l,
             onScaleUpdated: () => c,
           }));
-        var n = {};
-        (t.r(n),
-          t.d(n, {
+        var r = {};
+        (t.r(r),
+          t.d(r, {
             events: () => a,
             getMouseGlobalPosition: () => g,
             getSize: () => B,
@@ -39,10 +39,10 @@
             playSound: () => F,
             setRTPC: () => D,
           }));
-        var r = {};
-        (t.r(r), t.d(r, { getBgUrl: () => k, getTextureUrl: () => x }));
+        var n = {};
+        (t.r(n), t.d(n, { getBgUrl: () => k, getTextureUrl: () => x }));
         var o = {};
-        function i(e) {
+        function s(e) {
           return (u) => (
             engine.on(e, u),
             () => {
@@ -50,7 +50,7 @@
             }
           );
         }
-        function s(e) {
+        function i(e) {
           viewEnv.setTrackMouseOnStage(e);
         }
         (t.r(o),
@@ -58,22 +58,22 @@
             addModelObserver: () => U,
             addPreloadTexture: () => $,
             arabic2roman: () => oe,
-            children: () => r,
+            children: () => n,
             displayStatus: () => T,
-            displayStatusIs: () => se,
+            displayStatusIs: () => ie,
             enableFullScreenModeSupported: () => de,
             events: () => P,
             extraSize: () => le,
             forceTriggerMouseMove: () => ae,
             freezeTextureBeforeResize: () => K,
             getBrowserTexturePath: () => j,
-            getDisplayStatus: () => ne,
-            getExternalPaddingsRem: () => ie,
-            getFontNames: () => re,
+            getDisplayStatus: () => re,
+            getExternalPaddingsRem: () => se,
+            getFontNames: () => ne,
             getScale: () => Y,
             getSize: () => z,
             getViewGlobalPosition: () => V,
-            initExternalPaddings: () => Ee,
+            initExternalPaddings: () => me,
             isEventHandled: () => te,
             isFocused: () => ee,
             pxToRem: () => Q,
@@ -86,19 +86,19 @@
             setSidePaddingsRem: () => G,
             whenTutorialReady: () => ce,
           }));
-        const l = i("clientResized"),
-          c = i("self.onScaleUpdated"),
-          d = i("clientMinimized"),
-          E = (e, u) => engine.on(e, u),
-          m = (e, u) => engine.off(e, u),
-          _ = { down: i("mousedown"), up: i("mouseup"), move: i("mousemove") };
+        const l = s("clientResized"),
+          c = s("self.onScaleUpdated"),
+          d = s("clientMinimized"),
+          m = (e, u) => engine.on(e, u),
+          E = (e, u) => engine.off(e, u),
+          _ = { down: s("mousedown"), up: s("mouseup"), move: s("mousemove") };
         const A = (function () {
           const e = { listeners: 0, enabled: !0, initialized: !1 };
           function u() {
-            e.enabled && s(!1);
+            e.enabled && i(!1);
           }
           function t() {
-            e.enabled && s(!0);
+            e.enabled && i(!0);
           }
           function a() {
             e.enabled
@@ -110,25 +110,25 @@
                   ((e.initialized = !0),
                   document.body.addEventListener("mouseenter", u),
                   document.body.addEventListener("mouseleave", t))
-              : s(!1);
+              : i(!1);
           }
-          const n = ["down", "up", "move"].reduce(
+          const r = ["down", "up", "move"].reduce(
             (u, t) => (
               (u[t] = (function (u) {
                 return (t) => {
                   e.listeners += 1;
-                  let n = !0;
-                  const r = `mouse${u}`,
+                  let r = !0;
+                  const n = `mouse${u}`,
                     o = _[u]((e) => t([e, "outside"]));
-                  function i(e) {
+                  function s(e) {
                     t([e, "inside"]);
                   }
                   return (
-                    window.addEventListener(r, i),
+                    window.addEventListener(n, s),
                     a(),
                     () => {
-                      n &&
-                        (o(), window.removeEventListener(r, i), (e.listeners -= 1), a(), (n = !1));
+                      r &&
+                        (o(), window.removeEventListener(n, s), (e.listeners -= 1), a(), (r = !1));
                     }
                   );
                 };
@@ -137,7 +137,7 @@
             ),
             {},
           );
-          return Object.assign({}, n, {
+          return Object.assign({}, r, {
             disable() {
               ((e.enabled = !1), a());
             },
@@ -145,10 +145,10 @@
               ((e.enabled = !0), a());
             },
             enableOutside() {
-              e.enabled && s(!0);
+              e.enabled && i(!0);
             },
             disableOutside() {
-              e.enabled && s(!1);
+              e.enabled && i(!1);
             },
           });
         })();
@@ -198,19 +198,19 @@
         }
         const T = { showing: 0, shown: 1, hiding: 2, hidden: 3 },
           P = {
-            onTextureFrozen: i("self.onTextureFrozen"),
-            onTextureReady: i("self.onTextureReady"),
-            onDomBuilt: i("self.onDomBuilt"),
-            onLoaded: i("self.onLoaded"),
-            onDisplayChanged: i("self.onShowingStatusChanged"),
-            onFocusUpdated: i("self.onFocusChanged"),
+            onTextureFrozen: s("self.onTextureFrozen"),
+            onTextureReady: s("self.onTextureReady"),
+            onDomBuilt: s("self.onDomBuilt"),
+            onLoaded: s("self.onLoaded"),
+            onDisplayChanged: s("self.onShowingStatusChanged"),
+            onFocusUpdated: s("self.onFocusChanged"),
             children: {
-              onAdded: i("children.onAdded"),
-              onLoaded: i("children.onLoaded"),
-              onRemoved: i("children.onRemoved"),
-              onAttached: i("children.onAttached"),
-              onTextureReady: i("children.onTextureReady"),
-              onRequestPosition: i("children.requestPosition"),
+              onAdded: s("children.onAdded"),
+              onLoaded: s("children.onLoaded"),
+              onRemoved: s("children.onRemoved"),
+              onAttached: s("children.onAttached"),
+              onTextureReady: s("children.onTextureReady"),
+              onRequestPosition: s("children.requestPosition"),
             },
           },
           N = ["args"];
@@ -221,8 +221,8 @@
           I = (e, u) => {
             const t = "GFViewEventProxy";
             if (void 0 !== u) {
-              const n = u.args,
-                r = (function (e, u) {
+              const r = u.args,
+                n = (function (e, u) {
                   if (null == e) return {};
                   var t = {};
                   for (var a in e)
@@ -232,11 +232,11 @@
                     }
                   return t;
                 })(u, N);
-              return void 0 !== n
+              return void 0 !== r
                 ? viewEnv.handleViewEvent(
-                    Object.assign({ __Type: t, type: e }, r, {
+                    Object.assign({ __Type: t, type: e }, n, {
                       arguments:
-                        ((a = n),
+                        ((a = r),
                         Object.entries(a).map(([e, u]) => {
                           const t = "GFValueProxy";
                           switch (typeof u) {
@@ -250,7 +250,7 @@
                         })),
                     }),
                   )
-                : viewEnv.handleViewEvent(Object.assign({ __Type: t, type: e }, r));
+                : viewEnv.handleViewEvent(Object.assign({ __Type: t, type: e }, n));
             }
             return viewEnv.handleViewEvent({ __Type: t, type: e });
             var a;
@@ -319,18 +319,18 @@
         function ae() {
           viewEnv.forceTriggerMouseMove();
         }
-        function ne() {
+        function re() {
           return viewEnv.getShowingStatus();
         }
-        const re = (() => {
+        const ne = (() => {
             let e = [];
             return () => (0 === e.length && (e = Object.keys(viewEnv.getFontsConfig())), e);
           })(),
           oe = y;
-        function ie() {
+        function se() {
           return viewEnv.getExternalPaddingsRem();
         }
-        const se = Object.keys(T).reduce(
+        const ie = Object.keys(T).reduce(
             (e, u) => ((e[u] = () => viewEnv.getShowingStatus() === T[u]), e),
             {},
           ),
@@ -351,21 +351,21 @@
         function de() {
           viewEnv.setFullscreenModeSupported(!0);
         }
-        function Ee(e) {
+        function me(e) {
           function u() {
             const u = viewEnv.getExternalPaddingsRem(),
               t = u.top,
               a = u.right,
-              n = u.bottom,
-              r = u.left;
+              r = u.bottom,
+              n = u.left;
             (e.style.setProperty("--external-padding-top", `${t}rem`),
               e.style.setProperty("--external-padding-right", `${a}rem`),
-              e.style.setProperty("--external-padding-bottom", `${n}rem`),
-              e.style.setProperty("--external-padding-left", `${r}rem`));
+              e.style.setProperty("--external-padding-bottom", `${r}rem`),
+              e.style.setProperty("--external-padding-left", `${n}rem`));
           }
           (u(), engine.on("self.onPaddingsUpdated", () => u()));
         }
-        const me = { view: o, client: n, sound: v, intl: p };
+        const Ee = { view: o, client: r, sound: v, intl: p };
       },
       20: (e, u, t) => {
         "use strict";
@@ -408,9 +408,9 @@
       },
       973: (e, u, t) => {
         "use strict";
-        t.d(u, { Z: () => r });
+        t.d(u, { Z: () => n });
         var a = t(85);
-        class n {
+        class r {
           constructor() {
             ((this._callbacks = void 0),
               (this._updateHandler = void 0),
@@ -427,27 +427,27 @@
               (this._updateHandler = void 0));
           }
           static get instance() {
-            return (window.__dataTracker || (window.__dataTracker = new n()), window.__dataTracker);
+            return (window.__dataTracker || (window.__dataTracker = new r()), window.__dataTracker);
           }
           clear() {
             (void 0 !== this._updateHandler &&
               (this._updateHandler.clear(), (this._updateHandler = void 0)),
               (this._callbacks = {}));
           }
-          addCallback(e, u, t = 0, n = !0) {
+          addCallback(e, u, t = 0, r = !0) {
             void 0 === this._updateHandler &&
               (this._updateHandler = engine.on(
                 "viewEnv.onDataChanged",
                 this._emmitDataChanged,
                 this,
               ));
-            const r = a.O.view.addModelObserver(e, t, n);
+            const n = a.O.view.addModelObserver(e, t, r);
             return (
-              r > 0
-                ? ((this._callbacks[r] = u),
-                  t > 0 && (this._views[t] ? this._views[t].push(r) : (this._views[t] = [r])))
+              n > 0
+                ? ((this._callbacks[n] = u),
+                  t > 0 && (this._views[t] ? this._views[t].push(n) : (this._views[t] = [n])))
                 : console.error("Can't add callback for model:", e),
-              r
+              n
             );
           }
           removeCallback(e, u = 0) {
@@ -467,8 +467,8 @@
             });
           }
         }
-        n.__instance = void 0;
-        const r = n;
+        r.__instance = void 0;
+        const n = r;
       },
       17: (__unused_webpack_module, __webpack_exports__, __webpack_require__) => {
         "use strict";
@@ -516,10 +516,10 @@
       828: (e, u, t) => {
         "use strict";
         t.d(u, {
-          Sw: () => r.Z,
-          B3: () => s,
+          Sw: () => n.Z,
+          B3: () => i,
           Z5: () => o.Z5,
-          B0: () => i,
+          B0: () => s,
           wU: () => h,
           ry: () => D,
           Eu: () => B,
@@ -567,10 +567,10 @@
           }
         }
         a.__instance = void 0;
-        const n = a;
-        var r = t(973);
+        const r = a;
+        var n = t(973);
         var o = t(609);
-        let i = (function (e) {
+        let s = (function (e) {
           return (
             (e[(e.UNDEFINED = 0)] = "UNDEFINED"),
             (e[(e.TOOLTIP = 1)] = "TOOLTIP"),
@@ -583,21 +583,21 @@
             e
           );
         })({});
-        const s = Object.freeze({ INTEGRAL: 0, GOLD: 1 }),
+        const i = Object.freeze({ INTEGRAL: 0, GOLD: 1 }),
           l = Object.freeze({ FRACTIONAL: 0, WO_ZERO_DIGITS: 1 }),
           c = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1 }),
           d = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1, YEAR_MONTH: 2 });
-        var E = t(20),
-          m = t(85);
+        var m = t(20),
+          E = t(85);
         const _ = ["args"];
-        function A(e, u, t, a, n, r, o) {
+        function A(e, u, t, a, r, n, o) {
           try {
-            var i = e[r](o),
-              s = i.value;
+            var s = e[n](o),
+              i = s.value;
           } catch (e) {
             return void t(e);
           }
-          i.done ? u(s) : Promise.resolve(s).then(a, n);
+          s.done ? u(i) : Promise.resolve(i).then(a, r);
         }
         const F = (e) => ({
             __Type: "GFBoundingBox",
@@ -620,13 +620,13 @@
                 function () {
                   var u = this,
                     t = arguments;
-                  return new Promise(function (a, n) {
-                    var r = e.apply(u, t);
+                  return new Promise(function (a, r) {
+                    var n = e.apply(u, t);
                     function o(e) {
-                      A(r, a, n, o, i, "next", e);
+                      A(n, a, r, o, s, "next", e);
                     }
-                    function i(e) {
-                      A(r, a, n, o, i, "throw", e);
+                    function s(e) {
+                      A(n, a, r, o, s, "throw", e);
                     }
                     o(void 0);
                   });
@@ -646,8 +646,8 @@
           g = (e, u) => {
             const t = "GFViewEventProxy";
             if (void 0 !== u) {
-              const n = u.args,
-                r = (function (e, u) {
+              const r = u.args,
+                n = (function (e, u) {
                   if (null == e) return {};
                   var t = {};
                   for (var a in e)
@@ -657,11 +657,11 @@
                     }
                   return t;
                 })(u, _);
-              void 0 !== n
+              void 0 !== r
                 ? viewEnv.handleViewEvent(
-                    Object.assign({ __Type: t, type: e }, r, {
+                    Object.assign({ __Type: t, type: e }, n, {
                       arguments:
-                        ((a = n),
+                        ((a = r),
                         Object.entries(a).map(([e, u]) => {
                           const t = { __Type: "GFValueProxy", name: e };
                           switch (typeof u) {
@@ -678,56 +678,56 @@
                         })),
                     }),
                   )
-                : viewEnv.handleViewEvent(Object.assign({ __Type: t, type: e }, r));
+                : viewEnv.handleViewEvent(Object.assign({ __Type: t, type: e }, n));
             } else viewEnv.handleViewEvent({ __Type: t, type: e });
             var a;
           },
-          C = () => g(i.CLOSE),
-          p = () => g(i.POP_OVER, { on: !1 }),
-          b = (e, u, t, a, n = R.invalid("resId"), r) => {
-            const o = m.O.view.getViewGlobalPosition(),
-              s = t.getBoundingClientRect(),
-              l = s.x,
-              c = s.y,
-              d = s.width,
-              E = s.height,
+          C = () => g(s.CLOSE),
+          p = () => g(s.POP_OVER, { on: !1 }),
+          b = (e, u, t, a, r = R.invalid("resId"), n) => {
+            const o = E.O.view.getViewGlobalPosition(),
+              i = t.getBoundingClientRect(),
+              l = i.x,
+              c = i.y,
+              d = i.width,
+              m = i.height,
               _ = {
-                x: m.O.view.pxToRem(l) + o.x,
-                y: m.O.view.pxToRem(c) + o.y,
-                width: m.O.view.pxToRem(d),
-                height: m.O.view.pxToRem(E),
+                x: E.O.view.pxToRem(l) + o.x,
+                y: E.O.view.pxToRem(c) + o.y,
+                width: E.O.view.pxToRem(d),
+                height: E.O.view.pxToRem(m),
               };
-            g(i.POP_OVER, {
+            g(s.POP_OVER, {
               isMouseEvent: !0,
               contentID: e,
               decoratorID: a || R.invalid("resId"),
-              targetID: n,
+              targetID: r,
               direction: u,
               bbox: F(_),
               on: !0,
-              args: r,
+              args: n,
             });
           },
-          h = () => viewEnv.isWindowShownByViewEvent(i.POP_OVER),
+          h = () => viewEnv.isWindowShownByViewEvent(s.POP_OVER),
           v = (e, u) => {
-            e.keyCode === E.n.ESCAPE && u();
+            e.keyCode === m.n.ESCAPE && u();
           };
         var f = t(17);
-        const w = n.instance,
+        const w = r.instance,
           y = {
-            DataTracker: r.Z,
+            DataTracker: n.Z,
             ViewModel: f.Z,
-            ViewEventType: i,
-            NumberFormatType: s,
+            ViewEventType: s,
+            NumberFormatType: i,
             RealFormatType: l,
             TimeFormatType: c,
             DateFormatType: d,
             makeGlobalBoundingBox: F,
-            sendMoveEvent: (e) => g(i.MOVE, { isMouseEvent: !0, on: e }),
+            sendMoveEvent: (e) => g(s.MOVE, { isMouseEvent: !0, on: e }),
             sendCloseEvent: C,
             sendClosePopOverEvent: p,
             sendShowContextMenuEvent: (e, u, t = 0) => {
-              g(i.CONTEXT_MENU, {
+              g(s.CONTEXT_MENU, {
                 isMouseEvent: !0,
                 contentID: e,
                 on: !0,
@@ -749,21 +749,21 @@
             handleViewEvent: g,
             onBindingsReady: D,
             onLayoutReady: B,
-            isTooltipShown: () => viewEnv.isWindowShownByViewEvent(i.TOOLTIP),
-            isContextMenuShown: () => viewEnv.isWindowShownByViewEvent(i.CONTEXT_MENU),
+            isTooltipShown: () => viewEnv.isWindowShownByViewEvent(s.TOOLTIP),
+            isContextMenuShown: () => viewEnv.isWindowShownByViewEvent(s.CONTEXT_MENU),
             isPopOverShown: h,
             dumpViewModel: function e(u) {
               const t = {};
               if ("object" != typeof u) return u;
               for (const a in u)
                 if (Object.prototype.hasOwnProperty.call(u, a)) {
-                  const n = Object.prototype.toString.call(u[a]);
-                  if (n.startsWith("[object CoherentArrayProxy]")) {
-                    const n = u[a];
+                  const r = Object.prototype.toString.call(u[a]);
+                  if (r.startsWith("[object CoherentArrayProxy]")) {
+                    const r = u[a];
                     t[a] = [];
-                    for (let u = 0; u < n.length; u++) t[a].push({ value: e(n[u].value) });
+                    for (let u = 0; u < r.length; u++) t[a].push({ value: e(r[u].value) });
                   } else
-                    n.startsWith("[object class BW::WULF::ViewModel")
+                    r.startsWith("[object class BW::WULF::ViewModel")
                       ? (t[a] = e(u[a]))
                       : (t[a] = u[a]);
                 }
@@ -777,7 +777,7 @@
       },
       609: (e, u, t) => {
         "use strict";
-        t.d(u, { Ew: () => r, Z5: () => a, cy: () => n });
+        t.d(u, { Ew: () => n, Z5: () => a, cy: () => r });
         const a = {
             getNumberFormat: (e, u) => systemLocale.getNumberFormat(e, u),
             getRealFormat: (e, u, t = 2) => systemLocale.getRealFormat(e, u, t),
@@ -786,21 +786,21 @@
             toUpperCase: (e) => systemLocale.toUpperCase(e),
             toLowerCase: (e) => systemLocale.toUpperCase(e),
           },
-          n = {
+          r = {
             getNumberFormat: (e) => userLocale.getNumberFormat(e),
             getTimeFormat: (e, u, t) => userLocale.getTimeFormat(e, u, void 0 === t || t),
             getTimeString: (e, u, t) => userLocale.getTimeString(e, u, void 0 === t || t),
           },
-          r = {
+          n = {
             getRegionalDateTime: (e, u, t = !0) => regionalDateTime.getRegionalDateTime(e, u, t),
             getFormattedDateTime: (e, u, t = !0) => regionalDateTime.getFormattedDateTime(e, u, t),
           };
       },
-      560: (e, u, t) => {
+      437: (e, u, t) => {
         "use strict";
         var a = t(363),
-          n = t.n(a);
-        const r = (e, u, t) =>
+          r = t.n(a);
+        const n = (e, u, t) =>
           u.extraLargeHeight ||
           u.largeHeight ||
           u.mediumHeight ||
@@ -815,14 +815,14 @@
               : null
             : e;
         var o = t(85);
-        const i = {
+        const s = {
           extraLarge: { weight: 4, width: 2560, height: 1440 },
           large: { weight: 3, width: 1920, height: 1080 },
           medium: { weight: 2, width: 1600, height: 900 },
           small: { weight: 1, width: 1366, height: 768 },
           extraSmall: { weight: 0, width: 1024, height: 768 },
         };
-        function s(e = o.O.client.getSize("rem")) {
+        function i(e = o.O.client.getSize("rem")) {
           const u = e.width,
             t = e.height;
           return Object.assign(
@@ -842,7 +842,7 @@
                       return u.extraSmall.weight;
                   }
                 })(e, t),
-                n = (function (e, u) {
+                r = (function (e, u) {
                   switch (!0) {
                     case e >= u.extraLarge.height:
                       return u.extraLarge.weight;
@@ -856,28 +856,28 @@
                       return u.extraSmall.weight;
                   }
                 })(u, t),
-                r = Math.min(a, n);
+                n = Math.min(a, r);
               return {
-                extraLarge: r === t.extraLarge.weight,
-                large: r === t.large.weight,
-                medium: r === t.medium.weight,
-                small: r === t.small.weight,
-                extraSmall: r === t.extraSmall.weight,
+                extraLarge: n === t.extraLarge.weight,
+                large: n === t.large.weight,
+                medium: n === t.medium.weight,
+                small: n === t.small.weight,
+                extraSmall: n === t.extraSmall.weight,
                 extraLargeWidth: a === t.extraLarge.weight,
                 largeWidth: a === t.large.weight,
                 mediumWidth: a === t.medium.weight,
                 smallWidth: a === t.small.weight,
                 extraSmallWidth: a === t.extraSmall.weight,
-                extraLargeHeight: n === t.extraLarge.weight,
-                largeHeight: n === t.large.weight,
-                mediumHeight: n === t.medium.weight,
-                smallHeight: n === t.small.weight,
-                extraSmallHeight: n === t.extraSmall.weight,
+                extraLargeHeight: r === t.extraLarge.weight,
+                largeHeight: r === t.large.weight,
+                mediumHeight: r === t.medium.weight,
+                smallHeight: r === t.small.weight,
+                extraSmallHeight: r === t.extraSmall.weight,
               };
-            })(u, t, i),
+            })(u, t, s),
           );
         }
-        const l = s(),
+        const l = i(),
           c = (0, a.createContext)(l),
           d = ["children"];
         (0, a.memo)((e) => {
@@ -892,35 +892,35 @@
                 }
               return t;
             })(e, d);
-          const n = (0, a.useContext)(c),
-            o = n.extraLarge,
-            i = n.large,
-            s = n.medium,
-            l = n.small,
-            E = n.extraSmall,
-            m = n.extraLargeWidth,
-            _ = n.largeWidth,
-            A = n.mediumWidth,
-            F = n.smallWidth,
-            D = n.extraSmallWidth,
-            B = n.extraLargeHeight,
-            g = n.largeHeight,
-            C = n.mediumHeight,
-            p = n.smallHeight,
-            b = n.extraSmallHeight,
+          const r = (0, a.useContext)(c),
+            o = r.extraLarge,
+            s = r.large,
+            i = r.medium,
+            l = r.small,
+            m = r.extraSmall,
+            E = r.extraLargeWidth,
+            _ = r.largeWidth,
+            A = r.mediumWidth,
+            F = r.smallWidth,
+            D = r.extraSmallWidth,
+            B = r.extraLargeHeight,
+            g = r.largeHeight,
+            C = r.mediumHeight,
+            p = r.smallHeight,
+            b = r.extraSmallHeight,
             h = { extraLarge: B, large: g, medium: C, small: p, extraSmall: b };
           if (t.extraLarge || t.large || t.medium || t.small || t.extraSmall) {
             if (t.extraLarge && o) return u;
-            if (t.large && i) return u;
-            if (t.medium && s) return u;
+            if (t.large && s) return u;
+            if (t.medium && i) return u;
             if (t.small && l) return u;
-            if (t.extraSmall && E) return u;
+            if (t.extraSmall && m) return u;
           } else {
-            if (t.extraLargeWidth && m) return r(u, t, h);
-            if (t.largeWidth && _) return r(u, t, h);
-            if (t.mediumWidth && A) return r(u, t, h);
-            if (t.smallWidth && F) return r(u, t, h);
-            if (t.extraSmallWidth && D) return r(u, t, h);
+            if (t.extraLargeWidth && E) return n(u, t, h);
+            if (t.largeWidth && _) return n(u, t, h);
+            if (t.mediumWidth && A) return n(u, t, h);
+            if (t.smallWidth && F) return n(u, t, h);
+            if (t.extraSmallWidth && D) return n(u, t, h);
             if (!(
               t.extraLargeWidth ||
               t.largeWidth ||
@@ -937,19 +937,19 @@
           }
           return null;
         });
-        const E = ({ children: e }) => {
-          const u = (0, a.useState)(s),
+        const m = ({ children: e }) => {
+          const u = (0, a.useState)(i),
             t = u[0],
-            r = u[1],
-            i = (0, a.useState)(!1),
-            l = i[0],
-            d = i[1];
+            n = u[1],
+            s = (0, a.useState)(!1),
+            l = s[0],
+            d = s[1];
           return (
             (0, a.useLayoutEffect)(() => {
               function e() {
-                r((e) => {
+                n((e) => {
                   const u = o.O.client.getSize("rem");
-                  return e.width === u.width && e.height === u.height ? e : s(u);
+                  return e.width === u.width && e.height === u.height ? e : i(u);
                 });
               }
               return (
@@ -963,40 +963,40 @@
                 }
               );
             }, []),
-            n().createElement(c.Provider, { value: t }, l && e)
+            r().createElement(c.Provider, { value: t }, l && e)
           );
         };
-        var m = t(849),
-          _ = t.n(m),
+        var E = t(849),
+          _ = t.n(E),
           A = t(184),
           F = t.n(A);
         let D = (function (e) {
             return (
-              (e[(e.ExtraSmall = i.extraSmall.width)] = "ExtraSmall"),
-              (e[(e.Small = i.small.width)] = "Small"),
-              (e[(e.Medium = i.medium.width)] = "Medium"),
-              (e[(e.Large = i.large.width)] = "Large"),
-              (e[(e.ExtraLarge = i.extraLarge.width)] = "ExtraLarge"),
+              (e[(e.ExtraSmall = s.extraSmall.width)] = "ExtraSmall"),
+              (e[(e.Small = s.small.width)] = "Small"),
+              (e[(e.Medium = s.medium.width)] = "Medium"),
+              (e[(e.Large = s.large.width)] = "Large"),
+              (e[(e.ExtraLarge = s.extraLarge.width)] = "ExtraLarge"),
               e
             );
           })({}),
           B = (function (e) {
             return (
-              (e[(e.ExtraSmall = i.extraSmall.width)] = "ExtraSmall"),
-              (e[(e.Small = i.small.width)] = "Small"),
-              (e[(e.Medium = i.medium.width)] = "Medium"),
-              (e[(e.Large = i.large.width)] = "Large"),
-              (e[(e.ExtraLarge = i.extraLarge.width)] = "ExtraLarge"),
+              (e[(e.ExtraSmall = s.extraSmall.width)] = "ExtraSmall"),
+              (e[(e.Small = s.small.width)] = "Small"),
+              (e[(e.Medium = s.medium.width)] = "Medium"),
+              (e[(e.Large = s.large.width)] = "Large"),
+              (e[(e.ExtraLarge = s.extraLarge.width)] = "ExtraLarge"),
               e
             );
           })({}),
           g = (function (e) {
             return (
-              (e[(e.ExtraSmall = i.extraSmall.height)] = "ExtraSmall"),
-              (e[(e.Small = i.small.height)] = "Small"),
-              (e[(e.Medium = i.medium.height)] = "Medium"),
-              (e[(e.Large = i.large.height)] = "Large"),
-              (e[(e.ExtraLarge = i.extraLarge.height)] = "ExtraLarge"),
+              (e[(e.ExtraSmall = s.extraSmall.height)] = "ExtraSmall"),
+              (e[(e.Small = s.small.height)] = "Small"),
+              (e[(e.Medium = s.medium.height)] = "Medium"),
+              (e[(e.Large = s.large.height)] = "Large"),
+              (e[(e.ExtraLarge = s.extraLarge.height)] = "ExtraLarge"),
               e
             );
           })({});
@@ -1004,7 +1004,7 @@
             const e = (0, a.useContext)(c),
               u = e.width,
               t = e.height,
-              n = ((e) => {
+              r = ((e) => {
                 switch (!0) {
                   case e.extraLarge:
                     return D.ExtraLarge;
@@ -1020,7 +1020,7 @@
                     return (console.error("Unreachable media context resolution"), D.ExtraSmall);
                 }
               })(e),
-              r = ((e) => {
+              n = ((e) => {
                 switch (!0) {
                   case e.extraLargeWidth:
                     return B.ExtraLarge;
@@ -1053,8 +1053,8 @@
                 }
               })(e);
             return {
-              mediaSize: n,
-              mediaWidth: r,
+              mediaSize: r,
+              mediaWidth: n,
               mediaHeight: o,
               remScreenWidth: u,
               remScreenHeight: t,
@@ -1109,11 +1109,11 @@
                   }
                 return t;
               })(e, p);
-            const r = C(),
-              o = r.mediaWidth,
-              i = r.mediaHeight,
-              s = r.mediaSize;
-            return n().createElement("div", b({ className: _()(t, h[o], v[i], f[s]) }, a), u);
+            const n = C(),
+              o = n.mediaWidth,
+              s = n.mediaHeight,
+              i = n.mediaSize;
+            return r().createElement("div", b({ className: _()(t, h[o], v[s], f[i]) }, a), u);
           },
           y = ["children"];
         const x = (e) => {
@@ -1128,7 +1128,7 @@
                 }
               return t;
             })(e, y);
-          return n().createElement(E, null, n().createElement(w, t, u));
+          return r().createElement(m, null, r().createElement(w, t, u));
         };
         var k = t(533),
           T = t.n(k);
@@ -1187,8 +1187,8 @@
               let t = [];
               const a =
                   /(?<=[a-z\xB5\xDF-\xF6\xF8-\xFF\u0101\u0103\u0105\u0107\u0109\u010B\u010D\u010F\u0111\u0113\u0115\u0117\u0119\u011B\u011D\u011F\u0121\u0123\u0125\u0127\u0129\u012B\u012D\u012F\u0131\u0133\u0135\u0137\u0138\u013A\u013C\u013E\u0140\u0142\u0144\u0146\u0148\u0149\u014B\u014D\u014F\u0151\u0153\u0155\u0157\u0159\u015B\u015D\u015F\u0161\u0163\u0165\u0167\u0169\u016B\u016D\u016F\u0171\u0173\u0175\u0177\u017A\u017C\u017E-\u0180\u0183\u0185\u0188\u018C\u018D\u0192\u0195\u0199-\u019B\u019E\u01A1\u01A3\u01A5\u01A8\u01AA\u01AB\u01AD\u01B0\u01B4\u01B6\u01B9\u01BA\u01BD-\u01BF\u01C6\u01C9\u01CC\u01CE\u01D0\u01D2\u01D4\u01D6\u01D8\u01DA\u01DC\u01DD\u01DF\u01E1\u01E3\u01E5\u01E7\u01E9\u01EB\u01ED\u01EF\u01F0\u01F3\u01F5\u01F9\u01FB\u01FD\u01FF\u0201\u0203\u0205\u0207\u0209\u020B\u020D\u020F\u0211\u0213\u0215\u0217\u0219\u021B\u021D\u021F\u0221\u0223\u0225\u0227\u0229\u022B\u022D\u022F\u0231\u0233-\u0239\u023C\u023F\u0240\u0242\u0247\u0249\u024B\u024D\u024F-\u0293\u0295-\u02AF\u0371\u0373\u0377\u037B-\u037D\u0390\u03AC-\u03CE\u03D0\u03D1\u03D5-\u03D7\u03D9\u03DB\u03DD\u03DF\u03E1\u03E3\u03E5\u03E7\u03E9\u03EB\u03ED\u03EF-\u03F3\u03F5\u03F8\u03FB\u03FC\u0430-\u045F\u0461\u0463\u0465\u0467\u0469\u046B\u046D\u046F\u0471\u0473\u0475\u0477\u0479\u047B\u047D\u047F\u0481\u048B\u048D\u048F\u0491\u0493\u0495\u0497\u0499\u049B\u049D\u049F\u04A1\u04A3\u04A5\u04A7\u04A9\u04AB\u04AD\u04AF\u04B1\u04B3\u04B5\u04B7\u04B9\u04BB\u04BD\u04BF\u04C2\u04C4\u04C6\u04C8\u04CA\u04CC\u04CE\u04CF\u04D1\u04D3\u04D5\u04D7\u04D9\u04DB\u04DD\u04DF\u04E1\u04E3\u04E5\u04E7\u04E9\u04EB\u04ED\u04EF\u04F1\u04F3\u04F5\u04F7\u04F9\u04FB\u04FD\u04FF\u0501\u0503\u0505\u0507\u0509\u050B\u050D\u050F\u0511\u0513\u0515\u0517\u0519\u051B\u051D\u051F\u0521\u0523\u0525\u0527\u0529\u052B\u052D\u052F\u0560-\u0588\u10D0-\u10FA\u10FD-\u10FF\u13F8-\u13FD\u1C80-\u1C88\u1D00-\u1D2B\u1D6B-\u1D77\u1D79-\u1D9A\u1E01\u1E03\u1E05\u1E07\u1E09\u1E0B\u1E0D\u1E0F\u1E11\u1E13\u1E15\u1E17\u1E19\u1E1B\u1E1D\u1E1F\u1E21\u1E23\u1E25\u1E27\u1E29\u1E2B\u1E2D\u1E2F\u1E31\u1E33\u1E35\u1E37\u1E39\u1E3B\u1E3D\u1E3F\u1E41\u1E43\u1E45\u1E47\u1E49\u1E4B\u1E4D\u1E4F\u1E51\u1E53\u1E55\u1E57\u1E59\u1E5B\u1E5D\u1E5F\u1E61\u1E63\u1E65\u1E67\u1E69\u1E6B\u1E6D\u1E6F\u1E71\u1E73\u1E75\u1E77\u1E79\u1E7B\u1E7D\u1E7F\u1E81\u1E83\u1E85\u1E87\u1E89\u1E8B\u1E8D\u1E8F\u1E91\u1E93\u1E95-\u1E9D\u1E9F\u1EA1\u1EA3\u1EA5\u1EA7\u1EA9\u1EAB\u1EAD\u1EAF\u1EB1\u1EB3\u1EB5\u1EB7\u1EB9\u1EBB\u1EBD\u1EBF\u1EC1\u1EC3\u1EC5\u1EC7\u1EC9\u1ECB\u1ECD\u1ECF\u1ED1\u1ED3\u1ED5\u1ED7\u1ED9\u1EDB\u1EDD\u1EDF\u1EE1\u1EE3\u1EE5\u1EE7\u1EE9\u1EEB\u1EED\u1EEF\u1EF1\u1EF3\u1EF5\u1EF7\u1EF9\u1EFB\u1EFD\u1EFF-\u1F07\u1F10-\u1F15\u1F20-\u1F27\u1F30-\u1F37\u1F40-\u1F45\u1F50-\u1F57\u1F60-\u1F67\u1F70-\u1F7D\u1F80-\u1F87\u1F90-\u1F97\u1FA0-\u1FA7\u1FB0-\u1FB4\u1FB6\u1FB7\u1FBE\u1FC2-\u1FC4\u1FC6\u1FC7\u1FD0-\u1FD3\u1FD6\u1FD7\u1FE0-\u1FE7\u1FF2-\u1FF4\u1FF6\u1FF7\u210A\u210E\u210F\u2113\u212F\u2134\u2139\u213C\u213D\u2146-\u2149\u214E\u2184\u2C30-\u2C5F\u2C61\u2C65\u2C66\u2C68\u2C6A\u2C6C\u2C71\u2C73\u2C74\u2C76-\u2C7B\u2C81\u2C83\u2C85\u2C87\u2C89\u2C8B\u2C8D\u2C8F\u2C91\u2C93\u2C95\u2C97\u2C99\u2C9B\u2C9D\u2C9F\u2CA1\u2CA3\u2CA5\u2CA7\u2CA9\u2CAB\u2CAD\u2CAF\u2CB1\u2CB3\u2CB5\u2CB7\u2CB9\u2CBB\u2CBD\u2CBF\u2CC1\u2CC3\u2CC5\u2CC7\u2CC9\u2CCB\u2CCD\u2CCF\u2CD1\u2CD3\u2CD5\u2CD7\u2CD9\u2CDB\u2CDD\u2CDF\u2CE1\u2CE3\u2CE4\u2CEC\u2CEE\u2CF3\u2D00-\u2D25\u2D27\u2D2D\uA641\uA643\uA645\uA647\uA649\uA64B\uA64D\uA64F\uA651\uA653\uA655\uA657\uA659\uA65B\uA65D\uA65F\uA661\uA663\uA665\uA667\uA669\uA66B\uA66D\uA681\uA683\uA685\uA687\uA689\uA68B\uA68D\uA68F\uA691\uA693\uA695\uA697\uA699\uA69B\uA723\uA725\uA727\uA729\uA72B\uA72D\uA72F-\uA731\uA733\uA735\uA737\uA739\uA73B\uA73D\uA73F\uA741\uA743\uA745\uA747\uA749\uA74B\uA74D\uA74F\uA751\uA753\uA755\uA757\uA759\uA75B\uA75D\uA75F\uA761\uA763\uA765\uA767\uA769\uA76B\uA76D\uA76F\uA771-\uA778\uA77A\uA77C\uA77F\uA781\uA783\uA785\uA787\uA78C\uA78E\uA791\uA793-\uA795\uA797\uA799\uA79B\uA79D\uA79F\uA7A1\uA7A3\uA7A5\uA7A7\uA7A9\uA7AF\uA7B5\uA7B7\uA7B9\uA7BB\uA7BD\uA7BF\uA7C1\uA7C3\uA7C8\uA7CA\uA7D1\uA7D3\uA7D5\uA7D7\uA7D9\uA7F6\uA7FA\uAB30-\uAB5A\uAB60-\uAB68\uAB70-\uABBF\uFB00-\uFB06\uFB13-\uFB17\uFF41-\uFF5A\u{10428}-\u{1044F}\u{104D8}-\u{104FB}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10CC0}-\u{10CF2}\u{118C0}-\u{118DF}\u{16E60}-\u{16E7F}\u{1D41A}-\u{1D433}\u{1D44E}-\u{1D454}\u{1D456}-\u{1D467}\u{1D482}-\u{1D49B}\u{1D4B6}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D4CF}\u{1D4EA}-\u{1D503}\u{1D51E}-\u{1D537}\u{1D552}-\u{1D56B}\u{1D586}-\u{1D59F}\u{1D5BA}-\u{1D5D3}\u{1D5EE}-\u{1D607}\u{1D622}-\u{1D63B}\u{1D656}-\u{1D66F}\u{1D68A}-\u{1D6A5}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6E1}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D71B}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D755}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D78F}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7C9}\u{1D7CB}\u{1DF00}-\u{1DF09}\u{1DF0B}-\u{1DF1E}\u{1E922}-\u{1E943}])(\x2D)(?=[a-z\xB5\xDF-\xF6\xF8-\xFF\u0101\u0103\u0105\u0107\u0109\u010B\u010D\u010F\u0111\u0113\u0115\u0117\u0119\u011B\u011D\u011F\u0121\u0123\u0125\u0127\u0129\u012B\u012D\u012F\u0131\u0133\u0135\u0137\u0138\u013A\u013C\u013E\u0140\u0142\u0144\u0146\u0148\u0149\u014B\u014D\u014F\u0151\u0153\u0155\u0157\u0159\u015B\u015D\u015F\u0161\u0163\u0165\u0167\u0169\u016B\u016D\u016F\u0171\u0173\u0175\u0177\u017A\u017C\u017E-\u0180\u0183\u0185\u0188\u018C\u018D\u0192\u0195\u0199-\u019B\u019E\u01A1\u01A3\u01A5\u01A8\u01AA\u01AB\u01AD\u01B0\u01B4\u01B6\u01B9\u01BA\u01BD-\u01BF\u01C6\u01C9\u01CC\u01CE\u01D0\u01D2\u01D4\u01D6\u01D8\u01DA\u01DC\u01DD\u01DF\u01E1\u01E3\u01E5\u01E7\u01E9\u01EB\u01ED\u01EF\u01F0\u01F3\u01F5\u01F9\u01FB\u01FD\u01FF\u0201\u0203\u0205\u0207\u0209\u020B\u020D\u020F\u0211\u0213\u0215\u0217\u0219\u021B\u021D\u021F\u0221\u0223\u0225\u0227\u0229\u022B\u022D\u022F\u0231\u0233-\u0239\u023C\u023F\u0240\u0242\u0247\u0249\u024B\u024D\u024F-\u0293\u0295-\u02AF\u0371\u0373\u0377\u037B-\u037D\u0390\u03AC-\u03CE\u03D0\u03D1\u03D5-\u03D7\u03D9\u03DB\u03DD\u03DF\u03E1\u03E3\u03E5\u03E7\u03E9\u03EB\u03ED\u03EF-\u03F3\u03F5\u03F8\u03FB\u03FC\u0430-\u045F\u0461\u0463\u0465\u0467\u0469\u046B\u046D\u046F\u0471\u0473\u0475\u0477\u0479\u047B\u047D\u047F\u0481\u048B\u048D\u048F\u0491\u0493\u0495\u0497\u0499\u049B\u049D\u049F\u04A1\u04A3\u04A5\u04A7\u04A9\u04AB\u04AD\u04AF\u04B1\u04B3\u04B5\u04B7\u04B9\u04BB\u04BD\u04BF\u04C2\u04C4\u04C6\u04C8\u04CA\u04CC\u04CE\u04CF\u04D1\u04D3\u04D5\u04D7\u04D9\u04DB\u04DD\u04DF\u04E1\u04E3\u04E5\u04E7\u04E9\u04EB\u04ED\u04EF\u04F1\u04F3\u04F5\u04F7\u04F9\u04FB\u04FD\u04FF\u0501\u0503\u0505\u0507\u0509\u050B\u050D\u050F\u0511\u0513\u0515\u0517\u0519\u051B\u051D\u051F\u0521\u0523\u0525\u0527\u0529\u052B\u052D\u052F\u0560-\u0588\u10D0-\u10FA\u10FD-\u10FF\u13F8-\u13FD\u1C80-\u1C88\u1D00-\u1D2B\u1D6B-\u1D77\u1D79-\u1D9A\u1E01\u1E03\u1E05\u1E07\u1E09\u1E0B\u1E0D\u1E0F\u1E11\u1E13\u1E15\u1E17\u1E19\u1E1B\u1E1D\u1E1F\u1E21\u1E23\u1E25\u1E27\u1E29\u1E2B\u1E2D\u1E2F\u1E31\u1E33\u1E35\u1E37\u1E39\u1E3B\u1E3D\u1E3F\u1E41\u1E43\u1E45\u1E47\u1E49\u1E4B\u1E4D\u1E4F\u1E51\u1E53\u1E55\u1E57\u1E59\u1E5B\u1E5D\u1E5F\u1E61\u1E63\u1E65\u1E67\u1E69\u1E6B\u1E6D\u1E6F\u1E71\u1E73\u1E75\u1E77\u1E79\u1E7B\u1E7D\u1E7F\u1E81\u1E83\u1E85\u1E87\u1E89\u1E8B\u1E8D\u1E8F\u1E91\u1E93\u1E95-\u1E9D\u1E9F\u1EA1\u1EA3\u1EA5\u1EA7\u1EA9\u1EAB\u1EAD\u1EAF\u1EB1\u1EB3\u1EB5\u1EB7\u1EB9\u1EBB\u1EBD\u1EBF\u1EC1\u1EC3\u1EC5\u1EC7\u1EC9\u1ECB\u1ECD\u1ECF\u1ED1\u1ED3\u1ED5\u1ED7\u1ED9\u1EDB\u1EDD\u1EDF\u1EE1\u1EE3\u1EE5\u1EE7\u1EE9\u1EEB\u1EED\u1EEF\u1EF1\u1EF3\u1EF5\u1EF7\u1EF9\u1EFB\u1EFD\u1EFF-\u1F07\u1F10-\u1F15\u1F20-\u1F27\u1F30-\u1F37\u1F40-\u1F45\u1F50-\u1F57\u1F60-\u1F67\u1F70-\u1F7D\u1F80-\u1F87\u1F90-\u1F97\u1FA0-\u1FA7\u1FB0-\u1FB4\u1FB6\u1FB7\u1FBE\u1FC2-\u1FC4\u1FC6\u1FC7\u1FD0-\u1FD3\u1FD6\u1FD7\u1FE0-\u1FE7\u1FF2-\u1FF4\u1FF6\u1FF7\u210A\u210E\u210F\u2113\u212F\u2134\u2139\u213C\u213D\u2146-\u2149\u214E\u2184\u2C30-\u2C5F\u2C61\u2C65\u2C66\u2C68\u2C6A\u2C6C\u2C71\u2C73\u2C74\u2C76-\u2C7B\u2C81\u2C83\u2C85\u2C87\u2C89\u2C8B\u2C8D\u2C8F\u2C91\u2C93\u2C95\u2C97\u2C99\u2C9B\u2C9D\u2C9F\u2CA1\u2CA3\u2CA5\u2CA7\u2CA9\u2CAB\u2CAD\u2CAF\u2CB1\u2CB3\u2CB5\u2CB7\u2CB9\u2CBB\u2CBD\u2CBF\u2CC1\u2CC3\u2CC5\u2CC7\u2CC9\u2CCB\u2CCD\u2CCF\u2CD1\u2CD3\u2CD5\u2CD7\u2CD9\u2CDB\u2CDD\u2CDF\u2CE1\u2CE3\u2CE4\u2CEC\u2CEE\u2CF3\u2D00-\u2D25\u2D27\u2D2D\uA641\uA643\uA645\uA647\uA649\uA64B\uA64D\uA64F\uA651\uA653\uA655\uA657\uA659\uA65B\uA65D\uA65F\uA661\uA663\uA665\uA667\uA669\uA66B\uA66D\uA681\uA683\uA685\uA687\uA689\uA68B\uA68D\uA68F\uA691\uA693\uA695\uA697\uA699\uA69B\uA723\uA725\uA727\uA729\uA72B\uA72D\uA72F-\uA731\uA733\uA735\uA737\uA739\uA73B\uA73D\uA73F\uA741\uA743\uA745\uA747\uA749\uA74B\uA74D\uA74F\uA751\uA753\uA755\uA757\uA759\uA75B\uA75D\uA75F\uA761\uA763\uA765\uA767\uA769\uA76B\uA76D\uA76F\uA771-\uA778\uA77A\uA77C\uA77F\uA781\uA783\uA785\uA787\uA78C\uA78E\uA791\uA793-\uA795\uA797\uA799\uA79B\uA79D\uA79F\uA7A1\uA7A3\uA7A5\uA7A7\uA7A9\uA7AF\uA7B5\uA7B7\uA7B9\uA7BB\uA7BD\uA7BF\uA7C1\uA7C3\uA7C8\uA7CA\uA7D1\uA7D3\uA7D5\uA7D7\uA7D9\uA7F6\uA7FA\uAB30-\uAB5A\uAB60-\uAB68\uAB70-\uABBF\uFB00-\uFB06\uFB13-\uFB17\uFF41-\uFF5A\u{10428}-\u{1044F}\u{104D8}-\u{104FB}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10CC0}-\u{10CF2}\u{118C0}-\u{118DF}\u{16E60}-\u{16E7F}\u{1D41A}-\u{1D433}\u{1D44E}-\u{1D454}\u{1D456}-\u{1D467}\u{1D482}-\u{1D49B}\u{1D4B6}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D4CF}\u{1D4EA}-\u{1D503}\u{1D51E}-\u{1D537}\u{1D552}-\u{1D56B}\u{1D586}-\u{1D59F}\u{1D5BA}-\u{1D5D3}\u{1D5EE}-\u{1D607}\u{1D622}-\u{1D63B}\u{1D656}-\u{1D66F}\u{1D68A}-\u{1D6A5}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6E1}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D71B}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D755}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D78F}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7C9}\u{1D7CB}\u{1DF00}-\u{1DF09}\u{1DF0B}-\u{1DF1E}\u{1E922}-\u{1E943}])/gu,
-                n = M(e);
-              return (I(n, /( )/, u).forEach((e) => (t = t.concat(I(e, a, N.left)))), t);
+                r = M(e);
+              return (I(r, /( )/, u).forEach((e) => (t = t.concat(I(e, a, N.left)))), t);
             })(e, u);
           };
         var X = t(828),
@@ -1204,31 +1204,31 @@
           u -= t * q;
           const a = Math.trunc(u / z);
           u -= a * z;
-          const n = Math.trunc(u / G);
-          return ((u -= n * G), { days: t, hours: a, minutes: n, seconds: u });
+          const r = Math.trunc(u / G);
+          return ((u -= r * G), { days: t, hours: a, minutes: r, seconds: u });
         }
         const K = () => {},
-          Y = (e = 0, u, t = 0, n = K) => {
-            const r = (0, a.useState)(e),
-              o = r[0],
-              i = r[1];
+          Y = (e = 0, u, t = 0, r = K) => {
+            const n = (0, a.useState)(e),
+              o = n[0],
+              s = n[1];
             return (
               (0, a.useEffect)(() => {
                 if (e > 0) {
-                  i(e);
+                  s(e);
                   const a = Date.now(),
-                    r = setInterval(
+                    n = setInterval(
                       () => {
                         const u = e - Math.floor((Date.now() - a) / U);
-                        null !== t && u <= t ? (i(t), n && n(), clearInterval(r)) : i(u);
+                        null !== t && u <= t ? (s(t), r && r(), clearInterval(n)) : s(u);
                       },
                       (u || (e > 120 ? G : 1)) * U,
                     );
                   return () => {
-                    clearInterval(r);
+                    clearInterval(n);
                   };
                 }
-              }, [e, u, t, n]),
+              }, [e, u, t, r]),
               o
             );
           },
@@ -1236,16 +1236,16 @@
             const u = new Error().stack;
             let t,
               a = R.invalid("resId"),
-              n = "";
-            var r;
+              r = "";
+            var n;
             u &&
-              ((n = (null == (r = u.match(/(coui:\/\/[^\s]+\.js)/)) ? void 0 : r[0]) || ""),
+              ((r = (null == (n = u.match(/(coui:\/\/[^\s]+\.js)/)) ? void 0 : n[0]) || ""),
               (t = u.split("\n")[e].split(".js")[0].split("/").pop() || ""),
               window.__feature &&
                 window.__feature !== t &&
                 window.subViews[t] &&
                 (a = window.subViews[t].id));
-            return { callerUrl: n, caller: t, stack: u, resId: a };
+            return { callerUrl: r, caller: t, stack: u, resId: a };
           },
           Z = (e, u) => e.split(".").reduce((e, u) => e && e[u], u),
           J = (e) => {
@@ -1265,8 +1265,8 @@
                 const u = Q(),
                   t = u.caller,
                   a = u.resId,
-                  n = window.__feature && window.__feature !== t && t ? `subViews.${t}` : "";
-                return { modelPrefix: n, modelPath: ue(n, e || ""), resId: a };
+                  r = window.__feature && window.__feature !== t && t ? `subViews.${t}` : "";
+                return { modelPrefix: r, modelPath: ue(r, e || ""), resId: a };
               })(),
               t = u.modelPrefix,
               a = e.split(".");
@@ -1274,32 +1274,32 @@
               const e = [a[0]];
               return (
                 a.reduce((u, a) => {
-                  const n = Z(ue(t, `${u}.${a}`), window);
-                  return ee(n) ? (e.push(n.id), `${u}.${a}.value`) : (e.push(a), `${u}.${a}`);
+                  const r = Z(ue(t, `${u}.${a}`), window);
+                  return ee(r) ? (e.push(r.id), `${u}.${a}.value`) : (e.push(a), `${u}.${a}`);
                 }),
                 e.reduce((e, u) => e + "." + u)
               );
             }
             return "";
           };
-        const ne = () => (window.injected || (window.injected = new Map()), window.injected);
-        const re = X.Sw.instance;
+        const re = () => (window.injected || (window.injected = new Map()), window.injected);
+        const ne = X.Sw.instance;
         let oe = (function (e) {
           return ((e.None = "None"), (e.Shallow = "Shallow"), (e.Deep = "Deep"), e);
         })({});
-        const ie = (e = "model", u = oe.Deep) => {
+        const se = (e = "model", u = oe.Deep) => {
             const t = (0, a.useState)(0),
-              n = (t[0], t[1]),
-              r = (0, a.useMemo)(() => Q(), []),
-              o = r.callerUrl,
-              i = r.caller,
-              s = r.resId,
+              r = (t[0], t[1]),
+              n = (0, a.useMemo)(() => Q(), []),
+              o = n.callerUrl,
+              s = n.caller,
+              i = n.resId,
               l = (0, a.useMemo)(() => {
                 const u = (function (e) {
-                  return ne().has(e);
+                  return re().has(e);
                 })(o.replace(".js", ".html"));
-                return window.__feature && window.__feature !== i && !u ? `subViews.${i}.${e}` : e;
-              }, [o, i, e]),
+                return window.__feature && window.__feature !== s && !u ? `subViews.${s}.${e}` : e;
+              }, [o, s, e]),
               c = (0, a.useState)(() =>
                 ((e) => {
                   const u = Z(e, window);
@@ -1308,8 +1308,8 @@
                 })(te(l)),
               ),
               d = c[0],
-              E = c[1],
-              m = (0, a.useRef)(-1);
+              m = c[1],
+              E = (0, a.useRef)(-1);
             return (
               J(() => {
                 if (
@@ -1323,35 +1323,35 @@
                   const t = (e) => {
                       ((e) => e && "CoherentArrayProxy" === e.__proto__.constructor.name)(e) &&
                       u === oe.Deep
-                        ? (e === d && n((e) => e + 1), E(e))
-                        : E(Object.assign([], e));
+                        ? (e === d && r((e) => e + 1), m(e))
+                        : m(Object.assign([], e));
                     },
                     a = ae(e);
-                  m.current = re.addCallback(a, t, s, u === oe.Deep);
+                  E.current = ne.addCallback(a, t, i, u === oe.Deep);
                 }
               }),
               (0, a.useEffect)(() => {
                 if (u !== oe.None)
                   return () => {
-                    re.removeCallback(m.current, s);
+                    ne.removeCallback(E.current, i);
                   };
-              }, [s, u]),
+              }, [i, u]),
               d
             );
           },
-          se = (X.Sw.instance, Y),
+          ie = (X.Sw.instance, Y),
           le = {};
         function ce(e, u, t, a = oe.Deep) {
-          const r = (r) => {
-            const o = r.path || u || void 0,
-              i = ie(o, (o && le[o]) || !1 ? oe.None : a),
-              s = Object.assign({}, t(i, r), r);
-            return n().createElement(e, s);
+          const n = (n) => {
+            const o = n.path || u || void 0,
+              s = se(o, (o && le[o]) || !1 ? oe.None : a),
+              i = Object.assign({}, t(s, n), n);
+            return r().createElement(e, i);
           };
           var o;
           return (
-            (r.displayName = `WithModel(${((o = e), o.displayName || o.name || "Component")})`),
-            r
+            (n.displayName = `WithModel(${((o = e), o.displayName || o.name || "Component")})`),
+            n
           );
         }
         const de = (e) => {
@@ -1368,13 +1368,13 @@
             }
           );
         };
-        var Ee = t(20);
-        const me = (e) => {
+        var me = t(20);
+        const Ee = (e) => {
           console.error(e.type + ": useKeydownListener hook :: Callback is not defined");
         };
-        function _e(e = Ee.n.NONE, u = me, t = !1, n = !1) {
+        function _e(e = me.n.NONE, u = Ee, t = !1, r = !1) {
           (0, a.useEffect)(() => {
-            if (e !== Ee.n.NONE)
+            if (e !== me.n.NONE)
               return (
                 window.addEventListener("keydown", a, t),
                 () => {
@@ -1383,19 +1383,19 @@
               );
             function a(a) {
               if (a.keyCode === e) {
-                if (!n && o.O.view.isEventHandled()) return;
+                if (!r && o.O.view.isEventHandled()) return;
                 (o.O.view.setEventHandled(), u(a), t && a.stopPropagation());
               }
             }
-          }, [u, e, t, n]);
+          }, [u, e, t, r]);
         }
         const Ae = "display",
           Fe = (e, u) => {
-            const t = ie("tutorialModel.effects.items").filter((t) => {
+            const t = se("tutorialModel.effects.items").filter((t) => {
               if (!t) return !1;
               const a = t.value,
-                n = window.__featureId.toString();
-              return a.componentId === e && a.type === u && a.viewId === n;
+                r = window.__featureId.toString();
+              return a.componentId === e && a.type === u && a.viewId === r;
             });
             if (0 === t.length) return null;
             const a = Object.assign({}, t[0].value);
@@ -1415,11 +1415,11 @@
           De = "visible_change",
           Be = De,
           ge = (e, u) => {
-            const t = ie("tutorialModel.triggers.items").filter((t) => {
+            const t = se("tutorialModel.triggers.items").filter((t) => {
               if (!t) return !1;
               const a = t.value,
-                n = a.triggers.filter((e) => e.value === u);
-              return a.componentId === e && n.length > 0;
+                r = a.triggers.filter((e) => e.value === u);
+              return a.componentId === e && r.length > 0;
             });
             if (0 === t.length) return null;
             if (!window.tutorialModel.foundComponents.items.some((u) => u.value.componentId === e))
@@ -1440,24 +1440,24 @@
             binding: e,
             text: u = "",
             classMix: t,
-            alignment: r = N.left,
+            alignment: n = N.left,
             formatWithBrackets: o,
           }) => {
             if (null === u) return (console.error("FormatText was supplied with 'null'"), null);
-            const i = o && e ? S(u, e) : u;
-            return n().createElement(
+            const s = o && e ? S(u, e) : u;
+            return r().createElement(
               a.Fragment,
               null,
-              i.split("\n").map((u, o) =>
-                n().createElement(
+              s.split("\n").map((u, o) =>
+                r().createElement(
                   "div",
                   { className: _()(Ce, t), key: `${u}-${o}` },
                   ((e, u, t) =>
                     e.split(/%\((.*?)\)(?:[sd])?/g).map((e) => (t && e in t ? t[e] : $(e, u))))(
                     u,
-                    r,
+                    n,
                     e,
-                  ).map((e, u) => n().createElement(a.Fragment, { key: `${u}-${e}` }, e)),
+                  ).map((e, u) => r().createElement(a.Fragment, { key: `${u}-${e}` }, e)),
                 ),
               ),
             );
@@ -1487,8 +1487,8 @@
           Te = "BonusXpBlock_xp_aaf84",
           Pe = "BonusXpBlock_xp__x1_cd942",
           Ne = "BonusXpBlock_xp__x2_a0d5e",
-          Se = "BonusXpBlock_xp__x3_bb38d",
-          Re = "BonusXpBlock_xp__x4_a17bd",
+          Re = "BonusXpBlock_xp__x3_bb38d",
+          Se = "BonusXpBlock_xp__x4_a17bd",
           Me = "BonusXpBlock_xp__x5_dfa88",
           Le = "BonusXpBlock_xp__wotPlus_de65d",
           Oe = "BonusXpBlock_xp__locked_ad605",
@@ -1536,35 +1536,35 @@
           Je = /(?<=(?:%\(|{))(.*?)(?=(?:_[Oo]pen|Start))/,
           eu = /(?<=(?:_[Oo]pen|Start)(?:\)s?|}))(.*?)(?=(?:%\(|{))/,
           uu = (0, a.memo)(({ text: e, binding: u, classMix: t }) => {
-            const r = (0, a.useCallback)((e) => ({ color: `#${e}` }), []),
+            const n = (0, a.useCallback)((e) => ({ color: `#${e}` }), []),
               o = (0, a.useMemo)(() => u || {}, [u]);
-            let i = Ze.exec(e),
-              s = e,
+            let s = Ze.exec(e),
+              i = e,
               l = 0;
-            for (; i;) {
-              const t = i[0],
+            for (; s;) {
+              const t = s[0],
                 a = Je.exec(t),
                 c = eu.exec(t),
-                d = i[1];
+                d = s[1];
               if (a && c) {
                 const e = a[0],
-                  i = e + l++ + e;
-                ((s = s.replace(t, `%(${i})`)),
-                  (o[i] = Qe[e]
-                    ? n().createElement(
+                  s = e + l++ + e;
+                ((i = i.replace(t, `%(${s})`)),
+                  (o[s] = Qe[e]
+                    ? r().createElement(
                         "span",
                         { className: Qe[e] },
-                        n().createElement(pe, { text: d, binding: u }),
+                        r().createElement(pe, { text: d, binding: u }),
                       )
-                    : n().createElement(
+                    : r().createElement(
                         "span",
-                        { style: r(e) },
-                        n().createElement(pe, { text: d, binding: u }),
+                        { style: n(e) },
+                        r().createElement(pe, { text: d, binding: u }),
                       )));
               }
-              i = Ze.exec(e);
+              s = Ze.exec(e);
             }
-            return n().createElement(pe, { text: s, classMix: t, binding: o });
+            return r().createElement(pe, { text: i, classMix: t, binding: o });
           });
         const tu = ({ value: e, format: u = "integral" }) => {
             const t = (function (e) {
@@ -1611,20 +1611,20 @@
               return R.strings.account_dashboard.bonusXp.xpAddSign();
             },
           },
-          nu = [Pe, Ne, Se, Re, Me],
-          ru = ({ isWotPlus: e, isWotPremium: u, isExhausted: t, isWotPlusBonusEnabled: a }, r) => {
+          ru = [Pe, Ne, Re, Se, Me],
+          nu = ({ isWotPlus: e, isWotPremium: u, isExhausted: t, isWotPlusBonusEnabled: a }, n) => {
             if (e && u && t && a) {
               const e = {
-                xp: n().createElement(
+                xp: r().createElement(
                   "div",
                   { className: Ke },
-                  n().createElement("span", { className: Ye }, au.xpAddSign),
-                  n().createElement(tu, { value: r }),
+                  r().createElement("span", { className: Ye }, au.xpAddSign),
+                  r().createElement(tu, { value: n }),
                 ),
-                icon: n().createElement(
+                icon: r().createElement(
                   "div",
                   { className: qe },
-                  n().createElement("div", { className: Ve }),
+                  r().createElement("div", { className: Ve }),
                 ),
               };
               return ou(au.descriptionDailyEarning, $e, e);
@@ -1644,56 +1644,56 @@
                 }
                 return { text: au.descriptionDailyRemaining, classMix: $e };
               })({ isWotPlus: e, isWotPremium: u, isExhausted: t, isWotPlusBonusEnabled: a }),
-              i = o.text,
-              s = o.classMix;
-            return n().createElement(pe, { text: i, classMix: s });
+              s = o.text,
+              i = o.classMix;
+            return r().createElement(pe, { text: s, classMix: i });
           },
-          ou = (e, u, t) => n().createElement(uu, { text: e, classMix: u, binding: t }),
-          iu = ce(
+          ou = (e, u, t) => r().createElement(uu, { text: e, classMix: u, binding: t }),
+          su = ce(
             (e) => {
               const u = e.className,
                 t = e.isEnabled,
-                r = e.multiplier,
+                n = e.multiplier,
                 o = e.totalUses,
-                i = e.usesLeft,
-                s = e.onClick,
+                s = e.usesLeft,
+                i = e.onClick,
                 l = e.isWotPlusBonusEnabled,
                 c = e.isWotPlus,
                 d = e.isWotPremium,
-                E = e.dailyAppliedXP,
-                m = t && ((!d && !c) || (!l && !d)),
-                A = !m && t,
+                m = e.dailyAppliedXP,
+                E = t && ((!d && !c) || (!l && !d)),
+                A = !E && t,
                 F = !t,
-                D = A && 0 === i,
+                D = A && 0 === s,
                 B = (0, a.useCallback)(() => {
-                  t && (s(), be("play"));
-                }, [s, t]),
+                  t && (i(), be("play"));
+                }, [i, t]),
                 g = (0, a.useCallback)(() => {
                   t && be("highlight");
                 }, [t]);
-              return n().createElement(
+              return r().createElement(
                 "div",
                 {
-                  className: _()(u, ve, m && fe, F && xe),
+                  className: _()(u, ve, E && fe, F && xe),
                   "data-testid": "BonusXpBlock",
                   onClick: B,
                   onMouseEnter: g,
                 },
-                n().createElement("div", { className: ke }),
-                n().createElement("div", { className: Ie }),
-                n().createElement("div", {
-                  className: _()(Te, l ? Le : nu[r - 1] || nu[0], m && Oe),
+                r().createElement("div", { className: ke }),
+                r().createElement("div", { className: Ie }),
+                r().createElement("div", {
+                  className: _()(Te, l ? Le : ru[n - 1] || ru[0], E && Oe),
                 }),
-                m &&
-                  n().createElement(
-                    n().Fragment,
+                E &&
+                  r().createElement(
+                    r().Fragment,
                     null,
-                    n().createElement("div", { className: ye }),
-                    n().createElement(
+                    r().createElement("div", { className: ye }),
+                    r().createElement(
                       "div",
                       { className: He },
-                      n().createElement("div", { className: we }),
-                      n().createElement("h3", { className: We }, au.heading),
+                      r().createElement("div", { className: we }),
+                      r().createElement("h3", { className: We }, au.heading),
                       (({ isWotPlusBonusEnabled: e }) =>
                         e
                           ? ou(au.descriptionWotPlus, Xe, {
@@ -1706,32 +1706,32 @@
                     ),
                   ),
                 A &&
-                  n().createElement(
+                  r().createElement(
                     "div",
                     { className: He },
-                    n().createElement("h3", { className: We }, au.heading),
-                    n().createElement(
+                    r().createElement("h3", { className: We }, au.heading),
+                    r().createElement(
                       "h2",
                       { className: je },
-                      n().createElement("span", { className: Ue }, i),
+                      r().createElement("span", { className: Ue }, s),
                       " / ",
                       o,
                     ),
-                    ru(
+                    nu(
                       { isWotPlus: c, isWotPremium: d, isExhausted: D, isWotPlusBonusEnabled: l },
-                      E,
+                      m,
                     ),
                   ),
                 F &&
-                  n().createElement(
+                  r().createElement(
                     "div",
                     { className: He },
-                    n().createElement("h3", { className: We }, au.heading),
-                    n().createElement(pe, { text: au.unavailable, classMix: Xe }),
-                    n().createElement(
+                    r().createElement("h3", { className: We }, au.heading),
+                    r().createElement(pe, { text: au.unavailable, classMix: Xe }),
+                    r().createElement(
                       "div",
                       { className: Ge },
-                      n().createElement("div", { className: ze }),
+                      r().createElement("div", { className: ze }),
                     ),
                   ),
               );
@@ -1739,7 +1739,7 @@
             "model.bonusXp",
             (e, u) => Object.assign({}, e, u),
           );
-        var su = t(484);
+        var iu = t(484);
         const lu = {
             base: "Counter_base_b457c",
             show: "Counter_show_a62c2",
@@ -1779,19 +1779,19 @@
             du.apply(null, arguments)
           );
         }
-        const Eu = (e) => {
+        const mu = (e) => {
             let u = e.value,
               t = e.isEmpty,
               a = void 0 !== t && t,
-              r = e.className,
+              n = e.className,
               o = e.size,
-              i = void 0 === o ? "normal" : o,
-              s = e.fadeInAnimation,
-              l = void 0 !== s && s,
+              s = void 0 === o ? "normal" : o,
+              i = e.fadeInAnimation,
+              l = void 0 !== i && i,
               c = e.hide,
               d = void 0 !== c && c,
-              E = e.maximumNumber,
-              m = void 0 === E ? 99 : E,
+              m = e.maximumNumber,
+              E = void 0 === m ? 99 : m,
               A = (function (e, u) {
                 if (null == e) return {};
                 var t = {};
@@ -1805,30 +1805,30 @@
             const F = a ? null : u,
               D = "string" == typeof F;
             if ((F && !D && F < 0) || 0 === F) return null;
-            const B = F && !D && F > m,
+            const B = F && !D && F > E,
               g = _()(
                 lu.base,
-                lu[`base__${i}`],
+                lu[`base__${s}`],
                 l && lu.base__animated,
                 d && lu.base__hidden,
                 !F && lu.base__pattern,
                 a && lu.base__empty,
-                r,
+                n,
               );
-            return n().createElement(
+            return r().createElement(
               "div",
               du({ className: g }, A),
-              n().createElement("div", { className: lu.bg }),
-              n().createElement("div", { className: lu.pattern }),
-              n().createElement(
+              r().createElement("div", { className: lu.bg }),
+              r().createElement("div", { className: lu.pattern }),
+              r().createElement(
                 "div",
                 { className: _()(lu.value, D && lu.value__text) },
-                B ? m : F,
-                B && n().createElement("span", { className: lu.plus }, "+"),
+                B ? E : F,
+                B && r().createElement("span", { className: lu.plus }, "+"),
               ),
             );
           },
-          mu = "Flame_base_e7aa5",
+          Eu = "Flame_base_e7aa5",
           _u = "Flame_slides_f6aac",
           Au = "Flame_frame_d6bab",
           Fu = (0, a.memo)(({ className: e }) => {
@@ -1841,13 +1841,13 @@
                   return a in e ? e[a]() : e.flame_00();
                 });
             })();
-            return n().createElement(
+            return r().createElement(
               "div",
-              { className: _()(mu, e), "data-testid": "Flame" },
-              n().createElement(
+              { className: _()(Eu, e), "data-testid": "Flame" },
+              r().createElement(
                 "div",
                 { className: _u },
-                u.map((e) => n().createElement("img", { key: e, src: e, className: Au })),
+                u.map((e) => r().createElement("img", { key: e, src: e, className: Au })),
               ),
             );
           }),
@@ -1856,22 +1856,22 @@
           gu = "DogTag_background_c4fce",
           Cu = "DogTag_highlight_ae306",
           pu = ({ background: e, engraving: u, isHighlighted: t, className: a }) =>
-            n().createElement(
+            r().createElement(
               "div",
               { className: _()(Du, a) },
-              n().createElement("div", {
+              r().createElement("div", {
                 style: {
                   backgroundImage: `url(${R.images.gui.maps.icons.dogtags.small.backgrounds.$dyn(e)})`,
                 },
                 className: gu,
               }),
-              n().createElement("div", {
+              r().createElement("div", {
                 style: {
                   backgroundImage: `url(${R.images.gui.maps.icons.dogtags.small.engravings.$dyn(u)})`,
                 },
                 className: Bu,
               }),
-              t && n().createElement(Fu, { className: Cu }),
+              t && r().createElement(Fu, { className: Cu }),
             ),
           bu = {
             base: "PersonalDogTagBlock_base_df770",
@@ -1890,49 +1890,49 @@
             id: e,
             className: u,
             isSelected: t,
-            isHighlighted: r,
+            isHighlighted: n,
             background: o,
-            engraving: i,
-            counter: s,
+            engraving: s,
+            counter: i,
             isEmptyCounter: l,
             title: c,
             onClick: d,
           }) => {
-            const E = (0, a.useCallback)(() => {
+            const m = (0, a.useCallback)(() => {
               (d(), be("play"));
             }, [d]);
-            return n().createElement(
+            return r().createElement(
               "div",
               {
                 id: e,
-                className: _()(bu.base, r && bu.base__highlighted, t && bu.base__selected, u),
-                onClick: E,
+                className: _()(bu.base, n && bu.base__highlighted, t && bu.base__selected, u),
+                onClick: m,
                 onMouseEnter: he.playHighlight,
               },
-              n().createElement("div", { className: bu.background }),
-              n().createElement(pu, {
+              r().createElement("div", { className: bu.background }),
+              r().createElement(pu, {
                 className: bu.dogTag,
                 background: o,
-                engraving: i,
-                isHighlighted: r,
+                engraving: s,
+                isHighlighted: n,
               }),
-              n().createElement("div", { className: bu.shadow }),
-              n().createElement("div", { className: bu.gradient }),
-              n().createElement("div", { className: bu.heading }, c),
+              r().createElement("div", { className: bu.shadow }),
+              r().createElement("div", { className: bu.gradient }),
+              r().createElement("div", { className: bu.heading }, c),
               t &&
-                n().createElement(
-                  n().Fragment,
+                r().createElement(
+                  r().Fragment,
                   null,
-                  n().createElement("div", { className: bu.glow }),
-                  n().createElement("div", { className: bu.check }),
+                  r().createElement("div", { className: bu.glow }),
+                  r().createElement("div", { className: bu.check }),
                 ),
-              s > 0 &&
-                n().createElement(
+              i > 0 &&
+                r().createElement(
                   "div",
                   { className: bu.counter },
-                  n().createElement(Eu, { value: s, isEmpty: l }),
+                  r().createElement(mu, { value: i, isEmpty: l }),
                 ),
-              n().createElement("div", { className: bu.hover }),
+              r().createElement("div", { className: bu.hover }),
             );
           },
           vu = "DogTagsBlock_base_c1144",
@@ -1981,89 +1981,89 @@
           return a;
         }
         const Nu = (e) => (0 === e ? window : window.subViews.get(e));
-        const Su = ((e, u) => {
+        const Ru = ((e, u) => {
             const t = (0, a.createContext)({});
             return [
-              function ({ mode: r = "real", options: i, children: s, mocks: l }) {
+              function ({ mode: n = "real", options: s, children: i, mocks: l }) {
                 const c = (0, a.useRef)([]),
-                  d = (t, a, n) => {
-                    var r;
-                    const i = (function ({
+                  d = (t, a, r) => {
+                    var n;
+                    const s = (function ({
                         initializer: e = !0,
                         rootId: u = 0,
                         getRoot: t = Nu,
                         context: a = "model",
                       } = {}) {
-                        const n = new Map();
-                        function r(e, u = 0) {
+                        const r = new Map();
+                        function n(e, u = 0) {
                           viewEnv.removeDataChangedCallback(e, u)
-                            ? n.delete(e)
+                            ? r.delete(e)
                             : console.error("Can't remove callback by id:", e);
                         }
                         engine.whenReady.then(() => {
                           engine.on("viewEnv.onDataChanged", (e, u, t) => {
                             t.forEach((u) => {
-                              const t = n.get(u);
+                              const t = r.get(u);
                               void 0 !== t && t(e);
                             });
                           });
                         });
-                        const i = (e) => {
-                          const n = t(u),
-                            r = a.split(".").reduce((e, u) => e[u], n);
+                        const s = (e) => {
+                          const r = t(u),
+                            n = a.split(".").reduce((e, u) => e[u], r);
                           return "string" != typeof e || 0 === e.length
-                            ? r
+                            ? n
                             : e.split(".").reduce((e, u) => {
                                 const t = e[u];
                                 return "function" == typeof t ? t.bind(e) : t;
-                              }, r);
+                              }, n);
                         };
                         return {
-                          subscribe: (t, r) => {
-                            const s = "string" == typeof r ? `${a}.${r}` : a,
-                              l = o.O.view.addModelObserver(s, u, !0);
-                            return (n.set(l, t), e && t(i(r)), l);
+                          subscribe: (t, n) => {
+                            const i = "string" == typeof n ? `${a}.${n}` : a,
+                              l = o.O.view.addModelObserver(i, u, !0);
+                            return (r.set(l, t), e && t(s(n)), l);
                           },
-                          readByPath: i,
+                          readByPath: s,
                           createCallback: (e, u) => {
-                            const t = i(u);
+                            const t = s(u);
                             return (...u) => {
                               t(e(...u));
                             };
                           },
                           createCallbackNoArgs: (e) => {
-                            const u = i(e);
+                            const u = s(e);
                             return () => {
                               u();
                             };
                           },
                           dispose: function () {
-                            for (var e, t = Tu(n.keys()); !(e = t()).done;) r(e.value, u);
+                            for (var e, t = Tu(r.keys()); !(e = t()).done;) n(e.value, u);
                           },
-                          unsubscribe: r,
+                          unsubscribe: n,
                         };
                       })(a),
-                      s =
+                      i =
                         "real" === t
-                          ? i
-                          : Object.assign({}, i, {
+                          ? s
+                          : Object.assign({}, s, {
                               readByPath:
-                                null != (r = null == n ? void 0 : n.getter) ? r : () => {},
+                                null != (n = null == r ? void 0 : r.getter) ? n : () => {},
                             }),
                       l = (e) =>
-                        "mocks" === t ? (null == n ? void 0 : n.getter(e)) : s.readByPath(e),
+                        "mocks" === t ? (null == r ? void 0 : r.getter(e)) : i.readByPath(e),
                       d = (e) => c.current.push(e),
-                      E = e({
+                      m = e({
                         mode: t,
                         readByPath: l,
-                        externalModel: s,
+                        externalModel: i,
                         observableModel: {
                           dict: (e) => {
                             const u = l(e),
                               a = ku.LO.box(u, { equals: xu });
                             return (
                               "real" === t &&
-                                s.subscribe(
+                                i.subscribe(
                                   (0, ku.aD)((e) => a.set(e)),
                                   e,
                                 ),
@@ -2072,54 +2072,54 @@
                           },
                           array: (e, u) => {
                             const a = null != u ? u : l(e),
-                              n = ku.LO.box(a, { equals: xu });
+                              r = ku.LO.box(a, { equals: xu });
                             return (
                               "real" === t &&
-                                s.subscribe(
-                                  (0, ku.aD)((e) => n.set(e)),
+                                i.subscribe(
+                                  (0, ku.aD)((e) => r.set(e)),
                                   e,
                                 ),
-                              n
+                              r
                             );
                           },
                           object: (e, u) => {
                             const a = null != u ? u : l(e),
-                              n = ku.LO.box(a, { equals: xu });
+                              r = ku.LO.box(a, { equals: xu });
                             return (
                               "real" === t &&
-                                s.subscribe(
-                                  (0, ku.aD)((e) => n.set(e)),
+                                i.subscribe(
+                                  (0, ku.aD)((e) => r.set(e)),
                                   e,
                                 ),
-                              n
+                              r
                             );
                           },
                           primitives: (e, u) => {
                             const a = l(u);
                             if (Array.isArray(e)) {
-                              const n = e.reduce((e, u) => ((e[u] = ku.LO.box(a[u], {})), e), {});
+                              const r = e.reduce((e, u) => ((e[u] = ku.LO.box(a[u], {})), e), {});
                               return (
                                 "real" === t &&
-                                  s.subscribe(
+                                  i.subscribe(
                                     (0, ku.aD)((u) => {
                                       e.forEach((e) => {
-                                        n[e].set(u[e]);
+                                        r[e].set(u[e]);
                                       });
                                     }),
                                     u,
                                   ),
-                                n
+                                r
                               );
                             }
                             {
-                              const n = e,
-                                r = Object.entries(n),
-                                o = r.reduce((e, [u, t]) => ((e[t] = ku.LO.box(a[u], {})), e), {});
+                              const r = e,
+                                n = Object.entries(r),
+                                o = n.reduce((e, [u, t]) => ((e[t] = ku.LO.box(a[u], {})), e), {});
                               return (
                                 "real" === t &&
-                                  s.subscribe(
+                                  i.subscribe(
                                     (0, ku.aD)((e) => {
-                                      r.forEach(([u, t]) => {
+                                      n.forEach(([u, t]) => {
                                         o[t].set(e[u]);
                                       });
                                     }),
@@ -2132,35 +2132,35 @@
                         },
                         cleanup: d,
                       }),
-                      m = { mode: t, model: E, externalModel: s, cleanup: d };
+                      E = { mode: t, model: m, externalModel: i, cleanup: d };
                     return {
-                      model: E,
-                      controls: "mocks" === t && n ? n.controls(m) : u(m),
-                      externalModel: s,
+                      model: m,
+                      controls: "mocks" === t && r ? r.controls(E) : u(E),
+                      externalModel: i,
                       mode: t,
                     };
                   },
-                  E = (0, a.useRef)(!1),
-                  m = (0, a.useState)(r),
-                  _ = m[0],
-                  A = m[1],
-                  F = (0, a.useState)(() => d(r, i, l)),
+                  m = (0, a.useRef)(!1),
+                  E = (0, a.useState)(n),
+                  _ = E[0],
+                  A = E[1],
+                  F = (0, a.useState)(() => d(n, s, l)),
                   D = F[0],
                   B = F[1];
                 return (
                   (0, a.useEffect)(() => {
-                    E.current ? B(d(_, i, l)) : (E.current = !0);
-                  }, [l, _, i]),
+                    m.current ? B(d(_, s, l)) : (m.current = !0);
+                  }, [l, _, s]),
                   (0, a.useEffect)(() => {
-                    A(r);
-                  }, [r]),
+                    A(n);
+                  }, [n]),
                   (0, a.useEffect)(
                     () => () => {
                       (D.externalModel.dispose(), c.current.forEach((e) => e()));
                     },
                     [D],
                   ),
-                  n().createElement(t.Provider, { value: D }, s)
+                  r().createElement(t.Provider, { value: D }, i)
                 );
               },
               () => (0, a.useContext)(t),
@@ -2176,8 +2176,8 @@
               openAnimatedDogTag: e.createCallbackNoArgs("animatedDogTag.onClick"),
             }),
           ),
-          Ru = Su[0],
-          Mu = Su[1];
+          Su = Ru[0],
+          Mu = Ru[1];
         function Lu() {
           return (
             (Lu = Object.assign
@@ -2192,19 +2192,19 @@
             Lu.apply(null, arguments)
           );
         }
-        const Ou = (0, su.Pi)(({ className: e }) => {
+        const Ou = (0, iu.Pi)(({ className: e }) => {
             const u = Mu(),
               t = u.model,
               a = u.controls,
-              r = t.root.get().isEnabled;
-            return n().createElement(
+              n = t.root.get().isEnabled;
+            return r().createElement(
               "div",
               { id: "dashboard-dogtag-block", className: _()(vu, e) },
-              r
-                ? n().createElement(
-                    n().Fragment,
+              n
+                ? r().createElement(
+                    r().Fragment,
                     null,
-                    n().createElement(
+                    r().createElement(
                       hu,
                       Lu(
                         {
@@ -2216,7 +2216,7 @@
                         { onClick: a.openAnimatedDogTag },
                       ),
                     ),
-                    n().createElement(
+                    r().createElement(
                       hu,
                       Lu(
                         {
@@ -2228,19 +2228,19 @@
                       ),
                     ),
                   )
-                : n().createElement(
+                : r().createElement(
                     "div",
                     { className: wu },
-                    n().createElement("div", { className: yu }),
+                    r().createElement("div", { className: yu }),
                     R.strings.account_dashboard.dogTags.unavailable(),
                   ),
             );
           }),
           Iu = (e) =>
-            n().createElement(
-              Ru,
+            r().createElement(
+              Su,
               { options: { context: "model.dogTags" } },
-              n().createElement(Ou, e),
+              r().createElement(Ou, e),
             ),
           Hu = "ExcludedMapsBlock_base_d8335",
           Wu = "ExcludedMapsBlock_base__disabled_c02fc",
@@ -2309,17 +2309,17 @@
           et = (e) => {
             let u = e.children,
               t = e.contentId,
-              n = e.args,
-              r = e.onMouseEnter,
+              r = e.args,
+              n = e.onMouseEnter,
               o = e.onMouseLeave,
-              i = e.onMouseDown,
-              s = e.onClick,
+              s = e.onMouseDown,
+              i = e.onClick,
               l = e.ignoreShowDelay,
               c = void 0 !== l && l,
               d = e.ignoreMouseClick,
-              E = void 0 !== d && d,
-              m = e.decoratorId,
-              _ = void 0 === m ? 0 : m,
+              m = void 0 !== d && d,
+              E = e.decoratorId,
+              _ = void 0 === E ? 0 : E,
               A = e.isEnabled,
               F = void 0 === A || A,
               D = e.targetId,
@@ -2345,10 +2345,10 @@
               h = (0, a.useMemo)(() => B || Q().resId, [B]),
               v = (0, a.useCallback)(() => {
                 (b.current.isVisible && b.current.timeoutId) ||
-                  (Ju(t, _, { isMouseEvent: !0, on: !0, arguments: Zu(n) }, h),
+                  (Ju(t, _, { isMouseEvent: !0, on: !0, arguments: Zu(r) }, h),
                   g && g(),
                   (b.current.isVisible = !0));
-              }, [t, _, n, h, g]),
+              }, [t, _, r, h, g]),
               f = (0, a.useCallback)(() => {
                 if (b.current.isVisible || b.current.timeoutId) {
                   const e = b.current.timeoutId;
@@ -2399,17 +2399,17 @@
                           (e.clientX === window.innerWidth && e.clientY === window.innerHeight) ||
                             (clearTimeout(b.current.timeoutId),
                             (b.current.timeoutId = window.setTimeout(v, c ? 100 : 400)),
-                            r && r(e),
+                            n && n(e),
                             y && y(e));
                         }),
                       onMouseLeave: ((e) => (u) => {
                         (f(), null == o || o(u), null == e || e(u));
                       })(u.props.onMouseLeave),
                       onClick: ((e) => (u) => {
-                        (!1 === E && f(), null == s || s(u), null == e || e(u));
+                        (!1 === m && f(), null == i || i(u), null == e || e(u));
                       })(u.props.onClick),
                       onMouseDown: ((e) => (u) => {
-                        (!1 === E && f(), null == i || i(u), null == e || e(u));
+                        (!1 === m && f(), null == s || s(u), null == e || e(u));
                       })(u.props.onMouseDown),
                     },
                     p,
@@ -2434,13 +2434,13 @@
           );
         }
         const at = R.views.common.tooltip_window.simple_tooltip_content,
-          nt = (e) => {
+          rt = (e) => {
             let u = e.children,
               t = e.body,
-              r = e.header,
+              n = e.header,
               o = e.note,
-              i = e.alert,
-              s = e.args,
+              s = e.alert,
+              i = e.args,
               l = (function (e, u) {
                 if (null == e) return {};
                 var t = {};
@@ -2452,16 +2452,16 @@
                 return t;
               })(e, ut);
             const c = (0, a.useMemo)(() => {
-              const e = Object.assign({}, s, { body: t, header: r, note: o, alert: i });
+              const e = Object.assign({}, i, { body: t, header: n, note: o, alert: s });
               for (const u in e) void 0 === e[u] && delete e[u];
               return e;
-            }, [i, t, r, o, s]);
-            return n().createElement(
+            }, [s, t, n, o, i]);
+            return r().createElement(
               et,
               tt(
                 {
                   contentId:
-                    ((d = null == s ? void 0 : s.hasHtmlContent),
+                    ((d = null == i ? void 0 : i.hasHtmlContent),
                     d ? at.SimpleTooltipHtmlContent("resId") : at.SimpleTooltipContent("resId")),
                   decoratorId: R.views.common.tooltip_window.tooltip_window.TooltipWindow("resId"),
                   args: c,
@@ -2472,15 +2472,15 @@
             );
             var d;
           },
-          rt = "SlotItem_base_a295f",
+          nt = "SlotItem_base_a295f",
           ot = "SlotItem_base__reducedSize_fa3cf",
-          it = "SlotItem_mapImage_ad415",
-          st = "SlotItem_base__select_d8c07",
+          st = "SlotItem_mapImage_ad415",
+          it = "SlotItem_base__select_d8c07",
           lt = "SlotItem_base__disabled_b50b8",
           ct = "SlotItem_base__replace_aeb5d",
           dt = "SlotItem_base__wotPlus_fe0bb",
-          Et = "SlotItem_mapTitle_cdb73",
-          mt = "SlotItem_base__premium_fc9c1",
+          mt = "SlotItem_mapTitle_cdb73",
+          Et = "SlotItem_base__premium_fc9c1",
           _t = "SlotItem_base__cooldown_d7d9d",
           At = "SlotItem_removeButton_e6a0c",
           Ft = "SlotItem_removeButton_icon_ebccf",
@@ -2494,27 +2494,27 @@
             isMapNameDisplayed: u,
             tooltipStrings: t,
             isReducedSize: a,
-            slotType: r,
+            slotType: n,
           }) => {
-            const o = r === Yu.wotplus,
-              i = r === Yu.premium,
-              s = o || i;
+            const o = n === Yu.wotplus,
+              s = n === Yu.premium,
+              i = o || s;
             return e
-              ? n().createElement(
-                  nt,
+              ? r().createElement(
+                  rt,
                   {
                     header:
                       (null == t ? void 0 : t.disabledTooltipHeader) || Ot.selectTooltipHeader,
                     body: (null == t ? void 0 : t.selectTooltipBody) || Ot.selectTooltipBody,
                   },
-                  n().createElement(
+                  r().createElement(
                     "div",
-                    { className: _()(rt, st, a && ot), "data-testid": "slot" },
-                    u && n().createElement("div", { className: Et }, pt),
+                    { className: _()(nt, it, a && ot), "data-testid": "slot" },
+                    u && r().createElement("div", { className: mt }, pt),
                   ),
                 )
-              : n().createElement(
-                  nt,
+              : r().createElement(
+                  rt,
                   {
                     header:
                       (null == t ? void 0 : t.disabledTooltipHeader) || Ot.disabledTooltipHeader,
@@ -2524,22 +2524,22 @@
                       : (null == t ? void 0 : t.disabledTooltipBodyPremium) ||
                         Ot.disabledTooltipBodyPremium,
                   },
-                  n().createElement(
+                  r().createElement(
                     "div",
-                    { className: _()(rt, lt, o && dt, i && mt, a && ot), "data-testid": "slot" },
-                    s && n().createElement("div", { className: Dt }),
+                    { className: _()(nt, lt, o && dt, s && Et, a && ot), "data-testid": "slot" },
+                    i && r().createElement("div", { className: Dt }),
                     u &&
                       o &&
-                      n().createElement(
+                      r().createElement(
                         "div",
-                        { className: Et },
+                        { className: mt },
                         R.strings.excluded_maps.wotplus(),
                       ),
                     u &&
-                      i &&
-                      n().createElement(
+                      s &&
+                      r().createElement(
                         "div",
-                        { className: Et },
+                        { className: mt },
                         R.strings.excluded_maps.premium(),
                       ),
                   ),
@@ -2593,20 +2593,20 @@
             children: e,
             size: u,
             disabled: t,
-            mixClass: r,
+            mixClass: n,
             onMouseEnter: o,
-            onMouseMove: i,
-            onMouseDown: s,
+            onMouseMove: s,
+            onMouseDown: i,
             onMouseUp: l,
             onMouseLeave: c,
             onClick: d,
-            isFocused: E = !1,
-            type: m = ft.primary,
+            isFocused: m = !1,
+            type: E = ft.primary,
             soundHover: A = "highlight",
             soundClick: F = "play",
           }) => {
             const D = (0, a.useRef)(null),
-              B = (0, a.useState)(E),
+              B = (0, a.useState)(m),
               g = B[0],
               C = B[1],
               p = (0, a.useState)(!1),
@@ -2625,26 +2625,26 @@
                 );
               }, [g]),
               (0, a.useEffect)(() => {
-                C(E);
-              }, [E]),
-              n().createElement(
+                C(m);
+              }, [m]),
+              r().createElement(
                 "div",
                 {
                   ref: D,
                   className: _()(
                     vt.base,
-                    vt[`base__${m}`],
+                    vt[`base__${E}`],
                     t && vt.base__disabled,
                     u && vt[`base__${u}`],
                     g && vt.base__focus,
                     b && vt.base__highlightActive,
-                    r,
+                    n,
                   ),
                   onMouseEnter: function (e) {
                     t || (null !== A && be(A), o && o(e));
                   },
                   onMouseMove: function (e) {
-                    i && i(e);
+                    s && s(e);
                   },
                   onMouseUp: function (e) {
                     t || (l && l(e), h(!1));
@@ -2653,8 +2653,8 @@
                     if (t) return;
                     const u = e.button === ht.LEFT;
                     (null !== F && u && be(F),
-                      s && s(e),
-                      E && (t || (D.current && (D.current.focus(), C(!0)))),
+                      i && i(e),
+                      m && (t || (D.current && (D.current.focus(), C(!0)))),
                       u && h(!0));
                   },
                   onMouseLeave: function (e) {
@@ -2664,21 +2664,21 @@
                     t || (d && d(e));
                   },
                 },
-                m !== ft.ghost &&
-                  n().createElement(
-                    n().Fragment,
+                E !== ft.ghost &&
+                  r().createElement(
+                    r().Fragment,
                     null,
-                    n().createElement("div", { className: vt.back }),
-                    n().createElement("span", { className: vt.texture }),
+                    r().createElement("div", { className: vt.back }),
+                    r().createElement("span", { className: vt.texture }),
                   ),
-                n().createElement(
+                r().createElement(
                   "span",
                   { className: _()(vt.state, vt.state__default) },
-                  n().createElement("span", { className: vt.stateDisabled }),
-                  n().createElement("span", { className: vt.stateHighlightHover }),
-                  n().createElement("span", { className: vt.stateHighlightActive }),
+                  r().createElement("span", { className: vt.stateDisabled }),
+                  r().createElement("span", { className: vt.stateHighlightHover }),
+                  r().createElement("span", { className: vt.stateHighlightActive }),
                 ),
-                n().createElement(
+                r().createElement(
                   "span",
                   { className: vt.content, lang: R.strings.settings.LANGUAGE_CODE() },
                   e,
@@ -2697,7 +2697,7 @@
           xt =
             ((0, a.memo)(({ duration: e }) => {
               const u = e >= 0 ? yt(V(e)) : R.strings.common.duration.unlimited();
-              return n().createElement("span", null, u);
+              return r().createElement("span", null, u);
             }),
             (e) => {
               const u = R.images.gui.maps.icons.map;
@@ -2721,67 +2721,67 @@
             isMapNameDisplayed: u,
             onRemoveButtonClick: t,
             tooltipStrings: a,
-            isReducedSize: r,
+            isReducedSize: n,
           }) => {
             const o = Math.floor(e.cooldownEndTimeInSecs - Date.now() / U),
-              i = o <= 0 && "" !== e.mapId,
-              s = o > 0,
-              l = _()(rt, i && ct, s && _t, r && ot),
+              s = o <= 0 && "" !== e.mapId,
+              i = o > 0,
+              l = _()(nt, s && ct, i && _t, n && ot),
               c = ((e) => {
                 const u = R.strings.arenas;
                 return u[`c_${e.mapId}`] && u[`c_${e.mapId}`].name()
                   ? u[`c_${e.mapId}`].name()
                   : "";
               })(e);
-            if (s) {
+            if (i) {
               const t = V(o),
                 a = kt(t),
-                r = S(Ot.cooldownTooltipBody, { cooldownStr: Tt(t) });
-              return n().createElement(
-                nt,
-                { header: Ot.cooldownTooltipHeader, body: r },
-                n().createElement(
+                n = S(Ot.cooldownTooltipBody, { cooldownStr: Tt(t) });
+              return r().createElement(
+                rt,
+                { header: Ot.cooldownTooltipHeader, body: n },
+                r().createElement(
                   "div",
                   { className: l, "data-testid": "slot" },
-                  n().createElement("img", { src: xt(e), className: it }),
-                  n().createElement(
+                  r().createElement("img", { src: xt(e), className: st }),
+                  r().createElement(
                     "div",
                     { className: Bt, "data-testid": "timer" },
-                    n().createElement("img", {
+                    r().createElement("img", {
                       src: R.images.gui.maps.icons.account_dashboard.excluded_maps.icon_cooldown_slot(),
                       className: gt,
                     }),
-                    n().createElement("div", { className: Ct }, a),
+                    r().createElement("div", { className: Ct }, a),
                   ),
-                  u && n().createElement("div", { className: Et }, c),
+                  u && r().createElement("div", { className: mt }, c),
                 ),
               );
             }
-            return n().createElement(
-              nt,
+            return r().createElement(
+              rt,
               {
                 header: (null == a ? void 0 : a.replaceTooltipHeader) || Ot.replaceTooltipHeader,
                 body: (null == a ? void 0 : a.replaceTooltipBody) || Ot.replaceTooltipBody,
               },
-              n().createElement(
+              r().createElement(
                 "div",
                 { className: l, "data-testid": "slot" },
                 t &&
-                  n().createElement(
+                  r().createElement(
                     wt,
                     { type: "ghost", mixClass: At, onClick: () => t(e.mapId) },
-                    n().createElement("img", {
+                    r().createElement("img", {
                       src: R.images.gui.maps.icons.library.cross(),
                       className: Ft,
                     }),
                   ),
-                n().createElement("img", { src: xt(e), className: it }),
-                u && n().createElement("div", { className: Et }, c),
+                r().createElement("img", { src: xt(e), className: st }),
+                u && r().createElement("div", { className: mt }, c),
               ),
             );
           },
           Nt = ["map"];
-        const St = (e) => {
+        const Rt = (e) => {
             let u = e.map,
               t = (function (e, u) {
                 if (null == e) return {};
@@ -2794,32 +2794,32 @@
                 return t;
               })(e, Nt);
             const a = Math.floor(u.cooldownEndTimeInSecs - Date.now() / U);
-            return (Y(a), n().createElement(Pt, Object.assign({ map: u }, t)));
+            return (Y(a), r().createElement(Pt, Object.assign({ map: u }, t)));
           },
-          Rt = ({
+          St = ({
             slotState: e,
             cooldownEndTimeInSecs: u,
             mapId: t,
             slotType: a,
-            isMapNameDisplayed: r,
+            isMapNameDisplayed: n,
             onRemoveButtonClick: o,
-            tooltipStrings: i,
-            MapSlotComponent: s = St,
+            tooltipStrings: s,
+            MapSlotComponent: i = Rt,
             isReducedSize: l,
           }) => {
             if (e === Ku.selected)
-              return n().createElement(s, {
+              return r().createElement(i, {
                 map: { slotState: e, cooldownEndTimeInSecs: u, mapId: t, slotType: a },
-                isMapNameDisplayed: r,
+                isMapNameDisplayed: n,
                 onRemoveButtonClick: o,
-                tooltipStrings: i,
+                tooltipStrings: s,
                 isReducedSize: l,
               });
             const c = e !== Ku.disabled;
-            return n().createElement(bt, {
+            return r().createElement(bt, {
               isEnabled: c,
-              isMapNameDisplayed: r,
-              tooltipStrings: i,
+              isMapNameDisplayed: n,
+              tooltipStrings: s,
               isReducedSize: l,
               slotType: a,
             });
@@ -2827,19 +2827,19 @@
           Mt = ce(
             ({ className: e, path: u, excludedMaps: t }) => {
               const a = t.length > 3;
-              return n().createElement(
+              return r().createElement(
                 "div",
                 { className: e },
                 t.map(
                   (
-                    { value: { cooldownEndTimeInSecs: e, mapId: t, slotState: r, slotType: o } },
-                    i,
+                    { value: { cooldownEndTimeInSecs: e, mapId: t, slotState: n, slotType: o } },
+                    s,
                   ) =>
-                    n().createElement(Rt, {
+                    r().createElement(St, {
                       cooldownEndTimeInSecs: e,
                       mapId: t,
-                      slotState: r,
-                      key: `${u}.${i}.id`,
+                      slotState: n,
+                      key: `${u}.${s}.id`,
                       isReducedSize: a,
                       slotType: o,
                     }),
@@ -2900,39 +2900,39 @@
           },
           It = ce(
             ({ className: e, isEnabled: u, onClick: t }) => {
-              const r = (0, a.useCallback)(() => {
+              const n = (0, a.useCallback)(() => {
                   (t(), be("play"));
                 }, [t]),
                 o = (0, a.useCallback)(() => {
                   be("highlight");
                 }, []);
               return u
-                ? n().createElement(
+                ? r().createElement(
                     "div",
-                    { className: _()(Hu, e), onClick: r, onMouseEnter: o },
-                    n().createElement("div", { className: Xu }),
-                    n().createElement("div", { className: Gu }),
-                    n().createElement("div", { className: $u }, Ot.header),
-                    n().createElement(Mt, {
+                    { className: _()(Hu, e), onClick: n, onMouseEnter: o },
+                    r().createElement("div", { className: Xu }),
+                    r().createElement("div", { className: Gu }),
+                    r().createElement("div", { className: $u }, Ot.header),
+                    r().createElement(Mt, {
                       path: "model.excludedMaps.excludedMaps",
                       className: Vu,
                     }),
                   )
-                : n().createElement(
+                : r().createElement(
                     "div",
                     { className: _()(Hu, Wu) },
-                    n().createElement("div", { className: Xu }),
-                    n().createElement("div", { className: ju }),
-                    n().createElement(
+                    r().createElement("div", { className: Xu }),
+                    r().createElement("div", { className: ju }),
+                    r().createElement(
                       "div",
                       { className: zu },
-                      n().createElement("img", {
+                      r().createElement("img", {
                         src: R.images.gui.maps.icons.account_dashboard.premium_missions.lock(),
                         alt: "",
                         className: Uu,
                       }),
-                      n().createElement("div", { className: $u }, Ot.header),
-                      n().createElement("div", { className: qu }, Ot.temporarilyUnavailable),
+                      r().createElement("div", { className: $u }, Ot.header),
+                      r().createElement("div", { className: qu }, Ot.temporarilyUnavailable),
                     ),
                   );
             },
@@ -2969,7 +2969,7 @@
         const Xt = (e) => {
             let u = e.content,
               t = e.classMix,
-              r = e.className,
+              n = e.className,
               o = (function (e, u) {
                 if (null == e) return {};
                 var t = {};
@@ -2980,21 +2980,21 @@
                   }
                 return t;
               })(e, Wt);
-            const i = (0, a.useRef)(null),
-              s = (0, a.useState)(!0),
-              l = s[0],
-              c = s[1];
+            const s = (0, a.useRef)(null),
+              i = (0, a.useState)(!0),
+              l = i[0],
+              c = i[1];
             return (
               (0, a.useEffect)(() =>
                 de(() => {
-                  const e = i.current;
+                  const e = s.current;
                   e && e.offsetWidth >= e.scrollWidth && c(!1);
                 }),
               ),
-              n().createElement(
-                nt,
+              r().createElement(
+                rt,
                 { isEnabled: l, body: u },
-                n().createElement("div", $t({}, o, { ref: i, className: _()(Ht, r, t) }), u),
+                r().createElement("div", $t({}, o, { ref: s, className: _()(Ht, n, t) }), u),
               )
             );
           },
@@ -3013,25 +3013,25 @@
           ua = "Header_accountName__overflow_e62da",
           ta = "Header_subtitle_e53c6",
           aa = "Header_alertIcon_c4b5c",
-          na = "Header_clanSubtitle_cc2c6",
-          ra = "PendingInfoBlock_button_c3bd7",
+          ra = "Header_clanSubtitle_cc2c6",
+          na = "PendingInfoBlock_button_c3bd7",
           oa = ({ emailButtonLabel: e, onClick: u }) =>
-            n().createElement(wt, { type: "main", mixClass: ra, size: "small", onClick: u }, e),
-          ia = R.images.gui.maps.icons;
-        function sa(e) {
+            r().createElement(wt, { type: "main", mixClass: na, size: "small", onClick: u }, e),
+          sa = R.images.gui.maps.icons;
+        function ia(e) {
           return `url(${e})`;
         }
         function la(e, u, t) {
           const a = e.$dyn(u);
-          return "string" == typeof a ? sa(a) : t(e);
+          return "string" == typeof a ? ia(a) : t(e);
         }
         const ca = () => {},
-          da = (e) => sa(e.badge_empty()),
-          Ea = (e) => la(ia.library.badges.c_80x80, `badge_${e}`, da),
-          ma = (e) => la(ia.library.badges.c_80x80, `badge_${e}`, ca),
-          _a = (e) => la(ia.library.badges.c_48x48, `badge_${e}`, ca),
-          Aa = (e) => la(ia.library.badges.strips.c_100x40, `strip_${e}`, ca),
-          Fa = (e) => la(ia.library.badges.strips.c_68x28, `strip_${e}`, ca);
+          da = (e) => ia(e.badge_empty()),
+          ma = (e) => la(sa.library.badges.c_80x80, `badge_${e}`, da),
+          Ea = (e) => la(sa.library.badges.c_80x80, `badge_${e}`, ca),
+          _a = (e) => la(sa.library.badges.c_48x48, `badge_${e}`, ca),
+          Aa = (e) => la(sa.library.badges.strips.c_100x40, `strip_${e}`, ca),
+          Fa = (e) => la(sa.library.badges.strips.c_68x28, `strip_${e}`, ca);
         const Da = R.strings.account_dashboard.header.clanSubtitle(),
           Ba = R.strings.account_dashboard.header.badgeTooltip(),
           ga = ce(
@@ -3039,106 +3039,106 @@
               badgeID: e,
               userName: u,
               isInClan: t,
-              className: r,
+              className: n,
               suffixBadgeID: o,
-              roleInClan: i,
-              clanAbbrev: s,
+              roleInClan: s,
+              clanAbbrev: i,
               isTeamKiller: l,
               isEmailPending: c,
               emailButtonLabel: d,
-              onShowBadges: E,
-              onAccountInfoButtonClick: m,
+              onShowBadges: m,
+              onAccountInfoButtonClick: E,
             }) => {
               const A = t || c,
                 F = _()(zt, l && ea, c && ua),
-                D = ((B = m), () => B());
+                D = ((B = E), () => B());
               var B;
               const g = (0, a.useCallback)(() => {
-                  (E(), be("play"));
-                }, [E]),
+                  (m(), be("play"));
+                }, [m]),
                 C = (0, a.useCallback)(() => {
                   be("highlight");
                 }, []),
-                p = n().createElement(
+                p = r().createElement(
                   et,
                   {
                     contentId: R.views.lobby.tooltips.clans.ClanShortInfoTooltipContent("resId"),
                     decoratorId:
                       R.views.common.tooltip_window.tooltip_window.TooltipWindow("resId"),
                   },
-                  n().createElement("span", null, s),
+                  r().createElement("span", null, i),
                 );
-              return n().createElement(
+              return r().createElement(
                 "div",
                 {
-                  className: _()(jt, A && Gt, r),
+                  className: _()(jt, A && Gt, n),
                   style:
                     ((b = e),
                     (h = o),
                     {
-                      "--badge-image-large": Ea(b),
-                      "--badge-image-small": Ea(b),
-                      "--suffix-image-large": ma(h),
+                      "--badge-image-large": ma(b),
+                      "--badge-image-small": ma(b),
+                      "--suffix-image-large": Ea(h),
                       "--suffix-image-small": _a(h),
                       "--shadow-image-large": Aa(h),
                       "--shadow-image-small": Fa(h),
                     }),
                 },
-                n().createElement(
-                  nt,
+                r().createElement(
+                  rt,
                   { body: Ba },
-                  n().createElement(
+                  r().createElement(
                     "div",
                     { className: Kt, onClick: g, onMouseEnter: C, id: "dashboard-header-badge" },
-                    n().createElement("div", { className: Yt }),
-                    n().createElement("div", { className: Qt }),
-                    0 === e.length && n().createElement("div", { className: Jt }),
+                    r().createElement("div", { className: Yt }),
+                    r().createElement("div", { className: Qt }),
+                    0 === e.length && r().createElement("div", { className: Jt }),
                   ),
                 ),
-                n().createElement(
+                r().createElement(
                   "div",
                   { className: Ut },
                   c
-                    ? n().createElement(
+                    ? r().createElement(
                         et,
                         {
                           contentId:
                             R.views.lobby.account_completion.tooltips.HangarTooltip("resId"),
                         },
-                        n().createElement(
+                        r().createElement(
                           "div",
                           { className: Vt },
-                          n().createElement("div", { className: F }, u),
-                          c && n().createElement("div", { className: aa }),
+                          r().createElement("div", { className: F }, u),
+                          c && r().createElement("div", { className: aa }),
                           o.length > 0 &&
-                            n().createElement(
+                            r().createElement(
                               "div",
                               { className: qt },
-                              n().createElement("div", { className: Zt }),
+                              r().createElement("div", { className: Zt }),
                             ),
                         ),
                       )
-                    : n().createElement(
+                    : r().createElement(
                         "div",
                         { className: Vt },
-                        n().createElement(Xt, { content: u, classMix: F }),
-                        c && n().createElement("div", { className: aa }),
+                        r().createElement(Xt, { content: u, classMix: F }),
+                        c && r().createElement("div", { className: aa }),
                         o.length > 0 &&
-                          n().createElement(
+                          r().createElement(
                             "div",
                             { className: qt },
-                            n().createElement("div", { className: Zt }),
+                            r().createElement("div", { className: Zt }),
                           ),
                       ),
-                  n().createElement(
+                  r().createElement(
                     "div",
                     { className: ta },
-                    c && n().createElement(oa, { emailButtonLabel: d, onClick: D }),
+                    c && r().createElement(oa, { emailButtonLabel: d, onClick: D }),
                     t &&
-                      n().createElement(pe, {
-                        classMix: na,
+                      r().createElement(pe, {
+                        classMix: ra,
                         binding: {
-                          position: R.strings.menu.profile.header.clan.position.$dyn(i),
+                          position: R.strings.menu.profile.header.clan.position.$dyn(s),
                           clanTag: p,
                         },
                         text: Da,
@@ -3211,24 +3211,24 @@
                   children: e,
                   disableAutoSizeUpdate: u,
                   onOutsideClick: t,
-                  className: r,
-                  customStyles: i = {},
+                  className: n,
+                  customStyles: s = {},
                 },
-                s,
+                i,
               ) => {
                 const l = (0, a.useRef)(null),
                   c = (0, a.useRef)(null),
                   d = (0, a.useRef)(null),
-                  E = (0, a.useState)(window.decorator && window.decorator.directionType),
-                  m = E[0],
-                  A = E[1],
+                  m = (0, a.useState)(window.decorator && window.decorator.directionType),
+                  E = m[0],
+                  A = m[1],
                   F = (0, a.useCallback)(() => {
                     (he.playClick(), o.O.view.sendEvent.close());
                   }, []),
                   D = (0, a.useCallback)(() => {
                     he.playHighlight();
                   }, []),
-                  B = _()(pa.arrow, pa[`arrow${va[m]}`]);
+                  B = _()(pa.arrow, pa[`arrow${va[E]}`]);
                 Ca(
                   () => (
                     o.O.client.events.mouse.enableOutside(),
@@ -3277,7 +3277,7 @@
                   }, [p, C]);
                 return (
                   (0, a.useImperativeHandle)(
-                    s,
+                    i,
                     () => ({ updateSize: b, updateDirection: C, elementRef: c }),
                     [b, C],
                   ),
@@ -3304,22 +3304,22 @@
                       }
                     );
                   }, [b, g, u]),
-                  n().createElement(
+                  r().createElement(
                     "div",
-                    { className: _()(pa.base, r), ref: c },
-                    n().createElement(
+                    { className: _()(pa.base, n), ref: c },
+                    r().createElement(
                       "div",
                       { className: pa.decorator },
-                      n().createElement(
+                      r().createElement(
                         "div",
                         { className: pa.content, ref: l },
                         e,
                         window.decorator &&
                           window.decorator.isCloseBtnVisible &&
-                          n().createElement(
-                            nt,
+                          r().createElement(
+                            rt,
                             { body: R.strings.dialogs.common.error.cancel() },
-                            n().createElement("div", {
+                            r().createElement("div", {
                               className: pa.closeBtn,
                               onClick: F,
                               onMouseEnter: D,
@@ -3327,7 +3327,7 @@
                             }),
                           ),
                       ),
-                      n().createElement("div", { className: B, style: i.arrow }),
+                      r().createElement("div", { className: B, style: s.arrow }),
                     ),
                   )
                 );
@@ -3360,15 +3360,15 @@
         const ya = (e) => {
             let u = e.contentId,
               t = e.decoratorId,
-              r = e.direction,
-              o = void 0 === r ? ha.Top : r,
-              i = e.targetId,
-              s = e.args,
+              n = e.direction,
+              o = void 0 === n ? ha.Top : n,
+              s = e.targetId,
+              i = e.args,
               l = e.onClick,
               c = e.children,
               d = e.isEnabled,
-              E = void 0 === d || d,
-              m = (function (e, u) {
+              m = void 0 === d || d,
+              E = (function (e, u) {
                 if (null == e) return {};
                 var t = {};
                 for (var a in e)
@@ -3381,9 +3381,9 @@
             const _ = (0, a.useRef)(null),
               A = (0, a.useCallback)(() => {
                 if ((0, X.wU)()) return (0, X.SW)();
-                _.current && (0, X.P3)(u, o, _.current, t, i, s);
-              }, [u, o, s, t, i]);
-            return n().createElement(
+                _.current && (0, X.P3)(u, o, _.current, t, s, i);
+              }, [u, o, i, t, s]);
+            return r().createElement(
               "div",
               wa(
                 {
@@ -3391,10 +3391,10 @@
                   onMouseDown:
                     ((F = c.props.onClick),
                     (e) => {
-                      E && (A(), l && l(e), F && F(e));
+                      m && (A(), l && l(e), F && F(e));
                     }),
                 },
-                m,
+                E,
               ),
               c,
             );
@@ -3411,44 +3411,44 @@
           },
           ka = ce(
             ({ className: e, popoverContentId: u }) =>
-              n().createElement(
+              r().createElement(
                 "div",
                 { className: _()(xa.base, e) },
-                n().createElement("img", {
+                r().createElement("img", {
                   className: xa.icon,
                   src: R.images.gui.maps.icons.account_dashboard.parental_control.parental_icon(),
                 }),
-                n().createElement(
+                r().createElement(
                   "div",
                   { className: xa.text },
-                  n().createElement(
+                  r().createElement(
                     "h2",
                     { className: xa.heading },
                     R.strings.account_dashboard.parentalControl.important(),
                   ),
-                  n().createElement(
+                  r().createElement(
                     "div",
                     { className: xa.description },
-                    n().createElement(
+                    r().createElement(
                       "div",
                       { className: xa.description_text },
                       R.strings.account_dashboard.parentalControl.limitEnabled(),
                     ),
-                    n().createElement(
+                    r().createElement(
                       ya,
                       {
                         contentId: u,
                         decoratorId:
                           R.views.common.pop_over_window.pop_over_window.PopOverWindow("resId"),
                       },
-                      n().createElement("img", {
+                      r().createElement("img", {
                         src: R.images.gui.maps.icons.library.info(),
                         className: xa.infoIcon,
                       }),
                     ),
                   ),
                 ),
-                n().createElement("div", { className: xa.glow }),
+                r().createElement("div", { className: xa.glow }),
               ),
             "model.parentalControl",
             (e, u) => Object.assign({}, e, u),
@@ -3456,32 +3456,32 @@
           Ta = "PlayerSubscriptionsBlock_base_bbcba",
           Pa = "PlayerSubscriptionsBlock_base__disabled_ef0ea",
           Na = "PlayerSubscriptionsBlock_title_aa8ce",
-          Sa = "PlayerSubscriptionsBlock_base_background_ebe57",
-          Ra = "PlayerSubscriptionsBlock_subtitle_ce312",
+          Ra = "PlayerSubscriptionsBlock_base_background_ebe57",
+          Sa = "PlayerSubscriptionsBlock_subtitle_ce312",
           Ma = "PlayerSubscriptionsBlock_hover_a315a",
           La = "PlayerSubscriptionsBlock_disabledPattern_be43a",
           Oa = ce(
             ({ className: e, isEnabled: u, onClick: t }) => {
-              const r = (0, a.useCallback)(() => {
+              const n = (0, a.useCallback)(() => {
                   u && (t(), be("play"));
                 }, [t, u]),
                 o = (0, a.useCallback)(() => {
                   u && be("highlight");
                 }, [u]);
-              return n().createElement(
+              return r().createElement(
                 "div",
-                { className: _()(Ta, !u && Pa, e), onClick: r, onMouseEnter: o },
-                n().createElement("div", { className: Sa }),
-                n().createElement("div", { className: Ma }),
-                !u && n().createElement("div", { className: La }),
-                n().createElement(
+                { className: _()(Ta, !u && Pa, e), onClick: n, onMouseEnter: o },
+                r().createElement("div", { className: Ra }),
+                r().createElement("div", { className: Ma }),
+                !u && r().createElement("div", { className: La }),
+                r().createElement(
                   "div",
                   { className: Na },
                   R.strings.player_subscriptions.dashboard.title(),
                 ),
-                n().createElement(
+                r().createElement(
                   "div",
-                  { className: Ra },
+                  { className: Sa },
                   u
                     ? R.strings.player_subscriptions.dashboard.activate()
                     : R.strings.player_subscriptions.dashboard.unavailable(),
@@ -3570,35 +3570,35 @@
               isInteractiveDiscount: u,
               size: t,
               type: a,
-              value: r,
+              value: n,
               discountValue: o,
-              showPlus: i,
-              isEnough: s = !0,
+              showPlus: s,
+              isEnough: i = !0,
               stockBackgroundName: l = $a.Red,
               className: c,
               classNames: d,
             }) =>
-              n().createElement(
+              r().createElement(
                 "span",
                 { className: _()(Ia.base, Ia[`base__${t}`], c) },
-                n().createElement(
+                r().createElement(
                   "span",
                   {
                     className: _()(
                       Ia.value,
                       Ia[`value__${a}`],
-                      !s && Ia.value__notEnough,
+                      !i && Ia.value__notEnough,
                       null == d ? void 0 : d.value,
                     ),
                   },
-                  i && r > 0 && "+",
-                  n().createElement(tu, { value: r, format: a === Wa.gold ? "gold" : "integral" }),
+                  s && n > 0 && "+",
+                  r().createElement(tu, { value: n, format: a === Wa.gold ? "gold" : "integral" }),
                 ),
-                n().createElement("span", {
+                r().createElement("span", {
                   className: _()(Ia.icon, Ia[`icon__${a}-${t}`], null == d ? void 0 : d.icon),
                 }),
                 e &&
-                  n().createElement(
+                  r().createElement(
                     "span",
                     {
                       className: _()(
@@ -3608,7 +3608,7 @@
                         null == d ? void 0 : d.stock,
                       ),
                     },
-                    n().createElement("span", {
+                    r().createElement("span", {
                       className: Ia.stockBackground,
                       style: { backgroundImage: `url(R.images.gui.maps.icons.library.${l})` },
                     }),
@@ -3667,8 +3667,8 @@
               .split("\n")
               .reduce(
                 (e, u, t) => (
-                  t > 0 && e.push(n().createElement("br", { key: `br-${t}` })),
-                  e.push(n().createElement("div", { className: ja.header_line, key: t }, u)),
+                  t > 0 && e.push(r().createElement("br", { key: `br-${t}` })),
+                  e.push(r().createElement("div", { className: ja.header_line, key: t }, u)),
                   e
                 ),
                 [],
@@ -3678,28 +3678,28 @@
               className: e,
               wotPremiumSecondsLeft: u,
               wgPremiumSecondsLeft: t,
-              xpBonus: r,
+              xpBonus: n,
               creditBonus: o,
-              platoonBonus: i,
-              standardAccountCredits: s,
+              platoonBonus: s,
+              standardAccountCredits: i,
               standardAccountXp: l,
               premiumAccountCredits: c,
               premiumAccountXp: d,
-              onClick: E,
+              onClick: m,
             }) => {
-              const m = Y(u),
+              const E = Y(u),
                 A = Y(t),
                 F = u > 0,
                 D = t > 0,
                 B = !F && !D,
                 g = D && !F,
                 C = (0, a.useCallback)(() => {
-                  (E(), be("play"));
-                }, [E]),
+                  (m(), be("play"));
+                }, [m]),
                 p = (0, a.useCallback)(() => {
                   be("highlight");
                 }, []);
-              return n().createElement(
+              return r().createElement(
                 "div",
                 {
                   className: _()(
@@ -3711,20 +3711,20 @@
                   onClick: C,
                   onMouseEnter: p,
                 },
-                n().createElement("div", { className: ja.hover }),
+                r().createElement("div", { className: ja.hover }),
                 F &&
-                  n().createElement(
-                    n().Fragment,
+                  r().createElement(
+                    r().Fragment,
                     null,
-                    n().createElement(
+                    r().createElement(
                       "div",
                       { className: ja.emblem },
-                      n().createElement("div", { className: ja.emblem_symbol }),
+                      r().createElement("div", { className: ja.emblem_symbol }),
                     ),
-                    n().createElement("h2", { className: ja.header }, Ga.WoTPremiumAccount()),
-                    n().createElement("div", { className: ja.wotPremiumTimeLeft }, za(m)),
+                    r().createElement("h2", { className: ja.header }, Ga.WoTPremiumAccount()),
+                    r().createElement("div", { className: ja.wotPremiumTimeLeft }, za(E)),
                     D &&
-                      n().createElement(
+                      r().createElement(
                         "div",
                         { className: ja.wgPremiumTimeLeft, "data-testid": "wgPremiumTimeLeft" },
                         Ga.WGPremium(),
@@ -3733,38 +3733,38 @@
                       ),
                   ),
                 g &&
-                  n().createElement(
-                    n().Fragment,
+                  r().createElement(
+                    r().Fragment,
                     null,
-                    n().createElement(
+                    r().createElement(
                       "h2",
                       { className: ja.header, "data-testid": "onlyWgHeader" },
                       qa(Ga.upgrade.toWoTPremiumAccount()),
                     ),
-                    n().createElement(
+                    r().createElement(
                       "div",
                       { className: ja.wotPremiumBenefits },
-                      n().createElement(
+                      r().createElement(
                         "div",
                         { className: ja.upgradeExperience },
                         Ga.upgrade.experience(),
                       ),
-                      n().createElement(
+                      r().createElement(
                         "div",
                         { className: ja.upgradeCreditReserve },
                         Ga.upgrade.creditReserve(),
                       ),
-                      n().createElement(
+                      r().createElement(
                         "div",
                         { className: ja.upgradePremiumMissions },
                         Ga.upgrade.premiumMissions(),
                       ),
-                      n().createElement(
+                      r().createElement(
                         "div",
                         { className: ja.upgradeExcludeMapSlot },
                         Ga.upgrade.excludeMapSlot(),
                       ),
-                      n().createElement(
+                      r().createElement(
                         "div",
                         { className: ja.upgradePlatoonBonusCredits },
                         Ga.upgrade.platoonBonusCredits(),
@@ -3772,55 +3772,55 @@
                     ),
                   ),
                 B &&
-                  n().createElement(
-                    n().Fragment,
+                  r().createElement(
+                    r().Fragment,
                     null,
-                    n().createElement(
+                    r().createElement(
                       "h2",
                       { className: ja.header, "data-testid": "header" },
                       qa(Ga.tryWoTPremiumAccount()),
                     ),
-                    n().createElement(
+                    r().createElement(
                       "div",
                       { className: ja.mainBenefits },
-                      n().createElement("div", { className: ja.xpBonus }, "+", r, "%"),
-                      n().createElement("div", { className: ja.creditBonus }, "+", o, "%"),
-                      n().createElement("div", { className: ja.platoonBonus }, "+", i, "%"),
+                      r().createElement("div", { className: ja.xpBonus }, "+", n, "%"),
+                      r().createElement("div", { className: ja.creditBonus }, "+", o, "%"),
+                      r().createElement("div", { className: ja.platoonBonus }, "+", s, "%"),
                     ),
-                    n().createElement("div", { className: ja.otherBenefits }, Ga.otherBenefits()),
+                    r().createElement("div", { className: ja.otherBenefits }, Ga.otherBenefits()),
                   ),
                 !g &&
-                  n().createElement(
+                  r().createElement(
                     "div",
                     { className: ja.table },
-                    n().createElement(
+                    r().createElement(
                       "div",
                       { className: ja.standardAccount },
-                      n().createElement("p", null, Ga.standardAccount()),
-                      n().createElement(
+                      r().createElement("p", null, Ga.standardAccount()),
+                      r().createElement(
                         "p",
                         null,
-                        n().createElement(Xa, { type: Wa.credits, size: Ha.small, value: s }),
+                        r().createElement(Xa, { type: Wa.credits, size: Ha.small, value: i }),
                       ),
-                      n().createElement(
+                      r().createElement(
                         "p",
                         null,
-                        n().createElement(Xa, { type: Wa.xp, size: Ha.small, value: l }),
+                        r().createElement(Xa, { type: Wa.xp, size: Ha.small, value: l }),
                       ),
                     ),
-                    n().createElement(
+                    r().createElement(
                       "div",
                       { className: ja.premiumAccount },
-                      n().createElement("p", null, Ga.WoTPremium()),
-                      n().createElement(
+                      r().createElement("p", null, Ga.WoTPremium()),
+                      r().createElement(
                         "p",
                         null,
-                        n().createElement(Xa, { type: Wa.credits, size: Ha.small, value: c }),
+                        r().createElement(Xa, { type: Wa.credits, size: Ha.small, value: c }),
                       ),
-                      n().createElement(
+                      r().createElement(
                         "p",
                         null,
-                        n().createElement(Xa, { type: Wa.xp, size: Ha.small, value: d }),
+                        r().createElement(Xa, { type: Wa.xp, size: Ha.small, value: d }),
                       ),
                     ),
                   ),
@@ -3843,19 +3843,19 @@
           Qa = "PremiumQuestsBlock_base__disabled_c0946",
           Za = "PremiumQuestsBlock_base_background_a89e5",
           Ja = "PremiumQuestsBlock_hover_c0c33",
-          en = "PremiumQuestsBlock_heading_ce0a3",
-          un = "PremiumQuestsBlock_quests_acb71",
-          tn = "PremiumQuestsBlock_quests__completed0_b5d5e",
-          an = "PremiumQuestsBlock_quest1_ecd1f",
-          nn = "PremiumQuestsBlock_quests__completed1_b649d",
-          rn = "PremiumQuestsBlock_quest2_b1e29",
-          on = "PremiumQuestsBlock_quests__completed2_f2dab",
-          sn = "PremiumQuestsBlock_quest3_aead0",
-          ln = "PremiumQuestsBlock_quests__completed3_f3075",
-          cn = "PremiumQuestsBlock_line_f3d8b",
-          dn = "PremiumQuestsBlock_temporarilyUnavailable_ba0a6",
-          En = ["className"];
-        const mn = {
+          er = "PremiumQuestsBlock_heading_ce0a3",
+          ur = "PremiumQuestsBlock_quests_acb71",
+          tr = "PremiumQuestsBlock_quests__completed0_b5d5e",
+          ar = "PremiumQuestsBlock_quest1_ecd1f",
+          rr = "PremiumQuestsBlock_quests__completed1_b649d",
+          nr = "PremiumQuestsBlock_quest2_b1e29",
+          or = "PremiumQuestsBlock_quests__completed2_f2dab",
+          sr = "PremiumQuestsBlock_quest3_aead0",
+          ir = "PremiumQuestsBlock_quests__completed3_f3075",
+          lr = "PremiumQuestsBlock_line_f3d8b",
+          cr = "PremiumQuestsBlock_temporarilyUnavailable_ba0a6",
+          dr = ["className"];
+        const mr = {
             get heading() {
               return R.strings.account_dashboard.premiumQuests.heading();
             },
@@ -3863,8 +3863,8 @@
               return R.strings.account_dashboard.temporarilyUnavailable();
             },
           },
-          _n = [tn, nn, on, ln],
-          An = ce(
+          Er = [tr, rr, or, ir],
+          _r = ce(
             (e) => {
               let u = e.className,
                 t = (function (e, u) {
@@ -3876,42 +3876,42 @@
                       t[a] = e[a];
                     }
                   return t;
-                })(e, En);
-              const r = t.isEnabled,
+                })(e, dr);
+              const n = t.isEnabled,
                 o = t.completedMissionsCount,
-                i = t.onClick,
-                s = !r,
-                l = o > -1 && r,
-                c = o <= -1 && r,
+                s = t.onClick,
+                i = !n,
+                l = o > -1 && n,
+                c = o <= -1 && n,
                 d = (0, a.useCallback)(() => {
-                  r && (i(), be("play"));
-                }, [i, r]),
-                E = (0, a.useCallback)(() => {
-                  r && be("highlight");
-                }, [r]);
-              return n().createElement(
+                  n && (s(), be("play"));
+                }, [s, n]),
+                m = (0, a.useCallback)(() => {
+                  n && be("highlight");
+                }, [n]);
+              return r().createElement(
                 "div",
-                { className: _()(Ka, c && Ya, s && Qa, u), onClick: d, onMouseEnter: E },
-                n().createElement("div", { className: Za }),
-                n().createElement("div", { className: Ja }),
-                n().createElement("h2", { className: en }, mn.heading),
+                { className: _()(Ka, c && Ya, i && Qa, u), onClick: d, onMouseEnter: m },
+                r().createElement("div", { className: Za }),
+                r().createElement("div", { className: Ja }),
+                r().createElement("h2", { className: er }, mr.heading),
                 l &&
-                  n().createElement(
+                  r().createElement(
                     "div",
-                    { className: _()(un, _n[o]), "data-testid": "quests" },
-                    n().createElement("div", { className: an }),
-                    n().createElement("div", { className: cn }),
-                    n().createElement("div", { className: rn }),
-                    n().createElement("div", { className: cn }),
-                    n().createElement("div", { className: sn }),
+                    { className: _()(ur, Er[o]), "data-testid": "quests" },
+                    r().createElement("div", { className: ar }),
+                    r().createElement("div", { className: lr }),
+                    r().createElement("div", { className: nr }),
+                    r().createElement("div", { className: lr }),
+                    r().createElement("div", { className: sr }),
                   ),
-                s && n().createElement("p", { className: dn }, mn.temporarilyUnavailable),
+                i && r().createElement("p", { className: cr }, mr.temporarilyUnavailable),
               );
             },
             "model.premiumQuests",
             (e, u) => Object.assign({}, e, u),
           );
-        let Fn = (function (e) {
+        let Ar = (function (e) {
             return (
               (e.Timer = "timer"),
               (e.Countdown = "countdown"),
@@ -3920,7 +3920,7 @@
               e
             );
           })({}),
-          Dn = (function (e) {
+          Fr = (function (e) {
             return (
               (e.Description = "description"),
               (e.Short = "short"),
@@ -3929,13 +3929,13 @@
               e
             );
           })({});
-        const Bn = "Countdown_base_d0c0c",
-          gn = "Countdown_icon_a453a",
-          Cn = "Countdown_description_ee2e0",
-          pn = (e) => e.toString().padStart(2, "0"),
-          bn = (e, u) => {
+        const Dr = "Countdown_base_d0c0c",
+          Br = "Countdown_icon_a453a",
+          gr = "Countdown_description_ee2e0",
+          Cr = (e) => e.toString().padStart(2, "0"),
+          pr = (e, u) => {
             switch (u) {
-              case Dn.Description:
+              case Fr.Description:
                 return ((e, u = !0) =>
                   e.days > 7 && u
                     ? S(R.strings.common.duration.days(), { days: e.days })
@@ -3948,39 +3948,39 @@
                           ? S(R.strings.common.duration.hours(), { hours: e.hours })
                           : `${S(R.strings.common.duration.hours(), { hours: e.hours })} ${S(R.strings.common.duration.minutes(), { minutes: e.minutes })}`
                         : S(R.strings.common.duration.minutes(), { minutes: e.minutes || 1 }))(e);
-              case Dn.Short:
-                return `${pn(e.minutes)}:${pn(e.seconds)}`;
-              case Dn.Long:
-                return `${pn(e.hours)}:${pn(e.minutes)}:${pn(e.seconds)}`;
-              case Dn.Extended:
-                return `${S(R.strings.common.duration.days(), { days: e.days })} | ${pn(e.hours)}:${pn(e.minutes)}:${pn(e.seconds)}`;
+              case Fr.Short:
+                return `${Cr(e.minutes)}:${Cr(e.seconds)}`;
+              case Fr.Long:
+                return `${Cr(e.hours)}:${Cr(e.minutes)}:${Cr(e.seconds)}`;
+              case Fr.Extended:
+                return `${S(R.strings.common.duration.days(), { days: e.days })} | ${Cr(e.hours)}:${Cr(e.minutes)}:${Cr(e.seconds)}`;
             }
           },
-          hn = R.images.gui.maps.icons.components.countdown,
-          vn = (e, u) => {
-            const t = 2 === u ? hn.big : hn;
+          br = R.images.gui.maps.icons.components.countdown,
+          hr = (e, u) => {
+            const t = 2 === u ? br.big : br;
             switch (e) {
-              case Fn.Timer:
+              case Ar.Timer:
                 return t.clock();
-              case Fn.Countdown:
+              case Ar.Countdown:
                 return t.hourglass();
-              case Fn.Cooldown:
+              case Ar.Cooldown:
                 return t.lock();
             }
           },
-          fn = (0, a.memo)(
+          vr = (0, a.memo)(
             ({
               duration: e,
-              icon: u = Fn.Timer,
-              style: t = Dn.Description,
-              onTimeReached: r,
-              refreshRate: i,
-              className: s = "",
+              icon: u = Ar.Timer,
+              style: t = Fr.Description,
+              onTimeReached: n,
+              refreshRate: s,
+              className: i = "",
               classNames: l = {},
             }) => {
-              const c = null != i ? i : t !== Dn.Description ? 1 : void 0,
-                d = se(e, c),
-                E = (() => {
+              const c = null != s ? s : t !== Fr.Description ? 1 : void 0,
+                d = ie(e, c),
+                m = (() => {
                   const e = (0, a.useState)(o.O.view.getScale()),
                     u = e[0],
                     t = e[1];
@@ -3999,162 +3999,277 @@
                     u
                   );
                 })();
-              r && r[d] && r[d]();
-              const m = bn(V(d), t);
-              return n().createElement(
+              n && n[d] && n[d]();
+              const E = pr(V(d), t);
+              return r().createElement(
                 "div",
-                { className: _()(Bn, s) },
-                u !== Fn.None &&
-                  n().createElement("div", {
-                    className: _()(gn, l.icon),
-                    style: { backgroundImage: `url('${vn(u, E)}')` },
+                { className: _()(Dr, i) },
+                u !== Ar.None &&
+                  r().createElement("div", {
+                    className: _()(Br, l.icon),
+                    style: { backgroundImage: `url('${hr(u, m)}')` },
                   }),
-                n().createElement("div", { className: _()(Cn, l.text) }, m),
+                r().createElement("div", { className: _()(gr, l.text) }, E),
               );
             },
           ),
-          wn = "ReserveStockBlock_base_a5009",
-          yn = "ReserveStockBlock_base_background_bb744",
-          xn = "ReserveStockBlock_base__allLocked_f0c91",
-          kn = "ReserveStockBlock_hover_f9d5a",
-          Tn = "ReserveStockBlock_title_d2b09",
-          Pn = "ReserveStockBlock_text__locked_c655d",
-          Nn = "ReserveStockBlock_text_cb4ff",
-          Sn = "ReserveStockBlock_lock_e8e22",
-          Rn = "ReserveStockBlock_lockGlow_ad7ad",
-          Mn = "ReserveStockBlock_alertContainer_a98b2",
-          Ln = "ReserveStockBlock_alertIcon_b3f7d",
-          On = "ReserveStockBlock_alertGlow_a0445",
-          In = "ReserveStockBlock_cornerHighlight_e93f3",
-          Hn = "ReserveStockBlock_currencyContainer_bf81e",
-          Wn = "ReserveStockBlock_countdownContainer_d27bf",
-          $n = "ReserveStockBlock_checkmark_ed30d",
-          Xn = "ReserveStockBlock_textContainer_bdf0f",
-          jn = "ReserveStockBlock_divider_cb066",
-          Un = ({
-            className: e,
-            currentAmount: u,
-            isFeatureEnabled: t,
-            isLocked: a,
-            currencyType: r,
-            maxAmount: o,
-            title: i,
-          }) => {
-            const s = u >= o;
-            return n().createElement(
+          fr = "ReserveInfo_reserveItemWrapper_d487b",
+          wr = "ReserveInfo_reserveRow_d93b0",
+          yr = "ReserveInfo_progressWrapper_cf8d7",
+          xr = "ReserveInfo_progressWrapper__lockedWithProgress_d6c2e",
+          kr = "ReserveInfo_rowDivider_bd4ed",
+          Tr = "ReserveInfo_reserveDisabled_f2cc4",
+          Pr = "ReserveInfo_reserveProgress_a2c5e",
+          Nr = "ReserveInfo_reserveProgress__full_a1cd7",
+          Rr = "ReserveDisabled_alertContainer_e6d43",
+          Sr = "ReserveDisabled_alertIcon_adece",
+          Mr = "ReserveDisabled_alertText_b485b",
+          Lr = (0, a.memo)(({ classNames: e = "" }) =>
+            r().createElement(
               "div",
-              { className: _()(Nn, (a || !t) && Pn, e) },
-              n().createElement("div", { className: Tn }, i),
-              t &&
-                a &&
-                n().createElement(
+              { className: _()(Rr, e) },
+              r().createElement("div", { className: Sr }),
+              r().createElement("span", { className: Mr }, en.temporarilyUnavailable),
+            ),
+          ),
+          Or = "ReserveHeader_titleContainer_c3faf",
+          Ir = "ReserveHeader_titleLockIcon_abe1f",
+          Hr = "ReserveHeader_title_ae784",
+          Wr = "ReserveHeader_fullStatus_f8605",
+          $r = "ReserveHeader_checkmark_fa44c",
+          Xr = (0, a.memo)(({ title: e, isFull: u, isLocked: t }) =>
+            u && !t
+              ? r().createElement(
                   "div",
-                  { className: Sn },
-                  n().createElement("div", { className: Rn }),
+                  { className: Wr },
+                  r().createElement("div", { className: $r }),
+                  r().createElement("span", null, en.reserveFull),
+                )
+              : r().createElement(
+                  "div",
+                  { className: Or },
+                  t && r().createElement("div", { className: Ir }),
+                  r().createElement("div", { className: Hr }, e),
                 ),
-              t
-                ? n().createElement(
-                    "div",
-                    { className: Hn, "data-testid": "footer" },
-                    s && n().createElement("div", { className: $n }),
-                    n().createElement(Xa, { size: "small", type: r, value: s ? o : u }),
-                  )
-                : n().createElement(
-                    "div",
-                    { className: Mn },
-                    n().createElement(
-                      "div",
-                      { className: Ln },
-                      n().createElement("div", { className: On }),
-                    ),
-                  ),
-            );
+          ),
+          jr = {
+            lockContainer: "ReserveLocked_lockContainer_ee38d",
+            lockText: "ReserveLocked_lockText_c3c76",
+            lockIcon: "ReserveLocked_lockIcon_f43db",
+            lockIcon__freeXP: "ReserveLocked_lockIcon__freeXP_deefa",
+            lockIcon__credits: "ReserveLocked_lockIcon__credits_f51f1",
+            lockIcon__gold: "ReserveLocked_lockIcon__gold_d4a39",
           },
-          Gn = {
+          Ur = (0, a.memo)(({ currencyType: e, lockText: u }) =>
+            r().createElement(
+              "div",
+              { className: jr.lockContainer },
+              r().createElement("div", { className: _()(jr.lockIcon, jr[`lockIcon__${e}`]) }),
+              r().createElement("span", { className: jr.lockText }, u),
+            ),
+          ),
+          Gr = {
+            currencyContainer: "ReserveProgress_currencyContainer_bbefa",
+            amountText: "ReserveProgress_amountText_c122a",
+            amountText__freeXP: "ReserveProgress_amountText__freeXP_b873e",
+            amountText__credits: "ReserveProgress_amountText__credits_db5cd",
+            amountText__gold: "ReserveProgress_amountText__gold_b3b6c",
+            amountText__opacity: "ReserveProgress_amountText__opacity_a8b54",
+            icon: "ReserveProgress_icon_ed58d",
+            icon__credits: "ReserveProgress_icon__credits_c3c91",
+            icon__gold: "ReserveProgress_icon__gold_d45a4",
+            icon__freeXP: "ReserveProgress_icon__freeXP_b479c",
+          },
+          zr = (0, a.memo)(
+            ({ currentAmount: e, maxAmount: u, currencyType: t, classNames: a = "" }) =>
+              r().createElement(
+                "div",
+                { className: _()(Gr.currencyContainer, a) },
+                r().createElement(pe, {
+                  classMix: Gr.amountText,
+                  text: R.strings.account_dashboard.reserveStock.counter(),
+                  binding: {
+                    current: r().createElement("span", { className: Gr[`amountText__${t}`] }, e),
+                    total: r().createElement(
+                      "span",
+                      { className: _()(Gr[`amountText__${t}`], Gr.amountText__opacity) },
+                      u,
+                    ),
+                  },
+                }),
+                r().createElement("span", { className: _()(Gr.icon, Gr[`icon__${t}`]) }),
+              ),
+          ),
+          qr = (0, a.memo)(
+            ({
+              className: e = "",
+              currentAmount: u,
+              maxAmount: t,
+              isLocked: a,
+              isFeatureEnabled: n,
+              currencyType: o,
+              title: s,
+              lockText: i,
+              showDivider: l = !1,
+            }) => {
+              const c = t > 0 && u >= t,
+                d = u > 0;
+              return r().createElement(
+                "div",
+                { className: _()(fr, e) },
+                r().createElement(
+                  "div",
+                  { className: wr },
+                  r().createElement(Xr, { title: s, isFull: c, isLocked: a }),
+                  n
+                    ? a && !d
+                      ? r().createElement(Ur, { currencyType: o, lockText: i })
+                      : r().createElement(
+                          "div",
+                          { className: _()(yr, a && d && xr) },
+                          r().createElement(zr, {
+                            currentAmount: u,
+                            maxAmount: t,
+                            currencyType: o,
+                            className: _()(Pr, c && Nr),
+                          }),
+                        )
+                    : r().createElement(Lr, { className: Tr }),
+                ),
+                l && r().createElement("div", { className: kr }),
+              );
+            },
+          ),
+          Vr = "ReserveStockBlock_base_a5009",
+          Kr = "ReserveStockBlock_background_d12b1",
+          Yr = "ReserveStockBlock_hover_f9d5a",
+          Qr = "ReserveStockBlock_countdownContainer_d27bf",
+          Zr = "ReserveStockBlock_cornerHighlight_e93f3",
+          Jr = "ReserveStockBlock_textContainer_bdf0f",
+          en = {
             get creditBlockTitle() {
               return R.strings.account_dashboard.reserveStock.creditBlockTitle();
             },
             get goldBlockTitle() {
               return R.strings.account_dashboard.reserveStock.goldBlockTitle();
             },
+            get freeXPBlockTitle() {
+              return R.strings.account_dashboard.reserveStock.freeXPBlockTitle();
+            },
+            get premiumRequired() {
+              return R.strings.account_dashboard.reserveStock.premiumRequired();
+            },
+            get wotPlusRequired() {
+              return R.strings.account_dashboard.reserveStock.wotPlusRequired();
+            },
+            get freeXPVehicleRequired() {
+              return R.strings.account_dashboard.reserveStock.freeXPVehicleRequired();
+            },
+            get reserveFull() {
+              return R.strings.account_dashboard.reserveStock.reserveFull();
+            },
+            get temporarilyUnavailable() {
+              return R.strings.account_dashboard.reserveStock.temporarilyUnavailable();
+            },
           },
-          zn = ce(
-            ({
-              className: e,
-              creditCurrentAmount: u,
-              goldCurrentAmount: t,
-              goldMaxAmount: r,
-              creditMaxAmount: o,
-              openingTime: i,
-              openingSoonThreshold: s,
-              isPremiumActive: l,
-              isWotPlusActive: c,
-              isCreditReserveEnabled: d,
-              isGoldReserveEnabled: E,
-              onClick: m,
-            }) => {
-              const A = i - Math.floor(Date.now() / 1e3),
-                F = A > 0 ? A : 0,
-                D = F <= s,
-                B = _()(wn, d && E && !l && !c && xn, e),
-                g = (0, a.useCallback)(() => {
-                  (m(), be("play"));
-                }, [m]),
-                C = (0, a.useCallback)(() => {
+          un = ce(
+            (e) => {
+              const u = e.className,
+                t = e.openingTime,
+                n = e.openingSoonThreshold,
+                o = e.onClick,
+                s =
+                  ((i = e),
+                  (0, a.useMemo)(
+                    () => [
+                      {
+                        id: "credits",
+                        title: en.creditBlockTitle,
+                        currentAmount: i.creditCurrentAmount,
+                        maxAmount: i.creditMaxAmount,
+                        isFeatureEnabled: i.isCreditReserveEnabled,
+                        isLocked: !i.isPremiumActive,
+                        lockText: en.premiumRequired,
+                      },
+                      {
+                        id: "gold",
+                        title: en.goldBlockTitle,
+                        currentAmount: i.goldCurrentAmount,
+                        maxAmount: i.goldMaxAmount,
+                        isFeatureEnabled: i.isGoldReserveEnabled,
+                        isLocked: !i.isWotPlusActive,
+                        lockText: en.wotPlusRequired,
+                      },
+                      {
+                        id: "freeXP",
+                        title: en.freeXPBlockTitle,
+                        currentAmount: i.freeXPCurrentAmount,
+                        maxAmount: i.freeXPMaxAmount,
+                        isFeatureEnabled: i.isFreeXPReserveEnabled,
+                        isLocked: !i.isFreeXPActive,
+                        lockText: en.freeXPVehicleRequired,
+                      },
+                    ],
+                    [i],
+                  ));
+              var i;
+              const l = t - Math.floor(Date.now() / 1e3),
+                c = l > 0 ? l : 0,
+                d = c <= n,
+                m = (0, a.useCallback)(() => {
+                  (o(), be("play"));
+                }, [o]),
+                E = (0, a.useCallback)(() => {
                   be("highlight");
                 }, []);
-              return n().createElement(
+              return r().createElement(
                 "div",
-                { className: B, onClick: g, onMouseEnter: C, "data-testid": "block" },
-                n().createElement("div", { className: yn }),
-                n().createElement("div", { className: kn }),
-                n().createElement("div", { className: jn }),
-                n().createElement("div", { className: Wn }, n().createElement(fn, { duration: F })),
-                D && n().createElement("div", { className: In, "data-testid": "openingSoon" }),
-                n().createElement(
+                { className: _()(Vr, u), onClick: m, onMouseEnter: E },
+                r().createElement("div", { className: Kr }),
+                r().createElement("div", { className: Yr }),
+                r().createElement("div", { className: Qr }, r().createElement(vr, { duration: c })),
+                d && r().createElement("div", { className: Zr }),
+                r().createElement(
                   "div",
-                  { className: Xn },
-                  n().createElement(Un, {
-                    currencyType: "credits",
-                    currentAmount: u,
-                    maxAmount: o,
-                    isFeatureEnabled: d,
-                    isLocked: !l,
-                    title: Gn.creditBlockTitle,
-                  }),
-                  n().createElement(Un, {
-                    currencyType: "gold",
-                    currentAmount: t,
-                    maxAmount: r,
-                    isFeatureEnabled: E,
-                    isLocked: !c,
-                    title: Gn.goldBlockTitle,
-                  }),
+                  { className: Jr },
+                  s.map((e, u) =>
+                    r().createElement(qr, {
+                      key: e.id,
+                      currencyType: e.id,
+                      currentAmount: e.currentAmount,
+                      maxAmount: e.maxAmount,
+                      isFeatureEnabled: e.isFeatureEnabled,
+                      isLocked: e.isLocked,
+                      lockText: e.lockText,
+                      title: e.title,
+                      showDivider: u < s.length - 1,
+                    }),
+                  ),
                 ),
               );
             },
             "model.reserveStock",
             (e, u) => Object.assign({}, e, u),
           ),
-          qn = "AccountDashboardApp_base_c20c6",
-          Vn = "AccountDashboardApp_header_be76e",
-          Kn = "AccountDashboardApp_cards_a2bd5",
-          Yn = "AccountDashboardApp_mainBlock_ad509",
-          Qn = "AccountDashboardApp_footer_e7ec9",
-          Zn = "AccountDashboardApp_block_d6194",
-          Jn = "AccountDashboardApp_block__header_f1d97",
-          er = "AccountDashboardApp_block__playerSubscriptions_fcfa5",
-          ur = "AccountDashboardApp_block__premiumAccount_dc52d",
-          tr = "AccountDashboardApp_block__bonusXp_adc5b",
-          ar = "AccountDashboardApp_block__reserveStock_a2a81",
-          nr = "AccountDashboardApp_block__personalDogTag_a6d26",
-          rr = "AccountDashboardApp_block__premiumQuests_b4f9e",
-          or = "AccountDashboardApp_block__bannedMaps_c7ff9",
-          ir = "AccountDashboardApp_block__parentalControl_cde02",
-          sr = ["onClose"];
-        function lr() {
+          tn = "AccountDashboardApp_base_c20c6",
+          an = "AccountDashboardApp_header_be76e",
+          rn = "AccountDashboardApp_cards_a2bd5",
+          nn = "AccountDashboardApp_mainBlock_ad509",
+          on = "AccountDashboardApp_footer_e7ec9",
+          sn = "AccountDashboardApp_block_d6194",
+          ln = "AccountDashboardApp_block__header_f1d97",
+          cn = "AccountDashboardApp_block__playerSubscriptions_fcfa5",
+          dn = "AccountDashboardApp_block__premiumAccount_dc52d",
+          mn = "AccountDashboardApp_block__bonusXp_adc5b",
+          En = "AccountDashboardApp_block__reserveStock_a2a81",
+          _n = "AccountDashboardApp_block__personalDogTag_a6d26",
+          An = "AccountDashboardApp_block__premiumQuests_b4f9e",
+          Fn = "AccountDashboardApp_block__bannedMaps_c7ff9",
+          Dn = "AccountDashboardApp_block__parentalControl_cde02",
+          Bn = ["onClose"];
+        function gn() {
           return (
-            (lr = Object.assign
+            (gn = Object.assign
               ? Object.assign.bind()
               : function (e) {
                   for (var u = 1; u < arguments.length; u++) {
@@ -4163,10 +4278,10 @@
                   }
                   return e;
                 }),
-            lr.apply(null, arguments)
+            gn.apply(null, arguments)
           );
         }
-        const cr = ce(
+        const Cn = ce(
           (e) => {
             let u = e.onClose,
               t = (function (e, u) {
@@ -4178,19 +4293,19 @@
                     t[a] = e[a];
                   }
                 return t;
-              })(e, sr);
-            const r = t.isParentalControlEnabled,
+              })(e, Bn);
+            const n = t.isParentalControlEnabled,
               o = t.isPlayerSubscriptionsEntrypointHidden;
-            var i;
-            ((i = () => u()), _e(Ee.n.ESCAPE, i));
-            const s = Fe("DogTagsWidget", Ae),
+            var s;
+            ((s = () => u()), _e(me.n.ESCAPE, s));
+            const i = Fe("DogTagsWidget", Ae),
               l = Fe("NewBadgeHintBtn", Ae);
             ((0, a.useEffect)(
               () =>
                 de(() => {
-                  null !== s && s.completeEffect();
+                  null !== i && i.completeEffect();
                 }),
-              [s],
+              [i],
             ),
               (0, a.useEffect)(
                 () =>
@@ -4208,41 +4323,41 @@
               (0, a.useEffect)(() => {
                 d && d.runTrigger(!0);
               }, [d]),
-              n().createElement(
+              r().createElement(
                 "div",
-                { className: qn },
-                n().createElement(
+                { className: tn },
+                r().createElement(
                   "div",
-                  { className: Yn },
-                  n().createElement(
+                  { className: nn },
+                  r().createElement(
                     "div",
-                    { className: Vn },
-                    n().createElement(ga, { className: _()(Zn, Jn) }),
-                    !o && n().createElement(Oa, { className: _()(Zn, er) }),
+                    { className: an },
+                    r().createElement(ga, { className: _()(sn, ln) }),
+                    !o && r().createElement(Oa, { className: _()(sn, cn) }),
                   ),
-                  n().createElement(
+                  r().createElement(
                     "div",
-                    { className: Kn },
-                    n().createElement(Va, { className: _()(Zn, ur) }),
-                    n().createElement(iu, { className: _()(Zn, tr) }),
-                    n().createElement(zn, { className: _()(Zn, ar) }),
-                    n().createElement(Iu, { className: _()(Zn, nr) }),
-                    n().createElement(An, { className: _()(Zn, rr) }),
-                    n().createElement(It, { className: _()(Zn, or) }),
+                    { className: rn },
+                    r().createElement(Va, { className: _()(sn, dn) }),
+                    r().createElement(su, { className: _()(sn, mn) }),
+                    r().createElement(un, { className: _()(sn, En) }),
+                    r().createElement(Iu, { className: _()(sn, _n) }),
+                    r().createElement(_r, { className: _()(sn, An) }),
+                    r().createElement(It, { className: _()(sn, Fn) }),
                   ),
                 ),
-                r &&
-                  n().createElement(
+                n &&
+                  r().createElement(
                     "div",
-                    { className: Qn },
-                    n().createElement(ka, { className: _()(Zn, ir) }),
+                    { className: on },
+                    r().createElement(ka, { className: _()(sn, Dn) }),
                   ),
               )
             );
           },
           "model",
           (e, u) => {
-            let t = lr(
+            let t = gn(
               {},
               ((function (e) {
                 if (null == e) throw new TypeError("Cannot destructure " + e);
@@ -4255,7 +4370,7 @@
         engine.whenReady
           .then(() => {
             T().render(
-              n().createElement(x, null, n().createElement(cr, null)),
+              r().createElement(x, null, r().createElement(Cn, null)),
               document.getElementById("root"),
             );
           })
@@ -4282,25 +4397,25 @@
     (deferred = []),
     (__webpack_require__.O = (e, u, t, a) => {
       if (!u) {
-        var n = 1 / 0;
-        for (s = 0; s < deferred.length; s++) {
-          for (var [u, t, a] = deferred[s], r = !0, o = 0; o < u.length; o++)
-            (!1 & a || n >= a) &&
+        var r = 1 / 0;
+        for (i = 0; i < deferred.length; i++) {
+          for (var [u, t, a] = deferred[i], n = !0, o = 0; o < u.length; o++)
+            (!1 & a || r >= a) &&
             Object.keys(__webpack_require__.O).every((e) => __webpack_require__.O[e](u[o]))
               ? u.splice(o--, 1)
-              : ((r = !1), a < n && (n = a));
-          if (r) {
-            deferred.splice(s--, 1);
-            var i = t();
-            void 0 !== i && (e = i);
+              : ((n = !1), a < r && (r = a));
+          if (n) {
+            deferred.splice(i--, 1);
+            var s = t();
+            void 0 !== s && (e = s);
           }
         }
         return e;
       }
       a = a || 0;
-      for (var s = deferred.length; s > 0 && deferred[s - 1][2] > a; s--)
-        deferred[s] = deferred[s - 1];
-      deferred[s] = [u, t, a];
+      for (var i = deferred.length; i > 0 && deferred[i - 1][2] > a; i--)
+        deferred[i] = deferred[i - 1];
+      deferred[i] = [u, t, a];
     }),
     (__webpack_require__.n = (e) => {
       var u = e && e.__esModule ? () => e.default : () => e;
@@ -4332,20 +4447,20 @@
       __webpack_require__.O.j = (u) => 0 === e[u];
       var u = (u, t) => {
           var a,
-            n,
-            [r, o, i] = t,
-            s = 0;
-          if (r.some((u) => 0 !== e[u])) {
+            r,
+            [n, o, s] = t,
+            i = 0;
+          if (n.some((u) => 0 !== e[u])) {
             for (a in o) __webpack_require__.o(o, a) && (__webpack_require__.m[a] = o[a]);
-            if (i) var l = i(__webpack_require__);
+            if (s) var l = s(__webpack_require__);
           }
-          for (u && u(t); s < r.length; s++)
-            ((n = r[s]), __webpack_require__.o(e, n) && e[n] && e[n][0](), (e[n] = 0));
+          for (u && u(t); i < n.length; i++)
+            ((r = n[i]), __webpack_require__.o(e, r) && e[r] && e[r][0](), (e[r] = 0));
           return __webpack_require__.O(l);
         },
         t = (self.webpackChunkgameface = self.webpackChunkgameface || []);
       (t.forEach(u.bind(null, 0)), (t.push = u.bind(null, t.push.bind(t))));
     })());
-  var __webpack_exports__ = __webpack_require__.O(void 0, [507], () => __webpack_require__(560));
+  var __webpack_exports__ = __webpack_require__.O(void 0, [507], () => __webpack_require__(437));
   __webpack_exports__ = __webpack_require__.O(__webpack_exports__);
 })();

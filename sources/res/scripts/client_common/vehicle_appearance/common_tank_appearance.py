@@ -794,6 +794,7 @@ class CommonTankAppearance(PrefabLoader):
             ctx.detailedEngineState.physicGearLink = None
         if not gEffectsDisabled():
             ctx.detailedEngineState.onEngineStart = self._onEngineStart
+            ctx.detailedEngineState.onEnginePause = self._onEnginePause
         return
 
     def _prepareOutfit(self, outfitCD):
@@ -930,6 +931,11 @@ class CommonTankAppearance(PrefabLoader):
             return
         if self.engineAudition:
             self.engineAudition.onEngineStart()
+        return
+
+    def _onEnginePause(self):
+        if self.engineAudition:
+            self.engineAudition.onEnginePause()
         return
 
     @staticmethod
@@ -1200,7 +1206,7 @@ class CommonTankAppearance(PrefabLoader):
 
     def __shouldCreatePhysicalDestroyedTracks(self):
         quality = BigWorld.trackPhysicsQuality()
-        if BigWorld.isForwardPipeline() or quality >= len(DebrisCrashedTrackComponent.MAX_DEBRIS_COUNT):
+        if quality >= len(DebrisCrashedTrackComponent.MAX_DEBRIS_COUNT):
             return False
         maxDebrisCount = DebrisCrashedTrackComponent.MAX_DEBRIS_COUNT[quality]
         debrisCount = DebrisCrashedTrackComponent.CURRENT_DEBRIS_COUNT

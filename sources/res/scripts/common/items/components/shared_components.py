@@ -1,19 +1,19 @@
 from __future__ import absolute_import, division
-from functools import partial
 import typing
-from past.builtins import xrange
+from collections import namedtuple
+from functools import partial
+from math import radians
 from future.moves import pickle
 from future.utils import lmap, lzip, viewitems
-from math import radians
-from collections import namedtuple
-from constants import IS_CLIENT, IS_WEB, IS_EDITOR, IS_BOT, HEATING_ZONES_GUN_STATE, DEBUFFS_TYPES, SIGHT_POINTER_COMMON_CONSTANTS
+from past.builtins import xrange
+from constants import DEBUFFS_TYPES, HEATING_ZONES_GUN_STATE, IS_BOT, IS_CLIENT, IS_EDITOR, IS_WEB, SIGHT_POINTER_COMMON_CONSTANTS
 from debug_utils import LOG_WARNING
 from items import ITEM_TYPES, _xml
-from items.components import component_constants, c11n_constants, path_builder
-from items.components.component_constants import KMH_TO_MS
-from items.components.c11n_constants import AttachmentSize
-from items.vehicle_mechanics_types import readMechanicVariant, VehicleMechanic
 from items.attributes_helpers import ALLOWED_STATIC_ATTRS, isclose
+from items.components import c11n_constants, component_constants, path_builder
+from items.components.c11n_constants import AttachmentSize
+from items.components.component_constants import KMH_TO_MS
+from items.vehicle_mechanics_types import VehicleMechanic, readMechanicVariant
 from py2to3.patched_future import with_metaclass
 from soft_exception import SoftException
 from wrapped_reflection_framework import ReflectionMetaclass, reflectedNamedTuple
@@ -35,7 +35,7 @@ if typing.TYPE_CHECKING:
     from typing import Any, Dict, List, Optional, Sequence, Set
     from constants import VEHICLE_TTC_ASPECTS
     from items.vehicles import VehicleDescriptor
-__all__ = (b'MaterialInfo', b'DEFAULT_MATERIAL_INFO', b'EmblemSlot', b'LodSettings', b'NodesAndGroups', b'Camouflage', b'DEFAULT_CAMOUFLAGE', b'SwingingSettings', b'I18nComponent', b'DeviceHealth', b'ModelStatesPaths', b'RocketAccelerationParams', b'ImpulseData', b'MechanicsParams', b'RechargeableNitroParams', b'ConcentrationModeParams', b'ImprovedRammingParams', b'PowerModeParams', b'BattleFuryParams', b'PillboxSiegeModeParams', b'StationaryReloadParams', b'ExtraShotClipParams', b'AccuracyStacksParams', b'SecondaryGunParams', b'SupportWeaponParams', b'ChargeableBurstParams', b'ChargeShotParams', b'OverheatStacksParams', b'TargetDesignatorParams', b'StanceDanceParams', b'TemperatureGunThermalState', b'TemperatureGunThermalStates', b'TemperatureGunParams', b'OverheatGunParams', b'HeatingZonesGunParams', b'StagedJetBoostersParams', b'LowChargeShotParams', b'PropellantGunParams', b'WheeledDashParams', b'AuxiliaryRocketLauncherParams', b'ShellSwitcherParams', b'ShellCalibrationParams', b'AutoreloaderSurgeParams', b'BustleFeedParams', b'SightPointerParams', b'SpecBoostModeParams')
+__all__ = (b'MaterialInfo', b'DEFAULT_MATERIAL_INFO', b'EmblemSlot', b'LodSettings', b'NodesAndGroups', b'Camouflage', b'DEFAULT_CAMOUFLAGE', b'SwingingSettings', b'I18nComponent', b'DeviceHealth', b'ModelStatesPaths', b'RocketAccelerationParams', b'ImpulseData', b'MechanicsParams', b'RechargeableNitroParams', b'ConcentrationModeParams', b'ImprovedRammingParams', b'PowerModeParams', b'BattleFuryParams', b'PillboxSiegeModeParams', b'StationaryReloadParams', b'ExtraShotClipParams', b'AccuracyStacksParams', b'SecondaryGunParams', b'SupportWeaponParams', b'ChargeableBurstParams', b'ChargeShotParams', b'OverheatStacksParams', b'TargetDesignatorParams', b'StanceDanceParams', b'TemperatureGunThermalState', b'TemperatureGunThermalStates', b'TemperatureGunParams', b'OverheatGunParams', b'HeatingZonesGunParams', b'StagedJetBoostersParams', b'LowChargeShotParams', b'PropellantGunParams', b'WheeledDashParams', b'MobilityRammingParams', b'AuxiliaryRocketLauncherParams', b'ShellSwitcherParams', b'ShellCalibrationParams', b'AutoreloaderSurgeParams', b'BustleFeedParams', b'ReplaceableStacksParams', b'SightPointerParams', b'SpecBoostModeParams', b'MenacingGazeParams', b'SelfHPRecoveryParams')
 MaterialInfo = reflectedNamedTuple(b'MaterialInfo', (b'kind', b'armor', b'extra', b'multipleExtra', b'vehicleDamageFactor', b'useArmorHomogenization', b'useHitAngle', b'useAntifragmentationLining', b'mayRicochet', b'collideOnceOnly', b'checkCaliberForRicochet', b'checkCaliberForHitAngleNorm', b'damageKind', b'chanceToHitByProjectile', b'chanceToHitByExplosion', b'continueTraceIfNoHit', b'tags'))
 DEFAULT_MATERIAL_INFO = MaterialInfo(0, 0, None, False, 0.0, False, False, False, False, False, False, False, 0, 0.0, 0.0, False, frozenset())
 EmblemSlot = reflectedNamedTuple(b'EmblemSlot', (b'rayStart', b'rayEnd', b'rayUp', b'size', b'hideIfDamaged', b'type', b'isMirrored', b'isUVProportional', b'emblemId', b'slotId', b'applyToFabric', b'compatibleModels'))
@@ -893,6 +893,93 @@ class AccuracyStacksParams(MechanicsParams):
             self.gainTime += value
         elif attr == b'accuracyStacks/stabilizeBonus':
             self.stabilizeBonus += value
+        return
+
+
+RammingTickedImpulseData = namedtuple(b'RammingTickedImpulseData', (b'cooldown', b'magnitudePerTick', b'applyPoint', b'allowBackward'))
+
+def readRammingTickedImpulseData(ctx, section, subsection=b'rammingTickedImpulse'):
+    impulseCtx, impulseSection = _xml.getSubSectionWithContext(ctx, section, subsection)
+    return RammingTickedImpulseData(cooldown=_xml.readNonNegativeFloat(impulseCtx, impulseSection, b'cooldown'), magnitudePerTick=_xml.readTupleOfPositiveFloats(impulseCtx, impulseSection, b'magnitudePerTick'), applyPoint=_xml.readVector3(impulseCtx, impulseSection, b'applyPoint'), allowBackward=_xml.readBool(impulseCtx, impulseSection, b'allowBackward', default=True))
+
+
+class MobilityRammingParams(MechanicsParams):
+    __slots__ = (b'energyInitial', b'chargeDuration', b'hitEnergyBonus', b'penetrationHitEnergyBonus', b'activeDuration', b'incomingRammingDamageFactor', b'markDamageThreshold', b'markDuration', b'markForwardSpeedFactor', b'markBackwardSpeedFactor', b'markRotationSpeedFactor', b'markReloadTimeFactor', b'markEnginePowerFactor', b'frontRamHalfAngleDeg', b'modifiers', b'rammingTickedImpulse')
+    MECHANICS_NAME = VehicleMechanic.MOBILITY_RAMMING.value
+
+    def __init__(self, energyInitial, chargeDuration, hitEnergyBonus, penetrationHitEnergyBonus, activeDuration, incomingRammingDamageFactor, markDamageThreshold, markDuration, markForwardSpeedFactor, markBackwardSpeedFactor, markRotationSpeedFactor, markReloadTimeFactor, markEnginePowerFactor, frontRamHalfAngleDeg, modifiers, rammingTickedImpulse):
+        super(MobilityRammingParams, self).__init__()
+        self.energyInitial = energyInitial
+        self.chargeDuration = chargeDuration
+        self.hitEnergyBonus = hitEnergyBonus
+        self.penetrationHitEnergyBonus = penetrationHitEnergyBonus
+        self.activeDuration = activeDuration
+        self.incomingRammingDamageFactor = incomingRammingDamageFactor
+        self.markDamageThreshold = markDamageThreshold
+        self.markDuration = markDuration
+        self.markForwardSpeedFactor = markForwardSpeedFactor
+        self.markBackwardSpeedFactor = markBackwardSpeedFactor
+        self.markRotationSpeedFactor = markRotationSpeedFactor
+        self.markReloadTimeFactor = markReloadTimeFactor
+        self.markEnginePowerFactor = markEnginePowerFactor
+        self.frontRamHalfAngleDeg = frontRamHalfAngleDeg
+        self.modifiers = modifiers
+        self.rammingTickedImpulse = rammingTickedImpulse
+        self._saveOrigin()
+        return
+
+    @property
+    def gainRate(self):
+        if self.chargeDuration > 0:
+            return 1.0 / self.chargeDuration
+        return 0.0
+
+    @classmethod
+    def getDefaultMechanicsMiscAttributes(cls):
+        return {b'mobilityRamming/chargeDuration': 0.0, 
+           b'mobilityRamming/hitEnergyBonus': 0.0, 
+           b'mobilityRamming/penetrationHitEnergyBonus': 0.0, 
+           b'mobilityRamming/activeDuration': 0.0}
+
+    @classmethod
+    def _readMechanicsParams(cls, ctx, section, readModifiers):
+        energyInitial = _xml.readNonNegativeFloat(ctx, section, b'energyInitial')
+        if energyInitial > 1.0:
+            _xml.raiseWrongXml(ctx, b'', (b'[{}] <energyInitial> should be in range 0.0 - 1.0!').format(cls.MECHANICS_NAME))
+        chargeDuration = _xml.readPositiveFloat(ctx, section, b'chargeDuration')
+        hitEnergyBonus = _xml.readNonNegativeFloat(ctx, section, b'hitEnergyBonus')
+        if hitEnergyBonus > 1.0:
+            _xml.raiseWrongXml(ctx, b'', (b'[{}] <hitEnergyBonus> should be in range 0.0 - 1.0!').format(cls.MECHANICS_NAME))
+        penetrationHitEnergyBonus = _xml.readNonNegativeFloat(ctx, section, b'penetrationHitEnergyBonus')
+        if penetrationHitEnergyBonus > 1.0:
+            _xml.raiseWrongXml(ctx, b'', (b'[{}] <penetrationHitEnergyBonus> should be in range 0.0 - 1.0!').format(cls.MECHANICS_NAME))
+        activeDuration = _xml.readPositiveFloat(ctx, section, b'activeDuration')
+        incomingRammingDamageFactor = _xml.readNonNegativeFloat(ctx, section, b'incomingRammingDamageFactor')
+        if incomingRammingDamageFactor > 1.0:
+            _xml.raiseWrongXml(ctx, b'', (b'[{}] <incomingRammingDamageFactor> should be in range 0.0 - 1.0!').format(cls.MECHANICS_NAME))
+        markDamageThreshold = _xml.readNonNegativeFloat(ctx, section, b'markDamageThreshold')
+        markForwardSpeedFactor = _xml.readPositiveFloat(ctx, section, b'markForwardSpeedFactor')
+        markBackwardSpeedFactor = _xml.readPositiveFloat(ctx, section, b'markBackwardSpeedFactor')
+        markRotationSpeedFactor = _xml.readPositiveFloat(ctx, section, b'markRotationSpeedFactor')
+        markReloadTimeFactor = _xml.readPositiveFloat(ctx, section, b'markReloadTimeFactor')
+        markEnginePowerFactor = _xml.readPositiveFloat(ctx, section, b'markEnginePowerFactor')
+        frontRamHalfAngleDeg = _xml.readNonNegativeFloat(ctx, section, b'frontRamHalfAngleDeg')
+        if frontRamHalfAngleDeg > 180.0:
+            _xml.raiseWrongSection(ctx, b'frontRamHalfAngleDeg too high')
+        markDuration = _xml.readPositiveFloat(ctx, section, b'markDuration')
+        modifiers = readModifiers(ctx, _xml.getSubsection(ctx, section, b'modifiers'))
+        rammingTickedImpulse = readRammingTickedImpulseData(ctx, section, subsection=b'rammingTickedImpulse')
+        return cls(energyInitial=energyInitial, chargeDuration=chargeDuration, hitEnergyBonus=hitEnergyBonus, penetrationHitEnergyBonus=penetrationHitEnergyBonus, activeDuration=activeDuration, incomingRammingDamageFactor=incomingRammingDamageFactor, markDamageThreshold=markDamageThreshold, markDuration=markDuration, markForwardSpeedFactor=markForwardSpeedFactor, markBackwardSpeedFactor=markBackwardSpeedFactor, markRotationSpeedFactor=markRotationSpeedFactor, markReloadTimeFactor=markReloadTimeFactor, markEnginePowerFactor=markEnginePowerFactor, frontRamHalfAngleDeg=frontRamHalfAngleDeg, modifiers=modifiers, rammingTickedImpulse=rammingTickedImpulse)
+
+    def _applyMechanicsAttrs(self, attr, value):
+        if attr == b'mobilityRamming/chargeDuration':
+            self.chargeDuration += value
+        elif attr == b'mobilityRamming/hitEnergyBonus':
+            self.hitEnergyBonus += value
+        elif attr == b'mobilityRamming/penetrationHitEnergyBonus':
+            self.penetrationHitEnergyBonus += value
+        elif attr == b'mobilityRamming/activeDuration':
+            self.activeDuration += value
         return
 
 
@@ -1785,6 +1872,45 @@ class AuxiliaryRocketLauncherParams(GunMechanicsParams):
         return cls()
 
 
+class SelfHPRecoveryParams(MechanicsParams):
+    __slots__ = (b'deployTime', b'cooldown', b'duration', b'healValue', b'count', b'canShoot')
+    MECHANICS_NAME = VehicleMechanic.SELF_HP_RECOVERY.value
+
+    def __init__(self, deployTime, cooldown, duration, healValue, count, canShoot, modifiers):
+        super(SelfHPRecoveryParams, self).__init__(modifiers)
+        self.deployTime = deployTime
+        self.cooldown = cooldown
+        self.duration = duration
+        self.healValue = healValue
+        self.count = count
+        self.canShoot = canShoot
+        self._saveOrigin()
+        return
+
+    @classmethod
+    def getDefaultMechanicsMiscAttributes(cls):
+        return {b'selfHPRecovery/deployTime': 0.0, 
+           b'selfHPRecovery/duration': 0.0, 
+           b'selfHPRecovery/cooldown': 0.0, 
+           b'selfHPRecovery/healValue': 0.0}
+
+    @classmethod
+    def _readMechanicsParams(cls, ctx, section, readModifiers):
+        modifiers = readModifiers(ctx, _xml.getSubsection(ctx, section, b'modifiers'))
+        return cls(deployTime=_xml.readNonNegativeFloat(ctx, section, b'deployTime', defaultValue=0), cooldown=_xml.readPositiveFloat(ctx, section, b'cooldown'), duration=_xml.readPositiveFloat(ctx, section, b'duration'), healValue=_xml.readPositiveInt(ctx, section, b'healValue'), count=_xml.readPositiveInt(ctx, section, b'count'), canShoot=_xml.readBool(ctx, section, b'canShoot'), modifiers=modifiers)
+
+    def _applyMechanicsAttrs(self, attr, value):
+        if attr == b'selfHPRecovery/deployTime':
+            self.deployTime = max(self.deployTime + value, 0)
+        elif attr == b'selfHPRecovery/duration':
+            self.duration = max(self.duration + value, 0)
+        elif attr == b'selfHPRecovery/cooldown':
+            self.cooldown = max(self.cooldown + value, 0)
+        elif attr == b'selfHPRecovery/healValue':
+            self.healValue = max(self.healValue + value, 0)
+        return
+
+
 class ShellSwitcherParams(GunMechanicsParams):
     __slots__ = (b'modifiedShells',)
     MECHANICS_NAME = VehicleMechanic.SHELL_PARAMS_SWITCHER.value
@@ -2054,6 +2180,143 @@ class SpecBoostModeParams(MechanicsParams):
         mechanicVariant = readMechanicVariant(ctx, section, cls.MECHANICS_NAME)
         modifiers = readModifiers(ctx, _xml.getSubsection(ctx, section, b'modifiers'))
         return cls(deployTime=_xml.readPositiveFloat(ctx, section, b'deployTime'), cooldown=_xml.readPositiveFloat(ctx, section, b'cooldown'), duration=_xml.readPositiveFloat(ctx, section, b'duration'), modifiers=modifiers, mechanicVariant=mechanicVariant)
+
+
+MenacingGazeStage = typing.NamedTuple(b'MenacingGazeStage', (
+ (
+  b'damageFactor', float),
+ (
+  b'multShotDispersionFactor', float)))
+
+class MenacingGazeParams(MechanicsParams):
+    __slots__ = (b'stageInitial', b'stageChangeAfterHit', b'deployTime', b'reloadTime', b'stageIncreaseTime', b'stageDecreaseTime', b'stageDecreaseDelay', b'deactivateOnVehicleInvisibility', b'stages')
+    MECHANICS_NAME = b'menacingGaze'
+    _MIN_STAGE_TIME = 0.1
+
+    def __init__(self, stageInitial, stageChangeAfterHit, deployTime, reloadTime, stageIncreaseTime, stageDecreaseTime, stageDecreaseDelay, deactivateOnVehicleInvisibility, stages):
+        super(MenacingGazeParams, self).__init__()
+        self.stageInitial = stageInitial
+        self.stageChangeAfterHit = stageChangeAfterHit
+        self.deployTime = deployTime
+        self.reloadTime = reloadTime
+        self.stageIncreaseTime = stageIncreaseTime
+        self.stageDecreaseTime = stageDecreaseTime
+        self.stageDecreaseDelay = stageDecreaseDelay
+        self.deactivateOnVehicleInvisibility = deactivateOnVehicleInvisibility
+        self.stages = stages
+        self._saveOrigin()
+        return
+
+    @classmethod
+    def getDefaultMechanicsMiscAttributes(cls):
+        return {b'menacingGaze/deployTime': 0.0, 
+           b'menacingGaze/reloadTime': 0.0, 
+           b'menacingGaze/stageDecreaseDelay': 0.0, 
+           b'menacingGaze/stageIncreaseTime': 0.0, 
+           b'menacingGaze/stageDecreaseTime': 0.0}
+
+    def _applyMechanicsAttrs(self, attr, value):
+        if attr == b'menacingGaze/deployTime':
+            self.deployTime = max(0.0, self.deployTime + value)
+        elif attr == b'menacingGaze/reloadTime':
+            self.reloadTime = max(0.0, self.reloadTime + value)
+        elif attr == b'menacingGaze/stageDecreaseDelay':
+            self.stageDecreaseDelay = max(0.0, self.stageDecreaseDelay + value)
+        elif attr == b'menacingGaze/stageIncreaseTime':
+            self.stageIncreaseTime = max(MenacingGazeParams._MIN_STAGE_TIME, self.stageIncreaseTime + value)
+        elif attr == b'menacingGaze/stageDecreaseTime':
+            self.stageDecreaseTime = max(MenacingGazeParams._MIN_STAGE_TIME, self.stageDecreaseTime + value)
+        return
+
+    @classmethod
+    def _readMechanicsParams(cls, ctx, section, readModifiers):
+        stageInitial = _xml.readPositiveInt(ctx, section, b'stageInitial')
+        stageChangeAfterHit = _xml.readPositiveInt(ctx, section, b'stageChangeAfterHit')
+        deployTime = _xml.readNonNegativeFloat(ctx, section, b'deployTime')
+        reloadTime = _xml.readPositiveFloat(ctx, section, b'reloadTime')
+        stageIncreaseTime = _xml.readPositiveFloat(ctx, section, b'stageIncreaseTime')
+        stageDecreaseTime = _xml.readPositiveFloat(ctx, section, b'stageDecreaseTime')
+        stageDecreaseDelay = _xml.readNonNegativeFloat(ctx, section, b'stageDecreaseDelay')
+        deactivateOnVehicleInvisibility = _xml.readBool(ctx, section, b'deactivateOnVehicleInvisibility')
+        stages = cls._readStages(ctx, section)
+        if stageInitial > len(stages):
+            _xml.raiseWrongXml(ctx, b'', (b'[{}] <stageInitial> should not be greater than the number of <stage> sections ({})!').format(cls.MECHANICS_NAME, len(stages)))
+        return cls(stageInitial=stageInitial, stageChangeAfterHit=stageChangeAfterHit, deployTime=deployTime, reloadTime=reloadTime, stageIncreaseTime=stageIncreaseTime, stageDecreaseTime=stageDecreaseTime, stageDecreaseDelay=stageDecreaseDelay, deactivateOnVehicleInvisibility=deactivateOnVehicleInvisibility, stages=stages)
+
+    @classmethod
+    def _readStages(cls, ctx, section):
+        if not section.has_key(b'stages'):
+            _xml.raiseWrongXml(ctx, b'', (b'[{}] Section <stages> is missing!').format(cls.MECHANICS_NAME))
+        stages = []
+        for tag, subsection in viewitems(section[b'stages']):
+            if tag != b'stage':
+                _xml.raiseWrongXml(ctx, b'', (b'[{}] Unexpected section <{}>!').format(cls.MECHANICS_NAME, tag))
+            damageFactor = _xml.readPositiveFloat(ctx, subsection, b'damageFactor')
+            multShotDispersionFactor = _xml.readPositiveFloat(ctx, subsection, b'multShotDispersionFactor')
+            stages.append(MenacingGazeStage(damageFactor=damageFactor, multShotDispersionFactor=multShotDispersionFactor))
+
+        if not stages:
+            _xml.raiseWrongXml(ctx, b'', (b'[{}] Section <stages> should not be empty!').format(cls.MECHANICS_NAME))
+        return stages
+
+    @property
+    def maxDecreaseTime(self):
+        return int(self.getStageMax() * self.stageDecreaseTime)
+
+    def getStageByID(self, stageID):
+        if stageID <= 0 or stageID > len(self.stages):
+            return None
+        return self.stages[stageID - 1]
+
+    def getStageMax(self):
+        return len(self.stages)
+
+
+class ReplaceableStacksParams(MechanicsParams):
+    __slots__ = (b'maxStacks', b'initialDamageStacks', b'initialPenetrationStacks', b'penetrationBonus', b'damageBonus')
+    MECHANICS_NAME = VehicleMechanic.REPLACEABLE_STACKS.value
+
+    def __init__(self, maxStacks, initialDamageStacks, initialPenetrationStacks, penetrationBonus, damageBonus):
+        super(ReplaceableStacksParams, self).__init__()
+        self.maxStacks = maxStacks
+        self.initialDamageStacks = initialDamageStacks
+        self.initialPenetrationStacks = initialPenetrationStacks
+        self.penetrationBonus = penetrationBonus
+        self.damageBonus = damageBonus
+        self._saveOrigin()
+        return
+
+    @classmethod
+    def _readMechanicsParams(cls, ctx, section, readModifiers):
+        maxStacks = _xml.readPositiveInt(ctx, section, b'maxStacks')
+        initialDamageStacks = _xml.readNonNegativeInt(ctx, section, b'initialDamageStacks')
+        initialPenetrationStacks = _xml.readNonNegativeInt(ctx, section, b'initialPenetrationStacks')
+        if initialDamageStacks + initialPenetrationStacks > maxStacks:
+            _xml.raiseWrongSection(ctx, b'initialDamageStacks + initialPenetrationStacks > maxStacks')
+        penetrationBonus = _xml.readNonNegativeFloat(ctx, section, b'penetrationBonus')
+        damageBonus = _xml.readNonNegativeFloat(ctx, section, b'damageBonus')
+        return cls(maxStacks=maxStacks, initialDamageStacks=initialDamageStacks, initialPenetrationStacks=initialPenetrationStacks, penetrationBonus=penetrationBonus, damageBonus=damageBonus)
+
+    @classmethod
+    def getDefaultMechanicsMiscAttributes(cls):
+        return {b'replaceableStacks/maxStacks': 0.0, 
+           b'replaceableStacks/initialPenetrationStacks': 0.0, 
+           b'replaceableStacks/initialDamageStacks': 0.0, 
+           b'replaceableStacks/penetrationBonus': 0.0, 
+           b'replaceableStacks/damageBonus': 0.0}
+
+    def _applyMechanicsAttrs(self, attr, value):
+        if attr == b'replaceableStacks/maxStacks':
+            self.maxStacks += int(value)
+        elif attr == b'replaceableStacks/initialPenetrationStacks':
+            self.initialPenetrationStacks += int(value)
+        elif attr == b'replaceableStacks/initialDamageStacks':
+            self.initialDamageStacks += int(value)
+        elif attr == b'replaceableStacks/penetrationBonus':
+            self.penetrationBonus += float(value)
+        elif attr == b'replaceableStacks/damageBonus':
+            self.damageBonus += float(value)
+        return
 
 
 def addMechanicsParamsAttrs(attrsSet):

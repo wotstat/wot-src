@@ -3,23 +3,23 @@ import {
   Mr as t,
   Or as o,
   Pt as a,
-  cr as r,
-  ea as n,
-  fi as s,
-  hi as l,
-  hr as c,
-  ir as m,
-  li as d,
-  pr as i,
-  ro as u,
-  to as b,
-  tr as _,
-  ui as p,
-  uo as I,
+  ao as r,
+  cr as n,
+  ea as s,
+  fi as l,
+  fo as c,
+  hi as m,
+  hr as d,
+  ir as i,
+  li as u,
+  pr as b,
+  ro as _,
+  tr as p,
+  ui as I,
   xr as y,
 } from "./lib.js";
 import { n as P, r as g, t as h } from "../footer/bundle.js";
-var [v, f] = c("PlatoonProvider")(
+var [f, v] = d("PlatoonProvider")(
     ({ observableModel: e }) => {
       const t = {
           ...e.primitives([
@@ -33,12 +33,12 @@ var [v, f] = c("PlatoonProvider")(
           ]),
           members: e.arrayClone("members"),
         },
-        o = i.structural(() => {
+        o = b.structural(() => {
           try {
             const e = JSON.parse(t.tooltipParams.get()),
               o = t.tooltipHeader.get(),
               r = t.tooltipBody.get();
-            return { header: (o && a(_(o), e)) ?? void 0, body: (r && a(_(r), e)) ?? void 0 };
+            return { header: (o && a(p(o), e)) ?? void 0, body: (r && a(p(r), e)) ?? void 0 };
           } catch (e) {
             return {};
           }
@@ -47,7 +47,7 @@ var [v, f] = c("PlatoonProvider")(
     },
     ({ externalModel: e }) => ({ onInPlatoonAction: e.createCallbackNoArgs("onInPlatoonAction") }),
   ),
-  x = e(u(), 1),
+  x = e(r(), 1),
   N = "member",
   A = "player",
   S = "commander",
@@ -69,22 +69,22 @@ var L = (e, t, o) => (e ? `${o}_${t}` : t === k ? "search" : "empty_member"),
     memberIcon__searchState: "Platoon_memberIcon__searchState_78daa44d",
     memberIcon__readyState: "Platoon_memberIcon__readyState_407793d7",
   },
-  O = e(l(), 1),
-  W = r(function ({ popoverTargetID: e, classNames: a }) {
-    const r = f(),
-      l = y(),
-      c = s(d({ value: P.small }, { medium: { value: P.medium } }).value, p),
-      i = r.model.state.get(),
-      u = r.model.useWelcomeLayout.get(),
-      _ = r.model.commanderIndex.get(),
-      v = r.model.playerIndex.get(),
+  O = e(m(), 1),
+  W = n(function ({ popoverTargetID: e, classNames: a }) {
+    const r = v(),
+      n = y(),
+      m = l(u({ value: P.small }, { medium: { value: P.medium } }).value, I),
+      d = r.model.state.get(),
+      b = r.model.useWelcomeLayout.get(),
+      p = r.model.commanderIndex.get(),
+      f = r.model.playerIndex.get(),
       W = o(r.model.computes.tooltipArgs()),
       w = t(
         "squadTypeSelectPopover",
         void 0,
         (0, x.useMemo)(
           () => ({
-            resId: e ?? I.resolve("aliases").read((e) => e.lobby_footer.default.Platoon("resId")),
+            resId: e ?? c.resolve("aliases").read((e) => e.lobby_footer.default.Platoon("resId")),
           }),
           [e],
         ),
@@ -93,33 +93,33 @@ var L = (e, t, o) => (e ? `${o}_${t}` : t === k ? "search" : "empty_member"),
       ...W,
       onClick: function (e) {
         (W.onClick(),
-          "DISABLED" !== i &&
-            (l.play("click", { target: "platoon", original: e }),
-            "IN_PLATOON" !== i && u ? w.onClick(e) : r.controls.onInPlatoonAction()));
+          "DISABLED" !== d &&
+            (n.play("click", { target: "platoon", original: e }),
+            "IN_PLATOON" !== d && b ? w.onClick(e) : r.controls.onInPlatoonAction()));
       },
       onMouseEnter: function (e) {
         (W.onMouseEnter(e),
-          "DISABLED" !== i && l.play("mouse-enter", { target: "platoon", original: e }));
+          "DISABLED" !== d && n.play("mouse-enter", { target: "platoon", original: e }));
       },
-      className: b(M.base, a?.base),
+      className: _(M.base, a?.base),
       "data-test-id": "platoonWidget",
       children: (() => {
-        switch (i) {
+        switch (d) {
           case "CREATE":
-            return (0, O.jsx)(m, { ...g(c, "creation"), className: b(M.button, a?.button) });
+            return (0, O.jsx)(i, { ...g(m, "creation"), className: _(M.button, a?.button) });
           case "DISABLED":
-            return (0, O.jsx)(m, {
-              ...g(c, "creation_disabled"),
-              className: b(M.button, M.button__disabled, a?.button),
+            return (0, O.jsx)(i, {
+              ...g(m, "creation_disabled"),
+              className: _(M.button, M.button__disabled, a?.button),
             });
           case "SEARCHING":
-            return (0, O.jsx)(m, {
-              ...g(c, "search"),
-              className: b(M.button, M.button__search, a?.button),
+            return (0, O.jsx)(i, {
+              ...g(m, "search"),
+              className: _(M.button, M.button__search, a?.button),
             });
           case "IN_PLATOON":
-            return n(r.model.members.get(), (e, t) => {
-              const o = ((n = t === _), (r = t === v) && n ? j : r ? A : n ? S : N);
+            return s(r.model.members.get(), (e, t) => {
+              const o = ((n = t === p), (r = t === f) && n ? j : r ? A : n ? S : N);
               var r, n;
               const s = (function (e) {
                   switch (e) {
@@ -138,17 +138,17 @@ var L = (e, t, o) => (e ? `${o}_${t}` : t === k ? "search" : "empty_member"),
                   }
                 })(e.state),
                 l = h(`${o}_${s}`),
-                d = l && s === C;
+                c = l && s === C;
               return (0, O.jsx)(
                 "div",
                 {
                   className: M.memberIconWrapper,
-                  children: (0, O.jsx)(m, {
-                    ...g(c, L(l, s, o), d),
-                    className: b(
+                  children: (0, O.jsx)(i, {
+                    ...g(m, L(l, s, o), c),
+                    className: _(
                       M.memberIcon,
                       s === k && M.memberIcon__searchState,
-                      d && M.memberIcon__readyState,
+                      c && M.memberIcon__readyState,
                       a?.memberIcon,
                     ),
                   }),
@@ -157,12 +157,12 @@ var L = (e, t, o) => (e ? `${o}_${t}` : t === k ? "search" : "empty_member"),
               );
             });
           default:
-            return void console.error("Platoon widget: met unexpected platoon state ", i);
+            return void console.error("Platoon widget: met unexpected platoon state ", d);
         }
       })(),
     });
   });
 function w({ options: e, mocks: t, mode: o, ...a }) {
-  return (0, O.jsx)(v, { mode: o, mocks: t, options: e, children: (0, O.jsx)(W, { ...a }) });
+  return (0, O.jsx)(f, { mode: o, mocks: t, options: e, children: (0, O.jsx)(W, { ...a }) });
 }
 export { w as default };

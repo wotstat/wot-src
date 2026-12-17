@@ -1166,6 +1166,7 @@
               const t = new ResizeObserver(() => {
                 const t = e.scrollWidth,
                   r = e.scrollHeight;
+                if (t <= 0 || r <= 0) return;
                 (o.O.view.resize(t, r),
                   (document.body.style.width = `${t}px`),
                   (document.body.style.height = `${r}px`));
@@ -1177,7 +1178,7 @@
                   bottom: parseInt(a.getPropertyValue("padding-bottom"), 10),
                 });
               });
-              return (t.observe(e), t.disconnect);
+              return (t.observe(e), () => t.disconnect());
             }),
             (0, a.useEffect)(_, []),
             n().createElement(

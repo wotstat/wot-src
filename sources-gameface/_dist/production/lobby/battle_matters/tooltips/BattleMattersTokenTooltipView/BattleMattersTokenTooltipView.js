@@ -2,16 +2,16 @@
   "use strict";
   var __webpack_modules__ = {
       528: (u, e, t) => {
-        t.d(e, { O: () => au });
+        t.d(e, { O: () => iu });
         var F = {};
         (t.r(F),
           t.d(F, {
             mouse: () => l,
             off: () => C,
             on: () => B,
-            onMinimize: () => i,
+            onMinimize: () => a,
             onResize: () => o,
-            onScaleUpdated: () => a,
+            onScaleUpdated: () => i,
           }));
         var E = {};
         (t.r(E),
@@ -71,8 +71,8 @@
             whenTutorialReady: () => Du,
           }));
         const o = D("clientResized"),
-          a = D("self.onScaleUpdated"),
-          i = D("clientMinimized"),
+          i = D("self.onScaleUpdated"),
+          a = D("clientMinimized"),
           B = (u, e) => engine.on(u, e),
           C = (u, e) => engine.off(u, e),
           s = { down: D("mousedown"), up: D("mouseup"), move: D("mousemove") };
@@ -342,7 +342,7 @@
           }
           (e(), engine.on("self.onPaddingsUpdated", () => e()));
         }
-        const au = { view: n, client: E, sound: g, intl: p };
+        const iu = { view: n, client: E, sound: g, intl: p };
       },
       20: (u, e, t) => {
         t.d(e, { n: () => F });
@@ -559,8 +559,8 @@
         })({});
         const r = Object.freeze({ INTEGRAL: 0, GOLD: 1 }),
           o = Object.freeze({ FRACTIONAL: 0, WO_ZERO_DIGITS: 1 }),
-          a = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1 }),
-          i = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1, YEAR_MONTH: 2 });
+          i = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1 }),
+          a = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1, YEAR_MONTH: 2 });
         var B = t(20),
           C = t(528);
         const s = ["args"];
@@ -660,8 +660,8 @@
             ViewEventType: D,
             NumberFormatType: r,
             RealFormatType: o,
-            TimeFormatType: a,
-            DateFormatType: i,
+            TimeFormatType: i,
+            DateFormatType: a,
             makeGlobalBoundingBox: c,
             sendMoveEvent: (u) => _(D.MOVE, { isMouseEvent: !0, on: u }),
             sendCloseEvent: m,
@@ -679,13 +679,13 @@
               const n = C.O.view.getViewGlobalPosition(),
                 r = t.getBoundingClientRect(),
                 o = r.x,
-                a = r.y,
-                i = r.width,
+                i = r.y,
+                a = r.width,
                 B = r.height,
                 s = {
                   x: C.O.view.pxToRem(o) + n.x,
-                  y: C.O.view.pxToRem(a) + n.y,
-                  width: C.O.view.pxToRem(i),
+                  y: C.O.view.pxToRem(i) + n.y,
+                  width: C.O.view.pxToRem(a),
                   height: C.O.view.pxToRem(B),
                 };
               _(D.POP_OVER, {
@@ -773,12 +773,12 @@
           D = t(849),
           r = t.n(D),
           o = t(528);
-        const a = {
+        const i = {
             base: "TooltipDecorator_base_bf61f",
             "base__theme-default": "TooltipDecorator_base__theme-default_bf8f8",
             decorator: "TooltipDecorator_decorator_f4de8",
           },
-          i = ["children", "className", "theme"];
+          a = ["children", "className", "theme"];
         function B() {
           return (
             (B = Object.assign
@@ -807,7 +807,7 @@
                   t[F] = u[F];
                 }
               return t;
-            })(u, i);
+            })(u, a);
           const s = E().useRef(null);
           var l;
           return (
@@ -825,6 +825,7 @@
               const e = new ResizeObserver(() => {
                 const e = u.scrollWidth,
                   t = u.scrollHeight;
+                if (e <= 0 || t <= 0) return;
                 (o.O.view.resize(e, t),
                   (document.body.style.width = `${e}px`),
                   (document.body.style.height = `${t}px`));
@@ -836,18 +837,18 @@
                   bottom: parseInt(F.getPropertyValue("padding-bottom"), 10),
                 });
               });
-              return (e.observe(u), e.disconnect);
+              return (e.observe(u), () => e.disconnect());
             }),
             (0, F.useEffect)(l, []),
             E().createElement(
               "div",
               B({}, C, {
-                className: r()(a.base, a[`base__theme-${D}`], A),
+                className: r()(i.base, i[`base__theme-${D}`], A),
                 ref: function (u) {
                   ((s.current = u), "function" == typeof e ? e(u) : e && (e.current = u));
                 },
               }),
-              E().createElement("div", { className: a.decorator }, t),
+              E().createElement("div", { className: i.decorator }, t),
             )
           );
         });
@@ -1011,15 +1012,15 @@
                 })(n.replace(".js", ".html"));
                 return window.__feature && window.__feature !== D && !e ? `subViews.${D}.${u}` : u;
               }, [n, D, u]),
-              a = (0, F.useState)(() =>
+              i = (0, F.useState)(() =>
                 ((u) => {
                   const e = S(u, window);
                   for (const u in e) "function" == typeof e[u] && (e[u] = e[u].bind(e));
                   return L(e) ? e.value : e;
                 })(I(o)),
               ),
-              i = a[0],
-              B = a[1],
+              a = i[0],
+              B = i[1],
               C = (0, F.useRef)(-1);
             return (
               N(() => {
@@ -1034,7 +1035,7 @@
                   const t = (u) => {
                       ((u) => u && "CoherentArrayProxy" === u.__proto__.constructor.name)(u) &&
                       e === j.Deep
-                        ? (u === i && E((u) => u + 1), B(u))
+                        ? (u === a && E((u) => u + 1), B(u))
                         : B(Object.assign([], u));
                     },
                     F = U(u);
@@ -1047,7 +1048,7 @@
                     z.removeCallback(C.current, r);
                   };
               }, [r, e]),
-              i
+              a
             );
           },
           q = (g.Sw.instance, P);
@@ -1133,9 +1134,9 @@
             for (; D;) {
               const t = D[0],
                 F = X.exec(t),
-                a = Q.exec(t),
-                i = D[1];
-              if (F && a) {
+                i = Q.exec(t),
+                a = D[1];
+              if (F && i) {
                 const u = F[0],
                   D = u + o++ + u;
                 ((r = r.replace(t, `%(${D})`)),
@@ -1143,12 +1144,12 @@
                     ? E().createElement(
                         "span",
                         { className: Y[u] },
-                        E().createElement(H, { text: i, binding: e }),
+                        E().createElement(H, { text: a, binding: e }),
                       )
                     : E().createElement(
                         "span",
                         { style: A(u) },
-                        E().createElement(H, { text: i, binding: e }),
+                        E().createElement(H, { text: a, binding: e }),
                       )));
               }
               D = Z.exec(u);
@@ -1214,8 +1215,8 @@
           Du = "App_title_db07e",
           ru = "App_description_e8684",
           ou = "App_condition_bfe16",
-          au = "App_condition__withTimer_d39be",
-          iu = "App_timer_a9069",
+          iu = "App_condition__withTimer_d39be",
+          au = "App_timer_a9069",
           Bu = R.strings.battle_matters.tokenTooltip,
           Cu = () => {
             const u = $().endDate,
@@ -1235,13 +1236,13 @@
                   E().createElement("div", { className: ru }, Bu.description()),
                   E().createElement("div", { className: Fu }),
                 ),
-                E().createElement("div", { className: r()(ou, e && au) }, Bu.condition()),
+                E().createElement("div", { className: r()(ou, e && iu) }, Bu.condition()),
                 e &&
                   E().createElement(
                     E().Fragment,
                     null,
                     E().createElement("div", { className: Fu }),
-                    E().createElement(tu, { endDate: u, className: iu }),
+                    E().createElement(tu, { endDate: u, className: au }),
                   ),
               ),
             );

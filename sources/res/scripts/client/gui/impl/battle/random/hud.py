@@ -3,11 +3,10 @@ import logging, typing
 from frameworks.wulf import WindowFlags
 from gui.app_loader import settings as app_settings
 from gui.impl.gen import R
-from gui.impl.gen.view_models.views.battle.shared.hud_view_model import HudDisplay, HudViewModel
+from gui.impl.gen.view_models.views.battle.shared.hud_view_model import HudViewModel
 from gui.impl.pub import WindowImpl
 from gui.impl.pub.view_component import ViewComponent
 from gui.Scaleform.daapi.settings.views import BattleSharedLayoutType
-from gui.shared import events, EVENT_BUS_SCOPE
 from helpers import dependency
 from skeletons.gui.battle_session import IBattleSessionProvider
 if typing.TYPE_CHECKING:
@@ -21,27 +20,23 @@ class RandomHUDWindow(WindowImpl):
         return
 
 
-class RandomHUDView(ViewComponent[HudViewModel]):
+class _RandomHUDBaseView(ViewComponent[HudViewModel]):
     __sessionProvider = dependency.descriptor(IBattleSessionProvider)
 
     def __init__(self, *args, **kwargs):
-        super(RandomHUDView, self).__init__(R.views.mono.battle_hud.main(), model=HudViewModel, *args, **kwargs)
+        super(_RandomHUDBaseView, self).__init__(R.views.mono.battle_hud.main(), model=HudViewModel, *args, **kwargs)
         return
 
     @property
     def viewModel(self):
-        return super(RandomHUDView, self).getViewModel()
+        return super(_RandomHUDBaseView, self).getViewModel()
 
     def _getChildComponents(self):
         return (
-         R.aliases.battle.shared.vehicle_mechanics(),
-         R.aliases.battle.shared.crosshair_state(),
-         R.aliases.battle.shared.gun_state())
-
-    def _getListeners(self):
-        return (
-         (
-          events.GameEvent.GUI_VISIBILITY, self.__onGuiVisibility, EVENT_BUS_SCOPE.BATTLE),)
+         R.aliases.battle.shared.hud_state(),
+         R.aliases.battle.shared.player(),
+         R.aliases.battle.shared.vehicle_state(),
+         R.aliases.battle.shared.camera_state())
 
     def _getEvents(self):
         return (
@@ -50,10 +45,15 @@ class RandomHUDView(ViewComponent[HudViewModel]):
 
     def __onBattleSessionStop(self):
         self._removeChildren()
+        if self.__sessionProvider.isReplayPlaying:
+            self.destroyWindow()
         return
 
-    def __onGuiVisibility(self, event):
-        visible = event.ctx[b'visible']
-        with self.viewModel.transaction() as model:
-            model.setDisplay(HudDisplay.ALL if visible else HudDisplay.NONE)
-        return
+
+class RandomHUDView(_RandomHUDBaseView):
+
+    def _getChildComponents(self):
+        return super(RandomHUDView, self)._getChildComponents() + (
+         R.aliases.battle.shared.vehicle_mechanics(),
+         R.aliases.battle.shared.crosshair_state(),
+         R.aliases.battle.shared.gun_state())

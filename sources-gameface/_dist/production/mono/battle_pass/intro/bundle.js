@@ -2,41 +2,41 @@ import { r as e } from "../chunks/rolldown-runtime.js";
 import {
   $r as s,
   Er as t,
-  Et as a,
-  Fn as n,
-  Fr as l,
+  Fn as a,
+  Fr as n,
   Jn as r,
-  Ln as o,
-  Rr as d,
-  Tt as i,
-  Xn as c,
-  Xr as _,
-  Yn as u,
-  Yr as m,
-  Zn as b,
-  Zt as p,
-  _n as f,
-  ci as h,
-  di as C,
-  fn as v,
-  gn as x,
-  ir as j,
-  oi as g,
+  Ln as l,
+  Rr as o,
+  Xn as i,
+  Xr as d,
+  Yn as c,
+  Yr as _,
+  Zn as u,
+  _n as m,
+  ci as b,
+  cn as p,
+  di as f,
+  fn as h,
+  gn as C,
+  in as v,
+  ir as x,
+  oi as j,
+  on as g,
   pn as k,
-  tn as S,
-  wt as N,
+  rn as S,
+  sn as N,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
 import { h as w } from "../chunks/vendor.js";
-var y = e(h(), 1),
-  E = "Bullets_212d5391",
-  I = "Bullets_bullet_ba77929c",
+var y = e(b(), 1),
+  I = "Bullets_212d5391",
+  E = "Bullets_bullet_ba77929c",
   W = "Bullets_bullet__active_abbe1a09",
-  B = u();
+  B = c();
 function O({ count: e, current: s, className: t }) {
   return (0, B.jsx)("div", {
-    className: g(E, t),
-    children: j(e, (e) => (0, B.jsx)("div", { className: g(I, e + 1 === s && W) }, e)),
+    className: j(I, t),
+    children: x(e, (e) => (0, B.jsx)("div", { className: j(E, e + 1 === s && W) }, e)),
   });
 }
 var $ = {
@@ -57,29 +57,29 @@ var $ = {
   L = ({ children: e, currentSlide: s }) => {
     const t = (0, y.useRef)(null),
       { breakpoint: a } = r(),
-      n = a.weight < b.medium.weight,
+      n = a.weight < u.medium.weight,
       l = e,
-      [o, d] = (0, y.useState)(0),
-      i = () => {
+      [o, i] = (0, y.useState)(0),
+      d = () => {
         if (!t.current) return;
         const e = viewEnv.getScale();
-        d(t.current.offsetWidth / e);
+        i(t.current.offsetWidth / e);
       };
     return (
       (0, y.useLayoutEffect)(() => {
-        i();
+        d();
       }, []),
       (0, y.useEffect)(
         () => (
-          window.addEventListener("resize", i),
+          window.addEventListener("resize", d),
           () => {
-            window.removeEventListener("resize", i);
+            window.removeEventListener("resize", d);
           }
         ),
         [],
       ),
       (0, B.jsx)("div", {
-        className: g($.base, n && $.base__large),
+        className: j($.base, n && $.base__large),
         children: (0, B.jsx)("div", {
           className: $.trackWrapper,
           ref: t,
@@ -90,7 +90,7 @@ var $ = {
               (0, B.jsx)(
                 "div",
                 {
-                  className: g($.slide, n && $.slide__large, t + 1 === s && $.slide__active),
+                  className: j($.slide, n && $.slide__large, t + 1 === s && $.slide__active),
                   style: { width: `${o}rem` },
                   children: e,
                 },
@@ -143,39 +143,39 @@ var $ = {
     fadeOut: "Content_fadeOut_da09528a",
     fadeIn: "Content_fadeIn_da09528a",
   },
-  T = C.resolve("images"),
-  X = C.resolve("strings"),
-  A = ({ slides: e, onClose: s }) => {
-    const [t, n] = (0, y.useState)(1),
-      d = 1 === t,
-      u = t === e.length,
-      m = e.length <= 1,
-      { breakpoint: b } = r(),
-      f = b.height <= c.Small ? i.small : i.medium,
-      h = T.readOrEmpty("battlePass.backgrounds.common", "silent"),
-      C = (0, y.useCallback)(
+  X = f.resolve("images"),
+  A = f.resolve("strings"),
+  T = ({ slides: e, onClose: s }) => {
+    const [t, a] = (0, y.useState)(1),
+      o = 1 === t,
+      c = t === e.length,
+      _ = e.length <= 1,
+      { breakpoint: u } = r(),
+      m = u.height <= i.Small ? g.small : g.medium,
+      b = X.readOrEmpty("battlePass.backgrounds.common", "silent"),
+      f = (0, y.useCallback)(
         function () {
-          d || (n(t - 1), _.sound(R.sounds.play()), _.sound(R.sounds.bp_glide_01()));
+          o || (a(t - 1), d.sound(R.sounds.play()), d.sound(R.sounds.bp_glide_01()));
         },
-        [d, t],
+        [o, t],
       ),
-      v = (0, y.useCallback)(
+      h = (0, y.useCallback)(
         function () {
-          u || (n(t + 1), _.sound(R.sounds.play()), _.sound(R.sounds.bp_glide_01()));
+          c || (a(t + 1), d.sound(R.sounds.play()), d.sound(R.sounds.bp_glide_01()));
         },
-        [u, t],
+        [c, t],
       ),
-      x = () => _.sound(R.sounds.highlight());
+      C = () => d.sound(R.sounds.highlight());
     return (
-      o(l.ARROW_LEFT, C),
-      o(l.ARROW_RIGHT, v),
+      l(n.ARROW_LEFT, f),
+      l(n.ARROW_RIGHT, h),
       (0, B.jsxs)("div", {
         className: z.base,
-        style: { backgroundImage: `url(${h})` },
+        style: { backgroundImage: `url(${b})` },
         children: [
           (0, B.jsxs)(B.Fragment, {
             children: [
-              (0, B.jsx)("div", { className: z.bg, style: { backgroundImage: `url(${h})` } }),
+              (0, B.jsx)("div", { className: z.bg, style: { backgroundImage: `url(${b})` } }),
               (0, B.jsx)("div", { className: z.shadow }),
             ],
           }),
@@ -183,22 +183,22 @@ var $ = {
           (0, B.jsxs)("div", {
             className: z.content,
             children: [
-              !m &&
-                (0, B.jsx)(N, {
-                  theme: a.secondary,
-                  onClick: C,
-                  onMouseEnter: x,
-                  className: g(z.sliderControl, z.sliderControl__prev),
-                  disabled: d,
+              !_ &&
+                (0, B.jsx)(v, {
+                  theme: N.secondary,
+                  onClick: f,
+                  onMouseEnter: C,
+                  className: j(z.sliderControl, z.sliderControl__prev),
+                  disabled: o,
                   children: (0, B.jsx)("div", { className: z.prev }),
                 }),
-              !m &&
-                (0, B.jsx)(N, {
-                  theme: a.secondary,
-                  onClick: v,
-                  onMouseEnter: x,
-                  className: g(z.sliderControl, z.sliderControl__next),
-                  disabled: u,
+              !_ &&
+                (0, B.jsx)(v, {
+                  theme: N.secondary,
+                  onClick: h,
+                  onMouseEnter: C,
+                  className: j(z.sliderControl, z.sliderControl__next),
+                  disabled: c,
                   children: (0, B.jsx)("div", { className: z.next }),
                 }),
               (0, B.jsx)(L, {
@@ -207,9 +207,9 @@ var $ = {
                   (0, B.jsx)(
                     U,
                     {
-                      icon: T.readOrEmpty(`battlePass.intro.${e}`),
-                      title: X.readOrEmpty(`battle_pass.intro.${e}.title`),
-                      descr: X.readOrEmpty(`battle_pass.intro.${e}.text`),
+                      icon: X.readOrEmpty(`battlePass.intro.${e}`),
+                      title: A.readOrEmpty(`battle_pass.intro.${e}.title`),
+                      descr: A.readOrEmpty(`battle_pass.intro.${e}.text`),
                     },
                     s,
                   ),
@@ -220,14 +220,14 @@ var $ = {
                 children: [
                   (0, B.jsx)("div", {
                     className: z.buttonWrapper,
-                    children: (0, B.jsx)(N, {
-                      theme: a.primary,
-                      size: f,
+                    children: (0, B.jsx)(v, {
+                      theme: N.primary,
+                      size: m,
                       className: z.actionButton,
-                      onClick: u ? s : v,
-                      children: u
-                        ? X.readOrEmpty("battle_pass.intro.affirmative.button")
-                        : X.readOrEmpty("battle_pass.intro.next.button"),
+                      onClick: c ? s : h,
+                      children: c
+                        ? A.readOrEmpty("battle_pass.intro.affirmative.button")
+                        : A.readOrEmpty("battle_pass.intro.next.button"),
                     }),
                   }),
                   (0, B.jsx)(O, { count: e.length, current: t, className: z.bullets }),
@@ -239,22 +239,22 @@ var $ = {
       })
     );
   },
-  [Y, Z] = f()(
+  [Y, q] = m()(
     ({ observableModel: e }) => {
       const s = { root: e.object(), slides: e.array("slides") },
-        a = x(() => t(s.slides.get(), (e) => e), { equals: d });
+        a = C(() => t(s.slides.get(), (e) => e), { equals: o });
       return { ...s, computes: { getSlides: a } };
     },
     ({ externalModel: e }) => ({}),
   ),
-  q = w(() => {
-    const { model: e } = Z(),
+  G = w(() => {
+    const { model: e } = q(),
       s = e.computes.getSlides();
-    return (n(() => m.close()), (0, B.jsx)(A, { slides: s, onClose: m.close }));
+    return (a(() => _.close()), (0, B.jsx)(T, { slides: s, onClose: _.close }));
   });
-v(
+h(
   new k()
     .add(S)
     .addWithProps(Y, {})
-    .render((0, B.jsx)(q, {})),
+    .render((0, B.jsx)(G, {})),
 );

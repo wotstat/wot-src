@@ -1,76 +1,76 @@
 import { r as e } from "./rolldown-runtime.js";
 import {
-  $ as t,
-  $n as a,
-  Bt as s,
-  C as r,
-  Cn as n,
-  E as i,
-  Fn as o,
-  Gt as c,
-  In as l,
-  It as d,
-  J as _,
-  Jn as u,
-  K as m,
-  Kt as h,
-  Nt as f,
-  On as b,
-  Pn as p,
-  Q as g,
-  Qn as v,
-  Qt as y,
-  S as x,
-  Un as N,
-  Ut as j,
-  Vt as w,
-  Xn as k,
-  Xt as P,
-  Y as E,
-  Yn as $,
-  Yt as B,
-  Zt as D,
-  _n as I,
-  at as C,
-  b as S,
-  cn as M,
-  ct as T,
-  d as A,
-  en as F,
-  et as z,
-  f as L,
-  fn as O,
-  gn as H,
-  h as G,
-  hn as V,
-  in as W,
-  jn as Q,
-  jt as q,
-  kn as U,
-  ln as X,
-  m as Z,
-  mn as Y,
-  nn as J,
-  nt as K,
-  ot as ee,
-  p as te,
-  pn as ae,
-  rn as se,
-  sn as re,
-  tt as ne,
-  u as ie,
-  vn as oe,
-  w as ce,
-  x as le,
-  xn as de,
-  yn as _e,
+  $n as t,
+  $t as a,
+  Bn as s,
+  Bt as r,
+  C as n,
+  Cn as i,
+  Dn as o,
+  E as c,
+  Fn as l,
+  Ft as d,
+  Gt as _,
+  Lt as u,
+  Mn as m,
+  Nn as h,
+  Q as f,
+  Qn as b,
+  Rn as p,
+  S as g,
+  Sn as v,
+  Tn as y,
+  Wt as x,
+  Xt as N,
+  Y as j,
+  Yt as w,
+  Z as k,
+  _n as P,
+  at as E,
+  b as B,
+  bn as $,
+  cn as D,
+  ct as C,
+  d as I,
+  dn as S,
+  en as M,
+  er as T,
+  f as A,
+  fn as F,
+  gn as z,
+  h as L,
+  ht as O,
+  in as H,
+  it as G,
+  lt as W,
+  m as V,
+  nn as q,
+  nr as Q,
+  nt as U,
+  on as X,
+  p as Z,
+  pn as Y,
+  qn as J,
+  qt as K,
+  rr as ee,
+  rt as te,
+  sn as ae,
+  tn as se,
+  tt as re,
+  u as ne,
+  vn as ie,
+  w as oe,
+  x as ce,
+  xn as le,
+  yn as de,
+  zn as _e,
 } from "./lib.js";
 import { n as ue, t as me } from "./node_model.js";
-var he = e(k()),
-  fe = M(),
-  [be, pe] = f()(
+var he = e(T()),
+  fe = e(F()),
+  [be, pe] = u()(
     ({ observableModel: e }) => ({ tree: e.object("tree"), ...e.primitives(["locationId"]) }),
-    l,
+    s,
   ),
   ge = (function (e) {
     return (
@@ -81,14 +81,14 @@ var he = e(k()),
       e
     );
   })({}),
-  [ve, ye] = f()(
+  [ve, ye] = u()(
     ({ observableModel: e }) => {
       const t = {
           ...e.primitives(["prestigeState"]),
           prestigeEmblem: e.object("prestigeEmblem"),
           rewards: e.transform(
             (e) =>
-              b(
+              m(
                 e,
                 ({
                   level: e,
@@ -113,36 +113,36 @@ var he = e(k()),
             "rewards",
           ),
         },
-        a = q.shallow(() => !Q(t.rewards.get(), (e) => e.state !== ge.Achieved));
+        a = d.shallow(() => !l(t.rewards.get(), (e) => e.state !== ge.Achieved));
       return { ...t, computes: { allResearched: a } };
     },
     ({ externalModel: e }) => ({
       openSelectedPreview: e.createCallback((e) => ({ level: e }), "onPreview"),
     }),
   ),
-  xe = new v(window),
+  xe = new Q(window),
   Ne = (e, t) => {
     const { name: a, icon: s } = e,
-      r = te(e, t);
+      r = Z(e, t);
     if (!xe.has(r))
       switch (a) {
         case "attachment":
-          return te({ name: a, icon: "attachment" }, t);
+          return Z({ name: a, icon: "attachment" }, t);
         case "customizations":
-          return te({ name: a, icon: "style" }, t);
+          return Z({ name: a, icon: "style" }, t);
       }
     return r;
   };
-function je({ subtitle: e, rarity: t, ...s }) {
-  const r = a.resolve("strings");
+function je({ subtitle: e, rarity: t, ...a }) {
+  const s = ee.resolve("strings");
   return (0, fe.jsx)("div", {
-    ...s,
+    ...a,
     children: t
-      ? (0, fe.jsx)(ee, {
-          text: r.readOrEmpty("veh_skill_tree.rewardScreen.rewardName"),
+      ? (0, fe.jsx)(W, {
+          text: s.readOrEmpty("veh_skill_tree.rewardScreen.rewardName"),
           upgradeLegacy: !0,
           params: {
-            rarity: r.readOrEmpty(`vehicle_customization.customization.rarity.${t}`),
+            rarity: s.readOrEmpty(`vehicle_customization.customization.rarity.${t}`),
             rewardName: e,
           },
         })
@@ -156,12 +156,12 @@ var we = {
     base__progress: "Emblem_base__progress_347071b5",
     level: "Emblem_level_23acdd81",
   },
-  ke = function ({ level: e, state: t }) {
-    const s = w({
-      body: a.resolve("strings").readOrEmpty("veh_skill_tree.vanity.reward.level.tooltip"),
+  ke = function ({ level: e, state: a }) {
+    const s = _({
+      body: ee.resolve("strings").readOrEmpty("veh_skill_tree.vanity.reward.level.tooltip"),
     });
     return (0, fe.jsx)("div", {
-      className: $(we.base, we[`base__${t}`]),
+      className: t(we.base, we[`base__${a}`]),
       ...s,
       children: (0, fe.jsx)("div", { className: we.level, children: e }),
     });
@@ -183,35 +183,35 @@ var we = {
     achieved__show: "Award_achieved__show_f4eff0f6",
     check: "Award_check_13a829f3",
   },
-  Ee = T(function ({
+  Ee = O(function ({
     name: e,
-    icon: t,
-    level: a,
-    title: s,
-    subtitle: r,
-    state: n,
-    hasPreview: i,
-    rarity: o,
+    icon: a,
+    level: s,
+    title: n,
+    subtitle: i,
+    state: o,
+    hasPreview: c,
+    rarity: l,
   }) {
-    const { controls: c } = ye(),
-      l = d(),
-      _ = W(
-        { size: Z.S232x174, statTrackerSize: Z.S180x135 },
+    const { controls: d } = ye(),
+      _ = r(),
+      u = D(
+        { size: V.S232x174, statTrackerSize: V.S180x135 },
         {
-          medium: { size: Z.S296x222, statTrackerSize: Z.S232x174 },
-          large: { size: Z.S400x300, statTrackerSize: Z.S296x222 },
+          medium: { size: V.S296x222, statTrackerSize: V.S232x174 },
+          large: { size: V.S400x300, statTrackerSize: V.S296x222 },
         },
       ),
-      u = "statTracker" === e ? _.statTrackerSize : _.size,
-      m = {
+      m = "statTracker" === e ? u.statTrackerSize : u.size,
+      h = {
         contentId: R.views.mono.vehicle_hub.tooltips.prestige_reward_tooltip("resId"),
-        args: { level: a },
+        args: { level: s },
       };
     return (0, fe.jsxs)("div", {
-      className: $(Pe.base, Pe[`base__${n}`]),
+      className: t(Pe.base, Pe[`base__${o}`]),
       children: [
-        n === ge.Progress &&
-          (0, fe.jsx)(K, {
+        o === ge.Progress &&
+          (0, fe.jsx)(E, {
             path: "skillTree.prestige.rays.small.rays",
             width: 320,
             height: 474,
@@ -223,41 +223,41 @@ var we = {
           }),
         (0, fe.jsx)("div", {
           className: Pe.emblem,
-          children: (0, fe.jsx)(ke, { level: a, state: n }),
+          children: (0, fe.jsx)(ke, { level: s, state: o }),
         }),
         (0, fe.jsx)("div", {
           className: Pe.reward,
-          children: (0, fe.jsx)(L, {
-            image: Ne({ name: e, icon: t }, u),
-            name: t,
-            size: u,
+          children: (0, fe.jsx)(A, {
+            image: Ne({ name: e, icon: a }, m),
+            name: a,
+            size: m,
             classNames: { image: Pe.image, overlay: Pe.overlay },
-            tooltipArgs: m,
-            special: "attachment" === e ? o : void 0,
+            tooltipArgs: h,
+            special: "attachment" === e ? l : void 0,
           }),
         }),
         (0, fe.jsx)("div", {
-          className: $(Pe.container, i && Pe.container__show),
+          className: t(Pe.container, c && Pe.container__show),
           children: (0, fe.jsx)("div", {
             className: Pe.preview,
             onClick: () =>
               (function (e) {
-                (c.openSelectedPreview(e), l.play("click", { target: "select" }));
-              })(a),
+                (d.openSelectedPreview(e), _.play("click", { target: "select" }));
+              })(s),
             onMouseEnter: function () {
-              l.play("mouse-enter", { target: "Award" });
+              _.play("mouse-enter", { target: "Award" });
             },
           }),
         }),
         (0, fe.jsxs)("div", {
           className: Pe.textContainer,
           children: [
-            (0, fe.jsx)("div", { className: Pe.rewardName, children: s }),
-            s && r && (0, fe.jsx)(je, { className: Pe.rewardType, subtitle: r, rarity: o }),
+            (0, fe.jsx)("div", { className: Pe.rewardName, children: n }),
+            n && i && (0, fe.jsx)(je, { className: Pe.rewardType, subtitle: i, rarity: l }),
           ],
         }),
         (0, fe.jsx)("div", {
-          className: $(Pe.achieved, n === ge.Achieved && Pe.achieved__show),
+          className: t(Pe.achieved, o === ge.Achieved && Pe.achieved__show),
           children: (0, fe.jsx)("div", { className: Pe.check }),
         }),
       ],
@@ -274,73 +274,73 @@ var we = {
     content__horizontal: "Progression_content__horizontal_4ee67b69",
     horizontalBar: "Progression_horizontalBar_c4246dd9",
   },
-  $e = t("Wrapper", Re.wrapper),
-  Be = t("Element", Re.element),
+  Be = U("Wrapper", Re.wrapper),
+  $e = U("Element", Re.element),
   De = "both",
-  Ie = "left",
-  Ce = "right",
+  Ce = "left",
+  Ie = "right",
   Se = "none";
 function Me({ elements: e }) {
-  const { api: t } = i(),
-    { animationScroll: a, applyScroll: s } = t,
-    n = le(t, ce.horizontal),
-    [o, c] = (0, he.useState)();
+  const { api: a } = c(),
+    { animationScroll: s, applyScroll: r } = a,
+    i = ce(a, oe.horizontal),
+    [o, l] = (0, he.useState)();
   (0, he.useEffect)(
     () =>
-      ae(() => {
-        "idle" === n.type && a.scrollPosition.idle && s(a.scrollPosition.get());
+      P(() => {
+        "idle" === i.type && s.scrollPosition.idle && r(s.scrollPosition.get());
       }),
-    [a.scrollPosition, n, s],
+    [s.scrollPosition, i, r],
   );
-  const l = J((e) => {
-    const s = e?.value.scrollPosition || a.scrollPosition.goal,
-      r = t.getContainerSize() ?? 0,
-      n = t.getWrapperSize() ?? 0,
-      i = t.getBounds()[1];
-    c(n >= r ? Se : s <= 30 ? Ce : s >= i - 30 ? Ie : De);
+  const d = X((e) => {
+    const t = e?.value.scrollPosition || s.scrollPosition.goal,
+      r = a.getContainerSize() ?? 0,
+      n = a.getWrapperSize() ?? 0,
+      i = a.getBounds()[1];
+    l(n >= r ? Se : t <= 30 ? Ie : t >= i - 30 ? Ce : De);
   });
   return (
     he.useLayoutEffect(() => {
       function e() {
-        ae(() => {
-          l();
+        P(() => {
+          d();
         });
       }
       return (
         e(),
-        t.events.on("resizeHandled", e),
+        a.events.on("resizeHandled", e),
         () => {
-          t.events.off("resizeHandled", e);
+          a.events.off("resizeHandled", e);
         }
       );
-    }, [t, l]),
+    }, [a, d]),
     (0, he.useEffect)(
       () => (
-        t.events.on("change", l),
+        a.events.on("change", d),
         () => {
-          t.events.off("change", l);
+          a.events.off("change", d);
         }
       ),
-      [t, l],
+      [a, d],
     ),
-    (0, fe.jsxs)($e, {
+    (0, fe.jsxs)(Be, {
       children: [
-        (0, fe.jsx)(x, {
+        (0, fe.jsx)(g, {
           classNames: {
-            wrapper: $(Re.scrollWrapper, Re[`scrollWrapper__${o}`]),
-            content: $(Re.content, Re.content__horizontal),
+            wrapper: t(Re.scrollWrapper, Re[`scrollWrapper__${o}`]),
+            content: t(Re.content, Re.content__horizontal),
           },
-          children: b(e, (e, t) => (0, fe.jsx)(Be, { children: e }, t)),
+          children: m(e, (e, t) => (0, fe.jsx)($e, { children: e }, t)),
         }),
-        (0, fe.jsx)(r, { classNames: { base: Re.horizontalBar } }),
+        (0, fe.jsx)(n, { classNames: { base: Re.horizontalBar } }),
       ],
     })
   );
 }
-var Te = T(function () {
+var Te = O(function () {
     const { model: e } = ye(),
       t = e.rewards.get();
-    return (0, fe.jsx)(S, {
+    return (0, fe.jsx)(B, {
       children: (0, fe.jsx)(Me, { elements: t.map((e) => (0, fe.jsx)(Ee, { ...e }, e.level)) }),
     });
   }),
@@ -357,22 +357,22 @@ var Te = T(function () {
     emblem: "Vanity_emblem_bbc7150",
     disabledEmblem: "Vanity_disabledEmblem_a6f7bbca",
   },
-  ze = T(function () {
+  ze = O(function () {
     const { model: e } = ye(),
-      t = a.resolve("strings"),
+      a = ee.resolve("strings"),
       s = e.rewards.get().length > 0 && e.computes.allResearched(),
       r = e.prestigeEmblem.get(),
       n = e.prestigeState.get() ? e.prestigeState.get() : Ae.Disabled,
       i = s
-        ? t.readOrEmpty("veh_skill_tree.vanity.completed.subtitle")
-        : t.readOrEmpty(`veh_skill_tree.vanity.${n}.subtitle`),
-      o = w({ body: t.readOrEmpty(`veh_skill_tree.vanity.${n}.tooltip`) }),
-      c = W({ size: A.sizes.sm }, { medium: { size: A.sizes.md } });
+        ? a.readOrEmpty("veh_skill_tree.vanity.completed.subtitle")
+        : a.readOrEmpty(`veh_skill_tree.vanity.${n}.subtitle`),
+      o = _({ body: a.readOrEmpty(`veh_skill_tree.vanity.${n}.tooltip`) }),
+      c = D({ size: I.sizes.sm }, { medium: { size: I.sizes.md } });
     return (0, fe.jsxs)("div", {
-      className: $(Fe.base, Fe[`base__${n}`], s && Fe.base__completed),
+      className: t(Fe.base, Fe[`base__${n}`], s && Fe.base__completed),
       children: [
         s &&
-          (0, fe.jsx)(K, {
+          (0, fe.jsx)(E, {
             path: "skillTree.prestige.vanity_bg.small.vanity_bg",
             width: 450,
             height: 120,
@@ -390,7 +390,7 @@ var Te = T(function () {
           children: [
             (0, fe.jsx)("div", {
               className: Fe.title,
-              children: t.readOrEmpty("veh_skill_tree.vanity.title"),
+              children: a.readOrEmpty("veh_skill_tree.vanity.title"),
             }),
             (0, fe.jsx)("div", { className: Fe.subtitle, children: i }),
           ],
@@ -401,7 +401,7 @@ var Te = T(function () {
           children:
             n === Ae.Disabled
               ? (0, fe.jsx)("div", { className: Fe.disabledEmblem })
-              : (0, fe.jsx)(A, {
+              : (0, fe.jsx)(I, {
                   level: r.level,
                   grade: r.grade ?? 1,
                   type: r.type ?? "prestige",
@@ -435,10 +435,10 @@ var He = (function (e) {
     );
   })({}),
   Ge = ["right", "left"],
-  Ve = { right: "x", left: "x", bottom: "y", top: "y" },
-  We = { x: "x", y: "y" },
-  Qe = { right: "left", left: "right", top: "bottom", bottom: "top" };
-function qe(e, t) {
+  We = { right: "x", left: "x", bottom: "y", top: "y" },
+  Ve = { x: "x", y: "y" },
+  qe = { right: "left", left: "right", top: "bottom", bottom: "top" };
+function Qe(e, t) {
   return `${e}To${t[0]?.toUpperCase() + t.slice(1)}`;
 }
 function Ue(e, t) {
@@ -448,7 +448,7 @@ function Ue(e, t) {
         r = t.find((e) => e.id === a)?.status;
       return (
         (s && r) ||
-          O.log(
+          z.log(
             void 0 !== s || void 0 !== r,
             "getStatusesFromNode didnt find firstStatus or secondStatus",
           ),
@@ -487,7 +487,7 @@ function Ze(e, t) {
       const r = s[a - 1],
         n = e[r.id];
       return (
-        O(void 0 !== n, "prevPerk was not added to animationQueues"),
+        z(void 0 !== n, "prevPerk was not added to animationQueues"),
         t.x === r.x ? (e[t.id] = n) : (e[t.id] = n + 1),
         e
       );
@@ -531,14 +531,14 @@ var et = class {
           const [t, a, s] = e.split(/(?=[A-Z])/).map((e) => e.toLowerCase());
           return (
             (t && s) ||
-              O.log(
+              z.log(
                 void 0 !== t || void 0 !== s,
                 "parseLineDirection didnt find startPoint and endPoint",
               ),
             { startPoint: t, endPoint: s }
           );
         })(e),
-        r = U(this.nodes, (e, a, s) => (a.id === t && ((e.node = a), (e.position = s)), e), {});
+        r = h(this.nodes, (e, a, s) => (a.id === t && ((e.node = a), (e.position = s)), e), {});
       if (!r.node) throw new Error(`Node with id ${t} not found`);
       const { node: n, position: i } = r;
       return {
@@ -551,13 +551,13 @@ var et = class {
         const r = e.reduce(
           (e, r) => (
             this.validateNodeByAxis(r, a, s, t) &&
-              e.push({ id: r.targetNodeId, lineType: qe(Qe[r.endPoint], r.endPoint) }),
+              e.push({ id: r.targetNodeId, lineType: Qe(qe[r.endPoint], r.endPoint) }),
             e
           ),
           [],
         );
         return t.length > 1 && s > 0
-          ? [...r, { id: t[s - 1].id, lineType: qe(Qe[this.axisDirection], this.axisDirection) }]
+          ? [...r, { id: t[s - 1].id, lineType: Qe(qe[this.axisDirection], this.axisDirection) }]
           : r;
       });
     }
@@ -571,7 +571,7 @@ var et = class {
       const t = new Map(),
         a = new Map();
       return (
-        n(e, ({ lineType: e, id: s }) => {
+        o(e, ({ lineType: e, id: s }) => {
           const { startPoint: r, matchItem: n } = this.extractNodeConnectionInfo(e, s);
           a.has(r) ? (a.get(r).push(n), t.set(r, a.get(r))) : a.set(r, [n]);
         }),
@@ -582,7 +582,7 @@ var et = class {
       return a.reduce(
         (r, n, i) => (
           0 === i && s && r.push(...Xe(a, n.targetNodeId, this.paths[n.position])),
-          n[e ? We.x : We.y] >= t && r.push(...Xe(a, n.targetNodeId, this.paths[n.position])),
+          n[e ? Ve.x : Ve.y] >= t && r.push(...Xe(a, n.targetNodeId, this.paths[n.position])),
           r
         ),
         [],
@@ -591,12 +591,12 @@ var et = class {
     createNodes(e, t) {
       const a = [t, ...e],
         s = Ge.includes(this.axisDirection),
-        r = s ? We.x : We.y,
+        r = s ? Ve.x : Ve.y,
         n = s ? t.y : t.x,
         i = (function (e, t, a) {
-          const s = t === We.x ? We.y : We.x;
+          const s = t === Ve.x ? Ve.y : Ve.x;
           return e.reduce((e, r) => (r[s] !== a && e.push(r[t]), e), []);
-        })(e, We[r], n),
+        })(e, Ve[r], n),
         o = [...new Set(i)].map((e, t) => {
           const i = 0 === t,
             o = {
@@ -613,16 +613,16 @@ var et = class {
               effectedNodes: this.getEffectedNodes(s, e, a, i),
               vehicleName: "",
             };
-          return ((o[r] = e), (o[s ? We.y : We.x] = n), o);
+          return ((o[r] = e), (o[s ? Ve.y : Ve.x] = n), o);
         });
       (this.ghostNodes.push(...o), this.createPaths(a, o));
     }
     filterPathsByTraversalList(e) {
-      this.paths = U(
+      this.paths = h(
         this.paths,
         (t, a, s) => {
           if (e.find(({ position: e }) => e === s)) {
-            const s = de(a, (t) => !e.some((e) => e.targetNodeId === t.id));
+            const s = y(a, (t) => !e.some((e) => e.targetNodeId === t.id));
             return (t.push(s), t);
           }
           return (t.push(a), t);
@@ -644,12 +644,12 @@ var et = class {
     validateNodeByAxis(e, t, a, s) {
       const r = s.length;
       if (1 === r) return !0;
-      const n = Ve[this.axisDirection];
+      const n = We[this.axisDirection];
       return a > 0 && a < r - 1 ? t[n] === e[n] : a === r - 1 ? e[n] >= t[n] : t[n] >= e[n];
     }
   },
   tt = [He.IN_BATTLE, He.IN_FORMATION, He.NEEDS_REPAIR],
-  [at, st] = f()(
+  [at, st] = u()(
     ({ observableModel: e, cleanup: t }) => {
       const a = {
           ...e.primitives(["rootNodeId", "rootNodeUiId", "lockedTree", "researchAvailability"]),
@@ -657,7 +657,7 @@ var et = class {
           finalPerk: e.transform(
             (e) =>
               (function (e) {
-                return U(
+                return h(
                   e,
                   (e, { type: t, status: a, id: s }) => (
                     t === ue.Final && ((e.id = s), (e.researched = a === me.Researched)),
@@ -672,33 +672,33 @@ var et = class {
         s = {
           currentNodes: e.arrayClone("nodes"),
           paths: e.arrayClone("paths"),
-          newNodes: I.box([]),
-          transformedPaths: I.box([]),
+          newNodes: le.box([]),
+          transformedPaths: le.box([]),
         },
-        r = q.shallow(() => (0 === s.newNodes.get().length ? s.currentNodes.get() : n())),
-        n = q.shallow(() => {
+        r = d.shallow(() => (0 === s.newNodes.get().length ? s.currentNodes.get() : n())),
+        n = d.shallow(() => {
           const e = s.currentNodes.get(),
             t = s.newNodes.get().map(({ effectedNodes: t, ...a }) => ({ ...a, status: Ue(t, e) }));
           return [...s.currentNodes.get(), ...t];
         }),
-        i = q.shallow(() => s.transformedPaths.get().map((e) => e.map((e) => ({ ...e })))),
-        o = q.shallow(() => ({
-          researched: U(
+        i = d.shallow(() => s.transformedPaths.get().map((e) => e.map((e) => ({ ...e })))),
+        o = d.shallow(() => ({
+          researched: h(
             s.currentNodes.get(),
             (e, t) => (t.status === me.Researched && t.type !== ue.Final && e++, e),
             0,
           ),
           total: s.currentNodes.get().length - 1,
         })),
-        c = q.primitive((e) => {
+        c = d.primitive((e) => {
           const t = a.researchedPerks.get();
           return t.includes(e) ? t.length : 0;
         }),
-        l = Y((e, t) => {
+        l = ie((e, t) => {
           (s.newNodes.set(e), s.transformedPaths.set(t));
         });
       t(
-        oe(
+        v(
           () => s.paths.get(),
           () => {
             const e = s.paths.get(),
@@ -708,10 +708,10 @@ var et = class {
             }),
               l(t.newNodes, t.updatedPaths));
           },
-          { equals: H.structural, fireImmediately: !0 },
+          { equals: $.structural, fireImmediately: !0 },
         ),
       );
-      const d = q.structural((e) => {
+      const _ = d.structural((e) => {
           const t = s.newNodes.get(),
             r = s.currentNodes.get(),
             n = a.finalPerk.get().id;
@@ -719,16 +719,16 @@ var et = class {
             ? { finalPerkId: n, animationQueue: Je(Ze(r, e), t) }
             : { finalPerkId: n, animationQueue: Je(Ye(e), t) };
         }),
-        _ = q.primitive(() => tt.includes(a.researchAvailability.get()));
+        u = d.primitive(() => tt.includes(a.researchAvailability.get()));
       return {
         ...a,
         computes: {
           perksInfo: o,
           nodes: r,
           paths: i,
-          animationQueueInfo: d,
+          animationQueueInfo: _,
           amountResearchedPerks: c,
-          lockedVehicle: _,
+          lockedVehicle: u,
         },
       };
     },
@@ -740,11 +740,11 @@ var et = class {
       ),
     }),
   ),
-  rt = e(G()),
+  rt = e(L()),
   nt = "EntryPointLine_f5426a98",
   it = "EntryPointLine_lock_e27404c6",
   ot = "EntryPointLine_base__locked_d883e9db",
-  ct = T(function () {
+  ct = O(function () {
     const { model: e } = st();
     return (0, fe.jsx)("div", {
       className: (0, rt.default)(nt, !e.finalPerk.get().researched && ot),
@@ -758,41 +758,41 @@ var et = class {
     extraLarge: { width: 1733, height: 960, cell: 12 },
   },
   dt = {
-    [X.extraSmall]: { cell: lt.small.cell, container: lt.small },
-    [X.small]: { cell: lt.small.cell, container: lt.small },
-    [X.medium]: { cell: lt.medium.cell, container: lt.medium },
-    [X.large]: { cell: lt.large.cell, container: lt.large },
-    [X.extraLarge]: { cell: lt.extraLarge.cell, container: lt.extraLarge },
+    [Y.extraSmall]: { cell: lt.small.cell, container: lt.small },
+    [Y.small]: { cell: lt.small.cell, container: lt.small },
+    [Y.medium]: { cell: lt.medium.cell, container: lt.medium },
+    [Y.large]: { cell: lt.large.cell, container: lt.large },
+    [Y.extraLarge]: { cell: lt.extraLarge.cell, container: lt.extraLarge },
   },
   _t = {
     video: "ResearchedAnimation_video_a2258a9e",
     video__major: "ResearchedAnimation_video__major_6660d527",
     video__final: "ResearchedAnimation_video__final_d43c2114",
   },
-  ut = a.resolve("videos");
+  ut = ee.resolve("videos");
 function mt(e) {
   return e.charAt(0).toUpperCase() + e.slice(1);
 }
-var ht = T(function ({ type: e, runAnimation: t, id: a }) {
-    const { model: s, controls: r } = st(),
-      n = he.useRef(null),
-      i = he.useRef({ soundTarget: "", src: "" }),
-      [o, c] = (0, he.useState)(!1),
-      l = d(),
-      _ = (0, he.useCallback)(
+var ht = O(function ({ type: e, runAnimation: a, id: s }) {
+    const { model: n, controls: i } = st(),
+      o = he.useRef(null),
+      c = he.useRef({ soundTarget: "", src: "" }),
+      [l, d] = (0, he.useState)(!1),
+      _ = r(),
+      u = (0, he.useCallback)(
         (e) => {
           e.currentTime >= e.duration - 1.3 &&
-            c((e) => (!1 === e && r.finalNodeResearchAnimationFinished(), !0));
+            d((e) => (!1 === e && i.finalNodeResearchAnimationFinished(), !0));
         },
-        [r],
+        [i],
       );
     return (
       he.useLayoutEffect(
         () =>
-          V(() => {
-            const t = s.computes.amountResearchedPerks(a);
+          de(() => {
+            const t = n.computes.amountResearchedPerks(s);
             t > 0 &&
-              (i.current = (function (e, t) {
+              (c.current = (function (e, t) {
                 if (e === ue.Final)
                   return {
                     soundTarget: "researchFinalPerk",
@@ -810,24 +810,24 @@ var ht = T(function ({ type: e, runAnimation: t, id: a }) {
                     };
               })(e, t));
           }),
-        [a, s.computes, e],
+        [s, n.computes, e],
       ),
       he.useEffect(() => {
-        const a = n.current;
-        if (a)
+        const t = o.current;
+        if (t)
           return (
-            t &&
-              ((a.domRef.autoplay = !0),
-              a.domRef.load(),
-              l.play("click", { target: i.current.soundTarget }),
-              e === ue.Final && a.onChangeTime(_)),
+            a &&
+              ((t.domRef.autoplay = !0),
+              t.domRef.load(),
+              _.play("click", { target: c.current.soundTarget }),
+              e === ue.Final && t.onChangeTime(u)),
             () => {
-              a.cleanup();
+              t.cleanup();
             }
           );
-      }, [t, l, e, _]),
-      t
-        ? (0, fe.jsx)(ie, { src: i.current.src, className: $(_t.video, _t[`video__${e}`]), ref: n })
+      }, [a, _, e, u]),
+      a
+        ? (0, fe.jsx)(ne, { src: c.current.src, className: t(_t.video, _t[`video__${e}`]), ref: o })
         : null
     );
   }),
@@ -854,19 +854,19 @@ var ht = T(function ({ type: e, runAnimation: t, id: a }) {
   },
   pt = { common: ft, special: ft, ghost: ft, major: bt, final: bt };
 function gt(e) {
-  const t = pt[e.type];
+  const a = pt[e.type];
   return (0, fe.jsxs)("div", {
-    className: $(
-      t.base,
-      t[`base__${e.type}`],
-      t[`base__${e.status}`],
-      e.showHintAnimation && t.base__showHintAnimation,
+    className: t(
+      a.base,
+      a[`base__${e.type}`],
+      a[`base__${e.status}`],
+      e.showHintAnimation && a.base__showHintAnimation,
       e.className,
     ),
     style: { "--transitionDelay": `${e.transitionDelay}ms` },
     children: [
-      (0, fe.jsx)("div", { className: t.researchedBg }),
-      (0, fe.jsx)("div", { className: t.selectedBg }),
+      (0, fe.jsx)("div", { className: a.researchedBg }),
+      (0, fe.jsx)("div", { className: a.selectedBg }),
     ],
   });
 }
@@ -880,7 +880,7 @@ var vt = {
   base__default: "Icon_base__default_55a8ab20",
 };
 function yt({ status: e, iconName: t, className: a, type: s, transitionDelay: r, classNames: n }) {
-  const { folderSize: i } = W(
+  const { folderSize: i } = D(
     { folderSize: "small" },
     { large: { folderSize: "large" }, extraLarge: { folderSize: "large" } },
   );
@@ -906,14 +906,14 @@ var xt = {
   base__default: "Price_base__default_29f8d762",
   icon: "Price_icon_aed4fc8a",
 };
-function Nt({ value: e, status: t, transitionDelay: s, className: r }) {
-  const n = a.resolve("intl");
+function Nt({ value: e, status: a, transitionDelay: s, className: r }) {
+  const n = ee.resolve("intl");
   return (0, fe.jsx)("div", {
-    className: $(xt.base, xt[`base__${t}`], r),
+    className: t(xt.base, xt[`base__${a}`], r),
     style: { "--transitionDelay": `${s}ms` },
-    children: (0, fe.jsx)(m, {
-      type: m.types.tankXP,
-      size: m.sizes.extraSmall,
+    children: (0, fe.jsx)(j, {
+      type: j.types.tankXP,
+      size: j.sizes.extraSmall,
       reverse: !0,
       classNames: { icon: xt.icon },
       children: (0, fe.jsx)("div", {
@@ -938,18 +938,18 @@ var jt = {
   base__notDelay: "Segments_base__notDelay_634cda13",
   base__withDelay: "Segments_base__withDelay_634cda13",
 };
-function wt({ status: e, className: t, classNames: a, type: s, transitionDelay: r }) {
+function wt({ status: e, className: a, classNames: s, type: r, transitionDelay: n }) {
   return (0, fe.jsxs)("div", {
-    className: $(
+    className: t(
       jt.base,
       jt[`base__${e}`],
-      jt[`base__${s}`],
-      jt["base__" + (0 === r ? "notDelay" : "withDelay")],
-      t,
+      jt[`base__${r}`],
+      jt["base__" + (0 === n ? "notDelay" : "withDelay")],
+      a,
     ),
-    style: { "--transitionDelay": `${r}ms` },
+    style: { "--transitionDelay": `${n}ms` },
     children: [
-      (0, fe.jsx)("div", { className: $(jt.circle, a?.circle) }),
+      (0, fe.jsx)("div", { className: t(jt.circle, s?.circle) }),
       (0, fe.jsx)("div", { className: jt.segmentTop }),
       (0, fe.jsx)("div", { className: jt.segmentRight }),
       (0, fe.jsx)("div", { className: jt.segmentBottom }),
@@ -959,40 +959,40 @@ function wt({ status: e, className: t, classNames: a, type: s, transitionDelay: 
 }
 var kt = "Glare_a09df11",
   Pt = "Glare_ed61dd83",
-  Et = a.resolve("images");
+  Et = ee.resolve("images");
 function Rt({
   startCoords: e = -55,
-  endCoords: t = 65,
-  rotation: a = -45,
-  maskPath: s,
-  classNames: r,
-  pointAnimation: n,
-  startAnimation: i,
+  endCoords: s = 65,
+  rotation: r = -45,
+  maskPath: n,
+  classNames: i,
+  pointAnimation: o,
+  startAnimation: c,
 }) {
-  const [o] = D(
+  const [l] = se(
     () => ({
-      from: i ?? { x: `${e}rem`, y: `${e}rem`, rotateZ: `${a}deg`, opacity: 0 },
-      to: n ?? { x: `${t}rem`, y: `${t}rem`, rotateZ: `${a}deg`, opacity: 1 },
+      from: c ?? { x: `${e}rem`, y: `${e}rem`, rotateZ: `${r}deg`, opacity: 0 },
+      to: o ?? { x: `${s}rem`, y: `${s}rem`, rotateZ: `${r}deg`, opacity: 1 },
       delay: 1500,
       loop: !0,
-      config: { duration: 1500, easing: u.easeInQuint },
+      config: { duration: 1500, easing: b.easeInQuint },
     }),
     [],
   );
   return (0, fe.jsx)("div", {
     className: kt,
-    style: { maskImage: `url(${Et.readOrEmpty(s)})` },
-    children: (0, fe.jsx)(B.div, { className: $(Pt, r), style: o }),
+    style: { maskImage: `url(${Et.readOrEmpty(n)})` },
+    children: (0, fe.jsx)(a.div, { className: t(Pt, i), style: l }),
   });
 }
-var $t = "Glare_95e181ec",
-  Bt = "Glare_1be1be9",
+var Bt = "Glare_95e181ec",
+  $t = "Glare_1be1be9",
   Dt = { x: "-55rem", y: "-55rem", rotateZ: "-45deg", opacity: 0 },
-  It = [
+  Ct = [
     { ...Dt, opacity: 1 },
     { opacity: 1, x: "45rem", y: "45rem", rotateZ: "-45deg" },
   ];
-var Ct = "Points_ebbc956c",
+var It = "Points_ebbc956c",
   St = "Points_arrowContainer_2bd78abc",
   Mt = "Points_arrow_cd1850ae",
   Tt = "Points_arrow__top_2e330546",
@@ -1002,40 +1002,40 @@ var Ct = "Points_ebbc956c",
   Lt = "Points_outsideGlow_8ec52358",
   Ot = "Points_insideGlow_ec6f3f05",
   Ht = "Wrapper_3f1ea42a",
-  Gt = B(({ style: e }) =>
-    (0, fe.jsxs)(B.div, {
-      className: Ct,
+  Gt = a(({ style: e }) =>
+    (0, fe.jsxs)(a.div, {
+      className: It,
       style: e,
       children: [
         (0, fe.jsx)("div", { className: Lt }),
         (0, fe.jsxs)("div", {
           className: St,
           children: [
-            (0, fe.jsx)("div", { className: $(Mt, Tt) }),
-            (0, fe.jsx)("div", { className: $(Mt, At) }),
-            (0, fe.jsx)("div", { className: $(Mt, Ft) }),
-            (0, fe.jsx)("div", { className: $(Mt, zt) }),
+            (0, fe.jsx)("div", { className: t(Mt, Tt) }),
+            (0, fe.jsx)("div", { className: t(Mt, At) }),
+            (0, fe.jsx)("div", { className: t(Mt, Ft) }),
+            (0, fe.jsx)("div", { className: t(Mt, zt) }),
           ],
         }),
         (0, fe.jsx)("div", { className: Ot }),
       ],
     }),
   ),
-  Vt = B(function ({ style: e }) {
-    const t = W({ value: "small" }, { large: { value: "large" } });
-    return (0, fe.jsx)(B.div, {
-      className: $t,
+  Wt = a(function ({ style: e }) {
+    const t = D({ value: "small" }, { large: { value: "large" } });
+    return (0, fe.jsx)(a.div, {
+      className: Bt,
       style: e,
       children: (0, fe.jsx)(Rt, {
         maskPath: `skillTree.tree.perks.special.skills.${t.value}.mask`,
-        classNames: Bt,
-        pointAnimation: It,
+        classNames: $t,
+        pointAnimation: Ct,
         startAnimation: Dt,
       }),
     });
   });
-function Wt({ children: e, showHint: t, type: a }) {
-  const s = y(t, {
+function Vt({ children: e, showHint: t, type: a }) {
+  const s = q(t, {
     from: { opacity: 0 },
     enter: { opacity: 1 },
     leave: { opacity: 0 },
@@ -1052,7 +1052,7 @@ function Wt({ children: e, showHint: t, type: a }) {
               case ue.Common:
                 return (0, fe.jsx)(Gt, { style: e });
               case ue.Special:
-                return (0, fe.jsx)(Vt, { style: e });
+                return (0, fe.jsx)(Wt, { style: e });
               default:
                 console.error(`There is no hint for type ${a}`);
             }
@@ -1062,7 +1062,7 @@ function Wt({ children: e, showHint: t, type: a }) {
     ],
   });
 }
-var Qt = {
+var qt = {
     price: "Basic_price_8863ae4e",
     price__root: "Basic_price__root_4ebcb0aa",
     base__enableHover: "Basic_base__enableHover_9a292541",
@@ -1086,8 +1086,8 @@ var Qt = {
     gearContainer: "Basic_gearContainer_e8e416fa",
     gearIcon: "Basic_gearIcon_88a263ef",
   },
-  qt = he.forwardRef(function (e, t) {
-    const a = j({
+  Qt = he.forwardRef(function (e, t) {
+    const a = K({
       contentId: R.views.mono.vehicle_hub.tooltips.perk_tooltip("resId"),
       args: { nodeID: e.id },
     });
@@ -1125,11 +1125,11 @@ var Qt = {
       (0, fe.jsxs)("div", {
         ...a,
         className: (0, rt.default)(
-          Qt.base,
-          Qt[`base__${e.type}`],
-          Qt[`base__${e.status}`],
-          Qt[`base__${e.state}`],
-          e.enableHover && Qt.base__enableHover,
+          qt.base,
+          qt[`base__${e.type}`],
+          qt[`base__${e.status}`],
+          qt[`base__${e.state}`],
+          e.enableHover && qt.base__enableHover,
         ),
         onClick: function () {
           (a.onClick(), e.onClick());
@@ -1144,50 +1144,50 @@ var Qt = {
           "--transitionDelay": `${e.transitionDelay}ms`,
         },
         children: [
-          (0, fe.jsx)(Wt, {
+          (0, fe.jsx)(Vt, {
             showHint: e.showHint,
             type: e.type,
             children: (t) =>
               (0, fe.jsxs)("div", {
-                className: Qt.container,
+                className: qt.container,
                 children: [
-                  (0, fe.jsx)("div", { className: Qt.mainLayer }),
+                  (0, fe.jsx)("div", { className: qt.mainLayer }),
                   (0, fe.jsx)(wt, {
                     type: e.type,
                     status: e.status,
-                    classNames: { circle: Qt.circle },
+                    classNames: { circle: qt.circle },
                     transitionDelay: e.transitionDelay,
                   }),
                   (0, fe.jsx)(gt, {
                     type: e.type,
                     status: e.status,
-                    className: Qt.border,
+                    className: qt.border,
                     transitionDelay: e.transitionDelay,
                     showHintAnimation: t,
                   }),
-                  (0, fe.jsx)("div", { className: Qt.texture }),
+                  (0, fe.jsx)("div", { className: qt.texture }),
                   (0, fe.jsx)(yt, {
                     iconName: e.iconName,
                     status: e.status,
-                    className: Qt.iconBase,
+                    className: qt.iconBase,
                     type: e.type,
-                    classNames: { icon: Qt.icon },
+                    classNames: { icon: qt.icon },
                     transitionDelay: e.transitionDelay,
                   }),
                 ],
               }),
           }),
-          e.root && (0, fe.jsx)("div", { className: Qt.blurCircle }),
-          (0, fe.jsx)("div", { className: Qt.glow }),
+          e.root && (0, fe.jsx)("div", { className: qt.blurCircle }),
+          (0, fe.jsx)("div", { className: qt.glow }),
           e.showGear &&
             (0, fe.jsx)("div", {
-              className: Qt.gearContainer,
+              className: qt.gearContainer,
               ref: r,
-              children: (0, fe.jsx)("div", { className: Qt.gearIcon }),
+              children: (0, fe.jsx)("div", { className: qt.gearIcon }),
             }),
           (0, fe.jsx)(Nt, {
             value: e.price,
-            className: (0, rt.default)(Qt.price, e.root && Qt.price__root),
+            className: (0, rt.default)(qt.price, e.root && qt.price__root),
             status: e.status,
             transitionDelay: e.transitionDelay,
           }),
@@ -1206,11 +1206,11 @@ var Qt = {
     base__researched: "Ghost_base__researched_eea20f5",
     base__animateResearched: "Ghost_base__animateResearched_a7c4bb12",
   },
-  Xt = (0, he.forwardRef)(function ({ x: e, y: t, status: a }, s) {
+  Xt = (0, he.forwardRef)(function ({ x: e, y: a, status: s }, r) {
     return (0, fe.jsx)("div", {
-      className: $(Ut.base, Ut[`base__${a}`]),
-      style: { "--x": `${e}rem`, "--y": `${t}rem` },
-      ref: s,
+      className: t(Ut.base, Ut[`base__${s}`]),
+      style: { "--x": `${e}rem`, "--y": `${a}rem` },
+      ref: r,
     });
   }),
   Zt = 2500,
@@ -1238,36 +1238,36 @@ var Kt = {
     draftTexture: "FinalPerkDecoration_draftTexture_a070f384",
     pulseBorder: "FinalPerkDecoration_pulseBorder_260dff85",
   },
-  ea = a.resolve("images"),
-  ta = a.resolve("strings"),
-  aa = T(function ({
+  ea = ee.resolve("images"),
+  ta = ee.resolve("strings"),
+  aa = O(function ({
     children: e,
-    showFinalDecoration: t,
-    status: a,
-    transitionDelay: s,
-    classNames: r,
+    showFinalDecoration: s,
+    status: r,
+    transitionDelay: n,
+    classNames: i,
   }) {
-    const { model: n } = st(),
-      { researched: i, total: o } = n.computes.perksInfo(),
-      c = (function ({ researched: e, total: t }) {
-        const a = F(),
-          s = se(e) ?? 0,
-          [{ number: r }] = D(
+    const { model: o } = st(),
+      { researched: c, total: l } = o.computes.perksInfo(),
+      d = (function ({ researched: e, total: t }) {
+        const a = H(),
+          s = ae(e) ?? 0,
+          [{ number: r }] = se(
             () => ({
               number: e,
               from: { number: 0 },
-              config: { duration: Jt(e, s), ...P.molasses },
+              config: { duration: Jt(e, s), ...M.molasses },
               immediate: a || e === t,
             }),
             [e, t],
           );
         return r;
-      })(he.useMemo(() => ({ researched: i, total: o }), [i, o])),
-      { researched: l } = n.finalPerk.get();
-    return t
+      })(he.useMemo(() => ({ researched: c, total: l }), [c, l])),
+      { researched: _ } = o.finalPerk.get();
+    return s
       ? (0, fe.jsxs)("div", {
-          className: $(Kt.base, Kt[`base__${a}`]),
-          style: { "--transitionDelay": `${s}ms` },
+          className: t(Kt.base, Kt[`base__${r}`]),
+          style: { "--transitionDelay": `${n}ms` },
           children: [
             e,
             (0, fe.jsxs)("div", {
@@ -1278,19 +1278,19 @@ var Kt = {
                   className: Kt.starContainer,
                   children: (0, fe.jsx)("div", { className: Kt.star }),
                 }),
-                (0, fe.jsx)("div", { className: $(Kt.glow, r?.glow) }),
+                (0, fe.jsx)("div", { className: t(Kt.glow, i?.glow) }),
               ],
             }),
             (0, fe.jsxs)("div", {
-              className: $(Kt.counterContainer, i === o && Kt.counterContainer__hide),
+              className: t(Kt.counterContainer, c === l && Kt.counterContainer__hide),
               children: [
                 (0, fe.jsx)("div", { className: Kt.counterIcon }),
                 (0, fe.jsxs)("div", {
                   className: Kt.values,
                   children: [
-                    (0, fe.jsx)(B.div, { children: c.to((e) => e.toFixed(0)) }),
+                    (0, fe.jsx)(a.div, { children: d.to((e) => e.toFixed(0)) }),
                     ta.readOrEmpty("common.common.slash"),
-                    o,
+                    l,
                   ],
                 }),
               ],
@@ -1298,7 +1298,7 @@ var Kt = {
             (0, fe.jsx)("div", {
               className: Kt.draftTexture,
               style: {
-                backgroundImage: `url(${ea.readOrEmpty("skillTree.tree." + (l ? "draftTextureResearched" : "draftTexture"))})`,
+                backgroundImage: `url(${ea.readOrEmpty("skillTree.tree." + (_ ? "draftTextureResearched" : "draftTexture"))})`,
               },
             }),
           ],
@@ -1326,7 +1326,7 @@ var Kt = {
     glow: "Major_glow_22ebe17b",
   },
   ra = he.forwardRef(function (e, t) {
-    const a = j({
+    const a = K({
       contentId: R.views.mono.vehicle_hub.tooltips.perk_tooltip("resId"),
       args: { nodeID: e.id },
     });
@@ -1405,27 +1405,27 @@ function na(e, t, a, s) {
       : { enableHover: !a, showHint: a, state: "none" };
 }
 var ia = { ...me, AnimateResearched: "animateResearched" },
-  oa = T(function (e) {
+  oa = O(function (e) {
     const { controls: t, model: a } = st(),
       s = a.lockedTree.get(),
-      r = a.computes.lockedVehicle(),
-      { status: n, transitionDelay: i } = da(
+      n = a.computes.lockedVehicle(),
+      { status: i, transitionDelay: o } = da(
         e.status,
         he.useMemo(() => [e.id], [e.id]),
         e.vehicleName,
       ),
-      o = re(),
-      c = d(),
-      l = dt[o.breakpoint.name].cell;
+      c = S(),
+      l = r(),
+      d = dt[c.breakpoint.name].cell;
     const _ = {
       ...e,
-      x: Math.round(e.x * l),
-      y: Math.round(e.y * l),
+      x: Math.round(e.x * d),
+      y: Math.round(e.y * d),
       onClick: function () {
         if (s) return;
         const {
           soundTarget: a,
-          needsConfirmation: n,
+          needsConfirmation: r,
           needsSelection: i,
         } = (function (e, t, a) {
           return e !== me.Researched
@@ -1439,13 +1439,13 @@ var ia = { ...me, AnimateResearched: "animateResearched" },
                 needsConfirmation: !a && ue.Special === t,
                 needsSelection: !1,
               };
-        })(e.status, e.type, r);
-        (n && t.openConfirmWindow(e.id),
+        })(e.status, e.type, n);
+        (r && t.openConfirmWindow(e.id),
           i && t.selectedPerk(e.id),
-          a && c.play("click", { target: a }));
+          a && l.play("click", { target: a }));
       },
       onMouseEnter: function () {
-        c.play("mouse-enter", { target: "Perk" });
+        l.play("mouse-enter", { target: "Perk" });
       },
       ref:
         ((u = e.nodeRefsMap),
@@ -1453,17 +1453,17 @@ var ia = { ...me, AnimateResearched: "animateResearched" },
         (e) => {
           e && (u.current[m] = e);
         }),
-      status: n,
-      transitionDelay: i,
+      status: i,
+      transitionDelay: o,
       root: a.rootNodeUiId.get() === e.id,
     };
     var u, m;
     switch (e.type) {
       case ue.Common:
       case ue.Special:
-        return (0, fe.jsx)(qt, {
+        return (0, fe.jsx)(Qt, {
           ..._,
-          ...na(s, r, _.isHintRequired, _.root),
+          ...na(s, n, _.isHintRequired, _.root),
           showGear: e.type === ue.Special,
         });
       case ue.Final:
@@ -1496,24 +1496,24 @@ var ia = { ...me, AnimateResearched: "animateResearched" },
   };
 function da(e, t, a, s = "perk") {
   const [r, n] = he.useState(() => ({ status: e, transitionDelay: 0 })),
-    i = he.useRef(a),
-    o = c(),
+    o = he.useRef(a),
+    c = w(),
     { model: l } = st(),
-    d = F();
+    d = H();
   return (
     he.useLayoutEffect(() => {
       const r = new p();
-      if (!d && i.current === a) {
+      if (!d && o.current === a) {
         if (e === me.Researched)
           return (
             r.add(
-              _e(
+              i(
                 () => l.researchedPerks.get().length > 0,
                 () => {
                   const e = l.researchedPerks.get(),
                     { animationQueue: a, finalPerkId: r } = l.computes.animationQueueInfo(e),
                     i = e.length,
-                    c = la.queue(
+                    o = la.queue(
                       (function (e, t) {
                         const [a, s] = e,
                           r = t[a] ?? 0,
@@ -1523,22 +1523,22 @@ function da(e, t, a, s = "perk") {
                       s,
                       i,
                     );
-                  o.run(
+                  c.run(
                     () =>
                       n({ status: ia.AnimateResearched, transitionDelay: la.transition(r, t, i) }),
-                    c,
+                    o,
                   );
                 },
               ),
             ),
-            r.add(o.clear),
+            r.add(c.clear),
             r.dispose
           );
         n({ status: e, transitionDelay: 0 });
       }
-    }, [o, d, t, l.computes, e, s, l.researchedPerks, a]),
+    }, [c, d, t, l.computes, e, s, l.researchedPerks, a]),
     he.useLayoutEffect(() => {
-      i.current !== a && ((i.current = a), n({ status: e, transitionDelay: 0 }));
+      o.current !== a && ((o.current = a), n({ status: e, transitionDelay: 0 }));
     }, [e, a]),
     r
   );
@@ -1549,21 +1549,21 @@ var _a = {
   base__researched: "Path_base__researched_a3514b92",
   base__animateResearched: "Path_base__animateResearched_8845b1b0",
 };
-function ua({ affectedNodes: e, path: t, nodes: a }) {
-  const s = h(),
-    { status: r } = da(
-      Ue(e, a),
+function ua({ affectedNodes: e, path: a, nodes: s }) {
+  const r = N(),
+    { status: n } = da(
+      Ue(e, s),
       he.useMemo(() => e.flat(), [e]),
       (function (e) {
         const t = e[0];
-        return (O(void 0 !== t, "Nodes dont have first element"), t.vehicleName);
-      })(a),
+        return (z(void 0 !== t, "Nodes dont have first element"), t.vehicleName);
+      })(s),
       "path",
     );
   return (0, fe.jsx)("path", {
-    d: t,
-    style: { "--scale": `${s}` },
-    className: $(_a.base, _a[`base__${r}`]),
+    d: a,
+    style: { "--scale": `${r}` },
+    className: t(_a.base, _a[`base__${n}`]),
   });
 }
 var ma = ["bottom", "top"];
@@ -1612,7 +1612,7 @@ var ba = new (class {
     const [s, r, n] = a.split(/(?=[A-Z])/).map((e) => e.toLowerCase()),
       i = this.getElementMetrics(e),
       o = this.getElementMetrics(t);
-    (s && n) || O.log(void 0 !== s || void 0 !== n, "getConnectionPoints didnt find start and end");
+    (s && n) || z.log(void 0 !== s || void 0 !== n, "getConnectionPoints didnt find start and end");
     const c = this.getElementConnectionPoints(i)[s],
       l = this.getElementConnectionPoints(o)[n];
     return {
@@ -1645,13 +1645,13 @@ function pa(e, t, a, s) {
           const d = s.current[l];
           if (!d)
             return (
-              O.log(void 0 !== d, `NodeRefsMap dosent include targetNode with position ${i}`),
+              z.log(void 0 !== d, `NodeRefsMap dosent include targetNode with position ${i}`),
               t
             );
           const _ = ha(ba.getConnectionPoints(o, d, c.lineType));
           return (t.push({ path: _, affectedNodes: [[n.id, c.id]], id: Ke() }), t);
         }, [])
-      : (O.log(
+      : (z.log(
           void 0 !== o || void 0 !== c,
           `NodeRefsMap dosent include startNode or paths with position ${i}`,
         ),
@@ -1659,33 +1659,33 @@ function pa(e, t, a, s) {
   });
 }
 var ga = "Container_2a42bba9",
-  va = T(function ({ nodeRefsMap: e }) {
+  va = O(function ({ nodeRefsMap: e }) {
     const { model: t } = st(),
       [a, s] = he.useState([]),
       r = t.computes.nodes(),
-      n = J(() => {
+      n = X(() => {
         s(pa(r, t.computes.paths(), t.finalPerk.get().id, e));
       });
     return (
       he.useLayoutEffect(() => {
         const e = new p(),
           a = () => {
-            ae(() => {
+            P(() => {
               n();
             });
           };
         return (
           e.add(
-            oe(
+            v(
               () => t.computes.paths(),
               () => {
                 a();
               },
-              { equals: H.structural, fireImmediately: !0 },
+              { equals: $.structural, fireImmediately: !0 },
             ),
           ),
-          e.add(o(window, "resize", a)),
-          e.add(N(a)),
+          e.add(_e(window, "resize", a)),
+          e.add(J(a)),
           e.dispose
         );
       }, [n, t.computes]),
@@ -1698,10 +1698,10 @@ var ga = "Container_2a42bba9",
     );
   }),
   ya = "TreeContainer_230b9c81",
-  xa = T(function () {
+  xa = O(function () {
     const e = he.useRef({}),
       { model: t } = st(),
-      { width: a, height: s } = dt[re().breakpoint.name].container;
+      { width: a, height: s } = dt[S().breakpoint.name].container;
     return (0, fe.jsxs)("div", {
       className: ya,
       style: { "--width": `${a}rem`, "--height": `${s}rem` },
@@ -1732,10 +1732,10 @@ function ka() {
     ],
   });
 }
-var [Pa, Ea] = f()(
+var [Pa, Ea] = u()(
     ({ observableModel: e }) => {
       const t = { nodes: e.arrayClone("nodes"), ...e.primitives(["researchAvailability"]) },
-        a = q.shallow(() =>
+        a = d.shallow(() =>
           t.nodes
             .get()
             .reduce(
@@ -1752,48 +1752,49 @@ var [Pa, Ea] = f()(
     ({ externalModel: e }) => ({ research: e.createCallbackNoArgs("onResearch") }),
   ),
   Ra = { base: "Info_2def4bb3", selected: "Info_selected_3f9bb731", perk: "Info_perk_6719815a" },
-  $a = a.resolve("strings"),
-  Ba = (e) => $a.readOr(`veh_skill_tree.tooltips.title.${e}`, () => e);
-var Da = T(function () {
+  Ba = ee.resolve("strings"),
+  $a = (e) => Ba.readOr(`veh_skill_tree.tooltips.title.${e}`, () => e);
+var Da = O(function () {
     const { model: e } = Ea(),
-      t = W({ value: "extraSmall" }, { medium: { value: "medium" } }),
-      { amount: a, localizationName: s } = e.computes.selectedPerks(),
-      r = (function (e) {
+      a = D({ value: "extraSmall" }, { medium: { value: "medium" } }),
+      { amount: s, localizationName: r } = e.computes.selectedPerks(),
+      n = (function (e) {
         let t = "";
         return 1 === e.length
-          ? Ba(e[0])
+          ? $a(e[0])
           : (e.forEach((e, a, s) => {
               const r = s.length - 1 === a ? 2 : 0;
-              ((t += $a
-                .pluralOrEmpty("veh_skill_tree.footer.tooltip.listSelectedPerks", r)
-                .replace(/{{selectedPerks}}/g, Ba(e))),
+              ((t += Ba.pluralOrEmpty("veh_skill_tree.footer.tooltip.listSelectedPerks", r).replace(
+                /{{selectedPerks}}/g,
+                $a(e),
+              )),
                 a < s.length - 1 && (t += "\n"));
             }),
             t);
-      })(s),
-      n = w({ header: $a.readOrEmpty("veh_skill_tree.footer.tooltip.header.info"), body: r });
+      })(r),
+      i = _({ header: Ba.readOrEmpty("veh_skill_tree.footer.tooltip.header.info"), body: n });
     return (0, fe.jsxs)("div", {
-      className: $(Ra.base, Ra[`base__${t.value}`]),
+      className: t(Ra.base, Ra[`base__${a.value}`]),
       children: [
         (0, fe.jsx)(C, {
           path: "veh_skill_tree.footer.text.selectedItem",
           params: {
             selectedItem:
-              1 === a
-                ? (0, fe.jsx)("span", { className: Ra.perk, children: r })
-                : (0, fe.jsx)(ee, {
+              1 === s
+                ? (0, fe.jsx)("span", { className: Ra.perk, children: n })
+                : (0, fe.jsx)(W, {
                     className: Ra.perk,
                     text: R.strings.veh_skill_tree.footer.text.amountItems(),
-                    params: { amount: a },
+                    params: { amount: s },
                     split: !0,
                   }),
           },
         }),
-        a > 1 && (0, fe.jsx)(K, { width: 24, height: 24, path: "skillTree.info_icon", ...n }),
+        s > 1 && (0, fe.jsx)(E, { width: 24, height: 24, path: "skillTree.info_icon", ...i }),
       ],
     });
   }),
-  Ia = {
+  Ca = {
     base: "Footer_70ef3874",
     research: "Footer_research_37b9a55",
     divider: "Footer_divider_32042895",
@@ -1809,62 +1810,62 @@ var Da = T(function () {
     spinner: "Footer_spinner_5ff51e9a",
     spin: "Footer_spin_4308958a",
   },
-  Ca = a.resolve("intl"),
-  Sa = a.resolve("strings"),
-  Ma = T(function () {
-    const { model: e, controls: t } = Ea(),
-      a = e.researchAvailability.get(),
-      { price: s, amount: r } = e.computes.selectedPerks(),
-      n = a !== He.NOT_ENOUGH_EXP,
-      i = a !== He.AVAILABLE,
-      o = e.nodes.get().every((e) => e.status === me.Researched) ? "allResearched" : a,
-      c = a === He.RESEARCH_IN_PROGRESS,
-      l = W(
-        { buttonSize: z.small, iconSize: _.small },
-        { medium: { buttonSize: z.medium, iconSize: _.medium } },
+  Ia = ee.resolve("intl"),
+  Sa = ee.resolve("strings"),
+  Ma = O(function () {
+    const { model: e, controls: a } = Ea(),
+      s = e.researchAvailability.get(),
+      { price: r, amount: n } = e.computes.selectedPerks(),
+      i = s !== He.NOT_ENOUGH_EXP,
+      o = s !== He.AVAILABLE,
+      c = e.nodes.get().every((e) => e.status === me.Researched) ? "allResearched" : s,
+      l = s === He.RESEARCH_IN_PROGRESS,
+      d = D(
+        { buttonSize: te.small, iconSize: k.small },
+        { medium: { buttonSize: te.medium, iconSize: k.medium } },
       ),
-      d = w({
-        body: Sa.read(`veh_skill_tree.footer.tooltip.body.${a}`),
-        header: Sa.read(`veh_skill_tree.footer.tooltip.header.${a}`),
+      u = _({
+        body: Sa.read(`veh_skill_tree.footer.tooltip.body.${s}`),
+        header: Sa.read(`veh_skill_tree.footer.tooltip.header.${s}`),
       });
     return (0, fe.jsxs)("div", {
-      className: $(Ia.base, n && Ia.base__enough),
+      className: t(Ca.base, i && Ca.base__enough),
       children: [
-        (0, fe.jsx)("div", { className: Ia.divider }),
+        (0, fe.jsx)("div", { className: Ca.divider }),
         (0, fe.jsx)("div", {
-          className: Ia.research,
-          children: r
+          className: Ca.research,
+          children: n
             ? (0, fe.jsxs)("div", {
-                className: Ia.content,
+                className: Ca.content,
                 children: [
                   (0, fe.jsxs)("div", {
-                    className: Ia.selected,
+                    className: Ca.selected,
                     children: [
-                      (0, fe.jsx)(m, {
+                      (0, fe.jsx)(j, {
                         reverse: !0,
-                        type: E.tankXP,
-                        enough: n,
-                        size: l.iconSize,
-                        className: Ia.currency,
+                        type: f.tankXP,
+                        enough: i,
+                        size: d.iconSize,
+                        className: Ca.currency,
                         children: (0, fe.jsx)("div", {
-                          className: Ia.value,
-                          children: Ca.formatNumber("integral", s),
+                          className: Ca.value,
+                          children: Ia.formatNumber("integral", r),
                         }),
                       }),
                       (0, fe.jsx)(Da, {}),
                     ],
                   }),
-                  (0, fe.jsx)(g, {
-                    ...(i && d),
-                    disabled: i,
-                    size: l.buttonSize,
-                    theme: c ? ne.secondary : ne.primary,
-                    onClick: t.research,
-                    classNames: { base: Ia.button },
+                  (0, fe.jsx)(re, {
+                    ...(o && u),
+                    disabled: o,
+                    size: d.buttonSize,
+                    theme: l ? G.secondary : G.primary,
+                    onClick: a.research,
+                    classNames: { base: Ca.button },
                     children: (0, fe.jsxs)("div", {
-                      className: $(Ia.buttonContainer, Ia[`buttonContainer__${a}`]),
+                      className: t(Ca.buttonContainer, Ca[`buttonContainer__${s}`]),
                       children: [
-                        c && (0, fe.jsx)("div", { className: Ia.spinner }),
+                        l && (0, fe.jsx)("div", { className: Ca.spinner }),
                         Sa.readOrEmpty("veh_skill_tree.footer.button.label"),
                       ],
                     }),
@@ -1872,8 +1873,8 @@ var Da = T(function () {
                 ],
               })
             : (0, fe.jsx)("div", {
-                className: Ia.text,
-                children: Sa.readOrEmpty(`veh_skill_tree.footer.description.text.${o}`),
+                className: Ca.text,
+                children: Sa.readOrEmpty(`veh_skill_tree.footer.description.text.${c}`),
               }),
         }),
       ],
@@ -1884,23 +1885,23 @@ var Da = T(function () {
   Fa = "EntryPoint_base__vanity_25e6c411",
   za = "EntryPoint_hover_4ee0996f",
   La = "EntryPoint_glare_c5ebb1f5",
-  Oa = a.resolve("views"),
-  Ha = T(function (e) {
-    const t = W({ value: "small" }, { large: { value: "big" } }),
+  Oa = ee.resolve("views"),
+  Ha = O(function (e) {
+    const t = D({ value: "small" }, { large: { value: "big" } }),
       { model: a } = pe(),
-      { isProgressionCompleted: r, isPrestigeGlareShown: n } = a.tree.get(),
-      i = d(),
-      o = s(
+      { isProgressionCompleted: s, isPrestigeGlareShown: n } = a.tree.get(),
+      i = r(),
+      o = x(
         "vanity_entry_point",
         he.useMemo(
           () => ({
-            isUnlocked: r,
+            isUnlocked: s,
             resId: Oa.read((e) => e.mono.vehicle_hub.tooltips.vanity_entry_point_tooltip("resId")),
           }),
-          [r],
+          [s],
         ),
       ),
-      c = s(
+      c = x(
         "back_to_main_progression",
         he.useMemo(
           () => ({
@@ -1925,7 +1926,7 @@ var Da = T(function () {
         className: Aa,
         children: [
           !e.vanity &&
-            r &&
+            s &&
             !n &&
             (0, fe.jsx)(Rt, {
               maskPath: `skillTree.entryPoint.progression.${t.value}.vanityProgressionMask`,

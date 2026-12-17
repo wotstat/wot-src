@@ -1,12 +1,12 @@
 import { r as s } from "../../chunks/rolldown-runtime.js";
 import {
-  Nt as r,
-  Tn as e,
-  Xn as t,
-  cn as a,
-  ct as i,
-  fn as l,
-  kt as o,
+  Lt as r,
+  Nt as e,
+  er as t,
+  fn as a,
+  gn as i,
+  ht as l,
+  kn as o,
   l as c,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
@@ -15,19 +15,19 @@ t();
 var [d, p] = r()(
     ({ observableModel: s }) => ({
       reward: s.transform((s) => {
-        const r = e(s);
-        return (l(void 0 !== r, "No reward to show tooltip"), r);
+        const r = o(s);
+        return (i(void 0 !== r, "No reward to show tooltip"), r);
       }, "rewards"),
     }),
     () => ({}),
   ),
   m = "App_630c31bc",
-  j = "App_title_59836549",
-  h = "App_subtitle_fee6c8d3",
+  h = "App_title_59836549",
+  j = "App_subtitle_fee6c8d3",
   _ = "App_separator_d7572cd9",
   u = "App_description_e91a529b",
-  b = a(),
-  x = i(function () {
+  b = s(a(), 1),
+  x = l(function () {
     const { model: s } = p(),
       { title: r, subtitle: e, description: t, rarity: a } = s.reward.get();
     return (0, b.jsx)(c, {
@@ -35,8 +35,8 @@ var [d, p] = r()(
         children: (0, b.jsxs)("div", {
           className: m,
           children: [
-            (0, b.jsx)("div", { className: j, children: r }),
-            (0, b.jsx)(n, { className: h, subtitle: e, rarity: a }),
+            (0, b.jsx)("div", { className: h, children: r }),
+            (0, b.jsx)(n, { className: j, subtitle: e, rarity: a }),
             (0, b.jsx)("div", { className: _ }),
             (0, b.jsx)("div", { className: u, children: t }),
           ],
@@ -44,4 +44,4 @@ var [d, p] = r()(
       }),
     });
   });
-o((0, b.jsx)(d, { children: (0, b.jsx)(x, {}) }));
+e((0, b.jsx)(d, { children: (0, b.jsx)(x, {}) }));

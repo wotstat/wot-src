@@ -64,6 +64,12 @@ class StrParam(SimpleParam):
     _SIMPLE_METHOD = b'readString'
 
 
+class StrListParam(StrParam):
+
+    def read(self, section, name=b''):
+        return super(StrListParam, self).read(section, name).split()
+
+
 class Vector2Param(SimpleParam):
     _DEFAULT = Vector2()
     _SIMPLE_METHOD = b'readVector2'

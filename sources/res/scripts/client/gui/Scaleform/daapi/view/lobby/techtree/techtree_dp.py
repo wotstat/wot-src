@@ -55,7 +55,6 @@ _AnnouncementInfo = namedtuple(b'_AnnouncementInfo', (
  b'isElite'))
 
 class _TechTreeDataProvider(object):
-    __slots__ = (b'__loaded', b'__availableNations', b'__override', b'__displayInfo', b'__displaySettings', b'__gridSettings', b'__premiumGridSettings', b'__topLevels', b'__topItems', b'__nextLevels', b'__unlockPrices', b'__announcements', b'__announcementCDToName', b'__nextAnnouncements', b'__nodes', b'__nextTypeIDs')
     itemsCache = dependency.descriptor(IItemsCache)
     techTreeEventsListener = dependency.descriptor(ITechTreeEventsListener)
 

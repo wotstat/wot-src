@@ -1,100 +1,103 @@
 import { r as e } from "../chunks/rolldown-runtime.js";
 import {
   $ as s,
-  A as a,
-  At as t,
-  B as i,
-  Bt as n,
-  C as r,
-  Ct as o,
-  D as l,
-  Dt as d,
-  E as c,
+  $t as a,
+  A as t,
+  At as i,
+  B as n,
+  Bt as r,
+  C as o,
+  Ct as l,
+  D as d,
+  Dt as c,
   Et as _,
   F as m,
-  Ft as u,
-  G as p,
-  Gt as g,
-  H as h,
-  Ht as b,
-  It as f,
-  Jt as v,
-  K as N,
-  L as I,
-  O as x,
-  Ot as E,
-  Q as y,
-  Qt as S,
-  R as O,
-  Rt as C,
-  S as w,
-  T as j,
-  Tt as A,
+  G as u,
+  H as p,
+  Ht as g,
+  I as h,
+  K as b,
+  L as f,
+  Lt as v,
+  M as N,
+  Mt as I,
+  N as x,
+  Nt as E,
+  Ot as y,
+  P as S,
+  Q as O,
+  Qt as C,
+  R as w,
+  Rt as j,
+  S as A,
+  Tt as P,
   U as T,
-  V as P,
-  X as M,
-  Xt as D,
-  Y as L,
-  Yt as V,
-  Zt as k,
-  _ as B,
-  _t as H,
-  an as $,
-  b as Q,
+  V as M,
+  Vt as D,
+  Wt as L,
+  X as V,
+  Xt as k,
+  Y as B,
+  Yt as H,
+  Zt as $,
+  _ as Q,
+  _t as W,
+  b as q,
   bt as F,
-  c as W,
-  cn as q,
-  ct as U,
-  d as Y,
-  dt as z,
-  en as G,
-  et as K,
-  f as X,
-  g as Z,
-  h as J,
-  ht as ee,
-  it as se,
-  j as ae,
-  jt as te,
-  k as ie,
-  l as ne,
-  ln as re,
-  lt as oe,
-  m as le,
-  mt as de,
-  nt as ce,
-  on as _e,
-  ot as me,
-  p as ue,
-  pt as pe,
-  q as ge,
-  qt as he,
-  rt as be,
-  s as fe,
-  sn as ve,
-  st as Ne,
-  tt as Ie,
-  u as xe,
-  ut as Ee,
-  v as ye,
-  vt as Se,
-  w as Oe,
-  wt as Ce,
-  x as we,
-  xt as je,
-  y as Ae,
-  zt as Te,
+  c as U,
+  cn as Y,
+  ct as G,
+  d as z,
+  dn as K,
+  dt as X,
+  en as Z,
+  et as J,
+  f as ee,
+  g as se,
+  h as ae,
+  ht as te,
+  it as ie,
+  j as ne,
+  k as re,
+  kt as oe,
+  l as le,
+  ln as de,
+  lt as ce,
+  m as _e,
+  mt as me,
+  nn as ue,
+  nt as pe,
+  ot as ge,
+  p as he,
+  pt as be,
+  q as fe,
+  qt as ve,
+  rt as Ne,
+  s as Ie,
+  sn as xe,
+  st as Ee,
+  tt as ye,
+  u as Se,
+  un as Oe,
+  ut as Ce,
+  v as we,
+  vt as je,
+  wt as Ae,
+  x as Pe,
+  xt as Te,
+  y as Me,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
-import { a as Pe, i as Me, n as De, r as Le, t as Re } from "../chunks/vendor.js";
+import { a as De, i as Le, n as Re, r as Ve, t as ke } from "../chunks/vendor.js";
 import "../chunks/common.js";
-import { n as Ve, r as ke, t as Be } from "../chunks/enums.js";
-import { r as He, t as $e } from "../chunks/helpers.js";
-import { t as Qe } from "../chunks/style_bonus_model.js";
-var Fe = "operationId",
-  We = "detailId",
-  qe = "animationState",
-  Ue = (function (e) {
+import { n as Be, r as He, t as $e } from "../chunks/enums.js";
+import { r as Qe, t as We } from "../chunks/helpers.js";
+import { t as qe } from "../chunks/quest_separator.js";
+import { t as Fe } from "../chunks/style_bonus_model.js";
+var Ue = "operationId",
+  Ye = "detailId",
+  Ge = "animationState",
+  ze = (function (e) {
     return (
       (e.ASSEMBLING = "assembling"),
       (e.MISSIONS = "missions"),
@@ -102,7 +105,7 @@ var Fe = "operationId",
       e
     );
   })({}),
-  Ye = (function (e) {
+  Ke = (function (e) {
     return (
       (e.IDLE = "idle"),
       (e.ANIMATION_STARTED = "animationStarted"),
@@ -113,27 +116,27 @@ var Fe = "operationId",
       e
     );
   })({}),
-  ze = e(q(), 1),
-  Ge = "leaveOperation",
-  Ke = "openOperation",
-  Xe = "leaveProgression",
-  Ze = "switchMissions",
-  Je = "showMissions",
-  es = "hideMissions",
-  ss = "toFreeCamera",
-  as = "showProgressions",
-  ts = "toDetailInfo",
-  is = "showDetailInfo",
-  ns = "hideDetailInfo",
-  rs = "leaveAssembling",
-  os = "updateStatus",
-  ls = "hideAdditionalMissions",
-  ds = "showAdditionalMissions",
-  cs = "idle",
-  _s = De(
-    Le({
+  Xe = e(Oe(), 1),
+  Ze = "leaveOperation",
+  Je = "openOperation",
+  es = "leaveProgression",
+  ss = "switchMissions",
+  as = "showMissions",
+  ts = "hideMissions",
+  is = "toFreeCamera",
+  ns = "showProgressions",
+  rs = "toDetailInfo",
+  os = "showDetailInfo",
+  ls = "hideDetailInfo",
+  ds = "leaveAssembling",
+  cs = "updateStatus",
+  _s = "hideAdditionalMissions",
+  ms = "showAdditionalMissions",
+  us = "idle",
+  ps = Re(
+    Ve({
       id: "animation",
-      initial: cs,
+      initial: us,
       context: {
         nextOperationId: void 0,
         missionCategory: void 0,
@@ -142,95 +145,95 @@ var Fe = "operationId",
         operationType: void 0,
       },
       states: {
-        [cs]: {
+        [us]: {
           on: {
             SWITCH_OPERATION: {
-              target: Ge,
-              actions: Me({
+              target: Ze,
+              actions: Le({
                 nextOperationId: (e, s) => s.operationId,
                 operationType: (e, s) => s.operationType,
               }),
             },
             TO_MISSIONS: {
-              target: Xe,
-              actions: Me({ missionCategory: (e, s) => s.missionCategory }),
+              target: es,
+              actions: Le({ missionCategory: (e, s) => s.missionCategory }),
             },
             TO_DETAIL_INFO: {
-              target: ts,
-              actions: Me({ detailId: (e, s) => s.detailId, action: (e, s) => s.action }),
+              target: rs,
+              actions: Le({ detailId: (e, s) => s.detailId, action: (e, s) => s.action }),
             },
             HIDE_DETAIL_INFO: {
-              target: ns,
-              actions: Me({ action: (e, s) => s.action, detailId: (e, s) => s.detailId }),
+              target: ls,
+              actions: Le({ action: (e, s) => s.action, detailId: (e, s) => s.detailId }),
             },
-            SHOW_DETAIL_INFO: { target: is, actions: Me({ action: (e, s) => s.action }) },
-            LEAVE_ASSEMBLING: { target: rs, actions: Me({ detailId: (e, s) => s.detailId }) },
-            HIDE_MISSIONS: { target: es },
-            SWITCH_MISSIONS: { target: Ze },
-            TO_FREE_CAMERA: { target: ss },
-            UPDATE_STATUS: { target: os },
-            HIDE_ADDITIONAL_MISSIONS: { target: ls },
+            SHOW_DETAIL_INFO: { target: os, actions: Le({ action: (e, s) => s.action }) },
+            LEAVE_ASSEMBLING: { target: ds, actions: Le({ detailId: (e, s) => s.detailId }) },
+            HIDE_MISSIONS: { target: ts },
+            SWITCH_MISSIONS: { target: ss },
+            TO_FREE_CAMERA: { target: is },
+            UPDATE_STATUS: { target: cs },
+            HIDE_ADDITIONAL_MISSIONS: { target: _s },
           },
         },
-        [Ge]: {
+        [Ze]: {
           on: {
             LEAVE_OPERATION_DONE: {
-              target: Ke,
-              actions: Me({ detailId: (e, s) => s.operationType }),
+              target: Je,
+              actions: Le({ detailId: (e, s) => s.operationType }),
             },
           },
         },
-        [Ke]: { on: { TO_IDLE: { target: cs } } },
-        [Xe]: { on: { LEAVE_PROGRESSION_DONE: { target: Je } } },
-        [ss]: { on: { TO_IDLE: { target: cs } } },
-        [Je]: { on: { TO_IDLE: { target: cs } } },
-        [Ze]: { on: { TO_IDLE: { target: cs } } },
-        [es]: { on: { HIDE_MISSIONS_DONE: { target: as } } },
-        [as]: { on: { TO_IDLE: { target: cs } } },
-        [ts]: { on: { SHOW_DETAIL_INFO: { target: is } } },
-        [is]: { on: { TO_IDLE: { target: cs } } },
-        [ns]: {
+        [Je]: { on: { TO_IDLE: { target: us } } },
+        [es]: { on: { LEAVE_PROGRESSION_DONE: { target: as } } },
+        [is]: { on: { TO_IDLE: { target: us } } },
+        [as]: { on: { TO_IDLE: { target: us } } },
+        [ss]: { on: { TO_IDLE: { target: us } } },
+        [ts]: { on: { HIDE_MISSIONS_DONE: { target: ns } } },
+        [ns]: { on: { TO_IDLE: { target: us } } },
+        [rs]: { on: { SHOW_DETAIL_INFO: { target: os } } },
+        [os]: { on: { TO_IDLE: { target: us } } },
+        [ls]: {
           on: {
-            TO_IDLE: { target: cs },
-            SHOW_DETAIL_INFO: { target: is },
-            LEAVE_ASSEMBLING: { target: rs },
+            TO_IDLE: { target: us },
+            SHOW_DETAIL_INFO: { target: os },
+            LEAVE_ASSEMBLING: { target: ds },
           },
         },
-        [rs]: { on: { TO_IDLE: { target: cs } } },
-        [os]: { on: { TO_IDLE: { target: cs } } },
-        [ls]: { on: { HIDE_ADDITIONAL_MISSIONS_DONE: { target: ds } } },
-        [ds]: { on: { TO_IDLE: { target: cs } } },
+        [ds]: { on: { TO_IDLE: { target: us } } },
+        [cs]: { on: { TO_IDLE: { target: us } } },
+        [_s]: { on: { HIDE_ADDITIONAL_MISSIONS_DONE: { target: ms } } },
+        [ms]: { on: { TO_IDLE: { target: us } } },
       },
     }),
   ),
-  ms = "default",
-  us = "missions",
-  ps = "claim",
-  gs = "showInfo",
-  hs = "back";
-function bs(e, s) {
+  gs = "default",
+  hs = "missions",
+  bs = "claim",
+  fs = "showInfo",
+  vs = "back";
+function Ns(e, s) {
   Promise.all(e.flat()).then(() => {
     s?.();
   });
 }
-var fs = "missions",
-  vs = "assembling",
-  Ns = "progression",
-  Is = { carouselButton: Ie("carouselButton"), bp_slide: Ie("bp_slide") },
-  xs = { step: { ...a.step, factor: 9 }, animationConfig: { ...a.animationConfig, tension: 120 } },
-  Es = {
+var Is = "missions",
+  xs = "assembling",
+  Es = "progression",
+  ys = { carouselButton: ye("carouselButton"), bp_slide: ye("bp_slide") },
+  Ss = { step: { ...h.step, factor: 9 }, animationConfig: { ...h.animationConfig, tension: 120 } },
+  Os = {
     opacity: 0,
     transform: "translateY(-20rem)",
     delay: 300,
-    config: { duration: 300, easing: z.easeInQuart },
+    config: { duration: 300, easing: X.easeInQuart },
   },
-  ys = {
+  Cs = {
     opacity: 1,
     transform: "translateY(0rem)",
     delay: 300,
-    config: { duration: 300, easing: z.easeOutQuart },
+    config: { duration: 300, easing: X.easeOutQuart },
   },
-  [Ss, Os] = y()(
+  [ws, js] = O()(
     (e) => {
       const s = {
         ...e.observableModel.primitives([
@@ -245,58 +248,58 @@ var fs = "missions",
         status: e.observableModel.object("status"),
         operations: e.observableModel.arrayClone("operations"),
         menuItems: e.observableModel.arrayClone("menuItems"),
-        activeDetailId: u.box(""),
-        currentState: u.box(
+        activeDetailId: v.box(""),
+        currentState: v.box(
           e.observableModel.primitives(["mainScreenState"]).mainScreenState.get(),
         ),
       };
       e.cleanup(
-        te(() => {
+        E(() => {
           const e = s.mainScreenState.get(),
             a = s.currentState.get(),
             t = s.animationState.get(),
             i = s.activeDetailId.get();
           switch (
-            (a === fs && e === Ue.PROGRESSION
-              ? _s.send({ type: "HIDE_MISSIONS" })
-              : a === vs && e === Ue.PROGRESSION && i
-                ? _s.send({ type: "HIDE_DETAIL_INFO", action: hs })
-                : a === Ns &&
-                  e === Ue.MISSIONS &&
-                  f(() => {
-                    s.currentState.set(fs);
+            (a === Is && e === ze.PROGRESSION
+              ? ps.send({ type: "HIDE_MISSIONS" })
+              : a === xs && e === ze.PROGRESSION && i
+                ? ps.send({ type: "HIDE_DETAIL_INFO", action: vs })
+                : a === Es &&
+                  e === ze.MISSIONS &&
+                  j(() => {
+                    s.currentState.set(Is);
                   }),
             t)
           ) {
-            case Ye.ASSEMBLING:
-              return _s.send({ type: "TO_FREE_CAMERA" });
-            case Ye.CONTINUE_DETAIL_INFO:
-              return _s.send({ type: "SHOW_DETAIL_INFO", action: gs });
-            case Ye.CONTINUE_CLAIM_DETAIL:
-              return _s.send({ type: "SHOW_DETAIL_INFO", action: ps });
-            case Ye.CONTINUE_BACK:
-              return _s.send({ type: "LEAVE_ASSEMBLING" });
+            case Ke.ASSEMBLING:
+              return ps.send({ type: "TO_FREE_CAMERA" });
+            case Ke.CONTINUE_DETAIL_INFO:
+              return ps.send({ type: "SHOW_DETAIL_INFO", action: fs });
+            case Ke.CONTINUE_CLAIM_DETAIL:
+              return ps.send({ type: "SHOW_DETAIL_INFO", action: bs });
+            case Ke.CONTINUE_BACK:
+              return ps.send({ type: "LEAVE_ASSEMBLING" });
           }
         }),
       );
-      const a = M.model(() => {
+      const a = V.model(() => {
           const e = s.operations.get(),
             a = s.activeOperationId.get();
           return e.find((e) => e.operationId === a);
         }),
-        t = M.model((e) => a()?.details.find((s) => s.id === e)),
-        i = M.model((e) => a()?.details.findIndex((s) => s.status === e)),
-        n = M.model((e) => s.operations.get().find((s) => s.operationId === e)?.operationState),
-        r = M.model(() =>
+        t = V.model((e) => a()?.details.find((s) => s.id === e)),
+        i = V.model((e) => a()?.details.findIndex((s) => s.status === e)),
+        n = V.model((e) => s.operations.get().find((s) => s.operationId === e)?.operationState),
+        r = V.model(() =>
           a()?.details.reduce((e, { maxPoint: s }, a) => (e.push((e[a - 1] ?? 0) + s), e), []),
         ),
-        o = M.model((e) => {
+        o = V.model((e) => {
           const t = s.activeDetailId.get();
           if (!t) return;
           const i = a();
           if (!i) return;
           const n = i.details.findIndex((e) => e.id === t),
-            r = e === b.ARROW_LEFT ? n - 1 : n + 1,
+            r = e === L.ARROW_LEFT ? n - 1 : n + 1,
             o = i.details[r];
           return o ? { index: r, detail: o } : void 0;
         });
@@ -321,308 +324,308 @@ var fs = "missions",
       playIntroVideoClick: s.createCallbackNoArgs("showOperationVehicleVideo"),
       openAdditionalMission: s.createCallbackNoArgs("onAdditionalMission"),
       showStylePreview: s.createCallback((e) => ({ styleId: e }), "showStylePreview"),
-      showDetailVideo: s.createCallback((e) => ({ [We]: e }), "showDetailVideo"),
-      showDetailInfo: s.createCallback((e) => ({ [We]: e }), "onDetailInfo"),
-      updateAnimationState: s.createCallback((e) => ({ [qe]: e }), "updateAnimationState"),
+      showDetailVideo: s.createCallback((e) => ({ [Ye]: e }), "showDetailVideo"),
+      showDetailInfo: s.createCallback((e) => ({ [Ye]: e }), "onDetailInfo"),
+      updateAnimationState: s.createCallback((e) => ({ [Ge]: e }), "updateAnimationState"),
       changeCategory: s.createCallback((e) => ({ category: e }), "missionsModel.changeCategory"),
       openMissions: s.createCallback((e) => ({ category: e }), "onMission"),
-      switchOperation: s.createCallback((e) => ({ [Fe]: e }), "onSwitchOperation"),
-      claimDetail: s.createCallback((e) => ({ [We]: e }), "onClaimDetail"),
+      switchOperation: s.createCallback((e) => ({ [Ue]: e }), "onSwitchOperation"),
+      claimDetail: s.createCallback((e) => ({ [Ye]: e }), "onClaimDetail"),
       mouseOver3dScene: s.createCallback((e) => e, "onMouseOver3dScene"),
       moveSpace: s.createCallback((e) => e, "onMoveSpace"),
-      setActiveDetailId: t((s) => {
+      setActiveDetailId: I((s) => {
         e.activeDetailId.set(s);
       }),
-      setCurrentState: t((s) => {
+      setCurrentState: I((s) => {
         e.currentState.set(s);
       }),
     }),
   ),
-  Cs = je(),
-  ws = (0, ze.createContext)(null),
-  js = Pe(function ({ children: e }) {
-    const { model: s, controls: a } = Os(),
+  As = Te(),
+  Ps = (0, Xe.createContext)(null),
+  Ts = De(function ({ children: e }) {
+    const { model: s, controls: a } = js(),
       t = s.computes.activeOperation(),
-      i = Re(_s, (e) => e.value),
-      n = Re(_s, (e) => e.context),
-      r = (0, ze.useRef)(!1),
+      i = ke(ps, (e) => e.value),
+      n = ke(ps, (e) => e.context),
+      r = (0, Xe.useRef)(!1),
       o = s.cameraFlightInProgress.get(),
-      l = i !== cs || o,
-      d = H((e) => {
-        bs(
+      l = i !== us || o,
+      d = W((e) => {
+        Ns(
           [
-            v.start(Es),
-            I.start(Es),
-            g.start({ opacity: 0, config: { duration: 300, easing: $.easeInQuart } }),
-            _.start({ ...Es, delay: 240, config: { duration: 250, easing: $.easeInQuart } }),
+            v.start(Os),
+            I.start(Os),
+            g.start({ opacity: 0, config: { duration: 300, easing: xe.easeInQuart } }),
+            _.start({ ...Os, delay: 240, config: { duration: 250, easing: xe.easeInQuart } }),
           ],
           e,
         );
       }),
-      [c, _] = oe(() => ({
+      [c, _] = ce(() => ({
         from: { opacity: 0, transform: "translateY(20rem)" },
-        config: { duration: 300, easing: $.easeOutQuart },
+        config: { duration: 300, easing: xe.easeOutQuart },
       })),
-      [m, u] = oe(() => ({
+      [m, u] = ce(() => ({
         from: { opacity: 0, transform: "translateY(20rem)", pointerEvents: "none" },
-        config: { duration: 300, easing: $.easeOutQuart },
+        config: { duration: 300, easing: xe.easeOutQuart },
       })),
-      [p, g] = oe(() => ({
+      [p, g] = ce(() => ({
         from: { opacity: 0 },
-        config: { duration: 300, easing: $.easeOutQuart },
+        config: { duration: 300, easing: xe.easeOutQuart },
       })),
-      [h, b] = oe(() => ({
+      [h, b] = ce(() => ({
         from: { opacity: 1, transform: "translateY(0rem)" },
         config: { duration: 200 },
       })),
-      [f, v] = oe(() => ({
+      [f, v] = ce(() => ({
         from: { opacity: 1, transform: "translateY(0rem)" },
-        config: { duration: 300, easing: $.easeOutQuart },
+        config: { duration: 300, easing: xe.easeOutQuart },
       })),
-      [N, I] = oe(() => ({
+      [N, I] = ce(() => ({
         from: { opacity: 0, transform: "translateY(0rem)" },
-        config: { duration: 300, easing: $.easeOutQuart },
+        config: { duration: 300, easing: xe.easeOutQuart },
       })),
-      [x, E] = oe(() => ({
+      [x, E] = ce(() => ({
         from: { opacity: 0, transform: "translate(-50%, 20rem)" },
         config: { duration: 300 },
       })),
-      [y, S] = oe(() => ({
+      [y, S] = ce(() => ({
         from: { opacity: 0, transform: "translateX(-20rem)" },
         config: { duration: 300 },
       }));
     return (
-      de(() => {
-        bs(
+      me(() => {
+        Ns(
           [
             _.start({ opacity: 1, transform: "translateY(0rem)", delay: 360 }),
             u.start({ opacity: 1, transform: "translateY(0rem)", pointerEvents: "auto" }),
-            g.start({ opacity: 1, config: { duration: 300, easing: $.easeInQuart } }),
-            I.start({ opacity: 1, config: { duration: 300, easing: $.easeInQuart } }),
+            g.start({ opacity: 1, config: { duration: 300, easing: xe.easeInQuart } }),
+            I.start({ opacity: 1, config: { duration: 300, easing: xe.easeInQuart } }),
           ],
           () => {
             r.current = !0;
           },
         );
       }),
-      (0, ze.useEffect)(() => {
+      (0, Xe.useEffect)(() => {
         switch (i) {
-          case Ge:
+          case Ze:
             ("additional" === n.operationType &&
-              (v.start({ ...Es, delay: 150 }), I.start({ ...Es, delay: 150 })),
-              bs(
+              (v.start({ ...Os, delay: 150 }), I.start({ ...Os, delay: 150 })),
+              Ns(
                 [
                   u.start({
                     opacity: 0,
                     transform: "translateY(-20rem)",
                     pointerEvents: "none",
-                    config: { duration: 300, easing: $.easeInQuart },
+                    config: { duration: 300, easing: xe.easeInQuart },
                   }),
                   b.start({
                     opacity: 0,
                     delay: "additional" === n.operationType ? 300 : 0,
                     transform:
                       "additional" === n.operationType ? "translateY(-10rem)" : "translateY(10rem)",
-                    config: { easing: $.easeInQuart },
+                    config: { easing: xe.easeInQuart },
                   }),
-                  g.start({ opacity: 0, config: { duration: 300, easing: $.easeInQuart } }),
-                  _.start({ ...Es, delay: 150 }),
+                  g.start({ opacity: 0, config: { duration: 300, easing: xe.easeInQuart } }),
+                  _.start({ ...Os, delay: 150 }),
                 ],
                 () => {
                   n.nextOperationId &&
                     (a.switchOperation(n.nextOperationId),
-                    _s.send({
+                    ps.send({
                       type: "LEAVE_OPERATION_DONE",
                       operationType: n.operationType ?? void 0,
                     }));
                 },
               ));
             break;
-          case Ke:
-            ("additional" === n.operationType && v.start(ys),
-              11 !== n.nextOperationId && I.start(ys),
+          case Je:
+            ("additional" === n.operationType && v.start(Cs),
+              11 !== n.nextOperationId && I.start(Cs),
               _.set({ transform: "translateY(20rem)" }),
               u.set({ transform: "translateY(20rem)" }),
-              bs(
+              Ns(
                 [
-                  _.start({ ...ys, delay: 620 }),
+                  _.start({ ...Cs, delay: 620 }),
                   b.start({
                     opacity: 1,
                     transform: "translateY(0rem)",
-                    config: { easing: $.easeOutCirc },
+                    config: { easing: xe.easeOutCirc },
                   }),
-                  g.start({ opacity: 1, config: { duration: 300, easing: $.easeInQuart } }),
+                  g.start({ opacity: 1, config: { duration: 300, easing: xe.easeInQuart } }),
                   u.start({
                     opacity: 1,
                     transform: "translateY(0rem)",
                     pointerEvents: "auto",
-                    config: { duration: 500, easing: $.easeInOutCirc },
+                    config: { duration: 500, easing: xe.easeInOutCirc },
                     delay: 100,
                   }),
                 ],
-                () => _s.send({ type: "TO_IDLE" }),
+                () => ps.send({ type: "TO_IDLE" }),
               ));
             break;
-          case Xe:
-            bs(
+          case es:
+            Ns(
               [
-                v.start(Es),
-                I.start(Es),
+                v.start(Os),
+                I.start(Os),
                 u.start({
                   opacity: 0,
                   transform: "translateY(20rem)",
                   pointerEvents: "none",
-                  config: { duration: 300, easing: $.easeInQuart },
+                  config: { duration: 300, easing: xe.easeInQuart },
                 }),
-                g.start({ opacity: 0, config: { duration: 300, easing: $.easeInQuart } }),
-                _.start({ ...Es, delay: 200, config: { duration: 250, easing: $.easeInQuart } }),
+                g.start({ opacity: 0, config: { duration: 300, easing: xe.easeInQuart } }),
+                _.start({ ...Os, delay: 200, config: { duration: 250, easing: xe.easeInQuart } }),
               ],
               () => {
                 n.missionCategory &&
-                  (_s.send({ type: "LEAVE_PROGRESSION_DONE" }), a.openMissions(n.missionCategory));
+                  (ps.send({ type: "LEAVE_PROGRESSION_DONE" }), a.openMissions(n.missionCategory));
               },
             );
             break;
-          case as:
+          case ns:
             (_.set({ transform: "translateY(20rem)" }),
-              bs(
+              Ns(
                 [
-                  v.start(ys),
-                  I.start(ys),
+                  v.start(Cs),
+                  I.start(Cs),
                   _.start({ opacity: 1, transform: "translateY(0rem)", delay: 480 }),
                   u.start({
                     opacity: 1,
                     transform: "translateY(0rem)",
                     pointerEvents: "auto",
-                    config: { duration: 500, easing: $.easeInOutCirc },
+                    config: { duration: 500, easing: xe.easeInOutCirc },
                     delay: 200,
                   }),
-                  g.start({ opacity: 1, config: { duration: 300, easing: $.easeInQuart } }),
+                  g.start({ opacity: 1, config: { duration: 300, easing: xe.easeInQuart } }),
                 ],
-                () => _s.send({ type: "TO_IDLE" }),
+                () => ps.send({ type: "TO_IDLE" }),
               ));
             break;
-          case ss:
+          case is:
             d(() => {
-              (a.setFreeCamera(), a.setCurrentState(vs), _s.send({ type: "TO_IDLE" }));
+              (a.setFreeCamera(), a.setCurrentState(xs), ps.send({ type: "TO_IDLE" }));
             });
             break;
-          case ts:
-            (n.action === ps &&
+          case rs:
+            (n.action === bs &&
               u.start({
                 opacity: 0,
                 transform: "translateY(20rem)",
                 pointerEvents: "none",
-                config: { duration: 250, easing: $.easeInQuart },
+                config: { duration: 250, easing: xe.easeInQuart },
               }),
               d(() => {
-                if (n.action === gs) {
+                if (n.action === fs) {
                   if (!n.detailId) return;
-                  (a.showDetailInfo(n.detailId), a.setCurrentState(vs));
-                } else if (n.action === ps) {
+                  (a.showDetailInfo(n.detailId), a.setCurrentState(xs));
+                } else if (n.action === bs) {
                   if (!n.detailId) return;
-                  (a.claimDetail(n.detailId), a.setCurrentState(vs));
+                  (a.claimDetail(n.detailId), a.setCurrentState(xs));
                 }
               }));
             break;
-          case is:
-            (n.action === ps &&
+          case os:
+            (n.action === bs &&
               u.start({
                 opacity: 1,
                 transform: "translateY(0rem)",
                 pointerEvents: "auto",
-                config: { easing: $.easeOutQuart },
-                onRest: () => a.updateAnimationState(Ye.IDLE),
+                config: { easing: xe.easeOutQuart },
+                onRest: () => a.updateAnimationState(Ke.IDLE),
               }),
-              bs(
+              Ns(
                 [
                   E.start({
                     opacity: 1,
                     transform: "translate(-50%, 0rem)",
-                    config: { easing: $.easeOutQuart },
+                    config: { easing: xe.easeOutQuart },
                   }),
                   S.start({
                     opacity: 1,
                     transform: "translateX(0rem)",
-                    config: { easing: $.easeOutQuart },
+                    config: { easing: xe.easeOutQuart },
                   }),
                 ],
                 () => {
-                  (a.updateAnimationState(Ye.IDLE), _s.send({ type: "TO_IDLE" }));
+                  (a.updateAnimationState(Ke.IDLE), ps.send({ type: "TO_IDLE" }));
                 },
               ));
             break;
-          case ns:
-            (n.action === ps &&
+          case ls:
+            (n.action === bs &&
               u.start({
                 opacity: 0,
                 transform: "translateY(20rem)",
                 pointerEvents: "none",
-                config: { duration: 300, easing: $.easeInCirc },
+                config: { duration: 300, easing: xe.easeInCirc },
                 onRest: () => {
                   n.detailId && (a.setActiveDetailId(n.detailId), a.claimDetail(n.detailId));
                 },
               }),
-              bs(
+              Ns(
                 [
                   S.start({
                     opacity: 0,
                     transform: "translateX(20rem)",
-                    config: { easing: $.easeInCirc },
+                    config: { easing: xe.easeInCirc },
                   }),
                   E.start({
                     opacity: 0,
                     transform: "translate(-50%, 20rem)",
-                    config: { easing: $.easeInCirc },
+                    config: { easing: xe.easeInCirc },
                   }),
                 ],
                 () => {
-                  n.action === hs
+                  n.action === vs
                     ? a.setActiveDetailId("")
-                    : n.action === gs &&
+                    : n.action === fs &&
                       (n.detailId
                         ? (a.setActiveDetailId(n.detailId), a.showDetailInfo(n.detailId))
                         : (a.setFreeCamera(),
                           a.setActiveDetailId(""),
-                          _s.send({ type: "TO_IDLE" })));
+                          ps.send({ type: "TO_IDLE" })));
                 },
               ));
             break;
-          case rs:
-            (a.setCurrentState(Ns),
+          case ds:
+            (a.setCurrentState(Es),
               _.set({ transform: "translateY(20rem)", opacity: 0 }),
               b.set({ transform: "translateY(0rem)", opacity: 1 }),
-              bs(
+              Ns(
                 [
-                  v.start(ys),
-                  I.start(ys),
+                  v.start(Cs),
+                  I.start(Cs),
                   _.start({ opacity: 1, transform: "translateY(0rem)", delay: 630 }),
                   u.start({
                     opacity: 1,
                     transform: "translateY(0rem)",
                     pointerEvents: "auto",
-                    config: { duration: 500, easing: $.easeInOutCirc },
+                    config: { duration: 500, easing: xe.easeInOutCirc },
                     delay: 200,
                   }),
-                  g.start({ opacity: 1, config: { duration: 300, easing: $.easeInQuart } }),
+                  g.start({ opacity: 1, config: { duration: 300, easing: xe.easeInQuart } }),
                 ],
                 () => {
-                  (_s.send({ type: "TO_IDLE" }), a.updateAnimationState(Ye.IDLE));
+                  (ps.send({ type: "TO_IDLE" }), a.updateAnimationState(Ke.IDLE));
                 },
               ));
             break;
-          case ls:
+          case _s:
             _.start({
               opacity: 0,
               transform: "translateY(-20rem)",
               delay: 200,
-              config: { duration: 300, easing: $.easeInQuart },
-              onRest: () => _s.send({ type: "HIDE_ADDITIONAL_MISSIONS_DONE" }),
+              config: { duration: 300, easing: xe.easeInQuart },
+              onRest: () => ps.send({ type: "HIDE_ADDITIONAL_MISSIONS_DONE" }),
             });
             break;
-          case ds:
+          case ms:
             (_.set({ transform: "translateY(20rem)" }),
-              _.start({ ...ys, delay: 200, onRest: () => _s.send({ type: "TO_IDLE" }) }));
+              _.start({ ...Cs, delay: 200, onRest: () => ps.send({ type: "TO_IDLE" }) }));
         }
       }, [
         n.missionCategory,
@@ -642,29 +645,29 @@ var fs = "missions",
         v,
         a,
       ]),
-      (0, ze.useEffect)(() => {
-        i === os &&
+      (0, Xe.useEffect)(() => {
+        i === cs &&
           b.start({
             opacity: 0,
             transform: "translateY(10rem)",
-            config: { easing: $.easeInQuart, duration: 300 },
+            config: { easing: xe.easeInQuart, duration: 300 },
             onRest: () => {
               (a.handleOperationStatusButtonClick(),
-                t?.operationState === Ve.COMPLETED
+                t?.operationState === Be.COMPLETED
                   ? b.start({
                       opacity: 1,
                       transform: "translateY(0rem)",
-                      config: { easing: $.easeOutCirc },
+                      config: { easing: xe.easeOutCirc },
                       delay: 150,
                       onRest: () => {
-                        _s.send({ type: "TO_IDLE" });
+                        ps.send({ type: "TO_IDLE" });
                       },
                     })
-                  : _s.send({ type: "TO_IDLE" }));
+                  : ps.send({ type: "TO_IDLE" }));
             },
           });
       }, [a, i, t?.operationState, b]),
-      (0, Cs.jsx)(ws.Provider, {
+      (0, As.jsx)(Ps.Provider, {
         value: {
           completedStateStyle: p,
           additionalCardStyle: c,
@@ -681,211 +684,207 @@ var fs = "missions",
       })
     );
   }),
-  As = () => {
-    const e = (0, ze.useContext)(ws);
+  Ms = () => {
+    const e = (0, Xe.useContext)(Ps);
     if (!e) throw new Error("useAnimation must be used within an AnimationProvider");
     return e;
   },
-  Ts = "ZoomOut_718336b5",
-  Ps = "ZoomOut_line_227e84e1",
-  Ms = "ZoomOut_icon_2967d894";
-function Ds({ className: e }) {
-  const s = re.resolve("sounds"),
-    { zoomOutStyle: a, animationInProgress: t } = As(),
-    i = ce(
-      ke.CUSTOM_SIMPLE,
-      (0, ze.useMemo)(
+  Ds = "ZoomOut_718336b5",
+  Ls = "ZoomOut_line_227e84e1",
+  Rs = "ZoomOut_icon_2967d894";
+function Vs({ className: e }) {
+  const s = K.resolve("sounds"),
+    { zoomOutStyle: a, animationInProgress: t } = Ms(),
+    i = pe(
+      He.CUSTOM_SIMPLE,
+      (0, Xe.useMemo)(
         () => ({
-          body: re
-            .resolve("strings")
-            .readOrEmpty("personal_missions_30.tooltip.assembling.zoomOut"),
+          body: K.resolve("strings").readOrEmpty("personal_missions_30.tooltip.assembling.zoomOut"),
           split: !1,
-          resId: re
-            .resolve("views")
-            .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+          resId: K.resolve("views").read((e) =>
+            e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+          ),
         }),
         [],
       ),
     );
-  return (0, Cs.jsxs)(U.div, {
+  return (0, As.jsxs)(G.div, {
     style: a,
-    className: _e(Ts, e),
+    className: Y(Ds, e),
     children: [
-      (0, Cs.jsx)("div", { className: Ps }),
-      (0, Cs.jsx)(T, {
+      (0, As.jsx)("div", { className: Ls }),
+      (0, As.jsx)(T, {
         path: "personal_missions_30.common.zoom_out",
         ...i,
         onClick: function () {
-          t || (s.play("yes"), i.onClick(), _s.send({ type: "HIDE_DETAIL_INFO", action: gs }));
+          t || (s.play("yes"), i.onClick(), ps.send({ type: "HIDE_DETAIL_INFO", action: fs }));
         },
         onMouseEnter: function (e) {
           t || (i.onMouseEnter(e), s.play("highlight"));
         },
         width: 100,
         height: 100,
-        className: Ms,
+        className: Rs,
       }),
-      (0, Cs.jsx)("div", { className: Ps }),
+      (0, As.jsx)("div", { className: Ls }),
     ],
   });
 }
-var Ls = "InfoBox_ea99595d",
-  Rs = "InfoBox_header_7764560e",
-  Vs = "InfoBox_button_54dcf703",
-  ks = "InfoBox_buttonIcon_68293c83",
-  Bs = "InfoBox_title_b1b49d70",
-  Hs = "InfoBox_componentName_ce19d1c0",
-  $s = "InfoBox_scrollArea_4137adea",
-  Qs = "InfoBox_textArea_fbe24a5d",
-  Fs = "InfoBox_text_860b4630",
-  Ws = Pe(function ({ className: e }) {
-    const s = re.resolve("strings"),
-      { model: a, controls: t } = Os(),
-      i = a.activeDetailId.get(),
-      n = a.computes.detailById(i),
-      { detailInfoStyle: o } = As(),
-      l = ce(
-        ke.CUSTOM_SIMPLE,
-        (0, ze.useMemo)(
+var ks = "InfoBox_ea99595d",
+  Bs = "InfoBox_header_7764560e",
+  Hs = "InfoBox_button_54dcf703",
+  $s = "InfoBox_buttonIcon_68293c83",
+  Qs = "InfoBox_title_b1b49d70",
+  Ws = "InfoBox_componentName_ce19d1c0",
+  qs = "InfoBox_scrollArea_4137adea",
+  Fs = "InfoBox_textArea_fbe24a5d",
+  Us = "InfoBox_text_860b4630",
+  Ys = De(function ({ className: e }) {
+    const s = K.resolve("strings"),
+      { model: a, controls: i } = js(),
+      n = a.activeDetailId.get(),
+      r = a.computes.detailById(n),
+      { detailInfoStyle: o } = Ms(),
+      l = pe(
+        He.CUSTOM_SIMPLE,
+        (0, Xe.useMemo)(
           () => ({
             body: s.readOrEmpty("personal_missions_30.tooltip.assembling.viewAnimation"),
-            resId: re
-              .resolve("views")
-              .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+            resId: K.resolve("views").read((e) =>
+              e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+            ),
           }),
           [s],
         ),
       );
-    const d = s.readOrEmpty(`personal_missions_30.detail.descr.historical.${i}`).split("\n");
-    return (0, Cs.jsxs)(U.div, {
+    const d = s.readOrEmpty(`personal_missions_30.detail.descr.historical.${n}`).split("\n");
+    return (0, As.jsxs)(G.div, {
       style: o,
-      className: _e(Ls, e),
+      className: Y(ks, e),
       children: [
-        (0, Cs.jsxs)("div", {
-          className: Rs,
+        (0, As.jsxs)("div", {
+          className: Bs,
           children: [
-            (0, Cs.jsx)("div", {
-              className: Bs,
+            (0, As.jsx)("div", {
+              className: Qs,
               children: s.readOrEmpty("personal_missions_30.main.assembling.component"),
             }),
-            n?.hasAssemblingVideo &&
-              (0, Cs.jsx)(I, {
+            r?.hasAssemblingVideo &&
+              (0, As.jsx)(f, {
                 theme: "secondary",
-                className: Vs,
+                className: Hs,
                 ...l,
                 onClick: function () {
-                  (t.showDetailVideo(i), l.onClick());
+                  (i.showDetailVideo(n), l.onClick());
                 },
-                children: (0, Cs.jsx)(T, {
+                children: (0, As.jsx)(T, {
                   path: "personal_missions_30.common.video",
                   width: 32,
                   height: 32,
-                  className: ks,
+                  className: $s,
                 }),
               }),
           ],
         }),
-        (0, Cs.jsx)(P, {
+        (0, As.jsx)(M, {
           split: !0,
-          text: s.readOrEmpty(`personal_missions_30.detail.name.${i}`),
-          className: Hs,
+          text: s.readOrEmpty(`personal_missions_30.detail.name.${n}`),
+          className: Ws,
         }),
-        (0, Cs.jsx)(r, {
-          children: (0, Cs.jsx)(Oe, {
-            className: $s,
-            areaClassName: Qs,
-            children: d.map((e, s) => (0, Cs.jsx)(P, { split: !0, text: e, className: Fs }, s)),
+        (0, As.jsx)(re, {
+          children: (0, As.jsx)(t, {
+            className: qs,
+            areaClassName: Fs,
+            children: d.map((e, s) => (0, As.jsx)(M, { split: !0, text: e, className: Us }, s)),
           }),
         }),
       ],
     });
   }),
-  qs = "Assembling_aad1dbe5",
-  Us = "Assembling_wrapper_455363c4",
-  Ys = "Assembling_infoBox_ec2ebc27",
-  zs = "Assembling_base__disabled_ca5e9f6e",
-  Gs = "Assembling_zoomOut_8760d796",
-  Ks = Pe(function () {
-    const { model: e, controls: s } = Os(),
+  Gs = "Assembling_aad1dbe5",
+  zs = "Assembling_wrapper_455363c4",
+  Ks = "Assembling_infoBox_ec2ebc27",
+  Xs = "Assembling_base__disabled_ca5e9f6e",
+  Zs = "Assembling_zoomOut_8760d796",
+  Js = De(function () {
+    const { model: e, controls: s } = js(),
       a = e.activeDetailId.get(),
-      { animationInProgress: t } = As();
+      { animationInProgress: t } = Ms();
     return (
-      pe(b.ESCAPE, function () {
-        t || (a ? _s.send({ type: "HIDE_DETAIL_INFO", action: gs }) : s.goBack());
+      be(L.ESCAPE, function () {
+        t || (a ? ps.send({ type: "HIDE_DETAIL_INFO", action: fs }) : s.goBack());
       }),
-      (0, Cs.jsx)("div", {
-        className: _e(qs, t && zs),
+      (0, As.jsx)("div", {
+        className: Y(Gs, t && Xs),
         children:
           a &&
-          (0, Cs.jsxs)("div", {
-            className: Us,
-            children: [(0, Cs.jsx)(Ws, { className: Ys }), (0, Cs.jsx)(Ds, { className: Gs })],
+          (0, As.jsxs)("div", {
+            className: zs,
+            children: [(0, As.jsx)(Ys, { className: Ks }), (0, As.jsx)(Vs, { className: Zs })],
           }),
       })
     );
   }),
-  Xs = {
+  ea = {
     base: "Separator_ad87e1c2",
     separator: "Separator_a31c4ceb",
     separator__left: "Separator_separator__left_99aa190",
     separatorPattern: "Separator_separatorPattern_151b0785",
   };
-function Zs({ className: e, type: s = "default" }) {
-  return (0, Cs.jsxs)("div", {
-    className: _e(Xs.base, Xs[`base__${s}`], e),
+function sa({ className: e, type: s = "default" }) {
+  return (0, As.jsxs)("div", {
+    className: Y(ea.base, ea[`base__${s}`], e),
     children: [
-      "default" === s && (0, Cs.jsx)("div", { className: _e(Xs.separator, Xs.separator__left) }),
-      (0, Cs.jsx)("div", { className: Xs.separatorPattern }),
-      "default" === s && (0, Cs.jsx)("div", { className: Xs.separator }),
+      "default" === s && (0, As.jsx)("div", { className: Y(ea.separator, ea.separator__left) }),
+      (0, As.jsx)("div", { className: ea.separatorPattern }),
+      "default" === s && (0, As.jsx)("div", { className: ea.separator }),
     ],
   });
 }
-var Js = "assault",
-  ea = "breakthrough",
-  sa = "sniper",
-  aa = "support",
-  ta = "universal",
-  ia = "default",
-  na = "role",
-  ra = [Be.ASSAULT, Be.SNIPER, Be.SUPPORT],
-  oa = ra.map((e) => {
+var aa = "assault",
+  ta = "breakthrough",
+  ia = "sniper",
+  na = "support",
+  ra = "universal",
+  oa = "default",
+  la = "role",
+  da = [$e.ASSAULT, $e.SNIPER, $e.SUPPORT],
+  ca = da.map((e) => {
     return {
       id: e,
       label:
         ((s = e),
-        re
-          .resolve("intl")
-          .toUpperCase(
-            re.resolve("strings").readOrEmpty(`personal_missions_30.common.category.${s}`),
-          )),
+        K.resolve("intl").toUpperCase(
+          K.resolve("strings").readOrEmpty(`personal_missions_30.common.category.${s}`),
+        )),
     };
     var s;
   });
-function la(e, s, a) {
+function _a(e, s, a) {
   return e.find((e) => e[s] === a);
 }
-var [da, ca] = y()(({ observableModel: e }) => {
+var [ma, ua] = O()(({ observableModel: e }) => {
     const s = { ...e.primitives(["missionsCategory"]), allMissions: e.arrayClone("allMissions") },
-      a = M.model((e) => {
-        const a = la(s.allMissions.get(), "operationId", e);
+      a = V.model((e) => {
+        const a = _a(s.allMissions.get(), "operationId", e);
         if (!a) throw new Error(`operation with operationId: ${e} was not found`);
         return a;
       }),
-      t = M.model((e) => {
+      t = V.model((e) => {
         const t = a(e).missionsCategorizations;
         if (!t) throw new Error(`missionsCategorizations with operationId: ${e} was not found`);
         const i = s.missionsCategory.get(),
-          n = la(t, "missionsCategory", i);
+          n = _a(t, "missionsCategory", i);
         if (!n) throw new Error(`missions with missionsCategory: ${i} was not found`);
         return n.missions;
       }),
-      i = M.model((e, s) => {
-        const a = Te(t(s), e);
+      i = V.model((e, s) => {
+        const a = D(t(s), e);
         if (!a) throw new Error(`mission with index ${e} was not found`);
         return a;
       }),
-      n = M.primitive((e) => a(e).operationName),
-      r = M.primitive((e) => ({
+      n = V.primitive((e) => a(e).operationName),
+      r = V.primitive((e) => ({
         minLevel: a(e).minRequiredVehicle,
         maxLevel: a(e).maxRequiredVehicle,
       }));
@@ -898,26 +897,26 @@ var [da, ca] = y()(({ observableModel: e }) => {
         vehicleLevelsById: r,
       },
     };
-  }, g),
-  _a = {
+  }, ve),
+  pa = {
     base: "VehicleItem_4773539d",
     base__role: "VehicleItem_base__role_f4574026",
     icon: "VehicleItem_icon_622e4ecc",
     header: "VehicleItem_header_5a7536ee",
   };
-function ma({ item: e, type: s = ia, className: a }) {
-  const t = re.resolve("strings"),
-    i = s === na ? "roles" : "vehicleTypes",
-    n = s === na ? "personal_missions_30.common.role" : "menu.header.vehicleType";
-  return (0, Cs.jsxs)("div", {
-    className: _e(_a.base, _a[`base__${s}`], a),
+function ga({ item: e, type: s = oa, className: a }) {
+  const t = K.resolve("strings"),
+    i = s === la ? "roles" : "vehicleTypes",
+    n = s === la ? "personal_missions_30.common.role" : "menu.header.vehicleType";
+  return (0, As.jsxs)("div", {
+    className: Y(pa.base, pa[`base__${s}`], a),
     children: [
-      (0, Cs.jsx)(T, { path: `personal_missions_30.common.${i}.${G(e)}`, className: _a.icon }),
-      (0, Cs.jsx)("div", { className: _a.header, children: t.readOrEmpty(`${n}.${G(e)}`) }),
+      (0, As.jsx)(T, { path: `personal_missions_30.common.${i}.${ue(e)}`, className: pa.icon }),
+      (0, As.jsx)("div", { className: pa.header, children: t.readOrEmpty(`${n}.${ue(e)}`) }),
     ],
   });
 }
-var ua = {
+var ha = {
     base: "CategoryInfo_c4876b8",
     icon: "CategoryInfo_icon_2d0fb57a",
     title: "CategoryInfo_title_3745f90",
@@ -926,76 +925,76 @@ var ua = {
     description: "CategoryInfo_description_3c4aef16",
     highlightedText: "CategoryInfo_highlightedText_76a530ff",
   },
-  pa = Pe(function ({ className: e }) {
-    const s = re.resolve("strings"),
-      { model: a } = Os(),
-      { model: t } = ca(),
-      n = t.missionsCategory.get(),
+  ba = De(function ({ className: e }) {
+    const s = K.resolve("strings"),
+      { model: a } = js(),
+      { model: t } = ua(),
+      i = t.missionsCategory.get(),
       r = a.activeOperationId.get();
-    return (0, Cs.jsxs)("div", {
-      className: _e(ua.base, e),
+    return (0, As.jsxs)("div", {
+      className: Y(ha.base, e),
       children: [
-        (0, Cs.jsx)(T, {
-          path: `personal_missions_30.category.c_64x64.${n}`,
+        (0, As.jsx)(T, {
+          path: `personal_missions_30.category.c_64x64.${i}`,
           width: "64rem",
           height: "64rem",
           adaptive: {
-            large: { width: 80, height: 80, path: `personal_missions_30.category.c_80x80.${n}` },
+            large: { width: 80, height: 80, path: `personal_missions_30.category.c_80x80.${i}` },
           },
-          className: ua.icon,
+          className: ha.icon,
         }),
-        (0, Cs.jsx)("div", {
-          className: ua.title,
-          children: s.readOrEmpty(`personal_missions_30.common.category.${n}`),
+        (0, As.jsx)("div", {
+          className: ha.title,
+          children: s.readOrEmpty(`personal_missions_30.common.category.${i}`),
         }),
-        (0, Cs.jsx)(Zs, { type: "withoutAlpha", className: ua.separator }),
-        (0, Cs.jsxs)("div", {
-          className: ua.descriptionBlock,
+        (0, As.jsx)(sa, { type: "withoutAlpha", className: ha.separator }),
+        (0, As.jsxs)("div", {
+          className: ha.descriptionBlock,
           children: [
-            (0, Cs.jsx)(i, {
+            (0, As.jsx)(n, {
               path: "personal_missions_30.main.missions.category.description",
               params: {
-                category: s.readOrEmpty(`personal_missions_30.common.category.${n}`),
-                operationName: (0, Cs.jsx)("div", {
-                  className: ua.highlightedText,
+                category: s.readOrEmpty(`personal_missions_30.common.category.${i}`),
+                operationName: (0, As.jsx)("div", {
+                  className: ha.highlightedText,
                   children: t.computes.operationNameById(r),
                 }),
-                minLevel: _(t.computes.vehicleLevelsById(r).minLevel),
-                maxLevel: _(t.computes.vehicleLevelsById(r).maxLevel),
+                minLevel: y(t.computes.vehicleLevelsById(r).minLevel),
+                maxLevel: y(t.computes.vehicleLevelsById(r).maxLevel),
               },
-              className: ua.description,
+              className: ha.description,
             }),
-            (0, Cs.jsx)(i, {
-              path: `personal_missions_30.main.missions.category.vehicles.${n}`,
+            (0, As.jsx)(n, {
+              path: `personal_missions_30.main.missions.category.vehicles.${i}`,
               params: {
-                HT: (0, Cs.jsx)(ma, { item: Q }),
-                MT: (0, Cs.jsx)(ma, { item: w }),
-                LT: (0, Cs.jsx)(ma, { item: we }),
-                TD: (0, Cs.jsx)(ma, { item: Ae }),
-                SPG: (0, Cs.jsx)(ma, { item: "SPG" }),
-                breakthrough: (0, Cs.jsx)(ma, { item: ea, type: na }),
-                assault: (0, Cs.jsx)(ma, { item: Js, type: na }),
-                universal: (0, Cs.jsx)(ma, { item: ta, type: na }),
-                sniper: (0, Cs.jsx)(ma, { item: sa, type: na }),
-                support: (0, Cs.jsx)(ma, { item: aa, type: na }),
+                HT: (0, As.jsx)(ga, { item: Pe }),
+                MT: (0, As.jsx)(ga, { item: o }),
+                LT: (0, As.jsx)(ga, { item: A }),
+                TD: (0, As.jsx)(ga, { item: q }),
+                SPG: (0, As.jsx)(ga, { item: "SPG" }),
+                breakthrough: (0, As.jsx)(ga, { item: ta, type: la }),
+                assault: (0, As.jsx)(ga, { item: aa, type: la }),
+                universal: (0, As.jsx)(ga, { item: ra, type: la }),
+                sniper: (0, As.jsx)(ga, { item: ia, type: la }),
+                support: (0, As.jsx)(ga, { item: na, type: la }),
               },
-              className: ua.vehicles,
+              className: ha.vehicles,
             }),
           ],
         }),
       ],
     });
   });
-function ga({ id: e, label: s }) {
-  const a = se({
-    contentId: re
-      .resolve("views")
-      .read((e) => e.mono.personal_missions_30.tooltips.missions_category_tooltip("resId")),
+function fa({ id: e, label: s }) {
+  const a = ie({
+    contentId: K.resolve("views").read((e) =>
+      e.mono.personal_missions_30.tooltips.missions_category_tooltip("resId"),
+    ),
     args: { category: e },
   });
-  return (0, Cs.jsx)(Z.Tab, { tabId: e, ...a, children: s });
+  return (0, As.jsx)(Q.Tab, { tabId: e, ...a, children: s });
 }
-var ha = (function (e) {
+var va = (function (e) {
     return (
       (e.ACTIVE = "active"),
       (e.DISABLED = "disabled"),
@@ -1004,8 +1003,8 @@ var ha = (function (e) {
       e
     );
   })({}),
-  ba = e(ve(), 1),
-  fa = {
+  Na = e(de(), 1),
+  Ia = {
     base: "ArrowButton_472a47bc",
     base__small: "ArrowButton_base__small_406dfd6e",
     base__medium: "ArrowButton_base__medium_3ee48459",
@@ -1015,44 +1014,44 @@ var ha = (function (e) {
     base__left: "ArrowButton_base__left_45ed34a5",
     icon: "ArrowButton_icon_440f072",
   },
-  va = { up: "up", right: "right", down: "down", left: "left" },
-  Na = "small",
-  Ia = "medium",
-  xa = "large",
-  Ea = (0, ze.forwardRef)(function (
-    { arrowDirection: e = va.right, size: s, className: a, classNames: t, ...i },
+  xa = { up: "up", right: "right", down: "down", left: "left" },
+  Ea = "small",
+  ya = "medium",
+  Sa = "large",
+  Oa = (0, Xe.forwardRef)(function (
+    { arrowDirection: e = xa.right, size: s, className: a, classNames: t, ...i },
     n,
   ) {
-    return (0, Cs.jsx)(I, {
+    return (0, As.jsx)(f, {
       ...i,
       theme: "secondary",
-      className: _e(fa.base, fa[`base__${s}`], fa[`base__${e}`], a),
+      className: Y(Ia.base, Ia[`base__${s}`], Ia[`base__${e}`], a),
       autoAlignContent: !1,
       classNames: t,
       ref: n,
-      children: (0, Cs.jsx)("div", { className: _e(fa.icon, t?.icon) }),
+      children: (0, As.jsx)("div", { className: Y(Ia.icon, t?.icon) }),
     });
   });
-Ea.direction = va;
-var ya = "ShadowLine_a5bf2ece",
-  Sa = "ShadowLine_glow_2c471335",
-  Oa = "ShadowLine_line_f4e55e79",
-  Ca = "ShadowLine_dash_24e41869",
-  wa = "ShadowLine_dash__left_1f7623b0",
-  ja = "ShadowLine_dash__right_81c6c0e4";
-function Aa({ children: e }) {
-  return (0, Cs.jsxs)("div", {
-    className: ya,
+Oa.direction = xa;
+var Ca = "ShadowLine_a5bf2ece",
+  wa = "ShadowLine_glow_2c471335",
+  ja = "ShadowLine_line_f4e55e79",
+  Aa = "ShadowLine_dash_24e41869",
+  Pa = "ShadowLine_dash__left_1f7623b0",
+  Ta = "ShadowLine_dash__right_81c6c0e4";
+function Ma({ children: e }) {
+  return (0, As.jsxs)("div", {
+    className: Ca,
     children: [
       e,
-      (0, Cs.jsx)("div", { className: Sa }),
-      (0, Cs.jsx)("div", { className: Oa }),
-      (0, Cs.jsx)("div", { className: _e(Ca, wa) }),
-      (0, Cs.jsx)("div", { className: _e(Ca, ja) }),
+      (0, As.jsx)("div", { className: wa }),
+      (0, As.jsx)("div", { className: ja }),
+      (0, As.jsx)("div", { className: Y(Aa, Pa) }),
+      (0, As.jsx)("div", { className: Y(Aa, Ta) }),
     ],
   });
 }
-var Ta = {
+var Da = {
   base: "MissionNumber_36d5d4af",
   base__missions: "MissionNumber_base__missions_59467b17",
   base__completed: "MissionNumber_base__completed_59467b17",
@@ -1067,42 +1066,42 @@ var Ta = {
   mission: "MissionNumber_mission_9ce6f188",
   subtitle: "MissionNumber_subtitle_f0005ad0",
 };
-function Pa({
+function La({
   cardType: e,
   missionStatus: s,
   currentMissionNumber: a,
   maxMissions: t,
-  className: n,
+  className: i,
 }) {
-  return (0, Cs.jsxs)("div", {
-    className: _e(Ta.base, Ta[`base__${s}`], Ta[`base__${e}`], n),
+  return (0, As.jsxs)("div", {
+    className: Y(Da.base, Da[`base__${s}`], Da[`base__${e}`], i),
     children: [
-      (0, Cs.jsx)("div", { className: Ta.line }),
-      (0, Cs.jsx)(Aa, {
-        children: (0, Cs.jsx)("div", {
-          className: Ta.content,
+      (0, As.jsx)("div", { className: Da.line }),
+      (0, As.jsx)(Ma, {
+        children: (0, As.jsx)("div", {
+          className: Da.content,
           children: (() => {
             switch (e) {
-              case ms:
-                return (0, Cs.jsx)(i, {
-                  className: Ta.counter,
+              case gs:
+                return (0, As.jsx)(n, {
+                  className: Da.counter,
                   path: "personal_missions_30.main.mission.counter",
                   params: {
                     maxValue: t,
-                    currentValue: (0, Cs.jsx)("div", {
-                      className: _e(Ta.currentValue, a === t && Ta.currentValue__done),
+                    currentValue: (0, As.jsx)("div", {
+                      className: Y(Da.currentValue, a === t && Da.currentValue__done),
                       children: a,
                     }),
                   },
                 });
-              case us:
-                return (0, Cs.jsxs)(Cs.Fragment, {
+              case hs:
+                return (0, As.jsxs)(As.Fragment, {
                   children: [
-                    (0, Cs.jsx)("div", { className: Ta.mission, children: a }),
-                    s === ha.ACTIVE &&
-                      (0, Cs.jsx)("div", {
-                        className: Ta.subtitle,
-                        children: (0, Cs.jsx)(i, {
+                    (0, As.jsx)("div", { className: Da.mission, children: a }),
+                    s === va.ACTIVE &&
+                      (0, As.jsx)("div", {
+                        className: Da.subtitle,
+                        children: (0, As.jsx)(n, {
                           path: "personal_missions_30.main.mission.subtitle",
                         }),
                       }),
@@ -1117,29 +1116,29 @@ function Pa({
     ],
   });
 }
-var Ma = "VehiclesProgress_d2b4bea6",
-  Da = "VehiclesProgress_container_3dc9329c",
-  La = "VehiclesProgress_done_db1d3990",
-  Ra = "VehiclesProgress_vehicle_3344a8a1",
-  Va = "VehiclesProgress_done__visible_b31330f7";
-function ka({ currentProgress: e, maxProgress: s, className: a, ...t }) {
-  return (0, Cs.jsx)("div", {
+var Ra = "VehiclesProgress_d2b4bea6",
+  Va = "VehiclesProgress_container_3dc9329c",
+  ka = "VehiclesProgress_done_db1d3990",
+  Ba = "VehiclesProgress_vehicle_3344a8a1",
+  Ha = "VehiclesProgress_done__visible_b31330f7";
+function $a({ currentProgress: e, maxProgress: s, className: a, ...t }) {
+  return (0, As.jsx)("div", {
     ...t,
-    className: _e(Ma, a),
-    children: d(s, (s) =>
-      (0, Cs.jsxs)(
+    className: Y(Ra, a),
+    children: oe(s, (s) =>
+      (0, As.jsxs)(
         "div",
         {
-          className: Da,
+          className: Va,
           children: [
-            (0, Cs.jsx)(T, {
-              className: Ra,
+            (0, As.jsx)(T, {
+              className: Ba,
               path: "personal_missions_30.common.card.vehicle",
               width: "64rem",
               height: "64rem",
             }),
-            (0, Cs.jsx)(T, {
-              className: _e(La, s < e && Va),
+            (0, As.jsx)(T, {
+              className: Y(ka, s < e && Ha),
               path: "personal_missions_30.common.card.done",
               width: "64rem",
               height: "64rem",
@@ -1151,190 +1150,178 @@ function ka({ currentProgress: e, maxProgress: s, className: a, ...t }) {
     ),
   });
 }
-var Ba = "Progress_431da46b",
-  Ha = "Progress_separator_5e9f0d5b",
-  $a = "Progress_line_6fc99c5a",
-  Qa = "Progress_icon_14b45aa1",
-  Fa = "Progress_bab84485";
-function Wa({
+var Qa = "Progress_431da46b",
+  Wa = "Progress_separator_5e9f0d5b",
+  qa = "Progress_line_6fc99c5a",
+  Fa = "Progress_icon_14b45aa1",
+  Ua = "Progress_bab84485";
+function Ya({
   cardIndex: e,
   cardType: s,
   currentProgressValue: a,
   maxProgressValue: t,
   className: i,
 }) {
-  const n = re.resolve("views"),
+  const n = K.resolve("views"),
     { breakpoint: r } = F(),
-    l = He(r.weight, o.medium) && s === ms,
-    d = se({
+    o = Qe(r.weight, l.medium) && s === gs,
+    d = ie({
       contentId: n.read((e) =>
         e.mono.personal_missions_30.tooltips.mission_progress_tooltip("resId"),
       ),
       args: { missionIndex: e },
     });
-  return (0, Cs.jsxs)("div", {
-    className: _e(Ba, i),
+  return (0, As.jsxs)("div", {
+    className: Y(Qa, i),
     children: [
-      !l &&
-        (0, Cs.jsxs)("div", {
-          className: Ha,
+      !o &&
+        (0, As.jsxs)("div", {
+          className: Wa,
           children: [
-            (0, Cs.jsx)("div", { className: $a }),
-            (0, Cs.jsx)(T, {
-              className: Qa,
+            (0, As.jsx)("div", { className: qa }),
+            (0, As.jsx)(T, {
+              className: Fa,
               path: "personal_missions_30.common.card.done_separator",
               width: "16rem",
               height: "17rem",
             }),
-            (0, Cs.jsx)("div", { className: $a }),
+            (0, As.jsx)("div", { className: qa }),
           ],
         }),
-      (0, Cs.jsx)(ka, { ...d, currentProgress: a, maxProgress: t, className: Fa }),
+      (0, As.jsx)($a, { ...d, currentProgress: a, maxProgress: t, className: Ua }),
     ],
   });
 }
-var qa = e(h(), 1),
-  Ua = (e, s) => window.getComputedStyle(e, null).getPropertyValue(s),
-  Ya = (e, s, a) => {
-    const t = a.getContext("2d"),
-      i = Array.from(e).length;
-    if (!t || 0 === i) return 0;
-    t.font = ((e) => {
-      const s = Ua(e, "font-weight"),
-        a = Ua(e, "font-size"),
-        t = Ua(e, "font-family");
-      return `${s} ${V(parseFloat(a))}px ${t}`;
-    })(s);
-    const n = t.measureText(e),
-      r = ((e) => {
-        const s = Ua(e, "letter-spacing"),
-          [a] = s.match(/[a-z%]+$/);
-        return "em" === a ? parseFloat(Ua(e, "font-size")) * parseFloat(s) : parseFloat(s);
-      })(s);
-    return Math.ceil(n.width + (i - 1) * V(r));
-  },
+var Ga = e(p(), 1),
   za = (e) => {
     if (e.start >= e.end - 1) return e.start;
     const s = Math.floor((e.start + e.end) / 2),
-      a = e.words.slice(0, s).join(" ");
-    return Math.ceil(Ya(a, e.element, e.canvas) / e.element.getBoundingClientRect().width) <= 1
+      a = e.words.slice(0, s).join("");
+    return Math.ceil(
+      ((e, s) => ((s.textContent = e), Math.ceil(s.getBoundingClientRect().width)))(a, e.probe) /
+        e.element.getBoundingClientRect().width,
+    ) <= 1
       ? za({ ...e, start: s })
       : za({ ...e, end: s });
   },
-  Ga = "MultilineOverflow_ec9f8e47",
-  Ka = "MultilineOverflow_base__truncated_f602d646",
-  Xa = "MultilineOverflow_text_b39629e",
-  Za = "MultilineOverflow_truncatedContent_b0ee4004",
-  Ja = "MultilineOverflow_singleLine_c231496e",
-  et = "MultilineOverflow_line_ffcfe2ce",
-  st = (0, ze.forwardRef)(function (
+  Ka = "MultilineOverflow_ec9f8e47",
+  Xa = "MultilineOverflow_base__truncated_f602d646",
+  Za = "MultilineOverflow_text_b39629e",
+  Ja = "MultilineOverflow_truncatedContent_b0ee4004",
+  et = "MultilineOverflow_singleLine_c231496e",
+  st = "MultilineOverflow_probe_4c58f7e8",
+  at = "MultilineOverflow_line_ffcfe2ce",
+  tt = K.resolve("langCode"),
+  it = (0, Xe.forwardRef)(function (
     { text: e, lines: s, className: a, onChange: t, split: i, simpleTooltipParams: n, ...r },
     o,
   ) {
-    const l = ce(
-        ke.CUSTOM_SIMPLE,
-        (0, ze.useMemo)(
+    const l = pe(
+        He.CUSTOM_SIMPLE,
+        (0, Xe.useMemo)(
           () => ({
             ...n,
-            resId: re
-              .resolve("views")
-              .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+            resId: K.resolve("views").read((e) =>
+              e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+            ),
           }),
           [n],
         ),
       ),
-      d = (0, ze.useRef)(null),
-      c = (0, ze.useRef)(null),
-      [_, m] = (0, ze.useState)(!1),
-      [u, p] = (0, ze.useState)([]),
-      [g, h] = (0, ze.useState)(0),
-      b = me(),
-      f = (0, ze.useMemo)(() => document.createElement("canvas"), []),
-      N = (0, ze.useCallback)(() => (c.current ? c.current.getBoundingClientRect().height : 0), []),
-      I = (0, ze.useCallback)(
+      d = (0, Xe.useRef)(null),
+      c = (0, Xe.useRef)(null),
+      _ = (0, Xe.useRef)(null),
+      [m, u] = (0, Xe.useState)(!1),
+      [p, g] = (0, Xe.useState)([]),
+      [h, b] = (0, Xe.useState)(0),
+      f = ge(),
+      v = (0, Xe.useCallback)(() => (c.current ? c.current.getBoundingClientRect().height : 0), []),
+      N = (0, Xe.useCallback)(
         (e) => {
-          const s = N();
+          const s = v();
           return e && s ? Math.round(e.scrollHeight / s) : 0;
         },
-        [N],
+        [v],
       );
-    const x = (0, ze.useCallback)(() => {
-        if (I(d.current) <= s) return m(!1);
-        m(!0);
-        const a = e.split(" ");
-        p(
-          Array.from(new Array(s)).reduce((e, t, i) => {
-            if (!d.current) return e;
-            const n = e.reduce((e, s) => e + s.length, 0),
-              r = a.slice(n);
-            if (i === s - 1) return (e.push(r), e);
-            const o = za({ start: 0, end: r.length, words: r, element: d.current, canvas: f });
-            return (e.push(r.slice(0, o)), e);
-          }, []),
+    const I = (0, Xe.useCallback)(() => {
+        if (N(d.current) <= s) return u(!1);
+        u(!0);
+        const a = Ae(P(e, tt), tt, (e) => e);
+        if (!d.current || !_.current) return g([]);
+        g(
+          ((e, s, a, t) =>
+            Array.from(new Array(s)).reduce((i, n, r) => {
+              const o = i.reduce((e, s) => e + s.length, 0),
+                l = e.slice(o);
+              if (r === s - 1) return (i.push(l), i);
+              const d = za({ start: 0, end: l.length, words: l, element: a, probe: t });
+              return (i.push(l.slice(0, d)), i);
+            }, []))(a, s, d.current, _.current),
         );
-      }, [f, I, s, e]),
-      E = (0, ze.useCallback)(() => {
-        b.run(() => {
-          (h(N() * s), x());
+      }, [N, s, e]),
+      x = (0, Xe.useCallback)(() => {
+        f.run(() => {
+          (b(v() * s), I());
         });
-      }, [N, s, b, x]);
+      }, [v, s, f, I]);
     return (
-      (0, ze.useEffect)(E, [E]),
-      Ne(E, [E]),
-      (0, ze.useEffect)(() => {
-        t?.(_);
-      }, [t, _]),
-      (0, Cs.jsxs)("div", {
+      (0, Xe.useEffect)(x, [x]),
+      Ee(x, [x]),
+      (0, Xe.useEffect)(() => {
+        t?.(m);
+      }, [t, m]),
+      (0, As.jsxs)("div", {
         ...r,
         ref: o,
-        className: (0, qa.default)(Ga, a, _ && Ka),
+        className: (0, Ga.default)(Ka, a, m && Xa),
         onMouseEnter: function (e) {
-          (r.onMouseEnter?.(e), _ && l.onMouseEnter(e));
+          (r.onMouseEnter?.(e), m && l.onMouseEnter(e));
         },
         onClick: function (e) {
-          (r.onClick?.(e), _ && l.onClick());
+          (r.onClick?.(e), m && l.onClick());
         },
         onMouseLeave: function (e) {
-          (r.onMouseLeave?.(e), _ && l.onMouseLeave());
+          (r.onMouseLeave?.(e), m && l.onMouseLeave());
         },
         children: [
-          (0, Cs.jsx)("div", {
+          (0, As.jsx)("div", {
             ref: d,
-            className: Xa,
-            style: { maxHeight: `${v(g)}rem` },
-            children: (0, Cs.jsx)(P, { text: e, split: i }),
-          }),
-          (0, Cs.jsx)("div", {
             className: Za,
-            children: u.map((e, s) =>
-              (0, Cs.jsx)("div", { className: et, children: e.join(" ") }, s),
+            style: { maxHeight: `${k(h)}rem` },
+            children: (0, As.jsx)(M, { text: e, split: i }),
+          }),
+          (0, As.jsx)("div", {
+            className: Ja,
+            children: p.map((e, s) =>
+              (0, As.jsx)("div", { className: at, children: e.join("") }, s),
             ),
           }),
-          (0, Cs.jsx)("div", { ref: c, className: Ja, children: R.strings.common.common.dot() }),
+          (0, As.jsx)("div", { ref: c, className: et, children: R.strings.common.common.dot() }),
+          (0, As.jsx)("div", { ref: _, className: st }),
         ],
       })
     );
   }),
-  at = {
-    [ms]: {
-      [o.extraSmall]: { double: 2, doubleRequired: 1, single: 5 },
-      [o.small]: { double: 2, doubleRequired: 1, single: 5 },
-      [o.medium]: { double: 3, doubleRequired: 3, single: 8 },
-      [o.large]: { double: 3, doubleRequired: 3, single: 8 },
-      [o.extraLarge]: { double: 3, doubleRequired: 3, single: 9 },
+  nt = {
+    [gs]: {
+      [l.extraSmall]: { double: 2, doubleRequired: 1, single: 5 },
+      [l.small]: { double: 2, doubleRequired: 1, single: 5 },
+      [l.medium]: { double: 3, doubleRequired: 3, single: 8 },
+      [l.large]: { double: 3, doubleRequired: 3, single: 8 },
+      [l.extraLarge]: { double: 3, doubleRequired: 3, single: 9 },
     },
-    [us]: {
-      [o.extraSmall]: { double: 4, doubleRequired: 3, single: 8 },
-      [o.small]: { double: 4, doubleRequired: 3, single: 8 },
-      [o.medium]: { double: 5, doubleRequired: 4, single: 10 },
-      [o.large]: { double: 5, doubleRequired: 4, single: 10 },
-      [o.extraLarge]: { double: 5, doubleRequired: 4, single: 10 },
+    [hs]: {
+      [l.extraSmall]: { double: 4, doubleRequired: 3, single: 8 },
+      [l.small]: { double: 4, doubleRequired: 3, single: 8 },
+      [l.medium]: { double: 5, doubleRequired: 4, single: 10 },
+      [l.large]: { double: 5, doubleRequired: 4, single: 10 },
+      [l.extraLarge]: { double: 5, doubleRequired: 4, single: 10 },
     },
   };
-function tt(e, s, a) {
+function rt(e, s, a) {
   return s ? a.single : e ? a.doubleRequired : a.double;
 }
-var it = {
+var ot = {
   base: "Quest_555c39f7",
   image: "Quest_image_83f034ec",
   base__missions: "Quest_base__missions_3236e985",
@@ -1342,7 +1329,7 @@ var it = {
   title: "Quest_title_e8e4a50f",
   quest: "Quest_a31e9bfc",
 };
-function nt({
+function lt({
   cardType: e,
   quest: { questCondition: s, summary: a, questType: t },
   singleQuest: i,
@@ -1351,15 +1338,15 @@ function nt({
 }) {
   const { breakpoint: o } = F(),
     l = (function (e, s) {
-      return at[e][s];
+      return nt[e][s];
     })(e, o.name),
-    d = e === us,
-    c = (0, ze.useMemo)(() => ({ header: a, body: s }), [s, a]);
-  return (0, Cs.jsxs)("div", {
-    className: _e(it.base, it[`base__${e}`], r),
+    d = e === hs,
+    c = (0, Xe.useMemo)(() => ({ header: a, body: s }), [s, a]);
+  return (0, As.jsxs)("div", {
+    className: Y(ot.base, ot[`base__${e}`], r),
     children: [
-      (0, Cs.jsx)(T, {
-        className: it.image,
+      (0, As.jsx)(T, {
+        className: ot.image,
         path: d
           ? `personal_missions_30.quest_type.c_128x128.icon_battle_condition_${t}`
           : `personal_missions_30.quest_type.c_64x64.icon_battle_condition_${t}`,
@@ -1375,81 +1362,44 @@ function nt({
           },
         },
       }),
-      (0, Cs.jsxs)("div", {
-        className: it.wrapper,
+      (0, As.jsxs)("div", {
+        className: ot.wrapper,
         children: [
-          (0, Cs.jsx)("div", { className: it.title, children: a }),
-          (0, Cs.jsx)(st, {
+          (0, As.jsx)("div", { className: ot.title, children: a }),
+          (0, As.jsx)(it, {
             split: !0,
             text: s,
-            className: it.quest,
+            className: ot.quest,
             simpleTooltipParams: c,
-            lines: tt(!n, i, l),
+            lines: rt(!n, i, l),
           }),
         ],
       }),
     ],
   });
 }
-var rt = "QuestSeparator_43fba5a4",
-  ot = "QuestSeparator_dots_e1abf39e",
-  lt = "QuestSeparator_arrow_9ef069fe",
-  dt = "QuestSeparator_text_a5a5c2eb";
-function ct({ className: e }) {
-  return (0, Cs.jsxs)("div", {
-    className: _e(rt, e),
-    children: [
-      (0, Cs.jsx)(T, {
-        path: "personal_missions_30.common.card.dots",
-        width: "48rem",
-        height: "4rem",
-      }),
-      (0, Cs.jsx)(T, {
-        path: "personal_missions_30.common.card.arrow",
-        width: "16rem",
-        height: "16rem",
-      }),
-      (0, Cs.jsx)(i, {
-        className: dt,
-        path: "personal_missions_30.main.mission.mission.quest.separator",
-      }),
-      (0, Cs.jsx)(T, {
-        className: lt,
-        path: "personal_missions_30.common.card.arrow",
-        width: "16rem",
-        height: "16rem",
-      }),
-      (0, Cs.jsx)(T, {
-        className: ot,
-        path: "personal_missions_30.common.card.dots",
-        width: "48rem",
-        height: "4rem",
-      }),
-    ],
-  });
-}
-var _t = {
+var dt = {
   base: "Quests_36d28d52",
   quest: "Quests_quest_55d2c50",
   base__missions: "Quests_base__missions_f09ce410",
   base__default: "Quests_base__default_f09ce410",
   questSeparator: "Quests_questSeparator_622bda04",
 };
-function mt({ cardType: e, mission: { allQuestsRequired: s, quests: a }, className: t }) {
-  return (0, Cs.jsx)("div", {
-    className: _e(_t.base, _t[`base__${e}`], t),
+function ct({ cardType: e, mission: { allQuestsRequired: s, quests: a }, className: t }) {
+  return (0, As.jsx)("div", {
+    className: Y(dt.base, dt[`base__${e}`], t),
     children: a.map((t, i) =>
-      (0, Cs.jsxs)(
-        ze.Fragment,
+      (0, As.jsxs)(
+        Xe.Fragment,
         {
           children: [
-            !s && i > 0 && (0, Cs.jsx)(ct, { className: _t.questSeparator }),
-            (0, Cs.jsx)(nt, {
+            !s && i > 0 && (0, As.jsx)(qe, { className: dt.questSeparator }),
+            (0, As.jsx)(lt, {
               quest: t,
               cardType: e,
               singleQuest: 1 === a.length,
               allQuestsRequired: s,
-              className: _t.quest,
+              className: dt.quest,
             }),
           ],
         },
@@ -1458,42 +1408,42 @@ function mt({ cardType: e, mission: { allQuestsRequired: s, quests: a }, classNa
     ),
   });
 }
-var ut = {
+var _t = {
   base: "Rewards_1a8854f",
   reward: "Rewards_reward_28325b8d",
   base__big: "Rewards_base__big_405577a5",
 };
-function pt({ rewards: e, imageSize: s = m.Small, className: a }) {
-  return (0, Cs.jsx)("div", {
-    className: _e(ut.base, ut[`base__${s}`], a),
+function mt({ rewards: e, imageSize: s = d.Small, className: a }) {
+  return (0, As.jsx)("div", {
+    className: Y(_t.base, _t[`base__${s}`], a),
     children: e.map((e, a) =>
-      (0, Cs.jsx)("div", { className: ut.reward, children: (0, Cs.jsx)(ae, { ...$e(e, s) }) }, a),
+      (0, As.jsx)("div", { className: _t.reward, children: (0, As.jsx)(_e, { ...We(e, s) }) }, a),
     ),
   });
 }
-var gt = {
+var ut = {
   base: "Disabled_e625fb0e",
   text: "Disabled_text_291ac5b3",
   base__missions: "Disabled_base__missions_3cd47f61",
 };
-function ht({ cardType: e = ms }) {
-  const s = re.resolve("strings");
-  return (0, Cs.jsxs)("div", {
-    className: _e(gt.base, gt[`base__${e}`]),
+function pt({ cardType: e = gs }) {
+  const s = K.resolve("strings");
+  return (0, As.jsxs)("div", {
+    className: Y(ut.base, ut[`base__${e}`]),
     children: [
-      (0, Cs.jsx)(T, {
+      (0, As.jsx)(T, {
         path: "personal_missions_30.common.card.alert",
         width: "48rem",
         height: "48rem",
       }),
-      (0, Cs.jsx)("div", {
-        className: gt.text,
+      (0, As.jsx)("div", {
+        className: ut.text,
         children: s.readOrEmpty("personal_missions_30.main.mission.text.alert"),
       }),
     ],
   });
 }
-var bt = {
+var gt = {
   card: "MissionsCard_card_397fd5a8",
   base: "MissionsCard_87d065e9",
   base__active: "MissionsCard_base__active_612e59cb",
@@ -1514,102 +1464,102 @@ var bt = {
   shadowLine: "MissionsCard_shadowLine_32ae564b",
   missionNumber: "MissionsCard_missionNumber_1408b413",
 };
-function ft(e) {
-  return e === ha.COMPLETED ? le.done : e === ha.LOCKED ? le.locked : void 0;
+function ht(e) {
+  return e === va.COMPLETED ? ae.done : e === va.LOCKED ? ae.locked : void 0;
 }
-var vt = (0, ze.memo)(
-    (0, ze.forwardRef)(function ({ index: e, mission: s }, a) {
-      const t = re.resolve("strings"),
-        i = s.missionStatus === ha.ACTIVE,
-        n = s.missionStatus === ha.ACTIVE ? m.Big : m.Small,
-        r = s.missionStatus === ha.LOCKED || s.missionStatus === ha.DISABLED,
-        o = ce(
-          ke.CUSTOM_SIMPLE,
-          (0, ze.useMemo)(
+var bt = (0, Xe.memo)(
+    (0, Xe.forwardRef)(function ({ index: e, mission: s }, a) {
+      const t = K.resolve("strings"),
+        i = s.missionStatus === va.ACTIVE,
+        n = s.missionStatus === va.ACTIVE ? d.Big : d.Small,
+        r = s.missionStatus === va.LOCKED || s.missionStatus === va.DISABLED,
+        o = pe(
+          He.CUSTOM_SIMPLE,
+          (0, Xe.useMemo)(
             () => ({
               body: t.readOrEmpty(
-                `personal_missions_30.main.missions.card.tooltip.${s.missionStatus === ha.COMPLETED ? le.done : le.locked}`,
+                `personal_missions_30.main.missions.card.tooltip.${s.missionStatus === va.COMPLETED ? ae.done : ae.locked}`,
               ),
-              resId: re
-                .resolve("views")
-                .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+              resId: K.resolve("views").read((e) =>
+                e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+              ),
             }),
             [s.missionStatus, t],
           ),
         );
-      return (0, Cs.jsxs)("div", {
-        ref: L([a]),
-        className: _e(bt.base, bt[`base__${s.missionStatus}`]),
+      return (0, As.jsxs)("div", {
+        ref: B([a]),
+        className: Y(gt.base, gt[`base__${s.missionStatus}`]),
         children: [
-          (0, Cs.jsx)(Pa, { ...s, cardType: us, className: _e(i && bt.missionNumber) }),
-          (0, Cs.jsx)(J, {
+          (0, As.jsx)(La, { ...s, cardType: hs, className: Y(i && gt.missionNumber) }),
+          (0, As.jsx)(se, {
             disableMouse: !0,
             selected: i,
-            status: ft(s.missionStatus),
+            status: ht(s.missionStatus),
             disabled: r,
-            className: bt.content,
-            classNames: { wrapper: _e(!r && bt.cardWrapper), card: bt.cardComponent },
-            children: (0, Cs.jsx)("div", {
-              className: bt.card,
+            className: gt.content,
+            classNames: { wrapper: Y(!r && gt.cardWrapper), card: gt.cardComponent },
+            children: (0, As.jsx)("div", {
+              className: gt.card,
               children: (() => {
                 switch (s.missionStatus) {
-                  case ha.ACTIVE:
-                  case ha.COMPLETED:
-                  case ha.LOCKED:
-                    return (0, Cs.jsxs)("div", {
-                      className: bt.innerContent,
+                  case va.ACTIVE:
+                  case va.COMPLETED:
+                  case va.LOCKED:
+                    return (0, As.jsxs)("div", {
+                      className: gt.innerContent,
                       children: [
-                        (0, Cs.jsx)(mt, { mission: s, className: bt.quests, cardType: us }),
-                        (0, Cs.jsxs)("div", {
-                          className: bt.footer,
+                        (0, As.jsx)(ct, { mission: s, className: gt.quests, cardType: hs }),
+                        (0, As.jsxs)("div", {
+                          className: gt.footer,
                           children: [
                             s.maxProgressValue > 1 &&
-                              (0, Cs.jsx)(Wa, {
+                              (0, As.jsx)(Ya, {
                                 ...s,
                                 cardIndex: e,
-                                cardType: us,
-                                className: bt.progress,
+                                cardType: hs,
+                                className: gt.progress,
                               }),
-                            (0, Cs.jsx)(Zs, { type: "withoutAlpha", className: bt.separator }),
-                            (0, Cs.jsx)(pt, {
+                            (0, As.jsx)(sa, { type: "withoutAlpha", className: gt.separator }),
+                            (0, As.jsx)(mt, {
                               rewards: s.rewards,
                               imageSize: n,
-                              className: bt.rewards,
+                              className: gt.rewards,
                             }),
                           ],
                         }),
                       ],
                     });
-                  case ha.DISABLED:
-                    return (0, Cs.jsx)(ht, { cardType: us });
+                  case va.DISABLED:
+                    return (0, As.jsx)(pt, { cardType: hs });
                   default:
                     console.error(`Unexpected mission status: ${s.missionStatus}`);
                 }
               })(),
             }),
           }),
-          s.missionStatus === ha.LOCKED &&
-            (0, Cs.jsxs)(Cs.Fragment, {
+          s.missionStatus === va.LOCKED &&
+            (0, As.jsxs)(As.Fragment, {
               children: [
-                (0, Cs.jsx)("div", { className: bt.brightLine }),
-                (0, Cs.jsx)("div", { className: bt.shadowLine }),
-                (0, Cs.jsx)(T, {
+                (0, As.jsx)("div", { className: gt.brightLine }),
+                (0, As.jsx)("div", { className: gt.shadowLine }),
+                (0, As.jsx)(T, {
                   path: "personal_missions_30.common.card.status_lock_icon",
-                  className: bt.lockedIcon,
+                  className: gt.lockedIcon,
                 }),
               ],
             }),
-          ft(s.missionStatus) && (0, Cs.jsx)("div", { className: bt.tooltipZone, ...o }),
+          ht(s.missionStatus) && (0, As.jsx)("div", { className: gt.tooltipZone, ...o }),
         ],
       });
     }),
   ),
-  Nt = "DraggingOverlay_599243d";
-function It() {
-  const e = me();
-  return (ee(() => e.run(he)), (0, Cs.jsx)("div", { className: Nt }));
+  ft = "DraggingOverlay_599243d";
+function vt() {
+  const e = ge();
+  return (te(() => e.run(H)), (0, As.jsx)("div", { className: ft }));
 }
-var xt = {
+var Nt = {
     base: "ScrollableCards_cede7903",
     content: "ScrollableCards_content_8c53892b",
     scroll: "ScrollableCards_scroll_9fc4c76",
@@ -1617,27 +1567,27 @@ var xt = {
     button__left: "ScrollableCards_button__left_3baf8988",
     button__right: "ScrollableCards_button__right_619f434e",
   },
-  Et = "visible",
-  yt = Pe(function ({ currentAnimationState: e }) {
-    const { model: s } = Os(),
-      { model: a } = ca(),
+  It = "visible",
+  xt = De(function ({ currentAnimationState: e }) {
+    const { model: s } = js(),
+      { model: a } = ua(),
       { breakpoint: t } = F(),
-      i = He(t.weight, o.medium) ? Ia : xa,
+      i = Qe(t.weight, l.medium) ? ya : Sa,
       n = s.activeOperationId.get(),
-      r = a.computes.missionsByCategory(n),
-      d = C(r, (e) => e.missionStatus === ha.ACTIVE),
-      _ = (0, ze.useRef)([]),
-      m = (0, ze.useRef)(null),
-      u = (0, ze.useRef)(null),
-      { api: p } = ie(),
-      g = me(),
-      h = K(),
-      b = l(p, c.horizontal, void 0, { gapBeforeStart: 5 }),
-      f = H(() => {
+      o = a.computes.missionsByCategory(n),
+      d = r(o, (e) => e.missionStatus === va.ACTIVE),
+      c = (0, Xe.useRef)([]),
+      _ = (0, Xe.useRef)(null),
+      u = (0, Xe.useRef)(null),
+      { api: p } = m(),
+      g = ge(),
+      h = J(),
+      b = x(p, N.horizontal, void 0, { gapBeforeStart: 5 }),
+      f = W(() => {
         g.run(() => {
           if (void 0 === d) return;
-          const e = _.current[d],
-            s = m.current,
+          const e = c.current[d],
+            s = _.current,
             a = u.current,
             t = p.getWrapperSize();
           e &&
@@ -1645,21 +1595,21 @@ var xt = {
             s &&
             a &&
             (p.animationScroll.scrollPosition.get() > e.offsetLeft + e.offsetWidth
-              ? (s.classList.add(Et), a.classList.remove(Et))
+              ? (s.classList.add(It), a.classList.remove(It))
               : e.offsetLeft > p.animationScroll.scrollPosition.get() + t
-                ? (a.classList.add(Et), s.classList.remove(Et))
-                : (a.classList.remove(Et), s.classList.remove(Et)));
+                ? (a.classList.add(It), s.classList.remove(It))
+                : (a.classList.remove(It), s.classList.remove(It)));
         });
       }),
-      v = (0, ze.useCallback)(
+      v = (0, Xe.useCallback)(
         function (e) {
           const s = p.getWrapperSize(),
-            a = _.current[e];
+            a = c.current[e];
           return a && s ? a.offsetLeft - s / 2 + a.offsetWidth / 2 : 0;
         },
         [p],
       ),
-      N = (0, ze.useCallback)(
+      I = (0, Xe.useCallback)(
         function (e) {
           const s = p.animationScroll.scrollPosition.get(),
             a = v(e);
@@ -1667,16 +1617,16 @@ var xt = {
         },
         [p, v, h],
       );
-    ((0, ze.useEffect)(() => {
+    ((0, Xe.useEffect)(() => {
       if (void 0 === d) return;
       const e = p.animationScroll.scrollPosition.get(),
         s = v(d);
       ((0 === e && s < 0) || e === s) && f();
     }, [d, p.animationScroll.scrollPosition, v, f]),
-      (0, ze.useEffect)(() => {
-        void 0 !== d && e === cs && g.run(() => N(d));
-      }, [d, N, g, e, p, f]),
-      (0, ze.useEffect)(
+      (0, Xe.useEffect)(() => {
+        void 0 !== d && e === us && g.run(() => I(d));
+      }, [d, I, g, e, p, f]),
+      (0, Xe.useEffect)(
         () => (
           p.events.on("change", f),
           p.events.on("recalculateContent", f),
@@ -1689,220 +1639,220 @@ var xt = {
         ),
         [d, p, g, f],
       ));
-    const I = (0, ze.useCallback)((e) => {
-        _.current.push(e);
+    const E = (0, Xe.useCallback)((e) => {
+        c.current.push(e);
       }, []),
-      E = ce(
-        ke.CUSTOM_SIMPLE,
-        (0, ze.useMemo)(
+      y = pe(
+        He.CUSTOM_SIMPLE,
+        (0, Xe.useMemo)(
           () => ({
-            body: re
-              .resolve("strings")
-              .readOrEmpty("personal_missions_30.main.missions.button.tooltip.toActiveMission"),
-            resId: re
-              .resolve("views")
-              .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+            body: K.resolve("strings").readOrEmpty(
+              "personal_missions_30.main.missions.button.tooltip.toActiveMission",
+            ),
+            resId: K.resolve("views").read((e) =>
+              e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+            ),
           }),
           [],
         ),
       );
-    function y() {
-      (void 0 !== d && N(d), h.play("carouselButton"), E.onClick());
+    function O() {
+      (void 0 !== d && I(d), h.play("carouselButton"), y.onClick());
     }
-    function S(e) {
-      (h.play("mouse-enter"), E.onMouseEnter(e));
+    function C(e) {
+      (h.play("mouse-enter"), y.onMouseEnter(e));
     }
-    return (0, Cs.jsxs)("div", {
-      className: xt.base,
+    return (0, As.jsxs)("div", {
+      className: Nt.base,
       children: [
-        (0, Cs.jsx)(x, {
-          areaClassName: xt.scroll,
-          children: (0, Cs.jsx)("div", {
-            className: xt.content,
-            children: r.map((e, s) =>
-              (0, Cs.jsx)(vt, { mission: e, index: s, ref: I }, e.currentMissionNumber),
+        (0, As.jsx)(S, {
+          areaClassName: Nt.scroll,
+          children: (0, As.jsx)("div", {
+            className: Nt.content,
+            children: o.map((e, s) =>
+              (0, As.jsx)(bt, { mission: e, index: s, ref: E }, e.currentMissionNumber),
             ),
           }),
         }),
         void 0 !== d &&
-          (0, Cs.jsxs)(Cs.Fragment, {
+          (0, As.jsxs)(As.Fragment, {
             children: [
-              (0, Cs.jsx)(Ea, {
+              (0, As.jsx)(Oa, {
                 silent: !0,
-                ...E,
-                ref: m,
+                ...y,
+                ref: _,
                 size: i,
                 arrowDirection: "left",
-                onClick: y,
-                onMouseEnter: S,
-                className: _e(xt.button, xt.button__left, xt.button__hidden),
+                onClick: O,
+                onMouseEnter: C,
+                className: Y(Nt.button, Nt.button__left, Nt.button__hidden),
               }),
-              (0, Cs.jsx)(Ea, {
+              (0, As.jsx)(Oa, {
                 silent: !0,
-                ...E,
+                ...y,
                 size: i,
                 ref: u,
                 arrowDirection: "right",
-                onClick: y,
-                onMouseEnter: S,
-                className: _e(xt.button, xt.button__right, xt.button__hidden),
+                onClick: O,
+                onMouseEnter: C,
+                className: Y(Nt.button, Nt.button__right, Nt.button__hidden),
               }),
             ],
           }),
-        ba.createPortal("dragging" === b.type && (0, Cs.jsx)(It, {}), document.body),
+        Na.createPortal("dragging" === b.type && (0, As.jsx)(vt, {}), document.body),
       ],
     });
   }),
-  St = "Missions_aa7824d8",
-  Ot = "Missions_tabs_41232459",
-  Ct = "Missions_tabs__disabled_44072e35",
-  wt = "Missions_category_a34a8a14",
-  jt = "Missions_separator_cf7f866c",
-  At = { opacity: 1, transform: "translateY(0rem)" },
-  Tt = { opacity: 0, transform: "translateY(-20rem)" },
-  Pt = Pe(function () {
-    const { controls: e } = Os(),
-      { model: s } = ca(),
+  Et = "Missions_aa7824d8",
+  yt = "Missions_tabs_41232459",
+  St = "Missions_tabs__disabled_44072e35",
+  Ot = "Missions_category_a34a8a14",
+  Ct = "Missions_separator_cf7f866c",
+  wt = { opacity: 1, transform: "translateY(0rem)" },
+  jt = { opacity: 0, transform: "translateY(-20rem)" },
+  At = De(function () {
+    const { controls: e } = js(),
+      { model: s } = ua(),
       { breakpoint: a } = F(),
-      t = He(a.weight, o.large),
-      { animationInProgress: i } = As(),
-      n = Re(_s, (e) => e.value),
-      [r, l] = oe(() => ({ from: { opacity: 0 } })),
-      [d, c] = oe(() => ({ from: { opacity: 0 } })),
-      [_, m] = oe(() => ({ from: { opacity: 0, transform: "translateY(-20rem)" } })),
-      [u, p] = oe(() => ({ from: { opacity: 0, transform: "translateY(20rem)" } }));
+      t = Qe(a.weight, l.large),
+      { animationInProgress: i } = Ms(),
+      n = ke(ps, (e) => e.value),
+      [r, o] = ce(() => ({ from: { opacity: 0 } })),
+      [d, c] = ce(() => ({ from: { opacity: 0 } })),
+      [_, m] = ce(() => ({ from: { opacity: 0, transform: "translateY(-20rem)" } })),
+      [u, p] = ce(() => ({ from: { opacity: 0, transform: "translateY(20rem)" } }));
     return (
-      de(() => {
-        l.start({
+      me(() => {
+        o.start({
           opacity: 1,
-          config: { duration: 300, easing: $.easeOutCubic },
+          config: { duration: 300, easing: xe.easeOutCubic },
           onRest: () => {
-            bs(
+            Ns(
               [
-                m.start({ ...At, config: { duration: 300, easing: $.easeOutQuart } }),
-                p.start({ ...At, config: { duration: 300, easing: $.easeOutQuart } }),
-                c.start({ opacity: 1, config: { duration: 400, easing: $.easeOutQuart } }),
+                m.start({ ...wt, config: { duration: 300, easing: xe.easeOutQuart } }),
+                p.start({ ...wt, config: { duration: 300, easing: xe.easeOutQuart } }),
+                c.start({ opacity: 1, config: { duration: 400, easing: xe.easeOutQuart } }),
               ],
               () => {
-                (_s.send({ type: "TO_IDLE" }), e.updateAnimationState(Ye.IDLE));
+                (ps.send({ type: "TO_IDLE" }), e.updateAnimationState(Ke.IDLE));
               },
             );
           },
         });
       }),
-      pe(b.ESCAPE, () => {
+      be(L.ESCAPE, () => {
         i || e.goBack();
       }),
-      (0, ze.useEffect)(() => {
-        n === es &&
-          l.start({
+      (0, Xe.useEffect)(() => {
+        n === ts &&
+          o.start({
             opacity: 0,
             config: { duration: 200 },
             onRest: () => {
-              (_s.send({ type: "HIDE_MISSIONS_DONE" }), e.setCurrentState(Ns));
+              (ps.send({ type: "HIDE_MISSIONS_DONE" }), e.setCurrentState(Es));
             },
           });
-      }, [e, n, l]),
-      (0, Cs.jsxs)(U.div, {
+      }, [e, n, o]),
+      (0, As.jsxs)(G.div, {
         style: r,
-        className: St,
+        className: Et,
         children: [
-          (0, Cs.jsx)(Z, {
+          (0, As.jsx)(Q, {
             active: s.missionsCategory.get(),
-            theme: ye.primary,
-            size: t ? B.small : B.large,
+            theme: Me.primary,
+            size: t ? we.small : we.large,
             onActiveChange: (s) => {
               var a;
               ((a = () => {
                 e.changeCategory(s);
               }),
                 i ||
-                  (_s.send({ type: "SWITCH_MISSIONS" }),
-                  e.updateAnimationState(Ye.ANIMATION_STARTED),
+                  (ps.send({ type: "SWITCH_MISSIONS" }),
+                  e.updateAnimationState(Ke.ANIMATION_STARTED),
                   p.start({
                     opacity: 0,
                     transform: "translateY(20rem)",
-                    config: { duration: 400, easing: $.easeInQuart },
+                    config: { duration: 400, easing: xe.easeInQuart },
                   }),
                   m.start({
-                    ...Tt,
-                    config: { duration: 400, easing: $.easeInQuart },
+                    ...jt,
+                    config: { duration: 400, easing: xe.easeInQuart },
                     onRest: () => {
                       (a(),
                         m.start({
-                          ...At,
-                          config: { duration: 500, easing: $.easeOutQuart },
+                          ...wt,
+                          config: { duration: 500, easing: xe.easeOutQuart },
                           delay: 300,
                         }),
                         p.start({
-                          ...At,
-                          config: { duration: 500, easing: $.easeOutQuart },
+                          ...wt,
+                          config: { duration: 500, easing: xe.easeOutQuart },
                           delay: 300,
-                          onRest: () => _s.send({ type: "TO_IDLE" }),
+                          onRest: () => ps.send({ type: "TO_IDLE" }),
                         }));
                     },
                   }),
-                  bs(
+                  Ns(
                     [
                       p.start({
                         opacity: 0,
                         transform: "translateY(20rem)",
-                        config: { duration: 400, easing: $.easeInQuart },
+                        config: { duration: 400, easing: xe.easeInQuart },
                       }),
-                      m.start({ ...Tt, config: { duration: 400, easing: $.easeInQuart } }),
+                      m.start({ ...jt, config: { duration: 400, easing: xe.easeInQuart } }),
                     ],
                     () => {
                       (a(),
-                        bs(
+                        Ns(
                           [
                             m.start({
-                              ...At,
-                              config: { duration: 500, easing: $.easeOutQuart },
+                              ...wt,
+                              config: { duration: 500, easing: xe.easeOutQuart },
                               delay: 300,
                             }),
                             p.start({
-                              ...At,
-                              config: { duration: 500, easing: $.easeOutQuart },
+                              ...wt,
+                              config: { duration: 500, easing: xe.easeOutQuart },
                               delay: 300,
                             }),
                           ],
                           () => {
-                            (_s.send({ type: "TO_IDLE" }), e.updateAnimationState(Ye.IDLE));
+                            (ps.send({ type: "TO_IDLE" }), e.updateAnimationState(Ke.IDLE));
                           },
                         ));
                     },
                   )));
             },
-            children: (0, Cs.jsx)(U.div, {
+            children: (0, As.jsx)(G.div, {
               style: d,
-              children: (0, Cs.jsx)(Z.Switcher, {
-                className: _e(Ot, i && Ct),
-                children: oa.map(({ id: e, label: s }) => (0, Cs.jsx)(ga, { id: e, label: s }, e)),
+              children: (0, As.jsx)(Q.Switcher, {
+                className: Y(yt, i && St),
+                children: ca.map(({ id: e, label: s }) => (0, As.jsx)(fa, { id: e, label: s }, e)),
               }),
             }),
           }),
-          (0, Cs.jsxs)(U.div, {
+          (0, As.jsxs)(G.div, {
             style: _,
             children: [
-              (0, Cs.jsx)(pa, { className: wt }),
-              (0, Cs.jsx)(Zs, { type: "withoutAlpha", className: jt }),
+              (0, As.jsx)(ba, { className: Ot }),
+              (0, As.jsx)(sa, { type: "withoutAlpha", className: Ct }),
             ],
           }),
-          (0, Cs.jsx)(U.div, {
+          (0, As.jsx)(G.div, {
             style: u,
-            children: (0, Cs.jsx)(j, {
-              settings: xs,
-              children: (0, Cs.jsx)(yt, { currentAnimationState: n }),
+            children: (0, As.jsx)(ne, {
+              settings: Ss,
+              children: (0, As.jsx)(xt, { currentAnimationState: n }),
             }),
           }),
         ],
       })
     );
   }),
-  Mt = (function (e) {
+  Pt = (function (e) {
     return ((e.DAILY = "daily"), (e.WEEKLY = "weekly"), e);
   })({}),
-  Dt = (function (e) {
+  Tt = (function (e) {
     return (
       (e.DONE = "done"),
       (e.IN_PROGRESS = "inProgress"),
@@ -1911,10 +1861,10 @@ var xt = {
       e
     );
   })({}),
-  Lt = (function (e) {
+  Mt = (function (e) {
     return ((e.MAIN = "main"), (e.OPERATION = "operation"), (e.CAMPAIGN = "campaign"), e);
   })({}),
-  Rt = (function (e) {
+  Dt = (function (e) {
     return (
       (e.CAMPAIGN_FINISHED = "campaignFinished"),
       (e.NOT_ALL_COMPLETED = "notAllCompleted"),
@@ -1930,18 +1880,18 @@ var xt = {
       e
     );
   })({});
-function Vt(e) {
-  return d(e, (e) => ({
+function Lt(e) {
+  return oe(e, (e) => ({
     id: `quest_${e}`,
     questType: "damage",
     questCondition: "Kill 10 000 vehicles",
     summary: "Kill them all",
   }));
 }
-var kt = [
+var Rt = [
     {
       items: [{ name: "dossier_badge", icon: "badge_112" }, { name: "tankman" }],
-      rewardsType: Lt.MAIN,
+      rewardsType: Mt.MAIN,
       completedTasks: 3,
       tasksNumber: 3,
     },
@@ -1951,175 +1901,175 @@ var kt = [
         { name: "premium_plus_360" },
         { name: "style" },
       ],
-      rewardsType: Lt.OPERATION,
+      rewardsType: Mt.OPERATION,
       completedTasks: 2,
       tasksNumber: 3,
     },
     {
       items: [{ icon: "badge_117", name: "dossier_badge" }, { name: "attachment" }],
-      rewardsType: Lt.CAMPAIGN,
+      rewardsType: Mt.CAMPAIGN,
       completedTasks: 1,
       tasksNumber: 3,
     },
   ],
-  Bt = [
+  Vt = [
     {
-      status: Dt.DONE,
+      status: Tt.DONE,
       id: "s3_t8_vehElement_1",
       earnedPoint: 5,
       maxPoint: 5,
       hasAssemblingVideo: !0,
     },
     {
-      status: Dt.DONE,
+      status: Tt.DONE,
       id: "s3_t8_vehElement_2",
       earnedPoint: 10,
       maxPoint: 10,
       hasAssemblingVideo: !0,
     },
     {
-      status: Dt.DONE,
+      status: Tt.DONE,
       id: "s3_t8_vehElement_3",
       earnedPoint: 15,
       maxPoint: 15,
       hasAssemblingVideo: !0,
     },
     {
-      status: Dt.DONE,
+      status: Tt.DONE,
       id: "s3_t8_vehElement_4",
       earnedPoint: 20,
       maxPoint: 20,
       hasAssemblingVideo: !1,
     },
     {
-      status: Dt.DONE,
+      status: Tt.DONE,
       id: "s3_t8_vehElement_5",
       earnedPoint: 25,
       maxPoint: 25,
       hasAssemblingVideo: !0,
     },
     {
-      status: Dt.DONE,
+      status: Tt.DONE,
       id: "s3_t8_vehElement_6",
       earnedPoint: 30,
       maxPoint: 30,
       hasAssemblingVideo: !0,
     },
     {
-      status: Dt.DONE,
+      status: Tt.DONE,
       id: "s3_t8_vehElement_7",
       earnedPoint: 35,
       maxPoint: 35,
       hasAssemblingVideo: !1,
     },
     {
-      status: Dt.DONE,
+      status: Tt.DONE,
       id: "s3_t8_vehElement_8",
       earnedPoint: 40,
       maxPoint: 40,
       hasAssemblingVideo: !0,
     },
     {
-      status: Dt.NOT_RECEIVED,
+      status: Tt.NOT_RECEIVED,
       id: "s3_t8_vehElement_9",
       earnedPoint: 45,
       maxPoint: 45,
       hasAssemblingVideo: !0,
     },
     {
-      status: Dt.NOT_RECEIVED,
+      status: Tt.NOT_RECEIVED,
       id: "s3_t8_vehElement_10",
       earnedPoint: 5,
       maxPoint: 50,
       hasAssemblingVideo: !0,
     },
     {
-      status: Dt.IN_PROGRESS,
+      status: Tt.IN_PROGRESS,
       id: "s3_t8_vehElement_11",
       earnedPoint: 0,
       maxPoint: 55,
       hasAssemblingVideo: !1,
     },
     {
-      status: Dt.DEFAULT,
+      status: Tt.DEFAULT,
       id: "s3_t8_vehElement_12",
       earnedPoint: 0,
       maxPoint: 60,
       hasAssemblingVideo: !1,
     },
     {
-      status: Dt.DEFAULT,
+      status: Tt.DEFAULT,
       id: "s3_t8_vehElement_13",
       earnedPoint: 0,
       maxPoint: 65,
       hasAssemblingVideo: !1,
     },
     {
-      status: Dt.DEFAULT,
+      status: Tt.DEFAULT,
       id: "s3_t8_vehElement_14",
       earnedPoint: 0,
       maxPoint: 70,
       hasAssemblingVideo: !0,
     },
     {
-      status: Dt.DEFAULT,
+      status: Tt.DEFAULT,
       id: "s3_t8_vehElement_15",
       earnedPoint: 0,
       maxPoint: 75,
       hasAssemblingVideo: !0,
     },
   ],
-  Ht = [
+  kt = [
     { name: "style_3d" },
     { name: "premium_universal" },
     { name: "camouflage" },
     { name: "credits", value: "250 000" },
   ],
-  $t = [
+  Bt = [
     {
-      missionStatus: ha.ACTIVE,
+      missionStatus: va.ACTIVE,
       currentMissionNumber: 1,
       operationId: 8,
       maxMissions: 15,
       allQuestsRequired: !0,
       currentProgressValue: 1,
       maxProgressValue: 4,
-      missionCategory: Be.ASSAULT,
-      rewards: Ht,
-      quests: Vt(2),
+      missionCategory: $e.ASSAULT,
+      rewards: kt,
+      quests: Lt(2),
     },
     {
-      missionStatus: ha.ACTIVE,
+      missionStatus: va.ACTIVE,
       currentMissionNumber: 15,
       operationId: 8,
       maxMissions: 15,
       allQuestsRequired: !1,
       currentProgressValue: 3,
       maxProgressValue: 4,
-      missionCategory: Be.SNIPER,
-      rewards: Ht,
-      quests: Vt(2),
+      missionCategory: $e.SNIPER,
+      rewards: kt,
+      quests: Lt(2),
     },
     {
-      missionStatus: ha.ACTIVE,
+      missionStatus: va.ACTIVE,
       currentMissionNumber: 9,
       operationId: 8,
       maxMissions: 15,
       allQuestsRequired: !1,
       currentProgressValue: 2,
       maxProgressValue: 4,
-      missionCategory: Be.SUPPORT,
-      rewards: Ht,
-      quests: Vt(2),
+      missionCategory: $e.SUPPORT,
+      rewards: kt,
+      quests: Lt(2),
     },
   ],
-  Qt = [
-    { type: Mt.DAILY, maxPoints: 5, currentPoints: 2, isEnabled: !0, isProgressHidden: !1 },
-    { type: Mt.WEEKLY, maxPoints: 20, currentPoints: 20, isEnabled: !0, isProgressHidden: !1 },
+  Ht = [
+    { type: Pt.DAILY, maxPoints: 5, currentPoints: 2, isEnabled: !0, isProgressHidden: !1 },
+    { type: Pt.WEEKLY, maxPoints: 20, currentPoints: 20, isEnabled: !0, isProgressHidden: !1 },
   ],
-  Ft = [
+  $t = [
     {
-      state: Ve.ACTIVE,
+      state: Be.ACTIVE,
       completed: !0,
       operationIcon: "tile_8_1",
       operationName: "Tank-12",
@@ -2127,7 +2077,7 @@ var kt = [
       active: !0,
     },
     {
-      state: Ve.AVAILABLE,
+      state: Be.AVAILABLE,
       operationIcon: "tile_9_1",
       completed: !0,
       operationName: "ATB",
@@ -2135,7 +2085,7 @@ var kt = [
       active: !1,
     },
     {
-      state: Ve.UNAVAILABLE,
+      state: Be.UNAVAILABLE,
       operationIcon: "tile_10_1",
       operationName: "Tiger",
       completed: !0,
@@ -2143,14 +2093,14 @@ var kt = [
       active: !1,
     },
   ],
-  Wt = [
+  Qt = [
     {
       operationId: 8,
-      operationState: Ve.COMPLETED,
-      rewards: kt,
-      details: Bt,
-      missions: $t,
-      additionalMissions: Qt,
+      operationState: Be.COMPLETED,
+      rewards: Rt,
+      details: Vt,
+      missions: Bt,
+      additionalMissions: Ht,
       deltaFrom: 20,
       maxValue: 600,
       value: 5,
@@ -2158,11 +2108,11 @@ var kt = [
     },
     {
       operationId: 9,
-      operationState: Ve.AVAILABLE,
-      rewards: kt,
-      details: Bt,
-      missions: $t,
-      additionalMissions: Qt,
+      operationState: Be.AVAILABLE,
+      rewards: Rt,
+      details: Vt,
+      missions: Bt,
+      additionalMissions: Ht,
       deltaFrom: 20,
       maxValue: 600,
       value: 230,
@@ -2170,31 +2120,31 @@ var kt = [
     },
     {
       operationId: 10,
-      operationState: Ve.COMPLETED_WITH_HONORS,
-      rewards: kt,
-      details: Bt,
-      missions: $t,
-      additionalMissions: Qt,
+      operationState: Be.COMPLETED_WITH_HONORS,
+      rewards: Rt,
+      details: Vt,
+      missions: Bt,
+      additionalMissions: Ht,
       deltaFrom: 20,
       maxValue: 600,
       value: 5,
       vehicleInHangar: !1,
     },
   ],
-  qt = {
+  Wt = {
     operationIdToPerform: 9,
-    status: Rt.AVAILABLE,
+    status: Dt.AVAILABLE,
     currentOperationId: 8,
     requiredVehicleLevel: 6,
     currentOperationName: "Crocodile",
     nextOperationName: "Tiger",
   },
-  Ut =
+  qt =
     (s({
       activeOperationId: 9,
-      menuItems: Ft,
-      operations: Wt,
-      mainScreenState: Ue.ASSEMBLING,
+      menuItems: $t,
+      operations: Qt,
+      mainScreenState: ze.ASSEMBLING,
       vehicle: {
         vehicleLvl: 4,
         isElite: !0,
@@ -2204,35 +2154,35 @@ var kt = [
         tags: "tag",
         vehicleNation: "germany",
       },
-      status: qt,
+      status: Wt,
       vehicleHighlighted: !1,
       campaignName: "Sector 3",
     }),
     (e) =>
-      e < zt.completedMissions
-        ? { status: ha.COMPLETED, currentProgressValue: 4 }
-        : e === zt.completedMissions
-          ? { status: ha.ACTIVE, currentProgressValue: 2 }
-          : e === zt.completedMissions + 1
-            ? { status: ha.DISABLED, currentProgressValue: 0 }
-            : { status: ha.LOCKED, currentProgressValue: 0 }),
-  Yt = [
+      e < Ut.completedMissions
+        ? { status: va.COMPLETED, currentProgressValue: 4 }
+        : e === Ut.completedMissions
+          ? { status: va.ACTIVE, currentProgressValue: 2 }
+          : e === Ut.completedMissions + 1
+            ? { status: va.DISABLED, currentProgressValue: 0 }
+            : { status: va.LOCKED, currentProgressValue: 0 }),
+  Ft = [
     { name: "style_3d" },
     { name: "premium_universal" },
     { name: "camouflage" },
     { name: "credits", value: "250 000" },
   ],
-  zt = { maximumMissions: 15, completedMissions: 3, maxProgressValue: 4 },
-  Gt = d(zt.maximumMissions, (e) => ({
-    missionStatus: Ut(e + 1).status,
+  Ut = { maximumMissions: 15, completedMissions: 3, maxProgressValue: 4 },
+  Yt = oe(Ut.maximumMissions, (e) => ({
+    missionStatus: qt(e + 1).status,
     currentMissionNumber: e + 1,
-    allQuestsRequired: Ce(),
-    currentProgressValue: Ut(e + 1).currentProgressValue,
-    maxProgressValue: zt.maxProgressValue,
-    rewards: Yt,
-    quests: Vt(A(1, 2)),
+    allQuestsRequired: _(),
+    currentProgressValue: qt(e + 1).currentProgressValue,
+    maxProgressValue: Ut.maxProgressValue,
+    rewards: Ft,
+    quests: Lt(c(1, 2)),
   })),
-  Kt = {
+  Gt = {
     getter: s({
       missionsModel: {
         allMissions: [
@@ -2242,9 +2192,9 @@ var kt = [
             minRequiredVehicle: 6,
             maxRequiredVehicle: 10,
             missionsCategorizations: [
-              { missionsCategory: Be.ASSAULT, missions: Gt },
-              { missionsCategory: Be.SNIPER, missions: Gt },
-              { missionsCategory: Be.SUPPORT, missions: Gt },
+              { missionsCategory: $e.ASSAULT, missions: Yt },
+              { missionsCategory: $e.SNIPER, missions: Yt },
+              { missionsCategory: $e.SUPPORT, missions: Yt },
             ],
           },
           {
@@ -2253,9 +2203,9 @@ var kt = [
             minRequiredVehicle: 6,
             maxRequiredVehicle: 10,
             missionsCategorizations: [
-              { missionsCategory: Be.ASSAULT, missions: Gt },
-              { missionsCategory: Be.SNIPER, missions: Gt },
-              { missionsCategory: Be.SUPPORT, missions: Gt },
+              { missionsCategory: $e.ASSAULT, missions: Yt },
+              { missionsCategory: $e.SNIPER, missions: Yt },
+              { missionsCategory: $e.SUPPORT, missions: Yt },
             ],
           },
           {
@@ -2264,52 +2214,52 @@ var kt = [
             minRequiredVehicle: 6,
             maxRequiredVehicle: 10,
             missionsCategorizations: [
-              { missionsCategory: Be.ASSAULT, missions: Gt },
-              { missionsCategory: Be.SNIPER, missions: Gt },
-              { missionsCategory: Be.SUPPORT, missions: Gt },
+              { missionsCategory: $e.ASSAULT, missions: Yt },
+              { missionsCategory: $e.SNIPER, missions: Yt },
+              { missionsCategory: $e.SUPPORT, missions: Yt },
             ],
           },
         ],
-        missionsCategory: Be.ASSAULT,
+        missionsCategory: $e.ASSAULT,
       },
     }),
-    controls: () => g,
+    controls: () => ve,
   },
-  Xt = { context: "model.missionsModel" };
-function Zt() {
-  return (0, Cs.jsx)(da, { options: Xt, mocks: Kt, mode: "real", children: (0, Cs.jsx)(Pt, {}) });
+  zt = { context: "model.missionsModel" };
+function Kt() {
+  return (0, As.jsx)(ma, { options: zt, mocks: Gt, mode: "real", children: (0, As.jsx)(At, {}) });
 }
-var Jt = "Background_af83c19a",
-  ei = "Background_6cd490f5",
-  si = "Background_noise_c5b84c8b";
-function ai({ className: e }) {
-  return (0, Cs.jsxs)("div", {
-    className: _e(Jt, e),
-    children: [(0, Cs.jsx)("div", { className: ei }), (0, Cs.jsx)("div", { className: si })],
+var Xt = "Background_af83c19a",
+  Zt = "Background_6cd490f5",
+  Jt = "Background_noise_c5b84c8b";
+function ei({ className: e }) {
+  return (0, As.jsxs)("div", {
+    className: Y(Xt, e),
+    children: [(0, As.jsx)("div", { className: Zt }), (0, As.jsx)("div", { className: Jt })],
   });
 }
-var ti = { rewardWidth: 296, detailWidth: 380 },
-  ii = { rewardWidth: 248, detailWidth: 260 },
-  ni = "done",
-  ri = "inProgress";
-var oi = new Set([Ve.COMPLETED, Ve.COMPLETED_WITH_HONORS]),
-  li = "Fill_done_81de6102",
-  di = "Fill_done__hidden_4a8ded52",
-  ci = "Fill_done__doneStatic_b04e330e",
-  _i = U(T),
-  mi = (0, ze.memo)(function ({ animationConfig: e, classNames: s }) {
-    const a = Y(),
-      { activeComponents: t } = Y(),
+var si = { rewardWidth: 296, detailWidth: 380 },
+  ai = { rewardWidth: 248, detailWidth: 260 },
+  ti = "done",
+  ii = "inProgress";
+var ni = new Set([Be.COMPLETED, Be.COMPLETED_WITH_HONORS]),
+  ri = "Fill_done_81de6102",
+  oi = "Fill_done__hidden_4a8ded52",
+  li = "Fill_done__doneStatic_b04e330e",
+  di = G(T),
+  ci = (0, Xe.memo)(function ({ animationConfig: e, classNames: s }) {
+    const a = z(),
+      { activeComponents: t } = z(),
       i = 100 * a.percentage,
       n = 100 * (a.previous?.percentage ?? 0),
       r = void 0 === a.previous ? i : n,
-      o = me(),
-      [l, d] = oe(() => ({ width: r }));
+      o = ge(),
+      [l, d] = ce(() => ({ width: r }));
     return (
-      (0, ze.useEffect)(() => {
+      (0, Xe.useEffect)(() => {
         o.run(() =>
           d.start(
-            X({
+            ee({
               baseValue: r,
               newValue: i,
               animationType: a.animationType,
@@ -2320,100 +2270,100 @@ var oi = new Set([Ve.COMPLETED, Ve.COMPLETED_WITH_HONORS]),
           ),
         );
       }, [i, d, r, a.animationType, e, t, o]),
-      (0, Cs.jsx)(_i, {
+      (0, As.jsx)(di, {
         path: "ui.progressbar.bg_pattern_base_filled_large",
-        className: _e(s?.done, li, !a.progressCompleted && di, a.progressCompleted && ci),
+        className: Y(s?.done, ri, !a.progressCompleted && oi, a.progressCompleted && li),
         repeat: "repeat",
         position: "left top",
         style: { width: l.width.to((e) => `${e}%`) },
       })
     );
   }),
-  ui = "ProgressBar_13ab2776",
-  pi = "ProgressBar_progressBar_f19231cf",
-  gi = ["growing", "shrinking"],
-  hi = ze.memo(function (e) {
-    const { introAnimationDone: s } = As(),
-      a = ce(
-        ke.PROGRESSION,
-        (0, ze.useMemo)(
+  _i = "ProgressBar_13ab2776",
+  mi = "ProgressBar_progressBar_f19231cf",
+  ui = ["growing", "shrinking"],
+  pi = Xe.memo(function (e) {
+    const { introAnimationDone: s } = Ms(),
+      a = pe(
+        He.PROGRESSION,
+        (0, Xe.useMemo)(
           () => ({
-            resId: re
-              .resolve("views")
-              .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+            resId: K.resolve("views").read((e) =>
+              e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+            ),
           }),
           [],
         ),
       );
-    return (0, Cs.jsx)("div", {
-      className: ui,
+    return (0, As.jsx)("div", {
+      className: _i,
       ...a,
-      children: (0, Cs.jsxs)(ne, {
+      children: (0, As.jsxs)(le, {
         size: "large",
         value: s ? e.value : e.prevValue,
         maxValue: e.maxValue,
-        className: pi,
+        className: mi,
         animationType: "grow",
         children: [
-          (0, Cs.jsxs)(ne.Fill, {
-            children: [(0, Cs.jsx)(ne.Fill.Filled, {}), (0, Cs.jsx)(mi, {})],
+          (0, As.jsxs)(le.Fill, {
+            children: [(0, As.jsx)(le.Fill.Filled, {}), (0, As.jsx)(ci, {})],
           }),
-          (0, Cs.jsx)(xe, { from: e.prevValue, steps: gi }),
+          (0, As.jsx)(Se, { from: e.prevValue, steps: ui }),
         ],
       }),
     });
   }),
-  bi = "Divider_657ed92",
-  fi = "Divider_separator_5e4040d8",
-  vi = "Divider_base__completed_76b1f722",
-  Ni = "Divider_point_cccdd49a";
-function Ii({ operationState: e, maxPoint: s, className: a }) {
-  const t = oi.has(e);
-  return (0, Cs.jsxs)("div", {
-    className: _e(bi, t && vi, a),
+  gi = "Divider_657ed92",
+  hi = "Divider_separator_5e4040d8",
+  bi = "Divider_base__completed_76b1f722",
+  fi = "Divider_point_cccdd49a";
+function vi({ operationState: e, maxPoint: s, className: a }) {
+  const t = ni.has(e);
+  return (0, As.jsxs)("div", {
+    className: Y(gi, t && bi, a),
     children: [
-      (0, Cs.jsx)("div", { className: fi }),
-      !t && (0, Cs.jsx)("div", { className: Ni, children: s }),
+      (0, As.jsx)("div", { className: hi }),
+      !t && (0, As.jsx)("div", { className: fi, children: s }),
     ],
   });
 }
-var xi = "ContentWrapper_border_e0f7c2c",
-  Ei = "ContentWrapper_border__bottom_e728cfac",
-  yi = "ContentWrapper_border__top_89652dc7";
-function Si({ children: e }) {
-  return (0, Cs.jsxs)(Cs.Fragment, {
+var Ni = "ContentWrapper_border_e0f7c2c",
+  Ii = "ContentWrapper_border__bottom_e728cfac",
+  xi = "ContentWrapper_border__top_89652dc7";
+function Ei({ children: e }) {
+  return (0, As.jsxs)(As.Fragment, {
     children: [
-      (0, Cs.jsx)(Zs, { className: _e(xi, yi) }),
+      (0, As.jsx)(sa, { className: Y(Ni, xi) }),
       e,
-      (0, Cs.jsx)(Zs, { className: _e(xi, Ei) }),
+      (0, As.jsx)(sa, { className: Y(Ni, Ii) }),
     ],
   });
 }
-var Oi = "InProgress_status_a90e1754",
-  Ci = "InProgress_point_12655571";
-function wi({ earnedPoint: e, id: s, maxPoint: a }) {
-  const t = re.resolve("strings");
-  return (0, Cs.jsx)(Si, {
-    children: (0, Cs.jsx)(i, {
-      ...ce(
-        ke.PM3_POINTS,
-        (0, ze.useMemo)(
+var yi = "InProgress_status_a90e1754",
+  Si = "InProgress_point_12655571";
+function Oi({ earnedPoint: e, id: s, maxPoint: a }) {
+  const t = K.resolve("strings");
+  return (0, As.jsx)(Ei, {
+    children: (0, As.jsx)(n, {
+      ...pe(
+        He.PM3_POINTS,
+        (0, Xe.useMemo)(
           () => ({
-            resId: re
-              .resolve("views")
-              .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+            resId: K.resolve("views").read((e) =>
+              e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+            ),
           }),
           [],
         ),
       ),
-      className: Oi,
+      className: yi,
       path: "personal_missions_30.main.progression.detail.status.active",
       params: {
-        icon: (0, Cs.jsx)(T, {
+        icon: (0, As.jsx)(T, {
           path: "personal_missions_30.points.c_24x24",
           width: "24rem",
           height: "24rem",
-          className: Ci,
+          className: Si,
         }),
         detailName: t.readOrEmpty(`personal_missions_30.detail.name.${s}`),
         earnedPoint: e,
@@ -2422,57 +2372,57 @@ function wi({ earnedPoint: e, id: s, maxPoint: a }) {
     }),
   });
 }
-var ji = "NotReceived_wrapper_4d14069c",
-  Ai = "NotReceived_button_75c05936",
-  Ti = "NotReceived_buttonContent_bee7d2fd",
-  Pi = "NotReceived_glareAttention_c2d53c79",
-  Mi = Pe(function ({ firstElementByStatus: e, id: s, onClaim: a }) {
-    const { controls: t } = Os(),
-      i = re.resolve("strings"),
-      { animationInProgress: n } = As(),
-      r = ce(
-        ke.CUSTOM_SIMPLE,
-        (0, ze.useMemo)(
+var Ci = "NotReceived_wrapper_4d14069c",
+  wi = "NotReceived_button_75c05936",
+  ji = "NotReceived_buttonContent_bee7d2fd",
+  Ai = "NotReceived_glareAttention_c2d53c79",
+  Pi = De(function ({ firstElementByStatus: e, id: s, onClaim: a }) {
+    const { controls: t } = js(),
+      i = K.resolve("strings"),
+      { animationInProgress: n } = Ms(),
+      r = pe(
+        He.CUSTOM_SIMPLE,
+        (0, Xe.useMemo)(
           () => ({
             body: i.readOrEmpty(
               "personal_missions_30.main.progression.mountButton." + (e ? "active" : "disable"),
             ),
-            resId: re
-              .resolve("views")
-              .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+            resId: K.resolve("views").read((e) =>
+              e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+            ),
           }),
           [e, i],
         ),
       ),
-      [o, l] = oe(() => ({
+      [o, l] = ce(() => ({
         from: { transform: "translate(10%, -220%) rotate(30deg)" },
         to: { transform: "translate(-60%, 30%) rotate(30deg)" },
         loop: !0,
         delay: 3e3,
-        config: { duration: 1e3, easing: $.easeOutCirc },
+        config: { duration: 1e3, easing: xe.easeOutCirc },
       }));
-    return (0, Cs.jsx)(Si, {
-      children: (0, Cs.jsxs)("div", {
-        className: ji,
+    return (0, As.jsx)(Ei, {
+      children: (0, As.jsxs)("div", {
+        className: Ci,
         children: [
-          (0, Cs.jsx)(I, {
+          (0, As.jsx)(f, {
             disabled: !e,
             theme: "primary",
             size: "small",
-            className: Ai,
-            classNames: { content: Ti },
+            className: wi,
+            classNames: { content: ji },
             ...r,
             onClick: function () {
               (r.onClick(), n || a(s));
             },
             children: i.readOrEmpty("personal_missions_30.main.progression.button"),
           }),
-          e && (0, Cs.jsx)(U.div, { style: o, className: Pi }),
+          e && (0, As.jsx)(G.div, { style: o, className: Ai }),
         ],
       }),
     });
   }),
-  Di = {
+  Ti = {
     base: "Detail_391b711d",
     content: "Detail_content_f72ba27c",
     wrapper: "Detail_wrapper_959320e3",
@@ -2500,158 +2450,158 @@ var ji = "NotReceived_wrapper_4d14069c",
     divider__last: "Detail_divider__last_4e63ed3b",
     video: "Detail_video_82d3b729",
   },
-  Li = Pe(function ({ index: e, detail: s, detailsLength: a, className: t }) {
-    const n = re.resolve("strings"),
-      r = re.resolve("videos"),
-      o = re.resolve("sounds"),
-      { model: l, controls: d } = Os(),
+  Mi = De(function ({ index: e, detail: s, detailsLength: a, className: t }) {
+    const i = K.resolve("strings"),
+      r = K.resolve("videos"),
+      o = K.resolve("sounds"),
+      { model: l, controls: d } = js(),
       c = l.computes.activeOperation(),
       _ = l.currentState.get(),
       m = l.computes.requiredDetailsPoint(),
-      [u, g] = (0, ze.useState)(s),
-      h = l.computes.firstDetailIndexByStatus(Dt.NOT_RECEIVED) === e,
+      [p, g] = (0, Xe.useState)(s),
+      h = l.computes.firstDetailIndexByStatus(Tt.NOT_RECEIVED) === e,
       b = l.activeDetailId.get(),
-      f = u.status === Dt.DONE,
-      v = b === u.id,
-      { animationInProgress: N } = As(),
-      I = ce(
-        ke.CUSTOM_SIMPLE,
-        (0, ze.useMemo)(
+      f = p.status === Tt.DONE,
+      v = b === p.id,
+      { animationInProgress: N } = Ms(),
+      I = pe(
+        He.CUSTOM_SIMPLE,
+        (0, Xe.useMemo)(
           () => ({
-            body: re
-              .resolve("strings")
-              .readOrEmpty("personal_missions_30.main.progression.tooltip.detail.notDone"),
+            body: K.resolve("strings").readOrEmpty(
+              "personal_missions_30.main.progression.tooltip.detail.notDone",
+            ),
             split: !1,
-            resId: re
-              .resolve("views")
-              .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+            resId: K.resolve("views").read((e) =>
+              e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+            ),
           }),
           [],
         ),
       ),
-      [x, E] = oe(() => ({ from: { opacity: 1 }, config: { duration: 200 } }));
+      [x, E] = ce(() => ({ from: { opacity: 1 }, config: { duration: 200 } }));
     function y(e, s) {
-      (_ === Ns &&
-        (l.activeDetailId.set(s), _s.send({ type: "TO_DETAIL_INFO", detailId: s, action: e })),
-        _ === vs &&
+      (_ === Es &&
+        (l.activeDetailId.set(s), ps.send({ type: "TO_DETAIL_INFO", detailId: s, action: e })),
+        _ === xs &&
           ("" === b
-            ? (e === gs && (l.activeDetailId.set(s), d.showDetailInfo(s)),
-              e === ps && _s.send({ type: "HIDE_DETAIL_INFO", detailId: s, action: e }))
-            : _s.send({ type: "HIDE_DETAIL_INFO", detailId: s, action: e })));
+            ? (e === fs && (l.activeDetailId.set(s), d.showDetailInfo(s)),
+              e === bs && ps.send({ type: "HIDE_DETAIL_INFO", detailId: s, action: e }))
+            : ps.send({ type: "HIDE_DETAIL_INFO", detailId: s, action: e })));
     }
     function S(e) {
       (I.onClick(),
         v ||
           N ||
-          (f && (o.play("yes1"), y(gs, e)),
-          h && (d.updateAnimationState(Ye.ANIMATION_STARTED), y(ps, e))));
+          (f && (o.play("yes1"), y(fs, e)),
+          h && (d.updateAnimationState(Ke.ANIMATION_STARTED), y(bs, e))));
     }
     if (
-      ((0, ze.useEffect)(() => {
-        u.status !== s.status
+      ((0, Xe.useEffect)(() => {
+        p.status !== s.status
           ? E.start({
               opacity: 0,
               onRest: () => {
                 (g({ ...s }), E.start({ opacity: 1, delay: 150 }));
               },
             })
-          : u.earnedPoint !== s.earnedPoint && g({ ...s });
-      }, [E, s, u.status, u.earnedPoint]),
+          : p.earnedPoint !== s.earnedPoint && g({ ...s });
+      }, [E, s, p.status, p.earnedPoint]),
       c && m)
     )
-      return (0, Cs.jsxs)("div", {
+      return (0, As.jsxs)("div", {
         "data-name": "Detail",
-        className: _e(
-          Di.base,
-          Di[`base__${u.status}`],
-          Di[`base__${c.operationState}`],
-          v && f && Di.base__selected,
-          h && Di.base__firstNotReceived,
+        className: Y(
+          Ti.base,
+          Ti[`base__${p.status}`],
+          Ti[`base__${c.operationState}`],
+          v && f && Ti.base__selected,
+          h && Ti.base__firstNotReceived,
           t,
         ),
         children: [
           0 === e &&
-            (0, Cs.jsx)(Ii, {
+            (0, As.jsx)(vi, {
               maxPoint: 0,
               operationState: c.operationState,
-              className: _e(Di.divider, Di.divider__first),
+              className: Y(Ti.divider, Ti.divider__first),
             }),
-          (0, Cs.jsx)("div", { className: Di.background }),
-          (0, Cs.jsx)("div", { className: Di.glow }),
-          (0, Cs.jsx)(U.div, {
+          (0, As.jsx)("div", { className: Ti.background }),
+          (0, As.jsx)("div", { className: Ti.glow }),
+          (0, As.jsx)(G.div, {
             style: x,
-            className: Di.wrapper,
+            className: Ti.wrapper,
             children:
               h &&
-              (0, Cs.jsx)(p, {
+              (0, As.jsx)(u, {
                 src: r.readOrEmpty("personal_missions_30.main.detail_glow"),
-                className: Di.video,
+                className: Ti.video,
                 loop: !0,
                 autoplay: !0,
               }),
           }),
-          (0, Cs.jsxs)("div", {
-            className: Di.content,
+          (0, As.jsxs)("div", {
+            className: Ti.content,
             children: [
-              (0, Cs.jsx)("div", {
-                className: Di.detailName,
-                children: n.readOrEmpty(`personal_missions_30.detail.name.${u.id}`),
+              (0, As.jsx)("div", {
+                className: Ti.detailName,
+                children: i.readOrEmpty(`personal_missions_30.detail.name.${p.id}`),
               }),
-              (0, Cs.jsx)(T, {
-                path: `personal_missions_30.vehicle_detail.c_400x150.${u.id}`,
-                className: Di.detail,
+              (0, As.jsx)(T, {
+                path: `personal_missions_30.vehicle_detail.c_400x150.${p.id}`,
+                className: Ti.detail,
                 ...(!v && !f && I),
-                onClick: () => S(u.id),
+                onClick: () => S(p.id),
                 onMouseEnter: function (e) {
                   (!v && !f && I.onMouseEnter(e), ((f && !v) || h) && o.play("bp_improved_reward"));
                 },
               }),
-              (0, Cs.jsx)(T, {
+              (0, As.jsx)(T, {
                 path: "personal_missions_30.main.progression.arrow",
-                className: Di.arrow,
+                className: Ti.arrow,
               }),
-              (0, Cs.jsx)(T, {
+              (0, As.jsx)(T, {
                 path: "personal_missions_30.main.progression.preview_icon",
-                className: Di.preview,
+                className: Ti.preview,
               }),
-              (0, Cs.jsx)(U.div, {
+              (0, As.jsx)(G.div, {
                 style: x,
-                className: _e(Di.wrapper, u.status === Dt.DONE && Di.wrapper__disabled),
+                className: Y(Ti.wrapper, p.status === Tt.DONE && Ti.wrapper__disabled),
                 children: (() => {
-                  switch (u.status) {
-                    case Dt.IN_PROGRESS:
-                      return (0, Cs.jsx)(wi, { ...u });
-                    case Dt.NOT_RECEIVED:
-                      return (0, Cs.jsx)(Mi, { id: u.id, firstElementByStatus: h, onClaim: S });
+                  switch (p.status) {
+                    case Tt.IN_PROGRESS:
+                      return (0, As.jsx)(Oi, { ...p });
+                    case Tt.NOT_RECEIVED:
+                      return (0, As.jsx)(Pi, { id: p.id, firstElementByStatus: h, onClaim: S });
                   }
                 })(),
               }),
-              (0, Cs.jsx)(i, {
+              (0, As.jsx)(n, {
                 path: "personal_missions_30.main.progression.detailNumber",
-                className: _e(
-                  Di.detailNumber,
-                  u.status === Dt.IN_PROGRESS && Di.detailNumber__inProgress,
+                className: Y(
+                  Ti.detailNumber,
+                  p.status === Tt.IN_PROGRESS && Ti.detailNumber__inProgress,
                 ),
                 params: {
                   number: String(e + 1).padStart(
                     2,
-                    n.readOrEmpty("personal_missions_30.main.progression.counter.zero"),
+                    i.readOrEmpty("personal_missions_30.main.progression.counter.zero"),
                   ),
                 },
               }),
             ],
           }),
-          (0, Cs.jsx)(Ii, {
+          (0, As.jsx)(vi, {
             maxPoint: m[e],
-            className: _e(Di.divider, e === a - 1 && Di.divider__last),
+            className: Y(Ti.divider, e === a - 1 && Ti.divider__last),
             operationState: c.operationState,
           }),
         ],
       });
   }),
-  Ri = "Progress_wrapper_4bc654f5",
-  Vi = "Progress_dc1d47d2";
-function ki(e, s, a, t = []) {
+  Di = "Progress_wrapper_4bc654f5",
+  Li = "Progress_dc1d47d2";
+function Ri(e, s, a, t = []) {
   const i = t.findIndex((e) => e >= s),
     n = t[i];
   if (0 === s || -1 === i || void 0 === n) return s;
@@ -2659,9 +2609,9 @@ function ki(e, s, a, t = []) {
   if (!r) return 0;
   return i * e + ((s - (n - r.maxPoint)) / r.maxPoint) * e;
 }
-var Bi = Pe(
-    (0, ze.forwardRef)(function ({ className: e }, s) {
-      const { model: a } = Os(),
+var Vi = De(
+    (0, Xe.forwardRef)(function ({ className: e }, s) {
+      const { model: a } = js(),
         t = a.computes.activeOperation(),
         i = a.computes.requiredDetailsPoint();
       if (!t) return;
@@ -2675,23 +2625,23 @@ var Bi = Pe(
         } = t,
         _ = r.length,
         m = o / _,
-        u = ki(m, l, r, i),
-        p = ki(m, d, r, i);
-      return (0, Cs.jsxs)("div", {
-        className: _e(Vi, e),
+        u = Ri(m, l, r, i),
+        p = Ri(m, d, r, i);
+      return (0, As.jsxs)("div", {
+        className: Y(Li, e),
         ref: s,
         children: [
-          !oi.has(c) &&
-            (0, Cs.jsx)("div", {
-              className: Ri,
-              children: (0, Cs.jsx)(hi, { value: u, prevValue: p, maxValue: o }, n),
+          !ni.has(c) &&
+            (0, As.jsx)("div", {
+              className: Di,
+              children: (0, As.jsx)(pi, { value: u, prevValue: p, maxValue: o }, n),
             }),
-          r.map((e, s) => (0, Cs.jsx)(Li, { index: s, detail: e, detailsLength: _ }, e.id)),
+          r.map((e, s) => (0, As.jsx)(Mi, { index: s, detail: e, detailsLength: _ }, e.id)),
         ],
       });
     }),
   ),
-  Hi = {
+  ki = {
     base: "AdditionalReward_f8c5544e",
     title: "AdditionalReward_title_9b676874",
     items: "AdditionalReward_items_e9141083",
@@ -2705,57 +2655,57 @@ var Bi = Pe(
     bold: "AdditionalReward_bold_22e4e246",
     icon: "AdditionalReward_icon_286945a9",
   },
-  $i = re.resolve("sounds"),
-  Qi = re.resolve("strings"),
-  Fi = Pe(function ({
+  Bi = K.resolve("sounds"),
+  Hi = K.resolve("strings"),
+  $i = De(function ({
     reward: { completedTasks: e, items: s, rewardsType: a, tasksNumber: t },
-    index: n,
+    index: i,
   }) {
-    const { controls: r } = Os(),
-      o = e === t ? ni : ri,
-      l = ce(
-        ke.CUSTOM_SIMPLE,
-        (0, ze.useMemo)(
+    const { controls: r } = js(),
+      o = e === t ? ti : ii,
+      l = pe(
+        He.CUSTOM_SIMPLE,
+        (0, Xe.useMemo)(
           () => ({
-            body: Qi.readOrEmpty(`personal_missions_30.main.progression.tooltip.rewards.${a}`),
-            resId: re
-              .resolve("views")
-              .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+            body: Hi.readOrEmpty(`personal_missions_30.main.progression.tooltip.rewards.${a}`),
+            resId: K.resolve("views").read((e) =>
+              e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+            ),
           }),
           [a],
         ),
       );
-    return (0, Cs.jsxs)("div", {
-      className: _e(Hi.base, Hi[`base__${o}`], 0 === n && Hi.status__hidden),
+    return (0, As.jsxs)("div", {
+      className: Y(ki.base, ki[`base__${o}`], 0 === i && ki.status__hidden),
       children: [
-        (0, Cs.jsx)(i, {
+        (0, As.jsx)(n, {
           ...l,
-          className: Hi.title,
+          className: ki.title,
           path: `personal_missions_30.main.progression.reward.title.${a}`,
         }),
-        (0, Cs.jsx)("div", {
-          className: Hi.items,
+        (0, As.jsx)("div", {
+          className: ki.items,
           children: s.map((e, s) => {
             if ("string" == typeof e) return;
-            const a = e.name === Qe;
-            return (0, Cs.jsxs)(
+            const a = e.name === Fe;
+            return (0, As.jsxs)(
               "div",
               {
-                className: _e(Hi.reward, a && Hi.reward__style),
+                className: Y(ki.reward, a && ki.reward__style),
                 onMouseEnter: () => {
-                  a && $i.play("bp_improved_reward");
+                  a && Bi.play("bp_improved_reward");
                 },
                 onClick: () => {
-                  a && ($i.play("yes1"), r.showStylePreview(e.id));
+                  a && (Bi.play("yes1"), r.showStylePreview(e.id));
                 },
                 children: [
-                  (0, Cs.jsx)(ae, { ...$e(e, m.Big) }),
+                  (0, As.jsx)(_e, { ...We(e, d.Big) }),
                   a &&
-                    (0, Cs.jsx)(T, {
+                    (0, As.jsx)(T, {
                       path: "personal_missions_30.main.progression.preview_icon",
                       width: "100rem",
                       height: "100rem",
-                      className: Hi.preview,
+                      className: ki.preview,
                     }),
                 ],
               },
@@ -2763,32 +2713,32 @@ var Bi = Pe(
             );
           }),
         }),
-        (0, Cs.jsx)("div", {
-          className: Hi.status,
+        (0, As.jsx)("div", {
+          className: ki.status,
           children: (() => {
             switch (o) {
-              case ri:
+              case ii:
                 return (
-                  a !== Lt.MAIN &&
-                  (0, Cs.jsx)(i, {
+                  a !== Mt.MAIN &&
+                  (0, As.jsx)(n, {
                     path: `personal_missions_30.main.progression.reward.status.inProgress.${a}`,
                     params: {
-                      completedTasks: (0, Cs.jsx)("div", { className: Hi.bold, children: e }),
-                      tasksNumber: (0, Cs.jsx)("div", { className: Hi.bold, children: t }),
+                      completedTasks: (0, As.jsx)("div", { className: ki.bold, children: e }),
+                      tasksNumber: (0, As.jsx)("div", { className: ki.bold, children: t }),
                     },
                   })
                 );
-              case ni:
-                return (0, Cs.jsxs)(Cs.Fragment, {
+              case ti:
+                return (0, As.jsxs)(As.Fragment, {
                   children: [
-                    (0, Cs.jsx)(T, {
+                    (0, As.jsx)(T, {
                       path: "personal_missions_30.main.progression.arrow__small",
                       height: "24rem",
                       width: "24rem",
-                      className: Hi.icon,
+                      className: ki.icon,
                     }),
-                    (0, Cs.jsx)(Cs.Fragment, {
-                      children: Qi.readOrEmpty(
+                    (0, As.jsx)(As.Fragment, {
+                      children: Hi.readOrEmpty(
                         "personal_missions_30.main.progression.reward.status.received",
                       ),
                     }),
@@ -2802,91 +2752,91 @@ var Bi = Pe(
       ],
     });
   }),
-  Wi = "MainReward_fc423f8a",
-  qi = "MainReward_vehicle_79e7db29",
-  Ui = "MainReward_vehicleInfo_567bd76c",
-  Yi = "MainReward_vehicleName_2f6f9e18",
-  zi = "MainReward_preview_ac8bfcb1",
-  Gi = "MainReward_button_10f377d",
-  Ki = "MainReward_buttonContent_e44cd18e",
-  Xi = Pe(function ({ className: e }) {
-    const s = re.resolve("strings"),
-      a = re.resolve("sounds"),
-      { model: t, controls: i } = Os(),
+  Qi = "MainReward_fc423f8a",
+  Wi = "MainReward_vehicle_79e7db29",
+  qi = "MainReward_vehicleInfo_567bd76c",
+  Fi = "MainReward_vehicleName_2f6f9e18",
+  Ui = "MainReward_preview_ac8bfcb1",
+  Yi = "MainReward_button_10f377d",
+  Gi = "MainReward_buttonContent_e44cd18e",
+  zi = De(function ({ className: e }) {
+    const s = K.resolve("strings"),
+      a = K.resolve("sounds"),
+      { model: t, controls: i } = js(),
       n = t.computes.activeOperation(),
       r = t.activeOperationId.get(),
       { isElite: o, vehicleLvl: l, vehicleType: d, vehicleShortName: c } = t.vehicle.get(),
-      { animationInProgress: _ } = As();
+      { animationInProgress: _ } = Ms();
     function m() {
       _ || (n?.vehicleInHangar ? i.showVehicleInHangar() : (a.play("yes"), i.showVehiclePreview()));
     }
-    return (0, Cs.jsxs)("div", {
-      className: _e(Wi, e),
+    return (0, As.jsxs)("div", {
+      className: Y(Qi, e),
       "data-name": "MainReward",
       children: [
-        (0, Cs.jsx)(T, {
-          className: qi,
+        (0, As.jsx)(T, {
+          className: Wi,
           path: `personal_missions_30.operation_vehicle.c_296x222.vehicle_3_${r}`,
         }),
         n?.vehicleInHangar
-          ? (0, Cs.jsx)(I, {
+          ? (0, As.jsx)(f, {
               theme: "secondary",
               size: "small",
-              className: Gi,
-              classNames: { content: Ki },
+              className: Yi,
+              classNames: { content: Gi },
               onClick: m,
               children: s.readOrEmpty("personal_missions_30.main.progression.reward.previewButton"),
             })
-          : (0, Cs.jsx)(T, {
+          : (0, As.jsx)(T, {
               path: "personal_missions_30.main.progression.preview_icon",
               width: "100rem",
               height: "100rem",
-              className: zi,
+              className: Ui,
               onClick: m,
               onMouseEnter: function () {
                 _ || a.play("highlight");
               },
             }),
-        (0, Cs.jsxs)(fe, {
-          className: Ui,
+        (0, As.jsxs)(Ie, {
+          className: qi,
           children: [
-            (0, Cs.jsx)(fe.Level, { className: Yi, value: l, numberType: "roman" }),
-            W(d) && (0, Cs.jsx)(fe.Type, { type: d, premium: o }),
-            (0, Cs.jsx)(fe.Name, { className: Yi, children: c }),
+            (0, As.jsx)(Ie.Level, { className: Fi, value: l, numberType: "roman" }),
+            U(d) && (0, As.jsx)(Ie.Type, { type: d, premium: o }),
+            (0, As.jsx)(Ie.Name, { className: Fi, children: c }),
           ],
         }),
       ],
     });
   }),
-  Zi = "Rewards_855b83d9",
-  Ji = "Rewards_reward_17816b38",
-  en = "Rewards_divider_f047eb1d",
-  sn = "Rewards_mainReward_feb5fd02",
-  an = Pe(
-    (0, ze.forwardRef)(function ({ className: e }, s) {
-      const { model: a } = Os(),
+  Ki = "Rewards_855b83d9",
+  Xi = "Rewards_reward_17816b38",
+  Zi = "Rewards_divider_f047eb1d",
+  Ji = "Rewards_mainReward_feb5fd02",
+  en = De(
+    (0, Xe.forwardRef)(function ({ className: e }, s) {
+      const { model: a } = js(),
         t = a.computes.activeOperation();
       if (t)
-        return (0, Cs.jsxs)("div", {
+        return (0, As.jsxs)("div", {
           ref: s,
-          className: _e(Zi, e),
+          className: Y(Ki, e),
           children: [
-            (0, Cs.jsx)("div", { className: Ji, children: (0, Cs.jsx)(Xi, { className: sn }) }),
+            (0, As.jsx)("div", { className: Xi, children: (0, As.jsx)(zi, { className: Ji }) }),
             t.rewards.map((e, s) =>
-              (0, Cs.jsx)(
+              (0, As.jsx)(
                 "div",
                 {
-                  children: (0, Cs.jsxs)("div", {
-                    className: Ji,
+                  children: (0, As.jsxs)("div", {
+                    className: Xi,
                     children: [
                       s > 0 &&
-                        (0, Cs.jsx)(T, {
+                        (0, As.jsx)(T, {
                           path: "personal_missions_30.main.progression.divider",
                           width: "3rem",
                           height: "110rem",
-                          className: en,
+                          className: Zi,
                         }),
-                      (0, Cs.jsx)(Fi, { index: s, reward: e }),
+                      (0, As.jsx)($i, { index: s, reward: e }),
                     ],
                   }),
                 },
@@ -2897,7 +2847,7 @@ var Bi = Pe(
         });
     }),
   ),
-  tn = {
+  sn = {
     base: "Progression_cd193b8c",
     content: "Progression_content_5aca907b",
     content__disabled: "Progression_content__disabled_884002f1",
@@ -2917,50 +2867,50 @@ var Bi = Pe(
     background: "Progression_background_d1d356ae",
     bar: "Progression_bar_e8c74acd",
   },
-  nn = Pe(function ({ className: e }) {
-    const s = (0, ze.useRef)(null),
-      a = (0, ze.useRef)(null),
-      { api: t } = ie(),
-      i = me(),
-      n = me(),
-      { animationInProgress: r } = As(),
-      d = Re(_s, (e) => e.value),
-      _ = Se(d),
-      m = K(),
-      [u, p] = (0, ze.useState)("hidden"),
-      g = l(t, c.horizontal, void 0, { gapBeforeStart: 5 }),
-      { model: h } = Os(),
-      f = h.computes.activeOperation(),
-      v = h.activeOperationId.get(),
-      N = h.operations.get(),
-      I = h.computes.firstDetailIndexByStatus(Dt.NOT_RECEIVED),
-      E = h.computes.firstDetailIndexByStatus(Dt.IN_PROGRESS),
-      y = -1 === I ? E : I,
-      { breakpoint: S } = F(),
-      O = He(S.weight, o.large) ? ii : ti,
-      C = V(O.rewardWidth),
-      w = V(O.detailWidth),
-      j = ce(
-        ke.CUSTOM_SIMPLE,
-        (0, ze.useMemo)(
+  an = De(function ({ className: e }) {
+    const s = (0, Xe.useRef)(null),
+      a = (0, Xe.useRef)(null),
+      { api: t } = m(),
+      i = ge(),
+      n = ge(),
+      { animationInProgress: r } = Ms(),
+      o = ke(ps, (e) => e.value),
+      d = je(o),
+      c = J(),
+      [_, u] = (0, Xe.useState)("hidden"),
+      p = x(t, N.horizontal, void 0, { gapBeforeStart: 5 }),
+      { model: g } = js(),
+      h = g.computes.activeOperation(),
+      b = g.activeOperationId.get(),
+      f = g.operations.get(),
+      v = g.computes.firstDetailIndexByStatus(Tt.NOT_RECEIVED),
+      I = g.computes.firstDetailIndexByStatus(Tt.IN_PROGRESS),
+      E = -1 === v ? I : v,
+      { breakpoint: y } = F(),
+      O = Qe(y.weight, l.large) ? ai : si,
+      C = $(O.rewardWidth),
+      w = $(O.detailWidth),
+      j = pe(
+        He.CUSTOM_SIMPLE,
+        (0, Xe.useMemo)(
           () => ({
-            body: re
-              .resolve("strings")
-              .readOrEmpty("personal_missions_30.main.progression.tooltip.toActiveStage"),
-            resId: re
-              .resolve("views")
-              .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+            body: K.resolve("strings").readOrEmpty(
+              "personal_missions_30.main.progression.tooltip.toActiveStage",
+            ),
+            resId: K.resolve("views").read((e) =>
+              e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+            ),
           }),
           [],
         ),
       );
     function A() {
-      void 0 !== y && (m.play("carouselButton"), j.onClick(), P(y));
-    }
-    function T(e) {
-      (m.play("mouse-enter"), j.onMouseEnter(e));
+      void 0 !== E && (c.play("carouselButton"), j.onClick(), T(E));
     }
     function P(e) {
+      (c.play("mouse-enter"), j.onMouseEnter(e));
+    }
+    function T(e) {
       i.run(() => {
         const a = s.current,
           [i, n] = t.getBounds(),
@@ -2968,27 +2918,27 @@ var Bi = Pe(
           o = t.getWrapperSize();
         if (!a || !o) return;
         const l = -1 === e ? n : w * e - o / 2 + C / 2;
-        (0 === r && l < 0) || r === l || (m.play("bp_slide"), t.applyScroll(l));
+        (0 === r && l < 0) || r === l || (c.play("bp_slide"), t.applyScroll(l));
       });
     }
     function M(e) {
       if (r) return;
-      const s = h.computes.nextActiveDetail(e);
+      const s = g.computes.nextActiveDetail(e);
       s &&
+        s.index !== v &&
         s.index !== I &&
-        s.index !== E &&
-        (_s.send({ type: "HIDE_DETAIL_INFO", detailId: s.detail.id, action: gs }), P(s.index));
+        (ps.send({ type: "HIDE_DETAIL_INFO", detailId: s.detail.id, action: fs }), T(s.index));
     }
     return (
-      pe(b.ARROW_LEFT, () => M(b.ARROW_LEFT)),
-      pe(b.ARROW_RIGHT, () => M(b.ARROW_RIGHT)),
-      (0, ze.useEffect)(() => {
-        void 0 !== y && (d !== cs || (_ !== Ke && void 0 !== _) || P(y));
-      }, [v, d]),
-      (0, ze.useEffect)(() => {
+      be(L.ARROW_LEFT, () => M(L.ARROW_LEFT)),
+      be(L.ARROW_RIGHT, () => M(L.ARROW_RIGHT)),
+      (0, Xe.useEffect)(() => {
+        void 0 !== E && (o !== us || (d !== Je && void 0 !== d) || T(E));
+      }, [b, o]),
+      (0, Xe.useEffect)(() => {
         t.recalculateContent();
-      }, [N]),
-      (0, ze.useEffect)(() => {
+      }, [f]),
+      (0, Xe.useEffect)(() => {
         const e = () => {
           const e = s.current,
             i = a.current,
@@ -2996,7 +2946,7 @@ var Bi = Pe(
             o = t.animationScroll.scrollPosition.get(),
             l = t.getWrapperSize();
           if (e && i && l) {
-            if (f && !oi.has(f.operationState)) {
+            if (h && !ni.has(h.operationState)) {
               const s = r - e.offsetWidth + C;
               if (o <= s) {
                 const a = Math.ceil(s - o);
@@ -3005,13 +2955,13 @@ var Bi = Pe(
                   (i.style.maskPosition = `-${a}px 100%`));
               } else (i.classList.remove("mask"), (e.style.transform = "translateX(-0px)"));
             } else (i.classList.remove("mask"), (e.style.transform = "translateX(-0px)"));
-            p(
-              -1 !== I || -1 !== E
+            u(
+              -1 !== v || -1 !== I
                 ? (function (e, s, a, t) {
                     if (void 0 === t) return "hidden";
                     const i = t * s;
                     return e > i + s ? "left" : e <= i - a ? "right" : "hidden";
-                  })(o, w, l - C, y)
+                  })(o, w, l - C, E)
                 : r - o > e.offsetWidth
                   ? "right"
                   : "hidden",
@@ -3029,87 +2979,87 @@ var Bi = Pe(
               t.events.off("resizeHandled", e));
           }
         );
-      }, [f, t, w, y, E, I, C, n]),
-      (0, Cs.jsxs)("div", {
+      }, [h, t, w, E, I, v, C, n]),
+      (0, As.jsxs)("div", {
         "data-name": "Progression",
-        className: _e(tn.base, tn[`base__${f?.operationState}`], tn[`base__${u}`], e),
+        className: Y(sn.base, sn[`base__${h?.operationState}`], sn[`base__${_}`], e),
         children: [
-          (0, Cs.jsx)("div", { className: _e(tn.shadow, tn.shadow__left) }),
-          (0, Cs.jsx)("div", { className: _e(tn.shadow, tn.shadow__right) }),
-          (0, Cs.jsxs)("div", {
-            className: tn.wrapper,
+          (0, As.jsx)("div", { className: Y(sn.shadow, sn.shadow__left) }),
+          (0, As.jsx)("div", { className: Y(sn.shadow, sn.shadow__right) }),
+          (0, As.jsxs)("div", {
+            className: sn.wrapper,
             children: [
-              (0, Cs.jsx)(ai, { className: tn.background }),
-              (0, Cs.jsx)(x, {
-                areaClassName: tn.scrollArea,
-                barClassNames: { base: tn.bar },
-                children: (0, Cs.jsxs)("div", {
-                  className: _e(tn.content, r && tn.content__disabled),
+              (0, As.jsx)(ei, { className: sn.background }),
+              (0, As.jsx)(S, {
+                areaClassName: sn.scrollArea,
+                barClassNames: { base: sn.bar },
+                children: (0, As.jsxs)("div", {
+                  className: Y(sn.content, r && sn.content__disabled),
                   children: [
-                    (0, Cs.jsx)(Bi, { ref: a, className: tn.progressbar }),
-                    (0, Cs.jsx)(an, { ref: s, className: tn.rewards }),
+                    (0, As.jsx)(Vi, { ref: a, className: sn.progressbar }),
+                    (0, As.jsx)(en, { ref: s, className: sn.rewards }),
                   ],
                 }),
               }),
             ],
           }),
-          (0, Cs.jsx)(Ea, {
+          (0, As.jsx)(Oa, {
             silent: !0,
-            size: Na,
+            size: Ea,
             arrowDirection: "left",
             ...j,
             onClick: A,
-            onMouseEnter: T,
-            className: _e(
-              tn.arrowButton,
-              tn.arrowButton__left,
-              "left" === u && tn.arrowButton__visible,
+            onMouseEnter: P,
+            className: Y(
+              sn.arrowButton,
+              sn.arrowButton__left,
+              "left" === _ && sn.arrowButton__visible,
             ),
           }),
-          (0, Cs.jsx)(Ea, {
+          (0, As.jsx)(Oa, {
             silent: !0,
-            size: Na,
+            size: Ea,
             arrowDirection: "right",
             ...j,
             onClick: A,
-            onMouseEnter: T,
-            className: _e(
-              tn.arrowButton,
-              tn.arrowButton__right,
-              "right" === u && tn.arrowButton__visible,
+            onMouseEnter: P,
+            className: Y(
+              sn.arrowButton,
+              sn.arrowButton__right,
+              "right" === _ && sn.arrowButton__visible,
             ),
           }),
-          ba.createPortal("dragging" === g.type && (0, Cs.jsx)(It, {}), document.body),
+          Na.createPortal("dragging" === p.type && (0, As.jsx)(vt, {}), document.body),
         ],
       })
     );
   }),
-  rn = new Set([
-    Rt.PRECEDING_OPERATION_NOT_COMPLETED,
-    Rt.PAUSED,
-    Rt.NEXT_OPERATION_AVAILABLE,
-    Rt.COMPLETED,
-    Rt.AVAILABLE,
+  tn = new Set([
+    Dt.PRECEDING_OPERATION_NOT_COMPLETED,
+    Dt.PAUSED,
+    Dt.NEXT_OPERATION_AVAILABLE,
+    Dt.COMPLETED,
+    Dt.AVAILABLE,
   ]),
-  on = new Set([
-    Rt.REQUIRES_VEHICLE,
-    Rt.PRECEDING_OPERATION_NOT_COMPLETED,
-    Rt.VEHICLE_IS_IN_BATTLE,
+  nn = new Set([
+    Dt.REQUIRES_VEHICLE,
+    Dt.PRECEDING_OPERATION_NOT_COMPLETED,
+    Dt.VEHICLE_IS_IN_BATTLE,
   ]),
-  ln = {
-    [Rt.REQUIRES_VEHICLE]: "lock_closed",
-    [Rt.PRECEDING_OPERATION_NOT_COMPLETED]: "lock_closed",
-    [Rt.VEHICLE_IS_IN_BATTLE]: "lock_closed",
-    [Rt.PAUSED]: "pause",
-    [Rt.NEXT_OPERATION_AVAILABLE]: "checkMark",
-    [Rt.COMPLETED]: "checkMark",
-    [Rt.AVAILABLE]: null,
-    [Rt.ACTIVE]: null,
-    [Rt.CAMPAIGN_FINISHED]: null,
-    [Rt.NOT_ALL_COMPLETED]: null,
-    [Rt.NOT_ALL_COMPLETED_WITH_HONOR]: null,
+  rn = {
+    [Dt.REQUIRES_VEHICLE]: "lock_closed",
+    [Dt.PRECEDING_OPERATION_NOT_COMPLETED]: "lock_closed",
+    [Dt.VEHICLE_IS_IN_BATTLE]: "lock_closed",
+    [Dt.PAUSED]: "pause",
+    [Dt.NEXT_OPERATION_AVAILABLE]: "checkMark",
+    [Dt.COMPLETED]: "checkMark",
+    [Dt.AVAILABLE]: null,
+    [Dt.ACTIVE]: null,
+    [Dt.CAMPAIGN_FINISHED]: null,
+    [Dt.NOT_ALL_COMPLETED]: null,
+    [Dt.NOT_ALL_COMPLETED_WITH_HONOR]: null,
   },
-  dn = {
+  on = {
     base: "OperationStatus_7bc3be55",
     base__hasGradient: "OperationStatus_base__hasGradient_3d20021",
     icon: "OperationStatus_icon_e0618634",
@@ -3117,82 +3067,82 @@ var Bi = Pe(
     glareAttention: "OperationStatus_glareAttention_18133b71",
     buttonContent: "OperationStatus_buttonContent_664edec7",
   },
-  cn = new Set([Rt.COMPLETED, Rt.PAUSED, Rt.AVAILABLE]),
-  _n = Pe(function ({ currentAnimationState: e, className: s }) {
-    const a = re.resolve("strings"),
-      t = re.resolve("images"),
-      { model: n } = Os(),
+  ln = new Set([Dt.COMPLETED, Dt.PAUSED, Dt.AVAILABLE]),
+  dn = De(function ({ currentAnimationState: e, className: s }) {
+    const a = K.resolve("strings"),
+      t = K.resolve("images"),
+      { model: i } = js(),
       {
         currentOperationName: r,
         nextOperationName: o,
         requiredVehicleLevel: l,
         status: d,
         operationIdToPerform: c,
-      } = n.status.get(),
-      m = n.computes.operationStateToPerform(c),
-      u = ln[d],
-      p = d === Rt.COMPLETED ? "secondary" : "primary",
-      { statusStyle: g } = As(),
-      [h, b] = oe(() => ({
+      } = i.status.get(),
+      _ = i.computes.operationStateToPerform(c),
+      m = rn[d],
+      u = d === Dt.COMPLETED ? "secondary" : "primary",
+      { statusStyle: p } = Ms(),
+      [g, h] = ce(() => ({
         from: { transform: "translate(10%, -220%) rotate(30deg)" },
         to: { transform: "translate(-60%, 30%) rotate(30deg)" },
         loop: !0,
-        delay: d === Rt.NEXT_OPERATION_AVAILABLE ? 15e3 : 3e3,
-        config: { duration: 1e3, easing: z.easeOutCirc },
+        delay: d === Dt.NEXT_OPERATION_AVAILABLE ? 15e3 : 3e3,
+        config: { duration: 1e3, easing: X.easeOutCirc },
       }));
-    return (0, Cs.jsxs)(U.div, {
-      style: g,
-      className: _e(dn.base, on.has(d) && dn.base__hasGradient, s),
+    return (0, As.jsxs)(G.div, {
+      style: p,
+      className: Y(on.base, nn.has(d) && on.base__hasGradient, s),
       children: [
-        u &&
-          (0, Cs.jsx)("div", {
-            className: dn.icon,
+        m &&
+          (0, As.jsx)("div", {
+            className: on.icon,
             style: {
-              backgroundImage: `url(${t.readOrEmpty(`personal_missions_30.main.menu.icons.solid.${u}`)})`,
+              backgroundImage: `url(${t.readOrEmpty(`personal_missions_30.main.menu.icons.solid.${m}`)})`,
             },
           }),
-        (0, Cs.jsx)(i, {
+        (0, As.jsx)(n, {
           path: `personal_missions_30.main.operation.status.${d}`,
           params: (() => {
             switch (d) {
-              case Rt.REQUIRES_VEHICLE:
-                return { requiredVehicleLevel: _(l) };
-              case Rt.PAUSED:
-              case Rt.COMPLETED:
-              case Rt.AVAILABLE:
+              case Dt.REQUIRES_VEHICLE:
+                return { requiredVehicleLevel: y(l) };
+              case Dt.PAUSED:
+              case Dt.COMPLETED:
+              case Dt.AVAILABLE:
                 return { currentOperationName: r };
-              case Rt.NEXT_OPERATION_AVAILABLE:
+              case Dt.NEXT_OPERATION_AVAILABLE:
                 return { currentOperationName: r, nextOperationName: o };
               default:
                 return {};
             }
           })(),
         }),
-        rn.has(d) &&
-          m !== Ve.LOCKED &&
-          (0, Cs.jsxs)("div", {
-            className: dn.button,
+        tn.has(d) &&
+          _ !== Be.LOCKED &&
+          (0, As.jsxs)("div", {
+            className: on.button,
             children: [
-              (0, Cs.jsx)(I, {
+              (0, As.jsx)(f, {
                 onClick: function () {
-                  e === cs &&
-                    (cn.has(d)
-                      ? _s.send({ type: "UPDATE_STATUS" })
-                      : _s.send({ type: "SWITCH_OPERATION", operationId: c }));
+                  e === us &&
+                    (ln.has(d)
+                      ? ps.send({ type: "UPDATE_STATUS" })
+                      : ps.send({ type: "SWITCH_OPERATION", operationId: c }));
                 },
-                theme: p,
+                theme: u,
                 size: "small",
-                classNames: { content: _e(dn.buttonContent, dn[`buttonContent__${p}`]) },
+                classNames: { content: Y(on.buttonContent, on[`buttonContent__${u}`]) },
                 children: a.readOrEmpty(`personal_missions_30.main.operation.button.${d}`),
               }),
-              (d === Rt.AVAILABLE || d === Rt.NEXT_OPERATION_AVAILABLE) &&
-                (0, Cs.jsx)(U.div, { style: h, className: dn.glareAttention }),
+              (d === Dt.AVAILABLE || d === Dt.NEXT_OPERATION_AVAILABLE) &&
+                (0, As.jsx)(G.div, { style: g, className: on.glareAttention }),
             ],
           }),
       ],
     });
   }),
-  mn = {
+  cn = {
     base: "State_c71b06cc",
     icon: "State_icon_2d3ccaa3",
     base__selected: "State_base__selected_9f725de9",
@@ -3204,53 +3154,53 @@ var Bi = Pe(
     base__available: "State_base__available_9f725de9",
     base__textHidden: "State_base__textHidden_9f725de9",
   },
-  un = {
-    [Ve.COMPLETED_WITH_HONORS]: "checkMark_double",
-    [Ve.COMPLETED]: "checkMark",
-    [Ve.ACTIVE]: "triangularFlag",
-    [Ve.UNAVAILABLE]: "lock_closed",
-    [Ve.AVAILABLE]: "lock_open",
-    [Ve.LOCKED]: "lock_closed",
+  _n = {
+    [Be.COMPLETED_WITH_HONORS]: "checkMark_double",
+    [Be.COMPLETED]: "checkMark",
+    [Be.ACTIVE]: "triangularFlag",
+    [Be.UNAVAILABLE]: "lock_closed",
+    [Be.AVAILABLE]: "lock_open",
+    [Be.LOCKED]: "lock_closed",
   };
-function pn({ state: e, selected: s, className: a }) {
-  const t = re.resolve("strings");
-  return (0, Cs.jsxs)("div", {
-    className: _e(mn.base, mn[`base__${e}`], s ? mn.base__selected : mn.base__textHidden, a),
+function mn({ state: e, selected: s, className: a }) {
+  const t = K.resolve("strings");
+  return (0, As.jsxs)("div", {
+    className: Y(cn.base, cn[`base__${e}`], s ? cn.base__selected : cn.base__textHidden, a),
     children: [
-      (0, Cs.jsx)(T, { path: `personal_missions_30.main.menu.icons.${un[e]}`, className: mn.icon }),
-      e !== Ve.LOCKED &&
-        (0, Cs.jsx)("div", {
-          className: mn.text,
+      (0, As.jsx)(T, { path: `personal_missions_30.main.menu.icons.${_n[e]}`, className: cn.icon }),
+      e !== Be.LOCKED &&
+        (0, As.jsx)("div", {
+          className: cn.text,
           children: t.readOrEmpty(`personal_missions_30.main.menuItem.state.${e}`),
         }),
     ],
   });
 }
-var gn = "VehicleName_c038d9d8",
-  hn = "VehicleName_name_13a273f",
-  bn = "VehicleName_playVideoButton_10de3bdb",
-  fn = Pe(function ({ operationName: e }) {
-    const { controls: s } = Os(),
-      a = re.resolve("strings"),
-      t = re.resolve("sounds"),
-      i = ce(
-        ke.CUSTOM_SIMPLE,
-        (0, ze.useMemo)(
+var un = "VehicleName_c038d9d8",
+  pn = "VehicleName_name_13a273f",
+  gn = "VehicleName_playVideoButton_10de3bdb",
+  hn = De(function ({ operationName: e }) {
+    const { controls: s } = js(),
+      a = K.resolve("strings"),
+      t = K.resolve("sounds"),
+      i = pe(
+        He.CUSTOM_SIMPLE,
+        (0, Xe.useMemo)(
           () => ({
             body: a.readOrEmpty("personal_missions_30.main.menuItem.tooltip.videoIntro"),
-            resId: re
-              .resolve("views")
-              .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+            resId: K.resolve("views").read((e) =>
+              e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+            ),
           }),
           [a],
         ),
       );
-    return (0, Cs.jsxs)("div", {
-      className: gn,
+    return (0, As.jsxs)("div", {
+      className: un,
       children: [
-        (0, Cs.jsx)("div", { className: hn, children: e }),
-        (0, Cs.jsx)(T, {
-          className: bn,
+        (0, As.jsx)("div", { className: pn, children: e }),
+        (0, As.jsx)(T, {
+          className: gn,
           path: "personal_missions_30.main.menu.icons.solid.video",
           width: 32,
           height: 32,
@@ -3265,7 +3215,7 @@ var gn = "VehicleName_c038d9d8",
       ],
     });
   }),
-  vn = {
+  bn = {
     base: "MenuItem_d36069b6",
     base__selected: "MenuItem_base__selected_b91feb1b",
     wrapper: "MenuItem_wrapper_d941deee",
@@ -3276,47 +3226,47 @@ var gn = "VehicleName_c038d9d8",
     vehicleName: "MenuItem_vehicleName_a562c8af",
     state: "MenuItem_state_b65b146b",
   };
-function Nn({ state: e, operationId: s, operationIcon: a, operationName: t, selected: i }) {
-  const n = re.resolve("strings"),
-    r = re.resolve("sounds"),
-    o = be(
+function fn({ state: e, operationId: s, operationIcon: a, operationName: t, selected: i }) {
+  const n = K.resolve("strings"),
+    r = K.resolve("sounds"),
+    o = Ne(
       "operation",
-      (0, ze.useMemo)(() => [s], [s]),
+      (0, Xe.useMemo)(() => [s], [s]),
     ),
-    l = ce(
-      ke.CUSTOM_SIMPLE,
-      (0, ze.useMemo)(
+    l = pe(
+      He.CUSTOM_SIMPLE,
+      (0, Xe.useMemo)(
         () => ({
           body: n.readOrEmpty("personal_missions_30.campaignSelector.operation.tooltip.locked"),
-          resId: re
-            .resolve("views")
-            .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+          resId: K.resolve("views").read((e) =>
+            e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+          ),
         }),
         [n],
       ),
     ),
-    d = Ee(e, {
+    d = Ce(e, {
       initial: { opacity: 1 },
       from: { opacity: 0 },
       enter: {
         opacity: 1,
         onStart() {
-          e === Ve.ACTIVE && r.play("gui_hangar_ammunition_panel_removed_dk");
+          e === Be.ACTIVE && r.play("gui_hangar_ammunition_panel_removed_dk");
         },
       },
       leave: { opacity: 0 },
       config: { duration: 200 },
       exitBeforeEnter: !0,
     });
-  return (0, Cs.jsx)("div", {
-    className: _e(vn.base, vn[`base__${e}`], i && vn.base__selected),
-    children: (0, Cs.jsxs)("div", {
-      className: vn.wrapper,
-      ...(e === Ve.LOCKED ? l : o),
+  return (0, As.jsx)("div", {
+    className: Y(bn.base, bn[`base__${e}`], i && bn.base__selected),
+    children: (0, As.jsxs)("div", {
+      className: bn.wrapper,
+      ...(e === Be.LOCKED ? l : o),
       children: [
-        (0, Cs.jsx)(T, {
+        (0, As.jsx)(T, {
           path: `personal_missions_30.operation_vehicle.c_150x100.${a}`,
-          className: vn.vehicleImage,
+          className: bn.vehicleImage,
           onMouseEnter: function () {
             i || r.play("highlight");
           },
@@ -3324,17 +3274,17 @@ function Nn({ state: e, operationId: s, operationIcon: a, operationName: t, sele
             i || r.play("tabs");
           },
         }),
-        (0, Cs.jsxs)("div", {
-          className: vn.infoBox,
+        (0, As.jsxs)("div", {
+          className: bn.infoBox,
           children: [
-            (0, Cs.jsx)("div", {
-              className: vn.vehicleName,
-              children: (0, Cs.jsx)(fn, { operationName: t }),
+            (0, As.jsx)("div", {
+              className: bn.vehicleName,
+              children: (0, As.jsx)(hn, { operationName: t }),
             }),
             d((e, s) =>
-              (0, Cs.jsx)(U.div, {
+              (0, As.jsx)(G.div, {
                 style: e,
-                children: (0, Cs.jsx)(pn, { selected: i, state: s, className: vn.state }),
+                children: (0, As.jsx)(mn, { selected: i, state: s, className: bn.state }),
               }),
             ),
           ],
@@ -3343,50 +3293,50 @@ function Nn({ state: e, operationId: s, operationIcon: a, operationName: t, sele
     }),
   });
 }
-var In = "Menu_f1a51291",
-  xn = "Menu_list_bb43d3a9",
-  En = "Menu_status_3546b8c6",
-  yn = "Menu_chevron_64fd0b8c",
-  Sn = new Set([
-    Rt.ACTIVE,
-    Rt.NOT_ALL_COMPLETED_WITH_HONOR,
-    Rt.NOT_ALL_COMPLETED,
-    Rt.CAMPAIGN_FINISHED,
+var vn = "Menu_f1a51291",
+  Nn = "Menu_list_bb43d3a9",
+  In = "Menu_status_3546b8c6",
+  xn = "Menu_chevron_64fd0b8c",
+  En = new Set([
+    Dt.ACTIVE,
+    Dt.NOT_ALL_COMPLETED_WITH_HONOR,
+    Dt.NOT_ALL_COMPLETED,
+    Dt.CAMPAIGN_FINISHED,
   ]),
-  On = Pe(function ({ className: e }) {
-    const { model: s } = Os(),
+  yn = De(function ({ className: e }) {
+    const { model: s } = js(),
       a = s.menuItems.get(),
       { status: t } = s.status.get(),
       i = s.activeOperationId.get(),
-      r = Re(_s, (e) => e.value),
-      { menuStyle: o } = As();
-    return (0, Cs.jsxs)(U.div, {
-      style: o,
-      className: _e(In, e),
+      n = ke(ps, (e) => e.value),
+      { menuStyle: r } = Ms();
+    return (0, As.jsxs)(G.div, {
+      style: r,
+      className: Y(vn, e),
       children: [
-        (0, Cs.jsx)("div", {
-          className: xn,
-          children: n(a, (e, s) =>
-            (0, Cs.jsxs)(
-              ze.Fragment,
+        (0, As.jsx)("div", {
+          className: Nn,
+          children: g(a, (e, s) =>
+            (0, As.jsxs)(
+              Xe.Fragment,
               {
                 children: [
-                  (0, Cs.jsx)("div", {
+                  (0, As.jsx)("div", {
                     onClick: () =>
                       (function (e, s) {
-                        e !== Ve.LOCKED &&
-                          r === cs &&
+                        e !== Be.LOCKED &&
+                          n === us &&
                           i !== s &&
-                          _s.send({ type: "SWITCH_OPERATION", operationId: s });
+                          ps.send({ type: "SWITCH_OPERATION", operationId: s });
                       })(e.state, e.operationId),
-                    children: (0, Cs.jsx)(Nn, { ...e, selected: i === e.operationId }),
+                    children: (0, As.jsx)(fn, { ...e, selected: i === e.operationId }),
                   }),
                   s !== a.length - 1 &&
-                    (0, Cs.jsx)(T, {
+                    (0, As.jsx)(T, {
                       path: "personal_missions_30.main.menu.icons.chevron_right",
                       width: 10,
                       height: 26,
-                      className: yn,
+                      className: xn,
                     }),
                 ],
               },
@@ -3394,11 +3344,11 @@ var In = "Menu_f1a51291",
             ),
           ),
         }),
-        !Sn.has(t) && (0, Cs.jsx)(_n, { currentAnimationState: r, className: En }),
+        !En.has(t) && (0, As.jsx)(dn, { currentAnimationState: n, className: In }),
       ],
     });
   }),
-  Cn = (function (e) {
+  Sn = (function (e) {
     return (
       (e.DEFAULT = "default"),
       (e.COMPLETED_WITH_HONOR = "completedWithHonor"),
@@ -3406,44 +3356,44 @@ var In = "Menu_f1a51291",
       e
     );
   })({}),
-  wn = "NewOperationBanner_8e4ab8a",
-  jn = "NewOperationBanner_flag_7964203e",
-  An = "NewOperationBanner_glow_b7bd7fdc",
-  Tn = "NewOperationBanner_border_8238287a",
-  Pn = "NewOperationBanner_background_53154b2a",
-  Mn = "NewOperationBanner_badge_56abcb78",
-  Dn = "NewOperationBanner_attentionBorder_12528814",
-  Ln = "NewOperationBanner_vehicle_552c1d48",
-  Rn = "NewOperationBanner_title_7b95faf7",
-  Vn = "NewOperationBanner_maskedArea_ca087475",
-  kn = "NewOperationBanner_glareHover_bbd5ed5e",
-  Bn = re.resolve("sounds"),
-  Hn = re.resolve("strings"),
-  $n = [
-    { opacity: 0.4, config: { duration: 1300, easing: $.easeInCubic } },
-    { opacity: 1, config: { duration: 1300, easing: $.easeOutCubic } },
+  On = "NewOperationBanner_8e4ab8a",
+  Cn = "NewOperationBanner_flag_7964203e",
+  wn = "NewOperationBanner_glow_b7bd7fdc",
+  jn = "NewOperationBanner_border_8238287a",
+  An = "NewOperationBanner_background_53154b2a",
+  Pn = "NewOperationBanner_badge_56abcb78",
+  Tn = "NewOperationBanner_attentionBorder_12528814",
+  Mn = "NewOperationBanner_vehicle_552c1d48",
+  Dn = "NewOperationBanner_title_7b95faf7",
+  Ln = "NewOperationBanner_maskedArea_ca087475",
+  Rn = "NewOperationBanner_glareHover_bbd5ed5e",
+  Vn = K.resolve("sounds"),
+  kn = K.resolve("strings"),
+  Bn = [
+    { opacity: 0.4, config: { duration: 1300, easing: xe.easeInCubic } },
+    { opacity: 1, config: { duration: 1300, easing: xe.easeOutCubic } },
   ],
-  Qn = Pe(function ({ className: e }) {
-    const { model: s } = Os(),
+  Hn = De(function ({ className: e }) {
+    const { model: s } = js(),
       { bannerState: a, firstTimeEntrance: t, operationId: i } = s.banner.get(),
-      n = (0, ze.useRef)(0),
-      { bannerStyle: r, introAnimationDone: o } = As(),
-      [l, d] = oe(() => ({ from: { opacity: 0 } }));
-    (0, ze.useEffect)(() => {
+      n = (0, Xe.useRef)(0),
+      { bannerStyle: r, introAnimationDone: o } = Ms(),
+      [l, d] = ce(() => ({ from: { opacity: 0 } }));
+    (0, Xe.useEffect)(() => {
       o &&
         d.start({
           opacity: 1,
-          config: { duration: 2e3, easing: $.easeOutCubic },
+          config: { duration: 2e3, easing: xe.easeOutCubic },
           onRest: () => {
             d.start({
               from: { opacity: 1 },
-              to: $n,
+              to: Bn,
               loop: () => (
                 (n.current += 1),
                 7 === n.current &&
                   d.start({
                     to: { opacity: 0 },
-                    config: { duration: 1300, easing: $.easeInCubic },
+                    config: { duration: 1300, easing: xe.easeInCubic },
                   }),
                 n.current < 7
               ),
@@ -3451,108 +3401,108 @@ var In = "Menu_f1a51291",
           },
         });
     }, [d, o]);
-    const c = be(
+    const c = Ne(
       "operation",
-      (0, ze.useMemo)(() => [i], [i]),
+      (0, Xe.useMemo)(() => [i], [i]),
     );
-    return (0, Cs.jsxs)(U.div, {
+    return (0, As.jsxs)(G.div, {
       style: r,
-      className: _e(wn, e),
+      className: Y(On, e),
       children: [
         t &&
-          (0, Cs.jsxs)(Cs.Fragment, {
+          (0, As.jsxs)(As.Fragment, {
             children: [
-              (0, Cs.jsx)(U.div, { style: l, className: An }),
-              (0, Cs.jsx)(U.div, {
+              (0, As.jsx)(G.div, { style: l, className: wn }),
+              (0, As.jsx)(G.div, {
                 style: l,
-                className: Rn,
-                children: Hn.readOrEmpty("personal_missions_30.main.banner.title"),
+                className: Dn,
+                children: kn.readOrEmpty("personal_missions_30.main.banner.title"),
               }),
             ],
           }),
-        (0, Cs.jsxs)("div", {
-          className: jn,
+        (0, As.jsxs)("div", {
+          className: Cn,
           ...c,
           onClick: function () {
-            (Bn.play("yes1"),
+            (Vn.play("yes1"),
               c.onClick(),
-              _s.send({ type: "SWITCH_OPERATION", operationId: i, operationType: "additional" }));
+              ps.send({ type: "SWITCH_OPERATION", operationId: i, operationType: "additional" }));
           },
           onMouseEnter: function (e) {
-            (Bn.play("gui_hangar_hover"), c.onMouseEnter(e));
+            (Vn.play("gui_hangar_hover"), c.onMouseEnter(e));
           },
           children: [
             t &&
-              (0, Cs.jsx)(U.div, {
+              (0, As.jsx)(G.div, {
                 style: l,
-                children: (0, Cs.jsx)(T, {
+                children: (0, As.jsx)(T, {
                   path: "personal_missions_30.main.new_operation_banner.attention_border",
                   width: "140rem",
                   height: "240rem",
-                  className: Dn,
+                  className: Tn,
                 }),
               }),
-            (0, Cs.jsx)(T, {
+            (0, As.jsx)(T, {
               path: "personal_missions_30.main.new_operation_banner.border",
               width: "100%",
               height: "100%",
-              className: Tn,
+              className: jn,
             }),
-            (0, Cs.jsx)(T, {
+            (0, As.jsx)(T, {
               path: "personal_missions_30.main.new_operation_banner.background",
               width: "100%",
               height: "100%",
-              className: Pn,
+              className: An,
             }),
-            (0, Cs.jsx)("div", { className: Vn, children: (0, Cs.jsx)("div", { className: kn }) }),
-            a !== Cn.DEFAULT &&
-              (0, Cs.jsx)(T, {
+            (0, As.jsx)("div", { className: Ln, children: (0, As.jsx)("div", { className: Rn }) }),
+            a !== Sn.DEFAULT &&
+              (0, As.jsx)(T, {
                 path: `personal_missions_30.main.new_operation_banner.badge_${a}`,
                 width: "82rem",
                 height: "60rem",
-                className: Mn,
+                className: Pn,
               }),
-            (0, Cs.jsx)(T, {
+            (0, As.jsx)(T, {
               path: "personal_missions_30.main.new_operation_banner.vehicle",
               width: "130rem",
               height: "180rem",
-              className: Ln,
+              className: Mn,
             }),
           ],
         }),
       ],
     });
   }),
-  Fn = "Completed_f9b3442",
-  Wn = "Completed_image_68376a7c",
-  qn = "Completed_title_53a638e0",
-  Un = "Completed_description_dd74aea4",
-  Yn = "Completed_button_2f65c2e1",
-  zn = "Completed_operation_681298f",
-  Gn = "Completed_glow_a9f265a3",
-  Kn = "Completed_rays_8566affd",
-  Xn = Pe(function ({ className: e }) {
-    const s = re.resolve("strings"),
-      { model: a } = Os(),
+  $n = "Completed_f9b3442",
+  Qn = "Completed_image_68376a7c",
+  Wn = "Completed_title_53a638e0",
+  qn = "Completed_description_dd74aea4",
+  Fn = "Completed_button_2f65c2e1",
+  Un = "Completed_operation_681298f",
+  Yn = "Completed_glow_a9f265a3",
+  Gn = "Completed_rays_8566affd",
+  zn = De(function ({ className: e }) {
+    const s = K.resolve("strings"),
+      { model: a } = js(),
       {
         currentOperationName: t,
-        nextOperationName: n,
+        nextOperationName: i,
         operationIdToPerform: r,
-        status: l,
+        status: o,
       } = a.status.get(),
       d = a.computes.operationStateToPerform(r),
       c = a.campaignName.get(),
       { breakpoint: _ } = F(),
-      m = He(_.weight, o.large) ? O.small : O.medium,
-      { completedStateStyle: u, animationInProgress: p } = As();
-    return (0, Cs.jsxs)(U.div, {
+      m = Qe(_.weight, l.large) ? w.small : w.medium,
+      { completedStateStyle: u, animationInProgress: p } = Ms();
+    return (0, As.jsxs)(G.div, {
       style: u,
-      className: _e(Fn, e),
+      className: Y($n, e),
       children: [
-        (0, Cs.jsx)("div", { className: Gn }),
-        (0, Cs.jsx)("div", { className: Kn }),
-        (0, Cs.jsx)(T, {
-          className: Wn,
+        (0, As.jsx)("div", { className: Yn }),
+        (0, As.jsx)("div", { className: Gn }),
+        (0, As.jsx)(T, {
+          className: Qn,
           path: "personal_missions_30.campaign_selector.done_160",
           width: "160rem",
           height: "160rem",
@@ -3564,44 +3514,44 @@ var In = "Menu_f1a51291",
             },
           },
         }),
-        (0, Cs.jsx)("div", {
-          className: qn,
+        (0, As.jsx)("div", {
+          className: Wn,
           children: s.readOrEmpty("personal_missions_30.main.complete.title"),
         }),
-        (0, Cs.jsx)(i, {
-          className: Un,
-          path: `personal_missions_30.main.complete.description.${l}`,
+        (0, As.jsx)(n, {
+          className: qn,
+          path: `personal_missions_30.main.complete.description.${o}`,
           params: {
-            currentOperationName: (0, Cs.jsx)("span", { className: zn, children: t }),
-            nextOperationName: (0, Cs.jsx)("span", { className: zn, children: n }),
-            campaignName: (0, Cs.jsx)("span", { className: zn, children: c }),
+            currentOperationName: (0, As.jsx)("span", { className: Un, children: t }),
+            nextOperationName: (0, As.jsx)("span", { className: Un, children: i }),
+            campaignName: (0, As.jsx)("span", { className: Un, children: c }),
           },
         }),
-        l !== Rt.CAMPAIGN_FINISHED &&
-          d !== Ve.LOCKED &&
-          (0, Cs.jsx)(I, {
-            className: Yn,
+        o !== Dt.CAMPAIGN_FINISHED &&
+          d !== Be.LOCKED &&
+          (0, As.jsx)(f, {
+            className: Fn,
             theme: "primary",
             size: m,
             onClick: function () {
               p ||
-                _s.send({ type: "SWITCH_OPERATION", operationId: r, operationType: "additional" });
+                ps.send({ type: "SWITCH_OPERATION", operationId: r, operationType: "additional" });
             },
             children: s.readOrEmpty("personal_missions_30.main.complete.button"),
           }),
       ],
     });
   }),
-  Zn = "Completed_cc94136f",
-  Jn = "Completed_image_3b32a21f",
-  er = "Completed_text_3d00c33a";
-function sr({ missionCategory: e }) {
-  const s = re.resolve("strings");
-  return (0, Cs.jsxs)("div", {
-    className: Zn,
+  Kn = "Completed_cc94136f",
+  Xn = "Completed_image_3b32a21f",
+  Zn = "Completed_text_3d00c33a";
+function Jn({ missionCategory: e }) {
+  const s = K.resolve("strings");
+  return (0, As.jsxs)("div", {
+    className: Kn,
     children: [
-      (0, Cs.jsx)(T, {
-        className: Jn,
+      (0, As.jsx)(T, {
+        className: Xn,
         path: "personal_missions_30.common.card.done_small",
         width: "80rem",
         height: "80rem",
@@ -3613,13 +3563,13 @@ function sr({ missionCategory: e }) {
         .readOrEmpty("personal_missions_30.main.mission.text.completed")
         .split("\n")
         .map((s) =>
-          (0, Cs.jsx)(
-            P,
+          (0, As.jsx)(
+            M,
             {
-              className: er,
+              className: Zn,
               text: s,
               params: {
-                missionType: (0, Cs.jsx)(i, { path: `personal_missions_30.common.category.${e}` }),
+                missionType: (0, As.jsx)(n, { path: `personal_missions_30.common.category.${e}` }),
               },
             },
             s,
@@ -3628,18 +3578,18 @@ function sr({ missionCategory: e }) {
     ],
   });
 }
-function ar(e, s = 0) {
+function er(e, s = 0) {
   return 100 * (e + s) + 20 * e;
 }
-var tr = "Title_1676083a",
-  ir = "Title_text_3a1c405f",
-  nr = "Title_image_899d070e";
-function rr({ missionCategory: e }) {
-  const s = re.resolve("strings");
-  return (0, Cs.jsxs)("div", {
-    className: tr,
+var sr = "Title_1676083a",
+  ar = "Title_text_3a1c405f",
+  tr = "Title_image_899d070e";
+function ir({ missionCategory: e }) {
+  const s = K.resolve("strings");
+  return (0, As.jsxs)("div", {
+    className: sr,
     children: [
-      (0, Cs.jsx)(T, {
+      (0, As.jsx)(T, {
         path: `personal_missions_30.category.c_32x32.${e}`,
         width: "32rem",
         height: "32rem",
@@ -3647,16 +3597,16 @@ function rr({ missionCategory: e }) {
           medium: { width: 36, height: 36, path: `personal_missions_30.category.c_36x36.${e}` },
           extraLarge: { width: 48, height: 48, path: `personal_missions_30.category.c_48x48.${e}` },
         },
-        className: nr,
+        className: tr,
       }),
-      (0, Cs.jsx)("div", {
-        className: ir,
+      (0, As.jsx)("div", {
+        className: ar,
         children: s.readOrEmpty(`personal_missions_30.common.category.${e}`),
       }),
     ],
   });
 }
-var or = {
+var nr = {
   base: "VehicleTypes_54108783",
   image: "VehicleTypes_image_41f6ac8c",
   base__assault: "VehicleTypes_base__assault_8f698c7c",
@@ -3664,43 +3614,43 @@ var or = {
   base__sniper: "VehicleTypes_base__sniper_8f698c7c",
   line: "VehicleTypes_line_d3555d32",
 };
-function lr({ missionCategory: e, className: s }) {
-  return (0, Cs.jsxs)("div", {
-    className: _e(or.base, or[`base__${e}`], s),
+function rr({ missionCategory: e, className: s }) {
+  return (0, As.jsxs)("div", {
+    className: Y(nr.base, nr[`base__${e}`], s),
     children: [
-      (0, Cs.jsx)("div", { className: or.line }),
-      (0, Cs.jsx)(T, { path: `personal_missions_30.common.card.${e}_types`, className: or.image }),
-      (0, Cs.jsx)("div", { className: or.line }),
+      (0, As.jsx)("div", { className: nr.line }),
+      (0, As.jsx)(T, { path: `personal_missions_30.common.card.${e}_types`, className: nr.image }),
+      (0, As.jsx)("div", { className: nr.line }),
     ],
   });
 }
-var dr = "DefaultCard_2c35f6e",
-  cr = "DefaultCard_content_ac73ae55",
-  _r = "DefaultCard_cardWrapper_e41c5beb",
-  mr = "DefaultCard_card_e7c521c9",
-  ur = "DefaultCard_header_7ac329f8",
-  pr = "DefaultCard_vehicleTypes_c0edf390",
-  gr = "DefaultCard_innerContent_9d3b73d1",
-  hr = "DefaultCard_footer_93929a8f",
-  br = "DefaultCard_quests_2aaa2468",
-  fr = "DefaultCard_separator_fafec470",
-  vr = "DefaultCard_rewards_14dfa3b1",
-  Nr = ["currentMissionNumber", "currentProgressValue", "missionStatus"],
-  Ir = Pe(function ({ index: e, mission: s }) {
-    const a = re.resolve("views"),
-      t = re.resolve("sounds"),
-      { controls: i } = Os(),
-      n = Re(_s, (e) => e.value),
-      [r, o] = (0, ze.useState)(s),
-      l = se({
+var or = "DefaultCard_2c35f6e",
+  lr = "DefaultCard_content_ac73ae55",
+  dr = "DefaultCard_cardWrapper_e41c5beb",
+  cr = "DefaultCard_card_e7c521c9",
+  _r = "DefaultCard_header_7ac329f8",
+  mr = "DefaultCard_vehicleTypes_c0edf390",
+  ur = "DefaultCard_innerContent_9d3b73d1",
+  pr = "DefaultCard_footer_93929a8f",
+  gr = "DefaultCard_quests_2aaa2468",
+  hr = "DefaultCard_separator_fafec470",
+  br = "DefaultCard_rewards_14dfa3b1",
+  fr = ["currentMissionNumber", "currentProgressValue", "missionStatus"],
+  vr = De(function ({ index: e, mission: s }) {
+    const a = K.resolve("views"),
+      t = K.resolve("sounds"),
+      { controls: i } = js(),
+      n = ke(ps, (e) => e.value),
+      [r, o] = (0, Xe.useState)(s),
+      l = ie({
         contentId: a.read((e) =>
           e.mono.personal_missions_30.tooltips.missions_category_tooltip("resId"),
         ),
         args: { category: r.missionCategory },
       }),
-      [d, c] = oe(() => ({ from: { opacity: 0, transform: "translateY(20rem)" } })),
-      _ = (0, ze.useMemo)(
-        () => Nr.some((e) => r[e] !== s[e]),
+      [d, c] = ce(() => ({ from: { opacity: 0, transform: "translateY(20rem)" } })),
+      _ = (0, Xe.useMemo)(
+        () => fr.some((e) => r[e] !== s[e]),
         [
           s.currentMissionNumber,
           s.currentProgressValue,
@@ -3711,24 +3661,24 @@ var dr = "DefaultCard_2c35f6e",
         ],
       );
     return (
-      de(() => {
-        n === cs &&
+      me(() => {
+        n === us &&
           c.start({
             opacity: 1,
             transform: "translateY(0rem)",
-            config: { duration: 300, easing: z.easeOutQuart },
-            delay: ar(e),
+            config: { duration: 300, easing: X.easeOutQuart },
+            delay: er(e),
           });
       }),
-      (0, ze.useEffect)(() => {
-        n === Ke || (s.missionStatus === ha.ACTIVE && r.missionStatus === ha.LOCKED)
+      (0, Xe.useEffect)(() => {
+        n === Je || (s.missionStatus === va.ACTIVE && r.missionStatus === va.LOCKED)
           ? o(s)
           : _ &&
-            n === cs &&
+            n === us &&
             c.start({
               opacity: 0,
               transform: "translateY(-20rem)",
-              config: { duration: 300, easing: z.easeInQuart },
+              config: { duration: 300, easing: X.easeInQuart },
               delay: 50 * e,
               onRest: () => {
                 (o(s),
@@ -3736,96 +3686,96 @@ var dr = "DefaultCard_2c35f6e",
                   c.start({
                     opacity: 1,
                     transform: "translateY(0rem)",
-                    config: { duration: 300, easing: z.easeOutQuart },
-                    delay: ar(e, 3),
+                    config: { duration: 300, easing: X.easeOutQuart },
+                    delay: er(e, 3),
                   }));
               },
             });
       }, [c, n, e, s, _, r.missionStatus]),
-      (0, ze.useEffect)(() => {
+      (0, Xe.useEffect)(() => {
         switch (n) {
-          case Ge:
-          case Xe:
-          case ss:
-          case ts:
+          case Ze:
+          case es:
+          case is:
+          case rs:
             c.start({
               opacity: 0,
               transform: "translateY(-20rem)",
-              config: { duration: 300, easing: z.easeInQuart },
+              config: { duration: 300, easing: X.easeInQuart },
               delay: 50 * e,
             });
             break;
-          case Ke:
-          case rs:
-          case as:
+          case Je:
+          case ds:
+          case ns:
             (c.set({ transform: "translateY(20rem)" }),
               c.start({
                 opacity: 1,
                 transform: "translateY(0rem)",
-                config: { duration: 300, easing: z.easeOutQuart },
-                delay: ar(e, 3),
+                config: { duration: 300, easing: X.easeOutQuart },
+                delay: er(e, 3),
               }));
         }
       }, [c, n, e]),
-      (0, Cs.jsxs)(U.div, {
+      (0, As.jsxs)(G.div, {
         style: d,
-        className: dr,
+        className: or,
         onClick: function () {
-          n === cs &&
+          n === us &&
             (t.play("yes"),
-            i.updateAnimationState(Ye.ANIMATION_STARTED),
-            _s.send({ type: "TO_MISSIONS", missionCategory: r.missionCategory }));
+            i.updateAnimationState(Ke.ANIMATION_STARTED),
+            ps.send({ type: "TO_MISSIONS", missionCategory: r.missionCategory }));
         },
         children: [
-          (0, Cs.jsx)(Pa, {
-            cardType: ms,
+          (0, As.jsx)(La, {
+            cardType: gs,
             missionStatus: r.missionStatus,
             currentMissionNumber: r.currentMissionNumber,
             maxMissions: r.maxMissions,
           }),
-          (0, Cs.jsx)(J, {
-            className: cr,
-            classNames: { wrapper: _r },
+          (0, As.jsx)(se, {
+            className: lr,
+            classNames: { wrapper: dr },
             multiple: !0,
-            children: (0, Cs.jsxs)("div", {
-              className: mr,
+            children: (0, As.jsxs)("div", {
+              className: cr,
               children: [
-                (0, Cs.jsxs)("div", {
-                  className: ur,
+                (0, As.jsxs)("div", {
+                  className: _r,
                   ...l,
                   children: [
-                    (0, Cs.jsx)(rr, { missionCategory: r.missionCategory }),
-                    (0, Cs.jsx)(lr, { missionCategory: r.missionCategory, className: pr }),
+                    (0, As.jsx)(ir, { missionCategory: r.missionCategory }),
+                    (0, As.jsx)(rr, { missionCategory: r.missionCategory, className: mr }),
                   ],
                 }),
                 (() => {
                   switch (r.missionStatus) {
-                    case ha.ACTIVE:
-                    case ha.LOCKED:
-                      return (0, Cs.jsxs)("div", {
-                        className: gr,
+                    case va.ACTIVE:
+                    case va.LOCKED:
+                      return (0, As.jsxs)("div", {
+                        className: ur,
                         children: [
-                          (0, Cs.jsx)(mt, { mission: r, className: br, cardType: ms }),
-                          (0, Cs.jsxs)("div", {
-                            className: hr,
+                          (0, As.jsx)(ct, { mission: r, className: gr, cardType: gs }),
+                          (0, As.jsxs)("div", {
+                            className: pr,
                             children: [
                               r.maxProgressValue > 1 &&
-                                (0, Cs.jsx)(Wa, {
+                                (0, As.jsx)(Ya, {
                                   cardIndex: e,
-                                  cardType: ms,
+                                  cardType: gs,
                                   currentProgressValue: r.currentProgressValue,
                                   maxProgressValue: r.maxProgressValue,
                                 }),
-                              (0, Cs.jsx)(Zs, { type: "withoutAlpha", className: fr }),
-                              (0, Cs.jsx)(pt, { rewards: r.rewards, className: vr }),
+                              (0, As.jsx)(sa, { type: "withoutAlpha", className: hr }),
+                              (0, As.jsx)(mt, { rewards: r.rewards, className: br }),
                             ],
                           }),
                         ],
                       });
-                    case ha.DISABLED:
-                      return (0, Cs.jsx)(ht, {});
-                    case ha.COMPLETED:
-                      return (0, Cs.jsx)(sr, { missionCategory: r.missionCategory });
+                    case va.DISABLED:
+                      return (0, As.jsx)(pt, {});
+                    case va.COMPLETED:
+                      return (0, As.jsx)(Jn, { missionCategory: r.missionCategory });
                     default:
                       console.error(`Unexpected previousMission status: ${r.missionStatus}`);
                   }
@@ -3837,7 +3787,7 @@ var dr = "DefaultCard_2c35f6e",
       })
     );
   }),
-  xr = {
+  Nr = {
     base: "AdditionalCard_15bcf296",
     wrapper: "AdditionalCard_wrapper_a2077e5e",
     title: "AdditionalCard_title_e358e467",
@@ -3851,75 +3801,75 @@ var dr = "DefaultCard_2c35f6e",
     currentValue: "AdditionalCard_currentValue_9b3afc4c",
     text: "AdditionalCard_text_4b72abae",
   },
-  Er = Pe(function ({
+  Ir = De(function ({
     additionalMission: { currentPoints: e, maxPoints: s, type: a },
     operationState: t,
-    progressHidden: n,
+    progressHidden: i,
     className: r,
   }) {
-    const o = re.resolve("strings"),
-      { model: l, controls: d } = Os(),
+    const o = K.resolve("strings"),
+      { model: l, controls: d } = js(),
       { status: c } = l.status.get(),
-      _ = t === Ve.ACTIVE && c !== Rt.PAUSED && !n,
+      _ = t === Be.ACTIVE && c !== Dt.PAUSED && !i,
       m = _ && e === s,
-      [u, p] = (0, ze.useState)({ currentPoints: e, maxPoints: s, completed: m, progressShown: _ }),
-      { animationInProgress: g } = As(),
-      h = Re(_s, (e) => e.value),
-      b = ce(
-        ke.PM3_POINTS,
-        (0, ze.useMemo)(
+      [u, p] = (0, Xe.useState)({ currentPoints: e, maxPoints: s, completed: m, progressShown: _ }),
+      { animationInProgress: g } = Ms(),
+      h = ke(ps, (e) => e.value),
+      b = pe(
+        He.PM3_POINTS,
+        (0, Xe.useMemo)(
           () => ({
-            resId: re
-              .resolve("views")
-              .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
+            resId: K.resolve("views").read((e) =>
+              e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
+            ),
           }),
           [],
         ),
       );
     return (
-      (0, ze.useEffect)(() => {
-        (h !== ds && h !== Ke) ||
+      (0, Xe.useEffect)(() => {
+        (h !== ms && h !== Je) ||
           p({ currentPoints: e, maxPoints: s, completed: m, progressShown: _ });
       }, [h, m, e, s, _]),
-      (0, ze.useEffect)(() => {
+      (0, Xe.useEffect)(() => {
         (u.currentPoints === e && u.progressShown === _) ||
-          h !== cs ||
+          h !== us ||
           !_ ||
-          _s.send({ type: "HIDE_ADDITIONAL_MISSIONS" });
+          ps.send({ type: "HIDE_ADDITIONAL_MISSIONS" });
       }, [h, e, _, u.currentPoints, u.progressShown]),
-      (0, Cs.jsx)(J, {
-        className: _e(xr.base, u.completed && xr.base__completed, xr[`base__${a}`]),
+      (0, As.jsx)(se, {
+        className: Y(Nr.base, u.completed && Nr.base__completed, Nr[`base__${a}`]),
         classNames: { wrapper: r },
         onClick: function () {
           d.openAdditionalMission();
         },
-        status: u.completed ? le.done : void 0,
-        children: (0, Cs.jsxs)("div", {
-          className: xr.wrapper,
+        status: u.completed ? ae.done : void 0,
+        children: (0, As.jsxs)("div", {
+          className: Nr.wrapper,
           children: [
-            (0, Cs.jsx)("div", {
-              className: xr.title,
+            (0, As.jsx)("div", {
+              className: Nr.title,
               children: o.readOrEmpty(`personal_missions_30.main.additionalMission.title.${a}`),
             }),
-            (0, Cs.jsx)(Zs, { type: "withoutAlpha", className: xr.separator }),
-            (0, Cs.jsxs)("div", {
-              className: xr.content,
+            (0, As.jsx)(sa, { type: "withoutAlpha", className: Nr.separator }),
+            (0, As.jsxs)("div", {
+              className: Nr.content,
               children: [
-                (0, Cs.jsxs)("div", {
-                  className: xr.status,
+                (0, As.jsxs)("div", {
+                  className: Nr.status,
                   ...b,
                   children: [
-                    (0, Cs.jsx)(T, {
+                    (0, As.jsx)(T, {
                       path: `personal_missions_30.main.additional_card.${a}`,
-                      className: xr.image,
+                      className: Nr.image,
                     }),
                     u.progressShown &&
-                      (0, Cs.jsx)(i, {
-                        className: xr.progress,
+                      (0, As.jsx)(n, {
+                        className: Nr.progress,
                         path: "personal_missions_30.main.mission.counter",
                         params: {
-                          currentValue: (0, Cs.jsx)("span", {
-                            className: xr.currentValue,
+                          currentValue: (0, As.jsx)("span", {
+                            className: Nr.currentValue,
                             children: u.currentPoints,
                           }),
                           maxValue: s,
@@ -3927,9 +3877,9 @@ var dr = "DefaultCard_2c35f6e",
                       }),
                   ],
                 }),
-                (0, Cs.jsx)("div", {
-                  children: (0, Cs.jsx)(i, {
-                    className: xr.text,
+                (0, As.jsx)("div", {
+                  children: (0, As.jsx)(n, {
+                    className: Nr.text,
                     path: `personal_missions_30.main.additionalMission.text.${u.completed ? "completed" : a}`,
                   }),
                 }),
@@ -3940,33 +3890,33 @@ var dr = "DefaultCard_2c35f6e",
       })
     );
   }),
-  yr = "Missions_74bb97b6",
-  Sr = "Missions_additionalCardsWrapper_8e829c9b",
-  Or = "Missions_additionalCard_8b2b9913",
-  Cr = Pe(function ({ className: e }) {
-    const { model: s } = Os(),
-      { additionalCardStyle: a } = As(),
+  xr = "Missions_74bb97b6",
+  Er = "Missions_additionalCardsWrapper_8e829c9b",
+  yr = "Missions_additionalCard_8b2b9913",
+  Sr = De(function ({ className: e }) {
+    const { model: s } = js(),
+      { additionalCardStyle: a } = Ms(),
       t = s.computes.activeOperation();
     if (!t) return null;
     const i = t.additionalMissions.some((e) => e.isProgressHidden);
-    return (0, Cs.jsxs)("div", {
-      className: _e(yr, e),
+    return (0, As.jsxs)("div", {
+      className: Y(xr, e),
       children: [
-        t.missions.map((e, s) => (0, Cs.jsx)(Ir, { mission: e, index: s }, s)),
-        t.operationState !== Ve.COMPLETED &&
+        t.missions.map((e, s) => (0, As.jsx)(vr, { mission: e, index: s }, s)),
+        t.operationState !== Be.COMPLETED &&
           t.additionalMissions.some((e) => e.isEnabled) &&
-          (0, Cs.jsx)(U.div, {
+          (0, As.jsx)(G.div, {
             style: a,
-            className: Sr,
+            className: Er,
             children: t.additionalMissions.map((e) =>
               e.isEnabled
-                ? (0, Cs.jsx)(
-                    Er,
+                ? (0, As.jsx)(
+                    Ir,
                     {
                       additionalMission: e,
                       operationState: t.operationState,
                       progressHidden: i,
-                      className: Or,
+                      className: yr,
                     },
                     e.type,
                   )
@@ -3976,30 +3926,30 @@ var dr = "DefaultCard_2c35f6e",
       ],
     });
   }),
-  wr = "Progression_dc19a034",
-  jr = "Progression_missions_a14a8547",
-  Ar = "Progression_banner_ade22754",
-  Tr = "Progression_completed_95b1e94b",
-  Pr = "Progression_menu_ad782db3",
-  Mr = Pe(function () {
-    const { model: e } = Os(),
+  Or = "Progression_dc19a034",
+  Cr = "Progression_missions_a14a8547",
+  wr = "Progression_banner_ade22754",
+  jr = "Progression_completed_95b1e94b",
+  Ar = "Progression_menu_ad782db3",
+  Pr = De(function () {
+    const { model: e } = js(),
       s = e.computes.activeOperation(),
       a = e.activeOperationId.get(),
       { enabled: t, operationId: i } = e.banner.get();
-    return (0, Cs.jsxs)("div", {
-      className: wr,
+    return (0, As.jsxs)("div", {
+      className: Or,
       children: [
-        (0, Cs.jsx)(On, { className: Pr }),
+        (0, As.jsx)(yn, { className: Ar }),
         s?.operationId !== i &&
           t &&
-          (0, Cs.jsx)("div", { className: Ar, children: (0, Cs.jsx)(Qn, {}) }),
-        s?.operationState === Ve.COMPLETED_WITH_HONORS
-          ? (0, Cs.jsx)(Xn, { className: Tr }, a)
-          : (0, Cs.jsx)(Cr, { className: jr }),
+          (0, As.jsx)("div", { className: wr, children: (0, As.jsx)(Hn, {}) }),
+        s?.operationState === Be.COMPLETED_WITH_HONORS
+          ? (0, As.jsx)(zn, { className: jr }, a)
+          : (0, As.jsx)(Sr, { className: Cr }),
       ],
     });
   }),
-  Dr = {
+  Tr = {
     sceneWrapper: "Main_sceneWrapper_84c5dae7",
     progressionShadow: "Main_progressionShadow_ca6ff6b5",
     missionsShadow: "Main_missionsShadow_eb81cd44",
@@ -4021,79 +3971,79 @@ var dr = "DefaultCard_2c35f6e",
     raysAppearance: "Main_raysAppearance_84c5dae7",
     rotate: "Main_rotate_84c5dae7",
   },
-  Lr = Pe(function () {
-    const { model: e, controls: s } = Os(),
+  Mr = De(function () {
+    const { model: e, controls: s } = js(),
       a = e.computes.activeOperation(),
       t = e.currentState.get(),
-      { progressionStyle: i, animationInProgress: n } = As(),
-      r = t === vs || n;
-    pe(b.ESCAPE, function () {
+      { progressionStyle: i, animationInProgress: n } = Ms(),
+      r = t === xs || n;
+    be(L.ESCAPE, function () {
       if (n) return;
       s.goBack();
     });
-    const o = H((e) => {
+    const o = W((e) => {
         r || s.mouseOver3dScene(e);
       }),
-      l = H((e) => {
-        t === Ns || n || s.moveSpace(e);
+      l = W((e) => {
+        t === Es || n || s.moveSpace(e);
       });
     return (
-      (0, ze.useEffect)(() => {
-        if (t === vs || t === fs || n) s.mouseOver3dScene({ isOver3dScene: !1 });
+      (0, Xe.useEffect)(() => {
+        if (t === xs || t === Is || n) s.mouseOver3dScene({ isOver3dScene: !1 });
         else {
-          const e = S(),
+          const e = Z(),
             a = document.elementFromPoint(e.x, e.y);
-          Dr.sceneWrapper &&
+          Tr.sceneWrapper &&
             a &&
-            s.mouseOver3dScene({ isOver3dScene: a.classList.contains(Dr.sceneWrapper) });
+            s.mouseOver3dScene({ isOver3dScene: a.classList.contains(Tr.sceneWrapper) });
         }
       }, [t, n, s]),
-      (0, ze.useEffect)(
+      (0, Xe.useEffect)(
         () => (
-          _s.start(),
+          ps.start(),
           () => {
-            _s.stop();
+            ps.stop();
           }
         ),
         [],
       ),
-      (0, ze.useLayoutEffect)(() => {
-        D(!0);
+      (0, Xe.useLayoutEffect)(() => {
+        C(!0);
       }),
-      (0, Cs.jsxs)("div", {
-        className: _e(Dr.base, Dr[`base__${t}`], Dr[`base__${a?.operationState}`]),
+      (0, As.jsxs)("div", {
+        className: Y(Tr.base, Tr[`base__${t}`], Tr[`base__${a?.operationState}`]),
         "data-name": "Dashboard",
         children: [
-          (0, Cs.jsx)(ue, {
-            className: Dr.sceneWrapper,
+          (0, As.jsx)(he, {
+            className: Tr.sceneWrapper,
             moveSpace: l,
             onMouseOver3dScene: o,
             moveSpaceEnabled: r,
           }),
-          (0, Cs.jsx)("div", { className: Dr.completedWithHonorsShadow }),
-          (0, Cs.jsx)("div", { className: Dr.vignette }),
-          (0, Cs.jsx)("div", { className: Dr.progressionShadow }),
-          (0, Cs.jsx)("div", { className: Dr.missionsShadow }),
-          (0, Cs.jsxs)("div", {
-            className: _e(Dr.wrapper, n && Dr.wrapper__disabled),
+          (0, As.jsx)("div", { className: Tr.completedWithHonorsShadow }),
+          (0, As.jsx)("div", { className: Tr.vignette }),
+          (0, As.jsx)("div", { className: Tr.progressionShadow }),
+          (0, As.jsx)("div", { className: Tr.missionsShadow }),
+          (0, As.jsxs)("div", {
+            className: Y(Tr.wrapper, n && Tr.wrapper__disabled),
             "data-test-id": `isDisabled-${String(n)}`,
             children: [
               (() => {
                 switch (t) {
-                  case Ns:
-                    return (0, Cs.jsx)(Mr, {});
-                  case fs:
-                    return (0, Cs.jsx)(Zt, {});
-                  case vs:
-                    return (0, Cs.jsx)(Ks, {});
+                  case Es:
+                    return (0, As.jsx)(Pr, {});
+                  case Is:
+                    return (0, As.jsx)(Kt, {});
+                  case xs:
+                    return (0, As.jsx)(Js, {});
                   default:
                     console.error(`Unexpected main screen state: ${t}`);
                 }
               })(),
-              (0, Cs.jsx)(U.div, {
+              (0, As.jsx)(G.div, {
                 style: i,
-                className: Dr.progress,
-                children: (0, Cs.jsx)(j, { settings: xs, children: (0, Cs.jsx)(nn, {}) }),
+                className: Tr.progress,
+                children: (0, As.jsx)(ne, { settings: Ss, children: (0, As.jsx)(an, {}) }),
               }),
             ],
           }),
@@ -4101,11 +4051,11 @@ var dr = "DefaultCard_2c35f6e",
       })
     );
   });
-ge(
-  (0, Cs.jsx)(Ss, {
-    children: (0, Cs.jsx)(js, {
-      children: (0, Cs.jsx)(N, { soundsOverrides: Is, children: (0, Cs.jsx)(Lr, {}) }),
+fe(
+  (0, As.jsx)(ws, {
+    children: (0, As.jsx)(Ts, {
+      children: (0, As.jsx)(b, { soundsOverrides: ys, children: (0, As.jsx)(Mr, {}) }),
     }),
   }),
   { fullScreen: !0 },
-).then(() => D(!1));
+).then(() => C(!1));

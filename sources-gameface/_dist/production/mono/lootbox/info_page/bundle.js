@@ -2,238 +2,249 @@ import { r as e } from "../chunks/rolldown-runtime.js";
 import {
   A as a,
   At as s,
-  B as t,
-  C as r,
-  D as i,
+  C as t,
+  Ct as r,
   Dt as n,
-  Ht as o,
-  Jt as c,
-  K as l,
-  L as d,
-  M as m,
-  Mt as u,
-  O as b,
-  Ot as _,
-  Pt as p,
-  R as h,
-  T as f,
-  V as g,
-  Vt as x,
-  Wt as v,
-  _t as N,
-  bt as y,
-  d as j,
-  ft as C,
+  E as i,
+  Ft as o,
+  Gt as c,
+  H as l,
+  It as d,
+  Jt as m,
+  Kt as u,
+  M as b,
+  N as p,
+  Nt as _,
+  O as h,
+  Pt as f,
+  Qt as g,
+  R as x,
+  Rt as v,
+  T as N,
+  V as y,
+  bt as j,
+  dt as C,
   h as k,
   j as w,
   jt as S,
   k as I,
-  lt as B,
-  m as T,
-  ot as L,
-  tt as P,
-  u as z,
+  nt as B,
+  pt as T,
+  q as P,
+  st as z,
+  u as L,
   ut as $,
-  w as R,
-  wt as O,
+  v as R,
+  y as O,
+  z as A,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
-import { a as A, s as H } from "../chunks/utils.js";
-import { c as E, r as D, t as F } from "../chunks/resources.js";
-import { n as V, r as W, t as G } from "../chunks/getRewardImage.js";
-import { t as q } from "../chunks/loupe_button.js";
-import { n as M, t as X } from "../chunks/sounds.js";
-import { a as J, i as K, n as U, o as Q, r as Y } from "../chunks/buttons.js";
-import { t as Z } from "../chunks/tank_name.js";
-import { t as ee } from "../chunks/group_steps.js";
-import { t as ae } from "../chunks/divider2.js";
-var se = "ExternalLink_3e4af53",
-  te = "ExternalLink_text_169bb4e3",
-  re = "ExternalLink_icon_887a2bf3",
-  ie = e(C());
-function ne({ text: e, icon: a, onClick: s, className: t = "" }) {
-  return (0, ie.jsxs)("div", {
-    className: x(se, t),
+import { a as E, s as H } from "../chunks/utils.js";
+import { c as D, r as F, t as G } from "../chunks/resources.js";
+import { n as V, r as W, t as q } from "../chunks/getRewardImage.js";
+import { t as M } from "../chunks/loupe_button.js";
+import { t as X } from "../chunks/reward_label_text.js";
+import { n as J, t as K } from "../chunks/sounds.js";
+import { a as Q, i as U, n as Y, o as Z, r as ee } from "../chunks/buttons.js";
+import { t as ae } from "../chunks/tank_name.js";
+import { t as se } from "../chunks/group_steps.js";
+import { t as te } from "../chunks/divider2.js";
+var re = "ExternalLink_3e4af53",
+  ne = "ExternalLink_text_169bb4e3",
+  ie = "ExternalLink_icon_887a2bf3",
+  oe = e(T());
+function ce({ text: e, icon: a, onClick: s, className: t = "" }) {
+  return (0, oe.jsxs)("div", {
+    className: c(re, t),
     onClick: s,
     children: [
-      (0, ie.jsx)("div", { className: te, children: e }),
-      (0, ie.jsx)("div", { className: re, style: { backgroundImage: `url(${a})` } }),
+      (0, oe.jsx)("div", { className: ne, children: e }),
+      (0, oe.jsx)("div", { className: ie, style: { backgroundImage: `url(${a})` } }),
     ],
   });
 }
-var oe = e(o()),
-  ce = "Body_9b6a113b";
-var le = "Switcher_2841375e";
-var de = "Page_57e82ed";
-function me({ children: e, className: a, style: s }) {
-  return (0, ie.jsx)("div", { className: x(de, a), style: s, children: e });
+var le = e(u()),
+  de = "Body_9b6a113b";
+var me = "Switcher_2841375e";
+var ue = "Page_57e82ed";
+function be({ children: e, className: a, style: s }) {
+  return (0, oe.jsx)("div", { className: c(ue, a), style: s, children: e });
 }
-((me.Switcher = function ({ children: e, className: a }) {
-  return (0, ie.jsx)("div", { className: x(le, a), children: e });
+((be.Switcher = function ({ children: e, className: a }) {
+  return (0, oe.jsx)("div", { className: c(me, a), children: e });
 }),
-  (me.Body = function ({ children: e, className: a }) {
-    return (0, ie.jsx)("div", { className: x(ce, a), children: e });
+  (be.Body = function ({ children: e, className: a }) {
+    return (0, oe.jsx)("div", { className: c(de, a), children: e });
   }));
-var ue = "ScrollContent_9c34c904",
-  be = "ScrollContent_mask_fcd9d0de",
-  _e = "ScrollContent_mask__top_95d8f716",
-  pe = "ScrollContent_scrollBar_67bff939",
-  he = "ScrollContent_space_5cb50dff",
-  fe = ({ children: e }) => {
-    const { api: s } = b(),
+var pe = "ScrollContent_9c34c904",
+  _e = "ScrollContent_mask_fcd9d0de",
+  he = "ScrollContent_mask__top_95d8f716",
+  fe = "ScrollContent_scrollBar_67bff939",
+  ge = "ScrollContent_space_5cb50dff",
+  xe = ({ children: e }) => {
+    const { api: s } = I(),
       { animationScroll: t, applyScroll: r } = s,
-      n = I(s, a.vertical);
+      n = a(s, w.vertical);
     return (
-      (0, oe.useEffect)(
+      (0, le.useEffect)(
         () =>
-          N(() => {
+          j(() => {
             "idle" === n.type && t.scrollPosition.idle && r(t.scrollPosition.get());
           }),
         [t.scrollPosition, n, r],
       ),
-      (0, ie.jsxs)("div", {
-        className: ue,
+      (0, le.useEffect)(
+        () =>
+          _(window, "resize", () => {
+            const e = s.contentRef.current,
+              a = Math.trunc(t.scrollPosition.get());
+            e && e.scrollTop !== a && (e.scrollTop = a);
+          }),
+        [s, t.scrollPosition],
+      ),
+      (0, oe.jsxs)("div", {
+        className: pe,
         children: [
-          (0, ie.jsx)("div", {
-            className: be,
-            children: (0, ie.jsx)("div", {
-              className: x(be, _e),
-              children: (0, ie.jsx)(f, {
-                children: (0, ie.jsxs)(ie.Fragment, {
+          (0, oe.jsx)("div", {
+            className: _e,
+            children: (0, oe.jsx)("div", {
+              className: c(_e, he),
+              children: (0, oe.jsx)(i, {
+                children: (0, oe.jsxs)(oe.Fragment, {
                   children: [
-                    (0, ie.jsx)("div", { className: he }),
+                    (0, oe.jsx)("div", { className: ge }),
                     e,
-                    (0, ie.jsx)("div", { className: he }),
+                    (0, oe.jsx)("div", { className: ge }),
                   ],
                 }),
               }),
             }),
           }),
-          (0, ie.jsx)(i, { classNames: { base: pe } }),
+          (0, oe.jsx)(h, { classNames: { base: fe } }),
         ],
       })
     );
   },
-  ge = ({ children: e }) => (0, ie.jsx)(R, { children: (0, ie.jsx)(fe, { children: e }) }),
-  xe = "Body_f2d5199c";
-var ve = (0, oe.createContext)({
-    registerCell: S,
-    unregisterCell: S,
+  ve = ({ children: e }) => (0, oe.jsx)(N, { children: (0, oe.jsx)(xe, { children: e }) }),
+  Ne = "Body_f2d5199c";
+var ye = (0, le.createContext)({
+    registerCell: o,
+    unregisterCell: o,
     getColumnConfig: () => {},
     getColumnWidth: () => "auto",
   }),
-  Ne = "Cell_55d516a4";
-var ye = "Row_3584476";
-var je = "Table_85be883a",
-  Ce = { limited: "limited", fluid: "fluid" },
-  ke = "measure",
-  we = "apply";
-function Se({ children: e, columns: a, className: s = "" }) {
-  const t = (0, oe.useRef)(null),
-    r = (0, oe.useRef)(new Map()),
-    i = (0, oe.useCallback)(() => {
+  je = "Cell_55d516a4";
+var Ce = "Row_3584476";
+var ke = "Table_85be883a",
+  we = { limited: "limited", fluid: "fluid" },
+  Se = "measure",
+  Ie = "apply";
+function Be({ children: e, columns: a, className: s = "" }) {
+  const t = (0, le.useRef)(null),
+    r = (0, le.useRef)(new Map()),
+    n = (0, le.useCallback)(() => {
       const e = {};
       return (
         a.forEach(({ id: a, behavior: s }) => {
-          s === Ce.limited && (e[a] = "auto");
+          s === we.limited && (e[a] = "auto");
         }),
         e
       );
     }, [a]),
-    [n, o] = (0, oe.useState)(ke),
-    [c, l] = (0, oe.useState)(i),
-    d = (0, oe.useCallback)((e) => c[e] ?? "auto", [c]),
-    m = L((e, a) => {
+    [i, o] = (0, le.useState)(Se),
+    [l, m] = (0, le.useState)(n),
+    u = (0, le.useCallback)((e) => l[e] ?? "auto", [l]),
+    b = z((e, a) => {
       (r.current.has(e) || r.current.set(e, new Set()), r.current.get(e).add(a));
     }),
-    b = L((e, a) => {
+    p = z((e, a) => {
       r.current.get(e)?.delete(a);
     }),
-    _ = (0, oe.useCallback)((e) => a.find((a) => a.id === e), [a]);
+    _ = (0, le.useCallback)((e) => a.find((a) => a.id === e), [a]);
   return (
-    (0, oe.useLayoutEffect)(() => {
-      (l(i), o(ke));
-    }, [e, i]),
-    (0, oe.useLayoutEffect)(() => {
-      n === ke &&
+    (0, le.useLayoutEffect)(() => {
+      (m(n), o(Se));
+    }, [e, n]),
+    (0, le.useLayoutEffect)(() => {
+      i === Se &&
         t.current &&
-        (l((e) => {
+        (m((e) => {
           const s = { ...e };
           return (
             a.forEach((e) => {
-              const { id: a, minWidth: t, maxWidth: i, behavior: n } = e;
-              if (n !== Ce.limited) return;
+              const { id: a, minWidth: t, maxWidth: n, behavior: i } = e;
+              if (i !== we.limited) return;
               const o = r.current.get(a);
               if (!o || 0 === o.size) return void console.warn(`Can't find cells for column ${a}`);
               let c = 0;
               (o.forEach((e) => {
                 c = Math.max(c, e.scrollWidth);
               }),
-                c > 0 && (s[a] = `${u(t || 0, i || 1 / 0, p(c))}rem`));
+                c > 0 && (s[a] = `${d(t || 0, n || 1 / 0, v(c))}rem`));
             }),
             s
           );
         }),
-        o(we));
-    }, [n, a]),
-    (0, ie.jsx)(ve.Provider, {
-      value: { registerCell: m, unregisterCell: b, getColumnConfig: _, getColumnWidth: d },
-      children: (0, ie.jsx)("div", { ref: t, className: x(je, s), children: e }),
+        o(Ie));
+    }, [i, a]),
+    (0, oe.jsx)(ye.Provider, {
+      value: { registerCell: b, unregisterCell: p, getColumnConfig: _, getColumnWidth: u },
+      children: (0, oe.jsx)("div", { ref: t, className: c(ke, s), children: e }),
     })
   );
 }
-((Se.Body = function ({ children: e, className: a = "" }) {
-  return (0, ie.jsx)("div", { className: x(xe, a), children: e });
+((Be.Body = function ({ children: e, className: a = "" }) {
+  return (0, oe.jsx)("div", { className: c(Ne, a), children: e });
 }),
-  (Se.Row = function ({ children: e, className: a = "" }) {
-    return (0, ie.jsx)("div", { className: x(ye, a), children: e });
+  (Be.Row = function ({ children: e, className: a = "" }) {
+    return (0, oe.jsx)("div", { className: c(Ce, a), children: e });
   }),
-  (Se.Cell = function ({ columnId: e, children: a, className: s = "" }) {
+  (Be.Cell = function ({ columnId: e, children: a, className: s = "" }) {
     const {
         registerCell: t,
         unregisterCell: r,
-        getColumnConfig: i,
-        getColumnWidth: n,
-      } = (0, oe.useContext)(ve),
-      o = i(e),
-      c = (0, oe.useRef)(null);
+        getColumnConfig: n,
+        getColumnWidth: i,
+      } = (0, le.useContext)(ye),
+      o = n(e),
+      l = (0, le.useRef)(null);
     return (
-      (0, oe.useLayoutEffect)(() => {
-        const a = c.current;
-        if (a && o.behavior === Ce.limited) return (t(e, a), () => r(e, a));
+      (0, le.useLayoutEffect)(() => {
+        const a = l.current;
+        if (a && o.behavior === we.limited) return (t(e, a), () => r(e, a));
       }, [e, o, t, r]),
-      (0, ie.jsx)("div", {
-        ref: c,
+      (0, oe.jsx)("div", {
+        ref: l,
         style: (function () {
           switch (o.behavior) {
-            case Ce.fluid:
+            case we.fluid:
               return { flexGrow: 1, flexShrink: 1 };
-            case Ce.limited:
-              return { width: n(e) };
+            case we.limited:
+              return { width: i(e) };
             default:
               return {};
           }
         })(),
-        className: x(Ne, s),
+        className: c(je, s),
         children: a,
       })
     );
   }));
-var Ie = {
+var Te = {
   unitsName: "ComplexNumber_unitsName_1b24306e",
   fraction: "ComplexNumber_fraction_7c23c928",
   base: "ComplexNumber_610185ed",
   integer: "ComplexNumber_integer_61932fde",
   fadeIn: "ComplexNumber_fadeIn_1b24306e",
 };
-function Be({ probability: e, unitsName: a }) {
+function Pe({ probability: e, unitsName: a }) {
   const {
       integer: s,
       separator: t,
       fraction: r,
     } = ((e) => {
       if (Number.isInteger(e)) return { integer: String(e), separator: "", fraction: "" };
-      const a = c.resolve("intl").formatReal("fractional", e),
+      const a = g.resolve("intl").formatReal("fractional", e),
         s = a.match(/[^0-9]/);
       if (s) {
         const e = s[0],
@@ -249,49 +260,49 @@ function Be({ probability: e, unitsName: a }) {
         { integer: String(e), separator: "", fraction: "" }
       );
     })(e),
-    i = e % 1 > 0;
-  return (0, ie.jsxs)("div", {
-    className: x(Ie.base, i && Ie.base__fraction),
+    n = e % 1 > 0;
+  return (0, oe.jsxs)("div", {
+    className: c(Te.base, n && Te.base__fraction),
     children: [
-      (0, ie.jsxs)("div", { className: Ie.integer, children: [s, t] }),
-      Boolean(r) && (0, ie.jsx)("span", { className: Ie.fraction, children: r }),
-      (0, ie.jsx)("div", { className: Ie.unitsName, children: a }),
+      (0, oe.jsxs)("div", { className: Te.integer, children: [s, t] }),
+      Boolean(r) && (0, oe.jsx)("span", { className: Te.fraction, children: r }),
+      (0, oe.jsx)("div", { className: Te.unitsName, children: a }),
     ],
   });
 }
-var Te = "Count_6053cdeb";
+var ze = "Count_6053cdeb";
 var Le = {
   base: "Overlay_4754cdca",
   base__big: "Overlay_base__big_354ebcfe",
   fadeIn: "Overlay_fadeIn_3c7155a",
 };
-var Pe = "Badge_5baf6f33";
-function ze({ children: e, className: a = "" }) {
-  return (0, ie.jsx)("div", { className: x(Pe, a), children: e });
+var $e = "Badge_5baf6f33";
+function Re({ children: e, className: a = "" }) {
+  return (0, oe.jsx)("div", { className: c($e, a), children: e });
 }
-((ze.Count = function ({ count: e, text: a, className: s = "", style: t = {} }) {
-  return (0, ie.jsx)("div", {
-    className: x(Te, s),
+((Re.Count = function ({ count: e, text: a, className: s = "", style: t = {} }) {
+  return (0, oe.jsx)("div", {
+    className: c(ze, s),
     style: t,
-    children: (0, ie.jsx)(k, { text: a, binding: { count: e }, formatWithBrackets: !0 }),
+    children: (0, oe.jsx)(L, { text: a, binding: { count: e }, formatWithBrackets: !0 }),
   });
 }),
-  (ze.Overlay = function ({ reward: e, size: a, className: s = "" }) {
+  (Re.Overlay = function ({ reward: e, size: a, className: s = "" }) {
     const { name: t, overlayType: r } = e;
-    return (0, ie.jsx)("div", {
-      className: x(Le.base, !E.includes(t) && Le[`base__${a}`], s),
+    return (0, oe.jsx)("div", {
+      className: c(Le.base, !D.includes(t) && Le[`base__${a}`], s),
       style: { backgroundImage: `url(${V(a, t, r)})` },
     });
   }));
-var $e = "Icon_2beee90a";
-function Re({ icon: e, sizes: a, className: s = "" }) {
-  return (0, ie.jsx)("div", {
-    className: x($e, s),
+var Oe = "Icon_2beee90a";
+function Ae({ icon: e, sizes: a, className: s = "" }) {
+  return (0, oe.jsx)("div", {
+    className: c(Oe, s),
     style: { backgroundImage: `url(${e})`, width: a.width, height: a.height },
   });
 }
-var Oe = "PreviewButton_fdc3bedf";
-var Ae = {
+var Ee = "PreviewButton_fdc3bedf";
+var He = {
   base: "Label_fde44430",
   base__credits: "Label_base__credits_c318c9f1",
   base__gold: "Label_base__gold_e3f8b3ce",
@@ -301,91 +312,89 @@ var Ae = {
   base__crystal: "Label_base__crystal_34a7d691",
   fadeIn: "Label_fadeIn_e3f8b3ce",
 };
-var He = {
+var De = {
   base: "Plural_dfe09152",
   base__premium_plus: "Plural_base__premium_plus_3f7ab6cc",
   fadeIn: "Plural_fadeIn_e8c3c4d2",
 };
-var Ee = "Title_60f02b6b";
-function De({ children: e, className: a }) {
-  return (0, ie.jsx)("div", { className: x(Ee, a), children: e });
+var Fe = "Title_60f02b6b";
+function Ge({ children: e, className: a }) {
+  return (0, oe.jsx)("div", { className: c(Fe, a), children: e });
 }
-function Fe({ children: e, className: a, ...s }) {
-  return (0, ie.jsx)("div", { className: a, ...s, children: e });
+function Ve({ children: e, className: a, ...s }) {
+  return (0, oe.jsx)("div", { className: a, ...s, children: e });
 }
-((De.Label = function ({ children: e, rewardType: a, style: s, className: t }) {
-  return (0, ie.jsx)("div", { className: x(Ae.base, Ae[`base__${a}`], t), style: s, children: e });
+((Ge.Label = function ({ children: e, rewardType: a, style: s, className: t }) {
+  return (0, oe.jsx)("div", { className: c(He.base, He[`base__${a}`], t), style: s, children: e });
 }),
-  (De.Plural = function ({ text: e, rewardType: a, style: s, className: t }) {
-    return (0, ie.jsx)("span", {
-      className: x(He.base, He[`base__${a}`], t),
+  (Ge.Plural = function ({ text: e, rewardType: a, style: s, className: t }) {
+    return (0, oe.jsx)("span", {
+      className: c(De.base, De[`base__${a}`], t),
       style: s,
       children: e,
     });
   }),
-  (Fe.PreviewButton = function ({ image: e, onClick: a, className: s = "", classNames: t = {} }) {
-    const { icon: r, loupe: i } = t;
-    return (0, ie.jsx)("div", {
-      className: x(Oe, s),
-      children: (0, ie.jsx)(q, { icon: { img: e, className: r }, className: i, onClick: a }),
+  (Ve.PreviewButton = function ({ image: e, onClick: a, className: s = "", classNames: t = {} }) {
+    const { icon: r, loupe: n } = t;
+    return (0, oe.jsx)("div", {
+      className: c(Ee, s),
+      children: (0, oe.jsx)(M, { icon: { img: e, className: r }, className: n, onClick: a }),
     });
   }),
-  (Fe.Title = De),
-  (Fe.Icon = Re),
-  (Fe.InHangar = Re),
-  (Fe.Badge = ze));
-var Ve = c.resolve("intl");
-function We(e, a) {
+  (Ve.Title = Ge),
+  (Ve.Icon = Ae),
+  (Ve.InHangar = Ae),
+  (Ve.Badge = Re));
+var We = g.resolve("intl");
+function qe(e, a) {
   const { texts: s, dynamicTexts: t } = a,
-    { name: r, value: i, label: n } = e,
+    { name: r, value: n, label: i } = e,
     o = "gold" === r ? "gold" : "integral";
   let c,
-    l = n;
-  if ((i && r !== W.tmanToken && (l = Ve.formatNumber(o, Number(i))), r === W.premiumPlus)) {
-    const e = Number(i.split(" ").at(-1));
+    l = i;
+  if ((n && r !== W.tmanToken && (l = We.formatNumber(o, Number(n))), r === W.premiumPlus)) {
+    const e = Number(n.split(" ").at(-1));
     c = t.rewardsPremiumDay.plural("premiumDay", e);
   }
   return { label: l, plural: c, divider: s.rewardsDivider };
 }
-var Ge = "Label_e3f8b3ce",
-  qe = "Label_text_441a6ebb";
 function Me({
   text: e,
   rewardType: a,
   fontSize: s,
   params: t = {},
-  pluralText: i = "",
+  pluralText: r = "",
   className: n = "",
 }) {
-  return (0, ie.jsxs)(Fe.Title.Label, {
-    className: x(Ge, n),
+  return (0, oe.jsxs)(Ve.Title.Label, {
+    className: n,
     rewardType: a,
     style: { fontSize: s },
     children: [
-      (0, ie.jsx)(r, { className: qe, upgradeLegacy: !0, split: !0, text: e, params: t }),
-      i && (0, ie.jsx)(Fe.Title.Plural, { rewardType: a, text: i, style: { fontSize: s } }),
+      (0, oe.jsx)(X, { text: e, params: t, upgradeLegacy: !0 }),
+      r && (0, oe.jsx)(Ve.Title.Plural, { rewardType: a, text: r, style: { fontSize: s } }),
     ],
   });
 }
 function Xe({ reward: e, style: a, texts: s, classNames: t = {} }) {
-  const { label: r, plural: i, divider: n } = s,
+  const { label: r, plural: n, divider: i } = s,
     { base: o, label: c } = t;
-  return (0, ie.jsx)(Fe.Title, {
+  return (0, oe.jsx)(Ve.Title, {
     className: o,
     children:
       Boolean(r) &&
-      (0, ie.jsx)(Me, {
+      (0, oe.jsx)(Me, {
         className: c,
         rewardType: e.name,
         text: r,
-        pluralText: i,
-        params: { divider: n || "" },
+        pluralText: n,
+        params: { divider: i || "" },
         fontSize: a.labelFontSize,
       }),
   });
 }
 function Je(e, a) {
-  if (a === w.Big)
+  if (a === b.Big)
     switch (e) {
       case W.tokens:
       case W.tmanToken:
@@ -397,16 +406,16 @@ function Je(e, a) {
 }
 function Ke(e, a) {
   const { name: s, isRent: t } = e;
-  return s === W.vehicles && a === w.Big
+  return s === W.vehicles && a === b.Big
     ? "R.images.gui.maps.icons.quests.bonuses.big.vehicles" + (t ? "_rent" : "")
-    : s === W.vehicles && a === w.S232x174
-      ? G(e, w.S600x450)
-      : s === W.customizations && a === w.Big
-        ? G({ ...e, id: 0 }, a)
-        : G(e, a);
+    : s === W.vehicles && a === b.S232x174
+      ? q(e, b.S600x450)
+      : s === W.customizations && a === b.Big
+        ? q({ ...e, id: 0 }, a)
+        : q(e, a);
 }
-var Ue = "small",
-  Qe = "medium",
+var Qe = "small",
+  Ue = "medium",
   Ye = "large";
 var Ze = {
     images: {
@@ -434,12 +443,12 @@ var Ze = {
       free: "reroll.free",
     },
     sounds: {
-      purchaseClick: X.purchaseClick,
-      purchaseHover: X.purchaseHover,
-      infoPageTabClick: X.infoPageTabClick,
-      infoPageTabHover: X.infoPageTabHover,
-      switch: X.switch,
-      entryHover: X.entryHover,
+      purchaseClick: K.purchaseClick,
+      purchaseHover: K.purchaseHover,
+      infoPageTabClick: K.infoPageTabClick,
+      infoPageTabHover: K.infoPageTabHover,
+      switch: K.switch,
+      entryHover: K.entryHover,
     },
   },
   ea = {
@@ -457,51 +466,51 @@ var Ze = {
     },
     dynamicImages: { backButton: "common.back_arrow" },
   },
-  [aa, sa] = g()(
+  [aa, sa] = l()(
     ({ observableModel: e }) => {
       const { eventName: a } = e.object().get(),
-        r = { root: e.object(), boxes: e.arrayClone("boxes"), eventName: a },
-        i = t(
+        s = { root: e.object(), boxes: e.arrayClone("boxes"), eventName: a },
+        t = y(
           () =>
-            O(r.boxes.get(), (e) => ({
+            n(s.boxes.get(), (e) => ({
               boxCategory: e.category,
               boxesCountToGuaranteed: e.countToGuaranteed,
               boxesCount: e.count,
             })),
-          { equals: s },
+          { equals: f },
         ),
-        n = t(
+        i = y(
           (e) => {
-            const a = y(r.boxes.get(), (a) => a.category === e);
+            const a = r(s.boxes.get(), (a) => a.category === e);
             if (!a) throw new Error(`Box with category ${e} is not found`);
             return a;
           },
-          { equals: s },
+          { equals: f },
         ),
-        o = t(
+        o = y(
           (e) => {
-            const a = n(e).slots;
+            const a = i(e).slots;
             return a
-              ? _(
-                  O(a, (e) => ({ probability: e.probability, bonuses: e.bonuses.items })),
+              ? S(
+                  n(a, (e) => ({ probability: e.probability, bonuses: e.bonuses.items })),
                   (e, a) => e.probability - a.probability,
                 )
               : [];
           },
-          { equals: s },
+          { equals: f },
         ),
-        c = t((e) => n(e).guaranteedLimit, { equals: s }),
-        l = t((e) => ({ currency: n(e).rerollCurrency, prices: n(e).rerollPrices }), { equals: s }),
-        d = t(() => D(Ze, a)),
-        m = t(() => F(ea, a));
+        c = y((e) => i(e).guaranteedLimit, { equals: f }),
+        l = y((e) => ({ currency: i(e).rerollCurrency, prices: i(e).rerollPrices }), { equals: f }),
+        d = y(() => F(Ze, a)),
+        m = y(() => G(ea, a));
       return {
-        ...r,
+        ...s,
         computes: {
           getSlots: o,
           getGuaranteed: c,
           getRerollInfo: l,
-          getBox: n,
-          tabs: i,
+          getBox: i,
+          tabs: t,
           resources: d,
           dynamicResources: m,
         },
@@ -522,7 +531,7 @@ var Ze = {
     base__s180x135: "Card_base__s180x135_f4c22d1c",
     base__s232x174: "Card_base__s232x174_f4c22d1c",
     preview: "Card_preview_58bcc92f",
-    previewIcon: "Card_previewIcon_70556322",
+    previewIcon: "Card_previewIcon_247ad2a8",
     base__big: "Card_base__big_f4c22d1c",
     receivedIcon: "Card_receivedIcon_ca251584",
     tankName: "Card_tankName_f42a7c50",
@@ -531,94 +540,94 @@ var Ze = {
     fadeIn: "Card_fadeIn_f4c22d1c",
   },
   ra = { width: "16rem", height: "16rem" },
-  ia = { width: "36rem", height: "32rem" },
-  na = d(function ({ reward: e, size: a = Ue, className: s = "" }) {
+  na = { width: "36rem", height: "32rem" },
+  ia = x(function ({ reward: e, size: a = Qe, className: s = "" }) {
     const { model: t, controls: r } = sa(),
-      { saveCategory: i, showPreview: n } = r,
-      { eventName: o, chosenCategory: c } = t.root.get(),
-      { images: d, texts: u } = t.computes.resources(),
-      { dynamicTexts: b } = t.computes.dynamicResources(),
-      _ = e.name === m.Vehicles,
+      { saveCategory: n, showPreview: i } = r,
+      { eventName: o, chosenCategory: l } = t.root.get(),
+      { images: d, texts: m } = t.computes.resources(),
+      { dynamicTexts: u } = t.computes.dynamicResources(),
+      _ = e.name === p.Vehicles,
       {
-        imageSize: p,
-        width: h,
-        height: f,
-        fontSize: g,
+        imageSize: h,
+        width: f,
+        height: g,
+        fontSize: x,
       } = (function (e) {
-        return B(
+        return $(
           {
-            small: { imageSize: w.Big, width: 80, height: 80, fontSize: "14rem" },
-            medium: { imageSize: w.Big, width: 80, height: 80, fontSize: "14rem" },
-            large: { imageSize: w.S180x135, width: 180, height: 135, fontSize: "18rem" },
+            small: { imageSize: b.Big, width: 80, height: 80, fontSize: "14rem" },
+            medium: { imageSize: b.Big, width: 80, height: 80, fontSize: "14rem" },
+            large: { imageSize: b.S180x135, width: 180, height: 135, fontSize: "18rem" },
           },
           {
             large: {
-              small: { imageSize: w.Big, width: 80, height: 80, fontSize: "14rem" },
-              medium: { imageSize: w.S180x135, width: 180, height: 135, fontSize: "18rem" },
-              large: { imageSize: w.S232x174, width: 232, height: 174, fontSize: "18rem" },
+              small: { imageSize: b.Big, width: 80, height: 80, fontSize: "14rem" },
+              medium: { imageSize: b.S180x135, width: 180, height: 135, fontSize: "18rem" },
+              large: { imageSize: b.S232x174, width: 232, height: 174, fontSize: "18rem" },
             },
           },
         )[e];
       })(a),
-      v = p === w.Big,
+      v = h === b.Big,
       N = v ? d.checkmark : d.checkmarkLarge,
-      y = v ? ra : ia,
+      y = v ? ra : na,
       {
         tooltipId: j,
         tooltipContentId: C,
         overlayType: k,
-        isInHangar: S,
-        name: I,
-        count: T,
-        id: L,
-        styleID: P,
+        isInHangar: w,
+        name: S,
+        count: I,
+        id: B,
+        styleID: T,
       } = e;
-    return (0, ie.jsx)(Fe, {
-      ...l({ contentId: Number(C), args: { tooltipId: j, boxCategory: e.icon, eventName: o } }),
-      style: { maxWidth: `${h}rem` },
-      className: x(ta.base, ta[`base__${p}`], s),
-      children: (0, ie.jsxs)(ie.Fragment, {
+    return (0, oe.jsx)(Ve, {
+      ...P({ contentId: Number(C), args: { tooltipId: j, boxCategory: e.icon, eventName: o } }),
+      style: { maxWidth: `${f}rem` },
+      className: c(ta.base, ta[`base__${h}`], s),
+      children: (0, oe.jsxs)(oe.Fragment, {
         children: [
-          (0, ie.jsx)(Fe.Badge, {
-            children: (0, ie.jsxs)(ie.Fragment, {
+          (0, oe.jsx)(Ve.Badge, {
+            children: (0, oe.jsxs)(oe.Fragment, {
               children: [
-                (0, ie.jsx)(Fe.Icon, {
-                  className: x(S && ta.receivedIcon),
-                  icon: Ke(e, p),
-                  sizes: { width: `${h}rem`, height: `${f}rem` },
+                (0, oe.jsx)(Ve.Icon, {
+                  className: c(w && ta.receivedIcon),
+                  icon: Ke(e, h),
+                  sizes: { width: `${f}rem`, height: `${g}rem` },
                 }),
-                T > 1 &&
-                  (0, ie.jsx)(Fe.Badge.Count, {
+                I > 1 &&
+                  (0, oe.jsx)(Ve.Badge.Count, {
                     count: e.count,
-                    text: u.multiplier,
+                    text: m.multiplier,
                     className: ta.count,
-                    style: { fontSize: g, ...Je(I, p) },
+                    style: { fontSize: x, ...Je(S, h) },
                   }),
-                k && (0, ie.jsx)(Fe.Badge.Overlay, { reward: e, size: p }),
+                k && (0, oe.jsx)(Ve.Badge.Overlay, { reward: e, size: h }),
               ],
             }),
           }),
-          (0, ie.jsx)(ie.Fragment, {
+          (0, oe.jsx)(oe.Fragment, {
             children: _
-              ? (0, ie.jsx)(Z, {
+              ? (0, oe.jsx)(ae, {
                   reward: e,
                   className: ta.tankName,
-                  style: { nameHeight: g },
+                  style: { nameHeight: x },
                   hasShortName: v,
                 })
-              : (0, ie.jsx)(Xe, {
+              : (0, oe.jsx)(Xe, {
                   reward: e,
-                  texts: { ...We(e, { texts: u, dynamicTexts: b }) },
-                  style: { labelFontSize: g },
+                  texts: { ...qe(e, { texts: m, dynamicTexts: u }) },
+                  style: { labelFontSize: x },
                   classNames: { label: ta.label },
                 }),
           }),
-          S && (0, ie.jsx)(Fe.InHangar, { className: ta.checkmark, icon: N, sizes: y }),
-          A(e) &&
-            (0, ie.jsx)(Fe.PreviewButton, {
+          w && (0, oe.jsx)(Ve.InHangar, { className: ta.checkmark, icon: N, sizes: y }),
+          E(e) &&
+            (0, oe.jsx)(Ve.PreviewButton, {
               image: d.previewIcon,
               onClick: () => {
-                (i(c), n({ bonusType: I, bonusId: L || "", styleID: P }));
+                (n(l), i({ bonusType: S, bonusId: B || "", styleID: T }));
               },
               className: ta.preview,
               classNames: { icon: ta.previewIcon },
@@ -631,93 +640,93 @@ var Ze = {
   ca = "Header_title_eb04108e",
   la = "Header_description_1b4c29cf";
 function da({ title: e, description: a }) {
-  return (0, ie.jsxs)("div", {
+  return (0, oe.jsxs)("div", {
     className: oa,
     children: [
-      (0, ie.jsx)("div", { className: ca, children: e }),
-      (0, ie.jsx)("div", { className: la, children: a }),
+      (0, oe.jsx)("div", { className: ca, children: e }),
+      (0, oe.jsx)("div", { className: la, children: a }),
     ],
   });
 }
 var ma = "SlotsInfoTable_9f059c18",
   ua = "SlotsInfoTable_withoutBorder_ea29b6f4",
   ba = "SlotsInfoTable_cards_a26ab691",
-  _a = "SlotsInfoTable_rewardsCell_6e02ea4c";
-function pa(e) {
+  pa = "SlotsInfoTable_rewardsCell_6e02ea4c";
+function _a(e) {
   switch (e) {
     case 0:
       return Ye;
     case 1:
-      return Qe;
-    default:
       return Ue;
+    default:
+      return Qe;
   }
 }
-var ha = d(function () {
+var ha = x(function () {
     const { model: e } = sa(),
       { texts: a } = e.computes.resources(),
       { chosenCategory: s } = e.root.get(),
       t = e.computes.getSlots(s),
-      r = B(
+      r = $(
         { probability: { min: 148, max: 300 } },
         {
           medium: { probability: { min: 148, max: 300 } },
           large: { probability: { min: 160, max: 300 } },
         },
       ),
-      i = (0, oe.useMemo)(
+      i = (0, le.useMemo)(
         () => [
           {
             id: "probability",
-            behavior: Ce.limited,
+            behavior: we.limited,
             minWidth: r.probability.min,
             maxWidth: r.probability.max,
           },
-          { id: "bonuses", behavior: Ce.fluid },
+          { id: "bonuses", behavior: we.fluid },
         ],
         [r],
       );
-    return (0, ie.jsxs)(Se, {
+    return (0, oe.jsxs)(Be, {
       className: ma,
       columns: i,
       children: [
-        (0, ie.jsxs)(Se.Row, {
+        (0, oe.jsxs)(Be.Row, {
           children: [
-            (0, ie.jsx)(Se.Cell, {
+            (0, oe.jsx)(Be.Cell, {
               className: ua,
               columnId: i[0].id,
-              children: (0, ie.jsx)(da, {
+              children: (0, oe.jsx)(da, {
                 title: a.probabilityTitle,
                 description: a.probabilityDescription,
               }),
             }),
-            (0, ie.jsx)(Se.Cell, {
+            (0, oe.jsx)(Be.Cell, {
               columnId: i[1].id,
-              children: (0, ie.jsx)(da, {
+              children: (0, oe.jsx)(da, {
                 title: a.rewardsTitle,
                 description: a.rewardsDescription,
               }),
             }),
           ],
         }),
-        (0, ie.jsx)(Se.Body, {
-          children: O(t, ({ probability: e, bonuses: t }, r) =>
-            (0, ie.jsxs)(
-              Se.Row,
+        (0, oe.jsx)(Be.Body, {
+          children: n(t, ({ probability: e, bonuses: t }, r) =>
+            (0, oe.jsxs)(
+              Be.Row,
               {
                 children: [
-                  (0, ie.jsx)(Se.Cell, {
+                  (0, oe.jsx)(Be.Cell, {
                     className: ua,
                     columnId: i[0].id,
-                    children: (0, ie.jsx)(Be, { probability: e, unitsName: a.rewardsPercent }),
+                    children: (0, oe.jsx)(Pe, { probability: e, unitsName: a.rewardsPercent }),
                   }),
-                  (0, ie.jsx)(Se.Cell, {
+                  (0, oe.jsx)(Be.Cell, {
                     className: ba,
                     columnId: i[1].id,
-                    children: O(t, (e, a) =>
-                      (0, ie.jsx)(
-                        na,
-                        { reward: e, size: pa(r), className: _a },
+                    children: n(t, (e, a) =>
+                      (0, oe.jsx)(
+                        ia,
+                        { reward: e, size: _a(r), className: pa },
                         `bonus-${r}-${a}-${e.label}`,
                       ),
                     ),
@@ -735,11 +744,11 @@ var ha = d(function () {
   ga = "TextBlock_title_9b6ef3ea",
   xa = "TextBlock_description_edef8256";
 function va({ title: e, description: a, className: s }) {
-  return (0, ie.jsxs)("div", {
-    className: x(fa, s),
+  return (0, oe.jsxs)("div", {
+    className: c(fa, s),
     children: [
-      (0, ie.jsx)("div", { className: ga, children: e }),
-      (0, ie.jsx)("div", { className: xa, children: a }),
+      (0, oe.jsx)("div", { className: ga, children: e }),
+      (0, oe.jsx)("div", { className: xa, children: a }),
     ],
   });
 }
@@ -751,87 +760,87 @@ var ya = "Step_5952edce",
 var wa = "Steps_20ea4ecc";
 var Sa = "InfoFooter_731a9141";
 function Ia({ children: e, className: a }) {
-  return (0, ie.jsx)("div", { className: x(Sa, a), children: e });
+  return (0, oe.jsx)("div", { className: c(Sa, a), children: e });
 }
 ((Ia.Column = function ({ title: e, description: a, className: s, children: t }) {
-  return (0, ie.jsxs)("div", {
-    className: x(Na.base, s),
-    children: [(0, ie.jsx)(va, { title: e, description: a, className: Na.textBlock }), t],
+  return (0, oe.jsxs)("div", {
+    className: c(Na.base, s),
+    children: [(0, oe.jsx)(va, { title: e, description: a, className: Na.textBlock }), t],
   });
 }),
-  (Ia.Step = function ({ text: e, params: a, value: s, currency: t, freeText: i }) {
-    return (0, ie.jsxs)("div", {
+  (Ia.Step = function ({ text: e, params: a, value: s, currency: r, freeText: n }) {
+    return (0, oe.jsxs)("div", {
       className: ya,
       children: [
-        (0, ie.jsx)(r, { className: ja, text: e, params: a }),
+        (0, oe.jsx)(t, { className: ja, text: e, params: a }),
         0 === s
-          ? (0, ie.jsx)(r, { className: Ca, text: i })
-          : (0, ie.jsx)(j, { type: t, reverse: !0, classNames: { icon: ka }, children: s }),
+          ? (0, oe.jsx)(t, { className: Ca, text: n })
+          : (0, oe.jsx)(k, { type: r, reverse: !0, classNames: { icon: ka }, children: s }),
       ],
     });
   }),
   (Ia.Steps = function ({ children: e, className: a }) {
-    return (0, ie.jsx)("div", { className: x(wa, a), children: e });
+    return (0, oe.jsx)("div", { className: c(wa, a), children: e });
   }));
 var Ba = "Footer_d700070c",
   Ta = "Footer_base__withReroll_962c7b74",
-  La = "Footer_column_3a0edca9",
-  Pa = "Footer_steps_e7a4a785",
-  za = "Footer_divider_da83ce0f";
+  Pa = "Footer_column_3a0edca9",
+  za = "Footer_steps_e7a4a785",
+  La = "Footer_divider_da83ce0f";
 function $a(e, a) {
-  return n(e, (e) => a(e.category) > 0);
+  return s(e, (e) => a(e.category) > 0);
 }
-var Ra = d(function ({ className: e = "" }) {
+var Ra = x(function ({ className: e = "" }) {
     const { model: a } = sa(),
       s = a.boxes.get(),
-      t = a.computes.getGuaranteed,
-      { dynamicTexts: i } = a.computes.dynamicResources(),
-      { chosenCategory: n, eventName: o } = a.root.get(),
-      { prices: c, currency: l } = a.computes.getRerollInfo(n),
-      d = ee(c.slice(1)),
-      { texts: m } = a.computes.resources(),
-      u = c.length > 0,
-      b = a.computes.getBox(n);
-    return (0, ie.jsxs)(Ia, {
-      className: x(Ba, u && Ta, e),
+      r = a.computes.getGuaranteed,
+      { dynamicTexts: n } = a.computes.dynamicResources(),
+      { chosenCategory: i, eventName: o } = a.root.get(),
+      { prices: l, currency: d } = a.computes.getRerollInfo(i),
+      m = se(l.slice(1)),
+      { texts: u } = a.computes.resources(),
+      b = l.length > 0,
+      p = a.computes.getBox(i);
+    return (0, oe.jsxs)(Ia, {
+      className: c(Ba, b && Ta, e),
       children: [
-        $a(s, t) &&
-          (0, ie.jsx)(Ia.Column, {
-            className: La,
-            title: i.titleGuaranteed.dynOpt(n),
-            description: (0, ie.jsx)(r, {
-              text: i.descriptionGuaranteed.dynOpt(n),
-              params: { guaranteed: b.guaranteedLimit },
+        $a(s, r) &&
+          (0, oe.jsx)(Ia.Column, {
+            className: Pa,
+            title: n.titleGuaranteed.dynOpt(i),
+            description: (0, oe.jsx)(t, {
+              text: n.descriptionGuaranteed.dynOpt(i),
+              params: { guaranteed: p.guaranteedLimit },
               upgradeLegacy: !0,
             }),
           }),
-        (0, ie.jsx)(Ia.Column, {
-          className: La,
-          title: i.titleCompensation.dynOpt(n),
-          description: i.descriptionCompensation.dynOpt(n),
+        (0, oe.jsx)(Ia.Column, {
+          className: Pa,
+          title: n.titleCompensation.dynOpt(i),
+          description: n.descriptionCompensation.dynOpt(i),
         }),
-        u &&
-          (0, ie.jsx)(Ia.Column, {
-            title: i.titleReroll.dynOpt(n),
-            description: i.descriptionReroll.dynOpt(n),
-            className: La,
-            children: (0, ie.jsx)(Ia.Steps, {
-              className: Pa,
-              children: d.map((e, a) => {
+        b &&
+          (0, oe.jsx)(Ia.Column, {
+            title: n.titleReroll.dynOpt(i),
+            description: n.descriptionReroll.dynOpt(i),
+            className: Pa,
+            children: (0, oe.jsx)(Ia.Steps, {
+              className: za,
+              children: m.map((e, a) => {
                 const s = e.end === e.start,
-                  t = s ? m.singleStep : m.template,
+                  t = s ? u.singleStep : u.template,
                   r = s ? { step: e.end } : { start: e.start, end: e.end };
-                return (0, ie.jsxs)(
+                return (0, oe.jsxs)(
                   "div",
                   {
                     children: [
-                      a > 0 && (0, ie.jsx)(ae, { eventName: o, className: za }),
-                      (0, ie.jsx)(Ia.Step, {
+                      a > 0 && (0, oe.jsx)(te, { eventName: o, className: La }),
+                      (0, oe.jsx)(Ia.Step, {
                         text: t,
                         params: r,
                         value: e.value,
-                        currency: l || "",
-                        freeText: m.free,
+                        currency: d || "",
+                        freeText: u.free,
                       }),
                     ],
                   },
@@ -840,10 +849,10 @@ var Ra = d(function ({ className: e = "" }) {
               }),
             }),
           }),
-        (0, ie.jsx)(Ia.Column, {
-          title: i.titleAutoOpen.dynOpt(n),
-          description: i.descriptionAutoOpen.dynOpt(n),
-          className: La,
+        (0, oe.jsx)(Ia.Column, {
+          title: n.titleAutoOpen.dynOpt(i),
+          description: n.descriptionAutoOpen.dynOpt(i),
+          className: Pa,
         }),
       ],
     });
@@ -858,78 +867,78 @@ var Ra = d(function ({ className: e = "" }) {
     fadeIn: "Icon_fadeIn_55a8ab20",
   };
 function Aa({ icons: e, className: a = "" }) {
-  return (0, ie.jsx)("div", {
-    className: x(Oa.base, a),
+  return (0, oe.jsx)("div", {
+    className: c(Oa.base, a),
     children: Object.keys(e).map((a) =>
-      (0, ie.jsx)(
+      (0, oe.jsx)(
         "div",
-        { className: x(Oa.image, Oa[`image__${a}`]), style: { backgroundImage: `url(${e[a]})` } },
+        { className: c(Oa.image, Oa[`image__${a}`]), style: { backgroundImage: `url(${e[a]})` } },
         a,
       ),
     ),
   });
 }
-var Ha = "BackButton_c4d05386",
-  Ea = "BackButton_label_f633f3f",
+var Ea = "BackButton_c4d05386",
+  Ha = "BackButton_label_f633f3f",
   Da = "BackButton_icon_762a8801",
-  Fa = c.resolve("strings"),
-  Va = v.toUpperCase(Fa.readOrEmpty("menu.headerButtons.navigation.back")),
-  Wa = "default",
-  Ga = "hover",
+  Fa = g.resolve("strings"),
+  Ga = m.toUpperCase(Fa.readOrEmpty("menu.headerButtons.navigation.back")),
+  Va = "default",
+  Wa = "hover",
   qa = "active";
-function Ma({ icons: e, onClick: a, label: s = Va, className: t = "" }) {
-  return (0, ie.jsxs)("div", {
-    className: x(Ha, t),
+function Ma({ icons: e, onClick: a, label: s = Ga, className: t = "" }) {
+  return (0, oe.jsxs)("div", {
+    className: c(Ea, t),
     onClick: a,
     children: [
-      (0, ie.jsx)(Aa, { icons: e, className: Da }),
-      Boolean(s) && (0, ie.jsx)("div", { className: Ea, children: s }),
+      (0, oe.jsx)(Aa, { icons: e, className: Da }),
+      Boolean(s) && (0, oe.jsx)("div", { className: Ha, children: s }),
     ],
   });
 }
 var Xa = { dynamicImages: { video: "common.icons.video" } },
   Ja = "VideoButton_border_b049bda3",
   Ka = "VideoButton_d8f69544";
-function Ua({ size: e = K.sizes.medium, eventName: a, classNames: s = {}, ...t }) {
-  const { dynamicImages: r } = F(Xa, a),
-    i = r.video.dyn(Y[e]);
-  return (0, ie.jsxs)(K, {
+function Qa({ size: e = U.sizes.medium, eventName: a, classNames: s = {}, ...t }) {
+  const { dynamicImages: r } = G(Xa, a),
+    n = r.video.dyn(ee[e]);
+  return (0, oe.jsxs)(U, {
     ...t,
     size: e,
-    theme: K.themes.secondary,
-    className: x(Ka, t.className),
-    children: [(0, ie.jsx)("div", { className: Ja }), (0, ie.jsx)(K.Icon, { src: i })],
+    theme: U.themes.secondary,
+    className: c(Ka, t.className),
+    children: [(0, oe.jsx)("div", { className: Ja }), (0, oe.jsx)(U.Icon, { src: n })],
   });
 }
-Ua.sizes = K.sizes;
-var Qa = "Header_a98c2191",
+Qa.sizes = U.sizes;
+var Ua = "Header_a98c2191",
   Ya = "Header_divider_11e1a7c4",
-  Za = d(function ({ className: e }) {
+  Za = x(function ({ className: e }) {
     const { model: a, controls: s } = sa(),
       { dynamicImages: t } = a.computes.dynamicResources(),
       { hasVideoButton: r } = a.root.get(),
-      i = (0, oe.useCallback)(
+      n = (0, le.useCallback)(
         (e) => ({
+          [Va]: t.backButton.dyn(`${e}_${Va}`),
           [Wa]: t.backButton.dyn(`${e}_${Wa}`),
-          [Ga]: t.backButton.dyn(`${e}_${Ga}`),
           [qa]: t.backButton.dyn(`${e}_${qa}`),
         }),
         [t],
       ),
-      n = B(
-        { infoSize: U.sizes.small, backButtonImages: i("small") },
+      i = $(
+        { infoSize: Y.sizes.small, backButtonImages: n("small") },
         {
-          medium: { infoSize: U.sizes.small, backButtonImages: i("medium") },
-          large: { infoSize: U.sizes.medium, backButtonImages: i("large") },
+          medium: { infoSize: Y.sizes.small, backButtonImages: n("medium") },
+          large: { infoSize: Y.sizes.medium, backButtonImages: n("large") },
         },
       ),
-      o = $(n.backButtonImages, i("upscale"));
-    return (0, ie.jsxs)("div", {
-      className: x(Qa, e),
+      o = C(i.backButtonImages, n("upscale"));
+    return (0, oe.jsxs)("div", {
+      className: c(Ua, e),
       children: [
-        (0, ie.jsx)(Ma, { icons: o, onClick: s.close }),
-        (0, ie.jsx)(T, { path: "ui.noise", className: Ya, fit: "cover" }),
-        r && (0, ie.jsx)(Ua, { eventName: a.eventName, onClick: s.showVideo, size: n.infoSize }),
+        (0, oe.jsx)(Ma, { icons: o, onClick: s.close }),
+        (0, oe.jsx)(R, { path: "ui.noise", className: Ya, fit: "cover" }),
+        r && (0, oe.jsx)(Qa, { eventName: a.eventName, onClick: s.showVideo, size: i.infoSize }),
       ],
     });
   }),
@@ -938,49 +947,49 @@ var Qa = "Header_a98c2191",
   ss = "App_content_22e7247",
   ts = "App_header_174a3623",
   rs = "App_subtitle_536b32fc",
-  is = "App_title_d972c021",
-  ns = "App_link_2b7594e2",
+  ns = "App_title_d972c021",
+  is = "App_link_2b7594e2",
   os = "App_footer_d81815e6",
   cs = "App_purchaseButton_fb8867b";
-var ls = d(function () {
+var ls = x(function () {
   const { model: e, controls: a } = sa(),
     { images: s, texts: t, sounds: r } = e.computes.resources(),
-    { dynamicTexts: i } = e.computes.dynamicResources(),
-    n = e.computes.tabs(),
+    { dynamicTexts: n } = e.computes.dynamicResources(),
+    i = e.computes.tabs(),
     { hasLootListLink: o, hasShopButton: c, chosenCategory: l } = e.root.get(),
     { eventExpireTime: d } = e.root.get();
   return (
-    P(a.close),
-    (0, ie.jsxs)(me, {
+    B(a.close),
+    (0, oe.jsxs)(be, {
       className: es,
       style: { backgroundImage: `url(${s.background})` },
       children: [
-        (0, ie.jsx)(Za, { className: ts }),
-        (0, ie.jsx)(me.Body, {
+        (0, oe.jsx)(Za, { className: ts }),
+        (0, oe.jsx)(be.Body, {
           className: as,
-          children: (0, ie.jsx)(ge, {
-            children: (0, ie.jsxs)("div", {
+          children: (0, oe.jsx)(ve, {
+            children: (0, oe.jsxs)("div", {
               className: ss,
               children: [
-                (0, ie.jsx)(Q, { text: t.headerSubtitle, expireTime: d, className: rs }),
-                (0, ie.jsx)(H, { text: i.boxNames.dyn(l), className: is }),
-                (0, ie.jsx)(ha, {}),
+                (0, oe.jsx)(Z, { text: t.headerSubtitle, expireTime: d, className: rs }),
+                (0, oe.jsx)(H, { text: n.boxNames.dyn(l), className: ns }),
+                (0, oe.jsx)(ha, {}),
                 o &&
-                  (0, ie.jsx)(ne, {
+                  (0, oe.jsx)(ce, {
                     text: t.lootListLink,
                     icon: s.externalLinkSmall,
                     onClick: a.showLootList,
-                    className: ns,
+                    className: is,
                   }),
-                (0, ie.jsx)(Ra, { className: os }),
+                (0, oe.jsx)(Ra, { className: os }),
               ],
             }),
           }),
         }),
-        n.length > 1 &&
-          (0, ie.jsx)(me.Switcher, {
-            children: (0, ie.jsx)(J, {
-              tabs: n,
+        i.length > 1 &&
+          (0, oe.jsx)(be.Switcher, {
+            children: (0, oe.jsx)(Q, {
+              tabs: i,
               changeTab: a.saveCategory,
               active: l,
               sounds: { switch: r.switch, entryHover: r.entryHover },
@@ -988,7 +997,7 @@ var ls = d(function () {
             }),
           }),
         c &&
-          (0, ie.jsx)(M, {
+          (0, oe.jsx)(J, {
             text: t.purchaseButtonText,
             image: s.iconEmpty,
             sounds: r,
@@ -999,4 +1008,4 @@ var ls = d(function () {
     })
   );
 });
-h((0, ie.jsx)(z, { children: (0, ie.jsx)(aa, { children: (0, ie.jsx)(ls, {}) }) }));
+A((0, oe.jsx)(O, { children: (0, oe.jsx)(aa, { children: (0, oe.jsx)(ls, {}) }) }));

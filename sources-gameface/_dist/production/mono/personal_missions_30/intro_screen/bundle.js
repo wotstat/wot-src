@@ -2,64 +2,64 @@ import { r as o } from "../chunks/rolldown-runtime.js";
 import {
   $t as s,
   G as i,
-  Gt as t,
-  Ht as e,
-  K as r,
-  Q as _,
-  Zt as a,
-  an as n,
-  cn as p,
-  ct as d,
-  et as v,
-  ln as m,
-  lt as c,
-  mt as l,
-  pt as u,
-  q as y,
-  tt as f,
+  K as t,
+  Q as e,
+  Wt as r,
+  ct as _,
+  dn as n,
+  et as a,
+  lt as p,
+  mt as d,
+  pt as v,
+  q as m,
+  qt as c,
+  sn as l,
+  tn as u,
+  tt as y,
+  un as f,
   xt as h,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
 import { a as j } from "../chunks/vendor.js";
 var b = {
-    intro: f("vid_pm_intro"),
-    intro_op_8: f("vid_pm_o08"),
-    intro_op_9: f("vid_pm_o09"),
-    intro_op_10: f("vid_pm_o10"),
-    intro_op_11: f("vid_pm_o11"),
-    intro_op_8_vo: f("vo_vid_pm_o08"),
-    intro_op_9_vo: f("vo_vid_pm_o09"),
-    intro_op_10_vo: f("vo_vid_pm_o10"),
-    intro_op_11_vo: f("vo_vid_pm_o11"),
-    intro_vo: f("vo_vid_pm_intro"),
-    stopIntro: f("vid_pm_stop"),
-    vid_pm_pause: f("vid_pm_pause"),
-    vid_pm_resume: f("vid_pm_resume"),
+    intro: y("vid_pm_intro"),
+    intro_op_8: y("vid_pm_o08"),
+    intro_op_9: y("vid_pm_o09"),
+    intro_op_10: y("vid_pm_o10"),
+    intro_op_11: y("vid_pm_o11"),
+    intro_op_8_vo: y("vo_vid_pm_o08"),
+    intro_op_9_vo: y("vo_vid_pm_o09"),
+    intro_op_10_vo: y("vo_vid_pm_o10"),
+    intro_op_11_vo: y("vo_vid_pm_o11"),
+    intro_vo: y("vo_vid_pm_intro"),
+    stopIntro: y("vid_pm_stop"),
+    vid_pm_pause: y("vid_pm_pause"),
+    vid_pm_resume: y("vid_pm_resume"),
   },
-  g = o(p(), 1),
-  [x, I] = _()(({ observableModel: o }) => ({ ...o.primitives({ videoPath: "videoPath" }) }), t),
+  g = o(f(), 1),
+  [x, I] = e()(({ observableModel: o }) => ({ ...o.primitives({ videoPath: "videoPath" }) }), c),
   k = { base: "IntroScreen_c2734047", video: "IntroScreen_video_16d069c3" },
   E = h(),
   P = j(function () {
     const { model: o } = I(),
       t = o.videoPath.get(),
-      r = (0, g.useRef)(null),
-      _ = (0, g.useRef)(!1),
-      p = v(),
-      y = m.resolve("videos"),
-      [f, h] = c(() => ({
+      e = (0, g.useRef)(null),
+      m = (0, g.useRef)(!1),
+      c = a(),
+      y = n.resolve("videos"),
+      [f, h] = p(() => ({
         from: { opacity: 0 },
-        config: { duration: 400, easing: n.easeInCubic },
+        config: { duration: 400, easing: l.easeInCubic },
       })),
-      [j, b] = c(() => ({
+      [j, b] = p(() => ({
         from: { opacity: 1 },
-        config: { duration: 200, easing: n.easeInCubic },
-        onRest: () => a.closeView(),
+        config: { duration: 200, easing: l.easeInCubic },
+        onRest: () => s.closeView(),
       }));
     function x() {
-      _.current ||
-        ((_.current = !0),
-        p.play("stopIntro"),
+      m.current ||
+        ((m.current = !0),
+        c.play("stopIntro"),
         h.start({
           to: { opacity: 0 },
           config: { duration: 300 },
@@ -67,24 +67,24 @@ var b = {
         }));
     }
     return (
-      l(() =>
-        s((o) => {
-          o ? p.play("vid_pm_pause") : p.play("vid_pm_resume");
+      d(() =>
+        u((o) => {
+          o ? c.play("vid_pm_pause") : c.play("vid_pm_resume");
         }),
       ),
-      u(e.ESCAPE, x),
-      l(() => {
-        const o = r.current;
-        o && (o.play(), h.start({ opacity: 1 }), p.play(t), p.play(`${t}_vo`));
+      v(r.ESCAPE, x),
+      d(() => {
+        const o = e.current;
+        o && (o.play(), h.start({ opacity: 1 }), c.play(t), c.play(`${t}_vo`));
       }),
-      (0, E.jsx)(d.div, {
+      (0, E.jsx)(_.div, {
         className: k.base,
         style: j,
-        children: (0, E.jsx)(d.div, {
+        children: (0, E.jsx)(_.div, {
           className: k.wrapper,
           style: f,
           children: (0, E.jsx)(i, {
-            ref: r,
+            ref: e,
             className: k.video,
             src: y.readOrEmpty(`personal_missions_30.intro_screens.${t}`),
             onEnded: x,
@@ -93,4 +93,4 @@ var b = {
       })
     );
   });
-y((0, E.jsx)(r, { soundsOverrides: b, children: (0, E.jsx)(x, { children: (0, E.jsx)(P, {}) }) }));
+m((0, E.jsx)(t, { soundsOverrides: b, children: (0, E.jsx)(x, { children: (0, E.jsx)(P, {}) }) }));

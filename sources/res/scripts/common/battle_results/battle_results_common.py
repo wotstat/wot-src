@@ -100,8 +100,6 @@ BATTLE_RESULTS = [
  (
   b'achievements', list, [], None, b'extend', ENTRY_TYPE.VEHICLE_ALL),
  (
-  b'inBattleAchievements', list, [], None, b'extend', ENTRY_TYPE.VEHICLE_ALL),
- (
   b'potentialDamageReceived', int, 0, None, b'sum', ENTRY_TYPE.VEHICLE_ALL),
  (
   b'rolloutsCount', int, 0, None, b'sum', ENTRY_TYPE.VEHICLE_ALL),
@@ -201,6 +199,8 @@ BATTLE_RESULTS = [
   b'equipCoin', int, 0, None, b'sum', ENTRY_TYPE.VEHICLE_SELF),
  (
   b'piggyBank', int, 0, None, b'sum', ENTRY_TYPE.VEHICLE_SELF),
+ (
+  b'freeXPBankGain', int, 0, None, b'sum', ENTRY_TYPE.VEHICLE_SELF),
  (
   b'eventCredits', int, 0, None, b'sum', ENTRY_TYPE.VEHICLE_SELF),
  (
@@ -804,6 +804,10 @@ BATTLE_RESULTS = [
   b'petSystemCredits', int, 0, None, b'sum', ENTRY_TYPE.VEHICLE_SELF),
  (
   b'petSystemCreditsFactor100', int, 0, None, b'skip', ENTRY_TYPE.VEHICLE_SELF),
+ (
+  b'petSystemXP', int, 0, None, b'sum', ENTRY_TYPE.VEHICLE_SELF),
+ (
+  b'petSystemXPFactor100', int, 0, None, b'skip', ENTRY_TYPE.VEHICLE_SELF),
  (
   b'isBattleRigged', bool, False, None, b'skip', ENTRY_TYPE.SERVER)]
 BATTLE_PASS_RESULTS = [

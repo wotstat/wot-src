@@ -64,6 +64,44 @@
 			</block>
 			<block>
 				<class>Variable</class>
+				<id>Variable_5</id>
+				<params>
+					<param>initialRotateTransform
+						<name>Variable Name</name>
+						<type>StringT</type>
+					</param>
+					<param>Matrix4T
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+					<param>false
+						<name>External Init</name>
+						<type>BoolT</type>
+					</param>
+					<param>false
+						<name>Is Const</name>
+						<type>BoolT</type>
+					</param>
+					<param>1.000000, 0.000000, 0.000000, 0.000000
+0.000000, 1.000000, 0.000000, 0.000000
+0.000000, 0.000000, 1.000000, 0.000000
+0.000000, 0.000000, 0.000000, 1.000000
+						<name>Initial Value</name>
+						<type>Matrix4T</type>
+					</param>
+				</params>
+				<slots>
+					<slot>
+						<name>default</name>
+						<const>\1.000000, 0.000000, 0.000000, 0.000000
+0.000000, 1.000000, 0.000000, 0.000000
+0.000000, 0.000000, 1.000000, 0.000000
+0.000000, 0.000000, 0.000000, 1.000000\</const>
+					</slot>
+				</slots>
+			</block>
+			<block>
+				<class>Variable</class>
 				<id>Variable_3</id>
 				<params>
 					<param>rotate
@@ -283,6 +321,27 @@
 				</params>
 			</block>
 			<block>
+				<class>SetVariable</class>
+				<id>SetVariable_5</id>
+				<buddy>Variable_5</buddy>
+				<params>
+					<param>Matrix4T
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>GetComponentProperty</class>
+				<id>GetComponentProperty_7</id>
+				<params>
+					<param>Transform.local
+						<name>Component Type</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
 				<class>GetFromArray</class>
 				<id>GetFromArray_3</id>
 				<params>
@@ -366,6 +425,10 @@
 						<const>\0\</const>
 					</slot>
 				</slots>
+			</block>
+			<block>
+				<class>DeactivateGameObject</class>
+				<id>DeactivateGameObject_3</id>
 			</block>
 			<block>
 				<class>StartScript</class>
@@ -573,9 +636,9 @@
 			</block>
 			<block>
 				<class>ComponentMethod</class>
-				<id>ComponentMethod_4</id>
+				<id>ComponentMethod_3</id>
 				<params>
-					<param>Area Trigger.removeExitReaction
+					<param>Area Trigger.removeEnterReaction
 						<name>Component Type</name>
 						<type>StringT</type>
 					</param>
@@ -583,9 +646,9 @@
 			</block>
 			<block>
 				<class>ComponentMethod</class>
-				<id>ComponentMethod_3</id>
+				<id>ComponentMethod_4</id>
 				<params>
-					<param>Area Trigger.removeEnterReaction
+					<param>Area Trigger.removeExitReaction
 						<name>Component Type</name>
 						<type>StringT</type>
 					</param>
@@ -750,6 +813,26 @@
 				</params>
 			</block>
 			<block>
+				<class>SetHidden</class>
+				<id>SetHidden_2</id>
+				<slots>
+					<slot>
+						<name>isHidden</name>
+						<const>\false\</const>
+					</slot>
+				</slots>
+			</block>
+			<block>
+				<class>GetComponentProperty</class>
+				<id>GetComponentProperty_5</id>
+				<params>
+					<param>Transform.position
+						<name>Component Type</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
 				<class>ListenLocalEvent</class>
 				<id>ListenLocalEvent_6</id>
 				<params>
@@ -762,26 +845,6 @@
 			<block>
 				<class>ActivateGameObject</class>
 				<id>ActivateGameObject_1</id>
-			</block>
-			<block>
-				<class>GetComponentProperty</class>
-				<id>GetComponentProperty_3</id>
-				<params>
-					<param>Transform.world_pos
-						<name>Component Type</name>
-						<type>StringT</type>
-					</param>
-				</params>
-			</block>
-			<block>
-				<class>SetHidden</class>
-				<id>SetHidden_2</id>
-				<slots>
-					<slot>
-						<name>isHidden</name>
-						<const>\false\</const>
-					</slot>
-				</slots>
 			</block>
 			<block>
 				<class>ListenLocalEvent</class>
@@ -805,17 +868,6 @@
 					<param>ListenLocalEvent_1
 						<name>Event Name</name>
 						<type>StringT</type>
-					</param>
-				</params>
-			</block>
-			<block>
-				<class>GetVariable</class>
-				<id>GetVariable_8</id>
-				<buddy>Variable_4</buddy>
-				<params>
-					<param>GameObjectT
-						<name>Variable Type</name>
-						<type>TypeT</type>
 					</param>
 				</params>
 			</block>
@@ -877,6 +929,17 @@
 				</slots>
 			</block>
 			<block>
+				<class>GetVariable</class>
+				<id>GetVariable_8</id>
+				<buddy>Variable_4</buddy>
+				<params>
+					<param>GameObjectT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+			<block>
 				<class>SendLocalEvent</class>
 				<id>SendLocalEvent_21</id>
 				<buddy>ListenLocalEvent_1</buddy>
@@ -888,10 +951,30 @@
 				</params>
 			</block>
 			<block>
-				<class>GetComponentProperty</class>
-				<id>GetComponentProperty_4</id>
+				<class>CreateVector</class>
+				<id>CreateVector_2</id>
 				<params>
-					<param>Transform.world_scale
+					<param>Vector3T
+						<name>Value Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+				<slots>
+					<slot>
+						<name>y</name>
+						<const>\0.000000\</const>
+					</slot>
+					<slot>
+						<name>z</name>
+						<const>\0.000000\</const>
+					</slot>
+				</slots>
+			</block>
+			<block>
+				<class>GetComponentProperty</class>
+				<id>GetComponentProperty_6</id>
+				<params>
+					<param>Transform.scale
 						<name>Component Type</name>
 						<type>StringT</type>
 					</param>
@@ -934,26 +1017,6 @@
 				<id>CreateMatrix_2</id>
 			</block>
 			<block>
-				<class>CreateVector</class>
-				<id>CreateVector_2</id>
-				<params>
-					<param>Vector3T
-						<name>Value Type</name>
-						<type>TypeT</type>
-					</param>
-				</params>
-				<slots>
-					<slot>
-						<name>y</name>
-						<const>\0.000000\</const>
-					</slot>
-					<slot>
-						<name>z</name>
-						<const>\0.000000\</const>
-					</slot>
-				</slots>
-			</block>
-			<block>
 				<class>ListenLocalEvent</class>
 				<id>ListenLocalEvent_1</id>
 				<params>
@@ -984,6 +1047,16 @@
 				<params>
 					<param>cleanup
 						<name>Event Name</name>
+						<type>StringT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>ComponentMethod</class>
+				<id>ComponentMethod_6</id>
+				<params>
+					<param>Transform.setFromMatrix
+						<name>Component Type</name>
 						<type>StringT</type>
 					</param>
 				</params>
@@ -1025,10 +1098,32 @@
 			</block>
 			<block>
 				<class>GetVariable</class>
+				<id>GetVariable_11</id>
+				<buddy>Variable_3</buddy>
+				<params>
+					<param>GameObjectT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>GetVariable</class>
 				<id>GetVariable_5</id>
 				<buddy>Variable_3</buddy>
 				<params>
 					<param>GameObjectT
+						<name>Variable Type</name>
+						<type>TypeT</type>
+					</param>
+				</params>
+			</block>
+			<block>
+				<class>GetVariable</class>
+				<id>GetVariable_10</id>
+				<buddy>Variable_5</buddy>
+				<params>
+					<param>Matrix4T
 						<name>Variable Type</name>
 						<type>TypeT</type>
 					</param>
@@ -1211,6 +1306,30 @@
 				<output>value</output>
 			</connection>
 			<connection>
+				<from>GetComponentProperty_7</from>
+				<input>input</input>
+				<to>SetVariable_5</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>GetComponentProperty_7</from>
+				<input>value</input>
+				<to>SetVariable_5</to>
+				<output>local</output>
+			</connection>
+			<connection>
+				<from>SetVariable_3</from>
+				<input>in</input>
+				<to>GetComponentProperty_7</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>GetFromArray_3</from>
+				<input>gameObject</input>
+				<to>GetComponentProperty_7</to>
+				<output>value</output>
+			</connection>
+			<connection>
 				<from>FindNodeByType_4</from>
 				<input>array</input>
 				<to>GetFromArray_3</to>
@@ -1269,6 +1388,18 @@
 				<input>array</input>
 				<to>GetFromArray_1</to>
 				<output>nodes</output>
+			</connection>
+			<connection>
+				<from>SetVariable_4</from>
+				<input>in</input>
+				<to>DeactivateGameObject_3</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>FindFirstNode_1</from>
+				<input>gameObject</input>
+				<to>DeactivateGameObject_3</to>
+				<output>node</output>
 			</connection>
 			<connection>
 				<from>StartScript_1</from>
@@ -1343,24 +1474,6 @@
 				<output>event1</output>
 			</connection>
 			<connection>
-				<from>ComponentMethod_3</from>
-				<input>in</input>
-				<to>ComponentMethod_4</to>
-				<output>out</output>
-			</connection>
-			<connection>
-				<from>GetVariable_1</from>
-				<input>gameObject</input>
-				<to>ComponentMethod_4</to>
-				<output>value</output>
-			</connection>
-			<connection>
-				<from>ComponentMethod_2</from>
-				<input>arg#0</input>
-				<to>ComponentMethod_4</to>
-				<output>return</output>
-			</connection>
-			<connection>
 				<from>If_13</from>
 				<input>in</input>
 				<to>ComponentMethod_3</to>
@@ -1376,6 +1489,24 @@
 				<from>ComponentMethod_1</from>
 				<input>arg#0</input>
 				<to>ComponentMethod_3</to>
+				<output>return</output>
+			</connection>
+			<connection>
+				<from>ComponentMethod_3</from>
+				<input>in</input>
+				<to>ComponentMethod_4</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>GetVariable_1</from>
+				<input>gameObject</input>
+				<to>ComponentMethod_4</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>ComponentMethod_2</from>
+				<input>arg#0</input>
+				<to>ComponentMethod_4</to>
 				<output>return</output>
 			</connection>
 			<connection>
@@ -1505,6 +1636,30 @@
 				<output>res</output>
 			</connection>
 			<connection>
+				<from>GetComponentProperty_6</from>
+				<input>in</input>
+				<to>SetHidden_2</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>GetVariable_8</from>
+				<input>object</input>
+				<to>SetHidden_2</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>ActivateGameObject_1</from>
+				<input>in</input>
+				<to>GetComponentProperty_5</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>ActivateGameObject_1</from>
+				<input>gameObject</input>
+				<to>GetComponentProperty_5</to>
+				<output>object</output>
+			</connection>
+			<connection>
 				<from>ListenLocalEvent_6</from>
 				<input>in</input>
 				<to>ActivateGameObject_1</to>
@@ -1514,30 +1669,6 @@
 				<from>GetVariable_3</from>
 				<input>gameObject</input>
 				<to>ActivateGameObject_1</to>
-				<output>value</output>
-			</connection>
-			<connection>
-				<from>ActivateGameObject_1</from>
-				<input>in</input>
-				<to>GetComponentProperty_3</to>
-				<output>out</output>
-			</connection>
-			<connection>
-				<from>ActivateGameObject_1</from>
-				<input>gameObject</input>
-				<to>GetComponentProperty_3</to>
-				<output>object</output>
-			</connection>
-			<connection>
-				<from>GetComponentProperty_4</from>
-				<input>in</input>
-				<to>SetHidden_2</to>
-				<output>out</output>
-			</connection>
-			<connection>
-				<from>GetVariable_8</from>
-				<input>object</input>
-				<to>SetHidden_2</to>
 				<output>value</output>
 			</connection>
 			<connection>
@@ -1583,27 +1714,33 @@
 				<output>exec</output>
 			</connection>
 			<connection>
-				<from>GetComponentProperty_3</from>
+				<from>GetComponentProperty_5</from>
 				<input>input</input>
 				<to>SendLocalEvent_21</to>
 				<output>failure</output>
 			</connection>
 			<connection>
-				<from>GetComponentProperty_4</from>
+				<from>GetComponentProperty_6</from>
 				<input>input</input>
 				<to>SendLocalEvent_21</to>
 				<output>failure</output>
 			</connection>
 			<connection>
-				<from>GetComponentProperty_3</from>
+				<from>CurvePointPerFrame_2</from>
+				<input>x</input>
+				<to>CreateVector_2</to>
+				<output>y</output>
+			</connection>
+			<connection>
+				<from>GetComponentProperty_5</from>
 				<input>in</input>
-				<to>GetComponentProperty_4</to>
+				<to>GetComponentProperty_6</to>
 				<output>out</output>
 			</connection>
 			<connection>
 				<from>ActivateGameObject_1</from>
 				<input>gameObject</input>
-				<to>GetComponentProperty_4</to>
+				<to>GetComponentProperty_6</to>
 				<output>object</output>
 			</connection>
 			<connection>
@@ -1631,10 +1768,10 @@
 				<output>failure</output>
 			</connection>
 			<connection>
-				<from>GetComponentProperty_3</from>
+				<from>GetComponentProperty_5</from>
 				<input>pos</input>
 				<to>CreateMatrix_2</to>
-				<output>world_pos</output>
+				<output>position</output>
 			</connection>
 			<connection>
 				<from>CreateVector_2</from>
@@ -1643,16 +1780,10 @@
 				<output>res</output>
 			</connection>
 			<connection>
-				<from>GetComponentProperty_4</from>
+				<from>GetComponentProperty_6</from>
 				<input>scale</input>
 				<to>CreateMatrix_2</to>
-				<output>world_scale</output>
-			</connection>
-			<connection>
-				<from>CurvePointPerFrame_2</from>
-				<input>x</input>
-				<to>CreateVector_2</to>
-				<output>y</output>
+				<output>scale</output>
 			</connection>
 			<connection>
 				<from>ListenLocalEvent_1</from>
@@ -1665,6 +1796,24 @@
 				<input>input</input>
 				<to>StopPlan_2</to>
 				<output>out</output>
+			</connection>
+			<connection>
+				<from>DeactivateGameObject_1</from>
+				<input>in</input>
+				<to>ComponentMethod_6</to>
+				<output>out</output>
+			</connection>
+			<connection>
+				<from>GetVariable_11</from>
+				<input>gameObject</input>
+				<to>ComponentMethod_6</to>
+				<output>value</output>
+			</connection>
+			<connection>
+				<from>GetVariable_10</from>
+				<input>arg#0</input>
+				<to>ComponentMethod_6</to>
+				<output>value</output>
 			</connection>
 			<connection>
 				<from>DeactivateGameObject_2</from>

@@ -1,89 +1,89 @@
-import { n as s } from "../../chunks/rolldown-runtime.js";
 import {
-  $ as e,
-  A as a,
-  D as t,
-  E as o,
-  H as n,
-  I as r,
-  L as i,
-  O as c,
+  B as s,
+  Dt as e,
+  F as t,
+  G as a,
+  H as o,
+  I as n,
+  K as i,
+  L as r,
+  M as c,
   R as l,
-  U as d,
   V as m,
-  g as u,
-  r as p,
-  rt as h,
-  xt as j,
-  z as b,
+  W as d,
+  it as u,
+  st as p,
+  wt as b,
+  z as h,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
-import { t as f } from "../../chunks/sounds.js";
-import { n as g } from "../../chunks/vendor.js";
-import { n as x, t as _ } from "../../chunks/common.module.js";
-var y = s(r(), 1),
-  [C, k] = m()(
+import { t as j } from "../../chunks/sounds.js";
+import { i as _ } from "../../chunks/vendor.js";
+import { n as g, t as x } from "../../chunks/common.module.js";
+var [f, C] = d()(
     ({ observableModel: s }) => ({ root: s.object() }),
     ({ externalModel: s }) => ({
       submit: s.createCallbackNoArgs("onClick"),
       close: s.createCallbackNoArgs("onClose"),
     }),
   ),
-  N = "Content_6e60d4f2",
-  v = "Content_imageWrapper_79644b98",
-  w = "Content_image_717c0b1",
-  A = "Content_count_47b057d4",
-  O = "Content_countValue_972aab59",
-  E = h(),
-  V = j.resolve("strings"),
-  L = g(function () {
-    const { model: s, controls: r } = k(),
-      { count: i, isPopUp: l } = s.root.get(),
-      d = n();
+  y = {
+    imageWrapper: "Content_imageWrapper_79644b98",
+    image: "Content_image_717c0b1",
+    title: "Content_title_ea1c7547",
+    count: "Content_count_47b057d4",
+    countValue: "Content_countValue_972aab59",
+  },
+  k = p(),
+  N = e.resolve("strings"),
+  v = _(function () {
+    const { model: s, controls: e } = C(),
+      { count: o, isPopUp: i, isDisabled: m } = s.root.get(),
+      d = a();
     return (
-      e(() => {
-        l && d.play("notificationAppear", { target: "enter" });
+      u(() => {
+        i && d.play("notificationAppear", { target: "enter" });
       }),
-      (0, E.jsxs)(x, {
-        isPopUp: l,
-        onClose: r.close,
-        className: N,
+      (0, k.jsxs)(g, {
+        isPopUp: i,
+        onClose: e.close,
+        className: y.base,
         children: [
-          (0, E.jsxs)("div", {
-            className: v,
+          (0, k.jsx)(c, {
+            className: b(x.title, y.title),
+            text: N.readOrEmpty("seniority_awards.notifications.selectVehicles.title"),
+          }),
+          (0, k.jsxs)("div", {
+            className: y.imageWrapper,
             children: [
-              (0, E.jsx)(u, { className: w, path: "seniorityAwards.notifications.vehicles" }),
-              (0, E.jsx)(a, {
-                className: (0, y.default)(_.count, A),
-                text: V.readOrEmpty("seniority_awards.notifications.count"),
-                params: { count: (0, E.jsx)("span", { className: O, children: i }) },
-                upgradeLegacy: !0,
-              }),
+              (0, k.jsx)(l, { className: y.image, path: "seniorityAwards.notifications.vehicles" }),
+              o > 1 &&
+                (0, k.jsx)(c, {
+                  className: b(x.count, y.count),
+                  text: N.readOrEmpty("seniority_awards.notifications.count"),
+                  params: { count: (0, k.jsx)("span", { className: y.countValue, children: o }) },
+                }),
             ],
           }),
-          (0, E.jsx)(a, {
-            className: _.title,
-            text: V.readOrEmpty("seniority_awards.notifications.selectVehicles.title"),
-            upgradeLegacy: !0,
-          }),
-          (0, E.jsx)(o, {
-            onClick: r.submit,
-            theme: c.secondary,
-            size: t.small,
-            className: _.button,
-            children: V.readOrEmpty("seniority_awards.notifications.selectVehicles.button"),
+          (0, k.jsx)(t, {
+            onClick: e.submit,
+            disabled: m,
+            theme: r.secondary,
+            size: n.small,
+            className: x.button,
+            children: N.readOrEmpty("seniority_awards.notifications.selectVehicles.button"),
           }),
         ],
       })
     );
   });
-function P() {
-  return (0, E.jsx)(p, { children: (0, E.jsx)(L, {}) });
+function w() {
+  return (0, k.jsx)(h, { children: (0, k.jsx)(v, {}) });
 }
-var U = d(f);
-l(
-  new b()
-    .add(C)
-    .addWithProps(i, { soundsOverrides: U })
-    .render((0, E.jsx)(P, {})),
+var V = i(j);
+m(
+  new o()
+    .add(f)
+    .addWithProps(s, { soundsOverrides: V })
+    .render((0, k.jsx)(w, {})),
 );

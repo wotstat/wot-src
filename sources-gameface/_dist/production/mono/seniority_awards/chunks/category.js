@@ -1,11 +1,13 @@
-var s = R.images.gui.maps.icons.seniorityAwards.award_bg__gp4(),
-  r = 0.5,
-  a = (s, r) => {
-    const a = s.split("_")[0];
+var r = 0.5,
+  s = 1.8,
+  a = 2.5,
+  e = "wdrcoin",
+  n = (r, s) => {
+    const a = r.split("_")[0];
     return a
       ? ["at", "bt"].includes(a)
-        ? r
+        ? s
         : a
-      : (console.error(`There is no such seniority category: ${s}`), null);
+      : (console.error(`There is no such seniority category: ${r}`), null);
   };
-export { s as n, r, a as t };
+export { a, s as i, r as n, e as r, n as t };

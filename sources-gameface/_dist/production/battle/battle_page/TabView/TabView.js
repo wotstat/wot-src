@@ -840,7 +840,7 @@
             getFormattedDateTime: (e, u, t = !0) => regionalDateTime.getFormattedDateTime(e, u, t),
           };
       },
-      2279: (e, u, t) => {
+      7746: (e, u, t) => {
         "use strict";
         var a = {};
         (t.r(a),
@@ -3170,14 +3170,20 @@
             ),
           qt = () => {
             const e = ze.Vertical.useVerticalScrollApi();
-            (0, r.useEffect)(() => {
-              setTimeout(() => {
-                engine.synchronizeModels();
+            var u;
+            ((u = () => {
+              let u;
+              const t = setTimeout(() => {
+                (engine.synchronizeModels(), (u = q(e.recalculateContent)));
               }, 0);
-            }, []);
-            const u = R.strings.ingame_gui.statistics.tab.line_up.title(),
-              t = R.strings.menu.loading.teams.allies(),
-              a = R.strings.menu.loading.teams.enemies();
+              return () => {
+                (clearTimeout(t), null == u || u());
+              };
+            }),
+              (0, r.useEffect)(u, []));
+            const t = R.strings.ingame_gui.statistics.tab.line_up.title(),
+              a = R.strings.menu.loading.teams.allies(),
+              n = R.strings.menu.loading.teams.enemies();
             return i().createElement(
               "div",
               { className: Ot.view },
@@ -3185,7 +3191,7 @@
                 "div",
                 { className: Ot.title },
                 i().createElement("div", { className: Ot.title_line }),
-                i().createElement("div", { className: Ot.title_text }, u),
+                i().createElement("div", { className: Ot.title_text }, t),
                 i().createElement("div", { className: F()(Ot.title_line, Ot.title_line__right) }),
               ),
               i().createElement(
@@ -3194,8 +3200,8 @@
                 i().createElement(
                   "div",
                   { className: Ot.fullStats_header },
-                  i().createElement(jt, { heading: t, isAllies: !0 }),
-                  i().createElement(jt, { heading: a }),
+                  i().createElement(jt, { heading: a, isAllies: !0 }),
+                  i().createElement(jt, { heading: n }),
                 ),
                 i().createElement(
                   "div",
@@ -4634,6 +4640,6 @@
         t = (self.webpackChunkgameface = self.webpackChunkgameface || []);
       (t.forEach(u.bind(null, 0)), (t.push = u.bind(null, t.push.bind(t))));
     })());
-  var __webpack_exports__ = __webpack_require__.O(void 0, [532], () => __webpack_require__(2279));
+  var __webpack_exports__ = __webpack_require__.O(void 0, [532], () => __webpack_require__(7746));
   __webpack_exports__ = __webpack_require__.O(__webpack_exports__);
 })();

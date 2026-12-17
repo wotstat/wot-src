@@ -262,6 +262,9 @@ msgstr "Reduces your vehicle's aiming time in Single Fire mode."
 msgid "tooltips/description/allShellDamage"
 msgstr "Increases the damage caused by all shell types."
 
+msgid "tooltips/description/allShellsPenetration"
+msgstr "Increases the penetration of all your shells."
+
 msgid "tooltips/description/allShellsVelocity"
 msgstr "Increases the velocity of all your shells."
 
@@ -318,6 +321,18 @@ msgstr "Increases penetration power after a non-penetrating hit by {colorTagOpen
 
 msgid "tooltips/description/cz46_mechanic_1"
 msgstr "Increases damage after a penetrating hit by {colorTagOpen}{value}%{colorTagClose}"
+
+msgid "tooltips/description/cz47_mechanic_0"
+msgstr "Reduces the time you need to aim at an enemy vehicle to gain a tracking efficiency level by {colorTagOpen}{value} s{colorTagClose}."
+
+msgid "tooltips/description/cz47_mechanic_1"
+msgstr "Slows down tracking efficiency level loss when you are not aiming at an enemy vehicle by {colorTagOpen}{value} s{colorTagClose}."
+
+msgid "tooltips/description/cz47_mechanic_2"
+msgstr "Increases the delay before you start losing tracking efficiency levels by {colorTagOpen}{value} s{colorTagClose}."
+
+msgid "tooltips/description/cz47_mechanic_3"
+msgstr "Reduces the radar's cooldown time by {colorTagOpen}{value} s{colorTagClose}."
 
 msgid "tooltips/description/damagedGunDispersion"
 msgstr "Reduces gun dispersion when your gun is damaged."
@@ -399,6 +414,18 @@ msgstr "Increases the maximum damage bonus from preheat by {colorTagOpen}{value}
 
 msgid "tooltips/description/g189_mechanic_3"
 msgstr "Reduces the time taken to reach maximum preheat level by {colorTagOpen}{value} s{colorTagClose}."
+
+msgid "tooltips/description/g203_mechanic_0"
+msgstr "Reduces time taken to fully charge the system by {colorTagOpen}{value} s{colorTagClose}."
+
+msgid "tooltips/description/g203_mechanic_1"
+msgstr "Increases the amount of charge granted per non-penetrating hit by {colorTagOpen}{value}%{colorTagClose}."
+
+msgid "tooltips/description/g203_mechanic_2"
+msgstr "Increases the amount of charge granted per penetrating hit by {colorTagOpen}{value}%{colorTagClose}."
+
+msgid "tooltips/description/g203_mechanic_3"
+msgstr "Extends the system's duration by {colorTagOpen}{value} s{colorTagClose}."
 
 msgid "tooltips/description/gb147_mechanic_0"
 msgstr "Reduces gun dispersion by {colorTagOpen}{value} meters{colorTagClose} in Salvo Fire mode."
@@ -564,6 +591,15 @@ msgstr "Reduces the time before firing again after charge overheating by {colorT
 
 msgid "tooltips/description/r230_mechanic_3"
 msgstr "Increases the damage bonus per heat level by {colorTagOpen}{value0}%{colorTagClose}&nbsp;/&nbsp;{colorTagOpen}{value1}%{colorTagClose}&nbsp;/&nbsp;{colorTagOpen}{value2}%{colorTagClose}."
+
+msgid "tooltips/description/r245_mechanic_0"
+msgstr "Reduces cooldown time before the system can be used again by {colorTagOpen}{value} s{colorTagClose}."
+
+msgid "tooltips/description/r245_mechanic_1"
+msgstr "Reduces cooldown time before the system can be used again by {colorTagOpen}{value} s{colorTagClose}."
+
+msgid "tooltips/description/r245_mechanic_2"
+msgstr "Reduces time taken to complete repairs by {colorTagOpen}{value} s{colorTagClose}."
 
 msgid "tooltips/description/reducedRammingDamage"
 msgstr "Reduces the damage received from enemy ramming attacks."
@@ -763,6 +799,9 @@ msgstr "Aiming Time"
 msgid "tooltips/title/allShellDamage"
 msgstr "All Shell Damage"
 
+msgid "tooltips/title/allShellsPenetration"
+msgstr "Shell Penetration"
+
 msgid "tooltips/title/allShellsVelocity"
 msgstr "Shell Velocity"
 
@@ -825,6 +864,18 @@ msgstr "Adjustable Fuze Setter: Penetration"
 
 msgid "tooltips/title/cz46_mechanic_1"
 msgstr "Adjustable Fuze Setter: Damage"
+
+msgid "tooltips/title/cz47_mechanic_0"
+msgstr "Adaptive Tracking Enhancement"
+
+msgid "tooltips/title/cz47_mechanic_1"
+msgstr "Tracking Performance Optimization"
+
+msgid "tooltips/title/cz47_mechanic_2"
+msgstr "Modified Recalibration Inertia"
+
+msgid "tooltips/title/cz47_mechanic_3"
+msgstr "Variable Dwell Control System"
 
 msgid "tooltips/title/damagedGunDispersion"
 msgstr "Situational Gun Dispersion"
@@ -915,6 +966,18 @@ msgstr "Accurate Thermal Control"
 
 msgid "tooltips/title/g189_mechanic_3"
 msgstr "High-Output Alternator"
+
+msgid "tooltips/title/g203_mechanic_0"
+msgstr "High-Pressure Air Pump"
+
+msgid "tooltips/title/g203_mechanic_1"
+msgstr "Recuperative Recoil Brake"
+
+msgid "tooltips/title/g203_mechanic_2"
+msgstr "Reinforced Counterrecoil Buffer"
+
+msgid "tooltips/title/g203_mechanic_3"
+msgstr "High-Pressure Air Cylinder"
 
 msgid "tooltips/title/gb147_mechanic_0"
 msgstr "Preloaded Gun Cradles"
@@ -1089,6 +1152,15 @@ msgstr "Mechanized Charge Tray"
 
 msgid "tooltips/title/r230_mechanic_3"
 msgstr "Thermal Control Overload"
+
+msgid "tooltips/title/r245_mechanic_0"
+msgstr "Low-Hydrogen Welding Rods"
+
+msgid "tooltips/title/r245_mechanic_1"
+msgstr "Large-Diameter Welding Rods"
+
+msgid "tooltips/title/r245_mechanic_2"
+msgstr "Heavy-Coated Welding Rods"
 
 msgid "tooltips/title/reducedRammingDamage"
 msgstr "Reduced Ramming Damage"

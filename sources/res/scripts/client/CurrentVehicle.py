@@ -52,10 +52,14 @@ class _CachedVehicle(object):
         self._addListeners()
         return
 
-    def destroy(self):
+    def fini(self):
         self._eManager.clear()
-        self._clearChangeCallback()
         self._removeListeners()
+        self.destroy()
+        return
+
+    def destroy(self):
+        self._clearChangeCallback()
         return
 
     def selectVehicle(self, vehInvID=0, callback=None, waitingOverlapsUI=False):
@@ -164,13 +168,17 @@ class _CurrentVehicle(_CachedVehicle):
         self.__updateBattleRoyaleData()
         return
 
-    def destroy(self):
-        super(_CurrentVehicle, self).destroy()
-        self.__vehInvID = 0
+    def fini(self):
+        super(_CurrentVehicle, self).fini()
         self.hangarSpace.removeVehicle()
         if self.hangarSpace.spaceInited and not self.hangarSpace.space.getVehicleEntity():
             self.hangarSpace.resetLastUpdatedVehicle()
         self.selectNoVehicle()
+        return
+
+    def destroy(self):
+        super(_CurrentVehicle, self).destroy()
+        self.__vehInvID = 0
         return
 
     def onIgrTypeChanged(self, *args):
@@ -577,17 +585,17 @@ class _CurrentPreviewVehicle(_CachedVehicle):
         self.onHeroStateUpdated = Event(self._eManager)
         return
 
+    def init(self):
+        super(_CurrentPreviewVehicle, self).init()
+        self.resetAppearance()
+        return
+
     def destroy(self):
         super(_CurrentPreviewVehicle, self).destroy()
         self.__isHeroTank = False
         self.__item = None
         self.__defaultItem = None
         self.__vehAppearance = None
-        return
-
-    def init(self):
-        super(_CurrentPreviewVehicle, self).init()
-        self.resetAppearance()
         return
 
     def refreshModel(self, outfit=None):

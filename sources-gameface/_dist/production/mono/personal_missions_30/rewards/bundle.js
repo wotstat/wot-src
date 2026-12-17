@@ -1,65 +1,65 @@
 import { r as e } from "../chunks/rolldown-runtime.js";
 import {
-  $t as a,
-  At as s,
-  B as r,
-  Bt as t,
-  Ct as n,
-  Et as i,
-  F as o,
-  Ft as l,
-  G as d,
-  Ht as c,
-  I as _,
-  K as m,
-  Kt as u,
-  L as p,
-  Lt as h,
-  M as b,
-  N as g,
-  P as w,
-  Q as v,
-  R as f,
-  U as R,
-  X as y,
-  an as N,
-  at as x,
-  bt as O,
-  cn as j,
-  ct as T,
-  en as I,
-  et as S,
-  ft as A,
-  gt as P,
-  in as E,
-  j as H,
-  ln as C,
-  lt as k,
-  mt as V,
-  nn as M,
-  on as $,
-  ot as B,
-  pt as W,
-  q as L,
-  rn as z,
-  tn as D,
-  tt as G,
-  xt as K,
+  B as a,
+  Ct as s,
+  D as r,
+  E as t,
+  G as n,
+  Ht as i,
+  Jt as o,
+  K as l,
+  L as d,
+  Lt as c,
+  Mt as _,
+  O as m,
+  Ot as u,
+  Q as p,
+  R as h,
+  T as b,
+  U as g,
+  Wt as w,
+  X as v,
+  an as f,
+  at as R,
+  bt as y,
+  cn as N,
+  ct as x,
+  dn as O,
+  et as T,
+  ft as j,
+  gt as I,
+  in as S,
+  lt as A,
+  m as P,
+  mt as E,
+  nn as H,
+  on as C,
+  ot as k,
+  pt as V,
+  q as M,
+  rn as $,
+  sn as B,
+  tn as W,
+  tt as L,
+  un as z,
+  w as D,
+  xt as G,
+  zt as q,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
-import { a as q } from "../chunks/vendor.js";
-import { a as F, i as U, r as Y } from "../chunks/helpers.js";
-import { t as Q } from "../chunks/style_bonus_model.js";
-var X = e(j(), 1),
-  J = (e) => () => {
+import { a as K } from "../chunks/vendor.js";
+import { a as U, i as F, r as Y } from "../chunks/helpers.js";
+import { t as J } from "../chunks/style_bonus_model.js";
+var Q = e(z(), 1),
+  X = (e) => () => {
     const { steps: a, autoStart: s = !0 } = e,
-      r = (0, X.useRef)(null),
-      t = (0, X.useRef)("idle"),
-      n = (0, X.useRef)([]),
-      i = P(),
-      o = x(),
-      l = B(),
-      d = (0, X.useMemo)(() => {
+      r = (0, Q.useRef)(null),
+      t = (0, Q.useRef)("idle"),
+      n = (0, Q.useRef)([]),
+      i = I(),
+      o = R(),
+      l = k(),
+      d = (0, Q.useMemo)(() => {
         const e = a[Symbol.iterator](),
           s = () => {
             const a = e.next();
@@ -112,13 +112,13 @@ var X = e(j(), 1),
         };
       }, [o, i, l, a]);
     return (
-      V(() => {
+      E(() => {
         s && d.start();
       }),
       d
     );
   },
-  Z = new Set([o.Small, o.Big]),
+  Z = new Set([r.Small, r.Big]),
   ee = (e) => ({
     index: e.index,
     name: e.name,
@@ -131,23 +131,23 @@ var X = e(j(), 1),
               : Z.has(a)
                 ? `R.images.gui.maps.icons.quests.bonuses.${a}.style`
                 : `R.images.gui.maps.icons.personal_missions_30.rewards.${a}.style_${e.icon}`;
-          case Q:
+          case J:
             return Z.has(a)
               ? `R.images.gui.maps.icons.quests.bonuses.${a}.style_3d`
               : `R.images.gui.maps.icons.personal_missions_30.rewards.${a}.style_3d_${e.icon}`;
           case "attachment":
             return `R.images.gui.maps.vehicles.attachments.${a}.${e.icon}`;
           default:
-            return b(e, a);
+            return D(e, a);
         }
       })(e, a),
     value: e.value,
     label: e.label,
     icon: e.icon,
-    valueType: w(e.name),
-    tooltipArgs: g(
-      { [U]: e.tooltipId },
-      C.resolve("views").read((e) =>
+    valueType: t(e.name),
+    tooltipArgs: b(
+      { [F]: e.tooltipId },
+      O.resolve("views").read((e) =>
         e.common.tooltip_window.backport_tooltip_content.BackportTooltipContent("resId"),
       ),
     ),
@@ -161,39 +161,39 @@ var X = e(j(), 1),
     };
   },
   re = {
-    gui_random_reward_appear: G("gui_random_reward_appear"),
-    gui_hangar_simple_execution_screen: G("gui_hangar_simple_execution_screen"),
-    vid_pm_o08_s15: G("vid_pm_o08_s15"),
-    vid_pm_o09_s15: G("vid_pm_o09_s15"),
-    vid_pm_o10_s15: G("vid_pm_o10_s15"),
-    vid_pm_o11_s15: G("vid_pm_o11_s15"),
-    vid_pm_resume: G("vid_pm_resume"),
-    vid_pm_pause: G("vid_pm_pause"),
-    stopIntro: G("vid_pm_stop"),
+    gui_random_reward_appear: L("gui_random_reward_appear"),
+    gui_hangar_simple_execution_screen: L("gui_hangar_simple_execution_screen"),
+    vid_pm_o08_s15: L("vid_pm_o08_s15"),
+    vid_pm_o09_s15: L("vid_pm_o09_s15"),
+    vid_pm_o10_s15: L("vid_pm_o10_s15"),
+    vid_pm_o11_s15: L("vid_pm_o11_s15"),
+    vid_pm_resume: L("vid_pm_resume"),
+    vid_pm_pause: L("vid_pm_pause"),
+    stopIntro: L("vid_pm_stop"),
   },
-  [te, ne] = v()(
+  [te, ne] = p()(
     ({ observableModel: e }) => {
       const a = {
           root: e.object(),
           vehicle: e.object("vehicle"),
-          rewards: e.transform((e) => t(e, ee), "rewards"),
+          rewards: e.transform((e) => i(e, ee), "rewards"),
         },
-        s = l.box(!1),
-        r = y.model(() => {
+        s = c.box(!1),
+        r = v.model(() => {
           const e = a.root.get().type;
-          return e === F.OPERATION || e === F.VEHICLE_PART
+          return e === U.OPERATION || e === U.VEHICLE_PART
             ? []
-            : h(a.rewards.get(), (e, a) => a < 4);
+            : q(a.rewards.get(), (e, a) => a < 4);
         }),
-        n = y.model(() =>
-          a.root.get().type === F.OPERATION
+        t = v.model(() =>
+          a.root.get().type === U.OPERATION
             ? a.rewards.get()
-            : h(a.rewards.get(), (e, a) => a >= 4),
+            : q(a.rewards.get(), (e, a) => a >= 4),
         );
       return {
         ...a,
         introVideoPlaying: s,
-        computes: { mainRegularRewards: r, additionalRewards: n },
+        computes: { mainRegularRewards: r, additionalRewards: t },
       };
     },
     ({ model: e, externalModel: a }) => ({
@@ -201,10 +201,10 @@ var X = e(j(), 1),
       goToOperation: a.createCallbackNoArgs("goToOperation"),
       goToVehicle: a.createCallbackNoArgs("goToVehicle"),
       disableVideoOverlaySound: a.createCallbackNoArgs("disableVideoOverlaySound"),
-      setIntroVideoPlaying: s((a) => e.introVideoPlaying.set(a)),
+      setIntroVideoPlaying: _((a) => e.introVideoPlaying.set(a)),
     }),
   ),
-  ie = K(),
+  ie = G(),
   oe = "showBack",
   le = "showSubtitle",
   de = "showTitle",
@@ -218,16 +218,16 @@ var X = e(j(), 1),
   ge = "showButtons",
   we = [_e, me, ue],
   ve = [pe, be],
-  fe = (0, X.createContext)(null);
+  fe = (0, Q.createContext)(null);
 function Re() {
-  const e = (0, X.useContext)(fe);
+  const e = (0, Q.useContext)(fe);
   if (null === e)
     throw new Error(
       "useAnimationApi was called in component, which is not wrapped in AnimationProvider",
     );
   return e;
 }
-var ye = J({
+var ye = X({
     steps: [
       { name: oe, delay: 0 },
       { name: le, delay: 200 },
@@ -240,11 +240,11 @@ var ye = J({
       { name: ge, delay: 0 },
     ],
   }),
-  Ne = q(function ({ children: e }) {
+  Ne = K(function ({ children: e }) {
     const a = ye();
     return (0, ie.jsx)(fe.Provider, { value: a, children: e });
   }),
-  xe = J({
+  xe = X({
     steps: [
       { name: oe, delay: 0 },
       { name: le, delay: 200 },
@@ -258,11 +258,11 @@ var ye = J({
       { name: ge, delay: 200 },
     ],
   }),
-  Oe = q(function ({ children: e }) {
+  Oe = K(function ({ children: e }) {
     const a = xe();
     return (0, ie.jsx)(fe.Provider, { value: a, children: e });
   }),
-  je = J({
+  Te = X({
     steps: [
       { name: de, delay: 200 },
       { name: ce, delay: 200 },
@@ -272,54 +272,54 @@ var ye = J({
     ],
     autoStart: !1,
   }),
-  Te = q(function ({ children: e }) {
-    const a = je();
+  je = K(function ({ children: e }) {
+    const a = Te();
     return (0, ie.jsx)(fe.Provider, { value: a, children: e });
   }),
-  Ie = q(function ({ children: e }) {
+  Ie = K(function ({ children: e }) {
     const { model: a } = ne(),
       { type: s, nextOperationName: r } = a.root.get();
     switch (!0) {
-      case s === F.OPERATION:
-        return (0, ie.jsx)(Te, { children: e });
-      case s === F.OPERATION_WITH_HONORS && Boolean(r):
+      case s === U.OPERATION:
+        return (0, ie.jsx)(je, { children: e });
+      case s === U.OPERATION_WITH_HONORS && Boolean(r):
         return (0, ie.jsx)(Oe, { children: e });
       default:
         return (0, ie.jsx)(Ne, { children: e });
     }
   });
-var Se = q(function ({
+var Se = K(function ({
     reward: e,
     onAnimationStart: a,
-    onAnimationEnd: s,
-    index: r,
-    className: t,
+    onAnimationEnd: t,
+    index: n,
+    className: i,
   }) {
-    const { model: i } = ne(),
-      { type: l } = i.root.get(),
-      d = S(),
-      { breakpoint: c } = O(),
+    const { model: o } = ne(),
+      { type: l } = o.root.get(),
+      d = T(),
+      { breakpoint: c } = y(),
       _ = (function (e, a) {
-        return e === F.OPERATION ? o.Big : Y(a, n.medium) ? o.Small : o.Big;
+        return e === U.OPERATION ? r.Big : Y(a, s.medium) ? r.Small : r.Big;
       })(l, c.weight),
-      [m, u] = k(() => ({
+      [m, u] = A(() => ({
         from: { transform: "translateY(20rem)", opacity: 0, pointerEvents: "none" },
-        config: { duration: 400, easing: N.easeOutCirc },
+        config: { duration: 400, easing: B.easeOutCirc },
         onStart: () => {
           (d.play("gui_random_reward_appear", { target: "Additional reward" }), a?.());
         },
-        onRest: s,
+        onRest: t,
       })),
       p = Re();
     return (
-      (0, X.useEffect)(() => {
+      (0, Q.useEffect)(() => {
         const e = (e) => {
           e.name === be &&
             u.start({
               transform: "translateY(0rem)",
               opacity: 1,
               pointerEvents: "auto",
-              delay: 100 * r,
+              delay: 100 * n,
             });
         };
         return (
@@ -328,11 +328,11 @@ var Se = q(function ({
             p.events.off("change", e);
           }
         );
-      }, [p.events, u, r]),
-      (0, ie.jsx)(T.div, {
-        className: t,
+      }, [p.events, u, n]),
+      (0, ie.jsx)(x.div, {
+        className: i,
         style: m,
-        children: (0, ie.jsx)(H, { ...e, size: _, image: e.image(_) }, r),
+        children: (0, ie.jsx)(P, { ...e, size: _, image: e.image(_) }, n),
       })
     );
   }),
@@ -340,22 +340,22 @@ var Se = q(function ({
   Pe = "AdditionalRewards_title_2d8eb236",
   Ee = "AdditionalRewards_list_81a45598",
   He = "AdditionalRewards_reward_ed90708c",
-  Ce = q(function (e) {
-    const { model: a } = ne(),
-      s = Re();
+  Ce = K(function (e) {
+    const { model: s } = ne(),
+      r = Re();
     return (0, ie.jsxs)("div", {
-      className: $(Ae, e.className),
+      className: N(Ae, e.className),
       children: [
-        (0, ie.jsx)(r, { path: "personal_missions_30.rewards.additional", className: Pe }),
+        (0, ie.jsx)(a, { path: "personal_missions_30.rewards.additional", className: Pe }),
         (0, ie.jsx)("div", {
           className: Ee,
-          children: t(a.computes.additionalRewards(), (e, a, r) =>
+          children: i(s.computes.additionalRewards(), (e, a, s) =>
             (0, ie.jsx)(
               Se,
               {
                 index: a,
                 reward: e,
-                onAnimationEnd: () => a === r.length - 1 && s.resume(),
+                onAnimationEnd: () => a === s.length - 1 && r.resume(),
                 className: He,
               },
               a,
@@ -371,77 +371,77 @@ var Se = q(function ({
     text: "Buttons_text_981ee64f",
   },
   Ve = { base: ke.button, content: ke.text },
-  Me = q(function (e) {
-    const { model: a, controls: s } = ne(),
-      { type: r, nextOperationName: t, buttonDisabled: i, buttonVisible: o } = a.root.get(),
-      { breakpoint: l } = O(),
-      d = Y(l.weight, n.medium) ? f.small : f.medium,
-      c = S(),
-      _ = C.resolve("strings");
-    function m() {
-      (c.play("stopIntro", { target: "CloseButton" }), s.close());
+  Me = K(function (e) {
+    const { model: a, controls: r } = ne(),
+      { type: t, nextOperationName: n, buttonDisabled: i, buttonVisible: o } = a.root.get(),
+      { breakpoint: l } = y(),
+      c = Y(l.weight, s.medium) ? h.small : h.medium,
+      _ = T(),
+      m = O.resolve("strings");
+    function u() {
+      (_.play("stopIntro", { target: "CloseButton" }), r.close());
     }
     return (0, ie.jsxs)("div", {
-      className: $(ke.base, ke[`base__${r}`], e.className),
+      className: N(ke.base, ke[`base__${t}`], e.className),
       children: [
         (() => {
           switch (!0) {
-            case r === F.VEHICLE_PART:
-            case r === F.OPERATION_WITH_HONORS && Boolean(t):
+            case t === U.VEHICLE_PART:
+            case t === U.OPERATION_WITH_HONORS && Boolean(n):
               return (
                 o &&
-                (0, ie.jsx)(p, {
+                (0, ie.jsx)(d, {
                   theme: "primary",
-                  size: d,
+                  size: c,
                   onClick: () => {
-                    (c.play("stopIntro", { target: "CloseButton" }), s.goToOperation());
+                    (_.play("stopIntro", { target: "CloseButton" }), r.goToOperation());
                   },
                   disabled: i,
                   classNames: Ve,
-                  children: _.readOrEmpty("personal_missions_30.rewards.buttons.goToOperation"),
+                  children: m.readOrEmpty("personal_missions_30.rewards.buttons.goToOperation"),
                 })
               );
-            case r === F.CAMPAIGN_WITH_HONORS:
-            case r === F.OPERATION_WITH_HONORS && !t:
-              return (0, ie.jsx)(p, {
+            case t === U.CAMPAIGN_WITH_HONORS:
+            case t === U.OPERATION_WITH_HONORS && !n:
+              return (0, ie.jsx)(d, {
                 theme: "primary",
-                size: d,
-                onClick: m,
+                size: c,
+                onClick: u,
                 classNames: Ve,
-                children: _.readOrEmpty("personal_missions_30.rewards.buttons.confirm"),
+                children: m.readOrEmpty("personal_missions_30.rewards.buttons.confirm"),
               });
-            case r === F.OPERATION:
-              return (0, ie.jsx)(p, {
+            case t === U.OPERATION:
+              return (0, ie.jsx)(d, {
                 theme: "primary",
-                size: d,
+                size: c,
                 onClick: () => {
-                  (c.play("stopIntro", { target: "CloseButton" }), s.goToVehicle());
+                  (_.play("stopIntro", { target: "CloseButton" }), r.goToVehicle());
                 },
                 classNames: Ve,
-                children: _.readOrEmpty("personal_missions_30.rewards.buttons.goToVehicle"),
+                children: m.readOrEmpty("personal_missions_30.rewards.buttons.goToVehicle"),
               });
             default:
-              console.error(`Unexpected rewards view type ${r}`);
+              console.error(`Unexpected rewards view type ${t}`);
           }
         })(),
         (() => {
           switch (!0) {
-            case r === F.OPERATION_WITH_HONORS && Boolean(t):
-            case r === F.OPERATION:
-              return (0, ie.jsx)(p, {
+            case t === U.OPERATION_WITH_HONORS && Boolean(n):
+            case t === U.OPERATION:
+              return (0, ie.jsx)(d, {
                 theme: "secondary",
-                size: d,
-                onClick: m,
+                size: c,
+                onClick: u,
                 classNames: Ve,
-                children: _.readOrEmpty("personal_missions_30.rewards.buttons.close"),
+                children: m.readOrEmpty("personal_missions_30.rewards.buttons.close"),
               });
-            case r === F.VEHICLE_PART:
-              return (0, ie.jsx)(p, {
+            case t === U.VEHICLE_PART:
+              return (0, ie.jsx)(d, {
                 theme: o ? "secondary" : "primary",
-                size: d,
-                onClick: m,
+                size: c,
+                onClick: u,
                 classNames: Ve,
-                children: _.readOrEmpty("personal_missions_30.rewards.buttons.close"),
+                children: m.readOrEmpty("personal_missions_30.rewards.buttons.close"),
               });
             default:
               return null;
@@ -477,7 +477,7 @@ var Se = q(function ({
         return `vehicleTypes.c_${e}`;
     }
   },
-  Ge = (0, X.memo)(function ({
+  Ge = (0, Q.memo)(function ({
     name: e,
     tier: a,
     type: s,
@@ -485,20 +485,20 @@ var Se = q(function ({
     isPremium: t = !1,
     className: n,
   }) {
-    const o = `${I(s)}${t ? "_elite" : ""}`;
+    const i = `${H(s)}${t ? "_elite" : ""}`;
     return (0, ie.jsxs)("div", {
-      className: $($e.base, $e[`base__${r}`], n),
+      className: N($e.base, $e[`base__${r}`], n),
       children: [
-        (0, ie.jsx)("div", { children: i(a) }),
+        (0, ie.jsx)("div", { children: u(a) }),
         (0, ie.jsx)("div", {
           className: $e.vehicleTypeContainer,
-          children: (0, ie.jsx)(R, { path: `${De(r)}.${o}`, className: $e.vehicleType }),
+          children: (0, ie.jsx)(g, { path: `${De(r)}.${i}`, className: $e.vehicleType }),
         }),
         (0, ie.jsx)("div", { children: e }),
       ],
     });
   }),
-  Ke = {
+  qe = {
     base: "Header_a3ec173b",
     subTitle: "Header_subTitle_fcc90c2d",
     fadeIn: "Header_fadeIn_65f475ba",
@@ -509,48 +509,48 @@ var Se = q(function ({
     upScale: "Header_upScale_65f475ba",
     rotate: "Header_rotate_65f475ba",
   },
-  qe = new Set([F.OPERATION_WITH_HONORS, F.CAMPAIGN_WITH_HONORS]),
-  Fe = new Set([F.VEHICLE_PART, F.OPERATION_WITH_HONORS, F.CAMPAIGN_WITH_HONORS]),
-  Ue = q(function (e) {
-    const { model: a } = ne(),
-      { type: s, operationName: t, campaignName: n } = a.root.get(),
-      i = a.vehicle.get(),
-      o = C.resolve("intl"),
+  Ke = new Set([U.OPERATION_WITH_HONORS, U.CAMPAIGN_WITH_HONORS]),
+  Ue = new Set([U.VEHICLE_PART, U.OPERATION_WITH_HONORS, U.CAMPAIGN_WITH_HONORS]),
+  Fe = K(function (e) {
+    const { model: s } = ne(),
+      { type: r, operationName: t, campaignName: n } = s.root.get(),
+      i = s.vehicle.get(),
+      o = O.resolve("intl"),
       l = Re(),
-      d = S();
+      d = T();
     return (
-      (0, X.useEffect)(() => {
+      (0, Q.useEffect)(() => {
         const e = (e) => {
           e.name === de && d.play("gui_hangar_simple_execution_screen", { target: "Main reward" });
         };
         return (l.events.on("change", e), () => l.events.off("change", e));
       }, [l.events, d]),
       (0, ie.jsxs)("div", {
-        className: $(Ke.base, Ke[`base__${s}`], e.classname),
+        className: N(qe.base, qe[`base__${r}`], e.classname),
         children: [
-          qe.has(s) &&
-            (0, ie.jsx)(R, {
+          Ke.has(r) &&
+            (0, ie.jsx)(g, {
               path: "personal_missions_30.rewards.honors_title_back",
-              className: Ke.honorsBack,
+              className: qe.honorsBack,
             }),
-          Fe.has(s) &&
-            (0, ie.jsx)(r, {
-              path: `personal_missions_30.rewards.subTitle.${s}`,
-              params: { name: s === F.CAMPAIGN_WITH_HONORS ? n : t },
-              className: Ke.subTitle,
+          Ue.has(r) &&
+            (0, ie.jsx)(a, {
+              path: `personal_missions_30.rewards.subTitle.${r}`,
+              params: { name: r === U.CAMPAIGN_WITH_HONORS ? n : t },
+              className: qe.subTitle,
             }),
-          (0, ie.jsx)(r, {
-            path: `personal_missions_30.rewards.title.${s}`,
+          (0, ie.jsx)(a, {
+            path: `personal_missions_30.rewards.title.${r}`,
             params: { name: o.toUpperCase(t) },
-            className: Ke.title,
+            className: qe.title,
           }),
-          s === F.OPERATION &&
+          r === U.OPERATION &&
             (0, ie.jsx)(Ge, {
               name: i.vehicleShortName,
               type: i.vehicleType,
               tier: i.vehicleLvl,
               isPremium: i.isElite,
-              className: Ke.vehicleName,
+              className: qe.vehicleName,
             }),
         ],
       })
@@ -568,26 +568,26 @@ var Se = q(function ({
     up: "RegularMainReward_up_54e4f800",
     rotate: "RegularMainReward_rotate_54e4f800",
   };
-var Qe = new Set([_.BattleBadge, _.PremiumPlus, _.Customizations, Q, "attachment"]);
-function Xe({ reward: e }) {
-  const { breakpoint: a } = O(),
-    s = ((t = a.weight), Y(t, n.large) ? o.S296x222 : o.S400x300);
-  var t;
+var Je = new Set([m.BattleBadge, m.PremiumPlus, m.Customizations, J, "attachment"]);
+function Qe({ reward: e }) {
+  const { breakpoint: t } = y(),
+    n = ((i = t.weight), Y(i, s.large) ? r.S296x222 : r.S400x300);
+  var i;
   return (0, ie.jsxs)("div", {
-    className: $(Ye.base, Ye[`base__${e.name}`]),
+    className: N(Ye.base, Ye[`base__${e.name}`]),
     children: [
-      (0, ie.jsx)(H, {
+      (0, ie.jsx)(P, {
         ...e,
-        size: s,
-        image: e.image(s),
+        size: n,
+        image: e.image(n),
         classNames: { image: Ye.image, info: Ye.info },
       }),
-      Qe.has(e.name) &&
+      Je.has(e.name) &&
         (0, ie.jsx)("div", {
           className: Ye.label,
           children:
             "style_3d" === e.name
-              ? (0, ie.jsx)(r, {
+              ? (0, ie.jsx)(a, {
                   path: "personal_missions_30.rewards.style_3d",
                   params: { name: e.label },
                 })
@@ -596,15 +596,15 @@ function Xe({ reward: e }) {
     ],
   });
 }
-var Je = "VehiclePart_15b78928",
+var Xe = "VehiclePart_15b78928",
   Ze = "VehiclePart_image_f33361cd",
   ea = "VehiclePart_label_5cfdac0";
 function aa(e) {
-  const a = C.resolve("strings");
+  const a = O.resolve("strings");
   return (0, ie.jsxs)("div", {
-    className: Je,
+    className: Xe,
     children: [
-      (0, ie.jsx)(R, {
+      (0, ie.jsx)(g, {
         path: `personal_missions_30.vehicle_detail.c_1200x450.${e.id}`,
         width: 720,
         height: 270,
@@ -631,28 +631,28 @@ var sa = {
     base__campaignWithHonors: "MainRewards_base__campaignWithHonors_56da68ed",
     upScale: "MainRewards_upScale_56da68ed",
   },
-  ra = [F.OPERATION_WITH_HONORS, F.CAMPAIGN_WITH_HONORS],
-  ta = q(function (e) {
+  ra = [U.OPERATION_WITH_HONORS, U.CAMPAIGN_WITH_HONORS],
+  ta = K(function (e) {
     const { model: a } = ne(),
       { type: s, vehicleDetailName: r } = a.root.get(),
-      n = S(),
-      i = Re(),
+      t = T(),
+      n = Re(),
       o = ra.includes(s) ? "ribbon_gold" : "ribbon";
     return (
-      (0, X.useEffect)(() => {
+      (0, Q.useEffect)(() => {
         const e = (e) => {
-          e.name === me && n.play("gui_random_reward_appear", { target: "Main reward" });
+          e.name === me && t.play("gui_random_reward_appear", { target: "Main reward" });
         };
-        return (i.events.on("change", e), () => i.events.off("change", e));
-      }, [i.events, n]),
+        return (n.events.on("change", e), () => n.events.off("change", e));
+      }, [n.events, t]),
       (0, ie.jsxs)("div", {
-        className: $(sa.base, e.className, sa[`base__${s}`]),
+        className: N(sa.base, e.className, sa[`base__${s}`]),
         children: [
           (0, ie.jsx)("div", {
             className: sa.ribbonWrapper,
             children:
-              s !== F.VEHICLE_PART &&
-              (0, ie.jsx)(R, {
+              s !== U.VEHICLE_PART &&
+              (0, ie.jsx)(g, {
                 path: `personal_missions_30.rewards.${o}_small`,
                 width: 1366,
                 height: 356,
@@ -677,7 +677,7 @@ var sa = {
               (0, ie.jsx)("div", { className: sa.rays }),
               r
                 ? (0, ie.jsx)(aa, { id: r })
-                : t(a.computes.mainRegularRewards(), (e, a) => (0, ie.jsx)(Xe, { reward: e }, a)),
+                : i(a.computes.mainRegularRewards(), (e, a) => (0, ie.jsx)(Qe, { reward: e }, a)),
             ],
           }),
         ],
@@ -689,79 +689,79 @@ var sa = {
   oa = "VehicleVideo_video_6832c75d",
   la = { 8: 40, 9: 40, 10: 36, 11: 53 },
   da = { 8: 12, 9: 13, 10: 12, 11: 14 },
-  ca = C.resolve("videos"),
-  _a = q(function () {
-    const { model: e, controls: s } = ne(),
-      { operationId: r } = e.root.get(),
-      t = e.introVideoPlaying.get(),
-      n = S(),
-      i = (0, X.useRef)(null),
-      [o, l] = (0, X.useState)([]),
+  ca = O.resolve("videos"),
+  _a = K(function () {
+    const { model: e, controls: a } = ne(),
+      { operationId: s } = e.root.get(),
+      r = e.introVideoPlaying.get(),
+      t = T(),
+      i = (0, Q.useRef)(null),
+      [l, d] = (0, Q.useState)([]),
       c = Re(),
-      { screenWidthRem: _, screenHeightRem: m } = O(),
-      [p, h] = A(() => {
+      { screenWidthRem: _, screenHeightRem: m } = y(),
+      [u, p] = j(() => {
         const e = i.current?.getCachedKeyframes();
-        return !e?.length || (l(e), !1);
+        return !e?.length || (d(e), !1);
       });
-    V(() => {
-      s.setIntroVideoPlaying(!0);
-      const e = a((e) => {
-        e ? n.play("vid_pm_pause") : n.play("vid_pm_resume");
+    E(() => {
+      a.setIntroVideoPlaying(!0);
+      const e = W((e) => {
+        e ? t.play("vid_pm_pause") : t.play("vid_pm_resume");
       });
       return (
-        p(),
+        u(),
         () => {
-          (h(), e());
+          (p(), e());
         }
       );
     });
-    const [b, g] = (0, X.useState)();
+    const [h, b] = (0, Q.useState)();
     return (
-      (({ enabled: e, syncFrame: s, soundStartedTimestamp: r, playerRef: t }) => {
-        const n = (0, X.useRef)(0),
-          i = (0, X.useRef)(0),
-          [o, l] = (0, X.useState)(!1),
-          d = x();
-        (0, X.useEffect)(() => {
-          if (!e || o) return;
-          if (null === t.current || void 0 === r || void 0 === s) return;
-          const c = a((e) => {
-              e ? (n.current = Date.now()) : (i.current = i.current + Date.now() - n.current);
+      (({ enabled: e, syncFrame: a, soundStartedTimestamp: s, playerRef: r }) => {
+        const t = (0, Q.useRef)(0),
+          n = (0, Q.useRef)(0),
+          [i, l] = (0, Q.useState)(!1),
+          d = R();
+        (0, Q.useEffect)(() => {
+          if (!e || i) return;
+          if (null === r.current || void 0 === s || void 0 === a) return;
+          const c = W((e) => {
+              e ? (t.current = Date.now()) : (n.current = n.current + Date.now() - t.current);
             }),
-            _ = t.current.onKeyframes((e) => {
-              if (e.time >= s) {
-                const e = u(Date.now() - r - i.current, D, E),
+            _ = r.current.onKeyframes((e) => {
+              if (e.time >= a) {
+                const e = o(Date.now() - s - n.current, $, C),
                   a = Math.ceil(e);
                 d.run(
                   () => {
-                    (t.current?.goToAndPlay(a), l(!0));
+                    (r.current?.goToAndPlay(a), l(!0));
                   },
-                  u(a - e, M, z),
+                  o(a - e, S, f),
                 );
               }
             });
           return () => {
             (_(), c(), d.clear());
           };
-        }, [e, t, r, s, d, o]);
-      })({ enabled: o.length > 0, playerRef: i, soundStartedTimestamp: b, syncFrame: da[r] }),
+        }, [e, r, s, a, d, i]);
+      })({ enabled: l.length > 0, playerRef: i, soundStartedTimestamp: h, syncFrame: da[s] }),
       (0, ie.jsxs)("div", {
         className: na,
         children: [
           (0, ie.jsx)("div", { className: ia }),
-          (0, ie.jsx)(d, {
+          (0, ie.jsx)(n, {
             ref: i,
-            src: ca.readOrEmpty(`personal_missions_30.rewards_screen.operation_${r}`),
+            src: ca.readOrEmpty(`personal_missions_30.rewards_screen.operation_${s}`),
             autoplay: !0,
-            isPrebufferKeyframes: Boolean(o.length),
+            isPrebufferKeyframes: Boolean(l.length),
             style: se(_, m),
             onPlay: () => {
-              void 0 === b &&
-                (g(Date.now()), n.play(`vid_pm_o${r.toString().padStart(2, "0")}_s15`));
+              void 0 === h &&
+                (b(Date.now()), t.play(`vid_pm_o${s.toString().padStart(2, "0")}_s15`));
             },
             onEnded: () => {
-              (t && (c.start(), s.setIntroVideoPlaying(!1), s.disableVideoOverlaySound()),
-                i.current?.goToAndPlay(la[r] ?? 0));
+              (r && (c.start(), a.setIntroVideoPlaying(!1), a.disableVideoOverlaySound()),
+                i.current?.goToAndPlay(la[s] ?? 0));
             },
             className: oa,
           }),
@@ -789,29 +789,29 @@ var sa = {
     upScale: "Rewards_upScale_405577a5",
     rotate: "Rewards_rotate_405577a5",
   },
-  ua = q(function () {
-    const { model: e, controls: a } = ne(),
-      { type: s, vehicleDetailName: t, nextOperationName: n } = e.root.get(),
+  ua = K(function () {
+    const { model: e, controls: s } = ne(),
+      { type: r, vehicleDetailName: t, nextOperationName: n } = e.root.get(),
       i = e.computes.mainRegularRewards().length > 0 || Boolean(t),
       o = e.computes.additionalRewards().length > 0,
-      l = S();
-    W(c.ESCAPE, () => {
-      e.introVideoPlaying.get() || (l.play("stopIntro"), a.close());
+      l = T();
+    V(w.ESCAPE, () => {
+      e.introVideoPlaying.get() || (l.play("stopIntro"), s.close());
     });
     const d = Re();
-    (0, X.useEffect)(() => {
+    (0, Q.useEffect)(() => {
       (i || d.stepsToSkip.current.push(...we), o || d.stepsToSkip.current.push(...ve));
     }, [d.stepsToSkip, o, i]);
     return (0, ie.jsxs)("div", {
       ref: d.rootRef,
-      className: $(ma.base, ma[`base__${s}`]),
+      className: N(ma.base, ma[`base__${r}`]),
       children: [
-        s === F.OPERATION
+        r === U.OPERATION
           ? (0, ie.jsx)(_a, {})
-          : (0, ie.jsx)(R, {
+          : (0, ie.jsx)(g, {
               path:
                 "personal_missions_30.rewards.backgrounds." +
-                (s === F.VEHICLE_PART ? "vehiclePart" : "withHonors"),
+                (r === U.VEHICLE_PART ? "vehiclePart" : "withHonors"),
               fit: "cover",
               className: ma.background,
             }),
@@ -821,7 +821,7 @@ var sa = {
             onClick: (e) => {
               (l.play("click", { target: "CloseButton", original: e }),
                 l.play("stopIntro"),
-                a.close());
+                s.close());
             },
             onMouseEnter: (e) => {
               l.play("mouse-enter", { target: "CloseButton", original: e });
@@ -829,14 +829,14 @@ var sa = {
             className: ma.closeButton,
           }),
         }),
-        (0, ie.jsx)(Ue, {}),
+        (0, ie.jsx)(Fe, {}),
         (0, ie.jsx)("div", {
           className: ma.rewardsContainer,
           children: i && (0, ie.jsx)(ta, { className: ma.main }),
         }),
         o && (0, ie.jsx)(Ce, { className: ma.additional }),
-        s === F.OPERATION_WITH_HONORS &&
-          (0, ie.jsx)(r, {
+        r === U.OPERATION_WITH_HONORS &&
+          (0, ie.jsx)(a, {
             path: "personal_missions_30.rewards.operationUnlocked",
             params: { name: n },
             className: ma.nextOperation,
@@ -846,9 +846,9 @@ var sa = {
       ],
     });
   });
-L(
+M(
   (0, ie.jsx)(te, {
-    children: (0, ie.jsx)(m, {
+    children: (0, ie.jsx)(l, {
       soundsOverrides: re,
       children: (0, ie.jsx)(Ie, { children: (0, ie.jsx)(ua, {}) }),
     }),

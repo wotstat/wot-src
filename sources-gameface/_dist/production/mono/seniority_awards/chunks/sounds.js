@@ -6,6 +6,11 @@ var e = {
     enter: "wdr_award_amb",
     exit: "wdr_award_amb_stop",
   },
+  welcomeScreenAppear: {
+    enter: "wdr_award_amb",
+    "welcome-enter": "gui_hangar_neutral_screen",
+    exit: "wdr_award_amb_stop",
+  },
   vehicleRewardsViewAppear: {
     "first-enter": "gui_hangar_award_screen",
     enter: "wdr_tank_screen",

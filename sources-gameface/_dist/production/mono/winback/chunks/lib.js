@@ -21561,42 +21561,6 @@ function UIProvider(e) {
     }),
   });
 }
-var require_classnames = __commonJSMin((e, t) => {
-    !(function () {
-      var e = {}.hasOwnProperty;
-      function n() {
-        for (var e = "", t = 0; t < arguments.length; t++) {
-          var n = arguments[t];
-          n && (e = a(e, r(n)));
-        }
-        return e;
-      }
-      function r(t) {
-        if ("string" == typeof t || "number" == typeof t) return t;
-        if ("object" != typeof t) return "";
-        if (Array.isArray(t)) return n.apply(null, t);
-        if (
-          t.toString !== Object.prototype.toString &&
-          !t.toString.toString().includes("[native code]")
-        )
-          return t.toString();
-        var r = "";
-        for (var o in t) e.call(t, o) && t[o] && (r = a(r, o));
-        return r;
-      }
-      function a(e, t) {
-        return t ? (e ? e + " " + t : e + t) : e;
-      }
-      void 0 !== t && t.exports
-        ? ((n.default = n), (t.exports = n))
-        : "function" == typeof define && "object" == typeof define.amd && define.amd
-          ? define("classnames", [], function () {
-              return n;
-            })
-          : (window.classNames = n);
-    })();
-  }),
-  import_classnames = __toESM(require_classnames());
 if (!import_react.useState) throw new Error("mobx-react-lite requires React with Hooks support");
 if (!makeObservable)
   throw new Error("mobx-react-lite@3 requires mobx at least version 6 to be available");
@@ -21937,6 +21901,235 @@ function useObserver(e, t) {
 function useStaticRendering(e) {
   enableStaticRendering(e);
 }
+var require_classnames = __commonJSMin((e, t) => {
+    !(function () {
+      var e = {}.hasOwnProperty;
+      function n() {
+        for (var e = "", t = 0; t < arguments.length; t++) {
+          var n = arguments[t];
+          n && (e = a(e, r(n)));
+        }
+        return e;
+      }
+      function r(t) {
+        if ("string" == typeof t || "number" == typeof t) return t;
+        if ("object" != typeof t) return "";
+        if (Array.isArray(t)) return n.apply(null, t);
+        if (
+          t.toString !== Object.prototype.toString &&
+          !t.toString.toString().includes("[native code]")
+        )
+          return t.toString();
+        var r = "";
+        for (var o in t) e.call(t, o) && t[o] && (r = a(r, o));
+        return r;
+      }
+      function a(e, t) {
+        return t ? (e ? e + " " + t : e + t) : e;
+      }
+      void 0 !== t && t.exports
+        ? ((n.default = n), (t.exports = n))
+        : "function" == typeof define && "object" == typeof define.amd && define.amd
+          ? define("classnames", [], function () {
+              return n;
+            })
+          : (window.classNames = n);
+    })();
+  }),
+  import_classnames = __toESM(require_classnames()),
+  MOUSE_BUTTON_CODES = (function (e) {
+    return (
+      (e[(e.LEFT = 0)] = "LEFT"),
+      (e[(e.WHEEL = 1)] = "WHEEL"),
+      (e[(e.RIGHT = 2)] = "RIGHT"),
+      (e[(e.FOURTH = 3)] = "FOURTH"),
+      (e[(e.FIFTH = 4)] = "FIFTH"),
+      e
+    );
+  })({});
+function playSound$1(e) {
+  engine.call("PlaySound", e).catch((t) => {
+    console.error("[lib/sounds.js] playSound(", e, "): ", t);
+  });
+}
+var Sound = {
+    playHighlight() {
+      playSound$1("highlight");
+    },
+    playClick() {
+      playSound$1("play");
+    },
+    playYes() {
+      playSound$1("yes1");
+    },
+  },
+  ButtonType = (function (e) {
+    return (
+      (e.main = "main"),
+      (e.primary = "primary"),
+      (e.primaryGreen = "primaryGreen"),
+      (e.primaryRed = "primaryRed"),
+      (e.secondary = "secondary"),
+      (e.ghost = "ghost"),
+      e
+    );
+  })({}),
+  ButtonSize = (function (e) {
+    return (
+      (e.extraSmall = "extraSmall"),
+      (e.small = "small"),
+      (e.medium = "medium"),
+      (e.large = "large"),
+      e
+    );
+  })({}),
+  base$15 = "Cbutton_24fc9a0c",
+  base__main = "Cbutton_base__main_2f199578",
+  base__primary = "Cbutton_base__primary_9da8a692",
+  base__primaryGreen = "Cbutton_base__primaryGreen_74301f4e",
+  base__primaryRed = "Cbutton_base__primaryRed_d184ac",
+  base__secondary = "Cbutton_base__secondary_22ff48c2",
+  base__ghost = "Cbutton_base__ghost_fd3acf91",
+  base__extraSmall$1 = "Cbutton_base__extraSmall_f64ebb9e",
+  base__small$5 = "Cbutton_base__small_a71bc2a9",
+  base__medium$3 = "Cbutton_base__medium_d82a1b14",
+  base__large$3 = "Cbutton_base__large_f02aee17",
+  base__disabled$2 = "Cbutton_base__disabled_96f239bb",
+  back = "Cbutton_back_ffaa618f",
+  texture = "Cbutton_texture_f462b307",
+  state = "Cbutton_state_bf8d0bab",
+  base__focus = "Cbutton_base__focus_180a9717",
+  stateHighlightHover = "Cbutton_stateHighlightHover_7e2b860e",
+  stateHighlightActive = "Cbutton_stateHighlightActive_f3d8fd6a",
+  stateDisabled = "Cbutton_stateDisabled_7b91392f",
+  base__highlightActive = "Cbutton_base__highlightActive_180a9717",
+  content$3 = "Cbutton_content_faaa9067",
+  CButton_module_default = {
+    base: base$15,
+    base__main: base__main,
+    base__primary: base__primary,
+    base__primaryGreen: base__primaryGreen,
+    base__primaryRed: base__primaryRed,
+    base__secondary: base__secondary,
+    base__ghost: base__ghost,
+    base__extraSmall: base__extraSmall$1,
+    base__small: base__small$5,
+    base__medium: base__medium$3,
+    base__large: base__large$3,
+    base__disabled: base__disabled$2,
+    back: back,
+    texture: texture,
+    state: state,
+    base__focus: base__focus,
+    stateHighlightHover: stateHighlightHover,
+    stateHighlightActive: stateHighlightActive,
+    stateDisabled: stateDisabled,
+    base__highlightActive: base__highlightActive,
+    content: content$3,
+  },
+  Button$1 = ({
+    children: e,
+    size: t,
+    disabled: n,
+    mixClass: r,
+    onMouseEnter: a,
+    onMouseMove: o,
+    onMouseDown: i,
+    onMouseUp: s,
+    onMouseLeave: l,
+    onClick: u,
+    isFocused: c = !1,
+    type: d = ButtonType.primary,
+    soundHover: f = "highlight",
+    soundClick: p = "play",
+  }) => {
+    const m = (0, import_react.useRef)(null),
+      [h, g] = (0, import_react.useState)(c),
+      [b, v] = (0, import_react.useState)(!1);
+    return (
+      (0, import_react.useEffect)(() => {
+        function e(e) {
+          h && null !== m.current && !m.current.contains(e.target) && g(!1);
+        }
+        return (
+          document.addEventListener("mousedown", e),
+          () => {
+            document.removeEventListener("mousedown", e);
+          }
+        );
+      }, [h]),
+      (0, import_react.useEffect)(() => {
+        g(c);
+      }, [c]),
+      (0, import_jsx_runtime.jsxs)("div", {
+        ref: m,
+        className: (0, import_classnames.default)(
+          CButton_module_default.base,
+          CButton_module_default[`base__${d}`],
+          n && CButton_module_default.base__disabled,
+          t && CButton_module_default[`base__${t}`],
+          h && CButton_module_default.base__focus,
+          b && CButton_module_default.base__highlightActive,
+          r,
+        ),
+        onMouseEnter: function (e) {
+          n || (null !== f && playSound$1(f), a && a(e));
+        },
+        onMouseMove: function (e) {
+          o && o(e);
+        },
+        onMouseUp: function (e) {
+          n || (s && s(e), v(!1));
+        },
+        onMouseDown: function (e) {
+          if (n) return;
+          const t = e.button === MOUSE_BUTTON_CODES.LEFT;
+          (null !== p && t && playSound$1(p),
+            i && i(e),
+            c && (n || (m.current && (m.current.focus(), g(!0)))),
+            t && v(!0));
+        },
+        onMouseLeave: function (e) {
+          n || (l && l(e), v(!1));
+        },
+        onClick: function (e) {
+          n || (u && u(e));
+        },
+        children: [
+          d !== ButtonType.ghost &&
+            (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, {
+              children: [
+                (0, import_jsx_runtime.jsx)("div", { className: CButton_module_default.back }),
+                (0, import_jsx_runtime.jsx)("span", { className: CButton_module_default.texture }),
+              ],
+            }),
+          (0, import_jsx_runtime.jsxs)("span", {
+            className: (0, import_classnames.default)(
+              CButton_module_default.state,
+              CButton_module_default.state__default,
+            ),
+            children: [
+              (0, import_jsx_runtime.jsx)("span", {
+                className: CButton_module_default.stateDisabled,
+              }),
+              (0, import_jsx_runtime.jsx)("span", {
+                className: CButton_module_default.stateHighlightHover,
+              }),
+              (0, import_jsx_runtime.jsx)("span", {
+                className: CButton_module_default.stateHighlightActive,
+              }),
+            ],
+          }),
+          (0, import_jsx_runtime.jsx)("span", {
+            className: CButton_module_default.content,
+            lang: R.strings.settings.LANGUAGE_CODE(),
+            children: e,
+          }),
+        ],
+      })
+    );
+  },
+  CButton = Button$1;
 function makeEngineEvent(e) {
   return (t) => (
     engine.on(e, t),
@@ -22026,7 +22219,7 @@ function initMouseEvents() {
   };
 }
 var mouse = initMouseEvents();
-function playSound$1(e) {
+function playSound(e) {
   engine.call("PlaySound", e).catch((t) => {
     console.error(`playSound('${e}'): `, t);
   });
@@ -22041,7 +22234,7 @@ var client_exports = __exportAll({
   getMouseGlobalPosition: () => getMouseGlobalPosition,
   getSize: () => getSize$1,
   graphicsQuality: () => graphicsQuality,
-  playSound: () => playSound$1,
+  playSound: () => playSound,
   setRTPC: () => setRTPC,
 });
 function getSize$1(e = "px") {
@@ -22060,8 +22253,8 @@ var graphicsQuality = {
     toLowerCase: (e) => window.systemLocale.toLowerCase(e),
   },
   sounds = { highlight: "highlight", click: "play", yes1: "yes1" },
-  plays = Object.keys(sounds).reduce((e, t) => ((e[t] = () => playSound$1(sounds[t])), e), {}),
-  play = { ...plays, sound: playSound$1 },
+  plays = Object.keys(sounds).reduce((e, t) => ((e[t] = () => playSound(sounds[t])), e), {}),
+  play = { ...plays, sound: playSound },
   sound_default = { play: play, setRTPC: setRTPC },
   ROMAN = ["I", "IV", "V", "IX", "X", "XL", "L", "XC", "C", "CD", "D", "CM", "M"],
   ARABIC = [1, 4, 5, 9, 10, 40, 50, 90, 100, 400, 500, 900, 1e3];
@@ -22264,315 +22457,51 @@ function initExternalPaddings(e) {
   (t(), engine.on("self.onPaddingsUpdated", () => t()));
 }
 var env = { view: view_exports, client: client_exports, sound: sound_default, intl: intl },
-  base$15 = "Textbutton_b1283086",
-  base__right = "Textbutton_base__right_78d4c03f",
-  icon$4 = "Textbutton_icon_9ba4c60",
-  icon__back = "Textbutton_icon__back_599b35e4",
-  icon__forward = "Textbutton_icon__forward_4ef35d4d",
-  icon__close = "Textbutton_icon__close_b2af8bd5",
-  icon__info = "Textbutton_icon__info_6cbc7293",
-  glow = "Textbutton_glow_1ddc70ba",
-  caption = "Textbutton_caption_4350685c",
-  caption__back = "Textbutton_caption__back_599b35e4",
-  caption__forward = "Textbutton_caption__forward_599b35e4",
-  caption__close = "Textbutton_caption__close_c29bdb5",
-  caption__info = "Textbutton_caption__info_ccd96b67",
-  goto = "Textbutton_goto_d2c81cbd",
-  base__left = "Textbutton_base__left_599b35e4",
-  shine = "Textbutton_shine_527e4656",
-  TextButton_module_default = {
-    base: base$15,
-    base__right: base__right,
-    icon: icon$4,
-    icon__back: icon__back,
-    icon__forward: icon__forward,
-    icon__close: icon__close,
-    icon__info: icon__info,
-    glow: glow,
-    caption: caption,
-    caption__back: caption__back,
-    caption__forward: caption__forward,
-    caption__close: caption__close,
-    caption__info: caption__info,
-    goto: goto,
-    base__left: base__left,
-    shine: shine,
+  useMount = (e) => {
+    (0, import_react.useEffect)(e, []);
   },
-  TextButton = ({
-    caption: e,
-    onClick: t,
-    goto: n,
-    classNames: r,
-    onMouseEnter: a,
-    onMouseLeave: o,
-    onMouseDown: i,
-    onMouseUp: s,
-    side: l = "left",
-    type: u = "back",
-    soundHover: c = "highlight",
-    soundClick: d = "play",
-    ...f
-  }) => {
-    const p = (0, import_react.useCallback)(
-        (e) => {
-          (a?.(e), env.sound.play.sound(c));
-        },
-        [a, c],
-      ),
-      m = (0, import_react.useCallback)(
-        (e) => {
-          o?.(e);
-        },
-        [o],
-      ),
-      h = (0, import_react.useCallback)(
-        (e) => {
-          (i?.(e), env.sound.play.sound(d));
-        },
-        [i, d],
-      ),
-      g = (0, import_react.useCallback)(
-        (e) => {
-          s?.(e);
-        },
-        [s],
-      );
-    return (0, import_jsx_runtime.jsxs)("div", {
-      className: (0, import_classnames.default)(
-        TextButton_module_default.base,
-        TextButton_module_default[`base__${u}`],
-        TextButton_module_default[`base__${l}`],
-        r?.base,
-      ),
-      onMouseEnter: p,
-      onMouseLeave: m,
-      onMouseDown: h,
-      onMouseUp: g,
-      onClick: t,
-      ...f,
-      children: [
-        "info" !== u &&
-          (0, import_jsx_runtime.jsx)("div", { className: TextButton_module_default.shine }),
-        (0, import_jsx_runtime.jsx)("div", {
-          className: (0, import_classnames.default)(
-            TextButton_module_default.icon,
-            TextButton_module_default[`icon__${u}`],
-            TextButton_module_default[`icon__${l}`],
-            r?.icon,
-          ),
-          children: (0, import_jsx_runtime.jsx)("div", {
-            className: (0, import_classnames.default)(TextButton_module_default.glow, r?.glow),
-          }),
-        }),
-        (0, import_jsx_runtime.jsx)("div", {
-          className: (0, import_classnames.default)(
-            TextButton_module_default.caption,
-            TextButton_module_default[`caption__${u}`],
-            r?.caption,
-          ),
-          children: e,
-        }),
-        n &&
-          (0, import_jsx_runtime.jsx)("div", {
-            className: (0, import_classnames.default)(TextButton_module_default.goto, r?.goto),
-            children: n,
-          }),
-      ],
-    });
+  useUnmount = (e) => {
+    (0, import_react.useEffect)(() => e, []);
   },
-  MOUSE_BUTTON_CODES = (function (e) {
-    return (
-      (e[(e.LEFT = 0)] = "LEFT"),
-      (e[(e.WHEEL = 1)] = "WHEEL"),
-      (e[(e.RIGHT = 2)] = "RIGHT"),
-      (e[(e.FOURTH = 3)] = "FOURTH"),
-      (e[(e.FIFTH = 4)] = "FIFTH"),
-      e
-    );
-  })({});
-function playSound(e) {
-  engine.call("PlaySound", e).catch((t) => {
-    console.error("[lib/sounds.js] playSound(", e, "): ", t);
-  });
+  NO_RAF_ID = 0;
+function useSkipFrame() {
+  const e = (0, import_react.useRef)(NO_RAF_ID);
+  return (
+    useUnmount(() => {
+      window.cancelAnimationFrame(e.current);
+    }),
+    (0, import_react.useMemo)(
+      () => ({
+        run: (t) => {
+          (window.cancelAnimationFrame(e.current),
+            (e.current = window.requestAnimationFrame(() => {
+              e.current = window.requestAnimationFrame(() => {
+                ((e.current = NO_RAF_ID), t());
+              });
+            })));
+        },
+        clear: () => {
+          (window.cancelAnimationFrame(e.current), (e.current = NO_RAF_ID));
+        },
+        get isRunning() {
+          return e.current !== NO_RAF_ID;
+        },
+      }),
+      [],
+    )
+  );
 }
-var Sound = {
-    playHighlight() {
-      playSound("highlight");
-    },
-    playClick() {
-      playSound("play");
-    },
-    playYes() {
-      playSound("yes1");
-    },
+var makeCancelable = (e) => {
+    let t = !1;
+    return {
+      promise: new Promise((n, r) => {
+        e.then((e) => !t && n(e)).catch((e) => !t && r(e));
+      }),
+      cancel() {
+        t = !0;
+      },
+    };
   },
-  ButtonType = (function (e) {
-    return (
-      (e.main = "main"),
-      (e.primary = "primary"),
-      (e.primaryGreen = "primaryGreen"),
-      (e.primaryRed = "primaryRed"),
-      (e.secondary = "secondary"),
-      (e.ghost = "ghost"),
-      e
-    );
-  })({}),
-  ButtonSize = (function (e) {
-    return (
-      (e.extraSmall = "extraSmall"),
-      (e.small = "small"),
-      (e.medium = "medium"),
-      (e.large = "large"),
-      e
-    );
-  })({}),
-  base$14 = "Cbutton_24fc9a0c",
-  base__main = "Cbutton_base__main_2f199578",
-  base__primary = "Cbutton_base__primary_9da8a692",
-  base__primaryGreen = "Cbutton_base__primaryGreen_74301f4e",
-  base__primaryRed = "Cbutton_base__primaryRed_d184ac",
-  base__secondary = "Cbutton_base__secondary_22ff48c2",
-  base__ghost = "Cbutton_base__ghost_fd3acf91",
-  base__extraSmall$1 = "Cbutton_base__extraSmall_f64ebb9e",
-  base__small$5 = "Cbutton_base__small_a71bc2a9",
-  base__medium$3 = "Cbutton_base__medium_d82a1b14",
-  base__large$3 = "Cbutton_base__large_f02aee17",
-  base__disabled$2 = "Cbutton_base__disabled_96f239bb",
-  back = "Cbutton_back_ffaa618f",
-  texture = "Cbutton_texture_f462b307",
-  state = "Cbutton_state_bf8d0bab",
-  base__focus = "Cbutton_base__focus_180a9717",
-  stateHighlightHover = "Cbutton_stateHighlightHover_7e2b860e",
-  stateHighlightActive = "Cbutton_stateHighlightActive_f3d8fd6a",
-  stateDisabled = "Cbutton_stateDisabled_7b91392f",
-  base__highlightActive = "Cbutton_base__highlightActive_180a9717",
-  content$3 = "Cbutton_content_faaa9067",
-  CButton_module_default = {
-    base: base$14,
-    base__main: base__main,
-    base__primary: base__primary,
-    base__primaryGreen: base__primaryGreen,
-    base__primaryRed: base__primaryRed,
-    base__secondary: base__secondary,
-    base__ghost: base__ghost,
-    base__extraSmall: base__extraSmall$1,
-    base__small: base__small$5,
-    base__medium: base__medium$3,
-    base__large: base__large$3,
-    base__disabled: base__disabled$2,
-    back: back,
-    texture: texture,
-    state: state,
-    base__focus: base__focus,
-    stateHighlightHover: stateHighlightHover,
-    stateHighlightActive: stateHighlightActive,
-    stateDisabled: stateDisabled,
-    base__highlightActive: base__highlightActive,
-    content: content$3,
-  },
-  Button$1 = ({
-    children: e,
-    size: t,
-    disabled: n,
-    mixClass: r,
-    onMouseEnter: a,
-    onMouseMove: o,
-    onMouseDown: i,
-    onMouseUp: s,
-    onMouseLeave: l,
-    onClick: u,
-    isFocused: c = !1,
-    type: d = ButtonType.primary,
-    soundHover: f = "highlight",
-    soundClick: p = "play",
-  }) => {
-    const m = (0, import_react.useRef)(null),
-      [h, g] = (0, import_react.useState)(c),
-      [b, v] = (0, import_react.useState)(!1);
-    return (
-      (0, import_react.useEffect)(() => {
-        function e(e) {
-          h && null !== m.current && !m.current.contains(e.target) && g(!1);
-        }
-        return (
-          document.addEventListener("mousedown", e),
-          () => {
-            document.removeEventListener("mousedown", e);
-          }
-        );
-      }, [h]),
-      (0, import_react.useEffect)(() => {
-        g(c);
-      }, [c]),
-      (0, import_jsx_runtime.jsxs)("div", {
-        ref: m,
-        className: (0, import_classnames.default)(
-          CButton_module_default.base,
-          CButton_module_default[`base__${d}`],
-          n && CButton_module_default.base__disabled,
-          t && CButton_module_default[`base__${t}`],
-          h && CButton_module_default.base__focus,
-          b && CButton_module_default.base__highlightActive,
-          r,
-        ),
-        onMouseEnter: function (e) {
-          n || (null !== f && playSound(f), a && a(e));
-        },
-        onMouseMove: function (e) {
-          o && o(e);
-        },
-        onMouseUp: function (e) {
-          n || (s && s(e), v(!1));
-        },
-        onMouseDown: function (e) {
-          if (n) return;
-          const t = e.button === MOUSE_BUTTON_CODES.LEFT;
-          (null !== p && t && playSound(p),
-            i && i(e),
-            c && (n || (m.current && (m.current.focus(), g(!0)))),
-            t && v(!0));
-        },
-        onMouseLeave: function (e) {
-          n || (l && l(e), v(!1));
-        },
-        onClick: function (e) {
-          n || (u && u(e));
-        },
-        children: [
-          d !== ButtonType.ghost &&
-            (0, import_jsx_runtime.jsxs)(import_jsx_runtime.Fragment, {
-              children: [
-                (0, import_jsx_runtime.jsx)("div", { className: CButton_module_default.back }),
-                (0, import_jsx_runtime.jsx)("span", { className: CButton_module_default.texture }),
-              ],
-            }),
-          (0, import_jsx_runtime.jsxs)("span", {
-            className: (0, import_classnames.default)(
-              CButton_module_default.state,
-              CButton_module_default.state__default,
-            ),
-            children: [
-              (0, import_jsx_runtime.jsx)("span", {
-                className: CButton_module_default.stateDisabled,
-              }),
-              (0, import_jsx_runtime.jsx)("span", {
-                className: CButton_module_default.stateHighlightHover,
-              }),
-              (0, import_jsx_runtime.jsx)("span", {
-                className: CButton_module_default.stateHighlightActive,
-              }),
-            ],
-          }),
-          (0, import_jsx_runtime.jsx)("span", {
-            className: CButton_module_default.content,
-            lang: R.strings.settings.LANGUAGE_CODE(),
-            children: e,
-          }),
-        ],
-      })
-    );
-  },
-  CButton = Button$1,
   ClickOutsideManager$1 = class e {
     entries = [];
     _listenMouse = !1;
@@ -22901,423 +22830,8 @@ var SystemLocale = {
     SystemLocale: SystemLocale,
     UserLocale: UserLocale,
   };
-function getNumberFormatType(e) {
-  return "gold" === e ? NumberFormatType.GOLD : NumberFormatType.INTEGRAL;
-}
 window.ViewEnvHelper = ViewEnvHelper;
-var FormatNumber = ({ value: e, format: t = "integral" }) => {
-    const n = getNumberFormatType(t),
-      r = SystemLocale.getNumberFormat(e, n);
-    return void 0 !== e && void 0 !== r ? r : null;
-  },
-  RewardType = (function (e) {
-    return (
-      (e.Items = "items"),
-      (e.Equipment = "equipment"),
-      (e.Xp = "xp"),
-      (e.XpFactor = "xpFactor"),
-      (e.Blueprints = "blueprints"),
-      (e.BlueprintsAny = "blueprintsAny"),
-      (e.Goodies = "goodies"),
-      (e.Berths = "berths"),
-      (e.Slots = "slots"),
-      (e.Tokens = "tokens"),
-      (e.CrewSkins = "crewSkins"),
-      (e.CrewBooks = "crewBooks"),
-      (e.Customizations = "customizations"),
-      (e.CreditsFactor = "creditsFactor"),
-      (e.Tankman = "tankman"),
-      (e.Tankwoman = "tankwoman"),
-      (e.TankmenXp = "tankmenXP"),
-      (e.TankmenXpFactor = "tankmenXPFactor"),
-      (e.FreeXpFactor = "freeXPFactor"),
-      (e.BattleToken = "battleToken"),
-      (e.PremiumUniversal = "premium_universal"),
-      (e.Gold = "gold"),
-      (e.Credits = "credits"),
-      (e.Crystal = "crystal"),
-      (e.FreeXp = "freeXP"),
-      (e.Premium = "premium"),
-      (e.PremiumPlus = "premium_plus"),
-      (e.BattlePassPoints = "battlePassPoints"),
-      (e.BattlePassSelectToken = "battlePassSelectToken"),
-      (e.BattlePassTicket = "lootBox_commonTicket"),
-      (e.BattlePassTaler = "bptaler"),
-      (e.StyleProgressToken = "styleProgressToken"),
-      (e.TmanToken = "tmanToken"),
-      (e.NaturalCover = "naturalCover"),
-      (e.BpCoin = "bpcoin"),
-      (e.BattlaPassFinalAchievement = "dossier_achievement"),
-      (e.BattleBadge = "dossier_badge"),
-      (e.BonusX5 = "battle_bonus_x5"),
-      (e.CrewBonusX3 = "crew_bonus_x3"),
-      (e.Vehicles = "vehicles"),
-      (e.EpicSelectToken = "epicSelectToken"),
-      (e.Comp7TokenWeeklyReward = "comp7TokenWeeklyReward"),
-      (e.DeluxeGift = "deluxe_gift"),
-      (e.BattleBoosterGift = "battleBooster_gift"),
-      (e.ModernizedDevicesT1Gift = "modernized_devices_t1_gift"),
-      (e.ModernizedDevicesT2Gift = "modernized_devices_t2_gift"),
-      (e.ModernizedDevicesT3Gift = "modernized_devices_t3_gift"),
-      (e.OptionalDevice = "optionalDevice"),
-      (e.EquipCoin = "equipCoin"),
-      (e.LootBox = "lootBox"),
-      (e.BrCoin = "brcoin"),
-      (e.Attachment = "attachment"),
-      (e.Pet = "pet"),
-      e
-    );
-  })({}),
-  BonusNames = (function (e) {
-    return (
-      (e.Gold = "gold"),
-      (e.Credits = "credits"),
-      (e.Crystal = "crystal"),
-      (e.Premium = "premium"),
-      (e.PremiumPlus = "premium_plus"),
-      (e.Vehicles = "vehicles"),
-      (e.Customizations = "customizations"),
-      (e.Blueprints = "blueprints"),
-      (e.BlueprintsAny = "blueprintsAny"),
-      (e.BlueprintsFinal = "finalBlueprints"),
-      (e.Goodies = "goodies"),
-      (e.CrewSkins = "crewSkins"),
-      (e.Xp = "xp"),
-      (e.XpFactor = "xpFactor"),
-      (e.FreeXp = "freeXP"),
-      (e.FreeXPFactor = "freeXPFactor"),
-      (e.TankmenXP = "tankmenXP"),
-      (e.TankmenXPFactor = "tankmenXPFactor"),
-      (e.DailyXPFactor = "dailyXPFactor"),
-      (e.CreditsFactor = "creditsFactor"),
-      (e.Items = "items"),
-      (e.StrBonus = "strBonus"),
-      (e.Groups = "groups"),
-      (e.Berths = "berths"),
-      (e.Slots = "slots"),
-      (e.Meta = "meta"),
-      (e.Tokens = "tokens"),
-      (e.Dossier = "dossier"),
-      (e.OneOf = "oneof"),
-      (e.PremiumUniversal = "premium_universal"),
-      (e.BadgesGroup = "badgesGroup"),
-      (e.Entitlements = "entitlements"),
-      (e.RankedDailyBattles = "rankedDailyBattles"),
-      (e.RankedBonusBattles = "rankedBonusBattles"),
-      (e.BattlePassPoints = "battlePassPoints"),
-      (e.BattleBadge = "dossier_badge"),
-      (e.BattleAchievement = "dossier_achievement"),
-      (e.EquipCoin = "equipCoin"),
-      e
-    );
-  })({}),
-  ImageSize = (function (e) {
-    return (
-      (e.Big = "big"),
-      (e.Small = "small"),
-      (e.Mini = "mini"),
-      (e.S600x450 = "s600x450"),
-      (e.S400x300 = "s400x300"),
-      (e.S296x222 = "s296x222"),
-      (e.S232x174 = "s232x174"),
-      (e.S180x135 = "s180x135"),
-      (e.S128x100 = "s128x100"),
-      (e.S80x80 = "s80x80"),
-      (e.S64x64 = "s64x64"),
-      (e.S48x48 = "s48x48"),
-      e
-    );
-  })({}),
-  ValueTypes = (function (e) {
-    return (
-      (e.MULTI = "multi"),
-      (e.CURRENCY = "currency"),
-      (e.PREMIUM_PLUS = "premium_plus"),
-      (e.NUMBER = "number"),
-      (e.STRING = "string"),
-      e
-    );
-  })({}),
-  Specials = (function (e) {
-    return (
-      (e.ATTACHMENT_RARE = "rare"),
-      (e.ATTACHMENT_EPIC = "epic"),
-      (e.ATTACHMENT_LEGENDARY = "legendary"),
-      (e.BATTLE_BOOSTER = "battleBooster"),
-      (e.BATTLE_BOOSTER_REPLACE = "battleBoosterReplace"),
-      (e.BUILT_IN_EQUIPMENT = "builtInEquipment"),
-      (e.EQUIPMENT_PLUS = "equipmentPlus"),
-      (e.EQUIPMENT_TROPHY_BASIC = "equipmentTrophyBasic"),
-      (e.EQUIPMENT_TROPHY_UPGRADED = "equipmentTrophyUpgraded"),
-      (e.EQUIPMENT_MODERNIZED_UPGRADED_1 = "equipmentModernized_1"),
-      (e.EQUIPMENT_MODERNIZED_UPGRADED_2 = "equipmentModernized_2"),
-      (e.EQUIPMENT_MODERNIZED_UPGRADED_3 = "equipmentModernized_3"),
-      (e.PROGRESSION_STYLE_UPGRADED_1 = "progressionStyleUpgraded_1"),
-      (e.PROGRESSION_STYLE_UPGRADED_2 = "progressionStyleUpgraded_2"),
-      (e.PROGRESSION_STYLE_UPGRADED_3 = "progressionStyleUpgraded_3"),
-      (e.PROGRESSION_STYLE_UPGRADED_4 = "progressionStyleUpgraded_4"),
-      (e.PROGRESSION_STYLE_UPGRADED_5 = "progressionStyleUpgraded_5"),
-      (e.PROGRESSION_STYLE_UPGRADED_6 = "progressionStyleUpgraded_6"),
-      e
-    );
-  })({}),
-  HighlightClasses = (function (e) {
-    return ((e.BATTLE_BOOSTER = "battleBooster"), e);
-  })({}),
-  OverlayClasses = (function (e) {
-    return (
-      (e.ATTACHMENT_RARE = "rare"),
-      (e.ATTACHMENT_EPIC = "epic"),
-      (e.ATTACHMENT_LEGENDARY = "legendary"),
-      (e.BATTLE_BOOSTER = "battleBooster"),
-      (e.BATTLE_BOOSTER_REPLACE = "battleBoosterReplace"),
-      (e.BUILT_IN_EQUIPMENT = "builtInEquipment"),
-      (e.EQUIPMENT_PLUS = "equipmentPlus"),
-      (e.EQUIPMENT_TROPHY_BASIC = "equipmentTrophyBasic"),
-      (e.EQUIPMENT_TROPHY_UPGRADED = "equipmentTrophyUpgraded"),
-      (e.EQUIPMENT_MODERNIZED_UPGRADED_1 = "equipmentModernized_1"),
-      (e.EQUIPMENT_MODERNIZED_UPGRADED_2 = "equipmentModernized_2"),
-      (e.EQUIPMENT_MODERNIZED_UPGRADED_3 = "equipmentModernized_3"),
-      (e.PROGRESSION_STYLE_UPGRADED_1 = "progressionStyleUpgraded_1"),
-      (e.PROGRESSION_STYLE_UPGRADED_2 = "progressionStyleUpgraded_2"),
-      (e.PROGRESSION_STYLE_UPGRADED_3 = "progressionStyleUpgraded_3"),
-      (e.PROGRESSION_STYLE_UPGRADED_4 = "progressionStyleUpgraded_4"),
-      (e.PROGRESSION_STYLE_UPGRADED_5 = "progressionStyleUpgraded_5"),
-      (e.PROGRESSION_STYLE_UPGRADED_6 = "progressionStyleUpgraded_6"),
-      e
-    );
-  })({}),
-  NORMALIZE_OVERLAYS_LIST = ["attachment"],
-  multiValueTypes = [
-    RewardType.Items,
-    RewardType.Equipment,
-    RewardType.Xp,
-    RewardType.XpFactor,
-    RewardType.Blueprints,
-    RewardType.BlueprintsAny,
-    RewardType.Goodies,
-    RewardType.Berths,
-    RewardType.Slots,
-    RewardType.Tokens,
-    RewardType.CrewSkins,
-    RewardType.CrewBooks,
-    RewardType.Customizations,
-    RewardType.CreditsFactor,
-    RewardType.TankmenXp,
-    RewardType.TankmenXpFactor,
-    RewardType.FreeXpFactor,
-    RewardType.BattleToken,
-    RewardType.LootBox,
-    RewardType.PremiumUniversal,
-    RewardType.NaturalCover,
-    RewardType.BpCoin,
-    RewardType.BattlePassSelectToken,
-    RewardType.BattlaPassFinalAchievement,
-    RewardType.BattleBadge,
-    RewardType.BattlePassTicket,
-    RewardType.BonusX5,
-    RewardType.CrewBonusX3,
-    RewardType.EpicSelectToken,
-    RewardType.Comp7TokenWeeklyReward,
-    RewardType.DeluxeGift,
-    RewardType.ModernizedDevicesT1Gift,
-    RewardType.ModernizedDevicesT2Gift,
-    RewardType.ModernizedDevicesT3Gift,
-    RewardType.BattleBoosterGift,
-    RewardType.OptionalDevice,
-    RewardType.Attachment,
-    RewardType.TmanToken,
-  ],
-  currencyValueTypes = [RewardType.Gold, RewardType.Credits, RewardType.Crystal, RewardType.FreeXp],
-  numberValueTypes = [RewardType.BattlePassPoints, RewardType.EquipCoin],
-  premiumValueTypes = [RewardType.PremiumPlus, RewardType.Premium],
-  getSizeFolder = (e) => {
-    switch (e) {
-      case ImageSize.S600x450:
-        return "c_600x450";
-      case ImageSize.S400x300:
-        return "c_400x300";
-      case ImageSize.S296x222:
-        return "c_296x222";
-      case ImageSize.S232x174:
-        return "c_232x174";
-      case ImageSize.Big:
-        return "c_80x80";
-      case ImageSize.Small:
-        return "c_48x48";
-      default:
-        return e;
-    }
-  },
-  getRewardValueType = (e) =>
-    multiValueTypes.includes(e)
-      ? ValueTypes.MULTI
-      : currencyValueTypes.includes(e)
-        ? ValueTypes.CURRENCY
-        : numberValueTypes.includes(e)
-          ? ValueTypes.NUMBER
-          : premiumValueTypes.includes(e)
-            ? ValueTypes.PREMIUM_PLUS
-            : ValueTypes.STRING,
-  DOG_TAG_FOLDER_NAMES = ["engravings", "backgrounds"],
-  DOG_TAG_DEFAULT_ICON_NAME = ["engraving", "background"],
-  getDogTypeImage = (e, t, n) => {
-    const r = DOG_TAG_FOLDER_NAMES[e];
-    if (r) {
-      const a = R.images.gui.maps.icons.dogtags.$dyn(t).$dyn(r),
-        o = a.$dyn(n);
-      return o ? `${o}` : `${a.$dyn(DOG_TAG_DEFAULT_ICON_NAME[e])}`;
-    }
-    return (
-      console.error(
-        "Unreachable branch: add dogTagType and icon folder for corresponding icon matching",
-      ),
-      ""
-    );
-  },
-  getRewardImage = (e, t = ImageSize.Small) => {
-    const { name: n, type: r, value: a, icon: o, item: i, dogTagType: s } = e,
-      l = getSizeFolder(t);
-    switch (n) {
-      case "basic":
-      case "plus":
-        return `R.images.gui.maps.icons.quests.bonuses.${t}.${r}_${a}`;
-      case "premium":
-      case "premium_plus":
-        return `R.images.gui.maps.icons.quests.bonuses.${t}.${n}_${a}`;
-      case "items":
-        return `R.images.gui.maps.icons.quests.bonuses.${t}.${i}`;
-      case "blueprints":
-      case "blueprintsAny":
-      case "finalBlueprints":
-        return `R.images.gui.maps.icons.blueprints.fragment.${t}.${o}`;
-      case "tokens":
-      case "lootBox":
-      case "battleToken":
-        return "big" === t
-          ? e.iconBig.replace("..", "img://gui")
-          : e.iconSmall.replace("..", "img://gui");
-      case "customizations":
-      case "styleProgress":
-      case "crewSkins":
-      case "goodies":
-      case "groups":
-      case "tmanToken":
-      case "battlePassSelectToken":
-      case "pet":
-        return `R.images.gui.maps.icons.quests.bonuses.${t}.${o}`;
-      case "crewBooks":
-        return `R.images.gui.maps.icons.crewBooks.books.${t}.${o}`;
-      case "dogTagComponents":
-        return getDogTypeImage(s, t, o);
-      case "dossier_badge":
-        return `R.images.gui.maps.icons.quests.bonuses.badges.${l}.${o}`;
-      case "dossier_achievement":
-        return `R.images.gui.maps.icons.achievement.${l}.${o}`;
-      case "xp":
-      case "xpFactor":
-        return `R.images.gui.maps.icons.quests.bonuses.${t}.exp`;
-      case "creditsFactor":
-        return `R.images.gui.maps.icons.quests.bonuses.${t}.credits`;
-      case "tankmenXPFactor":
-        return `R.images.gui.maps.icons.quests.bonuses.${t}.tankmenXP`;
-      case "dailyXPFactor":
-      case "freeXPFactor":
-        return `R.images.gui.maps.icons.quests.bonuses.${t}.freeXP`;
-      case "premiumTank":
-        return `R.images.gui.maps.icons.quests.bonuses.${t}.vehicles`;
-      case "styleProgressToken":
-        return `R.images.gui.maps.icons.quests.bonuses.${t}.style_3d`;
-      case "collectionItem":
-        return `R.images.gui.maps.icons.collectionItems.${l}.${o}`;
-      case "attachment":
-        return `R.images.gui.maps.vehicles.attachments.${t}.${o}`;
-      case "statTracker":
-        return `R.images.gui.maps.vehicles.statTrackers.${t}.${o}`;
-      default:
-        return `R.images.gui.maps.icons.quests.bonuses.${t}.${n}`;
-    }
-  },
-  getRewardTooltipConfig = (e, t, n) => {
-    const r = t && { contentId: t };
-    return {
-      args: e,
-      isEnabled: Boolean((e && e.tooltipId) || t),
-      ignoreMouseClick: !0,
-      ignoreShowDelay: !t,
-      ...r,
-      ...n,
-    };
-  },
-  SIZES_WITH_BOTTOM_HIGHLIGHT = [ImageSize.Small, ImageSize.Big],
-  getBottomHighlight = (e, t) => {
-    if (void 0 === t || !SIZES_WITH_BOTTOM_HIGHLIGHT.includes(e)) return null;
-    switch (t) {
-      case Specials.BATTLE_BOOSTER:
-      case Specials.BATTLE_BOOSTER_REPLACE:
-        return HighlightClasses.BATTLE_BOOSTER;
-    }
-  },
-  getOverlay = (e) => {
-    if (void 0 === e) return null;
-    switch (e) {
-      case Specials.BATTLE_BOOSTER:
-        return OverlayClasses.BATTLE_BOOSTER;
-      case Specials.BATTLE_BOOSTER_REPLACE:
-        return OverlayClasses.BATTLE_BOOSTER_REPLACE;
-      case Specials.BUILT_IN_EQUIPMENT:
-        return OverlayClasses.BUILT_IN_EQUIPMENT;
-      case Specials.EQUIPMENT_PLUS:
-        return OverlayClasses.EQUIPMENT_PLUS;
-      case Specials.EQUIPMENT_TROPHY_BASIC:
-        return OverlayClasses.EQUIPMENT_TROPHY_BASIC;
-      case Specials.EQUIPMENT_TROPHY_UPGRADED:
-        return OverlayClasses.EQUIPMENT_TROPHY_UPGRADED;
-      case Specials.EQUIPMENT_MODERNIZED_UPGRADED_1:
-        return OverlayClasses.EQUIPMENT_MODERNIZED_UPGRADED_1;
-      case Specials.EQUIPMENT_MODERNIZED_UPGRADED_2:
-        return OverlayClasses.EQUIPMENT_MODERNIZED_UPGRADED_2;
-      case Specials.EQUIPMENT_MODERNIZED_UPGRADED_3:
-        return OverlayClasses.EQUIPMENT_MODERNIZED_UPGRADED_3;
-      case Specials.PROGRESSION_STYLE_UPGRADED_1:
-        return OverlayClasses.PROGRESSION_STYLE_UPGRADED_1;
-      case Specials.PROGRESSION_STYLE_UPGRADED_2:
-        return OverlayClasses.PROGRESSION_STYLE_UPGRADED_2;
-      case Specials.PROGRESSION_STYLE_UPGRADED_3:
-        return OverlayClasses.PROGRESSION_STYLE_UPGRADED_3;
-      case Specials.PROGRESSION_STYLE_UPGRADED_4:
-        return OverlayClasses.PROGRESSION_STYLE_UPGRADED_4;
-      case Specials.PROGRESSION_STYLE_UPGRADED_5:
-        return OverlayClasses.PROGRESSION_STYLE_UPGRADED_5;
-      case Specials.PROGRESSION_STYLE_UPGRADED_6:
-        return OverlayClasses.PROGRESSION_STYLE_UPGRADED_6;
-      case Specials.ATTACHMENT_RARE:
-        return OverlayClasses.ATTACHMENT_RARE;
-      case Specials.ATTACHMENT_EPIC:
-        return OverlayClasses.ATTACHMENT_EPIC;
-      case Specials.ATTACHMENT_LEGENDARY:
-        return OverlayClasses.ATTACHMENT_LEGENDARY;
-    }
-  },
-  getFormattedValue = (e, t) => {
-    if (void 0 === e) return null;
-    switch (t) {
-      case ValueTypes.MULTI: {
-        const t = Number(e);
-        return isFinite(t) && t > 1 ? `x${Math.floor(t)}` : null;
-      }
-      case ValueTypes.CURRENCY:
-      case ValueTypes.NUMBER:
-        return (0, import_jsx_runtime.jsx)(FormatNumber, { format: "integral", value: Number(e) });
-      case ValueTypes.PREMIUM_PLUS: {
-        const t = Number(e);
-        return isNaN(t) ? e : null;
-      }
-      default:
-        return e;
-    }
-  },
-  getFromCallStack = (e = 1) => {
+var getFromCallStack = (e = 1) => {
     const t = new Error().stack;
     let n,
       r = R.invalid("resId"),
@@ -23464,14 +22978,6 @@ var handleViewEvent = (e, t, n = {}, r = 0) => {
       : e;
     var y;
   },
-  BackportTooltip = ({ children: e, ...t }) =>
-    (0, import_jsx_runtime.jsx)(Tooltip, {
-      contentId:
-        R.views.common.tooltip_window.backport_tooltip_content.BackportTooltipContent("resId"),
-      ignoreShowDelay: !0,
-      ...t,
-      children: e,
-    }),
   UB_SIMPLE_TOOLTIPS = R.views.common.tooltip_window.simple_tooltip_content,
   getTooltipContentId = (e) =>
     e
@@ -23491,16 +22997,157 @@ var handleViewEvent = (e, t, n = {}, r = 0) => {
       children: e,
     });
   },
-  DynamicTooltipWrapper = ({ children: e, tooltipArgs: t, className: n }) => {
-    if (!t) return e;
-    const r = (0, import_jsx_runtime.jsx)("div", { className: n, children: e });
-    if (t.header || t.body)
-      return (0, import_jsx_runtime.jsx)(SimpleTooltip, { ...t, children: r });
-    const { contentId: a } = t;
-    return a
-      ? (0, import_jsx_runtime.jsx)(Tooltip, { ...t, contentId: a, children: r })
-      : (0, import_jsx_runtime.jsx)(BackportTooltip, { ...t, children: r });
+  base$14 = "Popoverdecorator_a558c74b",
+  decorator$1 = "Popoverdecorator_decorator_79bd913c",
+  arrow = "Popoverdecorator_arrow_f2e5d047",
+  arrow__bottom = "Popoverdecorator_arrow__bottom_7d41b48a",
+  arrow__top = "Popoverdecorator_arrow__top_993c5ad7",
+  arrow__left = "Popoverdecorator_arrow__left_bde08974",
+  arrow__right = "Popoverdecorator_arrow__right_585d6247",
+  closeBtn = "Popoverdecorator_closeBtn_eaee89c3",
+  content$2 = "Popoverdecorator_content_1624656c",
+  PopoverDecorator_module_default = {
+    base: base$14,
+    decorator: decorator$1,
+    arrow: arrow,
+    arrow__bottom: arrow__bottom,
+    arrow__top: arrow__top,
+    arrow__left: arrow__left,
+    arrow__right: arrow__right,
+    closeBtn: closeBtn,
+    content: content$2,
   },
+  PopoverDirections = (function (e) {
+    return (
+      (e[(e.Left = 0)] = "Left"),
+      (e[(e.Right = 1)] = "Right"),
+      (e[(e.Top = 2)] = "Top"),
+      (e[(e.Bottom = 3)] = "Bottom"),
+      e
+    );
+  })(PopoverDirections || {}),
+  ARROW_DIR_POSTFIXES = ["__left", "__right", "__top", "__bottom"],
+  BORDER_TRANSPARENT_SIZE = 58,
+  PopoverDecorator = (
+    {
+      children: e,
+      disableAutoSizeUpdate: t,
+      onOutsideClick: n,
+      className: r,
+      customStyles: a = {},
+    },
+    o,
+  ) => {
+    const i = (0, import_react.useRef)(null),
+      s = (0, import_react.useRef)(null),
+      l = (0, import_react.useRef)(null),
+      [u, c] = (0, import_react.useState)(window.decorator && window.decorator.directionType),
+      d = (0, import_react.useCallback)(() => {
+        (Sound.playClick(), env.view.sendEvent.close());
+      }, []),
+      f = (0, import_react.useCallback)(() => {
+        Sound.playHighlight();
+      }, []),
+      p = (0, import_classnames.default)(
+        PopoverDecorator_module_default.arrow,
+        PopoverDecorator_module_default[`arrow${ARROW_DIR_POSTFIXES[u]}`],
+      );
+    useMount(
+      () => (
+        env.client.events.mouse.enableOutside(),
+        env.client.events.mouse.down(([, e]) => {
+          "outside" === e && (n ? n() : env.view.sendEvent.close("popover"));
+        })
+      ),
+    );
+    const m = (0, import_react.useCallback)(
+        (e) => {
+          let t = e.target;
+          do {
+            if (t === i.current || t === l.current) return;
+            t = t.parentNode;
+          } while (t);
+          const r = window.decorator;
+          if (void 0 !== window.decorator) {
+            const e = env.client.getMouseGlobalPosition(),
+              t = ![r.boundX, r.boundY, r.boundWidth, r.boundHeight].includes(void 0),
+              n =
+                e.x < r.boundX ||
+                e.x > r.boundX + r.boundWidth ||
+                e.y > r.boundY + r.boundHeight ||
+                e.y < r.boundY;
+            if (t && !n) return;
+          }
+          n ? n() : env.view.sendEvent.close("popover");
+        },
+        [i, l, n],
+      ),
+      h = (0, import_react.useCallback)(() => {
+        c(window.decorator.directionType);
+      }, []),
+      g = useSkipFrame(),
+      b = (0, import_react.useCallback)(() => {
+        const e = s.current;
+        if (e)
+          return (
+            env.view.freezeTextureBeforeResize(),
+            g.run(() => {
+              const t = e.scrollWidth,
+                n = e.scrollHeight;
+              (env.view.resize(t, n), h());
+            })
+          );
+      }, [g, h]);
+    return (
+      (0, import_react.useImperativeHandle)(
+        o,
+        () => ({ updateSize: b, updateDirection: h, elementRef: s }),
+        [b, h],
+      ),
+      useMount(() => {
+        env.view.setInputPaddingsRem(58);
+      }),
+      (0, import_react.useEffect)(() => {
+        document.addEventListener("mousedown", m, { capture: !0 });
+        const e = makeCancelable(onLayoutReady());
+        return (
+          !t && e.promise.then(() => b()),
+          () => {
+            (e.cancel(), document.removeEventListener("mousedown", m));
+          }
+        );
+      }, [b, m, t]),
+      (0, import_jsx_runtime.jsx)("div", {
+        className: (0, import_classnames.default)(PopoverDecorator_module_default.base, r),
+        ref: s,
+        children: (0, import_jsx_runtime.jsxs)("div", {
+          className: PopoverDecorator_module_default.decorator,
+          children: [
+            (0, import_jsx_runtime.jsxs)("div", {
+              className: PopoverDecorator_module_default.content,
+              ref: i,
+              children: [
+                e,
+                window.decorator &&
+                  window.decorator.isCloseBtnVisible &&
+                  (0, import_jsx_runtime.jsx)(SimpleTooltip, {
+                    body: R.strings.dialogs.common.error.cancel(),
+                    children: (0, import_jsx_runtime.jsx)("div", {
+                      className: PopoverDecorator_module_default.closeBtn,
+                      onClick: d,
+                      onMouseEnter: f,
+                      ref: l,
+                    }),
+                  }),
+              ],
+            }),
+            (0, import_jsx_runtime.jsx)("div", { className: p, style: a.arrow }),
+          ],
+        }),
+      })
+    );
+  },
+  PopoverDecoratorForwarded = (0, import_react.forwardRef)(PopoverDecorator),
   NodeTypes = { Text: 1, Tag: 2, Var: 3 };
 function parseArguments(e) {
   const t = [];
@@ -23813,7 +23460,440 @@ function FormatString({ path: e, ...t }) {
     ...t,
   });
 }
-var base$12 = "Reward_c5dc614c",
+var BackportTooltip = ({ children: e, ...t }) =>
+    (0, import_jsx_runtime.jsx)(Tooltip, {
+      contentId:
+        R.views.common.tooltip_window.backport_tooltip_content.BackportTooltipContent("resId"),
+      ignoreShowDelay: !0,
+      ...t,
+      children: e,
+    }),
+  DynamicTooltipWrapper = ({ children: e, tooltipArgs: t, className: n }) => {
+    if (!t) return e;
+    const r = (0, import_jsx_runtime.jsx)("div", { className: n, children: e });
+    if (t.header || t.body)
+      return (0, import_jsx_runtime.jsx)(SimpleTooltip, { ...t, children: r });
+    const { contentId: a } = t;
+    return a
+      ? (0, import_jsx_runtime.jsx)(Tooltip, { ...t, contentId: a, children: r })
+      : (0, import_jsx_runtime.jsx)(BackportTooltip, { ...t, children: r });
+  },
+  RewardType = (function (e) {
+    return (
+      (e.Items = "items"),
+      (e.Equipment = "equipment"),
+      (e.Xp = "xp"),
+      (e.XpFactor = "xpFactor"),
+      (e.Blueprints = "blueprints"),
+      (e.BlueprintsAny = "blueprintsAny"),
+      (e.Goodies = "goodies"),
+      (e.Berths = "berths"),
+      (e.Slots = "slots"),
+      (e.Tokens = "tokens"),
+      (e.CrewSkins = "crewSkins"),
+      (e.CrewBooks = "crewBooks"),
+      (e.Customizations = "customizations"),
+      (e.CreditsFactor = "creditsFactor"),
+      (e.Tankman = "tankman"),
+      (e.Tankwoman = "tankwoman"),
+      (e.TankmenXp = "tankmenXP"),
+      (e.TankmenXpFactor = "tankmenXPFactor"),
+      (e.FreeXpFactor = "freeXPFactor"),
+      (e.BattleToken = "battleToken"),
+      (e.PremiumUniversal = "premium_universal"),
+      (e.Gold = "gold"),
+      (e.Credits = "credits"),
+      (e.Crystal = "crystal"),
+      (e.FreeXp = "freeXP"),
+      (e.Premium = "premium"),
+      (e.PremiumPlus = "premium_plus"),
+      (e.BattlePassPoints = "battlePassPoints"),
+      (e.BattlePassSelectToken = "battlePassSelectToken"),
+      (e.BattlePassTicket = "lootBox_commonTicket"),
+      (e.BattlePassTaler = "bptaler"),
+      (e.StyleProgressToken = "styleProgressToken"),
+      (e.TmanToken = "tmanToken"),
+      (e.NaturalCover = "naturalCover"),
+      (e.BpCoin = "bpcoin"),
+      (e.BattlaPassFinalAchievement = "dossier_achievement"),
+      (e.BattleBadge = "dossier_badge"),
+      (e.BonusX5 = "battle_bonus_x5"),
+      (e.CrewBonusX3 = "crew_bonus_x3"),
+      (e.Vehicles = "vehicles"),
+      (e.EpicSelectToken = "epicSelectToken"),
+      (e.Comp7TokenWeeklyReward = "comp7TokenWeeklyReward"),
+      (e.DeluxeGift = "deluxe_gift"),
+      (e.BattleBoosterGift = "battleBooster_gift"),
+      (e.ModernizedDevicesT1Gift = "modernized_devices_t1_gift"),
+      (e.ModernizedDevicesT2Gift = "modernized_devices_t2_gift"),
+      (e.ModernizedDevicesT3Gift = "modernized_devices_t3_gift"),
+      (e.OptionalDevice = "optionalDevice"),
+      (e.EquipCoin = "equipCoin"),
+      (e.LootBox = "lootBox"),
+      (e.BrCoin = "brcoin"),
+      (e.Attachment = "attachment"),
+      (e.Pet = "pet"),
+      e
+    );
+  })({}),
+  BonusNames = (function (e) {
+    return (
+      (e.Gold = "gold"),
+      (e.Credits = "credits"),
+      (e.Crystal = "crystal"),
+      (e.Premium = "premium"),
+      (e.PremiumPlus = "premium_plus"),
+      (e.Vehicles = "vehicles"),
+      (e.Customizations = "customizations"),
+      (e.Blueprints = "blueprints"),
+      (e.BlueprintsAny = "blueprintsAny"),
+      (e.BlueprintsFinal = "finalBlueprints"),
+      (e.Goodies = "goodies"),
+      (e.CrewSkins = "crewSkins"),
+      (e.Xp = "xp"),
+      (e.XpFactor = "xpFactor"),
+      (e.FreeXp = "freeXP"),
+      (e.FreeXPFactor = "freeXPFactor"),
+      (e.TankmenXP = "tankmenXP"),
+      (e.TankmenXPFactor = "tankmenXPFactor"),
+      (e.DailyXPFactor = "dailyXPFactor"),
+      (e.CreditsFactor = "creditsFactor"),
+      (e.Items = "items"),
+      (e.StrBonus = "strBonus"),
+      (e.Groups = "groups"),
+      (e.Berths = "berths"),
+      (e.Slots = "slots"),
+      (e.Meta = "meta"),
+      (e.Tokens = "tokens"),
+      (e.Dossier = "dossier"),
+      (e.OneOf = "oneof"),
+      (e.PremiumUniversal = "premium_universal"),
+      (e.BadgesGroup = "badgesGroup"),
+      (e.Entitlements = "entitlements"),
+      (e.RankedDailyBattles = "rankedDailyBattles"),
+      (e.RankedBonusBattles = "rankedBonusBattles"),
+      (e.BattlePassPoints = "battlePassPoints"),
+      (e.BattleBadge = "dossier_badge"),
+      (e.BattleAchievement = "dossier_achievement"),
+      (e.EquipCoin = "equipCoin"),
+      e
+    );
+  })({}),
+  ImageSize = (function (e) {
+    return (
+      (e.Big = "big"),
+      (e.Small = "small"),
+      (e.Mini = "mini"),
+      (e.S600x450 = "s600x450"),
+      (e.S400x300 = "s400x300"),
+      (e.S296x222 = "s296x222"),
+      (e.S232x174 = "s232x174"),
+      (e.S180x135 = "s180x135"),
+      (e.S128x100 = "s128x100"),
+      (e.S80x80 = "s80x80"),
+      (e.S64x64 = "s64x64"),
+      (e.S48x48 = "s48x48"),
+      e
+    );
+  })({}),
+  ValueTypes = (function (e) {
+    return (
+      (e.MULTI = "multi"),
+      (e.CURRENCY = "currency"),
+      (e.PREMIUM_PLUS = "premium_plus"),
+      (e.NUMBER = "number"),
+      (e.STRING = "string"),
+      e
+    );
+  })({}),
+  Specials = (function (e) {
+    return (
+      (e.ATTACHMENT_RARE = "rare"),
+      (e.ATTACHMENT_EPIC = "epic"),
+      (e.ATTACHMENT_LEGENDARY = "legendary"),
+      (e.BATTLE_BOOSTER = "battleBooster"),
+      (e.BATTLE_BOOSTER_REPLACE = "battleBoosterReplace"),
+      (e.BUILT_IN_EQUIPMENT = "builtInEquipment"),
+      (e.EQUIPMENT_PLUS = "equipmentPlus"),
+      (e.EQUIPMENT_TROPHY_BASIC = "equipmentTrophyBasic"),
+      (e.EQUIPMENT_TROPHY_UPGRADED = "equipmentTrophyUpgraded"),
+      (e.EQUIPMENT_MODERNIZED_UPGRADED_1 = "equipmentModernized_1"),
+      (e.EQUIPMENT_MODERNIZED_UPGRADED_2 = "equipmentModernized_2"),
+      (e.EQUIPMENT_MODERNIZED_UPGRADED_3 = "equipmentModernized_3"),
+      (e.PROGRESSION_STYLE_UPGRADED_1 = "progressionStyleUpgraded_1"),
+      (e.PROGRESSION_STYLE_UPGRADED_2 = "progressionStyleUpgraded_2"),
+      (e.PROGRESSION_STYLE_UPGRADED_3 = "progressionStyleUpgraded_3"),
+      (e.PROGRESSION_STYLE_UPGRADED_4 = "progressionStyleUpgraded_4"),
+      (e.PROGRESSION_STYLE_UPGRADED_5 = "progressionStyleUpgraded_5"),
+      (e.PROGRESSION_STYLE_UPGRADED_6 = "progressionStyleUpgraded_6"),
+      e
+    );
+  })({}),
+  HighlightClasses = (function (e) {
+    return ((e.BATTLE_BOOSTER = "battleBooster"), e);
+  })({}),
+  OverlayClasses = (function (e) {
+    return (
+      (e.ATTACHMENT_RARE = "rare"),
+      (e.ATTACHMENT_EPIC = "epic"),
+      (e.ATTACHMENT_LEGENDARY = "legendary"),
+      (e.BATTLE_BOOSTER = "battleBooster"),
+      (e.BATTLE_BOOSTER_REPLACE = "battleBoosterReplace"),
+      (e.BUILT_IN_EQUIPMENT = "builtInEquipment"),
+      (e.EQUIPMENT_PLUS = "equipmentPlus"),
+      (e.EQUIPMENT_TROPHY_BASIC = "equipmentTrophyBasic"),
+      (e.EQUIPMENT_TROPHY_UPGRADED = "equipmentTrophyUpgraded"),
+      (e.EQUIPMENT_MODERNIZED_UPGRADED_1 = "equipmentModernized_1"),
+      (e.EQUIPMENT_MODERNIZED_UPGRADED_2 = "equipmentModernized_2"),
+      (e.EQUIPMENT_MODERNIZED_UPGRADED_3 = "equipmentModernized_3"),
+      (e.PROGRESSION_STYLE_UPGRADED_1 = "progressionStyleUpgraded_1"),
+      (e.PROGRESSION_STYLE_UPGRADED_2 = "progressionStyleUpgraded_2"),
+      (e.PROGRESSION_STYLE_UPGRADED_3 = "progressionStyleUpgraded_3"),
+      (e.PROGRESSION_STYLE_UPGRADED_4 = "progressionStyleUpgraded_4"),
+      (e.PROGRESSION_STYLE_UPGRADED_5 = "progressionStyleUpgraded_5"),
+      (e.PROGRESSION_STYLE_UPGRADED_6 = "progressionStyleUpgraded_6"),
+      e
+    );
+  })({}),
+  NORMALIZE_OVERLAYS_LIST = ["attachment"];
+function getNumberFormatType(e) {
+  return "gold" === e ? NumberFormatType.GOLD : NumberFormatType.INTEGRAL;
+}
+var FormatNumber = ({ value: e, format: t = "integral" }) => {
+    const n = getNumberFormatType(t),
+      r = SystemLocale.getNumberFormat(e, n);
+    return void 0 !== e && void 0 !== r ? r : null;
+  },
+  multiValueTypes = [
+    RewardType.Items,
+    RewardType.Equipment,
+    RewardType.Xp,
+    RewardType.XpFactor,
+    RewardType.Blueprints,
+    RewardType.BlueprintsAny,
+    RewardType.Goodies,
+    RewardType.Berths,
+    RewardType.Slots,
+    RewardType.Tokens,
+    RewardType.CrewSkins,
+    RewardType.CrewBooks,
+    RewardType.Customizations,
+    RewardType.CreditsFactor,
+    RewardType.TankmenXp,
+    RewardType.TankmenXpFactor,
+    RewardType.FreeXpFactor,
+    RewardType.BattleToken,
+    RewardType.LootBox,
+    RewardType.PremiumUniversal,
+    RewardType.NaturalCover,
+    RewardType.BpCoin,
+    RewardType.BattlePassSelectToken,
+    RewardType.BattlaPassFinalAchievement,
+    RewardType.BattleBadge,
+    RewardType.BattlePassTicket,
+    RewardType.BonusX5,
+    RewardType.CrewBonusX3,
+    RewardType.EpicSelectToken,
+    RewardType.Comp7TokenWeeklyReward,
+    RewardType.DeluxeGift,
+    RewardType.ModernizedDevicesT1Gift,
+    RewardType.ModernizedDevicesT2Gift,
+    RewardType.ModernizedDevicesT3Gift,
+    RewardType.BattleBoosterGift,
+    RewardType.OptionalDevice,
+    RewardType.Attachment,
+    RewardType.TmanToken,
+  ],
+  currencyValueTypes = [RewardType.Gold, RewardType.Credits, RewardType.Crystal, RewardType.FreeXp],
+  numberValueTypes = [RewardType.BattlePassPoints, RewardType.EquipCoin],
+  premiumValueTypes = [RewardType.PremiumPlus, RewardType.Premium],
+  getSizeFolder = (e) => {
+    switch (e) {
+      case ImageSize.S600x450:
+        return "c_600x450";
+      case ImageSize.S400x300:
+        return "c_400x300";
+      case ImageSize.S296x222:
+        return "c_296x222";
+      case ImageSize.S232x174:
+        return "c_232x174";
+      case ImageSize.Big:
+        return "c_80x80";
+      case ImageSize.Small:
+        return "c_48x48";
+      default:
+        return e;
+    }
+  },
+  getRewardValueType = (e) =>
+    multiValueTypes.includes(e)
+      ? ValueTypes.MULTI
+      : currencyValueTypes.includes(e)
+        ? ValueTypes.CURRENCY
+        : numberValueTypes.includes(e)
+          ? ValueTypes.NUMBER
+          : premiumValueTypes.includes(e)
+            ? ValueTypes.PREMIUM_PLUS
+            : ValueTypes.STRING,
+  DOG_TAG_FOLDER_NAMES = ["engravings", "backgrounds"],
+  DOG_TAG_DEFAULT_ICON_NAME = ["engraving", "background"],
+  getDogTypeImage = (e, t, n) => {
+    const r = DOG_TAG_FOLDER_NAMES[e];
+    if (r) {
+      const a = R.images.gui.maps.icons.dogtags.$dyn(t).$dyn(r),
+        o = a.$dyn(n);
+      return o ? `${o}` : `${a.$dyn(DOG_TAG_DEFAULT_ICON_NAME[e])}`;
+    }
+    return (
+      console.error(
+        "Unreachable branch: add dogTagType and icon folder for corresponding icon matching",
+      ),
+      ""
+    );
+  },
+  getRewardImage = (e, t = ImageSize.Small) => {
+    const { name: n, type: r, value: a, icon: o, item: i, dogTagType: s } = e,
+      l = getSizeFolder(t);
+    switch (n) {
+      case "basic":
+      case "plus":
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.${r}_${a}`;
+      case "premium":
+      case "premium_plus":
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.${n}_${a}`;
+      case "items":
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.${i}`;
+      case "blueprints":
+      case "blueprintsAny":
+      case "finalBlueprints":
+        return `R.images.gui.maps.icons.blueprints.fragment.${t}.${o}`;
+      case "tokens":
+      case "lootBox":
+      case "battleToken":
+        return "big" === t
+          ? e.iconBig.replace("..", "img://gui")
+          : e.iconSmall.replace("..", "img://gui");
+      case "customizations":
+      case "styleProgress":
+      case "crewSkins":
+      case "goodies":
+      case "groups":
+      case "tmanToken":
+      case "battlePassSelectToken":
+      case "pet":
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.${o}`;
+      case "crewBooks":
+        return `R.images.gui.maps.icons.crewBooks.books.${t}.${o}`;
+      case "dogTagComponents":
+        return getDogTypeImage(s, t, o);
+      case "dossier_badge":
+        return `R.images.gui.maps.icons.quests.bonuses.badges.${l}.${o}`;
+      case "dossier_achievement":
+        return `R.images.gui.maps.icons.achievement.${l}.${o}`;
+      case "xp":
+      case "xpFactor":
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.exp`;
+      case "creditsFactor":
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.credits`;
+      case "tankmenXPFactor":
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.tankmenXP`;
+      case "dailyXPFactor":
+      case "freeXPFactor":
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.freeXP`;
+      case "premiumTank":
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.vehicles`;
+      case "styleProgressToken":
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.style_3d`;
+      case "collectionItem":
+        return `R.images.gui.maps.icons.collectionItems.${l}.${o}`;
+      case "attachment":
+        return `R.images.gui.maps.vehicles.attachments.${t}.${o}`;
+      case "statTracker":
+        return `R.images.gui.maps.vehicles.statTrackers.${t}.${o}`;
+      default:
+        return `R.images.gui.maps.icons.quests.bonuses.${t}.${n}`;
+    }
+  },
+  getRewardTooltipConfig = (e, t, n) => {
+    const r = t && { contentId: t };
+    return {
+      args: e,
+      isEnabled: Boolean((e && e.tooltipId) || t),
+      ignoreMouseClick: !0,
+      ignoreShowDelay: !t,
+      ...r,
+      ...n,
+    };
+  },
+  SIZES_WITH_BOTTOM_HIGHLIGHT = [ImageSize.Small, ImageSize.Big],
+  getBottomHighlight = (e, t) => {
+    if (void 0 === t || !SIZES_WITH_BOTTOM_HIGHLIGHT.includes(e)) return null;
+    switch (t) {
+      case Specials.BATTLE_BOOSTER:
+      case Specials.BATTLE_BOOSTER_REPLACE:
+        return HighlightClasses.BATTLE_BOOSTER;
+    }
+  },
+  getOverlay = (e) => {
+    if (void 0 === e) return null;
+    switch (e) {
+      case Specials.BATTLE_BOOSTER:
+        return OverlayClasses.BATTLE_BOOSTER;
+      case Specials.BATTLE_BOOSTER_REPLACE:
+        return OverlayClasses.BATTLE_BOOSTER_REPLACE;
+      case Specials.BUILT_IN_EQUIPMENT:
+        return OverlayClasses.BUILT_IN_EQUIPMENT;
+      case Specials.EQUIPMENT_PLUS:
+        return OverlayClasses.EQUIPMENT_PLUS;
+      case Specials.EQUIPMENT_TROPHY_BASIC:
+        return OverlayClasses.EQUIPMENT_TROPHY_BASIC;
+      case Specials.EQUIPMENT_TROPHY_UPGRADED:
+        return OverlayClasses.EQUIPMENT_TROPHY_UPGRADED;
+      case Specials.EQUIPMENT_MODERNIZED_UPGRADED_1:
+        return OverlayClasses.EQUIPMENT_MODERNIZED_UPGRADED_1;
+      case Specials.EQUIPMENT_MODERNIZED_UPGRADED_2:
+        return OverlayClasses.EQUIPMENT_MODERNIZED_UPGRADED_2;
+      case Specials.EQUIPMENT_MODERNIZED_UPGRADED_3:
+        return OverlayClasses.EQUIPMENT_MODERNIZED_UPGRADED_3;
+      case Specials.PROGRESSION_STYLE_UPGRADED_1:
+        return OverlayClasses.PROGRESSION_STYLE_UPGRADED_1;
+      case Specials.PROGRESSION_STYLE_UPGRADED_2:
+        return OverlayClasses.PROGRESSION_STYLE_UPGRADED_2;
+      case Specials.PROGRESSION_STYLE_UPGRADED_3:
+        return OverlayClasses.PROGRESSION_STYLE_UPGRADED_3;
+      case Specials.PROGRESSION_STYLE_UPGRADED_4:
+        return OverlayClasses.PROGRESSION_STYLE_UPGRADED_4;
+      case Specials.PROGRESSION_STYLE_UPGRADED_5:
+        return OverlayClasses.PROGRESSION_STYLE_UPGRADED_5;
+      case Specials.PROGRESSION_STYLE_UPGRADED_6:
+        return OverlayClasses.PROGRESSION_STYLE_UPGRADED_6;
+      case Specials.ATTACHMENT_RARE:
+        return OverlayClasses.ATTACHMENT_RARE;
+      case Specials.ATTACHMENT_EPIC:
+        return OverlayClasses.ATTACHMENT_EPIC;
+      case Specials.ATTACHMENT_LEGENDARY:
+        return OverlayClasses.ATTACHMENT_LEGENDARY;
+    }
+  },
+  getFormattedValue = (e, t) => {
+    if (void 0 === e) return null;
+    switch (t) {
+      case ValueTypes.MULTI: {
+        const t = Number(e);
+        return isFinite(t) && t > 1 ? `x${Math.floor(t)}` : null;
+      }
+      case ValueTypes.CURRENCY:
+      case ValueTypes.NUMBER:
+        return (0, import_jsx_runtime.jsx)(FormatNumber, { format: "integral", value: Number(e) });
+      case ValueTypes.PREMIUM_PLUS: {
+        const t = Number(e);
+        return isNaN(t) ? e : null;
+      }
+      default:
+        return e;
+    }
+  },
+  base$12 = "Reward_c5dc614c",
   base__s48x48 = "Reward_base__s48x48_ab59d545",
   base__small$4 = "Reward_base__small_69779e9c",
   base__s80x80 = "Reward_base__s80x80_ab59d545",
@@ -23825,7 +23905,7 @@ var base$12 = "Reward_c5dc614c",
   base__s400x300 = "Reward_base__s400x300_76ba5081",
   base__s600x450 = "Reward_base__s600x450_aba4634a",
   tooltipWrapper = "Reward_tooltipWrapper_5c2caa5a",
-  icon$3 = "Reward_icon_ae345d69",
+  icon$4 = "Reward_icon_ae345d69",
   overlay$1 = "Reward_overlay_ff0a7872",
   base__normalize = "Reward_base__normalize_ab59d545",
   highlight = "Reward_highlight_ac5e429a",
@@ -23852,7 +23932,7 @@ var base$12 = "Reward_c5dc614c",
     base__s400x300: base__s400x300,
     base__s600x450: base__s600x450,
     tooltipWrapper: tooltipWrapper,
-    icon: icon$3,
+    icon: icon$4,
     overlay: overlay$1,
     base__normalize: base__normalize,
     highlight: highlight,
@@ -23963,6 +24043,180 @@ var base$12 = "Reward_c5dc614c",
       ],
     });
   },
+  base$11 = "Tooltipdecorator_ea72f443",
+  decorator = "Tooltipdecorator_decorator_3580e101",
+  TooltipDecorator_module_default = {
+    base: base$11,
+    "base__theme-default": "Tooltipdecorator_base__theme-default_a254689f",
+    decorator: decorator,
+  },
+  TooltipDecorator = import_react.forwardRef(function (
+    { children: e, className: t, theme: n = "default", ...r },
+    a,
+  ) {
+    const o = import_react.useRef(null);
+    return (
+      (0, import_react.useLayoutEffect)(() => {
+        const e = env.client.getSize("rem");
+        ((document.body.style.width = `${e.width}rem`),
+          (document.body.style.height = `${e.height}rem`));
+      }, []),
+      useMount(() => {
+        const e = o.current;
+        if (!e)
+          return void console.warn(
+            "Uncexpected to have base div as not setup in ref to calculate and invoke resize",
+          );
+        const t = new ResizeObserver(() => {
+          const t = e.scrollWidth,
+            n = e.scrollHeight;
+          if (t <= 0 || n <= 0) return;
+          (env.view.resize(t, n),
+            (document.body.style.width = `${t}px`),
+            (document.body.style.height = `${n}px`));
+          const r = window.getComputedStyle(e);
+          env.view.setSidePaddingsRem({
+            left: parseInt(r.getPropertyValue("padding-left"), 10),
+            top: parseInt(r.getPropertyValue("padding-top"), 10),
+            right: parseInt(r.getPropertyValue("padding-right"), 10),
+            bottom: parseInt(r.getPropertyValue("padding-bottom"), 10),
+          });
+        });
+        return (t.observe(e), () => t.disconnect());
+      }),
+      (0, import_jsx_runtime.jsx)("div", {
+        ...r,
+        className: (0, import_classnames.default)(
+          TooltipDecorator_module_default.base,
+          TooltipDecorator_module_default[`base__theme-${n}`],
+          t,
+        ),
+        ref: function (e) {
+          ((o.current = e), "function" == typeof a ? a(e) : a && (a.current = e));
+        },
+        children: (0, import_jsx_runtime.jsx)("div", {
+          className: TooltipDecorator_module_default.decorator,
+          children: e,
+        }),
+      })
+    );
+  }),
+  base$10 = "Textbutton_b1283086",
+  base__right = "Textbutton_base__right_78d4c03f",
+  icon$3 = "Textbutton_icon_9ba4c60",
+  icon__back = "Textbutton_icon__back_599b35e4",
+  icon__forward = "Textbutton_icon__forward_4ef35d4d",
+  icon__close = "Textbutton_icon__close_b2af8bd5",
+  icon__info = "Textbutton_icon__info_6cbc7293",
+  glow = "Textbutton_glow_1ddc70ba",
+  caption = "Textbutton_caption_4350685c",
+  caption__back = "Textbutton_caption__back_599b35e4",
+  caption__forward = "Textbutton_caption__forward_599b35e4",
+  caption__close = "Textbutton_caption__close_c29bdb5",
+  caption__info = "Textbutton_caption__info_ccd96b67",
+  goto = "Textbutton_goto_d2c81cbd",
+  base__left = "Textbutton_base__left_599b35e4",
+  shine = "Textbutton_shine_527e4656",
+  TextButton_module_default = {
+    base: base$10,
+    base__right: base__right,
+    icon: icon$3,
+    icon__back: icon__back,
+    icon__forward: icon__forward,
+    icon__close: icon__close,
+    icon__info: icon__info,
+    glow: glow,
+    caption: caption,
+    caption__back: caption__back,
+    caption__forward: caption__forward,
+    caption__close: caption__close,
+    caption__info: caption__info,
+    goto: goto,
+    base__left: base__left,
+    shine: shine,
+  },
+  TextButton = ({
+    caption: e,
+    onClick: t,
+    goto: n,
+    classNames: r,
+    onMouseEnter: a,
+    onMouseLeave: o,
+    onMouseDown: i,
+    onMouseUp: s,
+    side: l = "left",
+    type: u = "back",
+    soundHover: c = "highlight",
+    soundClick: d = "play",
+    ...f
+  }) => {
+    const p = (0, import_react.useCallback)(
+        (e) => {
+          (a?.(e), env.sound.play.sound(c));
+        },
+        [a, c],
+      ),
+      m = (0, import_react.useCallback)(
+        (e) => {
+          o?.(e);
+        },
+        [o],
+      ),
+      h = (0, import_react.useCallback)(
+        (e) => {
+          (i?.(e), env.sound.play.sound(d));
+        },
+        [i, d],
+      ),
+      g = (0, import_react.useCallback)(
+        (e) => {
+          s?.(e);
+        },
+        [s],
+      );
+    return (0, import_jsx_runtime.jsxs)("div", {
+      className: (0, import_classnames.default)(
+        TextButton_module_default.base,
+        TextButton_module_default[`base__${u}`],
+        TextButton_module_default[`base__${l}`],
+        r?.base,
+      ),
+      onMouseEnter: p,
+      onMouseLeave: m,
+      onMouseDown: h,
+      onMouseUp: g,
+      onClick: t,
+      ...f,
+      children: [
+        "info" !== u &&
+          (0, import_jsx_runtime.jsx)("div", { className: TextButton_module_default.shine }),
+        (0, import_jsx_runtime.jsx)("div", {
+          className: (0, import_classnames.default)(
+            TextButton_module_default.icon,
+            TextButton_module_default[`icon__${u}`],
+            TextButton_module_default[`icon__${l}`],
+            r?.icon,
+          ),
+          children: (0, import_jsx_runtime.jsx)("div", {
+            className: (0, import_classnames.default)(TextButton_module_default.glow, r?.glow),
+          }),
+        }),
+        (0, import_jsx_runtime.jsx)("div", {
+          className: (0, import_classnames.default)(
+            TextButton_module_default.caption,
+            TextButton_module_default[`caption__${u}`],
+            r?.caption,
+          ),
+          children: e,
+        }),
+        n &&
+          (0, import_jsx_runtime.jsx)("div", {
+            className: (0, import_classnames.default)(TextButton_module_default.goto, r?.goto),
+            children: n,
+          }),
+      ],
+    });
+  },
   InputType = { Default: "default", Search: "search", Email: "email", Password: "password" },
   InputVariant = {
     Normal: "normal",
@@ -24006,7 +24260,7 @@ function validateEmail(e) {
 function performDefaultValidation(e, t) {
   return t !== InputType.Email || validateEmail(e);
 }
-var base$11 = "Helpermessage_e43ecb4b",
+var base$9 = "Helpermessage_e43ecb4b",
   base__shown = "Helpermessage_base__shown_28b28c74",
   icon$2 = "Helpermessage_icon_85f835c3",
   message = "Helpermessage_message_f2ba82e2",
@@ -24014,7 +24268,7 @@ var base$11 = "Helpermessage_e43ecb4b",
   message__error = "Helpermessage_message__error_87d8a8a1",
   message__done = "Helpermessage_message__done_dd4f50f2",
   HelperMessage_module_default = {
-    base: base$11,
+    base: base$9,
     base__shown: base__shown,
     icon: icon$2,
     message: message,
@@ -24048,7 +24302,7 @@ var base$11 = "Helpermessage_e43ecb4b",
       ],
     });
   },
-  base$10 = "Inputcontrol_ef855555",
+  base$8 = "Inputcontrol_ef855555",
   base__focused = "Inputcontrol_base__focused_dbb7783b",
   base__alert = "Inputcontrol_base__alert_4288729",
   base__error = "Inputcontrol_base__error_b0980004",
@@ -24067,7 +24321,7 @@ var base$11 = "Helpermessage_e43ecb4b",
   icon__search = "Inputcontrol_icon__search_dc77e54f",
   clear = "Inputcontrol_clear_48eaf250",
   InputControl_module_default = {
-    base: base$10,
+    base: base$8,
     base__focused: base__focused,
     base__alert: base__alert,
     base__error: base__error,
@@ -24225,13 +24479,13 @@ var base$11 = "Helpermessage_e43ecb4b",
     });
   },
   InputControl = import_react.memo(ControlComponent),
-  base$9 = "Input_bb86d5c5",
+  base$7 = "Input_bb86d5c5",
   base__small$2 = "Input_base__small_1baff0ec",
   base__medium$1 = "Input_base__medium_8fb9a9d9",
   base__large$1 = "Input_base__large_ca84f140",
   helper = "Input_helper_7ec902d2",
   Input_module_default = {
-    base: base$9,
+    base: base$7,
     base__small: base__small$2,
     base__medium: base__medium$1,
     base__large: base__large$1,
@@ -24383,202 +24637,6 @@ var base$11 = "Helpermessage_e43ecb4b",
       ],
     });
   },
-  useMount = (e) => {
-    (0, import_react.useEffect)(e, []);
-  },
-  useUnmount = (e) => {
-    (0, import_react.useEffect)(() => e, []);
-  },
-  NO_RAF_ID = 0;
-function useSkipFrame() {
-  const e = (0, import_react.useRef)(NO_RAF_ID);
-  return (
-    useUnmount(() => {
-      window.cancelAnimationFrame(e.current);
-    }),
-    (0, import_react.useMemo)(
-      () => ({
-        run: (t) => {
-          (window.cancelAnimationFrame(e.current),
-            (e.current = window.requestAnimationFrame(() => {
-              e.current = window.requestAnimationFrame(() => {
-                ((e.current = NO_RAF_ID), t());
-              });
-            })));
-        },
-        clear: () => {
-          (window.cancelAnimationFrame(e.current), (e.current = NO_RAF_ID));
-        },
-        get isRunning() {
-          return e.current !== NO_RAF_ID;
-        },
-      }),
-      [],
-    )
-  );
-}
-var makeCancelable = (e) => {
-    let t = !1;
-    return {
-      promise: new Promise((n, r) => {
-        e.then((e) => !t && n(e)).catch((e) => !t && r(e));
-      }),
-      cancel() {
-        t = !0;
-      },
-    };
-  },
-  base$8 = "Popoverdecorator_a558c74b",
-  decorator$1 = "Popoverdecorator_decorator_79bd913c",
-  arrow = "Popoverdecorator_arrow_f2e5d047",
-  arrow__bottom = "Popoverdecorator_arrow__bottom_7d41b48a",
-  arrow__top = "Popoverdecorator_arrow__top_993c5ad7",
-  arrow__left = "Popoverdecorator_arrow__left_bde08974",
-  arrow__right = "Popoverdecorator_arrow__right_585d6247",
-  closeBtn = "Popoverdecorator_closeBtn_eaee89c3",
-  content$2 = "Popoverdecorator_content_1624656c",
-  PopoverDecorator_module_default = {
-    base: base$8,
-    decorator: decorator$1,
-    arrow: arrow,
-    arrow__bottom: arrow__bottom,
-    arrow__top: arrow__top,
-    arrow__left: arrow__left,
-    arrow__right: arrow__right,
-    closeBtn: closeBtn,
-    content: content$2,
-  },
-  PopoverDirections = (function (e) {
-    return (
-      (e[(e.Left = 0)] = "Left"),
-      (e[(e.Right = 1)] = "Right"),
-      (e[(e.Top = 2)] = "Top"),
-      (e[(e.Bottom = 3)] = "Bottom"),
-      e
-    );
-  })(PopoverDirections || {}),
-  ARROW_DIR_POSTFIXES = ["__left", "__right", "__top", "__bottom"],
-  BORDER_TRANSPARENT_SIZE = 58,
-  PopoverDecorator = (
-    {
-      children: e,
-      disableAutoSizeUpdate: t,
-      onOutsideClick: n,
-      className: r,
-      customStyles: a = {},
-    },
-    o,
-  ) => {
-    const i = (0, import_react.useRef)(null),
-      s = (0, import_react.useRef)(null),
-      l = (0, import_react.useRef)(null),
-      [u, c] = (0, import_react.useState)(window.decorator && window.decorator.directionType),
-      d = (0, import_react.useCallback)(() => {
-        (Sound.playClick(), env.view.sendEvent.close());
-      }, []),
-      f = (0, import_react.useCallback)(() => {
-        Sound.playHighlight();
-      }, []),
-      p = (0, import_classnames.default)(
-        PopoverDecorator_module_default.arrow,
-        PopoverDecorator_module_default[`arrow${ARROW_DIR_POSTFIXES[u]}`],
-      );
-    useMount(
-      () => (
-        env.client.events.mouse.enableOutside(),
-        env.client.events.mouse.down(([, e]) => {
-          "outside" === e && (n ? n() : env.view.sendEvent.close("popover"));
-        })
-      ),
-    );
-    const m = (0, import_react.useCallback)(
-        (e) => {
-          let t = e.target;
-          do {
-            if (t === i.current || t === l.current) return;
-            t = t.parentNode;
-          } while (t);
-          const r = window.decorator;
-          if (void 0 !== window.decorator) {
-            const e = env.client.getMouseGlobalPosition(),
-              t = ![r.boundX, r.boundY, r.boundWidth, r.boundHeight].includes(void 0),
-              n =
-                e.x < r.boundX ||
-                e.x > r.boundX + r.boundWidth ||
-                e.y > r.boundY + r.boundHeight ||
-                e.y < r.boundY;
-            if (t && !n) return;
-          }
-          n ? n() : env.view.sendEvent.close("popover");
-        },
-        [i, l, n],
-      ),
-      h = (0, import_react.useCallback)(() => {
-        c(window.decorator.directionType);
-      }, []),
-      g = useSkipFrame(),
-      b = (0, import_react.useCallback)(() => {
-        const e = s.current;
-        if (e)
-          return (
-            env.view.freezeTextureBeforeResize(),
-            g.run(() => {
-              const t = e.scrollWidth,
-                n = e.scrollHeight;
-              (env.view.resize(t, n), h());
-            })
-          );
-      }, [g, h]);
-    return (
-      (0, import_react.useImperativeHandle)(
-        o,
-        () => ({ updateSize: b, updateDirection: h, elementRef: s }),
-        [b, h],
-      ),
-      useMount(() => {
-        env.view.setInputPaddingsRem(58);
-      }),
-      (0, import_react.useEffect)(() => {
-        document.addEventListener("mousedown", m, { capture: !0 });
-        const e = makeCancelable(onLayoutReady());
-        return (
-          !t && e.promise.then(() => b()),
-          () => {
-            (e.cancel(), document.removeEventListener("mousedown", m));
-          }
-        );
-      }, [b, m, t]),
-      (0, import_jsx_runtime.jsx)("div", {
-        className: (0, import_classnames.default)(PopoverDecorator_module_default.base, r),
-        ref: s,
-        children: (0, import_jsx_runtime.jsxs)("div", {
-          className: PopoverDecorator_module_default.decorator,
-          children: [
-            (0, import_jsx_runtime.jsxs)("div", {
-              className: PopoverDecorator_module_default.content,
-              ref: i,
-              children: [
-                e,
-                window.decorator &&
-                  window.decorator.isCloseBtnVisible &&
-                  (0, import_jsx_runtime.jsx)(SimpleTooltip, {
-                    body: R.strings.dialogs.common.error.cancel(),
-                    children: (0, import_jsx_runtime.jsx)("div", {
-                      className: PopoverDecorator_module_default.closeBtn,
-                      onClick: d,
-                      onMouseEnter: f,
-                      ref: l,
-                    }),
-                  }),
-              ],
-            }),
-            (0, import_jsx_runtime.jsx)("div", { className: p, style: a.arrow }),
-          ],
-        }),
-      })
-    );
-  },
-  PopoverDecoratorForwarded = (0, import_react.forwardRef)(PopoverDecorator),
   Popover = ({
     contentId: e,
     decoratorId: t,
@@ -24890,7 +24948,7 @@ var Direction = (function (e) {
     forceTriggerMouseMove: env.view.forceTriggerMouseMove,
   },
   useHorizontalScrollApi = createApiHook(DEFAULT_HORIZONTAL_API_CONTEXT),
-  base$7 = "Horizontalbar_bdf22414",
+  base$6 = "Horizontalbar_bdf22414",
   base__active$1 = "Horizontalbar_base__active_5a3d92a0",
   leftButton = "Horizontalbar_leftButton_ba80ec4f",
   rightButton = "Horizontalbar_rightButton_847c1c78",
@@ -24898,7 +24956,7 @@ var Direction = (function (e) {
   thumb$1 = "Horizontalbar_thumb_9d4dd30f",
   rail$1 = "Horizontalbar_rail_b8667e3c",
   HorizontalBar_module_default = {
-    base: base$7,
+    base: base$6,
     base__active: base__active$1,
     leftButton: leftButton,
     rightButton: rightButton,
@@ -25042,7 +25100,7 @@ var Direction = (function (e) {
       [g],
     );
     const b = (e) => {
-      e.target.classList.contains(DISABLE_CLASS$1) || playSound("highlight");
+      e.target.classList.contains(DISABLE_CLASS$1) || playSound$1("highlight");
     };
     return (0, import_jsx_runtime.jsxs)("div", {
       className: (0, import_classnames.default)(HorizontalBar_module_default.base, t.base),
@@ -25057,7 +25115,7 @@ var Direction = (function (e) {
           onMouseDown: (e) => {
             e.target.classList.contains(DISABLE_CLASS$1) ||
               e.button !== MOUSE_BUTTON_LEFT$1 ||
-              (playSound("play"), h(Direction.Next));
+              (playSound$1("play"), h(Direction.Next));
           },
           onMouseUp: g,
           ref: o,
@@ -25069,7 +25127,7 @@ var Direction = (function (e) {
             const r = l.current;
             r &&
               t.button === MOUSE_BUTTON_LEFT$1 &&
-              (playSound("play"),
+              (playSound$1("play"),
               t.target === r
                 ? f({ pending: !0, offset: t.screenX - r.getBoundingClientRect().x })
                 : ((t) => {
@@ -25103,7 +25161,7 @@ var Direction = (function (e) {
           onMouseDown: (e) => {
             e.target.classList.contains(DISABLE_CLASS$1) ||
               e.button !== MOUSE_BUTTON_LEFT$1 ||
-              (playSound("play"), h(Direction.Prev));
+              (playSound$1("play"), h(Direction.Prev));
           },
           onMouseUp: g,
           ref: i,
@@ -25113,11 +25171,11 @@ var Direction = (function (e) {
     });
   },
   Bar$1 = (0, import_react.memo)(BarFC$1),
-  base$6 = "Horizontalscroll_f316f2c6",
+  base$5 = "Horizontalscroll_f316f2c6",
   wrapper = "Horizontalscroll_wrapper_a8daa0f5",
   defaultScrollArea = "Horizontalscroll_defaultScrollArea_a99fc00c",
   HorizontalScroll_module_default = {
-    base: base$6,
+    base: base$5,
     wrapper: wrapper,
     defaultScrollArea: defaultScrollArea,
   },
@@ -25206,7 +25264,7 @@ var DEFAULT_VERTICAL_API_CONTEXT = {
     getDirection: (e) => (e.deltaY > 1 ? Direction.Next : Direction.Prev),
   },
   useVerticalScrollApi = createApiHook(DEFAULT_VERTICAL_API_CONTEXT),
-  base$5 = "Verticalbar_89dc020b",
+  base$4 = "Verticalbar_89dc020b",
   base__active = "Verticalbar_base__active_1e0d5e44",
   topButton = "Verticalbar_topButton_1ce852b9",
   bottomButton = "Verticalbar_bottomButton_bc76d779",
@@ -25214,7 +25272,7 @@ var DEFAULT_VERTICAL_API_CONTEXT = {
   thumb = "Verticalbar_thumb_264988ce",
   rail = "Verticalbar_rail_85a58f07",
   VerticalBar_module_default = {
-    base: base$5,
+    base: base$4,
     base__active: base__active,
     topButton: topButton,
     bottomButton: bottomButton,
@@ -25363,7 +25421,7 @@ var DEFAULT_VERTICAL_API_CONTEXT = {
       [b],
     );
     const v = (e) => {
-      e.target.classList.contains(DISABLE_CLASS) || playSound("highlight");
+      e.target.classList.contains(DISABLE_CLASS) || playSound$1("highlight");
     };
     return (0, import_jsx_runtime.jsxs)("div", {
       className: (0, import_classnames.default)(VerticalBar_module_default.base, t.base),
@@ -25378,7 +25436,7 @@ var DEFAULT_VERTICAL_API_CONTEXT = {
           onMouseDown: (e) => {
             e.target.classList.contains(DISABLE_CLASS) ||
               e.button !== MOUSE_BUTTON_LEFT ||
-              (playSound("play"), g(Direction.Next));
+              (playSound$1("play"), g(Direction.Next));
           },
           ref: o,
           onMouseEnter: v,
@@ -25390,7 +25448,7 @@ var DEFAULT_VERTICAL_API_CONTEXT = {
             var a;
             r &&
               t.button === MOUSE_BUTTON_LEFT &&
-              (playSound("play"),
+              (playSound$1("play"),
               t.target === r
                 ? f({ pending: !0, offset: t.screenY - r.getBoundingClientRect().y })
                 : ((a = t.screenY > r.getBoundingClientRect().y ? Direction.Prev : Direction.Next),
@@ -25422,7 +25480,7 @@ var DEFAULT_VERTICAL_API_CONTEXT = {
           onMouseDown: (e) => {
             e.target.classList.contains(DISABLE_CLASS) ||
               e.button !== MOUSE_BUTTON_LEFT ||
-              (playSound("play"), g(Direction.Prev));
+              (playSound$1("play"), g(Direction.Prev));
           },
           onMouseUp: b,
           ref: i,
@@ -25531,7 +25589,7 @@ var Scroll = { Vertical: VerticalScroll_exports, Horizontal: HorizontalScroll_ex
   StockBackgroundName = (function (e) {
     return ((e.Red = "RedActionBG"), (e.Blue = "BlueActionBG"), e);
   })({}),
-  base$4 = "Currency_37b937ed",
+  base$3 = "Currency_37b937ed",
   icon = "Currency_icon_7e0ceeb1",
   base__small$1 = "Currency_base__small_3c6cfaf0",
   base__big = "Currency_base__big_3c6cfaf0",
@@ -25551,7 +25609,7 @@ var Scroll = { Vertical: VerticalScroll_exports, Horizontal: HorizontalScroll_ex
   stock__interactive = "Currency_stock__interactive_ff7f7510",
   stockBackground = "Currency_stockBackground_aab4a285",
   Currency_module_default = {
-    base: base$4,
+    base: base$3,
     icon: icon,
     base__small: base__small$1,
     base__big: base__big,
@@ -29832,11 +29890,11 @@ function isReactComponent(e) {
 var themes = { primary: "primary", secondary: "secondary", custom: "custom" },
   sizes$1 = { extraSmall: "extraSmall", small: "small", medium: "medium", large: "large" },
   falsyToString = (e) => ("boolean" == typeof e ? `${e}` : 0 === e ? "0" : e),
-  cx$2 = clsx,
+  cx$1 = clsx,
   cva = (e, t) => (n) => {
     var r;
     if (null == (null == t ? void 0 : t.variants))
-      return cx$2(e, null == n ? void 0 : n.class, null == n ? void 0 : n.className);
+      return cx$1(e, null == n ? void 0 : n.class, null == n ? void 0 : n.className);
     const { variants: a, defaultVariants: o } = t,
       i = Object.keys(a).map((e) => {
         const t = null == n ? void 0 : n[e],
@@ -29851,7 +29909,7 @@ var themes = { primary: "primary", secondary: "secondary", custom: "custom" },
           let [n, r] = t;
           return (void 0 === r || (e[n] = r), e);
         }, {});
-    return cx$2(
+    return cx$1(
       e,
       i,
       null == t || null === (r = t.compoundVariants) || void 0 === r
@@ -29902,8 +29960,8 @@ function cleanProps(e, t) {
   for (const r of e) delete n[r];
   return n;
 }
-var base$3 = "HeadlessButton_df8536fc",
-  headless_button_module_default = { base: base$3 },
+var base$2 = "HeadlessButton_df8536fc",
+  headless_button_module_default = { base: base$2 },
   HeadlessButtonBase = defineStyledComponent("Button", {
     element: "button",
     className: headless_button_module_default.base,
@@ -29936,7 +29994,7 @@ var base$3 = "HeadlessButton_df8536fc",
   background = "Button_background_98ebcfb8",
   border = "Button_border_7e6390d7",
   overlay = "Button_overlay_174632c8",
-  base$2 = "Button_70871946",
+  base$1 = "Button_70871946",
   base__enabled = "Button_base__enabled_96634d40",
   base__disabled = "Button_base__disabled_b713e04a",
   content = "Button_content_298de63f",
@@ -29945,7 +30003,7 @@ var base$3 = "HeadlessButton_df8536fc",
     background: background,
     border: border,
     overlay: overlay,
-    base: base$2,
+    base: base$1,
     base__enabled: base__enabled,
     base__disabled: base__disabled,
     "base__size-extraSmall": "Button_base__size-extraSmall_d0cdb5ed",
@@ -30009,14 +30067,14 @@ var base$3 = "HeadlessButton_df8536fc",
     });
   });
 ((Button.themes = themes), (Button.sizes = sizes$1));
-var base$1 = "CloseButton_7488a1b8",
+var base = "CloseButton_7488a1b8",
   base__medium = "CloseButton_base__medium_97d04067",
   base__small = "CloseButton_base__small_c1b29bae",
   base__extraSmall = "CloseButton_base__extraSmall_f52764c1",
   base__x96x96 = "CloseButton_base__x96x96_8157b84d",
   base__x32x32 = "CloseButton_base__x32x32_6466ea31",
   close_button_module_default = {
-    base: base$1,
+    base: base,
     base__medium: base__medium,
     base__small: base__small,
     base__extraSmall: base__extraSmall,
@@ -30052,133 +30110,76 @@ function CloseButton({
   });
 }
 CloseButton.size = sizes;
-var base = "Tooltipdecorator_ea72f443",
-  decorator = "Tooltipdecorator_decorator_3580e101",
-  TooltipDecorator_module_default = {
-    base: base,
-    "base__theme-default": "Tooltipdecorator_base__theme-default_a254689f",
-    decorator: decorator,
-  },
-  TooltipDecorator = import_react.forwardRef(function (
-    { children: e, className: t, theme: n = "default", ...r },
-    a,
-  ) {
-    const o = import_react.useRef(null);
-    return (
-      (0, import_react.useLayoutEffect)(() => {
-        const e = env.client.getSize("rem");
-        ((document.body.style.width = `${e.width}rem`),
-          (document.body.style.height = `${e.height}rem`));
-      }, []),
-      useMount(() => {
-        const e = o.current;
-        if (!e)
-          return void console.warn(
-            "Uncexpected to have base div as not setup in ref to calculate and invoke resize",
-          );
-        const t = new ResizeObserver(() => {
-          const t = e.scrollWidth,
-            n = e.scrollHeight;
-          (env.view.resize(t, n),
-            (document.body.style.width = `${t}px`),
-            (document.body.style.height = `${n}px`));
-          const r = window.getComputedStyle(e);
-          env.view.setSidePaddingsRem({
-            left: parseInt(r.getPropertyValue("padding-left"), 10),
-            top: parseInt(r.getPropertyValue("padding-top"), 10),
-            right: parseInt(r.getPropertyValue("padding-right"), 10),
-            bottom: parseInt(r.getPropertyValue("padding-bottom"), 10),
-          });
-        });
-        return (t.observe(e), t.disconnect);
-      }),
-      (0, import_jsx_runtime.jsx)("div", {
-        ...r,
-        className: (0, import_classnames.default)(
-          TooltipDecorator_module_default.base,
-          TooltipDecorator_module_default[`base__theme-${n}`],
-          t,
-        ),
-        ref: function (e) {
-          ((o.current = e), "function" == typeof a ? a(e) : a && (a.current = e));
-        },
-        children: (0, import_jsx_runtime.jsx)("div", {
-          className: TooltipDecorator_module_default.decorator,
-          children: e,
-        }),
-      })
-    );
-  });
 export {
   breakpoints as $,
-  getRewardValueType as A,
+  PopoverDecoratorForwarded as A,
   UIProvider as B,
-  DynamicTooltipWrapper as C,
-  getOverlay as D,
-  getFormattedValue as E,
-  ButtonSize as F,
+  getRewardTooltipConfig as C,
+  DynamicTooltipWrapper as D,
+  ImageSize as E,
+  CButton_module_default as F,
   animated as G,
   computedFn as H,
-  ButtonType as I,
+  ButtonSize as I,
   useCloseOnEsc as J,
   useSpring as K,
-  TextButton as L,
-  ImageSize as M,
-  CButton as N,
-  getRewardImage as O,
-  CButton_module_default as P,
+  ButtonType as L,
+  SimpleTooltip as M,
+  Tooltip as N,
+  FormatString as O,
+  CButton as P,
   MediaSize as Q,
-  observer as R,
-  FormatText as S,
-  Tooltip as T,
+  require_classnames as R,
+  getRewardImage as S,
+  BonusNames as T,
   initializeModelWithContext as U,
   runView as V,
   useSkipFrame$1 as W,
   useMedia as X,
   useAdaptive as Y,
   require_jsx_runtime as Z,
-  PopoverDirections as _,
+  TextButton as _,
   resources as _t,
-  isReactComponent as a,
+  useLoadPlugin as a,
   reaction as at,
-  Reward as b,
-  injectGFPlugins as c,
+  getFormattedValue as b,
+  Currency as c,
   get$1 as ct,
-  CurrencyType as d,
+  StockBackgroundName as d,
   identity as dt,
   breakpointsByType as et,
-  StockBackgroundName as f,
+  Scroll as f,
   noop$2 as ft,
-  PopoverDecoratorForwarded as g,
+  InputType as g,
   require_react as gt,
-  Popover as h,
+  Input as h,
   normalizeResource as ht,
-  sizes$1 as i,
+  isReactComponent as i,
   observable$1 as it,
-  BonusNames as j,
-  getRewardTooltipConfig as k,
-  Currency as l,
+  PopoverDirections as j,
+  FormatText as k,
+  CurrencySize as l,
   map as lt,
-  useVerticalScrollApi as m,
+  Popover as m,
   playSound$2 as mt,
-  CloseButton as n,
+  Button as n,
   createLayoutReadyInEffect$1 as nt,
-  useLoadPlugin as o,
+  Image$1 as o,
   filter as ot,
-  Scroll as p,
+  useVerticalScrollApi as p,
   pxToRem$1 as pt,
   useCallbackOnEsc as q,
-  Button as r,
+  sizes$1 as r,
   action as rt,
-  Image$1 as s,
+  injectGFPlugins as s,
   findIndex$1 as st,
-  TooltipDecorator as t,
+  CloseButton as t,
   toRoman as tt,
-  CurrencySize as u,
+  CurrencyType as u,
   constFalse as ut,
-  Input as v,
-  SimpleTooltip as w,
-  FormatString as x,
-  InputType as y,
-  require_classnames as z,
+  TooltipDecorator as v,
+  getRewardValueType as w,
+  getOverlay as x,
+  Reward as y,
+  observer as z,
 };

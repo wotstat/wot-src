@@ -115,26 +115,26 @@
 						<container>flags</container>
 						<color>
 							<default>
-								<fillColor>0xff4646</fillColor>
-								<fillAlpha>0.25</fillAlpha>
+								<fillColor>0x820000</fillColor>
+								<fillAlpha>0.65</fillAlpha>
 								<fillBlendMode>multiply</fillBlendMode>
 								<outlineColor>0xff7267</outlineColor>
 								<outlineAlpha>0.45</outlineAlpha>
 								<outlineBlendMode>normal</outlineBlendMode>
 								<lineThickness>0.85</lineThickness>
-								<useGradient>true</useGradient>
-								<gradientColor>0x3e0f0f</gradientColor>
+								<useGradient>false</useGradient>
+								<gradientColor>0x2E0707</gradientColor>
 								<gradientAlpha>1.0</gradientAlpha>
 							</default>
 							<colorBlind>
 								<fillColor>0x685fff</fillColor>
-								<fillAlpha>0.4</fillAlpha>
+								<fillAlpha>0.85</fillAlpha>
 								<fillBlendMode>multiply</fillBlendMode>
 								<outlineColor>0xb1acff</outlineColor>
 								<outlineAlpha>0.6</outlineAlpha>
 								<outlineBlendMode>normal</outlineBlendMode>
 								<lineThickness>0.85</lineThickness>
-								<useGradient>true</useGradient>
+								<useGradient>false</useGradient>
 								<gradientColor>0x2e2a78</gradientColor>
 								<gradientAlpha>1.0</gradientAlpha>
 							</colorBlind>

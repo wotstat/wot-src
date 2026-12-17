@@ -23,6 +23,7 @@ class ChallengesShieldUsedNotification(NotificationBase):
         data = self._getPayload()
         with self.viewModel as tx:
             tx.setIsPopUp(self._isPopUp)
+            tx.setChallengeID(data.get(b'challengeID', 0))
             tx.setAttempts(data.get(b'attempts', 0))
             tx.setMissionID(data.get(b'missionID', b''))
         return

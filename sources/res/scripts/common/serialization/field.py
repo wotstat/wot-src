@@ -10,8 +10,8 @@ def intField(default=0, nonXml=False):
     return FieldType(FieldTypes.VARINT, default, FieldFlags.NON_XML if nonXml else FieldFlags.NONE)
 
 
-def strField(default=b''):
-    return FieldType(FieldTypes.STRING, default, FieldFlags.NONE)
+def strField(default=b'', nonXml=False):
+    return FieldType(FieldTypes.STRING, default, FieldFlags.NON_XML if nonXml else FieldFlags.NONE)
 
 
 def xmlOnlyIntField(default=0):

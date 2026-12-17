@@ -8796,7 +8796,7 @@ var require_react_production = __commonJSMin((e) => {
                             if (0 < e) return t / e / 1e6;
                           }
                           return navigator.connection &&
-                            ((e = navigator.connection.downlink), "number" == typeof e)
+                            "number" == typeof (e = navigator.connection.downlink)
                             ? e
                             : 5;
                         })());
@@ -21941,6 +21941,1297 @@ async function runView(
       ),
     r && (initExternalPaddings$1(t), enableFullScreenModeSupported$1()));
 }
+var require_classnames = __commonJSMin((e, t) => {
+    !(function () {
+      var e = {}.hasOwnProperty;
+      function n() {
+        for (var e = "", t = 0; t < arguments.length; t++) {
+          var n = arguments[t];
+          n && (e = a(e, r(n)));
+        }
+        return e;
+      }
+      function r(t) {
+        if ("string" == typeof t || "number" == typeof t) return t;
+        if ("object" != typeof t) return "";
+        if (Array.isArray(t)) return n.apply(null, t);
+        if (
+          t.toString !== Object.prototype.toString &&
+          !t.toString.toString().includes("[native code]")
+        )
+          return t.toString();
+        var r = "";
+        for (var o in t) e.call(t, o) && t[o] && (r = a(r, o));
+        return r;
+      }
+      function a(e, t) {
+        return t ? (e ? e + " " + t : e + t) : e;
+      }
+      void 0 !== t && t.exports
+        ? ((n.default = n), (t.exports = n))
+        : "function" == typeof define && "object" == typeof define.amd && define.amd
+          ? define("classnames", [], function () {
+              return n;
+            })
+          : (window.classNames = n);
+    })();
+  }),
+  import_classnames = __toESM(require_classnames()),
+  unicodeBlocks = [
+    0, 128, 256, 384, 592, 688, 768, 880, 1024, 1280, 1328, 1424, 1536, 1792, 1872, 1920, 1984,
+    2048, 2112, 2144, 2208, 2304, 2432, 2560, 2688, 2816, 2944, 3072, 3200, 3328, 3456, 3584, 3712,
+    3840, 4096, 4256, 4352, 4608, 4992, 5024, 5120, 5760, 5792, 5888, 5920, 5952, 5984, 6016, 6144,
+    6320, 6400, 6480, 6528, 6624, 6656, 6688, 6832, 6912, 7040, 7104, 7168, 7248, 7296, 7312, 7360,
+    7376, 7424, 7552, 7616, 7680, 7936, 8192, 8304, 8352, 8400, 8448, 8528, 8592, 8704, 8960, 9216,
+    9280, 9312, 9472, 9600, 9632, 9728, 9984, 10176, 10224, 10240, 10496, 10624, 10752, 11008,
+    11264, 11360, 11392, 11520, 11568, 11648, 11744, 11776, 11904, 12032, 12272, 12288, 12352,
+    12448, 12544, 12592, 12688, 12704, 12736, 12784, 12800, 13056, 13312, 19904, 19968, 40960,
+    42128, 42192, 42240, 42560, 42656, 42752, 42784, 43008, 43056, 43072, 43136, 43232, 43264,
+    43312, 43360, 43392, 43488, 43520, 43616, 43648, 43744, 43776, 43824, 43888, 43968, 44032,
+    55216, 55296, 56192, 56320, 57344, 63744, 64256, 64336, 65024, 65040, 65056, 65072, 65104,
+    65136, 65280, 65520, 65536, 65664, 65792, 65856, 65936, 66e3, 66176, 66208, 66272, 66304, 66352,
+    66384, 66432, 66464, 66560, 66640, 66688, 66736, 66816, 66864, 67072, 67584, 67648, 67680,
+    67712, 67808, 67840, 67872, 67968, 68e3, 68096, 68192, 68224, 68288, 68352, 68416, 68448, 68480,
+    68608, 68736, 68864, 69216, 69248, 69376, 69424, 69552, 69600, 69632, 69760, 69840, 69888,
+    69968, 70016, 70112, 70144, 70272, 70320, 70400, 70656, 70784, 71040, 71168, 71264, 71296,
+    71424, 71680, 71840, 71936, 72096, 72192, 72272, 72384, 72704, 72816, 72960, 73056, 73440,
+    73648, 73664, 73728, 74752, 74880, 77824, 78896, 82944, 92160, 92736, 92880, 92928, 93760,
+    93952, 94176, 94208, 100352, 101120, 101632, 110592, 110848, 110896, 110960, 113664, 113824,
+    118784, 119040, 119296, 119520, 119552, 119648, 119808, 120832, 122880, 123136, 123584, 124928,
+    125184, 126064, 126208, 126464, 126976, 127024, 127136, 127232, 127488, 127744, 128512, 128592,
+    128640, 128768, 128896, 129024, 129280, 129536, 129648, 129792, 131072, 173824, 177984, 178208,
+    183984, 194560, 196608, 917504, 917760, 983040, 1048576,
+  ],
+  model = {
+    "BB2:108120": 1817,
+    "BP2:OO": 790,
+    "UB3:107": 714,
+    "UP3:B": -1495,
+    "TQ2:O108108108": -194,
+    "TB3:108108108": 562,
+    "UB4:108": -2271,
+    "UB3:108": 169,
+    "BQ1:O108108": -263,
+    "BB1:108107": 307,
+    "UB4:107": -1743,
+    "TB4:108108108": 306,
+    "UB3:109": -456,
+    "TB3:108109109": 1577,
+    "UP1:U": 251,
+    "UW3:に": 1629,
+    "BB2:109109": -2151,
+    "UW3:は": 2029,
+    "UW3:が": 2055,
+    "UB3:120": -213,
+    "UW4:こ": 1449,
+    "BQ3:O108107": 187,
+    "UB5:107": -851,
+    "UW4:お": 3275,
+    "UW3:と": 1059,
+    "BQ2:O120120": -379,
+    "BB3:108120": -298,
+    "UW3:の": 1199,
+    "UW4:て": -1379,
+    "UW3:し": -827,
+    "TB1:120120120": -242,
+    "BB3:108108": 849,
+    "TB2:108108107": -145,
+    "BQ1:B120120": 365,
+    "UW3:を": 2925,
+    "BB3:120108": 255,
+    "UW4:「": 3298,
+    "BB2:162162": -1613,
+    "UW4:あ": 1188,
+    "UW4:、": -3540,
+    "UW4:。": -1602,
+    "UW3:、": 2324,
+    "TB1:108120108": -243,
+    "UW3:も": 1399,
+    "UW4:の": -960,
+    "BQ1:O120120": -120,
+    "UW5:っ": 772,
+    "UW3:っ": -1870,
+    "TB2:108108108": -114,
+    "UB2:108": 97,
+    "TB1:108108108": -91,
+    "TB3:108120108": -250,
+    "UW5:で": -1030,
+    "UQ2:O120": -110,
+    "UB5:108": -66,
+    "UW4:い": 380,
+    "UB4:162": -257,
+    "UQ3:B108": -1112,
+    "UW4:そ": 1036,
+    "BB2:107999": 3411,
+    "UW5:う": 211,
+    "BQ2:B108120": -221,
+    "UW4:で": -924,
+    "UW4:る": -1805,
+    "TQ2:B108108108": -269,
+    "UW5:な": -645,
+    "BW3:もの": 2676,
+    "BB2:120120": -420,
+    "TQ2:B120108120": -336,
+    "BB3:107999": -1305,
+    "UW3:る": 756,
+    "UW4:っ": -1536,
+    "UP2:U": 113,
+    "UB6:107": -76,
+    "BB2:162999": 2668,
+    "UB1:162": -208,
+    "UW6:う": -420,
+    "BQ2:O107108": -896,
+    "UW5:き": 664,
+    "UW4:に": -1407,
+    "UW5:し": -357,
+    "UP1:B": -101,
+    "BB1:108108": -77,
+    "UQ3:B120": 626,
+    "BW2:とい": 691,
+    "UW5:に": -569,
+    "BB2:120999": 2291,
+    "UW4:は": -608,
+    "TQ1:O108108108": -281,
+    "UB1:108": 192,
+    "UQ1:O108": -86,
+    "UW5:が": -626,
+    "UW4:ら": -1582,
+    "TQ2:O120108108": -128,
+    "UQ3:O162": 222,
+    "UW3:れ": -759,
+    "TB3:120120120": -151,
+    "BB3:162999": -1821,
+    "BW3:とこ": 1286,
+    "UW5:は": -560,
+    "UW5:ん": 676,
+    "UW4:れ": -1489,
+    "BB1:162162": -251,
+    "UW3:う": 464,
+    "UW5:す": -771,
+    "UW3:く": 821,
+    "UW4:・": -2383,
+    "UW4:が": -678,
+    "UW6:に": 92,
+    "TQ1:O108120108": -410,
+    "UP2:O": -53,
+    "UW5:く": 411,
+    "UW2:の": 218,
+    "UW3:ま": -959,
+    "UW3:，": 1843,
+    "UW3:ら": 324,
+    "UP3:O": 121,
+    "TB4:120108108": 90,
+    "UB4:120": -421,
+    "BB2:108108": -92,
+    "UW3:で": 756,
+    "UW3:た": 484,
+    "BW3:とい": -1444,
+    "UW3:り": -223,
+    "UW4:ほ": 1294,
+    "TB1:120120108": 125,
+    "UW6:。": -99,
+    "BW3:いう": 861,
+    "UW3:き": -536,
+    "BW3:いい": 767,
+    "UW4:や": 650,
+    "UW6:た": -284,
+    "UW4:だ": -569,
+    "BW1:から": 816,
+    "TB2:109109109": -543,
+    "UW5:も": -405,
+    "UW3:今": 1340,
+    "UW5:あ": -618,
+    "UW3:］": 825,
+    "UW2:一": 760,
+    "BW1:いう": 298,
+    "UW5:を": -622,
+    "UW5:・": -668,
+    "TB1:120108120": -97,
+    "UW5:め": 308,
+    "UW4:，": -2523,
+    "BW2:であ": -1719,
+    "BW3:ちょ": 1343,
+    "UW1:と": 119,
+    "UB2:120": 38,
+    "TB3:108120120": 322,
+    "UW4:ど": 522,
+    "BQ3:O162162": -248,
+    "UW1:そ": 204,
+    "BW3:して": 220,
+    "BW2:てい": -522,
+    "UW4:つ": 682,
+    "BB1:162120": 397,
+    "UW2:と": -94,
+    "UW2:で": -227,
+    "UW5:と": -476,
+    "UW4:ん": -649,
+    "UW4:り": -690,
+    "BB2:109999": 1320,
+    "UW3:だ": -257,
+    "UW4:出": -72,
+    "UW4:を": -1092,
+    "UW2:っ": 55,
+    "BW2:ない": -1335,
+    "BW3:とき": 1220,
+    "TQ3:O162162162": -324,
+    "UB4:072": -103,
+    "BB2:108999": 1504,
+    "UW3:ち": -780,
+    "UW4:ご": 1047,
+    "UW5:つ": 584,
+    "UW3:間": 905,
+    "TB3:108162162": 317,
+    "UW5:れ": 265,
+    "UW4:！": -1144,
+    "UW5:来": -31,
+    "UW6:っ": 222,
+    "BB2:108072": -977,
+    "TB4:108108120": 84,
+    "UW3:ん": -302,
+    "UW2:て": -213,
+    "BW3:よう": -892,
+    "UW4:わ": 430,
+    "TB2:108120108": -413,
+    "UW3:人": 945,
+    "BW3:ため": 1073,
+    "BW3:出来": -1035,
+    "UW2:ん": 223,
+    "UW6:の": -137,
+    "BQ4:O108108": -136,
+    "UW3:て": 445,
+    "UB4:109": -440,
+    "UW5:の": -519,
+    "BW1:とが": -1211,
+    "UW1:な": -300,
+    "TB1:120108108": -188,
+    "UW4:す": 366,
+    "TW2:気に入": -1623,
+    "TW3:ている": -761,
+    "TQ3:O107120120": 60,
+    "BW1:では": -648,
+    "UW2:る": -273,
+    "UW3:か": 439,
+    "UW4:１": 304,
+    "UW1:に": -146,
+    "UW6:り": 273,
+    "BW2:てお": -1727,
+    "TQ2:O108120108": -160,
+    "UW5:こ": 104,
+    "TQ2:O109109109": -279,
+    "BQ4:U120120": -303,
+    "UW1:で": -124,
+    "BB2:107162": -766,
+    "UW3:い": 166,
+    "BW2:とし": 540,
+    "UW2:ま": 340,
+    "BB2:108162": 338,
+    "UW4:け": -819,
+    "TB4:109109109": 423,
+    "TB4:162162162": 297,
+    "UB5:162": -311,
+    "UW1:い": -104,
+    "UW2:毎": 867,
+    "UW2:そ": -298,
+    "TQ1:B108120120": -172,
+    "BW1:ない": 238,
+    "UW4:前": -559,
+    "UW4:］": -1127,
+    "TW4:くらい": 835,
+    "UW3:ば": 464,
+    "TW1:という": 264,
+    "UW4:ー": -655,
+    "UW3:中": 764,
+    "UW4:…": -669,
+    "UW4:ひ": 1182,
+    "UW3:・": 567,
+    "UW3:「": -514,
+    "BW2:です": -1109,
+    "BW3:なっ": -546,
+    "BQ2:O108108": -40,
+    "UW6:を": 84,
+    "UB6:109": -136,
+    "UW5:だ": -217,
+    "BW3:から": -702,
+    "UW3:日": 398,
+    "BW3:その": 1208,
+    "BB2:120162": 170,
+    "UW3:け": -354,
+    "BW3:こと": 522,
+    "TW3:と言っ": -1204,
+    "UB5:120": 60,
+    "UW5:え": 181,
+    "TB1:108107108": -673,
+    "BW3:かけ": 1145,
+    "UW5:イ": 666,
+    "UB4:087": -877,
+    "UW3:後": 1076,
+    "BW1:とも": -672,
+    "UW6:て": -186,
+    "BB2:087999": 836,
+    "UQ3:O108": -21,
+    "BQ2:O108120": 129,
+    "BB3:120999": -299,
+    "UW4:２": 433,
+    "UB3:072": 236,
+    "UW2:よ": 156,
+    "UW5:ー": 41,
+    "UW5:べ": 609,
+    "UW5:て": 119,
+    "UW1:て": 51,
+    "UW4:『": 979,
+    "TW4:ところ": 607,
+    "UW2:結": 700,
+    "UW4:（": 483,
+    "TQ4:O120120120": 208,
+    "TW2:ではな": -505,
+    "TQ4:O108107120": 204,
+    "UW6:０": 392,
+    "UW5:そ": -283,
+    "TQ2:O108107108": -212,
+    "BW1:こと": -434,
+    "UW1:の": -65,
+    "TQ1:O108108120": 87,
+    "BW1:かも": -928,
+    "UW4:よ": 310,
+    "BQ1:O107120": 180,
+    "UW5:い": 51,
+    "BW2:には": -422,
+    "TW4:ことが": -409,
+    "UW3:み": -339,
+    "TB4:162162999": -491,
+    "UW3:こ": -194,
+    "TB4:108120108": -129,
+    "UW3:さ": -328,
+    "UW6:ん": 142,
+    "UW3:お": -424,
+    "BW3:すぐ": 660,
+    "TQ3:B108108120": 158,
+    "BW3:この": 830,
+    "TB3:109108108": 130,
+    "UW1:あ": 111,
+    "BW1:んな": 174,
+    "TB4:108109108": 595,
+    "UW2:も": -199,
+    "BW3:わか": 536,
+    "UW4:思": 445,
+    "BB1:109120": -359,
+    "UW4:電": -301,
+    "UW1:お": -51,
+    "TB4:120108120": 61,
+    "TQ4:O120108120": -102,
+    "UW4:笑": -506,
+    "UW3:な": 215,
+    "UW4:間": -430,
+    "BW3:でき": 393,
+    "UW4:ま": 136,
+    "TW4:かなり": 680,
+    "TQ1:B108120108": 75,
+    "BQ2:B108108": -30,
+    "BW3:ない": 95,
+    "UW3:べ": -452,
+    "TB3:109120108": 169,
+    "BW2:と同": -602,
+    "BW1:てい": -357,
+    "UW6:、": 31,
+    "UW2:最": 406,
+    "UW3:や": 285,
+    "TW3:、ある": -784,
+    "UW4:か": -93,
+    "BW3:そし": -568,
+    "UW5:年": 428,
+    "BW1:れて": -342,
+    "UW3:昔": 637,
+    "UW2:し": 33,
+    "UW3:…": 298,
+    "UW6:と": -69,
+    "UW5:々": 556,
+    "BW1:より": 526,
+    "UW1:、": 17,
+    "BW3:した": 228,
+    "BW1:った": 105,
+    "UW2:さ": 238,
+    "TW3:という": 248,
+    "UW2:少": 449,
+    "UW4:も": -174,
+    "TQ2:B120120108": -76,
+    "UW2:き": 89,
+    "UW1:や": -201,
+    "TW3:である": -318,
+    "BW1:い、": -518,
+    "UW4:ろ": -287,
+    "UW2:全": 435,
+    "BW2:くな": -404,
+    "BW2:はな": -154,
+    "BW1:かし": 627,
+    "UW6:あ": -90,
+    "UW6:カ": 303,
+    "UW4:使": 204,
+    "UW5:ち": 161,
+    "UW1:っ": 74,
+    "UW3:ど": 134,
+    "TB3:109120120": -148,
+    "UW3:よ": -145,
+    "BW2:でき": -373,
+    "UW3:電": -286,
+    "BW2:いも": 373,
+    "BW1:しか": 228,
+    "BW1:たら": 328,
+    "BW3:かっ": -386,
+    "BQ4:O120109": -112,
+    "UW4:込": -315,
+    "UW2:お": -184,
+    "UW3:ー": 99,
+    "UW2:う": -44,
+    "BW3:どう": 258,
+    "UW4:な": 54,
+    "UW5:ご": 135,
+    "BW2:でし": -337,
+    "UW3:光": -182,
+    "UW4:み": 95,
+    "UW2:ー": -30,
+    "UW6:だ": -56,
+    "TB3:120162162": 69,
+    "UW2:た": -83,
+    "TQ1:O120120120": -14,
+    "UW1:す": 71,
+    "TW3:てしま": -305,
+    "UW3:。": 140,
+    "UW3:分": 178,
+    "BW1:とか": 206,
+    "TQ1:U120120108": 43,
+    "UW4:３": 82,
+    "UW2:人": 27,
+    "UW5:料": 317,
+    "BW1:んで": -191,
+    "UW4:？": -274,
+    "UW5:た": -80,
+    "TQ3:O120108108": -53,
+    "UQ2:O108": 14,
+    "UW5:せ": -122,
+    "BW1:しい": 135,
+    "UW4:物": -245,
+    "UW2:思": -15,
+    "UW5:ず": 179,
+    "UW6:思": -109,
+    "BW1:その": -159,
+    "BW1:思い": -244,
+    "UW4:．": -311,
+    "UW6:や": 68,
+    "BQ4:B120108": -105,
+    "BW2:のよ": -162,
+    "UW6:わ": 80,
+    "BW1:るの": -148,
+    "BW3:よく": 134,
+    "UW2:や": -67,
+    "UW2:関": 174,
+    "UQ1:U109": 39,
+    "TW4:ない。": 39,
+    "UW4:く": -106,
+    "UW6:さ": 40,
+    "TW4:ことに": -160,
+    "UW4:合": -148,
+    "TB4:162120108": 14,
+    "BW3:とて": 173,
+    "UW6:れ": -14,
+    "TB4:108109109": -67,
+    "BB3:120162": -27,
+    "BW3:すご": 173,
+    "UW1:「": -53,
+    "BW1:この": -91,
+    "UW6:は": -26,
+    "UW3:わ": -106,
+    "UW4:５": 117,
+    "TW4:こと。": 118,
+    "UW3:真": 185,
+    "UW2:く": -39,
+    "BW1:うに": -90,
+    "UW6:め": 118,
+    "UW4:通": -132,
+    "UW1:も": 13,
+    "TW3:ること": -38,
+    "BW2:たい": -155,
+    "BW1:少し": 106,
+    "TB4:120120108": 14,
+    "UW3:変": 91,
+    "UW2:が": 26,
+    "UW5:よ": -26,
+    "UW3:度": 90,
+    "TB3:108108120": 26,
+    "UW5:さ": -26,
+    "BW3:そう": -112,
+    "TW1:ことも": -13,
+    "UW5:け": -39,
+    "TQ3:O108162120": 52,
+    "BW1:の間": 103,
+    "BB2:072999": 78,
+    "UW6:え": -39,
+    "UW3:ご": -77,
+    "BW2:りし": 52,
+    "BW2:帯電": -52,
+    "TW3:らない": -76,
+    "TB2:108108162": 26,
+    "UW1:社": 51,
+    "UW4:と": -26,
+    "BW3:さん": -50,
+    "UW6:し": 13,
+    "UW6:く": 13,
+    "TQ3:O120120107": -25,
+    "TW4:ことも": -39,
+    "BW3:かか": 52,
+    "UW5:る": 13,
+    "UQ2:O109": -13,
+    "BW2:にも": -25,
+    "UW6:る": -13,
+    "BW2:、と": -13,
+    "UW3:ゃ": 13,
+    "BW1:とは": -13,
+    "UW1:く": 13,
+    "UW4:私": 12,
+  },
+  parseFromString = (e) => new DOMParser().parseFromString(e, "text/html"),
+  assert = console.assert,
+  ZWSP = "​",
+  NodeType = { ELEMENT_NODE: 1, TEXT_NODE: 3 },
+  DomAction = { Inline: 0, Block: 1, Skip: 2, Break: 3 },
+  domActions = {
+    AREA: DomAction.Skip,
+    BASE: DomAction.Skip,
+    BASEFONT: DomAction.Skip,
+    DATALIST: DomAction.Skip,
+    HEAD: DomAction.Skip,
+    LINK: DomAction.Skip,
+    META: DomAction.Skip,
+    NOEMBED: DomAction.Skip,
+    NOFRAMES: DomAction.Skip,
+    PARAM: DomAction.Skip,
+    RP: DomAction.Skip,
+    SCRIPT: DomAction.Skip,
+    STYLE: DomAction.Skip,
+    TEMPLATE: DomAction.Skip,
+    TITLE: DomAction.Skip,
+    NOSCRIPT: DomAction.Skip,
+    HR: DomAction.Break,
+    LISTING: DomAction.Skip,
+    PLAINTEXT: DomAction.Skip,
+    PRE: DomAction.Skip,
+    XMP: DomAction.Skip,
+    BR: DomAction.Break,
+    RT: DomAction.Skip,
+    INPUT: DomAction.Skip,
+    SELECT: DomAction.Skip,
+    BUTTON: DomAction.Skip,
+    TEXTAREA: DomAction.Skip,
+    ABBR: DomAction.Skip,
+    CODE: DomAction.Skip,
+    IFRAME: DomAction.Skip,
+    TIME: DomAction.Skip,
+    VAR: DomAction.Skip,
+  },
+  defaultBlockElements = new Set([
+    "HTML",
+    "BODY",
+    "ADDRESS",
+    "BLOCKQUOTE",
+    "CENTER",
+    "DIALOG",
+    "DIV",
+    "FIGURE",
+    "FIGCAPTION",
+    "FOOTER",
+    "FORM",
+    "HEADER",
+    "LEGEND",
+    "LISTING",
+    "MAIN",
+    "P",
+    "ARTICLE",
+    "ASIDE",
+    "H1",
+    "H2",
+    "H3",
+    "H4",
+    "H5",
+    "H6",
+    "HGROUP",
+    "NAV",
+    "SECTION",
+    "DIR",
+    "DD",
+    "DL",
+    "DT",
+    "MENU",
+    "OL",
+    "UL",
+    "LI",
+    "TABLE",
+    "CAPTION",
+    "COL",
+    "TR",
+    "TD",
+    "TH",
+    "FIELDSET",
+    "DETAILS",
+    "SUMMARY",
+    "MARQUEE",
+  ]);
+function actionForElement(e) {
+  const t = e.nodeName,
+    n = domActions[t];
+  if (void 0 !== n) return n;
+  if ("function" == typeof getComputedStyle) {
+    const t = getComputedStyle(e);
+    switch (t.whiteSpace) {
+      case "nowrap":
+      case "pre":
+        return DomAction.Skip;
+    }
+    const n = t.display;
+    if (n) return "inline" === n ? DomAction.Inline : DomAction.Block;
+  }
+  return defaultBlockElements.has(t) ? DomAction.Block : DomAction.Inline;
+}
+var Paragraph = class {
+    constructor(e) {
+      ((this.textNodes = []), (this.element = e));
+    }
+    hasText() {
+      return this.textNodes.length > 0;
+    }
+  },
+  HTMLProcessor = class {
+    constructor(e, t) {
+      ((this.separator = ZWSP),
+        (this.threshold = DEFAULT_THRES),
+        (this.parser_ = e),
+        void 0 !== t &&
+          (void 0 !== t.className && (this.className = t.className),
+          void 0 !== t.separator && (this.separator = t.separator),
+          void 0 !== t.threshold && (this.threshold = t.threshold)));
+    }
+    applyToElement(e) {
+      for (const t of this.getBlocks(e)) (assert(t.hasText()), this.applyToParagraph(t));
+    }
+    *getBlocks(e, t) {
+      if (
+        (assert(e.nodeType === NodeType.ELEMENT_NODE),
+        this.className && e.classList.contains(this.className))
+      )
+        return;
+      const n = actionForElement(e);
+      if (n === DomAction.Skip) return;
+      if (n === DomAction.Break)
+        return (t && t.hasText() && (yield t, (t.textNodes = [])), void assert(!e.firstChild));
+      assert(n === DomAction.Block || n === DomAction.Inline);
+      const r = !t || n === DomAction.Block,
+        a = r ? new Paragraph(e) : t;
+      assert(a);
+      for (const o of e.childNodes)
+        switch (o.nodeType) {
+          case NodeType.ELEMENT_NODE:
+            for (const e of this.getBlocks(o, a)) yield e;
+            break;
+          case NodeType.TEXT_NODE:
+            a.textNodes.push(o);
+        }
+      r && a.hasText() && (yield a);
+    }
+    applyToParagraph(e) {
+      const t = e.textNodes;
+      assert(t.length > 0);
+      const n = t.map((e) => e.nodeValue).join("");
+      if (/^\s*$/.test(n)) return;
+      const r = this.parser_.parse(n, this.threshold);
+      if (
+        (assert(r.length > 0),
+        assert(r.reduce((e, t) => e + t.length, 0) === n.length),
+        r.length <= 1)
+      )
+        return;
+      const a = [];
+      let o = 0;
+      for (const i of r) (assert(i.length > 0), (o += i.length), a.push(o));
+      (assert(a[0] > 0),
+        assert(a[a.length - 1] === n.length),
+        ++a[a.length - 1],
+        assert(a.length > 1),
+        this.splitTextNodes(t, a),
+        this.applyBlockStyle(e.element));
+    }
+    splitTextNodes(e, t) {
+      assert(t.length > 0);
+      const n = e.reduce((e, t) => e + (t.nodeValue ? t.nodeValue.length : 0), 0);
+      assert(t[t.length - 1] > n);
+      let r = 0,
+        a = t[0];
+      assert(a > 0);
+      let o = 0;
+      for (const i of e) {
+        const e = i.nodeValue;
+        if (!e) continue;
+        const n = o + e.length;
+        if (a >= n) {
+          o = n;
+          continue;
+        }
+        const s = [];
+        let u = 0;
+        for (; a < n;) {
+          const n = a - o;
+          (assert(n >= u), s.push(e.substring(u, n)), (u = n), ++r, assert(t[r] > a), (a = t[r]));
+        }
+        (assert(s.length > 0),
+          u < e.length && s.push(e.substring(u)),
+          this.splitTextNode(i, s),
+          (o = n));
+      }
+      (assert(o === n), assert(r < t.length), assert(t[r] >= n));
+    }
+    splitTextNode(e, t) {
+      (assert(t.length > 1), assert(e.nodeValue === t.join("")));
+      const n = this.separator;
+      if ("string" == typeof n) return void (e.nodeValue = t.join(n));
+      const r = e.ownerDocument;
+      let a = [];
+      for (const o of t) (o && a.push(r.createTextNode(o)), a.push(null));
+      (a.pop(), (a = a.map((e) => e || n.cloneNode(!0))), e.replaceWith(...a));
+    }
+    applyBlockStyle(e) {
+      if (this.className) return void e.classList.add(this.className);
+      const t = e.style;
+      ((t.wordBreak = "keep-all"), (t.overflowWrap = "break-word"));
+    }
+    static defineClassAs(e, t) {
+      const n = e.createElement("style");
+      ((n.textContent = `.${t} { word-break: keep-all; overflow-wrap: break-word; }`),
+        e.head.appendChild(n));
+    }
+  },
+  bisectRight = (e, t) => {
+    const n = Math.floor(e.length / 2);
+    return t === e[n]
+      ? n + 1
+      : t < e[n]
+        ? 1 === e.length
+          ? 0
+          : bisectRight(e.slice(0, n), t)
+        : 1 === e.length
+          ? 1
+          : n + bisectRight(e.slice(n), t);
+  },
+  DEFAULT_THRES = 1e3,
+  NODETYPE = { ELEMENT: 1, TEXT: 3 },
+  Parser = class e {
+    constructor(e) {
+      this.model = e;
+    }
+    static getUnicodeBlockFeature(e) {
+      if (!e || "▔" === e) return "▔";
+      const t = e.codePointAt(0);
+      return void 0 === t ? "▔" : `${bisectRight(unicodeBlocks, t)}`.padStart(3, "0");
+    }
+    static getFeature(t, n, r, a, o, i, s, u, l) {
+      const c = e.getUnicodeBlockFeature(t),
+        d = e.getUnicodeBlockFeature(n),
+        _ = e.getUnicodeBlockFeature(r),
+        f = e.getUnicodeBlockFeature(a),
+        m = e.getUnicodeBlockFeature(o),
+        p = e.getUnicodeBlockFeature(i),
+        h = {
+          UP1: s,
+          UP2: u,
+          UP3: l,
+          BP1: s + u,
+          BP2: u + l,
+          UW1: t,
+          UW2: n,
+          UW3: r,
+          UW4: a,
+          UW5: o,
+          UW6: i,
+          BW1: n + r,
+          BW2: r + a,
+          BW3: a + o,
+          TW1: t + n + r,
+          TW2: n + r + a,
+          TW3: r + a + o,
+          TW4: a + o + i,
+          UB1: c,
+          UB2: d,
+          UB3: _,
+          UB4: f,
+          UB5: m,
+          UB6: p,
+          BB1: d + _,
+          BB2: _ + f,
+          BB3: f + m,
+          TB1: c + d + _,
+          TB2: d + _ + f,
+          TB3: _ + f + m,
+          TB4: f + m + p,
+          UQ1: s + c,
+          UQ2: u + d,
+          UQ3: l + _,
+          BQ1: u + d + _,
+          BQ2: u + _ + f,
+          BQ3: l + d + _,
+          BQ4: l + _ + f,
+          TQ1: u + c + d + _,
+          TQ2: u + d + _ + f,
+          TQ3: l + c + d + _,
+          TQ4: l + d + _ + f,
+        };
+      return Object.entries(h)
+        .filter((e) => !e[1].includes("▔"))
+        .map(([e, t]) => `${e}:${t}`);
+    }
+    static hasChildTextNode(e) {
+      for (const t of e.childNodes) if (t.nodeType === NODETYPE.TEXT) return !0;
+      return !1;
+    }
+    parse(t, n = DEFAULT_THRES) {
+      if ("" === t) return [];
+      let r = "U",
+        a = "U",
+        o = "U";
+      const i = [t[0]];
+      for (let s = 1; s < t.length; s++) {
+        const u = e
+            .getFeature(
+              t[s - 3] || "▔",
+              t[s - 2] || "▔",
+              t[s - 1],
+              t[s],
+              t[s + 1] || "▔",
+              t[s + 2] || "▔",
+              r,
+              a,
+              o,
+            )
+            .map((e) => this.model.get(e) || 0)
+            .reduce((e, t) => e + t),
+          l = u > 0 ? "B" : "O";
+        (u > n && i.push(""), (i[i.length - 1] += t[s]), (r = a), (a = o), (o = l));
+      }
+      return i;
+    }
+    applyElement(e, t = DEFAULT_THRES) {
+      new HTMLProcessor(this, {
+        separator: e.ownerDocument.createElement("wbr"),
+        threshold: t,
+      }).applyToElement(e);
+    }
+    translateHTMLString(t, n = DEFAULT_THRES) {
+      if ("" === t) return t;
+      const r = parseFromString(t);
+      if (e.hasChildTextNode(r.body)) {
+        const e = r.createElement("span");
+        (e.append(...r.body.childNodes), r.body.append(e));
+      }
+      return (this.applyElement(r.body.childNodes[0], n), r.body.innerHTML);
+    }
+  },
+  loadDefaultJapaneseParser = () => new Parser(new Map(Object.entries(model))),
+  Alignment = (function (e) {
+    return ((e[(e.left = 0)] = "left"), (e[(e.right = 1)] = "right"), e);
+  })({});
+function format(e, t) {
+  return e.replace(/\{\w+\}/g, (e) => String(t[e.slice(1, -1)]));
+}
+var convertNbsp = (e) => e.replace(/&nbsp;/g, " "),
+  addSeparatorToRight = (e, t, n) => {
+    if (n % 2) {
+      const n = e.pop();
+      return [...e, n + t];
+    }
+    return [...e, t];
+  },
+  addSeparatorToLeft = (e, t, n) => {
+    if (0 === n) return [t];
+    if (n % 2) return [...e, " " === t ? " " : t];
+    {
+      const n = e.pop();
+      return [...e, n + t];
+    }
+  },
+  splitAndFormat = (e, t, n = 0) =>
+    e.split(t).reduce(0 === n ? addSeparatorToRight : addSeparatorToLeft, []),
+  splitEuropean = (e, t = 0) => {
+    let n = [];
+    const r =
+      /(?<=[a-z\xB5\xDF-\xF6\xF8-\xFF\u0101\u0103\u0105\u0107\u0109\u010B\u010D\u010F\u0111\u0113\u0115\u0117\u0119\u011B\u011D\u011F\u0121\u0123\u0125\u0127\u0129\u012B\u012D\u012F\u0131\u0133\u0135\u0137\u0138\u013A\u013C\u013E\u0140\u0142\u0144\u0146\u0148\u0149\u014B\u014D\u014F\u0151\u0153\u0155\u0157\u0159\u015B\u015D\u015F\u0161\u0163\u0165\u0167\u0169\u016B\u016D\u016F\u0171\u0173\u0175\u0177\u017A\u017C\u017E-\u0180\u0183\u0185\u0188\u018C\u018D\u0192\u0195\u0199-\u019B\u019E\u01A1\u01A3\u01A5\u01A8\u01AA\u01AB\u01AD\u01B0\u01B4\u01B6\u01B9\u01BA\u01BD-\u01BF\u01C6\u01C9\u01CC\u01CE\u01D0\u01D2\u01D4\u01D6\u01D8\u01DA\u01DC\u01DD\u01DF\u01E1\u01E3\u01E5\u01E7\u01E9\u01EB\u01ED\u01EF\u01F0\u01F3\u01F5\u01F9\u01FB\u01FD\u01FF\u0201\u0203\u0205\u0207\u0209\u020B\u020D\u020F\u0211\u0213\u0215\u0217\u0219\u021B\u021D\u021F\u0221\u0223\u0225\u0227\u0229\u022B\u022D\u022F\u0231\u0233-\u0239\u023C\u023F\u0240\u0242\u0247\u0249\u024B\u024D\u024F-\u0293\u0295-\u02AF\u0371\u0373\u0377\u037B-\u037D\u0390\u03AC-\u03CE\u03D0\u03D1\u03D5-\u03D7\u03D9\u03DB\u03DD\u03DF\u03E1\u03E3\u03E5\u03E7\u03E9\u03EB\u03ED\u03EF-\u03F3\u03F5\u03F8\u03FB\u03FC\u0430-\u045F\u0461\u0463\u0465\u0467\u0469\u046B\u046D\u046F\u0471\u0473\u0475\u0477\u0479\u047B\u047D\u047F\u0481\u048B\u048D\u048F\u0491\u0493\u0495\u0497\u0499\u049B\u049D\u049F\u04A1\u04A3\u04A5\u04A7\u04A9\u04AB\u04AD\u04AF\u04B1\u04B3\u04B5\u04B7\u04B9\u04BB\u04BD\u04BF\u04C2\u04C4\u04C6\u04C8\u04CA\u04CC\u04CE\u04CF\u04D1\u04D3\u04D5\u04D7\u04D9\u04DB\u04DD\u04DF\u04E1\u04E3\u04E5\u04E7\u04E9\u04EB\u04ED\u04EF\u04F1\u04F3\u04F5\u04F7\u04F9\u04FB\u04FD\u04FF\u0501\u0503\u0505\u0507\u0509\u050B\u050D\u050F\u0511\u0513\u0515\u0517\u0519\u051B\u051D\u051F\u0521\u0523\u0525\u0527\u0529\u052B\u052D\u052F\u0560-\u0588\u10D0-\u10FA\u10FD-\u10FF\u13F8-\u13FD\u1C80-\u1C88\u1D00-\u1D2B\u1D6B-\u1D77\u1D79-\u1D9A\u1E01\u1E03\u1E05\u1E07\u1E09\u1E0B\u1E0D\u1E0F\u1E11\u1E13\u1E15\u1E17\u1E19\u1E1B\u1E1D\u1E1F\u1E21\u1E23\u1E25\u1E27\u1E29\u1E2B\u1E2D\u1E2F\u1E31\u1E33\u1E35\u1E37\u1E39\u1E3B\u1E3D\u1E3F\u1E41\u1E43\u1E45\u1E47\u1E49\u1E4B\u1E4D\u1E4F\u1E51\u1E53\u1E55\u1E57\u1E59\u1E5B\u1E5D\u1E5F\u1E61\u1E63\u1E65\u1E67\u1E69\u1E6B\u1E6D\u1E6F\u1E71\u1E73\u1E75\u1E77\u1E79\u1E7B\u1E7D\u1E7F\u1E81\u1E83\u1E85\u1E87\u1E89\u1E8B\u1E8D\u1E8F\u1E91\u1E93\u1E95-\u1E9D\u1E9F\u1EA1\u1EA3\u1EA5\u1EA7\u1EA9\u1EAB\u1EAD\u1EAF\u1EB1\u1EB3\u1EB5\u1EB7\u1EB9\u1EBB\u1EBD\u1EBF\u1EC1\u1EC3\u1EC5\u1EC7\u1EC9\u1ECB\u1ECD\u1ECF\u1ED1\u1ED3\u1ED5\u1ED7\u1ED9\u1EDB\u1EDD\u1EDF\u1EE1\u1EE3\u1EE5\u1EE7\u1EE9\u1EEB\u1EED\u1EEF\u1EF1\u1EF3\u1EF5\u1EF7\u1EF9\u1EFB\u1EFD\u1EFF-\u1F07\u1F10-\u1F15\u1F20-\u1F27\u1F30-\u1F37\u1F40-\u1F45\u1F50-\u1F57\u1F60-\u1F67\u1F70-\u1F7D\u1F80-\u1F87\u1F90-\u1F97\u1FA0-\u1FA7\u1FB0-\u1FB4\u1FB6\u1FB7\u1FBE\u1FC2-\u1FC4\u1FC6\u1FC7\u1FD0-\u1FD3\u1FD6\u1FD7\u1FE0-\u1FE7\u1FF2-\u1FF4\u1FF6\u1FF7\u210A\u210E\u210F\u2113\u212F\u2134\u2139\u213C\u213D\u2146-\u2149\u214E\u2184\u2C30-\u2C5F\u2C61\u2C65\u2C66\u2C68\u2C6A\u2C6C\u2C71\u2C73\u2C74\u2C76-\u2C7B\u2C81\u2C83\u2C85\u2C87\u2C89\u2C8B\u2C8D\u2C8F\u2C91\u2C93\u2C95\u2C97\u2C99\u2C9B\u2C9D\u2C9F\u2CA1\u2CA3\u2CA5\u2CA7\u2CA9\u2CAB\u2CAD\u2CAF\u2CB1\u2CB3\u2CB5\u2CB7\u2CB9\u2CBB\u2CBD\u2CBF\u2CC1\u2CC3\u2CC5\u2CC7\u2CC9\u2CCB\u2CCD\u2CCF\u2CD1\u2CD3\u2CD5\u2CD7\u2CD9\u2CDB\u2CDD\u2CDF\u2CE1\u2CE3\u2CE4\u2CEC\u2CEE\u2CF3\u2D00-\u2D25\u2D27\u2D2D\uA641\uA643\uA645\uA647\uA649\uA64B\uA64D\uA64F\uA651\uA653\uA655\uA657\uA659\uA65B\uA65D\uA65F\uA661\uA663\uA665\uA667\uA669\uA66B\uA66D\uA681\uA683\uA685\uA687\uA689\uA68B\uA68D\uA68F\uA691\uA693\uA695\uA697\uA699\uA69B\uA723\uA725\uA727\uA729\uA72B\uA72D\uA72F-\uA731\uA733\uA735\uA737\uA739\uA73B\uA73D\uA73F\uA741\uA743\uA745\uA747\uA749\uA74B\uA74D\uA74F\uA751\uA753\uA755\uA757\uA759\uA75B\uA75D\uA75F\uA761\uA763\uA765\uA767\uA769\uA76B\uA76D\uA76F\uA771-\uA778\uA77A\uA77C\uA77F\uA781\uA783\uA785\uA787\uA78C\uA78E\uA791\uA793-\uA795\uA797\uA799\uA79B\uA79D\uA79F\uA7A1\uA7A3\uA7A5\uA7A7\uA7A9\uA7AF\uA7B5\uA7B7\uA7B9\uA7BB\uA7BD\uA7BF\uA7C1\uA7C3\uA7C8\uA7CA\uA7D1\uA7D3\uA7D5\uA7D7\uA7D9\uA7F6\uA7FA\uAB30-\uAB5A\uAB60-\uAB68\uAB70-\uABBF\uFB00-\uFB06\uFB13-\uFB17\uFF41-\uFF5A\u{10428}-\u{1044F}\u{104D8}-\u{104FB}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10CC0}-\u{10CF2}\u{118C0}-\u{118DF}\u{16E60}-\u{16E7F}\u{1D41A}-\u{1D433}\u{1D44E}-\u{1D454}\u{1D456}-\u{1D467}\u{1D482}-\u{1D49B}\u{1D4B6}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D4CF}\u{1D4EA}-\u{1D503}\u{1D51E}-\u{1D537}\u{1D552}-\u{1D56B}\u{1D586}-\u{1D59F}\u{1D5BA}-\u{1D5D3}\u{1D5EE}-\u{1D607}\u{1D622}-\u{1D63B}\u{1D656}-\u{1D66F}\u{1D68A}-\u{1D6A5}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6E1}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D71B}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D755}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D78F}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7C9}\u{1D7CB}\u{1DF00}-\u{1DF09}\u{1DF0B}-\u{1DF1E}\u{1E922}-\u{1E943}])(\x2D)(?=[a-z\xB5\xDF-\xF6\xF8-\xFF\u0101\u0103\u0105\u0107\u0109\u010B\u010D\u010F\u0111\u0113\u0115\u0117\u0119\u011B\u011D\u011F\u0121\u0123\u0125\u0127\u0129\u012B\u012D\u012F\u0131\u0133\u0135\u0137\u0138\u013A\u013C\u013E\u0140\u0142\u0144\u0146\u0148\u0149\u014B\u014D\u014F\u0151\u0153\u0155\u0157\u0159\u015B\u015D\u015F\u0161\u0163\u0165\u0167\u0169\u016B\u016D\u016F\u0171\u0173\u0175\u0177\u017A\u017C\u017E-\u0180\u0183\u0185\u0188\u018C\u018D\u0192\u0195\u0199-\u019B\u019E\u01A1\u01A3\u01A5\u01A8\u01AA\u01AB\u01AD\u01B0\u01B4\u01B6\u01B9\u01BA\u01BD-\u01BF\u01C6\u01C9\u01CC\u01CE\u01D0\u01D2\u01D4\u01D6\u01D8\u01DA\u01DC\u01DD\u01DF\u01E1\u01E3\u01E5\u01E7\u01E9\u01EB\u01ED\u01EF\u01F0\u01F3\u01F5\u01F9\u01FB\u01FD\u01FF\u0201\u0203\u0205\u0207\u0209\u020B\u020D\u020F\u0211\u0213\u0215\u0217\u0219\u021B\u021D\u021F\u0221\u0223\u0225\u0227\u0229\u022B\u022D\u022F\u0231\u0233-\u0239\u023C\u023F\u0240\u0242\u0247\u0249\u024B\u024D\u024F-\u0293\u0295-\u02AF\u0371\u0373\u0377\u037B-\u037D\u0390\u03AC-\u03CE\u03D0\u03D1\u03D5-\u03D7\u03D9\u03DB\u03DD\u03DF\u03E1\u03E3\u03E5\u03E7\u03E9\u03EB\u03ED\u03EF-\u03F3\u03F5\u03F8\u03FB\u03FC\u0430-\u045F\u0461\u0463\u0465\u0467\u0469\u046B\u046D\u046F\u0471\u0473\u0475\u0477\u0479\u047B\u047D\u047F\u0481\u048B\u048D\u048F\u0491\u0493\u0495\u0497\u0499\u049B\u049D\u049F\u04A1\u04A3\u04A5\u04A7\u04A9\u04AB\u04AD\u04AF\u04B1\u04B3\u04B5\u04B7\u04B9\u04BB\u04BD\u04BF\u04C2\u04C4\u04C6\u04C8\u04CA\u04CC\u04CE\u04CF\u04D1\u04D3\u04D5\u04D7\u04D9\u04DB\u04DD\u04DF\u04E1\u04E3\u04E5\u04E7\u04E9\u04EB\u04ED\u04EF\u04F1\u04F3\u04F5\u04F7\u04F9\u04FB\u04FD\u04FF\u0501\u0503\u0505\u0507\u0509\u050B\u050D\u050F\u0511\u0513\u0515\u0517\u0519\u051B\u051D\u051F\u0521\u0523\u0525\u0527\u0529\u052B\u052D\u052F\u0560-\u0588\u10D0-\u10FA\u10FD-\u10FF\u13F8-\u13FD\u1C80-\u1C88\u1D00-\u1D2B\u1D6B-\u1D77\u1D79-\u1D9A\u1E01\u1E03\u1E05\u1E07\u1E09\u1E0B\u1E0D\u1E0F\u1E11\u1E13\u1E15\u1E17\u1E19\u1E1B\u1E1D\u1E1F\u1E21\u1E23\u1E25\u1E27\u1E29\u1E2B\u1E2D\u1E2F\u1E31\u1E33\u1E35\u1E37\u1E39\u1E3B\u1E3D\u1E3F\u1E41\u1E43\u1E45\u1E47\u1E49\u1E4B\u1E4D\u1E4F\u1E51\u1E53\u1E55\u1E57\u1E59\u1E5B\u1E5D\u1E5F\u1E61\u1E63\u1E65\u1E67\u1E69\u1E6B\u1E6D\u1E6F\u1E71\u1E73\u1E75\u1E77\u1E79\u1E7B\u1E7D\u1E7F\u1E81\u1E83\u1E85\u1E87\u1E89\u1E8B\u1E8D\u1E8F\u1E91\u1E93\u1E95-\u1E9D\u1E9F\u1EA1\u1EA3\u1EA5\u1EA7\u1EA9\u1EAB\u1EAD\u1EAF\u1EB1\u1EB3\u1EB5\u1EB7\u1EB9\u1EBB\u1EBD\u1EBF\u1EC1\u1EC3\u1EC5\u1EC7\u1EC9\u1ECB\u1ECD\u1ECF\u1ED1\u1ED3\u1ED5\u1ED7\u1ED9\u1EDB\u1EDD\u1EDF\u1EE1\u1EE3\u1EE5\u1EE7\u1EE9\u1EEB\u1EED\u1EEF\u1EF1\u1EF3\u1EF5\u1EF7\u1EF9\u1EFB\u1EFD\u1EFF-\u1F07\u1F10-\u1F15\u1F20-\u1F27\u1F30-\u1F37\u1F40-\u1F45\u1F50-\u1F57\u1F60-\u1F67\u1F70-\u1F7D\u1F80-\u1F87\u1F90-\u1F97\u1FA0-\u1FA7\u1FB0-\u1FB4\u1FB6\u1FB7\u1FBE\u1FC2-\u1FC4\u1FC6\u1FC7\u1FD0-\u1FD3\u1FD6\u1FD7\u1FE0-\u1FE7\u1FF2-\u1FF4\u1FF6\u1FF7\u210A\u210E\u210F\u2113\u212F\u2134\u2139\u213C\u213D\u2146-\u2149\u214E\u2184\u2C30-\u2C5F\u2C61\u2C65\u2C66\u2C68\u2C6A\u2C6C\u2C71\u2C73\u2C74\u2C76-\u2C7B\u2C81\u2C83\u2C85\u2C87\u2C89\u2C8B\u2C8D\u2C8F\u2C91\u2C93\u2C95\u2C97\u2C99\u2C9B\u2C9D\u2C9F\u2CA1\u2CA3\u2CA5\u2CA7\u2CA9\u2CAB\u2CAD\u2CAF\u2CB1\u2CB3\u2CB5\u2CB7\u2CB9\u2CBB\u2CBD\u2CBF\u2CC1\u2CC3\u2CC5\u2CC7\u2CC9\u2CCB\u2CCD\u2CCF\u2CD1\u2CD3\u2CD5\u2CD7\u2CD9\u2CDB\u2CDD\u2CDF\u2CE1\u2CE3\u2CE4\u2CEC\u2CEE\u2CF3\u2D00-\u2D25\u2D27\u2D2D\uA641\uA643\uA645\uA647\uA649\uA64B\uA64D\uA64F\uA651\uA653\uA655\uA657\uA659\uA65B\uA65D\uA65F\uA661\uA663\uA665\uA667\uA669\uA66B\uA66D\uA681\uA683\uA685\uA687\uA689\uA68B\uA68D\uA68F\uA691\uA693\uA695\uA697\uA699\uA69B\uA723\uA725\uA727\uA729\uA72B\uA72D\uA72F-\uA731\uA733\uA735\uA737\uA739\uA73B\uA73D\uA73F\uA741\uA743\uA745\uA747\uA749\uA74B\uA74D\uA74F\uA751\uA753\uA755\uA757\uA759\uA75B\uA75D\uA75F\uA761\uA763\uA765\uA767\uA769\uA76B\uA76D\uA76F\uA771-\uA778\uA77A\uA77C\uA77F\uA781\uA783\uA785\uA787\uA78C\uA78E\uA791\uA793-\uA795\uA797\uA799\uA79B\uA79D\uA79F\uA7A1\uA7A3\uA7A5\uA7A7\uA7A9\uA7AF\uA7B5\uA7B7\uA7B9\uA7BB\uA7BD\uA7BF\uA7C1\uA7C3\uA7C8\uA7CA\uA7D1\uA7D3\uA7D5\uA7D7\uA7D9\uA7F6\uA7FA\uAB30-\uAB5A\uAB60-\uAB68\uAB70-\uABBF\uFB00-\uFB06\uFB13-\uFB17\uFF41-\uFF5A\u{10428}-\u{1044F}\u{104D8}-\u{104FB}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10CC0}-\u{10CF2}\u{118C0}-\u{118DF}\u{16E60}-\u{16E7F}\u{1D41A}-\u{1D433}\u{1D44E}-\u{1D454}\u{1D456}-\u{1D467}\u{1D482}-\u{1D49B}\u{1D4B6}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D4CF}\u{1D4EA}-\u{1D503}\u{1D51E}-\u{1D537}\u{1D552}-\u{1D56B}\u{1D586}-\u{1D59F}\u{1D5BA}-\u{1D5D3}\u{1D5EE}-\u{1D607}\u{1D622}-\u{1D63B}\u{1D656}-\u{1D66F}\u{1D68A}-\u{1D6A5}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6E1}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D71B}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D755}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D78F}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7C9}\u{1D7CB}\u{1DF00}-\u{1DF09}\u{1DF0B}-\u{1DF1E}\u{1E922}-\u{1E943}])/gu;
+    return (
+      splitAndFormat(convertNbsp(e), /( )/, t).forEach(
+        (e) => (n = n.concat(splitAndFormat(e, r, 0))),
+      ),
+      n
+    );
+  },
+  splitChinese = (() => {
+    const e = new RegExp(
+      [
+        /[\(\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?[ %\+\x2D-9A-Za-\{\}\xA0\xC0-\u0237\u2013\u2014\u2026]+[\)\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3002\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\uFF01\uFF0C\uFF1A\uFF1B\uFF1F\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?/gmu,
+        /[\(\xAB\u201C\u275D][\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}][\0-\u2E7F\u2E9A\u2EF4-\u2EFF\u2FD6-\u3004\u3006\u3008-\u3020\u302A-\u3037\u303C-\u33FF\u4DC0-\u4DFF\uA000-\uF8FF\uFA6E\uFA6F\uFADA-\u{16FE1}\u{16FE4}-\u{16FEF}\u{16FF2}-\u{1FFFF}\u{2A6E0}-\u{2A6FF}\u{2B739}-\u{2B73F}\u{2B81E}\u{2B81F}\u{2CEA2}-\u{2CEAF}\u{2EBE1}-\u{2F7FF}\u{2FA1E}-\u{2FFFF}\u{3134B}-\u{10FFFF}]?|[\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}][\0-\u2E7F\u2E9A\u2EF4-\u2EFF\u2FD6-\u3004\u3006\u3008-\u3020\u302A-\u3037\u303C-\u33FF\u4DC0-\u4DFF\uA000-\uF8FF\uFA6E\uFA6F\uFADA-\u{16FE1}\u{16FE4}-\u{16FEF}\u{16FF2}-\u{1FFFF}\u{2A6E0}-\u{2A6FF}\u{2B739}-\u{2B73F}\u{2B81E}\u{2B81F}\u{2CEA2}-\u{2CEAF}\u{2EBE1}-\u{2F7FF}\u{2FA1E}-\u{2FFFF}\u{3134B}-\u{10FFFF}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?[\)\xBB\u201D\u275E][\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?/gmu,
+        /[A-Za-z\xAA\xB5\xBA\xC0-\xD6\xD8-\xF6\xF8-\u02C1\u02C6-\u02D1\u02E0-\u02E4\u02EC\u02EE\u0370-\u0374\u0376\u0377\u037A-\u037D\u037F\u0386\u0388-\u038A\u038C\u038E-\u03A1\u03A3-\u03F5\u03F7-\u0481\u048A-\u052F\u0531-\u0556\u0559\u0560-\u0588\u05D0-\u05EA\u05EF-\u05F2\u0620-\u064A\u066E\u066F\u0671-\u06D3\u06D5\u06E5\u06E6\u06EE\u06EF\u06FA-\u06FC\u06FF\u0710\u0712-\u072F\u074D-\u07A5\u07B1\u07CA-\u07EA\u07F4\u07F5\u07FA\u0800-\u0815\u081A\u0824\u0828\u0840-\u0858\u0860-\u086A\u0870-\u0887\u0889-\u088E\u08A0-\u08C9\u0904-\u0939\u093D\u0950\u0958-\u0961\u0971-\u0980\u0985-\u098C\u098F\u0990\u0993-\u09A8\u09AA-\u09B0\u09B2\u09B6-\u09B9\u09BD\u09CE\u09DC\u09DD\u09DF-\u09E1\u09F0\u09F1\u09FC\u0A05-\u0A0A\u0A0F\u0A10\u0A13-\u0A28\u0A2A-\u0A30\u0A32\u0A33\u0A35\u0A36\u0A38\u0A39\u0A59-\u0A5C\u0A5E\u0A72-\u0A74\u0A85-\u0A8D\u0A8F-\u0A91\u0A93-\u0AA8\u0AAA-\u0AB0\u0AB2\u0AB3\u0AB5-\u0AB9\u0ABD\u0AD0\u0AE0\u0AE1\u0AF9\u0B05-\u0B0C\u0B0F\u0B10\u0B13-\u0B28\u0B2A-\u0B30\u0B32\u0B33\u0B35-\u0B39\u0B3D\u0B5C\u0B5D\u0B5F-\u0B61\u0B71\u0B83\u0B85-\u0B8A\u0B8E-\u0B90\u0B92-\u0B95\u0B99\u0B9A\u0B9C\u0B9E\u0B9F\u0BA3\u0BA4\u0BA8-\u0BAA\u0BAE-\u0BB9\u0BD0\u0C05-\u0C0C\u0C0E-\u0C10\u0C12-\u0C28\u0C2A-\u0C39\u0C3D\u0C58-\u0C5A\u0C5D\u0C60\u0C61\u0C80\u0C85-\u0C8C\u0C8E-\u0C90\u0C92-\u0CA8\u0CAA-\u0CB3\u0CB5-\u0CB9\u0CBD\u0CDD\u0CDE\u0CE0\u0CE1\u0CF1\u0CF2\u0D04-\u0D0C\u0D0E-\u0D10\u0D12-\u0D3A\u0D3D\u0D4E\u0D54-\u0D56\u0D5F-\u0D61\u0D7A-\u0D7F\u0D85-\u0D96\u0D9A-\u0DB1\u0DB3-\u0DBB\u0DBD\u0DC0-\u0DC6\u0E01-\u0E30\u0E32\u0E33\u0E40-\u0E46\u0E81\u0E82\u0E84\u0E86-\u0E8A\u0E8C-\u0EA3\u0EA5\u0EA7-\u0EB0\u0EB2\u0EB3\u0EBD\u0EC0-\u0EC4\u0EC6\u0EDC-\u0EDF\u0F00\u0F40-\u0F47\u0F49-\u0F6C\u0F88-\u0F8C\u1000-\u102A\u103F\u1050-\u1055\u105A-\u105D\u1061\u1065\u1066\u106E-\u1070\u1075-\u1081\u108E\u10A0-\u10C5\u10C7\u10CD\u10D0-\u10FA\u10FC-\u1248\u124A-\u124D\u1250-\u1256\u1258\u125A-\u125D\u1260-\u1288\u128A-\u128D\u1290-\u12B0\u12B2-\u12B5\u12B8-\u12BE\u12C0\u12C2-\u12C5\u12C8-\u12D6\u12D8-\u1310\u1312-\u1315\u1318-\u135A\u1380-\u138F\u13A0-\u13F5\u13F8-\u13FD\u1401-\u166C\u166F-\u167F\u1681-\u169A\u16A0-\u16EA\u16F1-\u16F8\u1700-\u1711\u171F-\u1731\u1740-\u1751\u1760-\u176C\u176E-\u1770\u1780-\u17B3\u17D7\u17DC\u1820-\u1878\u1880-\u1884\u1887-\u18A8\u18AA\u18B0-\u18F5\u1900-\u191E\u1950-\u196D\u1970-\u1974\u1980-\u19AB\u19B0-\u19C9\u1A00-\u1A16\u1A20-\u1A54\u1AA7\u1B05-\u1B33\u1B45-\u1B4C\u1B83-\u1BA0\u1BAE\u1BAF\u1BBA-\u1BE5\u1C00-\u1C23\u1C4D-\u1C4F\u1C5A-\u1C7D\u1C80-\u1C88\u1C90-\u1CBA\u1CBD-\u1CBF\u1CE9-\u1CEC\u1CEE-\u1CF3\u1CF5\u1CF6\u1CFA\u1D00-\u1DBF\u1E00-\u1F15\u1F18-\u1F1D\u1F20-\u1F45\u1F48-\u1F4D\u1F50-\u1F57\u1F59\u1F5B\u1F5D\u1F5F-\u1F7D\u1F80-\u1FB4\u1FB6-\u1FBC\u1FBE\u1FC2-\u1FC4\u1FC6-\u1FCC\u1FD0-\u1FD3\u1FD6-\u1FDB\u1FE0-\u1FEC\u1FF2-\u1FF4\u1FF6-\u1FFC\u2071\u207F\u2090-\u209C\u2102\u2107\u210A-\u2113\u2115\u2119-\u211D\u2124\u2126\u2128\u212A-\u212D\u212F-\u2139\u213C-\u213F\u2145-\u2149\u214E\u2183\u2184\u2C00-\u2CE4\u2CEB-\u2CEE\u2CF2\u2CF3\u2D00-\u2D25\u2D27\u2D2D\u2D30-\u2D67\u2D6F\u2D80-\u2D96\u2DA0-\u2DA6\u2DA8-\u2DAE\u2DB0-\u2DB6\u2DB8-\u2DBE\u2DC0-\u2DC6\u2DC8-\u2DCE\u2DD0-\u2DD6\u2DD8-\u2DDE\u2E2F\u3005\u3006\u3031-\u3035\u303B\u303C\u3041-\u3096\u309D-\u309F\u30A1-\u30FA\u30FC-\u30FF\u3105-\u312F\u3131-\u318E\u31A0-\u31BF\u31F0-\u31FF\u3400-\u4DBF\u4E00-\uA48C\uA4D0-\uA4FD\uA500-\uA60C\uA610-\uA61F\uA62A\uA62B\uA640-\uA66E\uA67F-\uA69D\uA6A0-\uA6E5\uA717-\uA71F\uA722-\uA788\uA78B-\uA7CA\uA7D0\uA7D1\uA7D3\uA7D5-\uA7D9\uA7F2-\uA801\uA803-\uA805\uA807-\uA80A\uA80C-\uA822\uA840-\uA873\uA882-\uA8B3\uA8F2-\uA8F7\uA8FB\uA8FD\uA8FE\uA90A-\uA925\uA930-\uA946\uA960-\uA97C\uA984-\uA9B2\uA9CF\uA9E0-\uA9E4\uA9E6-\uA9EF\uA9FA-\uA9FE\uAA00-\uAA28\uAA40-\uAA42\uAA44-\uAA4B\uAA60-\uAA76\uAA7A\uAA7E-\uAAAF\uAAB1\uAAB5\uAAB6\uAAB9-\uAABD\uAAC0\uAAC2\uAADB-\uAADD\uAAE0-\uAAEA\uAAF2-\uAAF4\uAB01-\uAB06\uAB09-\uAB0E\uAB11-\uAB16\uAB20-\uAB26\uAB28-\uAB2E\uAB30-\uAB5A\uAB5C-\uAB69\uAB70-\uABE2\uAC00-\uD7A3\uD7B0-\uD7C6\uD7CB-\uD7FB\uF900-\uFA6D\uFA70-\uFAD9\uFB00-\uFB06\uFB13-\uFB17\uFB1D\uFB1F-\uFB28\uFB2A-\uFB36\uFB38-\uFB3C\uFB3E\uFB40\uFB41\uFB43\uFB44\uFB46-\uFBB1\uFBD3-\uFD3D\uFD50-\uFD8F\uFD92-\uFDC7\uFDF0-\uFDFB\uFE70-\uFE74\uFE76-\uFEFC\uFF21-\uFF3A\uFF41-\uFF5A\uFF66-\uFFBE\uFFC2-\uFFC7\uFFCA-\uFFCF\uFFD2-\uFFD7\uFFDA-\uFFDC\u{10000}-\u{1000B}\u{1000D}-\u{10026}\u{10028}-\u{1003A}\u{1003C}\u{1003D}\u{1003F}-\u{1004D}\u{10050}-\u{1005D}\u{10080}-\u{100FA}\u{10280}-\u{1029C}\u{102A0}-\u{102D0}\u{10300}-\u{1031F}\u{1032D}-\u{10340}\u{10342}-\u{10349}\u{10350}-\u{10375}\u{10380}-\u{1039D}\u{103A0}-\u{103C3}\u{103C8}-\u{103CF}\u{10400}-\u{1049D}\u{104B0}-\u{104D3}\u{104D8}-\u{104FB}\u{10500}-\u{10527}\u{10530}-\u{10563}\u{10570}-\u{1057A}\u{1057C}-\u{1058A}\u{1058C}-\u{10592}\u{10594}\u{10595}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10600}-\u{10736}\u{10740}-\u{10755}\u{10760}-\u{10767}\u{10780}-\u{10785}\u{10787}-\u{107B0}\u{107B2}-\u{107BA}\u{10800}-\u{10805}\u{10808}\u{1080A}-\u{10835}\u{10837}\u{10838}\u{1083C}\u{1083F}-\u{10855}\u{10860}-\u{10876}\u{10880}-\u{1089E}\u{108E0}-\u{108F2}\u{108F4}\u{108F5}\u{10900}-\u{10915}\u{10920}-\u{10939}\u{10980}-\u{109B7}\u{109BE}\u{109BF}\u{10A00}\u{10A10}-\u{10A13}\u{10A15}-\u{10A17}\u{10A19}-\u{10A35}\u{10A60}-\u{10A7C}\u{10A80}-\u{10A9C}\u{10AC0}-\u{10AC7}\u{10AC9}-\u{10AE4}\u{10B00}-\u{10B35}\u{10B40}-\u{10B55}\u{10B60}-\u{10B72}\u{10B80}-\u{10B91}\u{10C00}-\u{10C48}\u{10C80}-\u{10CB2}\u{10CC0}-\u{10CF2}\u{10D00}-\u{10D23}\u{10E80}-\u{10EA9}\u{10EB0}\u{10EB1}\u{10F00}-\u{10F1C}\u{10F27}\u{10F30}-\u{10F45}\u{10F70}-\u{10F81}\u{10FB0}-\u{10FC4}\u{10FE0}-\u{10FF6}\u{11003}-\u{11037}\u{11071}\u{11072}\u{11075}\u{11083}-\u{110AF}\u{110D0}-\u{110E8}\u{11103}-\u{11126}\u{11144}\u{11147}\u{11150}-\u{11172}\u{11176}\u{11183}-\u{111B2}\u{111C1}-\u{111C4}\u{111DA}\u{111DC}\u{11200}-\u{11211}\u{11213}-\u{1122B}\u{11280}-\u{11286}\u{11288}\u{1128A}-\u{1128D}\u{1128F}-\u{1129D}\u{1129F}-\u{112A8}\u{112B0}-\u{112DE}\u{11305}-\u{1130C}\u{1130F}\u{11310}\u{11313}-\u{11328}\u{1132A}-\u{11330}\u{11332}\u{11333}\u{11335}-\u{11339}\u{1133D}\u{11350}\u{1135D}-\u{11361}\u{11400}-\u{11434}\u{11447}-\u{1144A}\u{1145F}-\u{11461}\u{11480}-\u{114AF}\u{114C4}\u{114C5}\u{114C7}\u{11580}-\u{115AE}\u{115D8}-\u{115DB}\u{11600}-\u{1162F}\u{11644}\u{11680}-\u{116AA}\u{116B8}\u{11700}-\u{1171A}\u{11740}-\u{11746}\u{11800}-\u{1182B}\u{118A0}-\u{118DF}\u{118FF}-\u{11906}\u{11909}\u{1190C}-\u{11913}\u{11915}\u{11916}\u{11918}-\u{1192F}\u{1193F}\u{11941}\u{119A0}-\u{119A7}\u{119AA}-\u{119D0}\u{119E1}\u{119E3}\u{11A00}\u{11A0B}-\u{11A32}\u{11A3A}\u{11A50}\u{11A5C}-\u{11A89}\u{11A9D}\u{11AB0}-\u{11AF8}\u{11C00}-\u{11C08}\u{11C0A}-\u{11C2E}\u{11C40}\u{11C72}-\u{11C8F}\u{11D00}-\u{11D06}\u{11D08}\u{11D09}\u{11D0B}-\u{11D30}\u{11D46}\u{11D60}-\u{11D65}\u{11D67}\u{11D68}\u{11D6A}-\u{11D89}\u{11D98}\u{11EE0}-\u{11EF2}\u{11FB0}\u{12000}-\u{12399}\u{12480}-\u{12543}\u{12F90}-\u{12FF0}\u{13000}-\u{1342E}\u{14400}-\u{14646}\u{16800}-\u{16A38}\u{16A40}-\u{16A5E}\u{16A70}-\u{16ABE}\u{16AD0}-\u{16AED}\u{16B00}-\u{16B2F}\u{16B40}-\u{16B43}\u{16B63}-\u{16B77}\u{16B7D}-\u{16B8F}\u{16E40}-\u{16E7F}\u{16F00}-\u{16F4A}\u{16F50}\u{16F93}-\u{16F9F}\u{16FE0}\u{16FE1}\u{16FE3}\u{17000}-\u{187F7}\u{18800}-\u{18CD5}\u{18D00}-\u{18D08}\u{1AFF0}-\u{1AFF3}\u{1AFF5}-\u{1AFFB}\u{1AFFD}\u{1AFFE}\u{1B000}-\u{1B122}\u{1B150}-\u{1B152}\u{1B164}-\u{1B167}\u{1B170}-\u{1B2FB}\u{1BC00}-\u{1BC6A}\u{1BC70}-\u{1BC7C}\u{1BC80}-\u{1BC88}\u{1BC90}-\u{1BC99}\u{1D400}-\u{1D454}\u{1D456}-\u{1D49C}\u{1D49E}\u{1D49F}\u{1D4A2}\u{1D4A5}\u{1D4A6}\u{1D4A9}-\u{1D4AC}\u{1D4AE}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D505}\u{1D507}-\u{1D50A}\u{1D50D}-\u{1D514}\u{1D516}-\u{1D51C}\u{1D51E}-\u{1D539}\u{1D53B}-\u{1D53E}\u{1D540}-\u{1D544}\u{1D546}\u{1D54A}-\u{1D550}\u{1D552}-\u{1D6A5}\u{1D6A8}-\u{1D6C0}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6FA}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D734}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D76E}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D7A8}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7CB}\u{1DF00}-\u{1DF1E}\u{1E100}-\u{1E12C}\u{1E137}-\u{1E13D}\u{1E14E}\u{1E290}-\u{1E2AD}\u{1E2C0}-\u{1E2EB}\u{1E7E0}-\u{1E7E6}\u{1E7E8}-\u{1E7EB}\u{1E7ED}\u{1E7EE}\u{1E7F0}-\u{1E7FE}\u{1E800}-\u{1E8C4}\u{1E900}-\u{1E943}\u{1E94B}\u{1EE00}-\u{1EE03}\u{1EE05}-\u{1EE1F}\u{1EE21}\u{1EE22}\u{1EE24}\u{1EE27}\u{1EE29}-\u{1EE32}\u{1EE34}-\u{1EE37}\u{1EE39}\u{1EE3B}\u{1EE42}\u{1EE47}\u{1EE49}\u{1EE4B}\u{1EE4D}-\u{1EE4F}\u{1EE51}\u{1EE52}\u{1EE54}\u{1EE57}\u{1EE59}\u{1EE5B}\u{1EE5D}\u{1EE5F}\u{1EE61}\u{1EE62}\u{1EE64}\u{1EE67}-\u{1EE6A}\u{1EE6C}-\u{1EE72}\u{1EE74}-\u{1EE77}\u{1EE79}-\u{1EE7C}\u{1EE7E}\u{1EE80}-\u{1EE89}\u{1EE8B}-\u{1EE9B}\u{1EEA1}-\u{1EEA3}\u{1EEA5}-\u{1EEA9}\u{1EEAB}-\u{1EEBB}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[ \):;\u2022\u3001\u3002\u300A-\u300D\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]|[\(,1A-Za-\{\}\xAA\xB5\xBA\xC0-\xD6\xD8-\xF6\xF8-\u02C1\u02C6-\u02D1\u02E0-\u02E4\u02EC\u02EE\u0370-\u0374\u0376\u0377\u037A-\u037D\u037F\u0386\u0388-\u038A\u038C\u038E-\u03A1\u03A3-\u03F5\u03F7-\u0481\u048A-\u052F\u0531-\u0556\u0559\u0560-\u0588\u05D0-\u05EA\u05EF-\u05F2\u0620-\u064A\u066E\u066F\u0671-\u06D3\u06D5\u06E5\u06E6\u06EE\u06EF\u06FA-\u06FC\u06FF\u0710\u0712-\u072F\u074D-\u07A5\u07B1\u07CA-\u07EA\u07F4\u07F5\u07FA\u0800-\u0815\u081A\u0824\u0828\u0840-\u0858\u0860-\u086A\u0870-\u0887\u0889-\u088E\u08A0-\u08C9\u0904-\u0939\u093D\u0950\u0958-\u0961\u0971-\u0980\u0985-\u098C\u098F\u0990\u0993-\u09A8\u09AA-\u09B0\u09B2\u09B6-\u09B9\u09BD\u09CE\u09DC\u09DD\u09DF-\u09E1\u09F0\u09F1\u09FC\u0A05-\u0A0A\u0A0F\u0A10\u0A13-\u0A28\u0A2A-\u0A30\u0A32\u0A33\u0A35\u0A36\u0A38\u0A39\u0A59-\u0A5C\u0A5E\u0A72-\u0A74\u0A85-\u0A8D\u0A8F-\u0A91\u0A93-\u0AA8\u0AAA-\u0AB0\u0AB2\u0AB3\u0AB5-\u0AB9\u0ABD\u0AD0\u0AE0\u0AE1\u0AF9\u0B05-\u0B0C\u0B0F\u0B10\u0B13-\u0B28\u0B2A-\u0B30\u0B32\u0B33\u0B35-\u0B39\u0B3D\u0B5C\u0B5D\u0B5F-\u0B61\u0B71\u0B83\u0B85-\u0B8A\u0B8E-\u0B90\u0B92-\u0B95\u0B99\u0B9A\u0B9C\u0B9E\u0B9F\u0BA3\u0BA4\u0BA8-\u0BAA\u0BAE-\u0BB9\u0BD0\u0C05-\u0C0C\u0C0E-\u0C10\u0C12-\u0C28\u0C2A-\u0C39\u0C3D\u0C58-\u0C5A\u0C5D\u0C60\u0C61\u0C80\u0C85-\u0C8C\u0C8E-\u0C90\u0C92-\u0CA8\u0CAA-\u0CB3\u0CB5-\u0CB9\u0CBD\u0CDD\u0CDE\u0CE0\u0CE1\u0CF1\u0CF2\u0D04-\u0D0C\u0D0E-\u0D10\u0D12-\u0D3A\u0D3D\u0D4E\u0D54-\u0D56\u0D5F-\u0D61\u0D7A-\u0D7F\u0D85-\u0D96\u0D9A-\u0DB1\u0DB3-\u0DBB\u0DBD\u0DC0-\u0DC6\u0E01-\u0E30\u0E32\u0E33\u0E40-\u0E46\u0E81\u0E82\u0E84\u0E86-\u0E8A\u0E8C-\u0EA3\u0EA5\u0EA7-\u0EB0\u0EB2\u0EB3\u0EBD\u0EC0-\u0EC4\u0EC6\u0EDC-\u0EDF\u0F00\u0F40-\u0F47\u0F49-\u0F6C\u0F88-\u0F8C\u1000-\u102A\u103F\u1050-\u1055\u105A-\u105D\u1061\u1065\u1066\u106E-\u1070\u1075-\u1081\u108E\u10A0-\u10C5\u10C7\u10CD\u10D0-\u10FA\u10FC-\u1248\u124A-\u124D\u1250-\u1256\u1258\u125A-\u125D\u1260-\u1288\u128A-\u128D\u1290-\u12B0\u12B2-\u12B5\u12B8-\u12BE\u12C0\u12C2-\u12C5\u12C8-\u12D6\u12D8-\u1310\u1312-\u1315\u1318-\u135A\u1380-\u138F\u13A0-\u13F5\u13F8-\u13FD\u1401-\u166C\u166F-\u167F\u1681-\u169A\u16A0-\u16EA\u16F1-\u16F8\u1700-\u1711\u171F-\u1731\u1740-\u1751\u1760-\u176C\u176E-\u1770\u1780-\u17B3\u17D7\u17DC\u1820-\u1878\u1880-\u1884\u1887-\u18A8\u18AA\u18B0-\u18F5\u1900-\u191E\u1950-\u196D\u1970-\u1974\u1980-\u19AB\u19B0-\u19C9\u1A00-\u1A16\u1A20-\u1A54\u1AA7\u1B05-\u1B33\u1B45-\u1B4C\u1B83-\u1BA0\u1BAE\u1BAF\u1BBA-\u1BE5\u1C00-\u1C23\u1C4D-\u1C4F\u1C5A-\u1C7D\u1C80-\u1C88\u1C90-\u1CBA\u1CBD-\u1CBF\u1CE9-\u1CEC\u1CEE-\u1CF3\u1CF5\u1CF6\u1CFA\u1D00-\u1DBF\u1E00-\u1F15\u1F18-\u1F1D\u1F20-\u1F45\u1F48-\u1F4D\u1F50-\u1F57\u1F59\u1F5B\u1F5D\u1F5F-\u1F7D\u1F80-\u1FB4\u1FB6-\u1FBC\u1FBE\u1FC2-\u1FC4\u1FC6-\u1FCC\u1FD0-\u1FD3\u1FD6-\u1FDB\u1FE0-\u1FEC\u1FF2-\u1FF4\u1FF6-\u1FFC\u2071\u207F\u2090-\u209C\u2102\u2107\u210A-\u2113\u2115\u2119-\u211D\u2124\u2126\u2128\u212A-\u212D\u212F-\u2139\u213C-\u213F\u2145-\u2149\u214E\u2183\u2184\u2C00-\u2CE4\u2CEB-\u2CEE\u2CF2\u2CF3\u2D00-\u2D25\u2D27\u2D2D\u2D30-\u2D67\u2D6F\u2D80-\u2D96\u2DA0-\u2DA6\u2DA8-\u2DAE\u2DB0-\u2DB6\u2DB8-\u2DBE\u2DC0-\u2DC6\u2DC8-\u2DCE\u2DD0-\u2DD6\u2DD8-\u2DDE\u2E2F\u3005\u3006\u3031-\u3035\u303B\u303C\u3041-\u3096\u309D-\u309F\u30A1-\u30FA\u30FC-\u30FF\u3105-\u312F\u3131-\u318E\u31A0-\u31BF\u31F0-\u31FF\u3400-\u4DBF\u4E00-\uA48C\uA4D0-\uA4FD\uA500-\uA60C\uA610-\uA61F\uA62A\uA62B\uA640-\uA66E\uA67F-\uA69D\uA6A0-\uA6E5\uA717-\uA71F\uA722-\uA788\uA78B-\uA7CA\uA7D0\uA7D1\uA7D3\uA7D5-\uA7D9\uA7F2-\uA801\uA803-\uA805\uA807-\uA80A\uA80C-\uA822\uA840-\uA873\uA882-\uA8B3\uA8F2-\uA8F7\uA8FB\uA8FD\uA8FE\uA90A-\uA925\uA930-\uA946\uA960-\uA97C\uA984-\uA9B2\uA9CF\uA9E0-\uA9E4\uA9E6-\uA9EF\uA9FA-\uA9FE\uAA00-\uAA28\uAA40-\uAA42\uAA44-\uAA4B\uAA60-\uAA76\uAA7A\uAA7E-\uAAAF\uAAB1\uAAB5\uAAB6\uAAB9-\uAABD\uAAC0\uAAC2\uAADB-\uAADD\uAAE0-\uAAEA\uAAF2-\uAAF4\uAB01-\uAB06\uAB09-\uAB0E\uAB11-\uAB16\uAB20-\uAB26\uAB28-\uAB2E\uAB30-\uAB5A\uAB5C-\uAB69\uAB70-\uABE2\uAC00-\uD7A3\uD7B0-\uD7C6\uD7CB-\uD7FB\uF900-\uFA6D\uFA70-\uFAD9\uFB00-\uFB06\uFB13-\uFB17\uFB1D\uFB1F-\uFB28\uFB2A-\uFB36\uFB38-\uFB3C\uFB3E\uFB40\uFB41\uFB43\uFB44\uFB46-\uFBB1\uFBD3-\uFD3D\uFD50-\uFD8F\uFD92-\uFDC7\uFDF0-\uFDFB\uFE70-\uFE74\uFE76-\uFEFC\uFF21-\uFF3A\uFF41-\uFF5A\uFF66-\uFFBE\uFFC2-\uFFC7\uFFCA-\uFFCF\uFFD2-\uFFD7\uFFDA-\uFFDC\u{10000}-\u{1000B}\u{1000D}-\u{10026}\u{10028}-\u{1003A}\u{1003C}\u{1003D}\u{1003F}-\u{1004D}\u{10050}-\u{1005D}\u{10080}-\u{100FA}\u{10280}-\u{1029C}\u{102A0}-\u{102D0}\u{10300}-\u{1031F}\u{1032D}-\u{10340}\u{10342}-\u{10349}\u{10350}-\u{10375}\u{10380}-\u{1039D}\u{103A0}-\u{103C3}\u{103C8}-\u{103CF}\u{10400}-\u{1049D}\u{104B0}-\u{104D3}\u{104D8}-\u{104FB}\u{10500}-\u{10527}\u{10530}-\u{10563}\u{10570}-\u{1057A}\u{1057C}-\u{1058A}\u{1058C}-\u{10592}\u{10594}\u{10595}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10600}-\u{10736}\u{10740}-\u{10755}\u{10760}-\u{10767}\u{10780}-\u{10785}\u{10787}-\u{107B0}\u{107B2}-\u{107BA}\u{10800}-\u{10805}\u{10808}\u{1080A}-\u{10835}\u{10837}\u{10838}\u{1083C}\u{1083F}-\u{10855}\u{10860}-\u{10876}\u{10880}-\u{1089E}\u{108E0}-\u{108F2}\u{108F4}\u{108F5}\u{10900}-\u{10915}\u{10920}-\u{10939}\u{10980}-\u{109B7}\u{109BE}\u{109BF}\u{10A00}\u{10A10}-\u{10A13}\u{10A15}-\u{10A17}\u{10A19}-\u{10A35}\u{10A60}-\u{10A7C}\u{10A80}-\u{10A9C}\u{10AC0}-\u{10AC7}\u{10AC9}-\u{10AE4}\u{10B00}-\u{10B35}\u{10B40}-\u{10B55}\u{10B60}-\u{10B72}\u{10B80}-\u{10B91}\u{10C00}-\u{10C48}\u{10C80}-\u{10CB2}\u{10CC0}-\u{10CF2}\u{10D00}-\u{10D23}\u{10E80}-\u{10EA9}\u{10EB0}\u{10EB1}\u{10F00}-\u{10F1C}\u{10F27}\u{10F30}-\u{10F45}\u{10F70}-\u{10F81}\u{10FB0}-\u{10FC4}\u{10FE0}-\u{10FF6}\u{11003}-\u{11037}\u{11071}\u{11072}\u{11075}\u{11083}-\u{110AF}\u{110D0}-\u{110E8}\u{11103}-\u{11126}\u{11144}\u{11147}\u{11150}-\u{11172}\u{11176}\u{11183}-\u{111B2}\u{111C1}-\u{111C4}\u{111DA}\u{111DC}\u{11200}-\u{11211}\u{11213}-\u{1122B}\u{11280}-\u{11286}\u{11288}\u{1128A}-\u{1128D}\u{1128F}-\u{1129D}\u{1129F}-\u{112A8}\u{112B0}-\u{112DE}\u{11305}-\u{1130C}\u{1130F}\u{11310}\u{11313}-\u{11328}\u{1132A}-\u{11330}\u{11332}\u{11333}\u{11335}-\u{11339}\u{1133D}\u{11350}\u{1135D}-\u{11361}\u{11400}-\u{11434}\u{11447}-\u{1144A}\u{1145F}-\u{11461}\u{11480}-\u{114AF}\u{114C4}\u{114C5}\u{114C7}\u{11580}-\u{115AE}\u{115D8}-\u{115DB}\u{11600}-\u{1162F}\u{11644}\u{11680}-\u{116AA}\u{116B8}\u{11700}-\u{1171A}\u{11740}-\u{11746}\u{11800}-\u{1182B}\u{118A0}-\u{118DF}\u{118FF}-\u{11906}\u{11909}\u{1190C}-\u{11913}\u{11915}\u{11916}\u{11918}-\u{1192F}\u{1193F}\u{11941}\u{119A0}-\u{119A7}\u{119AA}-\u{119D0}\u{119E1}\u{119E3}\u{11A00}\u{11A0B}-\u{11A32}\u{11A3A}\u{11A50}\u{11A5C}-\u{11A89}\u{11A9D}\u{11AB0}-\u{11AF8}\u{11C00}-\u{11C08}\u{11C0A}-\u{11C2E}\u{11C40}\u{11C72}-\u{11C8F}\u{11D00}-\u{11D06}\u{11D08}\u{11D09}\u{11D0B}-\u{11D30}\u{11D46}\u{11D60}-\u{11D65}\u{11D67}\u{11D68}\u{11D6A}-\u{11D89}\u{11D98}\u{11EE0}-\u{11EF2}\u{11FB0}\u{12000}-\u{12399}\u{12480}-\u{12543}\u{12F90}-\u{12FF0}\u{13000}-\u{1342E}\u{14400}-\u{14646}\u{16800}-\u{16A38}\u{16A40}-\u{16A5E}\u{16A70}-\u{16ABE}\u{16AD0}-\u{16AED}\u{16B00}-\u{16B2F}\u{16B40}-\u{16B43}\u{16B63}-\u{16B77}\u{16B7D}-\u{16B8F}\u{16E40}-\u{16E7F}\u{16F00}-\u{16F4A}\u{16F50}\u{16F93}-\u{16F9F}\u{16FE0}\u{16FE1}\u{16FE3}\u{17000}-\u{187F7}\u{18800}-\u{18CD5}\u{18D00}-\u{18D08}\u{1AFF0}-\u{1AFF3}\u{1AFF5}-\u{1AFFB}\u{1AFFD}\u{1AFFE}\u{1B000}-\u{1B122}\u{1B150}-\u{1B152}\u{1B164}-\u{1B167}\u{1B170}-\u{1B2FB}\u{1BC00}-\u{1BC6A}\u{1BC70}-\u{1BC7C}\u{1BC80}-\u{1BC88}\u{1BC90}-\u{1BC99}\u{1D400}-\u{1D454}\u{1D456}-\u{1D49C}\u{1D49E}\u{1D49F}\u{1D4A2}\u{1D4A5}\u{1D4A6}\u{1D4A9}-\u{1D4AC}\u{1D4AE}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D505}\u{1D507}-\u{1D50A}\u{1D50D}-\u{1D514}\u{1D516}-\u{1D51C}\u{1D51E}-\u{1D539}\u{1D53B}-\u{1D53E}\u{1D540}-\u{1D544}\u{1D546}\u{1D54A}-\u{1D550}\u{1D552}-\u{1D6A5}\u{1D6A8}-\u{1D6C0}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6FA}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D734}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D76E}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D7A8}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7CB}\u{1DF00}-\u{1DF1E}\u{1E100}-\u{1E12C}\u{1E137}-\u{1E13D}\u{1E14E}\u{1E290}-\u{1E2AD}\u{1E2C0}-\u{1E2EB}\u{1E7E0}-\u{1E7E6}\u{1E7E8}-\u{1E7EB}\u{1E7ED}\u{1E7EE}\u{1E7F0}-\u{1E7FE}\u{1E800}-\u{1E8C4}\u{1E900}-\u{1E943}\u{1E94B}\u{1EE00}-\u{1EE03}\u{1EE05}-\u{1EE1F}\u{1EE21}\u{1EE22}\u{1EE24}\u{1EE27}\u{1EE29}-\u{1EE32}\u{1EE34}-\u{1EE37}\u{1EE39}\u{1EE3B}\u{1EE42}\u{1EE47}\u{1EE49}\u{1EE4B}\u{1EE4D}-\u{1EE4F}\u{1EE51}\u{1EE52}\u{1EE54}\u{1EE57}\u{1EE59}\u{1EE5B}\u{1EE5D}\u{1EE5F}\u{1EE61}\u{1EE62}\u{1EE64}\u{1EE67}-\u{1EE6A}\u{1EE6C}-\u{1EE72}\u{1EE74}-\u{1EE77}\u{1EE79}-\u{1EE7C}\u{1EE7E}\u{1EE80}-\u{1EE89}\u{1EE8B}-\u{1EE9B}\u{1EEA1}-\u{1EEA3}\u{1EEA5}-\u{1EEA9}\u{1EEAB}-\u{1EEBB}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]/gmu,
+        /[\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]/gmu,
+      ]
+        .map((e) => e.source)
+        .join("|"),
+      "gum",
+    );
+    return (t) =>
+      t
+        .replace(/&nbsp;/g, " ")
+        .replace(/ /g, " ")
+        .match(e);
+  })(),
+  CHINESE_LANGUAGE_CODES = ["zh_cn", "zh_sg", "zh_tw"],
+  splitWords = (e, t = 0) => {
+    const n = R.strings.settings.LANGUAGE_CODE().toLowerCase();
+    return CHINESE_LANGUAGE_CODES.includes(n)
+      ? splitChinese(e)
+      : "ja" === n
+        ? loadDefaultJapaneseParser()
+            .parse(e)
+            .map((e) => convertNbsp(e))
+        : splitEuropean(e, t);
+  },
+  formatString = (e, t, n) =>
+    e.split(/%\((.*?)\)(?:[sd])?/g).map((e) => (n && e in n ? n[e] : splitWords(e, t))),
+  base$55 = "Formattext_bb80854d",
+  fadeInWithScale$64 = "Formattext_fadeInWithScale_5d59be47",
+  slideUp$64 = "Formattext_slideUp_5d59be47",
+  blink$64 = "Formattext_blink_5d59be47",
+  scale$64 = "Formattext_scale_5d59be47",
+  rotate$64 = "Formattext_rotate_5d59be47",
+  windowIn$64 = "Formattext_windowIn_5d59be47",
+  fadeOut$64 = "Formattext_fadeOut_5d59be47",
+  fadeIn$64 = "Formattext_fadeIn_5d59be47",
+  FormatText_module_default = {
+    base: base$55,
+    fadeInWithScale: fadeInWithScale$64,
+    slideUp: slideUp$64,
+    blink: blink$64,
+    scale: scale$64,
+    rotate: rotate$64,
+    windowIn: windowIn$64,
+    fadeOut: fadeOut$64,
+    fadeIn: fadeIn$64,
+  },
+  FormatText$1 = ({
+    binding: e,
+    text: t = "",
+    classMix: n,
+    alignment: r = Alignment.left,
+    formatWithBrackets: a,
+  }) =>
+    null === t
+      ? (console.error("FormatText was supplied with 'null'"), null)
+      : (0, import_jsx_runtime.jsx)(import_react.Fragment, {
+          children: (a && e ? format(t, e) : t)
+            .split("\n")
+            .map((t, a) =>
+              (0, import_jsx_runtime.jsx)(
+                "div",
+                {
+                  className: (0, import_classnames.default)(FormatText_module_default.base, n),
+                  children: formatString(t, r, e).map((e, t) =>
+                    (0, import_jsx_runtime.jsx)(
+                      import_react.Fragment,
+                      { children: e },
+                      `${t}-${e}`,
+                    ),
+                  ),
+                },
+                `${t}-${a}`,
+              ),
+            ),
+        }),
+  base$54 = "CloseButton_7488a1b8",
+  base__medium$4 = "CloseButton_base__medium_97d04067",
+  base__small$10 = "CloseButton_base__small_c1b29bae",
+  base__extraSmall$1 = "CloseButton_base__extraSmall_f52764c1",
+  base__x96x96$1 = "CloseButton_base__x96x96_8157b84d",
+  base__x32x32 = "CloseButton_base__x32x32_6466ea31",
+  fadeInWithScale$63 = "CloseButton_fadeInWithScale_987cb365",
+  slideUp$63 = "CloseButton_slideUp_987cb365",
+  blink$63 = "CloseButton_blink_987cb365",
+  scale$63 = "CloseButton_scale_987cb365",
+  rotate$63 = "CloseButton_rotate_987cb365",
+  windowIn$63 = "CloseButton_windowIn_987cb365",
+  fadeOut$63 = "CloseButton_fadeOut_987cb365",
+  fadeIn$63 = "CloseButton_fadeIn_987cb365",
+  close_button_module_default = {
+    base: base$54,
+    base__medium: base__medium$4,
+    base__small: base__small$10,
+    base__extraSmall: base__extraSmall$1,
+    base__x96x96: base__x96x96$1,
+    base__x32x32: base__x32x32,
+    fadeInWithScale: fadeInWithScale$63,
+    slideUp: slideUp$63,
+    blink: blink$63,
+    scale: scale$63,
+    rotate: rotate$63,
+    windowIn: windowIn$63,
+    fadeOut: fadeOut$63,
+    fadeIn: fadeIn$63,
+  },
+  sizes$9 = { medium: "medium", small: "small", extraSmall: "extraSmall" },
+  upscaleImageSizes = {
+    [sizes$9.medium]: "x96x96",
+    [sizes$9.small]: sizes$9.medium,
+    [sizes$9.extraSmall]: "x32x32",
+  };
+function CloseButton({
+  size: e = sizes$9.medium,
+  hoverSound: t = sounds$1.highlight,
+  clickSound: n = sounds$1.click,
+  className: r,
+  onHover: a,
+  onClose: o,
+}) {
+  const i = useUpscale(
+    close_button_module_default[`base__${e}`],
+    close_button_module_default[`base__${upscaleImageSizes[e]}`],
+  );
+  return (0, import_jsx_runtime.jsx)("div", {
+    className: (0, import_classnames.default)(close_button_module_default.base, i, r),
+    onMouseEnter: () => {
+      (play$1.sound(t), a?.());
+    },
+    onClick: () => {
+      (play$1.sound(n), o());
+    },
+  });
+}
+CloseButton.size = sizes$9;
+var themes$1 = { primary: "primary", secondary: "secondary", custom: "custom" },
+  sizes$8 = { extraSmall: "extraSmall", small: "small", medium: "medium", large: "large" },
+  falsyToString = (e) => ("boolean" == typeof e ? `${e}` : 0 === e ? "0" : e),
+  cx$19 = clsx,
+  cva = (e, t) => (n) => {
+    var r;
+    if (null == (null == t ? void 0 : t.variants))
+      return cx$19(e, null == n ? void 0 : n.class, null == n ? void 0 : n.className);
+    const { variants: a, defaultVariants: o } = t,
+      i = Object.keys(a).map((e) => {
+        const t = null == n ? void 0 : n[e],
+          r = null == o ? void 0 : o[e];
+        if (null === t) return null;
+        const i = falsyToString(t) || falsyToString(r);
+        return a[e][i];
+      }),
+      s =
+        n &&
+        Object.entries(n).reduce((e, t) => {
+          let [n, r] = t;
+          return (void 0 === r || (e[n] = r), e);
+        }, {});
+    return cx$19(
+      e,
+      i,
+      null == t || null === (r = t.compoundVariants) || void 0 === r
+        ? void 0
+        : r.reduce((e, t) => {
+            let { class: n, className: r, ...a } = t;
+            return Object.entries(a).every((e) => {
+              let [t, n] = e;
+              return Array.isArray(n) ? n.includes({ ...o, ...s }[t]) : { ...o, ...s }[t] === n;
+            })
+              ? [...e, n, r]
+              : e;
+          }, []),
+      null == n ? void 0 : n.class,
+      null == n ? void 0 : n.className,
+    );
+  };
+function defineStyledComponent(e, t, n) {
+  const r = "object" == typeof t && "cva" in t ? t.cva?.variants : n?.variants,
+    a = r ? Object.keys(r) : [];
+  if ("object" == typeof t) {
+    const n = t,
+      r = cva(n.className, n.cva),
+      o = n.element,
+      i = (0, import_react.forwardRef)(function (e, t) {
+        return (0, import_react.createElement)(o, {
+          ...("function" == typeof o ? e : cleanProps(a, e)),
+          ref: t,
+          className: r(e),
+        });
+      });
+    return ((i.displayName = e), n.cva && (i.cva = n.cva), i);
+  }
+  const o = cva(t, n),
+    i = (0, import_react.forwardRef)(function (t, n) {
+      return (0, import_jsx_runtime.jsx)("div", {
+        "data-name": e,
+        ...cleanProps(a, t),
+        ref: n,
+        className: o(t),
+      });
+    });
+  return ((i.displayName = e), n && (i.cva = n), i);
+}
+function cleanProps(e, t) {
+  if (0 === e.length) return t;
+  const n = { ...t };
+  for (const r of e) delete n[r];
+  return n;
+}
+var base$53 = "HeadlessButton_df8536fc",
+  fadeInWithScale$62 = "HeadlessButton_fadeInWithScale_6a626904",
+  slideUp$62 = "HeadlessButton_slideUp_6a626904",
+  blink$62 = "HeadlessButton_blink_6a626904",
+  scale$62 = "HeadlessButton_scale_6a626904",
+  rotate$62 = "HeadlessButton_rotate_6a626904",
+  windowIn$62 = "HeadlessButton_windowIn_6a626904",
+  fadeOut$62 = "HeadlessButton_fadeOut_6a626904",
+  fadeIn$62 = "HeadlessButton_fadeIn_6a626904",
+  headless_button_module_default = {
+    base: base$53,
+    fadeInWithScale: fadeInWithScale$62,
+    slideUp: slideUp$62,
+    blink: blink$62,
+    scale: scale$62,
+    rotate: rotate$62,
+    windowIn: windowIn$62,
+    fadeOut: fadeOut$62,
+    fadeIn: fadeIn$62,
+  },
+  HeadlessButtonBase = defineStyledComponent("Button", {
+    element: "button",
+    className: headless_button_module_default.base,
+  }),
+  HeadlessButton = (0, import_react.forwardRef)(function (
+    {
+      children: e,
+      onClick: t,
+      onMouseEnter: n,
+      soundTarget: r,
+      disabled: a = !1,
+      silent: o = !1,
+      ...i
+    },
+    s,
+  ) {
+    const u = useSounds();
+    return (0, import_jsx_runtime.jsx)(HeadlessButtonBase, {
+      ...i,
+      ref: s,
+      onMouseEnter: function (e) {
+        (a || o || u.play("mouse-enter", { target: r || "Button", original: e }), n?.(e));
+      },
+      onClick: function (e) {
+        a || (o || u.play("click", { target: r || "Button", original: e }), t?.(e));
+      },
+      children: e,
+    });
+  }),
+  background$8 = "Button_background_98ebcfb8",
+  border$5 = "Button_border_7e6390d7",
+  overlay$3 = "Button_overlay_174632c8",
+  base$52 = "Button_70871946",
+  base__enabled$1 = "Button_base__enabled_96634d40",
+  base__disabled$5 = "Button_base__disabled_b713e04a",
+  content$7 = "Button_content_298de63f",
+  content__fontAligned = "Button_content__fontAligned_66115778",
+  fadeInWithScale$61 = "Button_fadeInWithScale_6bcdc8c",
+  slideUp$61 = "Button_slideUp_6bcdc8c",
+  blink$61 = "Button_blink_6bcdc8c",
+  scale$61 = "Button_scale_6bcdc8c",
+  rotate$61 = "Button_rotate_6bcdc8c",
+  windowIn$61 = "Button_windowIn_6bcdc8c",
+  fadeOut$61 = "Button_fadeOut_6bcdc8c",
+  fadeIn$61 = "Button_fadeIn_6bcdc8c",
+  button_module_default = {
+    background: background$8,
+    border: border$5,
+    overlay: overlay$3,
+    base: base$52,
+    base__enabled: base__enabled$1,
+    base__disabled: base__disabled$5,
+    "base__size-extraSmall": "Button_base__size-extraSmall_d0cdb5ed",
+    "base__size-small": "Button_base__size-small_fc7095a4",
+    "base__size-medium": "Button_base__size-medium_814d61f0",
+    "base__size-large": "Button_base__size-large_83da852e",
+    "base__theme-primary": "Button_base__theme-primary_8ba55469",
+    "base__theme-secondary": "Button_base__theme-secondary_3fa4afc",
+    content: content$7,
+    content__fontAligned: content__fontAligned,
+    fadeInWithScale: fadeInWithScale$61,
+    slideUp: slideUp$61,
+    blink: blink$61,
+    scale: scale$61,
+    rotate: rotate$61,
+    windowIn: windowIn$61,
+    fadeOut: fadeOut$61,
+    fadeIn: fadeIn$61,
+  },
+  Button$1 = (0, import_react.forwardRef)(function (
+    {
+      children: e,
+      size: t = sizes$8.large,
+      theme: n = themes$1.primary,
+      disabled: r = !1,
+      silent: a = !1,
+      autoAlignContent: o = !0,
+      classNames: i,
+      className: s,
+      ...u
+    },
+    l,
+  ) {
+    return (0, import_jsx_runtime.jsxs)(HeadlessButton, {
+      ...u,
+      ref: l,
+      silent: a,
+      disabled: r,
+      className: clsx(
+        button_module_default.base,
+        button_module_default[`base__size-${t}`],
+        button_module_default[`base__theme-${n}`],
+        r ? button_module_default.base__disabled : button_module_default.base__enabled,
+        s,
+        i?.base,
+      ),
+      onClick: function (e) {
+        r || u.onClick?.(e);
+      },
+      children: [
+        (0, import_jsx_runtime.jsx)("div", {
+          className: clsx(button_module_default.background, i?.background),
+        }),
+        (0, import_jsx_runtime.jsx)("div", {
+          className: clsx(button_module_default.border, i?.border),
+        }),
+        (0, import_jsx_runtime.jsx)("div", {
+          className: clsx(button_module_default.overlay, i?.overlay),
+        }),
+        (0, import_jsx_runtime.jsx)("div", {
+          className: clsx(
+            button_module_default.content,
+            o && button_module_default.content__fontAligned,
+            i?.content,
+          ),
+          children: e,
+        }),
+      ],
+    });
+  });
+function ColorsProvider(e) {
+  return (0, import_jsx_runtime.jsx)(import_jsx_runtime.Fragment, { children: e.children });
+}
+function UIProvider(e) {
+  return (0, import_jsx_runtime.jsx)(ColorsProvider, {
+    children: (0, import_jsx_runtime.jsx)(SoundsProvider, {
+      overrides: e.soundsOverrides,
+      severity: e.soundSeverity,
+      silent: e.soundsOff,
+      children: e.children,
+    }),
+  });
+}
+((Button$1.themes = themes$1), (Button$1.sizes = sizes$8));
 var RewardType$1 = (function (e) {
     return (
       (e.Items = "items"),
@@ -23188,21 +24479,8 @@ var VideoForwarded$1 = (0, import_react.forwardRef)(function (
       })
     );
   }),
-  Video$1 = (0, import_react.memo)(VideoForwarded$1);
-function ColorsProvider(e) {
-  return (0, import_jsx_runtime.jsx)(import_jsx_runtime.Fragment, { children: e.children });
-}
-function UIProvider(e) {
-  return (0, import_jsx_runtime.jsx)(ColorsProvider, {
-    children: (0, import_jsx_runtime.jsx)(SoundsProvider, {
-      overrides: e.soundsOverrides,
-      severity: e.soundSeverity,
-      silent: e.soundsOff,
-      children: e.children,
-    }),
-  });
-}
-var NodeTypes = { Text: 1, Tag: 2, Var: 3 };
+  Video$1 = (0, import_react.memo)(VideoForwarded$1),
+  NodeTypes = { Text: 1, Tag: 2, Var: 3 };
 function parseArguments(e) {
   const t = [];
   let n = "",
@@ -23268,30 +24546,30 @@ function parse(e, t) {
 }
 var COLORS =
     "blackReal, whiteReal, white, whiteOrange, whiteSpanish, par, parSecondary, parTertiary, infoRed, red, redDark, yellow, orange, cream, brown, greenBright, green, greenDark, blueBooster, blueTeamkiller, cred, gold, bond, prom",
-  base$55 = "FormatText_db904f12",
+  base$51 = "FormatText_db904f12",
   base__fullSize = "FormatText_base__fullSize_a514958e",
   nowrap = "FormatText_nowrap_ff69eca3",
-  fadeInWithScale$64 = "FormatText_fadeInWithScale_d6a0698c",
-  slideUp$64 = "FormatText_slideUp_d6a0698c",
-  blink$64 = "FormatText_blink_d6a0698c",
-  scale$64 = "FormatText_scale_d6a0698c",
-  rotate$64 = "FormatText_rotate_d6a0698c",
-  windowIn$64 = "FormatText_windowIn_d6a0698c",
-  fadeOut$64 = "FormatText_fadeOut_d6a0698c",
-  fadeIn$64 = "FormatText_fadeIn_d6a0698c",
+  fadeInWithScale$60 = "FormatText_fadeInWithScale_d6a0698c",
+  slideUp$60 = "FormatText_slideUp_d6a0698c",
+  blink$60 = "FormatText_blink_d6a0698c",
+  scale$60 = "FormatText_scale_d6a0698c",
+  rotate$60 = "FormatText_rotate_d6a0698c",
+  windowIn$60 = "FormatText_windowIn_d6a0698c",
+  fadeOut$60 = "FormatText_fadeOut_d6a0698c",
+  fadeIn$60 = "FormatText_fadeIn_d6a0698c",
   format_text_module_default = {
     COLORS: COLORS,
-    base: base$55,
+    base: base$51,
     base__fullSize: base__fullSize,
     nowrap: nowrap,
-    fadeInWithScale: fadeInWithScale$64,
-    slideUp: slideUp$64,
-    blink: blink$64,
-    scale: scale$64,
-    rotate: rotate$64,
-    windowIn: windowIn$64,
-    fadeOut: fadeOut$64,
-    fadeIn: fadeIn$64,
+    fadeInWithScale: fadeInWithScale$60,
+    slideUp: slideUp$60,
+    blink: blink$60,
+    scale: scale$60,
+    rotate: rotate$60,
+    windowIn: windowIn$60,
+    fadeOut: fadeOut$60,
+    fadeIn: fadeIn$60,
   },
   legacyColors = new Set(format_text_module_default.COLORS?.split(", ") ?? []),
   keyId = 0;
@@ -23482,7 +24760,7 @@ function upgradeLegacy(e) {
   return pipe(e, upgradeSymbols, upgradeColorTag, upgradeVariables);
 }
 var defaultBrackets = { start: "{{", end: "}}" },
-  FormatText$1 = (0, import_react.memo)(function (e) {
+  FormatText = (0, import_react.memo)(function (e) {
     const {
         brackets: t = defaultBrackets,
         text: n,
@@ -23525,112 +24803,17 @@ var defaultBrackets = { start: "{{", end: "}}" },
       : (0, import_jsx_runtime.jsx)("span", { ...l, className: m, children: f });
   });
 function FormatString({ path: e, ...t }) {
-  return (0, import_jsx_runtime.jsx)(FormatText$1, {
+  return (0, import_jsx_runtime.jsx)(FormatText, {
     text: resources.resolve("strings").readOrEmpty(e),
     ...t,
   });
 }
 function FormatPluralString({ path: e, count: t, ...n }) {
-  return (0, import_jsx_runtime.jsx)(FormatText$1, {
+  return (0, import_jsx_runtime.jsx)(FormatText, {
     text: resources.resolve("strings").pluralOrEmpty(e, t),
     ...n,
   });
 }
-var require_classnames = __commonJSMin((e, t) => {
-    !(function () {
-      var e = {}.hasOwnProperty;
-      function n() {
-        for (var e = "", t = 0; t < arguments.length; t++) {
-          var n = arguments[t];
-          n && (e = a(e, r(n)));
-        }
-        return e;
-      }
-      function r(t) {
-        if ("string" == typeof t || "number" == typeof t) return t;
-        if ("object" != typeof t) return "";
-        if (Array.isArray(t)) return n.apply(null, t);
-        if (
-          t.toString !== Object.prototype.toString &&
-          !t.toString.toString().includes("[native code]")
-        )
-          return t.toString();
-        var r = "";
-        for (var o in t) e.call(t, o) && t[o] && (r = a(r, o));
-        return r;
-      }
-      function a(e, t) {
-        return t ? (e ? e + " " + t : e + t) : e;
-      }
-      void 0 !== t && t.exports
-        ? ((n.default = n), (t.exports = n))
-        : "function" == typeof define && "object" == typeof define.amd && define.amd
-          ? define("classnames", [], function () {
-              return n;
-            })
-          : (window.classNames = n);
-    })();
-  }),
-  import_classnames = __toESM(require_classnames()),
-  base$54 = "CloseButton_7488a1b8",
-  base__medium$4 = "CloseButton_base__medium_97d04067",
-  base__small$10 = "CloseButton_base__small_c1b29bae",
-  base__extraSmall$1 = "CloseButton_base__extraSmall_f52764c1",
-  base__x96x96$1 = "CloseButton_base__x96x96_8157b84d",
-  base__x32x32 = "CloseButton_base__x32x32_6466ea31",
-  fadeInWithScale$63 = "CloseButton_fadeInWithScale_987cb365",
-  slideUp$63 = "CloseButton_slideUp_987cb365",
-  blink$63 = "CloseButton_blink_987cb365",
-  scale$63 = "CloseButton_scale_987cb365",
-  rotate$63 = "CloseButton_rotate_987cb365",
-  windowIn$63 = "CloseButton_windowIn_987cb365",
-  fadeOut$63 = "CloseButton_fadeOut_987cb365",
-  fadeIn$63 = "CloseButton_fadeIn_987cb365",
-  close_button_module_default = {
-    base: base$54,
-    base__medium: base__medium$4,
-    base__small: base__small$10,
-    base__extraSmall: base__extraSmall$1,
-    base__x96x96: base__x96x96$1,
-    base__x32x32: base__x32x32,
-    fadeInWithScale: fadeInWithScale$63,
-    slideUp: slideUp$63,
-    blink: blink$63,
-    scale: scale$63,
-    rotate: rotate$63,
-    windowIn: windowIn$63,
-    fadeOut: fadeOut$63,
-    fadeIn: fadeIn$63,
-  },
-  sizes$9 = { medium: "medium", small: "small", extraSmall: "extraSmall" },
-  upscaleImageSizes = {
-    [sizes$9.medium]: "x96x96",
-    [sizes$9.small]: sizes$9.medium,
-    [sizes$9.extraSmall]: "x32x32",
-  };
-function CloseButton({
-  size: e = sizes$9.medium,
-  hoverSound: t = sounds$1.highlight,
-  clickSound: n = sounds$1.click,
-  className: r,
-  onHover: a,
-  onClose: o,
-}) {
-  const i = useUpscale(
-    close_button_module_default[`base__${e}`],
-    close_button_module_default[`base__${upscaleImageSizes[e]}`],
-  );
-  return (0, import_jsx_runtime.jsx)("div", {
-    className: (0, import_classnames.default)(close_button_module_default.base, i, r),
-    onMouseEnter: () => {
-      (play$1.sound(t), a?.());
-    },
-    onClick: () => {
-      (play$1.sound(n), o());
-    },
-  });
-}
-CloseButton.size = sizes$9;
 var TabsContext = (0, import_react.createContext)(null);
 function useTabsContext() {
   const e = (0, import_react.useContext)(TabsContext);
@@ -23644,123 +24827,52 @@ function Content({ children: e, keyOverride: t }) {
     t ?? n.active,
   );
 }
-var falsyToString = (e) => ("boolean" == typeof e ? `${e}` : 0 === e ? "0" : e),
-  cx$20 = clsx,
-  cva = (e, t) => (n) => {
-    var r;
-    if (null == (null == t ? void 0 : t.variants))
-      return cx$20(e, null == n ? void 0 : n.class, null == n ? void 0 : n.className);
-    const { variants: a, defaultVariants: o } = t,
-      i = Object.keys(a).map((e) => {
-        const t = null == n ? void 0 : n[e],
-          r = null == o ? void 0 : o[e];
-        if (null === t) return null;
-        const i = falsyToString(t) || falsyToString(r);
-        return a[e][i];
-      }),
-      s =
-        n &&
-        Object.entries(n).reduce((e, t) => {
-          let [n, r] = t;
-          return (void 0 === r || (e[n] = r), e);
-        }, {});
-    return cx$20(
-      e,
-      i,
-      null == t || null === (r = t.compoundVariants) || void 0 === r
-        ? void 0
-        : r.reduce((e, t) => {
-            let { class: n, className: r, ...a } = t;
-            return Object.entries(a).every((e) => {
-              let [t, n] = e;
-              return Array.isArray(n) ? n.includes({ ...o, ...s }[t]) : { ...o, ...s }[t] === n;
-            })
-              ? [...e, n, r]
-              : e;
-          }, []),
-      null == n ? void 0 : n.class,
-      null == n ? void 0 : n.className,
-    );
-  };
-function defineStyledComponent(e, t, n) {
-  const r = "object" == typeof t && "cva" in t ? t.cva?.variants : n?.variants,
-    a = r ? Object.keys(r) : [];
-  if ("object" == typeof t) {
-    const n = t,
-      r = cva(n.className, n.cva),
-      o = n.element,
-      i = (0, import_react.forwardRef)(function (e, t) {
-        return (0, import_react.createElement)(o, {
-          ...("function" == typeof o ? e : cleanProps(a, e)),
-          ref: t,
-          className: r(e),
-        });
-      });
-    return ((i.displayName = e), n.cva && (i.cva = n.cva), i);
-  }
-  const o = cva(t, n),
-    i = (0, import_react.forwardRef)(function (t, n) {
-      return (0, import_jsx_runtime.jsx)("div", {
-        "data-name": e,
-        ...cleanProps(a, t),
-        ref: n,
-        className: o(t),
-      });
-    });
-  return ((i.displayName = e), n && (i.cva = n), i);
-}
-function cleanProps(e, t) {
-  if (0 === e.length) return t;
-  const n = { ...t };
-  for (const r of e) delete n[r];
-  return n;
-}
-var themes$1 = { primary: "primary", custom: "custom" },
-  sizes$8 = { large: "large", medium: "medium", small: "small" },
-  background$8 = "HorizontalTabs_background_5e3af03e",
+var themes = { primary: "primary", custom: "custom" },
+  sizes$7 = { large: "large", medium: "medium", small: "small" },
+  background$7 = "HorizontalTabs_background_5e3af03e",
   mainBorderImage = "HorizontalTabs_mainBorderImage_ee367896",
-  base$53 = "HorizontalTabs_69e3c6f3",
+  base$50 = "HorizontalTabs_69e3c6f3",
   outerBorder = "HorizontalTabs_outerBorder_3255d0c5",
   mainBorder = "HorizontalTabs_mainBorder_61e34c2c",
-  content$7 = "HorizontalTabs_content_1ae3c4bd",
-  fadeInWithScale$62 = "HorizontalTabs_fadeInWithScale_5e3af03e",
-  slideUp$62 = "HorizontalTabs_slideUp_5e3af03e",
-  blink$62 = "HorizontalTabs_blink_5e3af03e",
-  scale$62 = "HorizontalTabs_scale_5e3af03e",
-  rotate$62 = "HorizontalTabs_rotate_5e3af03e",
-  windowIn$62 = "HorizontalTabs_windowIn_5e3af03e",
-  fadeOut$62 = "HorizontalTabs_fadeOut_5e3af03e",
-  fadeIn$62 = "HorizontalTabs_fadeIn_5e3af03e",
+  content$6 = "HorizontalTabs_content_1ae3c4bd",
+  fadeInWithScale$59 = "HorizontalTabs_fadeInWithScale_5e3af03e",
+  slideUp$59 = "HorizontalTabs_slideUp_5e3af03e",
+  blink$59 = "HorizontalTabs_blink_5e3af03e",
+  scale$59 = "HorizontalTabs_scale_5e3af03e",
+  rotate$59 = "HorizontalTabs_rotate_5e3af03e",
+  windowIn$59 = "HorizontalTabs_windowIn_5e3af03e",
+  fadeOut$59 = "HorizontalTabs_fadeOut_5e3af03e",
+  fadeIn$59 = "HorizontalTabs_fadeIn_5e3af03e",
   horizontal_tabs_module_default = {
-    background: background$8,
+    background: background$7,
     mainBorderImage: mainBorderImage,
-    base: base$53,
+    base: base$50,
     "base__size-small": "HorizontalTabs_base__size-small_75fae891",
     "base__size-medium": "HorizontalTabs_base__size-medium_afc0934f",
     "base__size-large": "HorizontalTabs_base__size-large_12c75e24",
     outerBorder: outerBorder,
     "base__theme-primary": "HorizontalTabs_base__theme-primary_5e3af03e",
     mainBorder: mainBorder,
-    content: content$7,
-    fadeInWithScale: fadeInWithScale$62,
-    slideUp: slideUp$62,
-    blink: blink$62,
-    scale: scale$62,
-    rotate: rotate$62,
-    windowIn: windowIn$62,
-    fadeOut: fadeOut$62,
-    fadeIn: fadeIn$62,
+    content: content$6,
+    fadeInWithScale: fadeInWithScale$59,
+    slideUp: slideUp$59,
+    blink: blink$59,
+    scale: scale$59,
+    rotate: rotate$59,
+    windowIn: windowIn$59,
+    fadeOut: fadeOut$59,
+    fadeIn: fadeIn$59,
   },
   Base$14 = defineStyledComponent("Tabs", horizontal_tabs_module_default.base, {
     variants: {
       size: {
-        [sizes$8.large]: horizontal_tabs_module_default["base__size-large"],
-        [sizes$8.medium]: horizontal_tabs_module_default["base__size-medium"],
-        [sizes$8.small]: horizontal_tabs_module_default["base__size-small"],
+        [sizes$7.large]: horizontal_tabs_module_default["base__size-large"],
+        [sizes$7.medium]: horizontal_tabs_module_default["base__size-medium"],
+        [sizes$7.small]: horizontal_tabs_module_default["base__size-small"],
       },
       theme: {
-        [themes$1.primary]: horizontal_tabs_module_default["base__theme-primary"],
-        [themes$1.custom]: void 0,
+        [themes.primary]: horizontal_tabs_module_default["base__theme-primary"],
+        [themes.custom]: void 0,
       },
     },
   }),
@@ -23789,61 +24901,61 @@ var themes$1 = { primary: "primary", custom: "custom" },
       }),
     });
   }),
-  border$5 = "Tab_border_d4435cf2",
-  background$7 = "Tab_background_763456",
+  border$4 = "Tab_border_d4435cf2",
+  background$6 = "Tab_background_763456",
   backgroundPattern$2 = "Tab_backgroundPattern_32ac7949",
   innerBorderImage = "Tab_innerBorderImage_77cde9e",
-  base$52 = "Tab_806d6908",
+  base$49 = "Tab_806d6908",
   base__active$4 = "Tab_base__active_a872a63f",
-  content$6 = "Tab_content_4eefcae7",
+  content$5 = "Tab_content_4eefcae7",
   base__inactive = "Tab_base__inactive_0",
-  fadeInWithScale$61 = "Tab_fadeInWithScale_0",
-  slideUp$61 = "Tab_slideUp_0",
-  blink$61 = "Tab_blink_0",
-  scale$61 = "Tab_scale_0",
-  rotate$61 = "Tab_rotate_0",
-  windowIn$61 = "Tab_windowIn_0",
-  fadeOut$61 = "Tab_fadeOut_0",
-  fadeIn$61 = "Tab_fadeIn_0",
+  fadeInWithScale$58 = "Tab_fadeInWithScale_0",
+  slideUp$58 = "Tab_slideUp_0",
+  blink$58 = "Tab_blink_0",
+  scale$58 = "Tab_scale_0",
+  rotate$58 = "Tab_rotate_0",
+  windowIn$58 = "Tab_windowIn_0",
+  fadeOut$58 = "Tab_fadeOut_0",
+  fadeIn$58 = "Tab_fadeIn_0",
   tab_module_default = {
-    border: border$5,
-    background: background$7,
+    border: border$4,
+    background: background$6,
     backgroundPattern: backgroundPattern$2,
     innerBorderImage: innerBorderImage,
-    base: base$52,
+    base: base$49,
     "base__theme-primary": "Tab_base__theme-primary_209414fd",
     base__active: base__active$4,
-    content: content$6,
+    content: content$5,
     "base__size-small": "Tab_base__size-small_0",
     "base__size-medium": "Tab_base__size-medium_0",
     "base__size-large": "Tab_base__size-large_0",
     base__inactive: base__inactive,
-    fadeInWithScale: fadeInWithScale$61,
-    slideUp: slideUp$61,
-    blink: blink$61,
-    scale: scale$61,
-    rotate: rotate$61,
-    windowIn: windowIn$61,
-    fadeOut: fadeOut$61,
-    fadeIn: fadeIn$61,
+    fadeInWithScale: fadeInWithScale$58,
+    slideUp: slideUp$58,
+    blink: blink$58,
+    scale: scale$58,
+    rotate: rotate$58,
+    windowIn: windowIn$58,
+    fadeOut: fadeOut$58,
+    fadeIn: fadeIn$58,
   },
   Base$13 = defineStyledComponent("Tab", tab_module_default.base, {
     variants: {
       size: {
-        [sizes$8.large]: tab_module_default["base__size-large"],
-        [sizes$8.medium]: tab_module_default["base__size-medium"],
-        [sizes$8.small]: tab_module_default["base__size-small"],
+        [sizes$7.large]: tab_module_default["base__size-large"],
+        [sizes$7.medium]: tab_module_default["base__size-medium"],
+        [sizes$7.small]: tab_module_default["base__size-small"],
       },
       theme: {
-        [themes$1.primary]: tab_module_default["base__theme-primary"],
-        [themes$1.custom]: void 0,
+        [themes.primary]: tab_module_default["base__theme-primary"],
+        [themes.custom]: void 0,
       },
       state: {
         active: tab_module_default.base__active,
         inactive: tab_module_default.base__inactive,
       },
     },
-    defaultVariants: { size: sizes$8.medium, theme: themes$1.primary },
+    defaultVariants: { size: sizes$7.medium, theme: themes.primary },
   }),
   HeadlessTab = (0, import_react.forwardRef)(function (
     { theme: e, size: t, tabId: n, active: r, children: a, onClick: o, onMouseEnter: i, ...s },
@@ -23865,18 +24977,18 @@ var themes$1 = { primary: "primary", custom: "custom" },
       children: a,
     });
   });
-function Tab({ tabId: e, classNames: t, className: n, children: r, ...a }) {
-  const o = useTabsContext();
+function Tab({ tabId: e, classNames: t, className: n, children: r, overlay: a, ...o }) {
+  const i = useTabsContext();
   return (0, import_jsx_runtime.jsxs)(HeadlessTab, {
     "data-test-id": `${e}Tab`,
-    ...a,
+    ...o,
     tabId: e,
-    theme: o.theme,
-    size: o.size,
-    active: o.active,
+    theme: i.theme,
+    size: i.size,
+    active: i.active,
     className: clsx(t?.base, n),
     onClick: (t) => {
-      (a.onClick?.(t), o.change(e));
+      (o.onClick?.(t), i.change(e));
     },
     children: [
       (0, import_jsx_runtime.jsx)("div", {
@@ -23893,6 +25005,7 @@ function Tab({ tabId: e, classNames: t, className: n, children: r, ...a }) {
         className: clsx(tab_module_default.content, t?.content),
         children: r,
       }),
+      a,
     ],
   });
 }
@@ -23911,25 +25024,25 @@ function Tabs({ active: e, theme: t, size: n, children: r, onActiveChange: a }) 
   );
 }
 ((Tabs.Switcher = Switcher), (Tabs.Tab = Tab), (Tabs.Content = Content));
-var base$51 = "TruncateText_dcb41d92",
-  fadeInWithScale$60 = "TruncateText_fadeInWithScale_54cac51a",
-  slideUp$60 = "TruncateText_slideUp_54cac51a",
-  blink$60 = "TruncateText_blink_54cac51a",
-  scale$60 = "TruncateText_scale_54cac51a",
-  rotate$60 = "TruncateText_rotate_54cac51a",
-  windowIn$60 = "TruncateText_windowIn_54cac51a",
-  fadeOut$60 = "TruncateText_fadeOut_54cac51a",
-  fadeIn$60 = "TruncateText_fadeIn_54cac51a",
+var base$48 = "TruncateText_dcb41d92",
+  fadeInWithScale$57 = "TruncateText_fadeInWithScale_54cac51a",
+  slideUp$57 = "TruncateText_slideUp_54cac51a",
+  blink$57 = "TruncateText_blink_54cac51a",
+  scale$57 = "TruncateText_scale_54cac51a",
+  rotate$57 = "TruncateText_rotate_54cac51a",
+  windowIn$57 = "TruncateText_windowIn_54cac51a",
+  fadeOut$57 = "TruncateText_fadeOut_54cac51a",
+  fadeIn$57 = "TruncateText_fadeIn_54cac51a",
   truncate_text_module_default = {
-    base: base$51,
-    fadeInWithScale: fadeInWithScale$60,
-    slideUp: slideUp$60,
-    blink: blink$60,
-    scale: scale$60,
-    rotate: rotate$60,
-    windowIn: windowIn$60,
-    fadeOut: fadeOut$60,
-    fadeIn: fadeIn$60,
+    base: base$48,
+    fadeInWithScale: fadeInWithScale$57,
+    slideUp: slideUp$57,
+    blink: blink$57,
+    scale: scale$57,
+    rotate: rotate$57,
+    windowIn: windowIn$57,
+    fadeOut: fadeOut$57,
+    fadeIn: fadeIn$57,
   },
   TruncatedText = (0, import_react.forwardRef)(function (
     { text: e, tooltipParams: t, className: n, ...r },
@@ -23982,25 +25095,25 @@ var RUDY_PL = 51345,
   RUDY_USSR = 59393,
   RUDIES = [RUDY_USSR, RUDY_PL],
   sameTanksRemap = { [RUDY_PL]: RUDIES, [RUDY_USSR]: RUDIES },
-  base$50 = "VehicleLevel_3c938122",
-  fadeInWithScale$59 = "VehicleLevel_fadeInWithScale_b3bd7071",
-  slideUp$59 = "VehicleLevel_slideUp_b3bd7071",
-  blink$59 = "VehicleLevel_blink_b3bd7071",
-  scale$59 = "VehicleLevel_scale_b3bd7071",
-  rotate$59 = "VehicleLevel_rotate_b3bd7071",
-  windowIn$59 = "VehicleLevel_windowIn_b3bd7071",
-  fadeOut$59 = "VehicleLevel_fadeOut_b3bd7071",
-  fadeIn$59 = "VehicleLevel_fadeIn_b3bd7071",
+  base$47 = "VehicleLevel_3c938122",
+  fadeInWithScale$56 = "VehicleLevel_fadeInWithScale_b3bd7071",
+  slideUp$56 = "VehicleLevel_slideUp_b3bd7071",
+  blink$56 = "VehicleLevel_blink_b3bd7071",
+  scale$56 = "VehicleLevel_scale_b3bd7071",
+  rotate$56 = "VehicleLevel_rotate_b3bd7071",
+  windowIn$56 = "VehicleLevel_windowIn_b3bd7071",
+  fadeOut$56 = "VehicleLevel_fadeOut_b3bd7071",
+  fadeIn$56 = "VehicleLevel_fadeIn_b3bd7071",
   vehicle_level_module_default = {
-    base: base$50,
-    fadeInWithScale: fadeInWithScale$59,
-    slideUp: slideUp$59,
-    blink: blink$59,
-    scale: scale$59,
-    rotate: rotate$59,
-    windowIn: windowIn$59,
-    fadeOut: fadeOut$59,
-    fadeIn: fadeIn$59,
+    base: base$47,
+    fadeInWithScale: fadeInWithScale$56,
+    slideUp: slideUp$56,
+    blink: blink$56,
+    scale: scale$56,
+    rotate: rotate$56,
+    windowIn: windowIn$56,
+    fadeOut: fadeOut$56,
+    fadeIn: fadeIn$56,
   },
   numberTypes = { arabic: "arabic", roman: "roman" };
 function getLevelType(e, t) {
@@ -24154,7 +25267,7 @@ var defaultUnknownStyle = {
   lengths = { short: "short", medium: "medium", long: "long" },
   iconLength = (e) => (e < 10 ? lengths.short : e < 100 ? lengths.medium : lengths.long),
   icon$11 = (e, t, n) => ("prestige" === t ? TYPE_PRESTIGE : `${t}.${iconLength(e)}.c_${n}`),
-  base$49 = "VehiclePrestigeLevel_a750cce",
+  base$46 = "VehiclePrestigeLevel_a750cce",
   icon$10 = "VehiclePrestigeLevel_icon_ef024cc3",
   base__left$1 = "VehiclePrestigeLevel_base__left_4426b46c",
   level = "VehiclePrestigeLevel_level_10f410ba",
@@ -24167,16 +25280,16 @@ var defaultUnknownStyle = {
   base__silver = "VehiclePrestigeLevel_base__silver_4426b46c",
   base__gold$1 = "VehiclePrestigeLevel_base__gold_4426b46c",
   base__enamel = "VehiclePrestigeLevel_base__enamel_4426b46c",
-  fadeInWithScale$58 = "VehiclePrestigeLevel_fadeInWithScale_4426b46c",
-  slideUp$58 = "VehiclePrestigeLevel_slideUp_4426b46c",
-  blink$58 = "VehiclePrestigeLevel_blink_4426b46c",
-  scale$58 = "VehiclePrestigeLevel_scale_4426b46c",
-  rotate$58 = "VehiclePrestigeLevel_rotate_4426b46c",
-  windowIn$58 = "VehiclePrestigeLevel_windowIn_4426b46c",
-  fadeOut$58 = "VehiclePrestigeLevel_fadeOut_4426b46c",
-  fadeIn$58 = "VehiclePrestigeLevel_fadeIn_4426b46c",
+  fadeInWithScale$55 = "VehiclePrestigeLevel_fadeInWithScale_4426b46c",
+  slideUp$55 = "VehiclePrestigeLevel_slideUp_4426b46c",
+  blink$55 = "VehiclePrestigeLevel_blink_4426b46c",
+  scale$55 = "VehiclePrestigeLevel_scale_4426b46c",
+  rotate$55 = "VehiclePrestigeLevel_rotate_4426b46c",
+  windowIn$55 = "VehiclePrestigeLevel_windowIn_4426b46c",
+  fadeOut$55 = "VehiclePrestigeLevel_fadeOut_4426b46c",
+  fadeIn$55 = "VehiclePrestigeLevel_fadeIn_4426b46c",
   vehicle_prestige_level_module_default = {
-    base: base$49,
+    base: base$46,
     icon: icon$10,
     base__left: base__left$1,
     level: level,
@@ -24189,14 +25302,14 @@ var defaultUnknownStyle = {
     base__silver: base__silver,
     base__gold: base__gold$1,
     base__enamel: base__enamel,
-    fadeInWithScale: fadeInWithScale$58,
-    slideUp: slideUp$58,
-    blink: blink$58,
-    scale: scale$58,
-    rotate: rotate$58,
-    windowIn: windowIn$58,
-    fadeOut: fadeOut$58,
-    fadeIn: fadeIn$58,
+    fadeInWithScale: fadeInWithScale$55,
+    slideUp: slideUp$55,
+    blink: blink$55,
+    scale: scale$55,
+    rotate: rotate$55,
+    windowIn: windowIn$55,
+    fadeOut: fadeOut$55,
+    fadeIn: fadeIn$55,
   };
 function PrestigeLevel({ level: e, grade: t, type: n, direction: r, classNames: a, ...o }) {
   return e < 1 || "undefined" === n
@@ -24228,41 +25341,41 @@ function PrestigeLevel({ level: e, grade: t, type: n, direction: r, classNames: 
       });
 }
 PrestigeLevel.direction = directions$1;
-var base$48 = "VehicleRole_e70537d3",
+var base$45 = "VehicleRole_e70537d3",
   icon__x16x16$1 = "VehicleRole_icon__x16x16_f444f190",
   icon__x24x24$1 = "VehicleRole_icon__x24x24_cc02d077",
   icon__x32x32$1 = "VehicleRole_icon__x32x32_2180a099",
   icon__x48x48$1 = "VehicleRole_icon__x48x48_2a01e86c",
-  fadeInWithScale$57 = "VehicleRole_fadeInWithScale_741b56a9",
-  slideUp$57 = "VehicleRole_slideUp_741b56a9",
-  blink$57 = "VehicleRole_blink_741b56a9",
-  scale$57 = "VehicleRole_scale_741b56a9",
-  rotate$57 = "VehicleRole_rotate_741b56a9",
-  windowIn$57 = "VehicleRole_windowIn_741b56a9",
-  fadeOut$57 = "VehicleRole_fadeOut_741b56a9",
-  fadeIn$57 = "VehicleRole_fadeIn_741b56a9",
+  fadeInWithScale$54 = "VehicleRole_fadeInWithScale_741b56a9",
+  slideUp$54 = "VehicleRole_slideUp_741b56a9",
+  blink$54 = "VehicleRole_blink_741b56a9",
+  scale$54 = "VehicleRole_scale_741b56a9",
+  rotate$54 = "VehicleRole_rotate_741b56a9",
+  windowIn$54 = "VehicleRole_windowIn_741b56a9",
+  fadeOut$54 = "VehicleRole_fadeOut_741b56a9",
+  fadeIn$54 = "VehicleRole_fadeIn_741b56a9",
   vehicle_role_module_default = {
-    base: base$48,
+    base: base$45,
     icon__x16x16: icon__x16x16$1,
     icon__x24x24: icon__x24x24$1,
     icon__x32x32: icon__x32x32$1,
     icon__x48x48: icon__x48x48$1,
-    fadeInWithScale: fadeInWithScale$57,
-    slideUp: slideUp$57,
-    blink: blink$57,
-    scale: scale$57,
-    rotate: rotate$57,
-    windowIn: windowIn$57,
-    fadeOut: fadeOut$57,
-    fadeIn: fadeIn$57,
+    fadeInWithScale: fadeInWithScale$54,
+    slideUp: slideUp$54,
+    blink: blink$54,
+    scale: scale$54,
+    rotate: rotate$54,
+    windowIn: windowIn$54,
+    fadeOut: fadeOut$54,
+    fadeIn: fadeIn$54,
   },
-  sizes$7 = { x16x16: "x16x16", x24x24: "x24x24", x32x32: "x32x32", x48x48: "x48x48" },
+  sizes$6 = { x16x16: "x16x16", x24x24: "x24x24", x32x32: "x32x32", x48x48: "x48x48" },
   images$1 = resources.resolve("images"),
   VehicleRole = (0, import_react.forwardRef)(function (
-    { roleKey: e, size: t = sizes$7.x24x24, classNames: n, ...r },
+    { roleKey: e, size: t = sizes$6.x24x24, classNames: n, ...r },
     a,
   ) {
-    const o = useUpscale(t, sizes$7.x32x32);
+    const o = useUpscale(t, sizes$6.x32x32);
     return (0, import_jsx_runtime.jsx)("div", {
       ...r,
       ref: a,
@@ -24273,7 +25386,7 @@ var base$48 = "VehicleRole_e70537d3",
       }),
     });
   });
-VehicleRole.sizes = sizes$7;
+VehicleRole.sizes = sizes$6;
 var WITHOUT_ROLE = "without_role",
   roles = {
     assault: "assault",
@@ -24340,7 +25453,7 @@ var WITHOUT_ROLE = "without_role",
     WOT_PLUS_EXCLUSIVE_VEHICLE_DISABLED: "wot_plus_exclusive_vehicle_disabled",
   },
   stateValues = Object.values(vehicleState),
-  sizes$6 = { x24x24: "x24x24", x48x48: "x48x48", x64x64: "x64x64", x96x96: "x96x96" },
+  sizes$5 = { x24x24: "x24x24", x48x48: "x48x48", x64x64: "x64x64", x96x96: "x96x96" },
   upscaledSizes = { x24x24: "x64x64", x48x48: "x96x96", x64x64: "x96x96", x96x96: "x96x96" },
   mapTypes = {
     [types$2.lightTank]: "light_tank",
@@ -24349,7 +25462,7 @@ var WITHOUT_ROLE = "without_role",
     [types$2.SPG]: "spg",
     [types$2["AT-SPG"]]: "tank_destroyer",
   },
-  base$47 = "VehicleType_30b4aab0",
+  base$44 = "VehicleType_30b4aab0",
   base__x24x24 = "VehicleType_base__x24x24_a3dc7aa3",
   base__x48x48 = "VehicleType_base__x48x48_cb59f57a",
   base__x64x64 = "VehicleType_base__x64x64_bb9b890",
@@ -24359,16 +25472,16 @@ var WITHOUT_ROLE = "without_role",
   base__premium__x64x64 = "VehicleType_base__premium__x64x64_ba9a2a05",
   base__premium__x96x96 = "VehicleType_base__premium__x96x96_d837a523",
   icon$9 = "VehicleType_icon_b15d2628",
-  fadeInWithScale$56 = "VehicleType_fadeInWithScale_4e0d61e4",
-  slideUp$56 = "VehicleType_slideUp_4e0d61e4",
-  blink$56 = "VehicleType_blink_4e0d61e4",
-  scale$56 = "VehicleType_scale_4e0d61e4",
-  rotate$56 = "VehicleType_rotate_4e0d61e4",
-  windowIn$56 = "VehicleType_windowIn_4e0d61e4",
-  fadeOut$56 = "VehicleType_fadeOut_4e0d61e4",
-  fadeIn$56 = "VehicleType_fadeIn_4e0d61e4",
+  fadeInWithScale$53 = "VehicleType_fadeInWithScale_4e0d61e4",
+  slideUp$53 = "VehicleType_slideUp_4e0d61e4",
+  blink$53 = "VehicleType_blink_4e0d61e4",
+  scale$53 = "VehicleType_scale_4e0d61e4",
+  rotate$53 = "VehicleType_rotate_4e0d61e4",
+  windowIn$53 = "VehicleType_windowIn_4e0d61e4",
+  fadeOut$53 = "VehicleType_fadeOut_4e0d61e4",
+  fadeIn$53 = "VehicleType_fadeIn_4e0d61e4",
   vehicle_type_module_default = {
-    base: base$47,
+    base: base$44,
     base__x24x24: base__x24x24,
     base__x48x48: base__x48x48,
     base__x64x64: base__x64x64,
@@ -24378,20 +25491,20 @@ var WITHOUT_ROLE = "without_role",
     base__premium__x64x64: base__premium__x64x64,
     base__premium__x96x96: base__premium__x96x96,
     icon: icon$9,
-    fadeInWithScale: fadeInWithScale$56,
-    slideUp: slideUp$56,
-    blink: blink$56,
-    scale: scale$56,
-    rotate: rotate$56,
-    windowIn: windowIn$56,
-    fadeOut: fadeOut$56,
-    fadeIn: fadeIn$56,
+    fadeInWithScale: fadeInWithScale$53,
+    slideUp: slideUp$53,
+    blink: blink$53,
+    scale: scale$53,
+    rotate: rotate$53,
+    windowIn: windowIn$53,
+    fadeOut: fadeOut$53,
+    fadeIn: fadeIn$53,
   },
   VehicleType = (0, import_react.forwardRef)(function (
-    { type: e, size: t = sizes$6.x48x48, premium: n = !1, fit: r = "contain", ...a },
+    { type: e, size: t = sizes$5.x48x48, premium: n = !1, fit: r = "contain", ...a },
     o,
   ) {
-    const i = useUpscale(sizes$6[t], upscaledSizes[t]);
+    const i = useUpscale(sizes$5[t], upscaledSizes[t]);
     return (0, import_jsx_runtime.jsx)(Image$1, {
       ...a,
       ref: o,
@@ -24406,30 +25519,30 @@ var WITHOUT_ROLE = "without_role",
       path: `ui_kit.vehicle_type.${i}.${n ? "premium_" : ""}${normalizeResource(mapTypes[e])}_${i}`,
     });
   });
-((VehicleType.types = types$2), (VehicleType.sizes = sizes$6));
-var base$46 = "VehicleInfo_1732f1f0",
+((VehicleType.types = types$2), (VehicleType.sizes = sizes$5));
+var base$43 = "VehicleInfo_1732f1f0",
   name = "VehicleInfo_name_3989ca04",
   name__premium = "VehicleInfo_name__premium_258b3b93",
-  fadeInWithScale$55 = "VehicleInfo_fadeInWithScale_9c9aeed",
-  slideUp$55 = "VehicleInfo_slideUp_9c9aeed",
-  blink$55 = "VehicleInfo_blink_9c9aeed",
-  scale$55 = "VehicleInfo_scale_9c9aeed",
-  rotate$55 = "VehicleInfo_rotate_9c9aeed",
-  windowIn$55 = "VehicleInfo_windowIn_9c9aeed",
-  fadeOut$55 = "VehicleInfo_fadeOut_9c9aeed",
-  fadeIn$55 = "VehicleInfo_fadeIn_9c9aeed",
+  fadeInWithScale$52 = "VehicleInfo_fadeInWithScale_9c9aeed",
+  slideUp$52 = "VehicleInfo_slideUp_9c9aeed",
+  blink$52 = "VehicleInfo_blink_9c9aeed",
+  scale$52 = "VehicleInfo_scale_9c9aeed",
+  rotate$52 = "VehicleInfo_rotate_9c9aeed",
+  windowIn$52 = "VehicleInfo_windowIn_9c9aeed",
+  fadeOut$52 = "VehicleInfo_fadeOut_9c9aeed",
+  fadeIn$52 = "VehicleInfo_fadeIn_9c9aeed",
   vehicle_info_module_default = {
-    base: base$46,
+    base: base$43,
     name: name,
     name__premium: name__premium,
-    fadeInWithScale: fadeInWithScale$55,
-    slideUp: slideUp$55,
-    blink: blink$55,
-    scale: scale$55,
-    rotate: rotate$55,
-    windowIn: windowIn$55,
-    fadeOut: fadeOut$55,
-    fadeIn: fadeIn$55,
+    fadeInWithScale: fadeInWithScale$52,
+    slideUp: slideUp$52,
+    blink: blink$52,
+    scale: scale$52,
+    rotate: rotate$52,
+    windowIn: windowIn$52,
+    fadeOut: fadeOut$52,
+    fadeIn: fadeIn$52,
   },
   VehicleName = defineStyledComponent("VehicleName", vehicle_info_module_default.name, {
     variants: { premium: { true: vehicle_info_module_default.name__premium } },
@@ -24446,149 +25559,6 @@ var base$46 = "VehicleInfo_1732f1f0",
   (VehicleInfo.Type = VehicleType),
   (VehicleInfo.Name = VehicleName),
   (VehicleInfo.Role = VehicleRole));
-var themes = { primary: "primary", secondary: "secondary", custom: "custom" },
-  sizes$5 = { extraSmall: "extraSmall", small: "small", medium: "medium", large: "large" },
-  base$45 = "HeadlessButton_df8536fc",
-  fadeInWithScale$54 = "HeadlessButton_fadeInWithScale_6a626904",
-  slideUp$54 = "HeadlessButton_slideUp_6a626904",
-  blink$54 = "HeadlessButton_blink_6a626904",
-  scale$54 = "HeadlessButton_scale_6a626904",
-  rotate$54 = "HeadlessButton_rotate_6a626904",
-  windowIn$54 = "HeadlessButton_windowIn_6a626904",
-  fadeOut$54 = "HeadlessButton_fadeOut_6a626904",
-  fadeIn$54 = "HeadlessButton_fadeIn_6a626904",
-  headless_button_module_default = {
-    base: base$45,
-    fadeInWithScale: fadeInWithScale$54,
-    slideUp: slideUp$54,
-    blink: blink$54,
-    scale: scale$54,
-    rotate: rotate$54,
-    windowIn: windowIn$54,
-    fadeOut: fadeOut$54,
-    fadeIn: fadeIn$54,
-  },
-  HeadlessButtonBase = defineStyledComponent("Button", {
-    element: "button",
-    className: headless_button_module_default.base,
-  }),
-  HeadlessButton = (0, import_react.forwardRef)(function (
-    {
-      children: e,
-      onClick: t,
-      onMouseEnter: n,
-      soundTarget: r,
-      disabled: a = !1,
-      silent: o = !1,
-      ...i
-    },
-    s,
-  ) {
-    const u = useSounds();
-    return (0, import_jsx_runtime.jsx)(HeadlessButtonBase, {
-      ...i,
-      ref: s,
-      onMouseEnter: function (e) {
-        (a || o || u.play("mouse-enter", { target: r || "Button", original: e }), n?.(e));
-      },
-      onClick: function (e) {
-        a || (o || u.play("click", { target: r || "Button", original: e }), t?.(e));
-      },
-      children: e,
-    });
-  }),
-  background$6 = "Button_background_98ebcfb8",
-  border$4 = "Button_border_7e6390d7",
-  overlay$3 = "Button_overlay_174632c8",
-  base$44 = "Button_70871946",
-  base__enabled$1 = "Button_base__enabled_96634d40",
-  base__disabled$5 = "Button_base__disabled_b713e04a",
-  content$5 = "Button_content_298de63f",
-  content__fontAligned = "Button_content__fontAligned_66115778",
-  fadeInWithScale$53 = "Button_fadeInWithScale_6bcdc8c",
-  slideUp$53 = "Button_slideUp_6bcdc8c",
-  blink$53 = "Button_blink_6bcdc8c",
-  scale$53 = "Button_scale_6bcdc8c",
-  rotate$53 = "Button_rotate_6bcdc8c",
-  windowIn$53 = "Button_windowIn_6bcdc8c",
-  fadeOut$53 = "Button_fadeOut_6bcdc8c",
-  fadeIn$53 = "Button_fadeIn_6bcdc8c",
-  button_module_default = {
-    background: background$6,
-    border: border$4,
-    overlay: overlay$3,
-    base: base$44,
-    base__enabled: base__enabled$1,
-    base__disabled: base__disabled$5,
-    "base__size-extraSmall": "Button_base__size-extraSmall_d0cdb5ed",
-    "base__size-small": "Button_base__size-small_fc7095a4",
-    "base__size-medium": "Button_base__size-medium_814d61f0",
-    "base__size-large": "Button_base__size-large_83da852e",
-    "base__theme-primary": "Button_base__theme-primary_8ba55469",
-    "base__theme-secondary": "Button_base__theme-secondary_3fa4afc",
-    content: content$5,
-    content__fontAligned: content__fontAligned,
-    fadeInWithScale: fadeInWithScale$53,
-    slideUp: slideUp$53,
-    blink: blink$53,
-    scale: scale$53,
-    rotate: rotate$53,
-    windowIn: windowIn$53,
-    fadeOut: fadeOut$53,
-    fadeIn: fadeIn$53,
-  },
-  Button$1 = (0, import_react.forwardRef)(function (
-    {
-      children: e,
-      size: t = sizes$5.large,
-      theme: n = themes.primary,
-      disabled: r = !1,
-      silent: a = !1,
-      autoAlignContent: o = !0,
-      classNames: i,
-      className: s,
-      ...u
-    },
-    l,
-  ) {
-    return (0, import_jsx_runtime.jsxs)(HeadlessButton, {
-      ...u,
-      ref: l,
-      silent: a,
-      disabled: r,
-      className: clsx(
-        button_module_default.base,
-        button_module_default[`base__size-${t}`],
-        button_module_default[`base__theme-${n}`],
-        r ? button_module_default.base__disabled : button_module_default.base__enabled,
-        s,
-        i?.base,
-      ),
-      onClick: function (e) {
-        r || u.onClick?.(e);
-      },
-      children: [
-        (0, import_jsx_runtime.jsx)("div", {
-          className: clsx(button_module_default.background, i?.background),
-        }),
-        (0, import_jsx_runtime.jsx)("div", {
-          className: clsx(button_module_default.border, i?.border),
-        }),
-        (0, import_jsx_runtime.jsx)("div", {
-          className: clsx(button_module_default.overlay, i?.overlay),
-        }),
-        (0, import_jsx_runtime.jsx)("div", {
-          className: clsx(
-            button_module_default.content,
-            o && button_module_default.content__fontAligned,
-            i?.content,
-          ),
-          children: e,
-        }),
-      ],
-    });
-  });
-((Button$1.themes = themes), (Button$1.sizes = sizes$5));
 var RouterContext = (0, import_react.createContext)(void 0);
 function useRouter() {
   const e = (0, import_react.useContext)(RouterContext);
@@ -24661,976 +25631,7 @@ function ModelRouterProvider({
     _ = (0, import_react.useMemo)(() => ({ ...c, ...d }), [d, c]);
   return (0, import_jsx_runtime.jsx)(RouterContext.Provider, { value: _, children: e });
 }
-var unicodeBlocks = [
-    0, 128, 256, 384, 592, 688, 768, 880, 1024, 1280, 1328, 1424, 1536, 1792, 1872, 1920, 1984,
-    2048, 2112, 2144, 2208, 2304, 2432, 2560, 2688, 2816, 2944, 3072, 3200, 3328, 3456, 3584, 3712,
-    3840, 4096, 4256, 4352, 4608, 4992, 5024, 5120, 5760, 5792, 5888, 5920, 5952, 5984, 6016, 6144,
-    6320, 6400, 6480, 6528, 6624, 6656, 6688, 6832, 6912, 7040, 7104, 7168, 7248, 7296, 7312, 7360,
-    7376, 7424, 7552, 7616, 7680, 7936, 8192, 8304, 8352, 8400, 8448, 8528, 8592, 8704, 8960, 9216,
-    9280, 9312, 9472, 9600, 9632, 9728, 9984, 10176, 10224, 10240, 10496, 10624, 10752, 11008,
-    11264, 11360, 11392, 11520, 11568, 11648, 11744, 11776, 11904, 12032, 12272, 12288, 12352,
-    12448, 12544, 12592, 12688, 12704, 12736, 12784, 12800, 13056, 13312, 19904, 19968, 40960,
-    42128, 42192, 42240, 42560, 42656, 42752, 42784, 43008, 43056, 43072, 43136, 43232, 43264,
-    43312, 43360, 43392, 43488, 43520, 43616, 43648, 43744, 43776, 43824, 43888, 43968, 44032,
-    55216, 55296, 56192, 56320, 57344, 63744, 64256, 64336, 65024, 65040, 65056, 65072, 65104,
-    65136, 65280, 65520, 65536, 65664, 65792, 65856, 65936, 66e3, 66176, 66208, 66272, 66304, 66352,
-    66384, 66432, 66464, 66560, 66640, 66688, 66736, 66816, 66864, 67072, 67584, 67648, 67680,
-    67712, 67808, 67840, 67872, 67968, 68e3, 68096, 68192, 68224, 68288, 68352, 68416, 68448, 68480,
-    68608, 68736, 68864, 69216, 69248, 69376, 69424, 69552, 69600, 69632, 69760, 69840, 69888,
-    69968, 70016, 70112, 70144, 70272, 70320, 70400, 70656, 70784, 71040, 71168, 71264, 71296,
-    71424, 71680, 71840, 71936, 72096, 72192, 72272, 72384, 72704, 72816, 72960, 73056, 73440,
-    73648, 73664, 73728, 74752, 74880, 77824, 78896, 82944, 92160, 92736, 92880, 92928, 93760,
-    93952, 94176, 94208, 100352, 101120, 101632, 110592, 110848, 110896, 110960, 113664, 113824,
-    118784, 119040, 119296, 119520, 119552, 119648, 119808, 120832, 122880, 123136, 123584, 124928,
-    125184, 126064, 126208, 126464, 126976, 127024, 127136, 127232, 127488, 127744, 128512, 128592,
-    128640, 128768, 128896, 129024, 129280, 129536, 129648, 129792, 131072, 173824, 177984, 178208,
-    183984, 194560, 196608, 917504, 917760, 983040, 1048576,
-  ],
-  model = {
-    "BB2:108120": 1817,
-    "BP2:OO": 790,
-    "UB3:107": 714,
-    "UP3:B": -1495,
-    "TQ2:O108108108": -194,
-    "TB3:108108108": 562,
-    "UB4:108": -2271,
-    "UB3:108": 169,
-    "BQ1:O108108": -263,
-    "BB1:108107": 307,
-    "UB4:107": -1743,
-    "TB4:108108108": 306,
-    "UB3:109": -456,
-    "TB3:108109109": 1577,
-    "UP1:U": 251,
-    "UW3:に": 1629,
-    "BB2:109109": -2151,
-    "UW3:は": 2029,
-    "UW3:が": 2055,
-    "UB3:120": -213,
-    "UW4:こ": 1449,
-    "BQ3:O108107": 187,
-    "UB5:107": -851,
-    "UW4:お": 3275,
-    "UW3:と": 1059,
-    "BQ2:O120120": -379,
-    "BB3:108120": -298,
-    "UW3:の": 1199,
-    "UW4:て": -1379,
-    "UW3:し": -827,
-    "TB1:120120120": -242,
-    "BB3:108108": 849,
-    "TB2:108108107": -145,
-    "BQ1:B120120": 365,
-    "UW3:を": 2925,
-    "BB3:120108": 255,
-    "UW4:「": 3298,
-    "BB2:162162": -1613,
-    "UW4:あ": 1188,
-    "UW4:、": -3540,
-    "UW4:。": -1602,
-    "UW3:、": 2324,
-    "TB1:108120108": -243,
-    "UW3:も": 1399,
-    "UW4:の": -960,
-    "BQ1:O120120": -120,
-    "UW5:っ": 772,
-    "UW3:っ": -1870,
-    "TB2:108108108": -114,
-    "UB2:108": 97,
-    "TB1:108108108": -91,
-    "TB3:108120108": -250,
-    "UW5:で": -1030,
-    "UQ2:O120": -110,
-    "UB5:108": -66,
-    "UW4:い": 380,
-    "UB4:162": -257,
-    "UQ3:B108": -1112,
-    "UW4:そ": 1036,
-    "BB2:107999": 3411,
-    "UW5:う": 211,
-    "BQ2:B108120": -221,
-    "UW4:で": -924,
-    "UW4:る": -1805,
-    "TQ2:B108108108": -269,
-    "UW5:な": -645,
-    "BW3:もの": 2676,
-    "BB2:120120": -420,
-    "TQ2:B120108120": -336,
-    "BB3:107999": -1305,
-    "UW3:る": 756,
-    "UW4:っ": -1536,
-    "UP2:U": 113,
-    "UB6:107": -76,
-    "BB2:162999": 2668,
-    "UB1:162": -208,
-    "UW6:う": -420,
-    "BQ2:O107108": -896,
-    "UW5:き": 664,
-    "UW4:に": -1407,
-    "UW5:し": -357,
-    "UP1:B": -101,
-    "BB1:108108": -77,
-    "UQ3:B120": 626,
-    "BW2:とい": 691,
-    "UW5:に": -569,
-    "BB2:120999": 2291,
-    "UW4:は": -608,
-    "TQ1:O108108108": -281,
-    "UB1:108": 192,
-    "UQ1:O108": -86,
-    "UW5:が": -626,
-    "UW4:ら": -1582,
-    "TQ2:O120108108": -128,
-    "UQ3:O162": 222,
-    "UW3:れ": -759,
-    "TB3:120120120": -151,
-    "BB3:162999": -1821,
-    "BW3:とこ": 1286,
-    "UW5:は": -560,
-    "UW5:ん": 676,
-    "UW4:れ": -1489,
-    "BB1:162162": -251,
-    "UW3:う": 464,
-    "UW5:す": -771,
-    "UW3:く": 821,
-    "UW4:・": -2383,
-    "UW4:が": -678,
-    "UW6:に": 92,
-    "TQ1:O108120108": -410,
-    "UP2:O": -53,
-    "UW5:く": 411,
-    "UW2:の": 218,
-    "UW3:ま": -959,
-    "UW3:，": 1843,
-    "UW3:ら": 324,
-    "UP3:O": 121,
-    "TB4:120108108": 90,
-    "UB4:120": -421,
-    "BB2:108108": -92,
-    "UW3:で": 756,
-    "UW3:た": 484,
-    "BW3:とい": -1444,
-    "UW3:り": -223,
-    "UW4:ほ": 1294,
-    "TB1:120120108": 125,
-    "UW6:。": -99,
-    "BW3:いう": 861,
-    "UW3:き": -536,
-    "BW3:いい": 767,
-    "UW4:や": 650,
-    "UW6:た": -284,
-    "UW4:だ": -569,
-    "BW1:から": 816,
-    "TB2:109109109": -543,
-    "UW5:も": -405,
-    "UW3:今": 1340,
-    "UW5:あ": -618,
-    "UW3:］": 825,
-    "UW2:一": 760,
-    "BW1:いう": 298,
-    "UW5:を": -622,
-    "UW5:・": -668,
-    "TB1:120108120": -97,
-    "UW5:め": 308,
-    "UW4:，": -2523,
-    "BW2:であ": -1719,
-    "BW3:ちょ": 1343,
-    "UW1:と": 119,
-    "UB2:120": 38,
-    "TB3:108120120": 322,
-    "UW4:ど": 522,
-    "BQ3:O162162": -248,
-    "UW1:そ": 204,
-    "BW3:して": 220,
-    "BW2:てい": -522,
-    "UW4:つ": 682,
-    "BB1:162120": 397,
-    "UW2:と": -94,
-    "UW2:で": -227,
-    "UW5:と": -476,
-    "UW4:ん": -649,
-    "UW4:り": -690,
-    "BB2:109999": 1320,
-    "UW3:だ": -257,
-    "UW4:出": -72,
-    "UW4:を": -1092,
-    "UW2:っ": 55,
-    "BW2:ない": -1335,
-    "BW3:とき": 1220,
-    "TQ3:O162162162": -324,
-    "UB4:072": -103,
-    "BB2:108999": 1504,
-    "UW3:ち": -780,
-    "UW4:ご": 1047,
-    "UW5:つ": 584,
-    "UW3:間": 905,
-    "TB3:108162162": 317,
-    "UW5:れ": 265,
-    "UW4:！": -1144,
-    "UW5:来": -31,
-    "UW6:っ": 222,
-    "BB2:108072": -977,
-    "TB4:108108120": 84,
-    "UW3:ん": -302,
-    "UW2:て": -213,
-    "BW3:よう": -892,
-    "UW4:わ": 430,
-    "TB2:108120108": -413,
-    "UW3:人": 945,
-    "BW3:ため": 1073,
-    "BW3:出来": -1035,
-    "UW2:ん": 223,
-    "UW6:の": -137,
-    "BQ4:O108108": -136,
-    "UW3:て": 445,
-    "UB4:109": -440,
-    "UW5:の": -519,
-    "BW1:とが": -1211,
-    "UW1:な": -300,
-    "TB1:120108108": -188,
-    "UW4:す": 366,
-    "TW2:気に入": -1623,
-    "TW3:ている": -761,
-    "TQ3:O107120120": 60,
-    "BW1:では": -648,
-    "UW2:る": -273,
-    "UW3:か": 439,
-    "UW4:１": 304,
-    "UW1:に": -146,
-    "UW6:り": 273,
-    "BW2:てお": -1727,
-    "TQ2:O108120108": -160,
-    "UW5:こ": 104,
-    "TQ2:O109109109": -279,
-    "BQ4:U120120": -303,
-    "UW1:で": -124,
-    "BB2:107162": -766,
-    "UW3:い": 166,
-    "BW2:とし": 540,
-    "UW2:ま": 340,
-    "BB2:108162": 338,
-    "UW4:け": -819,
-    "TB4:109109109": 423,
-    "TB4:162162162": 297,
-    "UB5:162": -311,
-    "UW1:い": -104,
-    "UW2:毎": 867,
-    "UW2:そ": -298,
-    "TQ1:B108120120": -172,
-    "BW1:ない": 238,
-    "UW4:前": -559,
-    "UW4:］": -1127,
-    "TW4:くらい": 835,
-    "UW3:ば": 464,
-    "TW1:という": 264,
-    "UW4:ー": -655,
-    "UW3:中": 764,
-    "UW4:…": -669,
-    "UW4:ひ": 1182,
-    "UW3:・": 567,
-    "UW3:「": -514,
-    "BW2:です": -1109,
-    "BW3:なっ": -546,
-    "BQ2:O108108": -40,
-    "UW6:を": 84,
-    "UB6:109": -136,
-    "UW5:だ": -217,
-    "BW3:から": -702,
-    "UW3:日": 398,
-    "BW3:その": 1208,
-    "BB2:120162": 170,
-    "UW3:け": -354,
-    "BW3:こと": 522,
-    "TW3:と言っ": -1204,
-    "UB5:120": 60,
-    "UW5:え": 181,
-    "TB1:108107108": -673,
-    "BW3:かけ": 1145,
-    "UW5:イ": 666,
-    "UB4:087": -877,
-    "UW3:後": 1076,
-    "BW1:とも": -672,
-    "UW6:て": -186,
-    "BB2:087999": 836,
-    "UQ3:O108": -21,
-    "BQ2:O108120": 129,
-    "BB3:120999": -299,
-    "UW4:２": 433,
-    "UB3:072": 236,
-    "UW2:よ": 156,
-    "UW5:ー": 41,
-    "UW5:べ": 609,
-    "UW5:て": 119,
-    "UW1:て": 51,
-    "UW4:『": 979,
-    "TW4:ところ": 607,
-    "UW2:結": 700,
-    "UW4:（": 483,
-    "TQ4:O120120120": 208,
-    "TW2:ではな": -505,
-    "TQ4:O108107120": 204,
-    "UW6:０": 392,
-    "UW5:そ": -283,
-    "TQ2:O108107108": -212,
-    "BW1:こと": -434,
-    "UW1:の": -65,
-    "TQ1:O108108120": 87,
-    "BW1:かも": -928,
-    "UW4:よ": 310,
-    "BQ1:O107120": 180,
-    "UW5:い": 51,
-    "BW2:には": -422,
-    "TW4:ことが": -409,
-    "UW3:み": -339,
-    "TB4:162162999": -491,
-    "UW3:こ": -194,
-    "TB4:108120108": -129,
-    "UW3:さ": -328,
-    "UW6:ん": 142,
-    "UW3:お": -424,
-    "BW3:すぐ": 660,
-    "TQ3:B108108120": 158,
-    "BW3:この": 830,
-    "TB3:109108108": 130,
-    "UW1:あ": 111,
-    "BW1:んな": 174,
-    "TB4:108109108": 595,
-    "UW2:も": -199,
-    "BW3:わか": 536,
-    "UW4:思": 445,
-    "BB1:109120": -359,
-    "UW4:電": -301,
-    "UW1:お": -51,
-    "TB4:120108120": 61,
-    "TQ4:O120108120": -102,
-    "UW4:笑": -506,
-    "UW3:な": 215,
-    "UW4:間": -430,
-    "BW3:でき": 393,
-    "UW4:ま": 136,
-    "TW4:かなり": 680,
-    "TQ1:B108120108": 75,
-    "BQ2:B108108": -30,
-    "BW3:ない": 95,
-    "UW3:べ": -452,
-    "TB3:109120108": 169,
-    "BW2:と同": -602,
-    "BW1:てい": -357,
-    "UW6:、": 31,
-    "UW2:最": 406,
-    "UW3:や": 285,
-    "TW3:、ある": -784,
-    "UW4:か": -93,
-    "BW3:そし": -568,
-    "UW5:年": 428,
-    "BW1:れて": -342,
-    "UW3:昔": 637,
-    "UW2:し": 33,
-    "UW3:…": 298,
-    "UW6:と": -69,
-    "UW5:々": 556,
-    "BW1:より": 526,
-    "UW1:、": 17,
-    "BW3:した": 228,
-    "BW1:った": 105,
-    "UW2:さ": 238,
-    "TW3:という": 248,
-    "UW2:少": 449,
-    "UW4:も": -174,
-    "TQ2:B120120108": -76,
-    "UW2:き": 89,
-    "UW1:や": -201,
-    "TW3:である": -318,
-    "BW1:い、": -518,
-    "UW4:ろ": -287,
-    "UW2:全": 435,
-    "BW2:くな": -404,
-    "BW2:はな": -154,
-    "BW1:かし": 627,
-    "UW6:あ": -90,
-    "UW6:カ": 303,
-    "UW4:使": 204,
-    "UW5:ち": 161,
-    "UW1:っ": 74,
-    "UW3:ど": 134,
-    "TB3:109120120": -148,
-    "UW3:よ": -145,
-    "BW2:でき": -373,
-    "UW3:電": -286,
-    "BW2:いも": 373,
-    "BW1:しか": 228,
-    "BW1:たら": 328,
-    "BW3:かっ": -386,
-    "BQ4:O120109": -112,
-    "UW4:込": -315,
-    "UW2:お": -184,
-    "UW3:ー": 99,
-    "UW2:う": -44,
-    "BW3:どう": 258,
-    "UW4:な": 54,
-    "UW5:ご": 135,
-    "BW2:でし": -337,
-    "UW3:光": -182,
-    "UW4:み": 95,
-    "UW2:ー": -30,
-    "UW6:だ": -56,
-    "TB3:120162162": 69,
-    "UW2:た": -83,
-    "TQ1:O120120120": -14,
-    "UW1:す": 71,
-    "TW3:てしま": -305,
-    "UW3:。": 140,
-    "UW3:分": 178,
-    "BW1:とか": 206,
-    "TQ1:U120120108": 43,
-    "UW4:３": 82,
-    "UW2:人": 27,
-    "UW5:料": 317,
-    "BW1:んで": -191,
-    "UW4:？": -274,
-    "UW5:た": -80,
-    "TQ3:O120108108": -53,
-    "UQ2:O108": 14,
-    "UW5:せ": -122,
-    "BW1:しい": 135,
-    "UW4:物": -245,
-    "UW2:思": -15,
-    "UW5:ず": 179,
-    "UW6:思": -109,
-    "BW1:その": -159,
-    "BW1:思い": -244,
-    "UW4:．": -311,
-    "UW6:や": 68,
-    "BQ4:B120108": -105,
-    "BW2:のよ": -162,
-    "UW6:わ": 80,
-    "BW1:るの": -148,
-    "BW3:よく": 134,
-    "UW2:や": -67,
-    "UW2:関": 174,
-    "UQ1:U109": 39,
-    "TW4:ない。": 39,
-    "UW4:く": -106,
-    "UW6:さ": 40,
-    "TW4:ことに": -160,
-    "UW4:合": -148,
-    "TB4:162120108": 14,
-    "BW3:とて": 173,
-    "UW6:れ": -14,
-    "TB4:108109109": -67,
-    "BB3:120162": -27,
-    "BW3:すご": 173,
-    "UW1:「": -53,
-    "BW1:この": -91,
-    "UW6:は": -26,
-    "UW3:わ": -106,
-    "UW4:５": 117,
-    "TW4:こと。": 118,
-    "UW3:真": 185,
-    "UW2:く": -39,
-    "BW1:うに": -90,
-    "UW6:め": 118,
-    "UW4:通": -132,
-    "UW1:も": 13,
-    "TW3:ること": -38,
-    "BW2:たい": -155,
-    "BW1:少し": 106,
-    "TB4:120120108": 14,
-    "UW3:変": 91,
-    "UW2:が": 26,
-    "UW5:よ": -26,
-    "UW3:度": 90,
-    "TB3:108108120": 26,
-    "UW5:さ": -26,
-    "BW3:そう": -112,
-    "TW1:ことも": -13,
-    "UW5:け": -39,
-    "TQ3:O108162120": 52,
-    "BW1:の間": 103,
-    "BB2:072999": 78,
-    "UW6:え": -39,
-    "UW3:ご": -77,
-    "BW2:りし": 52,
-    "BW2:帯電": -52,
-    "TW3:らない": -76,
-    "TB2:108108162": 26,
-    "UW1:社": 51,
-    "UW4:と": -26,
-    "BW3:さん": -50,
-    "UW6:し": 13,
-    "UW6:く": 13,
-    "TQ3:O120120107": -25,
-    "TW4:ことも": -39,
-    "BW3:かか": 52,
-    "UW5:る": 13,
-    "UQ2:O109": -13,
-    "BW2:にも": -25,
-    "UW6:る": -13,
-    "BW2:、と": -13,
-    "UW3:ゃ": 13,
-    "BW1:とは": -13,
-    "UW1:く": 13,
-    "UW4:私": 12,
-  },
-  parseFromString = (e) => new DOMParser().parseFromString(e, "text/html"),
-  assert = console.assert,
-  ZWSP = "​",
-  NodeType = { ELEMENT_NODE: 1, TEXT_NODE: 3 },
-  DomAction = { Inline: 0, Block: 1, Skip: 2, Break: 3 },
-  domActions = {
-    AREA: DomAction.Skip,
-    BASE: DomAction.Skip,
-    BASEFONT: DomAction.Skip,
-    DATALIST: DomAction.Skip,
-    HEAD: DomAction.Skip,
-    LINK: DomAction.Skip,
-    META: DomAction.Skip,
-    NOEMBED: DomAction.Skip,
-    NOFRAMES: DomAction.Skip,
-    PARAM: DomAction.Skip,
-    RP: DomAction.Skip,
-    SCRIPT: DomAction.Skip,
-    STYLE: DomAction.Skip,
-    TEMPLATE: DomAction.Skip,
-    TITLE: DomAction.Skip,
-    NOSCRIPT: DomAction.Skip,
-    HR: DomAction.Break,
-    LISTING: DomAction.Skip,
-    PLAINTEXT: DomAction.Skip,
-    PRE: DomAction.Skip,
-    XMP: DomAction.Skip,
-    BR: DomAction.Break,
-    RT: DomAction.Skip,
-    INPUT: DomAction.Skip,
-    SELECT: DomAction.Skip,
-    BUTTON: DomAction.Skip,
-    TEXTAREA: DomAction.Skip,
-    ABBR: DomAction.Skip,
-    CODE: DomAction.Skip,
-    IFRAME: DomAction.Skip,
-    TIME: DomAction.Skip,
-    VAR: DomAction.Skip,
-  },
-  defaultBlockElements = new Set([
-    "HTML",
-    "BODY",
-    "ADDRESS",
-    "BLOCKQUOTE",
-    "CENTER",
-    "DIALOG",
-    "DIV",
-    "FIGURE",
-    "FIGCAPTION",
-    "FOOTER",
-    "FORM",
-    "HEADER",
-    "LEGEND",
-    "LISTING",
-    "MAIN",
-    "P",
-    "ARTICLE",
-    "ASIDE",
-    "H1",
-    "H2",
-    "H3",
-    "H4",
-    "H5",
-    "H6",
-    "HGROUP",
-    "NAV",
-    "SECTION",
-    "DIR",
-    "DD",
-    "DL",
-    "DT",
-    "MENU",
-    "OL",
-    "UL",
-    "LI",
-    "TABLE",
-    "CAPTION",
-    "COL",
-    "TR",
-    "TD",
-    "TH",
-    "FIELDSET",
-    "DETAILS",
-    "SUMMARY",
-    "MARQUEE",
-  ]);
-function actionForElement(e) {
-  const t = e.nodeName,
-    n = domActions[t];
-  if (void 0 !== n) return n;
-  if ("function" == typeof getComputedStyle) {
-    const t = getComputedStyle(e);
-    switch (t.whiteSpace) {
-      case "nowrap":
-      case "pre":
-        return DomAction.Skip;
-    }
-    const n = t.display;
-    if (n) return "inline" === n ? DomAction.Inline : DomAction.Block;
-  }
-  return defaultBlockElements.has(t) ? DomAction.Block : DomAction.Inline;
-}
-var Paragraph = class {
-    constructor(e) {
-      ((this.textNodes = []), (this.element = e));
-    }
-    hasText() {
-      return this.textNodes.length > 0;
-    }
-  },
-  HTMLProcessor = class {
-    constructor(e, t) {
-      ((this.separator = ZWSP),
-        (this.threshold = DEFAULT_THRES),
-        (this.parser_ = e),
-        void 0 !== t &&
-          (void 0 !== t.className && (this.className = t.className),
-          void 0 !== t.separator && (this.separator = t.separator),
-          void 0 !== t.threshold && (this.threshold = t.threshold)));
-    }
-    applyToElement(e) {
-      for (const t of this.getBlocks(e)) (assert(t.hasText()), this.applyToParagraph(t));
-    }
-    *getBlocks(e, t) {
-      if (
-        (assert(e.nodeType === NodeType.ELEMENT_NODE),
-        this.className && e.classList.contains(this.className))
-      )
-        return;
-      const n = actionForElement(e);
-      if (n === DomAction.Skip) return;
-      if (n === DomAction.Break)
-        return (t && t.hasText() && (yield t, (t.textNodes = [])), void assert(!e.firstChild));
-      assert(n === DomAction.Block || n === DomAction.Inline);
-      const r = !t || n === DomAction.Block,
-        a = r ? new Paragraph(e) : t;
-      assert(a);
-      for (const o of e.childNodes)
-        switch (o.nodeType) {
-          case NodeType.ELEMENT_NODE:
-            for (const e of this.getBlocks(o, a)) yield e;
-            break;
-          case NodeType.TEXT_NODE:
-            a.textNodes.push(o);
-        }
-      r && a.hasText() && (yield a);
-    }
-    applyToParagraph(e) {
-      const t = e.textNodes;
-      assert(t.length > 0);
-      const n = t.map((e) => e.nodeValue).join("");
-      if (/^\s*$/.test(n)) return;
-      const r = this.parser_.parse(n, this.threshold);
-      if (
-        (assert(r.length > 0),
-        assert(r.reduce((e, t) => e + t.length, 0) === n.length),
-        r.length <= 1)
-      )
-        return;
-      const a = [];
-      let o = 0;
-      for (const i of r) (assert(i.length > 0), (o += i.length), a.push(o));
-      (assert(a[0] > 0),
-        assert(a[a.length - 1] === n.length),
-        ++a[a.length - 1],
-        assert(a.length > 1),
-        this.splitTextNodes(t, a),
-        this.applyBlockStyle(e.element));
-    }
-    splitTextNodes(e, t) {
-      assert(t.length > 0);
-      const n = e.reduce((e, t) => e + (t.nodeValue ? t.nodeValue.length : 0), 0);
-      assert(t[t.length - 1] > n);
-      let r = 0,
-        a = t[0];
-      assert(a > 0);
-      let o = 0;
-      for (const i of e) {
-        const e = i.nodeValue;
-        if (!e) continue;
-        const n = o + e.length;
-        if (a >= n) {
-          o = n;
-          continue;
-        }
-        const s = [];
-        let u = 0;
-        for (; a < n;) {
-          const n = a - o;
-          (assert(n >= u), s.push(e.substring(u, n)), (u = n), ++r, assert(t[r] > a), (a = t[r]));
-        }
-        (assert(s.length > 0),
-          u < e.length && s.push(e.substring(u)),
-          this.splitTextNode(i, s),
-          (o = n));
-      }
-      (assert(o === n), assert(r < t.length), assert(t[r] >= n));
-    }
-    splitTextNode(e, t) {
-      (assert(t.length > 1), assert(e.nodeValue === t.join("")));
-      const n = this.separator;
-      if ("string" == typeof n) return void (e.nodeValue = t.join(n));
-      const r = e.ownerDocument;
-      let a = [];
-      for (const o of t) (o && a.push(r.createTextNode(o)), a.push(null));
-      (a.pop(), (a = a.map((e) => e || n.cloneNode(!0))), e.replaceWith(...a));
-    }
-    applyBlockStyle(e) {
-      if (this.className) return void e.classList.add(this.className);
-      const t = e.style;
-      ((t.wordBreak = "keep-all"), (t.overflowWrap = "break-word"));
-    }
-    static defineClassAs(e, t) {
-      const n = e.createElement("style");
-      ((n.textContent = `.${t} { word-break: keep-all; overflow-wrap: break-word; }`),
-        e.head.appendChild(n));
-    }
-  },
-  bisectRight = (e, t) => {
-    const n = Math.floor(e.length / 2);
-    return t === e[n]
-      ? n + 1
-      : t < e[n]
-        ? 1 === e.length
-          ? 0
-          : bisectRight(e.slice(0, n), t)
-        : 1 === e.length
-          ? 1
-          : n + bisectRight(e.slice(n), t);
-  },
-  DEFAULT_THRES = 1e3,
-  NODETYPE = { ELEMENT: 1, TEXT: 3 },
-  Parser = class e {
-    constructor(e) {
-      this.model = e;
-    }
-    static getUnicodeBlockFeature(e) {
-      if (!e || "▔" === e) return "▔";
-      const t = e.codePointAt(0);
-      return void 0 === t ? "▔" : `${bisectRight(unicodeBlocks, t)}`.padStart(3, "0");
-    }
-    static getFeature(t, n, r, a, o, i, s, u, l) {
-      const c = e.getUnicodeBlockFeature(t),
-        d = e.getUnicodeBlockFeature(n),
-        _ = e.getUnicodeBlockFeature(r),
-        f = e.getUnicodeBlockFeature(a),
-        m = e.getUnicodeBlockFeature(o),
-        p = e.getUnicodeBlockFeature(i),
-        h = {
-          UP1: s,
-          UP2: u,
-          UP3: l,
-          BP1: s + u,
-          BP2: u + l,
-          UW1: t,
-          UW2: n,
-          UW3: r,
-          UW4: a,
-          UW5: o,
-          UW6: i,
-          BW1: n + r,
-          BW2: r + a,
-          BW3: a + o,
-          TW1: t + n + r,
-          TW2: n + r + a,
-          TW3: r + a + o,
-          TW4: a + o + i,
-          UB1: c,
-          UB2: d,
-          UB3: _,
-          UB4: f,
-          UB5: m,
-          UB6: p,
-          BB1: d + _,
-          BB2: _ + f,
-          BB3: f + m,
-          TB1: c + d + _,
-          TB2: d + _ + f,
-          TB3: _ + f + m,
-          TB4: f + m + p,
-          UQ1: s + c,
-          UQ2: u + d,
-          UQ3: l + _,
-          BQ1: u + d + _,
-          BQ2: u + _ + f,
-          BQ3: l + d + _,
-          BQ4: l + _ + f,
-          TQ1: u + c + d + _,
-          TQ2: u + d + _ + f,
-          TQ3: l + c + d + _,
-          TQ4: l + d + _ + f,
-        };
-      return Object.entries(h)
-        .filter((e) => !e[1].includes("▔"))
-        .map(([e, t]) => `${e}:${t}`);
-    }
-    static hasChildTextNode(e) {
-      for (const t of e.childNodes) if (t.nodeType === NODETYPE.TEXT) return !0;
-      return !1;
-    }
-    parse(t, n = DEFAULT_THRES) {
-      if ("" === t) return [];
-      let r = "U",
-        a = "U",
-        o = "U";
-      const i = [t[0]];
-      for (let s = 1; s < t.length; s++) {
-        const u = e
-            .getFeature(
-              t[s - 3] || "▔",
-              t[s - 2] || "▔",
-              t[s - 1],
-              t[s],
-              t[s + 1] || "▔",
-              t[s + 2] || "▔",
-              r,
-              a,
-              o,
-            )
-            .map((e) => this.model.get(e) || 0)
-            .reduce((e, t) => e + t),
-          l = u > 0 ? "B" : "O";
-        (u > n && i.push(""), (i[i.length - 1] += t[s]), (r = a), (a = o), (o = l));
-      }
-      return i;
-    }
-    applyElement(e, t = DEFAULT_THRES) {
-      new HTMLProcessor(this, {
-        separator: e.ownerDocument.createElement("wbr"),
-        threshold: t,
-      }).applyToElement(e);
-    }
-    translateHTMLString(t, n = DEFAULT_THRES) {
-      if ("" === t) return t;
-      const r = parseFromString(t);
-      if (e.hasChildTextNode(r.body)) {
-        const e = r.createElement("span");
-        (e.append(...r.body.childNodes), r.body.append(e));
-      }
-      return (this.applyElement(r.body.childNodes[0], n), r.body.innerHTML);
-    }
-  },
-  loadDefaultJapaneseParser = () => new Parser(new Map(Object.entries(model))),
-  Alignment = (function (e) {
-    return ((e[(e.left = 0)] = "left"), (e[(e.right = 1)] = "right"), e);
-  })({});
-function format(e, t) {
-  return e.replace(/\{\w+\}/g, (e) => String(t[e.slice(1, -1)]));
-}
-var convertNbsp = (e) => e.replace(/&nbsp;/g, " "),
-  addSeparatorToRight = (e, t, n) => {
-    if (n % 2) {
-      const n = e.pop();
-      return [...e, n + t];
-    }
-    return [...e, t];
-  },
-  addSeparatorToLeft = (e, t, n) => {
-    if (0 === n) return [t];
-    if (n % 2) return [...e, " " === t ? " " : t];
-    {
-      const n = e.pop();
-      return [...e, n + t];
-    }
-  },
-  splitAndFormat = (e, t, n = 0) =>
-    e.split(t).reduce(0 === n ? addSeparatorToRight : addSeparatorToLeft, []),
-  splitEuropean = (e, t = 0) => {
-    let n = [];
-    const r =
-      /(?<=[a-z\xB5\xDF-\xF6\xF8-\xFF\u0101\u0103\u0105\u0107\u0109\u010B\u010D\u010F\u0111\u0113\u0115\u0117\u0119\u011B\u011D\u011F\u0121\u0123\u0125\u0127\u0129\u012B\u012D\u012F\u0131\u0133\u0135\u0137\u0138\u013A\u013C\u013E\u0140\u0142\u0144\u0146\u0148\u0149\u014B\u014D\u014F\u0151\u0153\u0155\u0157\u0159\u015B\u015D\u015F\u0161\u0163\u0165\u0167\u0169\u016B\u016D\u016F\u0171\u0173\u0175\u0177\u017A\u017C\u017E-\u0180\u0183\u0185\u0188\u018C\u018D\u0192\u0195\u0199-\u019B\u019E\u01A1\u01A3\u01A5\u01A8\u01AA\u01AB\u01AD\u01B0\u01B4\u01B6\u01B9\u01BA\u01BD-\u01BF\u01C6\u01C9\u01CC\u01CE\u01D0\u01D2\u01D4\u01D6\u01D8\u01DA\u01DC\u01DD\u01DF\u01E1\u01E3\u01E5\u01E7\u01E9\u01EB\u01ED\u01EF\u01F0\u01F3\u01F5\u01F9\u01FB\u01FD\u01FF\u0201\u0203\u0205\u0207\u0209\u020B\u020D\u020F\u0211\u0213\u0215\u0217\u0219\u021B\u021D\u021F\u0221\u0223\u0225\u0227\u0229\u022B\u022D\u022F\u0231\u0233-\u0239\u023C\u023F\u0240\u0242\u0247\u0249\u024B\u024D\u024F-\u0293\u0295-\u02AF\u0371\u0373\u0377\u037B-\u037D\u0390\u03AC-\u03CE\u03D0\u03D1\u03D5-\u03D7\u03D9\u03DB\u03DD\u03DF\u03E1\u03E3\u03E5\u03E7\u03E9\u03EB\u03ED\u03EF-\u03F3\u03F5\u03F8\u03FB\u03FC\u0430-\u045F\u0461\u0463\u0465\u0467\u0469\u046B\u046D\u046F\u0471\u0473\u0475\u0477\u0479\u047B\u047D\u047F\u0481\u048B\u048D\u048F\u0491\u0493\u0495\u0497\u0499\u049B\u049D\u049F\u04A1\u04A3\u04A5\u04A7\u04A9\u04AB\u04AD\u04AF\u04B1\u04B3\u04B5\u04B7\u04B9\u04BB\u04BD\u04BF\u04C2\u04C4\u04C6\u04C8\u04CA\u04CC\u04CE\u04CF\u04D1\u04D3\u04D5\u04D7\u04D9\u04DB\u04DD\u04DF\u04E1\u04E3\u04E5\u04E7\u04E9\u04EB\u04ED\u04EF\u04F1\u04F3\u04F5\u04F7\u04F9\u04FB\u04FD\u04FF\u0501\u0503\u0505\u0507\u0509\u050B\u050D\u050F\u0511\u0513\u0515\u0517\u0519\u051B\u051D\u051F\u0521\u0523\u0525\u0527\u0529\u052B\u052D\u052F\u0560-\u0588\u10D0-\u10FA\u10FD-\u10FF\u13F8-\u13FD\u1C80-\u1C88\u1D00-\u1D2B\u1D6B-\u1D77\u1D79-\u1D9A\u1E01\u1E03\u1E05\u1E07\u1E09\u1E0B\u1E0D\u1E0F\u1E11\u1E13\u1E15\u1E17\u1E19\u1E1B\u1E1D\u1E1F\u1E21\u1E23\u1E25\u1E27\u1E29\u1E2B\u1E2D\u1E2F\u1E31\u1E33\u1E35\u1E37\u1E39\u1E3B\u1E3D\u1E3F\u1E41\u1E43\u1E45\u1E47\u1E49\u1E4B\u1E4D\u1E4F\u1E51\u1E53\u1E55\u1E57\u1E59\u1E5B\u1E5D\u1E5F\u1E61\u1E63\u1E65\u1E67\u1E69\u1E6B\u1E6D\u1E6F\u1E71\u1E73\u1E75\u1E77\u1E79\u1E7B\u1E7D\u1E7F\u1E81\u1E83\u1E85\u1E87\u1E89\u1E8B\u1E8D\u1E8F\u1E91\u1E93\u1E95-\u1E9D\u1E9F\u1EA1\u1EA3\u1EA5\u1EA7\u1EA9\u1EAB\u1EAD\u1EAF\u1EB1\u1EB3\u1EB5\u1EB7\u1EB9\u1EBB\u1EBD\u1EBF\u1EC1\u1EC3\u1EC5\u1EC7\u1EC9\u1ECB\u1ECD\u1ECF\u1ED1\u1ED3\u1ED5\u1ED7\u1ED9\u1EDB\u1EDD\u1EDF\u1EE1\u1EE3\u1EE5\u1EE7\u1EE9\u1EEB\u1EED\u1EEF\u1EF1\u1EF3\u1EF5\u1EF7\u1EF9\u1EFB\u1EFD\u1EFF-\u1F07\u1F10-\u1F15\u1F20-\u1F27\u1F30-\u1F37\u1F40-\u1F45\u1F50-\u1F57\u1F60-\u1F67\u1F70-\u1F7D\u1F80-\u1F87\u1F90-\u1F97\u1FA0-\u1FA7\u1FB0-\u1FB4\u1FB6\u1FB7\u1FBE\u1FC2-\u1FC4\u1FC6\u1FC7\u1FD0-\u1FD3\u1FD6\u1FD7\u1FE0-\u1FE7\u1FF2-\u1FF4\u1FF6\u1FF7\u210A\u210E\u210F\u2113\u212F\u2134\u2139\u213C\u213D\u2146-\u2149\u214E\u2184\u2C30-\u2C5F\u2C61\u2C65\u2C66\u2C68\u2C6A\u2C6C\u2C71\u2C73\u2C74\u2C76-\u2C7B\u2C81\u2C83\u2C85\u2C87\u2C89\u2C8B\u2C8D\u2C8F\u2C91\u2C93\u2C95\u2C97\u2C99\u2C9B\u2C9D\u2C9F\u2CA1\u2CA3\u2CA5\u2CA7\u2CA9\u2CAB\u2CAD\u2CAF\u2CB1\u2CB3\u2CB5\u2CB7\u2CB9\u2CBB\u2CBD\u2CBF\u2CC1\u2CC3\u2CC5\u2CC7\u2CC9\u2CCB\u2CCD\u2CCF\u2CD1\u2CD3\u2CD5\u2CD7\u2CD9\u2CDB\u2CDD\u2CDF\u2CE1\u2CE3\u2CE4\u2CEC\u2CEE\u2CF3\u2D00-\u2D25\u2D27\u2D2D\uA641\uA643\uA645\uA647\uA649\uA64B\uA64D\uA64F\uA651\uA653\uA655\uA657\uA659\uA65B\uA65D\uA65F\uA661\uA663\uA665\uA667\uA669\uA66B\uA66D\uA681\uA683\uA685\uA687\uA689\uA68B\uA68D\uA68F\uA691\uA693\uA695\uA697\uA699\uA69B\uA723\uA725\uA727\uA729\uA72B\uA72D\uA72F-\uA731\uA733\uA735\uA737\uA739\uA73B\uA73D\uA73F\uA741\uA743\uA745\uA747\uA749\uA74B\uA74D\uA74F\uA751\uA753\uA755\uA757\uA759\uA75B\uA75D\uA75F\uA761\uA763\uA765\uA767\uA769\uA76B\uA76D\uA76F\uA771-\uA778\uA77A\uA77C\uA77F\uA781\uA783\uA785\uA787\uA78C\uA78E\uA791\uA793-\uA795\uA797\uA799\uA79B\uA79D\uA79F\uA7A1\uA7A3\uA7A5\uA7A7\uA7A9\uA7AF\uA7B5\uA7B7\uA7B9\uA7BB\uA7BD\uA7BF\uA7C1\uA7C3\uA7C8\uA7CA\uA7D1\uA7D3\uA7D5\uA7D7\uA7D9\uA7F6\uA7FA\uAB30-\uAB5A\uAB60-\uAB68\uAB70-\uABBF\uFB00-\uFB06\uFB13-\uFB17\uFF41-\uFF5A\u{10428}-\u{1044F}\u{104D8}-\u{104FB}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10CC0}-\u{10CF2}\u{118C0}-\u{118DF}\u{16E60}-\u{16E7F}\u{1D41A}-\u{1D433}\u{1D44E}-\u{1D454}\u{1D456}-\u{1D467}\u{1D482}-\u{1D49B}\u{1D4B6}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D4CF}\u{1D4EA}-\u{1D503}\u{1D51E}-\u{1D537}\u{1D552}-\u{1D56B}\u{1D586}-\u{1D59F}\u{1D5BA}-\u{1D5D3}\u{1D5EE}-\u{1D607}\u{1D622}-\u{1D63B}\u{1D656}-\u{1D66F}\u{1D68A}-\u{1D6A5}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6E1}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D71B}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D755}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D78F}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7C9}\u{1D7CB}\u{1DF00}-\u{1DF09}\u{1DF0B}-\u{1DF1E}\u{1E922}-\u{1E943}])(\x2D)(?=[a-z\xB5\xDF-\xF6\xF8-\xFF\u0101\u0103\u0105\u0107\u0109\u010B\u010D\u010F\u0111\u0113\u0115\u0117\u0119\u011B\u011D\u011F\u0121\u0123\u0125\u0127\u0129\u012B\u012D\u012F\u0131\u0133\u0135\u0137\u0138\u013A\u013C\u013E\u0140\u0142\u0144\u0146\u0148\u0149\u014B\u014D\u014F\u0151\u0153\u0155\u0157\u0159\u015B\u015D\u015F\u0161\u0163\u0165\u0167\u0169\u016B\u016D\u016F\u0171\u0173\u0175\u0177\u017A\u017C\u017E-\u0180\u0183\u0185\u0188\u018C\u018D\u0192\u0195\u0199-\u019B\u019E\u01A1\u01A3\u01A5\u01A8\u01AA\u01AB\u01AD\u01B0\u01B4\u01B6\u01B9\u01BA\u01BD-\u01BF\u01C6\u01C9\u01CC\u01CE\u01D0\u01D2\u01D4\u01D6\u01D8\u01DA\u01DC\u01DD\u01DF\u01E1\u01E3\u01E5\u01E7\u01E9\u01EB\u01ED\u01EF\u01F0\u01F3\u01F5\u01F9\u01FB\u01FD\u01FF\u0201\u0203\u0205\u0207\u0209\u020B\u020D\u020F\u0211\u0213\u0215\u0217\u0219\u021B\u021D\u021F\u0221\u0223\u0225\u0227\u0229\u022B\u022D\u022F\u0231\u0233-\u0239\u023C\u023F\u0240\u0242\u0247\u0249\u024B\u024D\u024F-\u0293\u0295-\u02AF\u0371\u0373\u0377\u037B-\u037D\u0390\u03AC-\u03CE\u03D0\u03D1\u03D5-\u03D7\u03D9\u03DB\u03DD\u03DF\u03E1\u03E3\u03E5\u03E7\u03E9\u03EB\u03ED\u03EF-\u03F3\u03F5\u03F8\u03FB\u03FC\u0430-\u045F\u0461\u0463\u0465\u0467\u0469\u046B\u046D\u046F\u0471\u0473\u0475\u0477\u0479\u047B\u047D\u047F\u0481\u048B\u048D\u048F\u0491\u0493\u0495\u0497\u0499\u049B\u049D\u049F\u04A1\u04A3\u04A5\u04A7\u04A9\u04AB\u04AD\u04AF\u04B1\u04B3\u04B5\u04B7\u04B9\u04BB\u04BD\u04BF\u04C2\u04C4\u04C6\u04C8\u04CA\u04CC\u04CE\u04CF\u04D1\u04D3\u04D5\u04D7\u04D9\u04DB\u04DD\u04DF\u04E1\u04E3\u04E5\u04E7\u04E9\u04EB\u04ED\u04EF\u04F1\u04F3\u04F5\u04F7\u04F9\u04FB\u04FD\u04FF\u0501\u0503\u0505\u0507\u0509\u050B\u050D\u050F\u0511\u0513\u0515\u0517\u0519\u051B\u051D\u051F\u0521\u0523\u0525\u0527\u0529\u052B\u052D\u052F\u0560-\u0588\u10D0-\u10FA\u10FD-\u10FF\u13F8-\u13FD\u1C80-\u1C88\u1D00-\u1D2B\u1D6B-\u1D77\u1D79-\u1D9A\u1E01\u1E03\u1E05\u1E07\u1E09\u1E0B\u1E0D\u1E0F\u1E11\u1E13\u1E15\u1E17\u1E19\u1E1B\u1E1D\u1E1F\u1E21\u1E23\u1E25\u1E27\u1E29\u1E2B\u1E2D\u1E2F\u1E31\u1E33\u1E35\u1E37\u1E39\u1E3B\u1E3D\u1E3F\u1E41\u1E43\u1E45\u1E47\u1E49\u1E4B\u1E4D\u1E4F\u1E51\u1E53\u1E55\u1E57\u1E59\u1E5B\u1E5D\u1E5F\u1E61\u1E63\u1E65\u1E67\u1E69\u1E6B\u1E6D\u1E6F\u1E71\u1E73\u1E75\u1E77\u1E79\u1E7B\u1E7D\u1E7F\u1E81\u1E83\u1E85\u1E87\u1E89\u1E8B\u1E8D\u1E8F\u1E91\u1E93\u1E95-\u1E9D\u1E9F\u1EA1\u1EA3\u1EA5\u1EA7\u1EA9\u1EAB\u1EAD\u1EAF\u1EB1\u1EB3\u1EB5\u1EB7\u1EB9\u1EBB\u1EBD\u1EBF\u1EC1\u1EC3\u1EC5\u1EC7\u1EC9\u1ECB\u1ECD\u1ECF\u1ED1\u1ED3\u1ED5\u1ED7\u1ED9\u1EDB\u1EDD\u1EDF\u1EE1\u1EE3\u1EE5\u1EE7\u1EE9\u1EEB\u1EED\u1EEF\u1EF1\u1EF3\u1EF5\u1EF7\u1EF9\u1EFB\u1EFD\u1EFF-\u1F07\u1F10-\u1F15\u1F20-\u1F27\u1F30-\u1F37\u1F40-\u1F45\u1F50-\u1F57\u1F60-\u1F67\u1F70-\u1F7D\u1F80-\u1F87\u1F90-\u1F97\u1FA0-\u1FA7\u1FB0-\u1FB4\u1FB6\u1FB7\u1FBE\u1FC2-\u1FC4\u1FC6\u1FC7\u1FD0-\u1FD3\u1FD6\u1FD7\u1FE0-\u1FE7\u1FF2-\u1FF4\u1FF6\u1FF7\u210A\u210E\u210F\u2113\u212F\u2134\u2139\u213C\u213D\u2146-\u2149\u214E\u2184\u2C30-\u2C5F\u2C61\u2C65\u2C66\u2C68\u2C6A\u2C6C\u2C71\u2C73\u2C74\u2C76-\u2C7B\u2C81\u2C83\u2C85\u2C87\u2C89\u2C8B\u2C8D\u2C8F\u2C91\u2C93\u2C95\u2C97\u2C99\u2C9B\u2C9D\u2C9F\u2CA1\u2CA3\u2CA5\u2CA7\u2CA9\u2CAB\u2CAD\u2CAF\u2CB1\u2CB3\u2CB5\u2CB7\u2CB9\u2CBB\u2CBD\u2CBF\u2CC1\u2CC3\u2CC5\u2CC7\u2CC9\u2CCB\u2CCD\u2CCF\u2CD1\u2CD3\u2CD5\u2CD7\u2CD9\u2CDB\u2CDD\u2CDF\u2CE1\u2CE3\u2CE4\u2CEC\u2CEE\u2CF3\u2D00-\u2D25\u2D27\u2D2D\uA641\uA643\uA645\uA647\uA649\uA64B\uA64D\uA64F\uA651\uA653\uA655\uA657\uA659\uA65B\uA65D\uA65F\uA661\uA663\uA665\uA667\uA669\uA66B\uA66D\uA681\uA683\uA685\uA687\uA689\uA68B\uA68D\uA68F\uA691\uA693\uA695\uA697\uA699\uA69B\uA723\uA725\uA727\uA729\uA72B\uA72D\uA72F-\uA731\uA733\uA735\uA737\uA739\uA73B\uA73D\uA73F\uA741\uA743\uA745\uA747\uA749\uA74B\uA74D\uA74F\uA751\uA753\uA755\uA757\uA759\uA75B\uA75D\uA75F\uA761\uA763\uA765\uA767\uA769\uA76B\uA76D\uA76F\uA771-\uA778\uA77A\uA77C\uA77F\uA781\uA783\uA785\uA787\uA78C\uA78E\uA791\uA793-\uA795\uA797\uA799\uA79B\uA79D\uA79F\uA7A1\uA7A3\uA7A5\uA7A7\uA7A9\uA7AF\uA7B5\uA7B7\uA7B9\uA7BB\uA7BD\uA7BF\uA7C1\uA7C3\uA7C8\uA7CA\uA7D1\uA7D3\uA7D5\uA7D7\uA7D9\uA7F6\uA7FA\uAB30-\uAB5A\uAB60-\uAB68\uAB70-\uABBF\uFB00-\uFB06\uFB13-\uFB17\uFF41-\uFF5A\u{10428}-\u{1044F}\u{104D8}-\u{104FB}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10CC0}-\u{10CF2}\u{118C0}-\u{118DF}\u{16E60}-\u{16E7F}\u{1D41A}-\u{1D433}\u{1D44E}-\u{1D454}\u{1D456}-\u{1D467}\u{1D482}-\u{1D49B}\u{1D4B6}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D4CF}\u{1D4EA}-\u{1D503}\u{1D51E}-\u{1D537}\u{1D552}-\u{1D56B}\u{1D586}-\u{1D59F}\u{1D5BA}-\u{1D5D3}\u{1D5EE}-\u{1D607}\u{1D622}-\u{1D63B}\u{1D656}-\u{1D66F}\u{1D68A}-\u{1D6A5}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6E1}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D71B}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D755}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D78F}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7C9}\u{1D7CB}\u{1DF00}-\u{1DF09}\u{1DF0B}-\u{1DF1E}\u{1E922}-\u{1E943}])/gu;
-    return (
-      splitAndFormat(convertNbsp(e), /( )/, t).forEach(
-        (e) => (n = n.concat(splitAndFormat(e, r, 0))),
-      ),
-      n
-    );
-  },
-  splitChinese = (() => {
-    const e = new RegExp(
-      [
-        /[\(\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?[ %\+\x2D-9A-Za-\{\}\xA0\xC0-\u0237\u2013\u2014\u2026]+[\)\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3002\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\uFF01\uFF0C\uFF1A\uFF1B\uFF1F\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?/gmu,
-        /[\(\xAB\u201C\u275D][\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}][\0-\u2E7F\u2E9A\u2EF4-\u2EFF\u2FD6-\u3004\u3006\u3008-\u3020\u302A-\u3037\u303C-\u33FF\u4DC0-\u4DFF\uA000-\uF8FF\uFA6E\uFA6F\uFADA-\u{16FE1}\u{16FE4}-\u{16FEF}\u{16FF2}-\u{1FFFF}\u{2A6E0}-\u{2A6FF}\u{2B739}-\u{2B73F}\u{2B81E}\u{2B81F}\u{2CEA2}-\u{2CEAF}\u{2EBE1}-\u{2F7FF}\u{2FA1E}-\u{2FFFF}\u{3134B}-\u{10FFFF}]?|[\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}][\0-\u2E7F\u2E9A\u2EF4-\u2EFF\u2FD6-\u3004\u3006\u3008-\u3020\u302A-\u3037\u303C-\u33FF\u4DC0-\u4DFF\uA000-\uF8FF\uFA6E\uFA6F\uFADA-\u{16FE1}\u{16FE4}-\u{16FEF}\u{16FF2}-\u{1FFFF}\u{2A6E0}-\u{2A6FF}\u{2B739}-\u{2B73F}\u{2B81E}\u{2B81F}\u{2CEA2}-\u{2CEAF}\u{2EBE1}-\u{2F7FF}\u{2FA1E}-\u{2FFFF}\u{3134B}-\u{10FFFF}]?[\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?[\)\xBB\u201D\u275E][\u3002\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]?/gmu,
-        /[A-Za-z\xAA\xB5\xBA\xC0-\xD6\xD8-\xF6\xF8-\u02C1\u02C6-\u02D1\u02E0-\u02E4\u02EC\u02EE\u0370-\u0374\u0376\u0377\u037A-\u037D\u037F\u0386\u0388-\u038A\u038C\u038E-\u03A1\u03A3-\u03F5\u03F7-\u0481\u048A-\u052F\u0531-\u0556\u0559\u0560-\u0588\u05D0-\u05EA\u05EF-\u05F2\u0620-\u064A\u066E\u066F\u0671-\u06D3\u06D5\u06E5\u06E6\u06EE\u06EF\u06FA-\u06FC\u06FF\u0710\u0712-\u072F\u074D-\u07A5\u07B1\u07CA-\u07EA\u07F4\u07F5\u07FA\u0800-\u0815\u081A\u0824\u0828\u0840-\u0858\u0860-\u086A\u0870-\u0887\u0889-\u088E\u08A0-\u08C9\u0904-\u0939\u093D\u0950\u0958-\u0961\u0971-\u0980\u0985-\u098C\u098F\u0990\u0993-\u09A8\u09AA-\u09B0\u09B2\u09B6-\u09B9\u09BD\u09CE\u09DC\u09DD\u09DF-\u09E1\u09F0\u09F1\u09FC\u0A05-\u0A0A\u0A0F\u0A10\u0A13-\u0A28\u0A2A-\u0A30\u0A32\u0A33\u0A35\u0A36\u0A38\u0A39\u0A59-\u0A5C\u0A5E\u0A72-\u0A74\u0A85-\u0A8D\u0A8F-\u0A91\u0A93-\u0AA8\u0AAA-\u0AB0\u0AB2\u0AB3\u0AB5-\u0AB9\u0ABD\u0AD0\u0AE0\u0AE1\u0AF9\u0B05-\u0B0C\u0B0F\u0B10\u0B13-\u0B28\u0B2A-\u0B30\u0B32\u0B33\u0B35-\u0B39\u0B3D\u0B5C\u0B5D\u0B5F-\u0B61\u0B71\u0B83\u0B85-\u0B8A\u0B8E-\u0B90\u0B92-\u0B95\u0B99\u0B9A\u0B9C\u0B9E\u0B9F\u0BA3\u0BA4\u0BA8-\u0BAA\u0BAE-\u0BB9\u0BD0\u0C05-\u0C0C\u0C0E-\u0C10\u0C12-\u0C28\u0C2A-\u0C39\u0C3D\u0C58-\u0C5A\u0C5D\u0C60\u0C61\u0C80\u0C85-\u0C8C\u0C8E-\u0C90\u0C92-\u0CA8\u0CAA-\u0CB3\u0CB5-\u0CB9\u0CBD\u0CDD\u0CDE\u0CE0\u0CE1\u0CF1\u0CF2\u0D04-\u0D0C\u0D0E-\u0D10\u0D12-\u0D3A\u0D3D\u0D4E\u0D54-\u0D56\u0D5F-\u0D61\u0D7A-\u0D7F\u0D85-\u0D96\u0D9A-\u0DB1\u0DB3-\u0DBB\u0DBD\u0DC0-\u0DC6\u0E01-\u0E30\u0E32\u0E33\u0E40-\u0E46\u0E81\u0E82\u0E84\u0E86-\u0E8A\u0E8C-\u0EA3\u0EA5\u0EA7-\u0EB0\u0EB2\u0EB3\u0EBD\u0EC0-\u0EC4\u0EC6\u0EDC-\u0EDF\u0F00\u0F40-\u0F47\u0F49-\u0F6C\u0F88-\u0F8C\u1000-\u102A\u103F\u1050-\u1055\u105A-\u105D\u1061\u1065\u1066\u106E-\u1070\u1075-\u1081\u108E\u10A0-\u10C5\u10C7\u10CD\u10D0-\u10FA\u10FC-\u1248\u124A-\u124D\u1250-\u1256\u1258\u125A-\u125D\u1260-\u1288\u128A-\u128D\u1290-\u12B0\u12B2-\u12B5\u12B8-\u12BE\u12C0\u12C2-\u12C5\u12C8-\u12D6\u12D8-\u1310\u1312-\u1315\u1318-\u135A\u1380-\u138F\u13A0-\u13F5\u13F8-\u13FD\u1401-\u166C\u166F-\u167F\u1681-\u169A\u16A0-\u16EA\u16F1-\u16F8\u1700-\u1711\u171F-\u1731\u1740-\u1751\u1760-\u176C\u176E-\u1770\u1780-\u17B3\u17D7\u17DC\u1820-\u1878\u1880-\u1884\u1887-\u18A8\u18AA\u18B0-\u18F5\u1900-\u191E\u1950-\u196D\u1970-\u1974\u1980-\u19AB\u19B0-\u19C9\u1A00-\u1A16\u1A20-\u1A54\u1AA7\u1B05-\u1B33\u1B45-\u1B4C\u1B83-\u1BA0\u1BAE\u1BAF\u1BBA-\u1BE5\u1C00-\u1C23\u1C4D-\u1C4F\u1C5A-\u1C7D\u1C80-\u1C88\u1C90-\u1CBA\u1CBD-\u1CBF\u1CE9-\u1CEC\u1CEE-\u1CF3\u1CF5\u1CF6\u1CFA\u1D00-\u1DBF\u1E00-\u1F15\u1F18-\u1F1D\u1F20-\u1F45\u1F48-\u1F4D\u1F50-\u1F57\u1F59\u1F5B\u1F5D\u1F5F-\u1F7D\u1F80-\u1FB4\u1FB6-\u1FBC\u1FBE\u1FC2-\u1FC4\u1FC6-\u1FCC\u1FD0-\u1FD3\u1FD6-\u1FDB\u1FE0-\u1FEC\u1FF2-\u1FF4\u1FF6-\u1FFC\u2071\u207F\u2090-\u209C\u2102\u2107\u210A-\u2113\u2115\u2119-\u211D\u2124\u2126\u2128\u212A-\u212D\u212F-\u2139\u213C-\u213F\u2145-\u2149\u214E\u2183\u2184\u2C00-\u2CE4\u2CEB-\u2CEE\u2CF2\u2CF3\u2D00-\u2D25\u2D27\u2D2D\u2D30-\u2D67\u2D6F\u2D80-\u2D96\u2DA0-\u2DA6\u2DA8-\u2DAE\u2DB0-\u2DB6\u2DB8-\u2DBE\u2DC0-\u2DC6\u2DC8-\u2DCE\u2DD0-\u2DD6\u2DD8-\u2DDE\u2E2F\u3005\u3006\u3031-\u3035\u303B\u303C\u3041-\u3096\u309D-\u309F\u30A1-\u30FA\u30FC-\u30FF\u3105-\u312F\u3131-\u318E\u31A0-\u31BF\u31F0-\u31FF\u3400-\u4DBF\u4E00-\uA48C\uA4D0-\uA4FD\uA500-\uA60C\uA610-\uA61F\uA62A\uA62B\uA640-\uA66E\uA67F-\uA69D\uA6A0-\uA6E5\uA717-\uA71F\uA722-\uA788\uA78B-\uA7CA\uA7D0\uA7D1\uA7D3\uA7D5-\uA7D9\uA7F2-\uA801\uA803-\uA805\uA807-\uA80A\uA80C-\uA822\uA840-\uA873\uA882-\uA8B3\uA8F2-\uA8F7\uA8FB\uA8FD\uA8FE\uA90A-\uA925\uA930-\uA946\uA960-\uA97C\uA984-\uA9B2\uA9CF\uA9E0-\uA9E4\uA9E6-\uA9EF\uA9FA-\uA9FE\uAA00-\uAA28\uAA40-\uAA42\uAA44-\uAA4B\uAA60-\uAA76\uAA7A\uAA7E-\uAAAF\uAAB1\uAAB5\uAAB6\uAAB9-\uAABD\uAAC0\uAAC2\uAADB-\uAADD\uAAE0-\uAAEA\uAAF2-\uAAF4\uAB01-\uAB06\uAB09-\uAB0E\uAB11-\uAB16\uAB20-\uAB26\uAB28-\uAB2E\uAB30-\uAB5A\uAB5C-\uAB69\uAB70-\uABE2\uAC00-\uD7A3\uD7B0-\uD7C6\uD7CB-\uD7FB\uF900-\uFA6D\uFA70-\uFAD9\uFB00-\uFB06\uFB13-\uFB17\uFB1D\uFB1F-\uFB28\uFB2A-\uFB36\uFB38-\uFB3C\uFB3E\uFB40\uFB41\uFB43\uFB44\uFB46-\uFBB1\uFBD3-\uFD3D\uFD50-\uFD8F\uFD92-\uFDC7\uFDF0-\uFDFB\uFE70-\uFE74\uFE76-\uFEFC\uFF21-\uFF3A\uFF41-\uFF5A\uFF66-\uFFBE\uFFC2-\uFFC7\uFFCA-\uFFCF\uFFD2-\uFFD7\uFFDA-\uFFDC\u{10000}-\u{1000B}\u{1000D}-\u{10026}\u{10028}-\u{1003A}\u{1003C}\u{1003D}\u{1003F}-\u{1004D}\u{10050}-\u{1005D}\u{10080}-\u{100FA}\u{10280}-\u{1029C}\u{102A0}-\u{102D0}\u{10300}-\u{1031F}\u{1032D}-\u{10340}\u{10342}-\u{10349}\u{10350}-\u{10375}\u{10380}-\u{1039D}\u{103A0}-\u{103C3}\u{103C8}-\u{103CF}\u{10400}-\u{1049D}\u{104B0}-\u{104D3}\u{104D8}-\u{104FB}\u{10500}-\u{10527}\u{10530}-\u{10563}\u{10570}-\u{1057A}\u{1057C}-\u{1058A}\u{1058C}-\u{10592}\u{10594}\u{10595}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10600}-\u{10736}\u{10740}-\u{10755}\u{10760}-\u{10767}\u{10780}-\u{10785}\u{10787}-\u{107B0}\u{107B2}-\u{107BA}\u{10800}-\u{10805}\u{10808}\u{1080A}-\u{10835}\u{10837}\u{10838}\u{1083C}\u{1083F}-\u{10855}\u{10860}-\u{10876}\u{10880}-\u{1089E}\u{108E0}-\u{108F2}\u{108F4}\u{108F5}\u{10900}-\u{10915}\u{10920}-\u{10939}\u{10980}-\u{109B7}\u{109BE}\u{109BF}\u{10A00}\u{10A10}-\u{10A13}\u{10A15}-\u{10A17}\u{10A19}-\u{10A35}\u{10A60}-\u{10A7C}\u{10A80}-\u{10A9C}\u{10AC0}-\u{10AC7}\u{10AC9}-\u{10AE4}\u{10B00}-\u{10B35}\u{10B40}-\u{10B55}\u{10B60}-\u{10B72}\u{10B80}-\u{10B91}\u{10C00}-\u{10C48}\u{10C80}-\u{10CB2}\u{10CC0}-\u{10CF2}\u{10D00}-\u{10D23}\u{10E80}-\u{10EA9}\u{10EB0}\u{10EB1}\u{10F00}-\u{10F1C}\u{10F27}\u{10F30}-\u{10F45}\u{10F70}-\u{10F81}\u{10FB0}-\u{10FC4}\u{10FE0}-\u{10FF6}\u{11003}-\u{11037}\u{11071}\u{11072}\u{11075}\u{11083}-\u{110AF}\u{110D0}-\u{110E8}\u{11103}-\u{11126}\u{11144}\u{11147}\u{11150}-\u{11172}\u{11176}\u{11183}-\u{111B2}\u{111C1}-\u{111C4}\u{111DA}\u{111DC}\u{11200}-\u{11211}\u{11213}-\u{1122B}\u{11280}-\u{11286}\u{11288}\u{1128A}-\u{1128D}\u{1128F}-\u{1129D}\u{1129F}-\u{112A8}\u{112B0}-\u{112DE}\u{11305}-\u{1130C}\u{1130F}\u{11310}\u{11313}-\u{11328}\u{1132A}-\u{11330}\u{11332}\u{11333}\u{11335}-\u{11339}\u{1133D}\u{11350}\u{1135D}-\u{11361}\u{11400}-\u{11434}\u{11447}-\u{1144A}\u{1145F}-\u{11461}\u{11480}-\u{114AF}\u{114C4}\u{114C5}\u{114C7}\u{11580}-\u{115AE}\u{115D8}-\u{115DB}\u{11600}-\u{1162F}\u{11644}\u{11680}-\u{116AA}\u{116B8}\u{11700}-\u{1171A}\u{11740}-\u{11746}\u{11800}-\u{1182B}\u{118A0}-\u{118DF}\u{118FF}-\u{11906}\u{11909}\u{1190C}-\u{11913}\u{11915}\u{11916}\u{11918}-\u{1192F}\u{1193F}\u{11941}\u{119A0}-\u{119A7}\u{119AA}-\u{119D0}\u{119E1}\u{119E3}\u{11A00}\u{11A0B}-\u{11A32}\u{11A3A}\u{11A50}\u{11A5C}-\u{11A89}\u{11A9D}\u{11AB0}-\u{11AF8}\u{11C00}-\u{11C08}\u{11C0A}-\u{11C2E}\u{11C40}\u{11C72}-\u{11C8F}\u{11D00}-\u{11D06}\u{11D08}\u{11D09}\u{11D0B}-\u{11D30}\u{11D46}\u{11D60}-\u{11D65}\u{11D67}\u{11D68}\u{11D6A}-\u{11D89}\u{11D98}\u{11EE0}-\u{11EF2}\u{11FB0}\u{12000}-\u{12399}\u{12480}-\u{12543}\u{12F90}-\u{12FF0}\u{13000}-\u{1342E}\u{14400}-\u{14646}\u{16800}-\u{16A38}\u{16A40}-\u{16A5E}\u{16A70}-\u{16ABE}\u{16AD0}-\u{16AED}\u{16B00}-\u{16B2F}\u{16B40}-\u{16B43}\u{16B63}-\u{16B77}\u{16B7D}-\u{16B8F}\u{16E40}-\u{16E7F}\u{16F00}-\u{16F4A}\u{16F50}\u{16F93}-\u{16F9F}\u{16FE0}\u{16FE1}\u{16FE3}\u{17000}-\u{187F7}\u{18800}-\u{18CD5}\u{18D00}-\u{18D08}\u{1AFF0}-\u{1AFF3}\u{1AFF5}-\u{1AFFB}\u{1AFFD}\u{1AFFE}\u{1B000}-\u{1B122}\u{1B150}-\u{1B152}\u{1B164}-\u{1B167}\u{1B170}-\u{1B2FB}\u{1BC00}-\u{1BC6A}\u{1BC70}-\u{1BC7C}\u{1BC80}-\u{1BC88}\u{1BC90}-\u{1BC99}\u{1D400}-\u{1D454}\u{1D456}-\u{1D49C}\u{1D49E}\u{1D49F}\u{1D4A2}\u{1D4A5}\u{1D4A6}\u{1D4A9}-\u{1D4AC}\u{1D4AE}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D505}\u{1D507}-\u{1D50A}\u{1D50D}-\u{1D514}\u{1D516}-\u{1D51C}\u{1D51E}-\u{1D539}\u{1D53B}-\u{1D53E}\u{1D540}-\u{1D544}\u{1D546}\u{1D54A}-\u{1D550}\u{1D552}-\u{1D6A5}\u{1D6A8}-\u{1D6C0}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6FA}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D734}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D76E}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D7A8}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7CB}\u{1DF00}-\u{1DF1E}\u{1E100}-\u{1E12C}\u{1E137}-\u{1E13D}\u{1E14E}\u{1E290}-\u{1E2AD}\u{1E2C0}-\u{1E2EB}\u{1E7E0}-\u{1E7E6}\u{1E7E8}-\u{1E7EB}\u{1E7ED}\u{1E7EE}\u{1E7F0}-\u{1E7FE}\u{1E800}-\u{1E8C4}\u{1E900}-\u{1E943}\u{1E94B}\u{1EE00}-\u{1EE03}\u{1EE05}-\u{1EE1F}\u{1EE21}\u{1EE22}\u{1EE24}\u{1EE27}\u{1EE29}-\u{1EE32}\u{1EE34}-\u{1EE37}\u{1EE39}\u{1EE3B}\u{1EE42}\u{1EE47}\u{1EE49}\u{1EE4B}\u{1EE4D}-\u{1EE4F}\u{1EE51}\u{1EE52}\u{1EE54}\u{1EE57}\u{1EE59}\u{1EE5B}\u{1EE5D}\u{1EE5F}\u{1EE61}\u{1EE62}\u{1EE64}\u{1EE67}-\u{1EE6A}\u{1EE6C}-\u{1EE72}\u{1EE74}-\u{1EE77}\u{1EE79}-\u{1EE7C}\u{1EE7E}\u{1EE80}-\u{1EE89}\u{1EE8B}-\u{1EE9B}\u{1EEA1}-\u{1EEA3}\u{1EEA5}-\u{1EEA9}\u{1EEAB}-\u{1EEBB}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]?[ \):;\u2022\u3001\u3002\u300A-\u300D\uFF01\uFF0C\uFF1A\uFF1B\uFF1F]|[\(,1A-Za-\{\}\xAA\xB5\xBA\xC0-\xD6\xD8-\xF6\xF8-\u02C1\u02C6-\u02D1\u02E0-\u02E4\u02EC\u02EE\u0370-\u0374\u0376\u0377\u037A-\u037D\u037F\u0386\u0388-\u038A\u038C\u038E-\u03A1\u03A3-\u03F5\u03F7-\u0481\u048A-\u052F\u0531-\u0556\u0559\u0560-\u0588\u05D0-\u05EA\u05EF-\u05F2\u0620-\u064A\u066E\u066F\u0671-\u06D3\u06D5\u06E5\u06E6\u06EE\u06EF\u06FA-\u06FC\u06FF\u0710\u0712-\u072F\u074D-\u07A5\u07B1\u07CA-\u07EA\u07F4\u07F5\u07FA\u0800-\u0815\u081A\u0824\u0828\u0840-\u0858\u0860-\u086A\u0870-\u0887\u0889-\u088E\u08A0-\u08C9\u0904-\u0939\u093D\u0950\u0958-\u0961\u0971-\u0980\u0985-\u098C\u098F\u0990\u0993-\u09A8\u09AA-\u09B0\u09B2\u09B6-\u09B9\u09BD\u09CE\u09DC\u09DD\u09DF-\u09E1\u09F0\u09F1\u09FC\u0A05-\u0A0A\u0A0F\u0A10\u0A13-\u0A28\u0A2A-\u0A30\u0A32\u0A33\u0A35\u0A36\u0A38\u0A39\u0A59-\u0A5C\u0A5E\u0A72-\u0A74\u0A85-\u0A8D\u0A8F-\u0A91\u0A93-\u0AA8\u0AAA-\u0AB0\u0AB2\u0AB3\u0AB5-\u0AB9\u0ABD\u0AD0\u0AE0\u0AE1\u0AF9\u0B05-\u0B0C\u0B0F\u0B10\u0B13-\u0B28\u0B2A-\u0B30\u0B32\u0B33\u0B35-\u0B39\u0B3D\u0B5C\u0B5D\u0B5F-\u0B61\u0B71\u0B83\u0B85-\u0B8A\u0B8E-\u0B90\u0B92-\u0B95\u0B99\u0B9A\u0B9C\u0B9E\u0B9F\u0BA3\u0BA4\u0BA8-\u0BAA\u0BAE-\u0BB9\u0BD0\u0C05-\u0C0C\u0C0E-\u0C10\u0C12-\u0C28\u0C2A-\u0C39\u0C3D\u0C58-\u0C5A\u0C5D\u0C60\u0C61\u0C80\u0C85-\u0C8C\u0C8E-\u0C90\u0C92-\u0CA8\u0CAA-\u0CB3\u0CB5-\u0CB9\u0CBD\u0CDD\u0CDE\u0CE0\u0CE1\u0CF1\u0CF2\u0D04-\u0D0C\u0D0E-\u0D10\u0D12-\u0D3A\u0D3D\u0D4E\u0D54-\u0D56\u0D5F-\u0D61\u0D7A-\u0D7F\u0D85-\u0D96\u0D9A-\u0DB1\u0DB3-\u0DBB\u0DBD\u0DC0-\u0DC6\u0E01-\u0E30\u0E32\u0E33\u0E40-\u0E46\u0E81\u0E82\u0E84\u0E86-\u0E8A\u0E8C-\u0EA3\u0EA5\u0EA7-\u0EB0\u0EB2\u0EB3\u0EBD\u0EC0-\u0EC4\u0EC6\u0EDC-\u0EDF\u0F00\u0F40-\u0F47\u0F49-\u0F6C\u0F88-\u0F8C\u1000-\u102A\u103F\u1050-\u1055\u105A-\u105D\u1061\u1065\u1066\u106E-\u1070\u1075-\u1081\u108E\u10A0-\u10C5\u10C7\u10CD\u10D0-\u10FA\u10FC-\u1248\u124A-\u124D\u1250-\u1256\u1258\u125A-\u125D\u1260-\u1288\u128A-\u128D\u1290-\u12B0\u12B2-\u12B5\u12B8-\u12BE\u12C0\u12C2-\u12C5\u12C8-\u12D6\u12D8-\u1310\u1312-\u1315\u1318-\u135A\u1380-\u138F\u13A0-\u13F5\u13F8-\u13FD\u1401-\u166C\u166F-\u167F\u1681-\u169A\u16A0-\u16EA\u16F1-\u16F8\u1700-\u1711\u171F-\u1731\u1740-\u1751\u1760-\u176C\u176E-\u1770\u1780-\u17B3\u17D7\u17DC\u1820-\u1878\u1880-\u1884\u1887-\u18A8\u18AA\u18B0-\u18F5\u1900-\u191E\u1950-\u196D\u1970-\u1974\u1980-\u19AB\u19B0-\u19C9\u1A00-\u1A16\u1A20-\u1A54\u1AA7\u1B05-\u1B33\u1B45-\u1B4C\u1B83-\u1BA0\u1BAE\u1BAF\u1BBA-\u1BE5\u1C00-\u1C23\u1C4D-\u1C4F\u1C5A-\u1C7D\u1C80-\u1C88\u1C90-\u1CBA\u1CBD-\u1CBF\u1CE9-\u1CEC\u1CEE-\u1CF3\u1CF5\u1CF6\u1CFA\u1D00-\u1DBF\u1E00-\u1F15\u1F18-\u1F1D\u1F20-\u1F45\u1F48-\u1F4D\u1F50-\u1F57\u1F59\u1F5B\u1F5D\u1F5F-\u1F7D\u1F80-\u1FB4\u1FB6-\u1FBC\u1FBE\u1FC2-\u1FC4\u1FC6-\u1FCC\u1FD0-\u1FD3\u1FD6-\u1FDB\u1FE0-\u1FEC\u1FF2-\u1FF4\u1FF6-\u1FFC\u2071\u207F\u2090-\u209C\u2102\u2107\u210A-\u2113\u2115\u2119-\u211D\u2124\u2126\u2128\u212A-\u212D\u212F-\u2139\u213C-\u213F\u2145-\u2149\u214E\u2183\u2184\u2C00-\u2CE4\u2CEB-\u2CEE\u2CF2\u2CF3\u2D00-\u2D25\u2D27\u2D2D\u2D30-\u2D67\u2D6F\u2D80-\u2D96\u2DA0-\u2DA6\u2DA8-\u2DAE\u2DB0-\u2DB6\u2DB8-\u2DBE\u2DC0-\u2DC6\u2DC8-\u2DCE\u2DD0-\u2DD6\u2DD8-\u2DDE\u2E2F\u3005\u3006\u3031-\u3035\u303B\u303C\u3041-\u3096\u309D-\u309F\u30A1-\u30FA\u30FC-\u30FF\u3105-\u312F\u3131-\u318E\u31A0-\u31BF\u31F0-\u31FF\u3400-\u4DBF\u4E00-\uA48C\uA4D0-\uA4FD\uA500-\uA60C\uA610-\uA61F\uA62A\uA62B\uA640-\uA66E\uA67F-\uA69D\uA6A0-\uA6E5\uA717-\uA71F\uA722-\uA788\uA78B-\uA7CA\uA7D0\uA7D1\uA7D3\uA7D5-\uA7D9\uA7F2-\uA801\uA803-\uA805\uA807-\uA80A\uA80C-\uA822\uA840-\uA873\uA882-\uA8B3\uA8F2-\uA8F7\uA8FB\uA8FD\uA8FE\uA90A-\uA925\uA930-\uA946\uA960-\uA97C\uA984-\uA9B2\uA9CF\uA9E0-\uA9E4\uA9E6-\uA9EF\uA9FA-\uA9FE\uAA00-\uAA28\uAA40-\uAA42\uAA44-\uAA4B\uAA60-\uAA76\uAA7A\uAA7E-\uAAAF\uAAB1\uAAB5\uAAB6\uAAB9-\uAABD\uAAC0\uAAC2\uAADB-\uAADD\uAAE0-\uAAEA\uAAF2-\uAAF4\uAB01-\uAB06\uAB09-\uAB0E\uAB11-\uAB16\uAB20-\uAB26\uAB28-\uAB2E\uAB30-\uAB5A\uAB5C-\uAB69\uAB70-\uABE2\uAC00-\uD7A3\uD7B0-\uD7C6\uD7CB-\uD7FB\uF900-\uFA6D\uFA70-\uFAD9\uFB00-\uFB06\uFB13-\uFB17\uFB1D\uFB1F-\uFB28\uFB2A-\uFB36\uFB38-\uFB3C\uFB3E\uFB40\uFB41\uFB43\uFB44\uFB46-\uFBB1\uFBD3-\uFD3D\uFD50-\uFD8F\uFD92-\uFDC7\uFDF0-\uFDFB\uFE70-\uFE74\uFE76-\uFEFC\uFF21-\uFF3A\uFF41-\uFF5A\uFF66-\uFFBE\uFFC2-\uFFC7\uFFCA-\uFFCF\uFFD2-\uFFD7\uFFDA-\uFFDC\u{10000}-\u{1000B}\u{1000D}-\u{10026}\u{10028}-\u{1003A}\u{1003C}\u{1003D}\u{1003F}-\u{1004D}\u{10050}-\u{1005D}\u{10080}-\u{100FA}\u{10280}-\u{1029C}\u{102A0}-\u{102D0}\u{10300}-\u{1031F}\u{1032D}-\u{10340}\u{10342}-\u{10349}\u{10350}-\u{10375}\u{10380}-\u{1039D}\u{103A0}-\u{103C3}\u{103C8}-\u{103CF}\u{10400}-\u{1049D}\u{104B0}-\u{104D3}\u{104D8}-\u{104FB}\u{10500}-\u{10527}\u{10530}-\u{10563}\u{10570}-\u{1057A}\u{1057C}-\u{1058A}\u{1058C}-\u{10592}\u{10594}\u{10595}\u{10597}-\u{105A1}\u{105A3}-\u{105B1}\u{105B3}-\u{105B9}\u{105BB}\u{105BC}\u{10600}-\u{10736}\u{10740}-\u{10755}\u{10760}-\u{10767}\u{10780}-\u{10785}\u{10787}-\u{107B0}\u{107B2}-\u{107BA}\u{10800}-\u{10805}\u{10808}\u{1080A}-\u{10835}\u{10837}\u{10838}\u{1083C}\u{1083F}-\u{10855}\u{10860}-\u{10876}\u{10880}-\u{1089E}\u{108E0}-\u{108F2}\u{108F4}\u{108F5}\u{10900}-\u{10915}\u{10920}-\u{10939}\u{10980}-\u{109B7}\u{109BE}\u{109BF}\u{10A00}\u{10A10}-\u{10A13}\u{10A15}-\u{10A17}\u{10A19}-\u{10A35}\u{10A60}-\u{10A7C}\u{10A80}-\u{10A9C}\u{10AC0}-\u{10AC7}\u{10AC9}-\u{10AE4}\u{10B00}-\u{10B35}\u{10B40}-\u{10B55}\u{10B60}-\u{10B72}\u{10B80}-\u{10B91}\u{10C00}-\u{10C48}\u{10C80}-\u{10CB2}\u{10CC0}-\u{10CF2}\u{10D00}-\u{10D23}\u{10E80}-\u{10EA9}\u{10EB0}\u{10EB1}\u{10F00}-\u{10F1C}\u{10F27}\u{10F30}-\u{10F45}\u{10F70}-\u{10F81}\u{10FB0}-\u{10FC4}\u{10FE0}-\u{10FF6}\u{11003}-\u{11037}\u{11071}\u{11072}\u{11075}\u{11083}-\u{110AF}\u{110D0}-\u{110E8}\u{11103}-\u{11126}\u{11144}\u{11147}\u{11150}-\u{11172}\u{11176}\u{11183}-\u{111B2}\u{111C1}-\u{111C4}\u{111DA}\u{111DC}\u{11200}-\u{11211}\u{11213}-\u{1122B}\u{11280}-\u{11286}\u{11288}\u{1128A}-\u{1128D}\u{1128F}-\u{1129D}\u{1129F}-\u{112A8}\u{112B0}-\u{112DE}\u{11305}-\u{1130C}\u{1130F}\u{11310}\u{11313}-\u{11328}\u{1132A}-\u{11330}\u{11332}\u{11333}\u{11335}-\u{11339}\u{1133D}\u{11350}\u{1135D}-\u{11361}\u{11400}-\u{11434}\u{11447}-\u{1144A}\u{1145F}-\u{11461}\u{11480}-\u{114AF}\u{114C4}\u{114C5}\u{114C7}\u{11580}-\u{115AE}\u{115D8}-\u{115DB}\u{11600}-\u{1162F}\u{11644}\u{11680}-\u{116AA}\u{116B8}\u{11700}-\u{1171A}\u{11740}-\u{11746}\u{11800}-\u{1182B}\u{118A0}-\u{118DF}\u{118FF}-\u{11906}\u{11909}\u{1190C}-\u{11913}\u{11915}\u{11916}\u{11918}-\u{1192F}\u{1193F}\u{11941}\u{119A0}-\u{119A7}\u{119AA}-\u{119D0}\u{119E1}\u{119E3}\u{11A00}\u{11A0B}-\u{11A32}\u{11A3A}\u{11A50}\u{11A5C}-\u{11A89}\u{11A9D}\u{11AB0}-\u{11AF8}\u{11C00}-\u{11C08}\u{11C0A}-\u{11C2E}\u{11C40}\u{11C72}-\u{11C8F}\u{11D00}-\u{11D06}\u{11D08}\u{11D09}\u{11D0B}-\u{11D30}\u{11D46}\u{11D60}-\u{11D65}\u{11D67}\u{11D68}\u{11D6A}-\u{11D89}\u{11D98}\u{11EE0}-\u{11EF2}\u{11FB0}\u{12000}-\u{12399}\u{12480}-\u{12543}\u{12F90}-\u{12FF0}\u{13000}-\u{1342E}\u{14400}-\u{14646}\u{16800}-\u{16A38}\u{16A40}-\u{16A5E}\u{16A70}-\u{16ABE}\u{16AD0}-\u{16AED}\u{16B00}-\u{16B2F}\u{16B40}-\u{16B43}\u{16B63}-\u{16B77}\u{16B7D}-\u{16B8F}\u{16E40}-\u{16E7F}\u{16F00}-\u{16F4A}\u{16F50}\u{16F93}-\u{16F9F}\u{16FE0}\u{16FE1}\u{16FE3}\u{17000}-\u{187F7}\u{18800}-\u{18CD5}\u{18D00}-\u{18D08}\u{1AFF0}-\u{1AFF3}\u{1AFF5}-\u{1AFFB}\u{1AFFD}\u{1AFFE}\u{1B000}-\u{1B122}\u{1B150}-\u{1B152}\u{1B164}-\u{1B167}\u{1B170}-\u{1B2FB}\u{1BC00}-\u{1BC6A}\u{1BC70}-\u{1BC7C}\u{1BC80}-\u{1BC88}\u{1BC90}-\u{1BC99}\u{1D400}-\u{1D454}\u{1D456}-\u{1D49C}\u{1D49E}\u{1D49F}\u{1D4A2}\u{1D4A5}\u{1D4A6}\u{1D4A9}-\u{1D4AC}\u{1D4AE}-\u{1D4B9}\u{1D4BB}\u{1D4BD}-\u{1D4C3}\u{1D4C5}-\u{1D505}\u{1D507}-\u{1D50A}\u{1D50D}-\u{1D514}\u{1D516}-\u{1D51C}\u{1D51E}-\u{1D539}\u{1D53B}-\u{1D53E}\u{1D540}-\u{1D544}\u{1D546}\u{1D54A}-\u{1D550}\u{1D552}-\u{1D6A5}\u{1D6A8}-\u{1D6C0}\u{1D6C2}-\u{1D6DA}\u{1D6DC}-\u{1D6FA}\u{1D6FC}-\u{1D714}\u{1D716}-\u{1D734}\u{1D736}-\u{1D74E}\u{1D750}-\u{1D76E}\u{1D770}-\u{1D788}\u{1D78A}-\u{1D7A8}\u{1D7AA}-\u{1D7C2}\u{1D7C4}-\u{1D7CB}\u{1DF00}-\u{1DF1E}\u{1E100}-\u{1E12C}\u{1E137}-\u{1E13D}\u{1E14E}\u{1E290}-\u{1E2AD}\u{1E2C0}-\u{1E2EB}\u{1E7E0}-\u{1E7E6}\u{1E7E8}-\u{1E7EB}\u{1E7ED}\u{1E7EE}\u{1E7F0}-\u{1E7FE}\u{1E800}-\u{1E8C4}\u{1E900}-\u{1E943}\u{1E94B}\u{1EE00}-\u{1EE03}\u{1EE05}-\u{1EE1F}\u{1EE21}\u{1EE22}\u{1EE24}\u{1EE27}\u{1EE29}-\u{1EE32}\u{1EE34}-\u{1EE37}\u{1EE39}\u{1EE3B}\u{1EE42}\u{1EE47}\u{1EE49}\u{1EE4B}\u{1EE4D}-\u{1EE4F}\u{1EE51}\u{1EE52}\u{1EE54}\u{1EE57}\u{1EE59}\u{1EE5B}\u{1EE5D}\u{1EE5F}\u{1EE61}\u{1EE62}\u{1EE64}\u{1EE67}-\u{1EE6A}\u{1EE6C}-\u{1EE72}\u{1EE74}-\u{1EE77}\u{1EE79}-\u{1EE7C}\u{1EE7E}\u{1EE80}-\u{1EE89}\u{1EE8B}-\u{1EE9B}\u{1EEA1}-\u{1EEA3}\u{1EEA5}-\u{1EEA9}\u{1EEAB}-\u{1EEBB}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]/gmu,
-        /[\u2E80-\u2E99\u2E9B-\u2EF3\u2F00-\u2FD5\u3005\u3007\u3021-\u3029\u3038-\u303B\u3400-\u4DBF\u4E00-\u9FFF\uF900-\uFA6D\uFA70-\uFAD9\u{16FE2}\u{16FE3}\u{16FF0}\u{16FF1}\u{20000}-\u{2A6DF}\u{2A700}-\u{2B738}\u{2B740}-\u{2B81D}\u{2B820}-\u{2CEA1}\u{2CEB0}-\u{2EBE0}\u{2F800}-\u{2FA1D}\u{30000}-\u{3134A}]/gmu,
-      ]
-        .map((e) => e.source)
-        .join("|"),
-      "gum",
-    );
-    return (t) =>
-      t
-        .replace(/&nbsp;/g, " ")
-        .replace(/ /g, " ")
-        .match(e);
-  })(),
-  CHINESE_LANGUAGE_CODES = ["zh_cn", "zh_sg", "zh_tw"],
-  splitWords = (e, t = 0) => {
-    const n = R.strings.settings.LANGUAGE_CODE().toLowerCase();
-    return CHINESE_LANGUAGE_CODES.includes(n)
-      ? splitChinese(e)
-      : "ja" === n
-        ? loadDefaultJapaneseParser()
-            .parse(e)
-            .map((e) => convertNbsp(e))
-        : splitEuropean(e, t);
-  },
-  formatString = (e, t, n) =>
-    e.split(/%\((.*?)\)(?:[sd])?/g).map((e) => (n && e in n ? n[e] : splitWords(e, t))),
-  base$43 = "Formattext_bb80854d",
-  fadeInWithScale$52 = "Formattext_fadeInWithScale_5d59be47",
-  slideUp$52 = "Formattext_slideUp_5d59be47",
-  blink$52 = "Formattext_blink_5d59be47",
-  scale$52 = "Formattext_scale_5d59be47",
-  rotate$52 = "Formattext_rotate_5d59be47",
-  windowIn$52 = "Formattext_windowIn_5d59be47",
-  fadeOut$52 = "Formattext_fadeOut_5d59be47",
-  fadeIn$52 = "Formattext_fadeIn_5d59be47",
-  FormatText_module_default = {
-    base: base$43,
-    fadeInWithScale: fadeInWithScale$52,
-    slideUp: slideUp$52,
-    blink: blink$52,
-    scale: scale$52,
-    rotate: rotate$52,
-    windowIn: windowIn$52,
-    fadeOut: fadeOut$52,
-    fadeIn: fadeIn$52,
-  },
-  FormatText = ({
-    binding: e,
-    text: t = "",
-    classMix: n,
-    alignment: r = Alignment.left,
-    formatWithBrackets: a,
-  }) =>
-    null === t
-      ? (console.error("FormatText was supplied with 'null'"), null)
-      : (0, import_jsx_runtime.jsx)(import_react.Fragment, {
-          children: (a && e ? format(t, e) : t)
-            .split("\n")
-            .map((t, a) =>
-              (0, import_jsx_runtime.jsx)(
-                "div",
-                {
-                  className: (0, import_classnames.default)(FormatText_module_default.base, n),
-                  children: formatString(t, r, e).map((e, t) =>
-                    (0, import_jsx_runtime.jsx)(
-                      import_react.Fragment,
-                      { children: e },
-                      `${t}-${e}`,
-                    ),
-                  ),
-                },
-                `${t}-${a}`,
-              ),
-            ),
-        }),
-  Context$3 = (0, import_react.createContext)(void 0);
+var Context$3 = (0, import_react.createContext)(void 0);
 function useHorizontalScroll() {
   const e = (0, import_react.useContext)(Context$3);
   if (!e)
@@ -30128,7 +30129,6 @@ function IconCounter({ className: e }) {
 }
 var base$21 = "ShortCounter_d2d7b370",
   text = "ShortCounter_text_ecf2e742",
-  count = "ShortCounter_count_d7a74fd8",
   fadeInWithScale$26 = "ShortCounter_fadeInWithScale_d400679e",
   slideUp$26 = "ShortCounter_slideUp_d400679e",
   blink$26 = "ShortCounter_blink_d400679e",
@@ -30140,7 +30140,6 @@ var base$21 = "ShortCounter_d2d7b370",
   short_counter_module_default = {
     base: base$21,
     text: text,
-    count: count,
     fadeInWithScale: fadeInWithScale$26,
     slideUp: slideUp$26,
     blink: blink$26,
@@ -30179,9 +30178,9 @@ var base$21 = "ShortCounter_d2d7b370",
             path: u.path,
             count: u.count,
             params: {
-              count: (0, import_jsx_runtime.jsxs)("span", {
-                className: short_counter_module_default.count,
-                children: [i.formatNumber("integral", u.count), " "],
+              count: (0, import_jsx_runtime.jsx)("span", {
+                className: r?.count,
+                children: i.formatNumber("integral", u.count),
               }),
             },
           }),
@@ -33927,17 +33926,18 @@ var Scroll = { Vertical: VerticalScroll_exports, Horizontal: HorizontalScroll_ex
       useRefResizeObserver(r, (e) => {
         const t = e.target;
         if (!(t instanceof HTMLElement)) return;
-        const n = t.scrollWidth,
-          r = t.scrollHeight;
-        (resize$1(n, r),
-          (document.body.style.width = `${n}px`),
-          (document.body.style.height = `${r}px`));
-        const a = window.getComputedStyle(t);
+        const n = t.getBoundingClientRect(),
+          r = Math.ceil(pxToRem$1(Math.max(t.scrollWidth, n.width))),
+          a = Math.ceil(pxToRem$1(Math.max(t.scrollHeight, n.height)));
+        (resize$1(r, a, "rem"),
+          (document.body.style.width = `${r}rem`),
+          (document.body.style.height = `${a}rem`));
+        const o = window.getComputedStyle(t);
         setSidePaddingsRem$1({
-          top: parseInt(a.getPropertyValue("padding-top"), 10),
-          left: parseInt(a.getPropertyValue("padding-left"), 10),
-          right: parseInt(a.getPropertyValue("padding-right"), 10),
-          bottom: parseInt(a.getPropertyValue("padding-bottom"), 10),
+          top: parseInt(o.getPropertyValue("padding-top"), 10),
+          left: parseInt(o.getPropertyValue("padding-left"), 10),
+          right: parseInt(o.getPropertyValue("padding-right"), 10),
+          bottom: parseInt(o.getPropertyValue("padding-bottom"), 10),
         });
       }),
       (0, import_jsx_runtime.jsx)(Base, {
@@ -34038,152 +34038,152 @@ var blackReal = "Formattextwithcolortags_blackReal_55a1402e",
           (a[o] = FormatTextWithColorTags_module_default[e]
             ? (0, import_jsx_runtime.jsx)("span", {
                 className: FormatTextWithColorTags_module_default[e],
-                children: (0, import_jsx_runtime.jsx)(FormatText, { text: c, binding: t }),
+                children: (0, import_jsx_runtime.jsx)(FormatText$1, { text: c, binding: t }),
               })
             : (0, import_jsx_runtime.jsx)("span", {
                 style: r(e),
-                children: (0, import_jsx_runtime.jsx)(FormatText, { text: c, binding: t }),
+                children: (0, import_jsx_runtime.jsx)(FormatText$1, { text: c, binding: t }),
               })));
       }
       o = TAGGED_PHRASE_REGEXP.exec(e);
     }
-    return (0, import_jsx_runtime.jsx)(FormatText, { text: i, classMix: n, binding: a });
+    return (0, import_jsx_runtime.jsx)(FormatText$1, { text: i, classMix: n, binding: a });
   },
   FormatTextWithColorTags = (0, import_react.memo)(FormatTextWithColorTagsComponent);
 export {
   useProgressBarSounds as $,
   isNumber as $n,
   convertNbsp$1 as $r,
-  FormatString as $t,
+  ImageSize$1 as $t,
   usePopover as A,
   useSpring as An,
   some as Ar,
-  WITHOUT_ROLE as At,
+  mediumTankRoles as At,
   Currency$1 as B,
   useMount$1 as Bn,
   identity as Br,
-  VehicleLevel as Bt,
+  types$2 as Bt,
   CardsWrapper as C,
   useSimpleTooltip as Cn,
   findLast as Cr,
-  useRouter as Ct,
+  sizes$5 as Ct,
   VehicleImage as D,
   useSkipFrame as Dn,
   mapNonNullable as Dr,
-  VehicleInfo as Dt,
+  getRoleByKey as Dt,
   RentalCounter as E,
   useTimeout as En,
   map as Er,
-  themes as Et,
+  atSpgRoles as Et,
   useVerticalDrag as F,
   useCallbackOnEsc as Fn,
   keyStringCodes as Fr,
-  mediumTankRoles as Ft,
+  VehicleLevel as Ft,
   Reward$1 as G,
   usePrevious as Gn,
   getScale$2 as Gr,
-  types$2 as Gt,
+  FormatString as Gt,
   sizes$3 as H,
   throttle_default$1 as Hn,
   clamp$2 as Hr,
-  isRentVehicle as Ht,
+  Tabs as Ht,
   Reward as I,
   useCloseOnEsc as In,
   DisposeBuilder as Ir,
-  roles as It,
+  getVehicleImageKey as It,
   getRewardValueType as J,
   useMedia as Jn,
   remToPx$1 as Jr,
-  sizes$8 as Jt,
+  getRewardImage as Jt,
   formatPrintf as K,
   useAdaptive as Kn,
   initExternalPaddings$1 as Kr,
-  TruncatedText as Kt,
+  FormatText as Kt,
   SimpleTooltip as L,
   useKeydownListener as Ln,
   addEventListener as Lr,
-  directions$1 as Lt,
+  isRentVehicle as Lt,
   Video as M,
   useTransition$1 as Mn,
   unsafeGet as Mr,
-  getRoleByKey as Mt,
+  directions$1 as Mt,
   Checkbox as N,
   useLoop as Nn,
   iter as Nr,
-  heavyTankRoles as Nt,
+  Image$1 as Nt,
   ErrorHandler as O,
   useScaleState as On,
   reduce as Or,
-  sizes$6 as Ot,
+  heavyTankRoles as Ot,
   sizes$2 as P,
   useLayoutReady as Pn,
   keyCodes as Pr,
-  lightTankRoles as Pt,
+  ResourceImage as Pt,
   positions$2 as Q,
   comparer as Qn,
   capitalize as Qr,
-  require_classnames as Qt,
+  RegionalDateTime as Qt,
   Tooltip$1 as R,
   useHandleKeydown as Rn,
   constFalse as Rr,
-  Image$1 as Rt,
+  isTypeValidValue as Rt,
   statusTypes as S,
   useSounds as Sn,
   findIndexLast as Sr,
-  ModelRouterProvider as St,
+  VehicleInfo as St,
   List as T,
   useTooltip as Tn,
   join as Tr,
-  sizes$5 as Tt,
+  WITHOUT_ROLE as Tt,
   types$1 as U,
   useEvent$1 as Un,
   enableFullScreenModeSupported$1 as Ur,
-  isTypeValidValue as Ut,
+  sizes$7 as Ut,
   discountTypes as V,
   useUnmount$1 as Vn,
   noop$3 as Vr,
-  getVehicleImageKey as Vt,
+  TruncatedText as Vt,
   renderResolvedString as W,
   useScreenSize as Wn,
   forceTriggerMouseMove$1 as Wr,
-  sameTanksRemap as Wt,
+  themes as Wt,
   RewardType as X,
   MediaHeight as Xn,
   play$1 as Xr,
-  defineStyledComponent as Xt,
+  getRewardValueType$1 as Xt,
   ImageSize as Y,
   require_jsx_runtime as Yn,
   sendEvent$2 as Yr,
-  themes$1 as Yt,
+  getRewardTooltipConfig as Yt,
   ControlledProgressBar as Z,
   breakpointsByType as Zn,
   getRegionalDateTime as Zr,
-  CloseButton as Zt,
+  FormatNumber as Zt,
   ButtonType as _,
   initializeModelWithContext as _n,
   runInAction as _r,
   Bar$3 as _t,
   useHorizontalScrollApi as a,
   easings$1 as ai,
-  getRewardValueType$1 as an,
+  defineStyledComponent as an,
   assert$1 as ar,
   Switch as at,
   sizes as b,
   useSpecialContextMenu as bn,
   find as br,
-  FormatText as bt,
+  ModelRouterProvider as bt,
   getInitialApi as c,
   require_react as ci,
-  ImageSize$1 as cn,
+  CloseButton as cn,
   makeActions as cr,
   Area$2 as ct,
   Gray as d,
   resources as di,
-  ValueTypes$1 as dn,
+  require_classnames as dn,
   autorun as dr,
   Bar$2 as dt,
   format$1 as ei,
-  FormatText$1 as en,
+  RewardType$1 as en,
   LOWER_ALPHABET as er,
   useRegisterComponent as et,
   Orange as f,
@@ -34200,20 +34200,20 @@ export {
   useScrollByDragElements as ht,
   Scroll as i,
   getNumberFormat as ii,
-  getRewardTooltipConfig as in,
+  Button$1 as in,
   mapRange as ir,
   Route as it,
   nationById as j,
   useSprings as jn,
   sort as jr,
-  atSpgRoles as jt,
+  roles as jt,
   Popover as k,
   animated as kn,
   slice as kr,
-  vehicleState as kt,
+  lightTankRoles as kt,
   ProgressBar as l,
   intl$2 as li,
-  RewardType$1 as ln,
+  FormatText$1 as ln,
   Reaction as lr,
   MaskArea as lt,
   IconButton as m,
@@ -34222,12 +34222,12 @@ export {
   dragDirections as mt,
   Tooltip as n,
   ONE_DAY as ni,
-  Video$1 as nn,
+  ValueTypes$1 as nn,
   createString as nr,
   sizes$4 as nt,
   TextButton as o,
   clsx as oi,
-  FormatNumber as on,
+  sizes$8 as on,
   createTimeoutInEffect$1 as or,
   checkOnBorder as ot,
   AnimationType as p,
@@ -34237,25 +34237,25 @@ export {
   getFormattedValue as q,
   useUpscale as qn,
   pxToRem$1 as qr,
-  Tabs as qt,
+  Video$1 as qt,
   CurrencyType as r,
   getTimeUnits as ri,
-  getRewardImage as rn,
+  UIProvider as rn,
   toRoman as rr,
   useProgressBar$1 as rt,
   OptimizedProgressBar as s,
   require_react_dom as si,
-  RegionalDateTime as sn,
+  themes$1 as sn,
   createLayoutReadyInEffect$1 as sr,
   Base$11 as st,
   FormatTextWithColorTags as t,
   normalizeResource as ti,
-  UIProvider as tn,
+  Specials$1 as tn,
   NUMBERS_ALPHABET as tr,
   ANIMATION_CONFIG as tt,
   defaultAnimationSettings as u,
   DateTimeFormatsEnum as ui,
-  Specials$1 as un,
+  format as un,
   action as ur,
   getMaskDirection as ut,
   Counter as v,
@@ -34265,11 +34265,11 @@ export {
   Card as w,
   useSpecialTooltip as wn,
   get as wr,
-  Button$1 as wt,
+  vehicleState as wt,
   ProgressBar$1 as x,
   SoundsProvider as xn,
   findIndex$1 as xr,
-  format as xt,
+  useRouter as xt,
   Timer as y,
   useCountdown as yn,
   filter as yr,
@@ -34277,5 +34277,5 @@ export {
   WithDiscount as z,
   useIsFirstRender as zn,
   emptyFunction$2 as zr,
-  ResourceImage as zt,
+  sameTanksRemap as zt,
 };

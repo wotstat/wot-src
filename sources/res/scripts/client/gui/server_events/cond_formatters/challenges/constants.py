@@ -5,6 +5,9 @@ CONDITION_TEXT_RES = R.strings.challenges.condition
 DEFAULT_CONDITION_TEXT_RES = R.strings.challenges.condition.unknown
 DEFAULT_CONDITION_TITLE_TEXT_RES = R.strings.challenges.condition.unknown.title
 ACHIEVEMENT_TEXT_RES = R.strings.achievements
+MODIFIER_CONDITION_TEXT_RES = R.strings.challenges.condition.modifier
+CHALLENGES_MODIFIER_CONDITIONS = (b'isAlive',)
+MARK_OF_MASTERY_RESULT_KEY = b'markOfMastery'
 
 class TextResKey(str, Enum):
     EVENT_COUNT = b'eventCount'
@@ -21,6 +24,9 @@ class TextResKey(str, Enum):
     COMPARE_WITH_MAX_HEALTH = b'compareWithMaxHealth'
     CLASSES_DIVERSITY = b'classesDiversity'
     CLASSES = b'classes'
+    WHILE_MOVING_AT_SPEED = b'whileMovingAtSpeed'
+    ENEMY_IMMOBILIZED = b'enemyImmobilized'
+    WHILE_STILL = b'whileStill'
 
 
 class TemplateParam(str, Enum):
@@ -29,6 +35,11 @@ class TemplateParam(str, Enum):
     TIME_LIMIT = b'timeLimit'
     CLASS_COUNT = b'classCount'
     VEHICLE_CLASS = b'vehicleClass'
+    RANK = b'rank'
+    ACHIEVEMENT = b'achievement'
+    CONDITION = b'condition'
+    SPEED = b'speed'
+    MASTERY_CLASS = b'masteryClass'
 
 
 class ConditionIcon(str, Enum):
@@ -43,6 +54,9 @@ class ConditionIcon(str, Enum):
     HIT = b'hit'
     ACHIEVEMENT = b'achievement'
     MODULE_CRIT = b'module_crit'
+    EXPERIENCE = b'experience'
+    ASSIST = b'assist'
+    MASTER = b'master'
 
 
 CHALLENGES_BATTLE_RESULT_ICONS = {b'damageBlockedByArmor': (ConditionIcon.DAMAGE_BLOCK), 
@@ -52,4 +66,8 @@ CHALLENGES_BATTLE_RESULT_ICONS = {b'damageBlockedByArmor': (ConditionIcon.DAMAGE
    b'critsCount': (ConditionIcon.MODULE_CRIT), 
    b'spottedBeforeWeBecameSpotted': (ConditionIcon.DISCOVER), 
    b'percentFromTotalTeamDamage': (ConditionIcon.HURT_VEHICLES), 
-   b'piercingEnemyHits': (ConditionIcon.HIT)}
+   b'piercingEnemyHits': (ConditionIcon.HIT), 
+   b'originalXP': (ConditionIcon.EXPERIENCE), 
+   MARK_OF_MASTERY_RESULT_KEY: (ConditionIcon.MASTER)}
+CHALLENGES_AGGREGATED_KEY_PREFIXES = (b'damageAssisted', b'killsAssisted')
+CHALLENGES_AGGREGATED_RESULT_ICONS = {(b'killsAssistedRadioTrack',): (ConditionIcon.ASSIST)}

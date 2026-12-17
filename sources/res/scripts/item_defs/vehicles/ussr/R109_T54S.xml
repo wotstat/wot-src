@@ -3653,13 +3653,14 @@
 				<slot>
 					<slotType>attachment</slotType>
 					<slotId>38000</slotId>
-					<position>0.861746013 0.894203007 -0.51898402</position>
-					<rotation>-0 -0 0</rotation>
+					<position>1.25045 0.588891 -0.106634</position>
+					<rotation>0 0 -0</rotation>
 					<scale>1 1 1</scale>
 					<applyType>turret</applyType>
 					<size>medium</size>
 					<enableVisTunnel>true</enableVisTunnel>
-					<hangerId>16</hangerId>
+					<hangerId>1</hangerId>
+					<hangerRotation>0 1.569051 -0</hangerRotation>
 				</slot>
 				<slot>
 					<slotType>attachment</slotType>

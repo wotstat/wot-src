@@ -640,6 +640,12 @@ msgstr "Не удалось купить «%s». Нет свободных сл�
 msgid "buy_vehicle_slot_error2"
 msgstr "Не удалось купить «%s». Нет свободных слотов в Ангаре. Пожалуйста, освободите слот."
 
+msgid "challenges/accessToken/header"
+msgstr "Получено:"
+
+msgid "challenges/accessToken/received"
+msgstr "Вызов: %(challengeName)s"
+
 msgid "challenges/activate/serverError"
 msgstr "Не удалось активировать задачи «Вызова». Попробуйте позже."
 
@@ -1857,6 +1863,15 @@ msgstr "Транспортировка выполнена успешно. Тра
 
 msgid "fortification/vacationSet"
 msgstr "Укрепрайон соблюдает нейтралитет %(vacationPeriod)s."
+
+msgid "freeXpReserve/switch_off/body"
+msgstr "Накопление свободного опыта приостановлено."
+
+msgid "freeXpReserve/switch_off/title"
+msgstr "Хранилище свободного опыта временно недоступно"
+
+msgid "freeXpReserve/switch_on/title"
+msgstr "Хранилище свободного опыта доступно"
 
 msgid "free_xp_to_tman_skill/error/NOT_IMPLEMENTED"
 msgstr "Операция не поддерживается."
@@ -3252,6 +3267,9 @@ msgstr "Событие «Заслуженная награда» временн�
 
 msgid "seniority_awards/claim_reward_failed"
 msgstr "Ошибка начисления награды: начисление временно недоступно."
+
+msgid "seniority_awards/entry_point_unavailable"
+msgstr "Операция временно недоступна. Попробуйте позже."
 
 msgid "seniority_awards/selection_multiple_tokens"
 msgstr "Произошла ошибка при получении награды. Пожалуйста, обратитесь в Центр поддержки пользователей."

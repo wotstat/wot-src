@@ -32,7 +32,7 @@ msgid "awards_view/reward/description/vehicle_elite"
 msgstr "Premium vehicle"
 
 msgid "awards_view/reward/description/vehicle_for_rent"
-msgstr "Vehicle for rent"
+msgstr "Rental vehicle"
 
 msgid "awards_view/reward/description/vehicle_with_style"
 msgstr "and style “{{styleName}}”"
@@ -50,7 +50,7 @@ msgid "awards_view/title"
 msgstr "CRUCIBLE COMPLETED!"
 
 msgid "bonuses/battleBonusX5"
-msgstr "Mission for ×5 XP per Battle"
+msgstr "Mission for ×5 XP per battle"
 
 msgid "bonuses/blueprints/nationalFragment"
 msgstr "Blueprint fragment: (%(nation)s)"
@@ -112,32 +112,71 @@ msgstr "Earn the %(achievement)s award"
 msgid "condition/achievement/title"
 msgstr "Battle Heroes"
 
+msgid "condition/aggregated/damageAssistedRadioStunTrack/damageBlockedByArmor/damageDealt"
+msgstr "Cause, assist and block a total of %(goal)s HP of damage"
+
+msgid "condition/aggregated/damageAssistedRadioStunTrack/damageBlockedByArmor/damageDealt/damageReceived"
+msgstr "Cause, assist, receive and block a total of %(goal)s HP of damage"
+
 msgid "condition/aggregated/damageAssistedRadioStunTrack/damageDealt"
 msgstr "Cause and assist a total of %(goal)s HP of damage"
 
+msgid "condition/aggregated/damageBlockedByArmor/damageDealt/compareWithMaxHealth"
+msgid_plural "plural/condition/aggregated/damageBlockedByArmor/damageDealt/compareWithMaxHealth"
+msgstr[0] "Cause and block damage totaling at least %(goal)s time your vehicle's HP"
+msgstr[1] "Cause and block damage totaling at least %(goal)s times your vehicle's HP"
+msgstr[2] "Cause and block damage totaling at least %(goal)s times your vehicle's HP"
+
 msgid "condition/aggregated/damageBlockedByArmor/damageDealt/damageReceived"
 msgstr "Cause, receive, and block a total of %(goal)s HP of damage"
+
+msgid "condition/aggregated/killsAssistedRadioTrack"
+msgid_plural "plural/condition/aggregated/killsAssistedRadioTrack"
+msgstr[0] "Enable your allies to destroy %(goal)s enemy vehicle by spotting or immobilizing it"
+msgstr[1] "Enable your allies to destroy %(goal)s enemy vehicles by spotting or immobilizing them"
+msgstr[2] "Enable your allies to destroy %(goal)s enemy vehicles by spotting or immobilizing them"
+
+msgid "condition/aggregated/killsAssistedRadioTrack/title"
+msgstr "Assistance"
 
 msgid "condition/aggregated/title"
 msgstr "Complex Condition"
 
 msgid "condition/classes/AT-SPG"
-msgstr "Tank Destroyer"
+msgid_plural "plural/condition/classes/AT-SPG"
+msgstr[0] "Tank Destroyer"
+msgstr[1] "Tank Destroyers"
+msgstr[2] "Tank Destroyers"
 
 msgid "condition/classes/SPG"
-msgstr "SPG"
+msgid_plural "plural/condition/classes/SPG"
+msgstr[0] "SPG"
+msgstr[1] "SPGs"
+msgstr[2] "SPGs"
 
 msgid "condition/classes/heavyTank"
-msgstr "Heavy Tank"
+msgid_plural "plural/condition/classes/heavyTank"
+msgstr[0] "Heavy Tank"
+msgstr[1] "Heavy Tanks"
+msgstr[2] "Heavy Tanks"
 
 msgid "condition/classes/lightTank"
-msgstr "Light Tank"
+msgid_plural "plural/condition/classes/lightTank"
+msgstr[0] "Light Tank"
+msgstr[1] "Light Tanks"
+msgstr[2] "Light Tanks"
 
 msgid "condition/classes/mediumTank"
-msgstr "Medium Tank"
+msgid_plural "plural/condition/classes/mediumTank"
+msgstr[0] "Medium Tank"
+msgstr[1] "Medium Tanks"
+msgstr[2] "Medium Tanks"
 
 msgid "condition/critsCount"
-msgstr "Cause %(goal)s critical hits to internal or external modules of enemy vehicles"
+msgid_plural "plural/condition/critsCount"
+msgstr[0] "Cause %(goal)s critical hit to internal or external modules of enemy vehicles"
+msgstr[1] "Cause %(goal)s critical hits to internal or external modules of enemy vehicles"
+msgstr[2] "Cause %(goal)s critical hits to internal or external modules of enemy vehicles"
 
 msgid "condition/critsCount/title"
 msgstr "Immobilize"
@@ -146,28 +185,55 @@ msgid "condition/damageBlockedByArmor"
 msgstr "Block %(goal)s HP of damage"
 
 msgid "condition/damageBlockedByArmor/compareWithMaxHealth"
-msgstr "Block %(goal)s times more damage than the HP of your vehicle"
+msgid_plural "plural/condition/damageBlockedByArmor/compareWithMaxHealth"
+msgstr[0] "Block %(goal)s time more damage than the HP of your vehicle"
+msgstr[1] "Block %(goal)s times more damage than the HP of your vehicle"
+msgstr[2] "Block %(goal)s times more damage than the HP of your vehicle"
 
 msgid "condition/damageBlockedByArmor/title"
 msgstr "Block"
 
+msgid "condition/damageBlockedByArmor/whileStill"
+msgstr "Block %(goal)s HP of damage from enemy vehicles while your vehicle is stationary"
+
 msgid "condition/damageDealt"
 msgstr "Cause %(goal)s HP of damage to enemy vehicles"
 
+msgid "condition/damageDealt/classes"
+msgstr "Cause %(goal)s HP of damage to enemy %(vehicleClass)s"
+
 msgid "condition/damageDealt/compareWithMaxHealth"
-msgstr "Cause %(goal)s times more damage than the HP of your vehicle"
+msgid_plural "plural/condition/damageDealt/compareWithMaxHealth"
+msgstr[0] "Cause %(goal)s time more damage than the HP of your vehicle"
+msgstr[1] "Cause %(goal)s times more damage than the HP of your vehicle"
+msgstr[2] "Cause %(goal)s times more damage than the HP of your vehicle"
+
+msgid "condition/damageDealt/enemyImmobilized"
+msgstr "Cause %(goal)s HP of damage to immobilized enemy vehicles"
 
 msgid "condition/damageDealt/eventCount/maxDistance"
-msgstr "Hit enemy vehicles from a distance of %(distance)s m or less %(goal)s times"
+msgid_plural "plural/condition/damageDealt/eventCount/maxDistance"
+msgstr[0] "Cause %(goal)s HP of damage to enemy vehicles from a distance of %(distance)s m or more"
+msgstr[1] "Cause %(goal)s HP of damage to enemy vehicles from a distance of %(distance)s m or more"
+msgstr[2] "Cause %(goal)s HP of damage to enemy vehicles from a distance of %(distance)s m or more"
 
 msgid "condition/damageDealt/eventCount/minDistance"
-msgstr "Hit enemy vehicles from a distance of %(distance)s m or more %(goal)s times"
+msgid_plural "plural/condition/damageDealt/eventCount/minDistance"
+msgstr[0] "Cause %(goal)s HP of damage to enemy vehicles from a distance of %(distance)s m or less"
+msgstr[1] "Cause %(goal)s HP of damage to enemy vehicles from a distance of %(distance)s m or less"
+msgstr[2] "Cause %(goal)s HP of damage to enemy vehicles from a distance of %(distance)s m or less"
 
 msgid "condition/damageDealt/eventCount/ramming"
-msgstr "Cause damage to enemy vehicles by ramming %(goal)s times"
+msgid_plural "plural/condition/damageDealt/eventCount/ramming"
+msgstr[0] "Cause damage to enemy vehicles by ramming %(goal)s time"
+msgstr[1] "Cause damage to enemy vehicles by ramming %(goal)s times"
+msgstr[2] "Cause damage to enemy vehicles by ramming %(goal)s times"
 
 msgid "condition/damageDealt/eventCount/withinViewRange"
-msgstr "Hit enemy vehicles within the view range of your vehicle %(goal)s times"
+msgid_plural "plural/condition/damageDealt/eventCount/withinViewRange"
+msgstr[0] "Cause %(goal)s HP of damage to enemy vehicles within the view range of your vehicle"
+msgstr[1] "Cause %(goal)s HP of damage to enemy vehicles within the view range of your vehicle"
+msgstr[2] "Cause %(goal)s HP of damage to enemy vehicles within the view range of your vehicle"
 
 msgid "condition/damageDealt/limittedTime"
 msgstr "Cause %(goal)s HP of damage within the first %(timeLimit)s minutes of battle"
@@ -190,26 +256,62 @@ msgstr "Damage"
 msgid "condition/damageDealt/whileEnemyInvisible"
 msgstr "Cause %(goal)s HP of damage to unspotted enemy vehicles"
 
+msgid "condition/damageDealt/whileMovingAtSpeed"
+msgstr "Cause %(goal)s HP of damage to enemy vehicles while moving at a speed of at least %(speed)s km/h"
+
 msgid "condition/damageDealt/withinViewRange"
 msgstr "Cause %(goal)s HP of damage to enemy vehicles within the view range of your vehicle"
 
 msgid "condition/kills"
-msgstr "Destroy %(goal)s enemy vehicles"
+msgid_plural "plural/condition/kills"
+msgstr[0] "Destroy %(goal)s enemy vehicle"
+msgstr[1] "Destroy %(goal)s enemy vehicles"
+msgstr[2] "Destroy %(goal)s enemy vehicles"
 
 msgid "condition/kills/classes"
-msgstr "Destroy %(goal)s enemy %(vehicleClass)s"
+msgid_plural "plural/condition/kills/classes"
+msgstr[0] "Destroy %(goal)s enemy %(vehicleClass)s"
+msgstr[1] "Destroy %(goal)s enemy %(vehicleClass)s"
+msgstr[2] "Destroy %(goal)s enemy %(vehicleClass)s"
 
 msgid "condition/kills/classesDiversity"
-msgstr "Destroy %(goal)s enemy vehicles of %(classCount)s different types"
+msgid_plural "plural/condition/kills/classesDiversity"
+msgstr[0] "Destroy %(goal)s enemy vehicle of %(classCount)s different types"
+msgstr[1] "Destroy %(goal)s enemy vehicles of %(classCount)s different types"
+msgstr[2] "Destroy %(goal)s enemy vehicles of %(classCount)s different types"
 
 msgid "condition/kills/title"
 msgstr "Destroy"
 
 msgid "condition/kills/whileFullHealth"
-msgstr "Destroy %(goal)s enemy vehicles without receiving any damage"
+msgid_plural "plural/condition/kills/whileFullHealth"
+msgstr[0] "Destroy %(goal)s enemy vehicle without receiving any damage"
+msgstr[1] "Destroy %(goal)s enemy vehicles without receiving any damage"
+msgstr[2] "Destroy %(goal)s enemy vehicles without receiving any damage"
 
 msgid "condition/kills/whileInvisible"
-msgstr "Destroy %(goal)s enemy vehicles while remaining unspotted"
+msgid_plural "plural/condition/kills/whileInvisible"
+msgstr[0] "Destroy %(goal)s enemy vehicle while remaining unspotted"
+msgstr[1] "Destroy %(goal)s enemy vehicles while remaining unspotted"
+msgstr[2] "Destroy %(goal)s enemy vehicles while remaining unspotted"
+
+msgid "condition/markOfMastery"
+msgstr "Receive Mastery Badge %(masteryClass)s or higher"
+
+msgid "condition/markOfMastery/equal"
+msgstr "Receive the Ace Tanker Mastery Badge"
+
+msgid "condition/markOfMastery/title"
+msgstr "Mastery Badge"
+
+msgid "condition/modifier/isAlive"
+msgstr "%(condition)s and survive the battle"
+
+msgid "condition/originalXP"
+msgstr "Earn %(goal)s base experience"
+
+msgid "condition/originalXP/title"
+msgstr "Earn base XP"
 
 msgid "condition/percentFromTotalTeamDamage"
 msgstr "Cause %(goal)s%% of the total amount of damage caused by your team"
@@ -218,19 +320,28 @@ msgid "condition/percentFromTotalTeamDamage/title"
 msgstr "Damage"
 
 msgid "condition/piercingEnemyHits"
-msgstr "Penetrate enemy armor %(goal)s times"
+msgid_plural "plural/condition/piercingEnemyHits"
+msgstr[0] "Penetrate enemy armor %(goal)s time"
+msgstr[1] "Penetrate enemy armor %(goal)s times"
+msgstr[2] "Penetrate enemy armor %(goal)s times"
 
 msgid "condition/piercingEnemyHits/title"
 msgstr "Penetration"
 
 msgid "condition/spotted"
-msgstr "Spot %(goal)s enemy vehicles"
+msgid_plural "plural/condition/spotted"
+msgstr[0] "Spot %(goal)s enemy vehicle"
+msgstr[1] "Spot %(goal)s enemy vehicles"
+msgstr[2] "Spot %(goal)s enemy vehicles"
 
 msgid "condition/spotted/title"
 msgstr "Spot"
 
 msgid "condition/spottedBeforeWeBecameSpotted"
-msgstr "Spot %(goal)s enemy vehicles while remaining unspotted"
+msgid_plural "plural/condition/spottedBeforeWeBecameSpotted"
+msgstr[0] "Spot %(goal)s enemy vehicle while remaining unspotted"
+msgstr[1] "Spot %(goal)s enemy vehicles while remaining unspotted"
+msgstr[2] "Spot %(goal)s enemy vehicles while remaining unspotted"
 
 msgid "condition/spottedBeforeWeBecameSpotted/title"
 msgstr "Spot"
@@ -246,6 +357,9 @@ msgstr "Top Player"
 
 msgid "condition/top/xp"
 msgstr "Be among the top %(rank)s players on your team by experience earned"
+
+msgid "condition/top/xp/total"
+msgstr "Be the top %(rank)s player on both teams by experience earned"
 
 msgid "condition/unknown"
 msgstr "Finding the most suitable mission..."

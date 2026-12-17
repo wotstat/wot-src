@@ -70,6 +70,9 @@ msgstr "Иметь в Ангаре машину&nbsp;Pz.Kpfw.&nbsp;IV Ausf.&nbsp
 msgid "description/G200_Chi_Go"
 msgstr "Иметь в Ангаре машину&nbsp;Chi-Go %(level)s&nbsp;уровня"
 
+msgid "description/G205_Jagdpanzer_7_Pfanne"
+msgstr "Иметь в Ангаре машину&nbsp;Jagdpanzer&nbsp;7&nbsp;Pfanne %(level)s&nbsp;уровня"
+
 msgid "description/G32_PzV_PzIV_CN"
 msgstr "Иметь в Ангаре машину Pz.Kpfw.&nbsp;V&nbsp;Berge-Panther %(level)s&nbsp;уровня"
 
@@ -169,6 +172,9 @@ msgstr "Иметь в Ангаре машину&nbsp;Объект&nbsp;907 %(lev
 msgid "description/R99_T44_122"
 msgstr "Иметь в Ангаре машину&nbsp;Т-44-122 %(level)s&nbsp;уровня"
 
+msgid "description/S40_Tornrigg"
+msgstr "Иметь в Ангаре машину&nbsp;Tornrigg %(level)s&nbsp;уровня"
+
 msgid "description/branch_china_Ch19_121"
 msgstr "Исследовать всю технику в ветке китайских средних танков во главе со&nbsp;121 %(level)s&nbsp;уровня"
 
@@ -198,6 +204,9 @@ msgstr "Исследовать всю технику в ветке чехосл�
 
 msgid "description/branch_czech_Cz46_Vz_63P"
 msgstr "Исследовать всю технику в ветке чехословацких тяжёлых танков во главе с&nbsp;Vz.&nbsp;63P %(level)s&nbsp;уровня"
+
+msgid "description/branch_czech_Cz47_Vz_75"
+msgstr "Исследовать всю технику в ветке чехословацких ПТ-САУ во главе с&nbsp;Vz.&nbsp;75&nbsp;Lovec %(level)s&nbsp;уровня."
 
 msgid "description/branch_france_F108_Panhard_EBR_105"
 msgstr "Исследовать всю технику в ветке французских лёгких танков во главе с Panhard EBR&nbsp;105 %(level)s&nbsp;уровня"
@@ -250,6 +259,9 @@ msgstr "Исследовать всю технику в ветке немецк�
 msgid "description/branch_germany_G197_Pz_Kpfw_Neu"
 msgstr "Исследовать всю технику в ветке немецких тяжёлых танков во главе с&nbsp;Pz.Kpfw.&nbsp;Neu %(level)s&nbsp;уровня"
 
+msgid "description/branch_germany_G203_E_55"
+msgstr "Исследовать всю технику в ветке немецких средних танков во главе с E 55 %(level)s&nbsp;уровня."
+
 msgid "description/branch_germany_G42_Maus"
 msgstr "Исследовать всю технику в ветке немецких тяжёлых танков во главе с&nbsp;Maus %(level)s&nbsp;уровня"
 
@@ -261,9 +273,6 @@ msgstr "Исследовать всю технику в ветке немецк�
 
 msgid "description/branch_germany_G72_JagdPz_E100"
 msgstr "Исследовать всю технику в ветке немецких ПТ-САУ во главе с Jagdpanzer E&nbsp;100 %(level)s&nbsp;уровня"
-
-msgid "description/branch_germany_G73_E50_Ausf_M"
-msgstr "Исследовать всю технику в ветке немецких средних танков во главе с&nbsp;E&nbsp;50 Ausf.&nbsp;M %(level)s&nbsp;уровня"
 
 msgid "description/branch_germany_G89_Leopard1"
 msgstr "Исследовать всю технику в ветке немецких средних танков во главе с Leopard&nbsp;1 %(level)s&nbsp;уровня"
@@ -408,6 +417,9 @@ msgstr "Исследовать всю технику в ветке советс�
 
 msgid "description/branch_ussr_R230_Object_432U"
 msgstr "Исследовать всю технику в ветке советских средних танков во главе с&nbsp;Объектом&nbsp;432У %(level)s&nbsp;уровня"
+
+msgid "description/branch_ussr_R245_Object_720"
+msgstr "Исследовать всю технику в ветке советских тяжёлых танков во главе с&nbsp;Объектом&nbsp;720%(level)s&nbsp;уровня."
 
 msgid "description/branch_ussr_R45_IS_7"
 msgstr "Исследовать всю технику в ветке советских тяжёлых танков во главе с&nbsp;ИС-7 %(level)s&nbsp;уровня"
@@ -910,6 +922,18 @@ msgstr "DBV-152"
 msgid "name/Cz46_Vz_63P"
 msgstr "Vz.&nbsp;63P"
 
+msgid "name/Cz47_Vz_75"
+msgstr "Vz.&nbsp;75&nbsp;Lovec"
+
+msgid "name/Cz48_STP_50"
+msgstr "STP-50"
+
+msgid "name/Cz50_STP_65"
+msgstr "STP-65"
+
+msgid "name/Cz51_STP_85"
+msgstr "STP-85"
+
 msgid "name/F06_ARL_44"
 msgstr "ARL&nbsp;44"
 
@@ -1104,6 +1128,12 @@ msgstr "Kampfpanzer&nbsp;67"
 
 msgid "name/G200_Chi_Go"
 msgstr "Chi-Go"
+
+msgid "name/G203_E_55"
+msgstr "E 55"
+
+msgid "name/G205_Jagdpanzer_7_Pfanne"
+msgstr "Jagdpanzer 7 Pfanne"
 
 msgid "name/G24_VK3002DB"
 msgstr "VK&nbsp;30.02&nbsp;(D)"
@@ -1639,6 +1669,9 @@ msgstr "Объект&nbsp;432У"
 msgid "name/R23_T_43"
 msgstr "Т-43"
 
+msgid "name/R245_Object_720"
+msgstr "Объект&nbsp;720"
+
 msgid "name/R26_SU_8"
 msgstr "СУ-8"
 
@@ -1768,6 +1801,9 @@ msgstr "UDES&nbsp;14 Alt&nbsp;5"
 msgid "name/S36_Strv_107_12"
 msgstr "Strv&nbsp;107-12"
 
+msgid "name/S40_Tornrigg"
+msgstr "Tornrigg"
+
 msgid "name/S41_BV_111"
 msgstr "BV-111"
 
@@ -1800,6 +1836,9 @@ msgstr "Чехословакия: Vz.&nbsp;71&nbsp;Tesák"
 
 msgid "name/branch_czech_Cz46_Vz_63P"
 msgstr "Чехословакия: Vz.&nbsp;63P"
+
+msgid "name/branch_czech_Cz47_Vz_75"
+msgstr "Чехословакия: Vz.&nbsp;75&nbsp;Lovec"
 
 msgid "name/branch_france_F108_Panhard_EBR_105"
 msgstr "Франция: Panhard EBR&nbsp;105"
@@ -1852,6 +1891,9 @@ msgstr "Германия: Hirschkäfer"
 msgid "name/branch_germany_G197_Pz_Kpfw_Neu"
 msgstr "Германия: Pz.Kpfw.&nbsp;Neu"
 
+msgid "name/branch_germany_G203_E_55"
+msgstr "Германия: E 55"
+
 msgid "name/branch_germany_G42_Maus"
 msgstr "Германия: Maus"
 
@@ -1863,9 +1905,6 @@ msgstr "Германия: G.W.&nbsp;E&nbsp;100"
 
 msgid "name/branch_germany_G72_JagdPz_E100"
 msgstr "Германия: Jagdpanzer&nbsp;E&nbsp;100"
-
-msgid "name/branch_germany_G73_E50_Ausf_M"
-msgstr "Германия: E&nbsp;50 Ausf.&nbsp;M"
 
 msgid "name/branch_germany_G89_Leopard1"
 msgstr "Германия: Leopard&nbsp;1"
@@ -2010,6 +2049,9 @@ msgstr "СССР: КР-1"
 
 msgid "name/branch_ussr_R230_Object_432U"
 msgstr "СССР: Объект&nbsp;432У"
+
+msgid "name/branch_ussr_R245_Object_720"
+msgstr "СССР: Объект&nbsp;720"
 
 msgid "name/branch_ussr_R45_IS_7"
 msgstr "СССР: ИС-7"

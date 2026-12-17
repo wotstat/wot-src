@@ -643,6 +643,12 @@ msgstr "The most consecutive victories achieved in the mode solo and in a Platoo
 msgid "profile/params/tooltip/maxWinSeries/header"
 msgstr "Most Consecutive Victories (Solo and Platoon/Super Platoon)"
 
+msgid "profile/params/tooltip/maxWinSeriesSoloPlatoon/body"
+msgstr "The highest amount of consecutive victories achieved in this mode, both solo and in a Platoon."
+
+msgid "profile/params/tooltip/maxWinSeriesSoloPlatoon/header"
+msgstr "Most Consecutive Victories (Solo/Platoon)"
+
 msgid "profile/params/tooltip/poiCaptured/body"
 msgstr "The number of Points of Interest captured"
 
@@ -1383,6 +1389,9 @@ msgstr "Most victory points earned in a battle"
 
 msgid "section/statistics/scores/maxWinSeries"
 msgstr "Most Consecutive Victories (Solo and Platoon/Super Platoon)"
+
+msgid "section/statistics/scores/maxWinSeriesSoloPlatoon"
+msgstr "Most Consecutive Victories (Solo/Platoon)"
 
 msgid "section/statistics/scores/poiCaptured"
 msgstr "Points of Interest Captured"

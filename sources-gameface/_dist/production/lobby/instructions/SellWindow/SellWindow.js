@@ -24,7 +24,7 @@
             setRTPC: () => p,
           }));
         var r = {};
-        (t.r(r), t.d(r, { getBgUrl: () => S, getTextureUrl: () => P }));
+        (t.r(r), t.d(r, { getBgUrl: () => P, getTextureUrl: () => N }));
         var s = {};
         function a(e) {
           return (u) => (
@@ -43,7 +43,7 @@
             addPreloadTexture: () => X,
             arabic2roman: () => se,
             children: () => r,
-            displayStatus: () => N,
+            displayStatus: () => S,
             displayStatusIs: () => oe,
             enableFullScreenModeSupported: () => _e,
             events: () => T,
@@ -174,13 +174,13 @@
           return u;
         }
         ["ko", "no"].includes(R.strings.settings.LANGUAGE_CODE());
-        function P(e, u, t = 1) {
+        function N(e, u, t = 1) {
           return viewEnv.getChildTexturePath(e, u.width, u.height, t);
         }
-        function S(e, u, t) {
-          return `url(${P(e, u, t)})`;
+        function P(e, u, t) {
+          return `url(${N(e, u, t)})`;
         }
-        const N = { showing: 0, shown: 1, hiding: 2, hidden: 3 },
+        const S = { showing: 0, shown: 1, hiding: 2, hidden: 3 },
           T = {
             onTextureFrozen: a("self.onTextureFrozen"),
             onTextureReady: a("self.onTextureReady"),
@@ -314,8 +314,8 @@
         function ae() {
           return viewEnv.getExternalPaddingsRem();
         }
-        const oe = Object.keys(N).reduce(
-            (e, u) => ((e[u] = () => viewEnv.getShowingStatus() === N[u]), e),
+        const oe = Object.keys(S).reduce(
+            (e, u) => ((e[u] = () => viewEnv.getShowingStatus() === S[u]), e),
             {},
           ),
           ce = {
@@ -962,7 +962,7 @@
                   b && b(),
                   (y.current.isVisible = !0));
               }, [t, p, i, f, b]),
-              P = (0, n.useCallback)(() => {
+              N = (0, n.useCallback)(() => {
                 if (y.current.isVisible || y.current.timeoutId) {
                   const e = y.current.timeoutId;
                   (e > 0 && (clearTimeout(e), (y.current.timeoutId = 0)),
@@ -971,35 +971,35 @@
                     (y.current.isVisible = !1));
                 }
               }, [t, p, f, v]),
-              S = (0, n.useCallback)((e) => {
+              P = (0, n.useCallback)((e) => {
                 y.current.isVisible &&
                   ((y.current.prevTarget = document.elementFromPoint(e.clientX, e.clientY)),
                   (y.current.hideTimerId = window.setTimeout(() => {
                     const u = document.elementFromPoint(e.clientX, e.clientY);
-                    u && !u.isSameNode(y.current.prevTarget) && P();
+                    u && !u.isSameNode(y.current.prevTarget) && N();
                   }, 200)));
               }, []);
             ((0, n.useEffect)(() => {
               const e = y.current.hideTimerId;
               return (
-                document.addEventListener("wheel", S, { capture: !0 }),
+                document.addEventListener("wheel", P, { capture: !0 }),
                 () => {
-                  (document.removeEventListener("wheel", S, { capture: !0 }),
+                  (document.removeEventListener("wheel", P, { capture: !0 }),
                     e && window.clearTimeout(e));
                 }
               );
             }, []),
               (0, n.useEffect)(() => {
-                !1 === C && P();
-              }, [C, P]),
+                !1 === C && N();
+              }, [C, N]),
               (0, n.useEffect)(
                 () => (
-                  window.addEventListener("mouseleave", P),
+                  window.addEventListener("mouseleave", N),
                   () => {
-                    (window.removeEventListener("mouseleave", P), P());
+                    (window.removeEventListener("mouseleave", N), N());
                   }
                 ),
-                [P],
+                [N],
               ));
             return C
               ? (0, n.cloneElement)(
@@ -1007,29 +1007,29 @@
                   Object.assign(
                     {
                       onMouseEnter:
-                        ((N = u.props.onMouseEnter),
+                        ((S = u.props.onMouseEnter),
                         (e) => {
                           (e.clientX === window.innerWidth && e.clientY === window.innerHeight) ||
                             (clearTimeout(y.current.timeoutId),
                             (y.current.timeoutId = window.setTimeout(w, E ? 100 : 400)),
                             r && r(e),
-                            N && N(e));
+                            S && S(e));
                         }),
                       onMouseLeave: ((e) => (u) => {
-                        (P(), null == s || s(u), null == e || e(u));
+                        (N(), null == s || s(u), null == e || e(u));
                       })(u.props.onMouseLeave),
                       onClick: ((e) => (u) => {
-                        (!1 === A && P(), null == _ || _(u), null == e || e(u));
+                        (!1 === A && N(), null == _ || _(u), null == e || e(u));
                       })(u.props.onClick),
                       onMouseDown: ((e) => (u) => {
-                        (!1 === A && P(), null == a || a(u), null == e || e(u));
+                        (!1 === A && N(), null == a || a(u), null == e || e(u));
                       })(u.props.onMouseDown),
                     },
                     g,
                   ),
                 )
               : u;
-            var N;
+            var S;
           },
           d = ["children"];
         function E() {
@@ -1168,7 +1168,7 @@
               },
               [c, v],
             ),
-            P = (0, n.useCallback)(
+            N = (0, n.useCallback)(
               (e) => {
                 null == l || l(e);
               },
@@ -1187,7 +1187,7 @@
                 onMouseEnter: y,
                 onMouseLeave: f,
                 onMouseDown: w,
-                onMouseUp: P,
+                onMouseUp: N,
                 onClick: t,
               },
               g,
@@ -1246,7 +1246,7 @@
             currency__crystal: "CurrencyItem_currency__crystal_bace1",
             currency__freeXP: "CurrencyItem_currency__freeXP_ab43a",
           },
-          P = ({ value: e, currencyType: u, isWalletAvailable: t }) => {
+          N = ({ value: e, currencyType: u, isWalletAvailable: t }) => {
             const r = u === v.gold ? "gold" : "integral",
               s = (0, n.useMemo)(() => {
                 return (
@@ -1278,15 +1278,15 @@
               ),
             );
           },
-          S = "CurrencyBalance_base_dbe23",
-          N = ({ credits: e, golds: u, crystals: t, freexp: n, isWalletAvailable: r }) =>
+          P = "CurrencyBalance_base_dbe23",
+          S = ({ credits: e, golds: u, crystals: t, freexp: n, isWalletAvailable: r }) =>
             i().createElement(
               "div",
-              { className: S },
-              i().createElement(P, { value: t, currencyType: v.crystal, isWalletAvailable: r }),
-              i().createElement(P, { value: u, currencyType: v.gold, isWalletAvailable: r }),
-              i().createElement(P, { value: e, currencyType: v.credits, isWalletAvailable: r }),
-              i().createElement(P, { value: n, currencyType: v.freeXP, isWalletAvailable: r }),
+              { className: P },
+              i().createElement(N, { value: t, currencyType: v.crystal, isWalletAvailable: r }),
+              i().createElement(N, { value: u, currencyType: v.gold, isWalletAvailable: r }),
+              i().createElement(N, { value: e, currencyType: v.credits, isWalletAvailable: r }),
+              i().createElement(N, { value: n, currencyType: v.freeXP, isWalletAvailable: r }),
             );
         let T = (function (e) {
           return (
@@ -1494,7 +1494,7 @@
                 i().createElement(
                   i().Fragment,
                   null,
-                  i().createElement(N, {
+                  i().createElement(S, {
                     credits: e.credits,
                     golds: e.golds,
                     crystals: e.crystals,
@@ -2015,7 +2015,7 @@
                   }
               }),
               (this.allowOnlyNumbers = (e) => {
-                e.which in ie || e.preventDefault();
+                (e.which >= ie.ZERO && e.which <= ie.NINE) || e.preventDefault();
               }),
               (this.increment = () => {
                 const e = Math.min(

@@ -2430,7 +2430,7 @@
               }, [r, A, t, e, s, d]),
               (0, a.useEffect)(() => {
                 const u = (u, e = !0) => {
-                  m && A.applyScroll(Math.floor(u / m) * t + c, { immediate: e });
+                  m && A.applyScroll(u > 0 ? Math.floor(u / m) * t + c : 0, { immediate: e });
                 };
                 return (r.events.on("scrollToIndex", u), () => r.events.off("scrollToIndex", u));
               }, [r, t, m, c, A]),

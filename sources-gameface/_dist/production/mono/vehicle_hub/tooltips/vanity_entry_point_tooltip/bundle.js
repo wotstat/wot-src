@@ -1,59 +1,60 @@
+import { r as s } from "../../chunks/rolldown-runtime.js";
 import {
-  $n as s,
-  In as t,
-  Nt as e,
-  cn as a,
-  ct as r,
-  ft as i,
-  gt as n,
-  jt as l,
-  kt as c,
-  l as p,
-  mt as o,
-  nt as d,
+  Bn as t,
+  Ft as e,
+  Lt as a,
+  Nt as r,
+  at as i,
+  bt as n,
+  fn as l,
+  gt as p,
+  ht as o,
+  l as c,
+  rr as d,
+  vt as m,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
-var [m, u] = e()((s) => {
+var [u, h] = a()((s) => {
   const t = s.observableModel.primitives(["params", "type"]);
   return {
     type: t.type,
     computes: {
-      params: l.primitive(function (s) {
+      params: e.primitive(function (s) {
         return s(t.params.get());
       }),
     },
   };
 }, t);
-var _,
-  j = "App_19d66a47",
-  v = "App_title_4e57dc26",
-  h = "App_text_d550cf1f",
+var v,
+  _ = "App_19d66a47",
+  j = "App_title_4e57dc26",
+  f = "App_text_d550cf1f",
   x = "App_statusInfo_f64a6532",
-  f = "App_image_7518e11e",
-  y = "App_description_4c81e48b",
-  k = a(),
-  N =
-    ((_ = i(n({ isUnlocked: o() }))),
+  y = "App_image_7518e11e",
+  k = "App_description_4c81e48b",
+  N = s(l(), 1),
+  b =
+    ((v = p(n({ isUnlocked: m() }))),
     function () {
-      return u().model.computes.params(_);
+      return h().model.computes.params(v);
     }),
-  g = s.resolve("strings"),
+  g = d.resolve("strings"),
   A = "veh_skill_tree.tooltips.vanityEntryPoint",
-  b = r(function () {
-    const { isUnlocked: s } = N();
-    return (0, k.jsx)(p, {
-      children: (0, k.jsx)(p.Decorator, {
-        children: (0, k.jsxs)("div", {
-          className: j,
+  E = o(function () {
+    const { isUnlocked: s } = b();
+    return (0, N.jsx)(c, {
+      children: (0, N.jsx)(c.Decorator, {
+        children: (0, N.jsxs)("div", {
+          className: _,
           children: [
-            (0, k.jsx)("div", { className: v, children: g.readOrEmpty(`${A}.title`) }),
-            (0, k.jsx)("div", { className: h, children: g.readOrEmpty(`${A}.text`) }),
+            (0, N.jsx)("div", { className: j, children: g.readOrEmpty(`${A}.title`) }),
+            (0, N.jsx)("div", { className: f, children: g.readOrEmpty(`${A}.text`) }),
             !s &&
-              (0, k.jsxs)("div", {
+              (0, N.jsxs)("div", {
                 className: x,
                 children: [
-                  (0, k.jsx)(d, { className: f, path: "skillTree.tree.tooltips.statusInfo" }),
-                  (0, k.jsx)("div", { className: y, children: g.readOrEmpty(`${A}.statusInfo`) }),
+                  (0, N.jsx)(i, { className: y, path: "skillTree.tree.tooltips.statusInfo" }),
+                  (0, N.jsx)("div", { className: k, children: g.readOrEmpty(`${A}.statusInfo`) }),
                 ],
               }),
           ],
@@ -61,4 +62,4 @@ var _,
       }),
     });
   });
-c((0, k.jsx)(m, { children: (0, k.jsx)(b, {}) }));
+r((0, N.jsx)(u, { children: (0, N.jsx)(E, {}) }));

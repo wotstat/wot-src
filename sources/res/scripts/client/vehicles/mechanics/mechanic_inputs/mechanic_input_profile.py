@@ -1,6 +1,5 @@
 from __future__ import absolute_import
 import logging, weakref, Input
-from Input import TriggerEvent
 from vehicle_systems.stricted_loading import makeCallbackWeak
 _logger = logging.getLogger(__name__)
 
@@ -18,11 +17,11 @@ class PlayerVehicleInputPredicate(object):
 
 class MechanicInputProfile(object):
 
-    def __init__(self, vehicle, profileName, actionName, callback, predicateFactory=PlayerVehicleInputPredicate, activateOnAttach=True):
+    def __init__(self, vehicle, profileName, actionName, dictEventCallback, predicateFactory=PlayerVehicleInputPredicate, activateOnAttach=True):
         self.__vehicleRef = weakref.ref(vehicle)
         self.__profileName = profileName
         self.__actionName = actionName
-        self.__callback = makeCallbackWeak(callback)
+        self.__dictEventCallback = {key: makeCallbackWeak(value) for key, value in dictEventCallback.items()}
         self.__predicateFactory = predicateFactory
         self.__activateOnAttach = activateOnAttach
         return
@@ -33,7 +32,7 @@ class MechanicInputProfile(object):
         return
 
     def activate(self):
-        if self.__callback is None:
+        if not self.__dictEventCallback:
             return
         else:
             inputSystem = Input.inputSystem()
@@ -47,7 +46,9 @@ class MechanicInputProfile(object):
             vehicle = self.__vehicleRef()
             if vehicle is not None:
                 action.setPredicate(self.__predicateFactory(vehicle))
-            action.bindEventReaction(TriggerEvent.Triggered, self.__callback)
+            for key, value in self.__dictEventCallback.items():
+                action.bindEventReaction(key, value)
+
             inputSystem.activateProfile(self.__profileName)
             return
 
@@ -58,6 +59,6 @@ class MechanicInputProfile(object):
         return
 
     def destroy(self):
-        self.__callback = None
+        self.__dictEventCallback = {}
         self.__vehicleRef = None
         return

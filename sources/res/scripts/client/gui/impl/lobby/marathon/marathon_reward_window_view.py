@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import typing, constants
 from gui.impl.gen import R
 from gui.impl.gen.view_models.views.lobby.marathon.bonus_model import BonusModel
@@ -187,7 +188,7 @@ class MarathonRewardWindowView(ViewImpl):
         return results
 
     def __setTooltip(self, model, reward):
-        tooltipId = (b'{}').format(self.__idGen.next())
+        tooltipId = (b'{}').format(next(self.__idGen))
         self.__bonusCache[tooltipId] = reward
         model.setTooltipId(tooltipId)
         return

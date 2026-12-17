@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import ArenaType, BigWorld
 from frameworks.wulf import ViewSettings, WindowFlags
 from gui.Scaleform.Waiting import Waiting
@@ -179,7 +180,7 @@ class MapsTrainingResultView(ViewImpl):
     @staticmethod
     def __getDuration(vo):
         duration = vo[b'duration']
-        return (b'{}:{:02d}').format(duration / _SECONDS_IN_MINUTE, duration % _SECONDS_IN_MINUTE)
+        return (b'{}:{:02d}').format(duration // _SECONDS_IN_MINUTE, duration % _SECONDS_IN_MINUTE)
 
 
 class MapsTrainingResultWindow(WindowImpl):

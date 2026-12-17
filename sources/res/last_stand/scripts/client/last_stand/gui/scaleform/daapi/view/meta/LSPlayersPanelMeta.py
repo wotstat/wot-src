@@ -58,3 +58,8 @@ class LSPlayersPanelMeta(PlayersPanel):
         if self._isDAAPIInited():
             return self.flashObject.as_setPostmortem(isPostmortem)
         return
+
+    def as_setPlayerConfirmedVehicleSelectionS(self, vehID, isConfirmed):
+        if self._isDAAPIInited():
+            return self.flashObject.as_setPlayerConfirmedVehicleSelection(vehID, isConfirmed)
+        return

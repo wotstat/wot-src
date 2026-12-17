@@ -38,6 +38,7 @@ class OptionalDevicesController(IBattleController):
         g_playerEvents.onArenaPeriodChange += self._onArenaPeriodChange
         self.__sessionProvider.onBattleSessionStart += self.__onBattleSessionStart
         self.__sessionProvider.onBattleSessionStop += self.__onBattleSessionStop
+        self._onArenaPeriodChange(self.__sessionProvider.arenaVisitor.getArenaPeriod())
         return
 
     def stopControl(self):
@@ -56,6 +57,7 @@ class OptionalDevicesController(IBattleController):
             self.__sessionProvider = None
             self.__eManager.clear()
             g_playerEvents.onArenaPeriodChange -= self._onArenaPeriodChange
+            DevicesSound.setEnabled(False)
         self.__soundManager.clear()
         self.__optionalDevices.clear()
         self.__order = []

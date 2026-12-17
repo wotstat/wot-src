@@ -2,17 +2,17 @@ import { r as e } from "../chunks/rolldown-runtime.js";
 import {
   Fn as s,
   On as o,
-  Wn as n,
+  Wn as r,
   Xr as a,
-  Yn as r,
+  Yn as n,
   _n as t,
   ci as l,
   di as i,
   fn as c,
-  nn as d,
-  or as u,
-  pn as m,
-  tn as p,
+  or as d,
+  pn as u,
+  qt as m,
+  rn as p,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
 import { h as f } from "../chunks/vendor.js";
@@ -24,11 +24,11 @@ var j = e(l(), 1),
   ),
   g = "App_fab90a23",
   k = "App_video_826e570a",
-  y = r(),
+  y = n(),
   N = f(() => {
-    const { model: e, controls: r } = v(),
+    const { model: e, controls: n } = v(),
       { videoName: t, audioName: l, isWindowAccessible: c } = e.root.get(),
-      { width: m, height: p } = n(),
+      { width: u, height: p } = r(),
       f = o(),
       b = (0, j.useRef)(null),
       N = i.resolve("videos").readOrEmpty(t);
@@ -39,7 +39,7 @@ var j = e(l(), 1),
           return c
             ? Boolean(e.getCurrentTime())
               ? e.play()
-              : u(() => {
+              : d(() => {
                   (e.play(), a.sound(l));
                 }, 300)
             : e.pause();
@@ -50,21 +50,21 @@ var j = e(l(), 1),
           e && (s ? e.pause() : e.play());
         });
       }, [b]),
-      s(r.close),
+      s(n.close),
       (0, y.jsx)("div", {
         className: g,
-        children: (0, y.jsx)(d, {
+        children: (0, y.jsx)(m, {
           className: k,
           src: N,
-          onEnded: r.close,
+          onEnded: n.close,
           ref: b,
-          style: h(m, p, f, t),
+          style: h(u, p, f, t),
         }),
       })
     );
   });
 c(
-  new m()
+  new u()
     .add(p)
     .addWithProps(b, {})
     .render((0, y.jsx)(N, {})),

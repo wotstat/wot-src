@@ -10,23 +10,27 @@ CHALLENGES_QUEST_PREFIX = b'challenge:'
 CHALLENGES_FAIL_QUEST_POSTFIX = b':fail'
 
 class ChallengeTokenType(object):
+    ACCESS = b'access'
     ACTIVE = b'active'
     ATTEMPT = b'attempt'
     QUEST = b'quest'
     WIN = b'win'
-    ALL = (
+    COMMON_TOKENS = (
      ACTIVE, ATTEMPT, QUEST, WIN)
+    ALL = (ACCESS,) + COMMON_TOKENS
 
 
 class ChallengeTokenPrefixes(object):
     BASE = b'challenge:'
+    ACCESS = BASE + b'access:'
     ACTIVE = BASE + b'active:'
     ATTEMPT = BASE + b'attempt:'
     QUEST = BASE + b'quest:'
     WIN = BASE + b'win:'
 
 
-CHALLENGE_TOKEN_TYPE_TO_PREFIX = {(ChallengeTokenType.ACTIVE): (ChallengeTokenPrefixes.ACTIVE), 
+CHALLENGE_TOKEN_TYPE_TO_PREFIX = {(ChallengeTokenType.ACCESS): (ChallengeTokenPrefixes.ACCESS), 
+   (ChallengeTokenType.ACTIVE): (ChallengeTokenPrefixes.ACTIVE), 
    (ChallengeTokenType.ATTEMPT): (ChallengeTokenPrefixes.ATTEMPT), 
    (ChallengeTokenType.QUEST): (ChallengeTokenPrefixes.QUEST), 
    (ChallengeTokenType.WIN): (ChallengeTokenPrefixes.WIN)}
@@ -54,25 +58,10 @@ class ChallengeTypes(_Enum):
 
 @unique
 class ChallengeDifficulties(_Enum):
-    HARD = 1
-    MEDIUM = 2
-    EASY = 3
-
-
-@unique
-class ChallengeMainRewardTypes(_Enum):
-    VEHICLE = b'vehicle'
-    ATTACHMENTS_SET = b'attachments_set'
-    STYLE_3D = b'style_3d'
-    STYLE_2D = b'style_2d'
-    CREW_MEMBER = b'crew_member'
-    IMPROVED_EQUIPMENT = b'improved_equipment'
-    GOLD = b'gold'
-    CREDITS = b'credits'
-    CRYSTAL = b'crystal'
-    FREE_XP = b'freeXP'
-    EQUIP_COIN = b'equipCoin'
-    EMPTY = b''
+    CUSTOM = 1
+    HARD = 2
+    MEDIUM = 3
+    EASY = 4
 
 
 class ChallengesConfig(object):
@@ -122,13 +111,16 @@ class ChallengeConfig(object):
         self._config = config
         self._type = ChallengeTypes.makeValue(config.get(b'type')) or ChallengeTypes.REGULAR
         self._difficulty = ChallengeDifficulties.makeValue(config.get(b'difficulty')) or ChallengeDifficulties.EASY
-        self._mainRewardType = ChallengeMainRewardTypes.makeValue(config.get(b'mainRewardType')) or ChallengeMainRewardTypes.EMPTY
         self._tokenIDs = None
         return
 
     @property
     def isEnabled(self):
         return self._config.get(b'isEnabled', False)
+
+    @property
+    def isLimitedAccess(self):
+        return self._config.get(b'limitedAccess', False)
 
     @property
     def challengeID(self):
@@ -151,8 +143,8 @@ class ChallengeConfig(object):
         return self._difficulty
 
     @property
-    def mainRewardType(self):
-        return self._mainRewardType
+    def mainReward(self):
+        return self._config.get(b'mainReward') or {}
 
     @property
     def priority(self):

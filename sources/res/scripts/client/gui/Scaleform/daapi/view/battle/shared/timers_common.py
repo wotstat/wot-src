@@ -11,8 +11,18 @@ class TimerComponent(object):
         self._viewObject = viewObject
         self._typeID = typeID
         self._viewID = viewID
-        self._totalTime = totalTime
         self._secondInRow = secondInRow
+        self._totalTime = None
+        self._startTime = None
+        self._finishTime = None
+        self._initTimes(totalTime, startTime, finishTime)
+        return
+
+    def __repr__(self):
+        return (b'TimerComponent(typeID = {}, viewID = {}, totalTime = {})').format(self._typeID, self._viewID, self._totalTime)
+
+    def _initTimes(self, totalTime, startTime, finishTime):
+        self._totalTime = totalTime
         if finishTime:
             self._startTime = finishTime - totalTime
             self._finishTime = finishTime
@@ -21,9 +31,6 @@ class TimerComponent(object):
             self._finishTime = self._startTime + totalTime if totalTime > 0 else self._startTime
         return
 
-    def __repr__(self):
-        return (b'TimerComponent(typeID = {}, viewID = {}, totalTime = {})').format(self._typeID, self._viewID, self._totalTime)
-
     def clear(self):
         self._viewObject = None
         return
@@ -31,6 +38,11 @@ class TimerComponent(object):
     def show(self, isBubble=True):
         self._showView(isBubble)
         self._startTick()
+        return
+
+    def update(self, totalTime, finishTime=0, startTime=None, showCountdown=True):
+        self._initTimes(totalTime, startTime, finishTime)
+        self._updateView(showCountdown)
         return
 
     def hide(self):
@@ -70,6 +82,9 @@ class TimerComponent(object):
         raise NotImplementedError
         return
 
+    def _updateView(self, showCountdown):
+        return
+
 
 class PythonTimer(TimerComponent):
     __slots__ = (b'_timeInterval', b'__weakref__')
@@ -77,6 +92,12 @@ class PythonTimer(TimerComponent):
     def __init__(self, viewObject, typeID, viewID, totalTime, finishTime, startTime=None, interval=1.0, secondInRow=False, **kwargs):
         super(PythonTimer, self).__init__(viewObject, typeID, viewID, totalTime, finishTime, startTime, secondInRow=secondInRow, **kwargs)
         self._timeInterval = TimeInterval(interval, self, b'_tick')
+        return
+
+    def update(self, totalTime, finishTime=0, startTime=None, showCountdown=True):
+        super(PythonTimer, self).update(totalTime, finishTime, startTime, showCountdown)
+        self._stopTick()
+        self._startTick()
         return
 
     def clear(self):

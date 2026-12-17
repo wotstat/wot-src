@@ -23,6 +23,10 @@ class SimpleCachedStorage(object):
     def init(self):
         return
 
+    def fini(self):
+        self.clear()
+        return
+
     def clear(self):
         return
 
@@ -64,9 +68,13 @@ class RevCachedStorage(SimpleCachedStorage):
         self.settingsCache.onSyncCompleted += self.__onSyncCompleted
         return
 
+    def fini(self):
+        self.settingsCache.onSyncCompleted -= self.__onSyncCompleted
+        super(RevCachedStorage, self).fini()
+        return
+
     def clear(self):
         self.__reset()
-        self.settingsCache.onSyncCompleted -= self.__onSyncCompleted
         super(RevCachedStorage, self).clear()
         return
 

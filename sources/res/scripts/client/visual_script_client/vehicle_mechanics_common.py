@@ -197,3 +197,17 @@ class VehicleMechanicStateEventsBlock(VehicleMechanicEventsBlock, IMechanicState
 
     def _onStateTransition(self, prevState, newState):
         return
+
+
+class VehicleMechanicMiscEventsBlock(VehicleMechanicEventsBlock):
+    _EVENTS_NAME = b'misc'
+
+    @eventHandler
+    def onMechanicComponentCatching(self, component):
+        component.miscEvents.lateSubscribe(self)
+        return
+
+    @eventHandler
+    def onMechanicComponentReleasing(self, component):
+        self.unsubscribeFrom(component.miscEvents)
+        return

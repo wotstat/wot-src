@@ -4,22 +4,22 @@ import {
   Vr as a,
   Yn as t,
   _n as n,
-  bt as i,
-  ci as r,
-  fn as c,
+  ci as i,
+  fn as r,
+  ln as c,
   n as o,
   oi as l,
   pn as d,
-  tn as _,
+  rn as _,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { h as p } from "../../chunks/vendor.js";
-r();
+i();
 var [j, h] = n()(({ observableModel: s }) => ({ root: s.object() }), a),
   m = "Message_2be04282",
   x = "Message_separator_8e93a926",
-  b = "Message_content_892e4ad6",
-  v = "Message_text_4b17d86",
+  v = "Message_content_892e4ad6",
+  b = "Message_text_4b17d86",
   g = "Message_lightWrapper_3117043c",
   N = "Message_lightWrapper__x2_2e75acbc",
   f = "Message_light_b62af34c",
@@ -34,10 +34,10 @@ var [j, h] = n()(({ observableModel: s }) => ({ root: s.object() }), a),
       children: [
         (0, C.jsx)("div", { className: x }),
         (0, C.jsx)("div", {
-          className: b,
+          className: v,
           children: (0, C.jsx)("div", {
-            className: v,
-            children: (0, C.jsx)(i, {
+            className: b,
+            children: (0, C.jsx)(c, {
               text: k.points(),
               binding: {
                 points: (0, C.jsxs)("div", {
@@ -82,7 +82,7 @@ var [j, h] = n()(({ observableModel: s }) => ({ root: s.object() }), a),
     });
   }),
   z = () => (0, C.jsx)(o, { children: (0, C.jsx)(o.Decorator, { children: (0, C.jsx)(y, {}) }) });
-c(
+r(
   new d()
     .add(_)
     .addWithProps(j, {})

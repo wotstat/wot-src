@@ -8,7 +8,7 @@ from gui.Scaleform.genConsts.PREBATTLE_ALIASES import PREBATTLE_ALIASES
 from gui.prb_control import prb_getters
 from gui.prb_control.entities.base import cooldown
 from gui.prb_control.entities.base.legacy.ctx import SetPlayerStateCtx
-from gui.prb_control.entities.base.legacy.entity import LegacyEntryPoint, LegacyIntroEntryPoint, LegacyIntroEntity, LegacyEntity
+from gui.prb_control.entities.base.legacy.entity import LegacyEntryPoint, LegacyIntroEntryPoint, LegacyIntroEntity, LegacyTrainingEntity
 from gui.prb_control.entities.base.pre_queue.vehicles_watcher import BaseVehiclesWatcher
 from gui.prb_control.entities.training.legacy.actions_validator import TrainingActionsValidator, TrainingIntroActionsValidator
 from gui.prb_control.entities.training.legacy.ctx import TrainingSettingsCtx, SetPlayerObserverStateCtx
@@ -118,7 +118,7 @@ class TrainingIntroEntity(LegacyIntroEntity):
         return
 
 
-class TrainingEntity(LegacyEntity):
+class TrainingEntity(LegacyTrainingEntity):
 
     def __init__(self, settings):
         requests = {(REQUEST_TYPE.ASSIGN): (self.assign), 
@@ -138,12 +138,12 @@ class TrainingEntity(LegacyEntity):
         self.storage = legacy_storage_getter(PREBATTLE_TYPE.TRAINING)()
         return
 
-    def init(self, clientPrb=None, ctx=None):
+    def init(self, clientPrb=None, ctx=None, setReady=False):
         result = super(TrainingEntity, self).init(clientPrb=clientPrb, ctx=ctx)
         if self.storage.arenaGuiType is None:
             self.storage.arenaGuiType = self.getSettings()[b'arenaGuiType']
         self.__updateTrainingLimits()
-        self.__enterTrainingRoom(isInitial=ctx.getInitCtx() is None)
+        self.__enterTrainingRoom(isInitial=ctx.getInitCtx() is None, setReady=setReady)
         g_eventDispatcher.addTrainingToCarousel(False)
         result = FUNCTIONAL_FLAG.addIfNot(result, FUNCTIONAL_FLAG.LOAD_WINDOW)
         result = FUNCTIONAL_FLAG.addIfNot(result, FUNCTIONAL_FLAG.LOAD_PAGE)
@@ -221,7 +221,10 @@ class TrainingEntity(LegacyEntity):
             return ValidationResult(False, PREBATTLE_RESTRICTION.UNDEFINED, None)
 
     def doAction(self, action=None):
-        self.__enterTrainingRoom()
+        extData = action.extData if action is not None else {}
+        setReady = extData.get(b'setReady', False)
+        isInRoom = extData.get(b'isInRoom', False)
+        self.__enterTrainingRoom(setReady=setReady, isInRoom=isInRoom)
         return True
 
     def doSelectAction(self, action):
@@ -375,17 +378,25 @@ class TrainingEntity(LegacyEntity):
     def _createActionsValidator(self):
         return TrainingActionsValidator(self)
 
-    def __enterTrainingRoom(self, isInitial=False):
+    def __enterTrainingRoom(self, isInitial=False, setReady=True, isInRoom=False):
         self.__updateVehiclesWatcher()
         if self.storage.arenaGuiType is not None and self.storage.arenaGuiType != self.getSettings()[b'arenaGuiType']:
             self._validateStatusIfModeChanged()
             return
         else:
-            if self.storage.isObserver:
-                self.changeUserObserverStatus(SetPlayerObserverStateCtx(True, True, isInitial=isInitial, waitingID=b'prebattle/change_user_status'), self.__onPlayerReady)
+            if setReady:
+                self.__setPlayerReady(isInitial, isInRoom)
             else:
-                self.setPlayerState(SetPlayerStateCtx(True, isInitial=isInitial, waitingID=b'prebattle/player_ready'), self.__onPlayerReady)
+                self.__onPlayerReady(True)
             return
+
+    def __setPlayerReady(self, isInitial=False, isInRoom=False):
+        callback = None if isInRoom else self.__onPlayerReady
+        if self.storage.isObserver:
+            self.changeUserObserverStatus(SetPlayerObserverStateCtx(True, True, isInitial=isInitial, waitingID=b'prebattle/change_user_status'), callback)
+        else:
+            self.setPlayerState(SetPlayerStateCtx(True, isInitial=isInitial, waitingID=b'prebattle/player_ready'), callback)
+        return
 
     def __onPlayerReady(self, result):
         if self._settings is None:

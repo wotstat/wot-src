@@ -215,10 +215,10 @@
             isEventHandled: () => g,
             isFocused: () => h,
             pxToRem: () => p,
-            remToPx: () => m,
+            remToPx: () => f,
             resize: () => D,
             sendEvent: () => a.qP,
-            setAnimateWindow: () => f,
+            setAnimateWindow: () => m,
             setEventHandled: () => v,
             setInputPaddingsRem: () => E,
             setSidePaddingsRem: () => A,
@@ -253,7 +253,7 @@
         }
         function B(u = "rem") {
           const e = viewEnv.getViewGlobalPositionRem();
-          return "rem" === u ? e : { x: m(e.x), y: m(e.y) };
+          return "rem" === u ? e : { x: f(e.x), y: f(e.y) };
         }
         function _() {
           viewEnv.freezeTextureBeforeResize();
@@ -264,10 +264,10 @@
         function p(u) {
           return viewEnv.pxToRem(u);
         }
-        function m(u) {
+        function f(u) {
           return viewEnv.remToPx(u);
         }
-        function f(u, e) {
+        function m(u, e) {
           viewEnv.setAnimateWindow(u, e);
         }
         function h() {
@@ -690,14 +690,14 @@
             var n;
           },
           p = () => C(a.CLOSE),
-          m = (u, e) => {
+          f = (u, e) => {
             u.keyCode === F.n.ESCAPE && e();
           };
-        var f = t(5533);
+        var m = t(5533);
         const h = r.instance,
           v = {
             DataTracker: o.Z,
-            ViewModel: f.Z,
+            ViewModel: m.Z,
             ViewEventType: a,
             NumberFormatType: s,
             RealFormatType: c,
@@ -741,14 +741,14 @@
               });
             },
             addEscapeListener: (u) => {
-              const e = (e) => m(e, u);
+              const e = (e) => f(e, u);
               return (
                 window.addEventListener("keydown", e),
                 () => window.removeEventListener("keydown", e)
               );
             },
             closeOnEsc: (u) => {
-              m(u, p);
+              f(u, p);
             },
             handleViewEvent: C,
             onBindingsReady: _,
@@ -862,6 +862,7 @@
               const e = new ResizeObserver(() => {
                 const e = u.scrollWidth,
                   t = u.scrollHeight;
+                if (e <= 0 || t <= 0) return;
                 (o.O.view.resize(e, t),
                   (document.body.style.width = `${e}px`),
                   (document.body.style.height = `${t}px`));
@@ -873,7 +874,7 @@
                   bottom: parseInt(n.getPropertyValue("padding-bottom"), 10),
                 });
               });
-              return (e.observe(u), e.disconnect);
+              return (e.observe(u), () => e.disconnect());
             }),
             a().createElement(
               "div",
@@ -936,14 +937,14 @@
                   }
                 return t;
               })(u, B);
-            const m = e,
-              f = (0, i.useRef)(null);
+            const f = e,
+              m = (0, i.useRef)(null);
             var h;
             return (
               s(() => {
                 let u = !1;
                 return o.O.view.events.onDisplayChanged((e, t) => {
-                  const n = f.current;
+                  const n = m.current;
                   n &&
                     (t === o.O.view.displayStatus.hidden
                       ? ((u = n.paused), n.pause())
@@ -953,7 +954,7 @@
               s(() => {
                 let u = !1;
                 return o.O.client.events.onMinimize((e) => {
-                  const t = f.current;
+                  const t = m.current;
                   t && (e ? ((u = t.paused), t.pause()) : u || t.play());
                 });
               }),
@@ -973,8 +974,8 @@
                       }
                     );
                   })(() => {
-                    const u = f.current;
-                    if (!m || !u || !A)
+                    const u = m.current;
+                    if (!f || !u || !A)
                       return void (null != u && u.cohFastSeek && (u.cohFastSeek = !1));
                     const e = u.cohGetKeyframeTimestamps ? u.cohGetKeyframeTimestamps() : [];
                     e.length > 0
@@ -984,10 +985,10 @@
                         }))
                       : console.warn("Can't prebuffered keyframes, keyframes was not found");
                   }),
-                [A, m],
+                [A, f],
               ),
               (0, i.useEffect)(() => {
-                if (m && f.current) {
+                if (f && m.current) {
                   const u = {
                       changeTimeHandlers: [],
                       changeKeyframeHandlers: [],
@@ -1006,8 +1007,8 @@
                             },
                           ];
                         })(() => {
-                          if (f.current) {
-                            const t = f.current,
+                          if (m.current) {
+                            const t = m.current,
                               n = t.currentTime,
                               r = t.duration;
                             if (
@@ -1016,11 +1017,11 @@
                                   u({ currentTime: n, duration: r }),
                                 ),
                                 (e = n)),
-                              f.current.paused || !m || !A)
+                              m.current.paused || !f || !A)
                             )
                               return;
-                            const o = f.current.cohGetKeyframeTimestamps
-                              ? f.current.cohGetKeyframeTimestamps()
+                            const o = m.current.cohGetKeyframeTimestamps
+                              ? m.current.cohGetKeyframeTimestamps()
                               : [];
                             o.forEach((e, t) => {
                               void 0 !== o[t] &&
@@ -1064,33 +1065,33 @@
                     ),
                     r = () => {
                       var u;
-                      return null == (u = f.current) ? void 0 : u.currentTime;
+                      return null == (u = m.current) ? void 0 : u.currentTime;
                     },
                     o = () => {
                       var u;
-                      return null == (u = f.current) ? void 0 : u.duration;
+                      return null == (u = m.current) ? void 0 : u.duration;
                     },
                     i = (u) => {
                       var e, t, n;
-                      f.current &&
-                        (f.current.currentTime =
-                          ((e = 0), (t = f.current.duration), (n = u) < e ? e : n > t ? t : n));
+                      m.current &&
+                        (m.current.currentTime =
+                          ((e = 0), (t = m.current.duration), (n = u) < e ? e : n > t ? t : n));
                     },
                     a = () => {
                       var u;
-                      return null == (u = f.current) ? void 0 : u.play();
+                      return null == (u = m.current) ? void 0 : u.play();
                     },
                     s = () => {
                       var u;
-                      return null == (u = f.current) ? void 0 : u.pause();
+                      return null == (u = m.current) ? void 0 : u.pause();
                     },
                     c = () => {
                       (s(), i(0));
                     },
                     E = () => {
                       var u;
-                      return null != (u = f.current) && u.cohGetKeyframeTimestamps
-                        ? f.current.cohGetKeyframeTimestamps()
+                      return null != (u = m.current) && u.cohGetKeyframeTimestamps
+                        ? m.current.cohGetKeyframeTimestamps()
                         : [];
                     },
                     l = (u) => {
@@ -1107,25 +1108,25 @@
                     _ = (u, e) => {
                       var t;
                       return (
-                        null == (t = f.current) || t.addEventListener(u, e),
+                        null == (t = m.current) || t.addEventListener(u, e),
                         () => {
                           var t;
-                          return null == (t = f.current) ? void 0 : t.removeEventListener(u, e);
+                          return null == (t = m.current) ? void 0 : t.removeEventListener(u, e);
                         }
                       );
                     },
                     C = (u, e) => {
                       var t;
                       return (
-                        null == (t = f.current) || t.removeEventListener(u, e),
+                        null == (t = m.current) || t.removeEventListener(u, e),
                         () => {
                           var t;
-                          return null == (t = f.current) ? void 0 : t.removeEventListener(u, e);
+                          return null == (t = m.current) ? void 0 : t.removeEventListener(u, e);
                         }
                       );
                     };
                   return (
-                    (m.current = {
+                    (f.current = {
                       on: _,
                       off: C,
                       play: a,
@@ -1138,33 +1139,33 @@
                       goToAndPlay: l,
                       goToAndStop: F,
                       setCurrentTime: i,
-                      domRef: f.current,
+                      domRef: m.current,
                       onChangeTime: t,
                       onKeyframes: n,
                     }),
                     () => {
-                      (B(), (m.current = null));
+                      (B(), (f.current = null));
                     }
                   );
                 }
-              }, [d, m, A]),
+              }, [d, f, A]),
               (0, i.useEffect)(() => {
-                f.current && c && f.current.play();
+                m.current && c && m.current.play();
               }, [c, F]),
               (h = () => {
                 var u;
-                null == (u = f.current) || u.pause();
+                null == (u = m.current) || u.pause();
               }),
               (0, i.useEffect)(() => h, []),
               a().createElement(
                 "video",
-                _({ src: t, className: n, style: E, loop: F, ref: f, onClick: C }, p),
+                _({ src: t, className: n, style: E, loop: F, ref: m, onClick: C }, p),
               )
             );
           }),
           p = (0, i.memo)(C);
-        var m = t(828);
-        const f = [
+        var f = t(828);
+        const m = [
           "children",
           "contentId",
           "args",
@@ -1203,7 +1204,7 @@
               Object.assign(
                 {
                   __Type: "GFViewEventProxy",
-                  type: m.B0.TOOLTIP,
+                  type: f.B0.TOOLTIP,
                   contentID: u,
                   decoratorID: e,
                   targetID: n,
@@ -1231,7 +1232,7 @@
               _ = u.targetId,
               C = void 0 === _ ? 0 : _,
               p = u.onShow,
-              m = u.onHide,
+              f = u.onHide,
               g = (function (u, e) {
                 if (null == u) return {};
                 var t = {};
@@ -1241,7 +1242,7 @@
                     t[n] = u[n];
                   }
                 return t;
-              })(u, f);
+              })(u, m);
             const b = (0, i.useRef)({
                 timeoutId: 0,
                 isVisible: !1,
@@ -1282,10 +1283,10 @@
                   const u = b.current.timeoutId;
                   (u > 0 && (clearTimeout(u), (b.current.timeoutId = 0)),
                     v(t, d, { on: !1 }, w),
-                    b.current.isVisible && m && m(),
+                    b.current.isVisible && f && f(),
                     (b.current.isVisible = !1));
                 }
-              }, [t, d, w, m]),
+              }, [t, d, w, f]),
               k = (0, i.useCallback)((u) => {
                 b.current.isVisible &&
                   ((b.current.prevTarget = document.elementFromPoint(u.clientX, u.clientY)),
@@ -1888,7 +1889,7 @@
                 _ = B[0],
                 C = B[1],
                 p = (0, i.useMemo)(() => iu(u, n, { justifyContent: l }), [n, l, u]),
-                m = (0, i.useMemo)(() => {
+                f = (0, i.useMemo)(() => {
                   if (
                     o &&
                     _.isTruncated &&
@@ -1902,7 +1903,7 @@
                       targetId: E,
                     };
                 }, [n, o, E, u, c, _.isTruncated]),
-                f = (0, i.useCallback)(
+                m = (0, i.useCallback)(
                   (u) => {
                     ((D.current.width = u.contentRect.width),
                       (D.current.height = u.contentRect.height));
@@ -1933,7 +1934,7 @@
                       }
                     );
                   }, [n, t, u]);
-                })(d, f, s),
+                })(d, m, s),
                 a().createElement(
                   "div",
                   {
@@ -1949,7 +1950,7 @@
                   a().createElement(
                     L,
                     {
-                      tooltipArgs: m,
+                      tooltipArgs: f,
                       className: r()(
                         S.tooltip,
                         S[`tooltip__justify-${l}`],
@@ -1986,8 +1987,8 @@
           _u = "BonusPerksTooltipApp_header_f97e5",
           Cu = "BonusPerksTooltipApp_title_d4059",
           pu = "BonusPerksTooltipApp_animationContainer_a5625",
-          mu = "BonusPerksTooltipApp_video_fe828",
-          fu = "BonusPerksTooltipApp_divider_f8f51",
+          fu = "BonusPerksTooltipApp_video_fe828",
+          mu = "BonusPerksTooltipApp_divider_f8f51",
           hu = "BonusPerksTooltipApp_divider__top_aad0f",
           vu = "BonusPerksTooltipApp_divider__bottom_de300",
           gu = "BonusPerksTooltipApp_list_a1d98",
@@ -2014,14 +2015,14 @@
               a().createElement(
                 "div",
                 { className: pu },
-                a().createElement("div", { className: r()(fu, hu) }),
+                a().createElement("div", { className: r()(mu, hu) }),
                 a().createElement(p, {
                   loop: !0,
                   autoplay: !0,
                   src: R.videos.animations.advancedHints.bonusPerkUnlock(),
-                  className: mu,
+                  className: fu,
                 }),
-                a().createElement("div", { className: r()(fu, vu) }),
+                a().createElement("div", { className: r()(mu, vu) }),
               ),
               a().createElement(
                 "div",

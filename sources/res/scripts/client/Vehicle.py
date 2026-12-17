@@ -49,6 +49,7 @@ from vehicle_systems.entity_components.battle_abilities_component import BattleA
 from vehicle_systems.components.vehicle_pickup_component import VehiclePickupComponent
 from vehicle_systems.tankStructure import TankPartNames, TankPartIndexes, TankSoundObjectsIndexes
 from vehicle_systems.instant_status_helpers import invokeInstantStatusForVehicle
+from vehicle_systems.components.highlighter import HIGHLIGHT_CUSTOM_ID
 from visual_script.misc import ASPECT
 if typing.TYPE_CHECKING:
     import OwnVehicle
@@ -1349,6 +1350,16 @@ class Vehicle(BigWorld.Entity, BWEntitiyComponentTracker, BattleAbilitiesCompone
             self.appearance.highlighter.highlight(False, forceSimpleEdge)
         return
 
+    def drawEdgeCustomEdge(self, forceSimpleEdge=False):
+        if self.appearance and self.appearance.highlighter:
+            self.appearance.highlighter.highlight(True, forceSimpleEdge, colorIdx=HIGHLIGHT_CUSTOM_ID)
+        return
+
+    def removeEdgeCustomEdge(self, forceSimpleEdge=False):
+        if self.appearance and self.appearance.highlighter:
+            self.appearance.highlighter.highlight(False, forceSimpleEdge, colorIdx=HIGHLIGHT_CUSTOM_ID)
+        return
+
     def addModel(self, model):
         super(Vehicle, self).addModel(model)
         highlighter = self.appearance.highlighter
@@ -1358,6 +1369,9 @@ class Vehicle(BigWorld.Entity, BWEntitiyComponentTracker, BattleAbilitiesCompone
         if highlighter.isOn:
             highlighter.highlight(False)
             highlighter.highlight(True)
+        if highlighter.isCustomOn:
+            highlighter.highlight(False, colorIdx=HIGHLIGHT_CUSTOM_ID)
+            highlighter.highlight(True, colorIdx=HIGHLIGHT_CUSTOM_ID)
         return
 
     def delModel(self, model):
@@ -1366,13 +1380,18 @@ class Vehicle(BigWorld.Entity, BWEntitiyComponentTracker, BattleAbilitiesCompone
             return
         highlighter = self.appearance.highlighter
         hlOn = False
+        hlCustomOn = False
+        hlSimpleEdge = False
         if highlighter:
             hlOn = highlighter.isOn
+            hlCustomOn = highlighter.isCustomOn
             hlSimpleEdge = highlighter.isSimpleEdge
             highlighter.removeHighlight()
         super(Vehicle, self).delModel(model)
         if hlOn:
             highlighter.highlight(True, hlSimpleEdge)
+        if hlCustomOn:
+            highlighter.highlight(True, hlSimpleEdge, colorIdx=HIGHLIGHT_CUSTOM_ID)
         return
 
     def notifyInputKeysDown(self, movementDir, rotationDir, handbrakeFired):
@@ -1487,6 +1506,10 @@ class Vehicle(BigWorld.Entity, BWEntitiyComponentTracker, BattleAbilitiesCompone
         self.__events.onAppearanceComponentsReady()
         return
 
+    def __isHiddenBySniperCamera(self, avatar):
+        inputHandler = getattr(avatar, b'inputHandler', None)
+        return inputHandler is not None and inputHandler.isSniperCamera and avatar.getVehicleAttached() is self
+
     def __onActivateAppearance(self):
         avatar = BigWorld.player()
         vehInfo = avatar.arena.vehicles.get(self.id, None)
@@ -1503,7 +1526,7 @@ class Vehicle(BigWorld.Entity, BWEntitiyComponentTracker, BattleAbilitiesCompone
             if self.isAlive():
                 self.appearance.setupGunMatrixTargets(avatar.gunRotator)
         if not self.appearance.isObserver:
-            self.show(True)
+            self.show(not self.__isHiddenBySniperCamera(avatar))
         self.__setDamageStickers(False)
         if hasattr(self.filter, b'allowStrafeCompensation'):
             self.filter.allowStrafeCompensation = not self.isPlayerVehicle

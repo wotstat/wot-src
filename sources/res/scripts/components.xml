@@ -17,6 +17,8 @@
 		<ArenaRiggedBattleComponent></ArenaRiggedBattleComponent>
 		<ArenaPBHComponent></ArenaPBHComponent>
 		<AccountPBHComponent></AccountPBHComponent>
+		<BattleAchievementsComponent></BattleAchievementsComponent>
+		<AccountBattleAchievementsComponent></AccountBattleAchievementsComponent>
 	</StaticComponents>
 	<DynamicComponents>
 		<OwnVehicle></OwnVehicle>
@@ -51,6 +53,8 @@
 		<LiveTagsInfoComponent></LiveTagsInfoComponent>
 		<ArenaCommendationsMessageController></ArenaCommendationsMessageController>
 		<AvatarCommendations></AvatarCommendations>
+		<ArenaAchievementsComponent></ArenaAchievementsComponent>
+		<VehicleAchievementsComponent></VehicleAchievementsComponent>
 		<VehicleCircle></VehicleCircle>
 		<VehicleRadarDetection></VehicleRadarDetection>
 		<IlluminationFlareDetection></IlluminationFlareDetection>
@@ -114,6 +118,8 @@
 		<StationaryReloadController></StationaryReloadController>
 		<LowChargeShotController></LowChargeShotController>
 		<LowChargeShotPublicController></LowChargeShotPublicController>
+		<MobilityRammingController></MobilityRammingController>
+		<MobilityRammingMark></MobilityRammingMark>
 		<NetworkReplicationPointComponent></NetworkReplicationPointComponent>
 		<NetworkVehicleHierarchy></NetworkVehicleHierarchy>
 		<ChargeShotComponent></ChargeShotComponent>
@@ -128,11 +134,14 @@
 		<StagedJetBoostersController></StagedJetBoostersController>
 		<PropellantGunController></PropellantGunController>
 		<WheeledDashController></WheeledDashController>
+		<ReplaceableStacksController></ReplaceableStacksController>
 		<SightPointerComponent></SightPointerComponent>
+		<MenacingGazeController></MenacingGazeController>
 		<AuxiliaryRocketLauncherComponent></AuxiliaryRocketLauncherComponent>
 		<ShellParamsSwitcherController></ShellParamsSwitcherController>
 		<ShellCalibrationController></ShellCalibrationController>
 		<BustleFeedController></BustleFeedController>
 		<SpecBoostModeComponent></SpecBoostModeComponent>
+		<SelfHPRecoveryController></SelfHPRecoveryController>
 	</DynamicComponents>
 </root>

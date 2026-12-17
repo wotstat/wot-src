@@ -1,22 +1,22 @@
 import { r as e } from "./rolldown-runtime.js";
-import { Ft as a, Vt as _, ft as i } from "./lib.js";
+import { Gt as a, pt as _, zt as i } from "./lib.js";
 var r = "PurchaseButton_46cf53f3",
   o = "PurchaseButton_image_9f3db31f",
   s = "PurchaseButton_textBlock_97a7dc7d",
   t = "PurchaseButton_text_6d4bbfc",
   u = "PurchaseButton_icon_4fb4c378",
-  n = e(i());
-function l({ text: e, image: i, sounds: l, icon: c, onClick: g, className: b }) {
+  n = e(_());
+function l({ text: e, image: _, sounds: l, icon: c, onClick: g, className: p }) {
   return (0, n.jsxs)("div", {
-    className: _(r, b),
+    className: a(r, p),
     onClick: () => {
-      (a.click(), a.sound(l.purchaseClick), g());
+      (i.click(), i.sound(l.purchaseClick), g());
     },
     onMouseEnter: () => {
-      a.sound(l.purchaseHover);
+      i.sound(l.purchaseHover);
     },
     children: [
-      (0, n.jsx)("div", { className: o, style: { backgroundImage: `url(${i})` } }),
+      (0, n.jsx)("div", { className: o, style: { backgroundImage: `url(${_})` } }),
       (0, n.jsxs)("div", {
         className: s,
         children: [

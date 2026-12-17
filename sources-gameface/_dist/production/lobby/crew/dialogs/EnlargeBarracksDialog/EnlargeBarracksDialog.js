@@ -2599,7 +2599,7 @@
                   }
               }),
               (this.allowOnlyNumbers = (e) => {
-                e.which in Me || e.preventDefault();
+                (e.which >= Me.ZERO && e.which <= Me.NINE) || e.preventDefault();
               }),
               (this.increment = () => {
                 const e = Math.min(

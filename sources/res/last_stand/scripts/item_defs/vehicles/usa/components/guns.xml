@@ -10,6 +10,11 @@
 		<_120mm_Gun_M58_LS_BOT_v2>6000</_120mm_Gun_M58_LS_BOT_v2>
 		<_105mm_Gun_T5E1_32_LS_PLAYER>6512</_105mm_Gun_T5E1_32_LS_PLAYER>
 		<_90mm_AT_Gun_M3T_LS_BOT>6001</_90mm_AT_Gun_M3T_LS_BOT>
+		<_152mm_Gun_Launcher_M81_A116_XM551_LS_BOT>6002</_152mm_Gun_Launcher_M81_A116_XM551_LS_BOT>
+		<_105mm_Gun_M68_A120_M48A5_LS_BOT>6003</_105mm_Gun_M68_A120_M48A5_LS_BOT>
+		<_105mm_L7A3_P_A152_M47_Patton_Improved_LS_BOT>6004</_105mm_L7A3_P_A152_M47_Patton_Improved_LS_BOT>
+		<_120mm_Gun_T123E8_A182_T803_LS_BOT>6005</_120mm_Gun_T123E8_A182_T803_LS_BOT>
+		<_105mm_Gun_T5E1M2_A63_M46_Patton_LS_PLAYER>6006</_105mm_Gun_T5E1M2_A63_M46_Patton_LS_PLAYER>
 	</ids>
 	<shared>
 		<_152mm_Gun_Launcher_M81_LS_BOT>
@@ -52,14 +57,14 @@
 					<speed>683</speed>
 					<gravity>9.81</gravity>
 					<maxDistance>720</maxDistance>
-					<piercingPower>85 85</piercingPower>
+					<piercingPower>285 285</piercingPower>
 				</_152mm_HE_XM657E2_LS_BOT>
 				<_152mm_HEAT_XM409_LS_BOT>
 					<defaultPortion>0.00</defaultPortion>
 					<speed>683</speed>
 					<gravity>9.81</gravity>
 					<maxDistance>720</maxDistance>
-					<piercingPower>201 201</piercingPower>
+					<piercingPower>301 301</piercingPower>
 				</_152mm_HEAT_XM409_LS_BOT>
 			</shots>
 		</_152mm_Gun_Launcher_M81_LS_BOT>
@@ -513,5 +518,295 @@
 				</_90mm_HE_M71_A130_Super_Hellcat_LS_BOT>
 			</shots>
 		</_90mm_AT_Gun_M3T_LS_BOT>
+		<_152mm_Gun_Launcher_M81_A116_XM551_LS_BOT>
+			<userString>#usa_vehicles:_152mm_Gun_Launcher_M81</userString>
+			<tags></tags>
+			<level>10</level>
+			<price>230000</price>
+			<notInShop>true</notInShop>
+			<impulse>0.68</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>0.14</amplitude>
+				<recoilEffect>huge</recoilEffect>
+			</recoil>
+			<effects>shot_huge</effects>
+			<reloadEffect>reload155_170</reloadEffect>
+			<pitchLimits>
+				<minPitch>0.0 -20.0 1.0 -20.0</minPitch>
+				<maxPitch>0.0 10.0 1.0 10.0</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>20</rotationSpeed>
+			<reloadTime>20</reloadTime>
+			<maxAmmo>20</maxAmmo>
+			<aimingTime>5.0</aimingTime>
+			<weight>510</weight>
+			<maxHealth>230</maxHealth>
+			<maxRegenHealth>115</maxRegenHealth>
+			<repairCost>11</repairCost>
+			<invisibilityFactorAtShot>0.15</invisibilityFactorAtShot>
+			<shotDispersionRadius>0.5</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>0.44</turretRotation>
+				<afterShot>6.0</afterShot>
+				<whileGunDamaged>2.0</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_152mm_HEAT_XM409_A116_XM551_LS_BOT>
+					<defaultPortion>0.5</defaultPortion>
+					<speed>683</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>164 164</piercingPower>
+				</_152mm_HEAT_XM409_A116_XM551_LS_BOT>
+				<_152mm_HEAT_XM409E1_A116_XM551_LS_BOT>
+					<defaultPortion>0.0</defaultPortion>
+					<speed>732</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>220 220</piercingPower>
+				</_152mm_HEAT_XM409E1_A116_XM551_LS_BOT>
+				<_152mm_HE_XM657E2_A116_XM551_LS_BOT>
+					<defaultPortion>0.5</defaultPortion>
+					<speed>683</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>76 76</piercingPower>
+				</_152mm_HE_XM657E2_A116_XM551_LS_BOT>
+			</shots>
+		</_152mm_Gun_Launcher_M81_A116_XM551_LS_BOT>
+		<_105mm_Gun_M68_A120_M48A5_LS_BOT>
+			<userString>#usa_vehicles:_105mm_Gun_M68</userString>
+			<tags></tags>
+			<level>10</level>
+			<price>325000</price>
+			<notInShop>true</notInShop>
+			<impulse>0.48</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>0.24</amplitude>
+				<recoilEffect>main</recoilEffect>
+			</recoil>
+			<effects>shot_large_mb</effects>
+			<reloadEffect>reload85_107</reloadEffect>
+			<pitchLimits>
+				<minPitch>0.0 -19.0 1.0 -19.0</minPitch>
+				<maxPitch>0.0 9.0 1.0 9.0</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>35.0</rotationSpeed>
+			<reloadTime>8.57142857142857</reloadTime>
+			<maxAmmo>57</maxAmmo>
+			<aimingTime>2.28571428571429</aimingTime>
+			<weight>2850</weight>
+			<maxHealth>208</maxHealth>
+			<maxRegenHealth>104</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<invisibilityFactorAtShot>0.1</invisibilityFactorAtShot>
+			<shotDispersionRadius>0.422857142857143</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>0.05</turretRotation>
+				<afterShot>4.0</afterShot>
+				<whileGunDamaged>2.0</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_105mm_APDS_M392_M48A5_A120_M48A5_LS_BOT>
+					<defaultPortion>0.95</defaultPortion>
+					<speed>1478</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>268 258</piercingPower>
+				</_105mm_APDS_M392_M48A5_A120_M48A5_LS_BOT>
+				<_105mm_HEAT_T384E4_M48A5_A120_M48A5_LS_BOT>
+					<defaultPortion>0.0</defaultPortion>
+					<speed>1173</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>330 330</piercingPower>
+				</_105mm_HEAT_T384E4_M48A5_A120_M48A5_LS_BOT>
+				<_105mm_HEP_M393_M48A5_A120_M48A5_LS_BOT>
+					<defaultPortion>0.05</defaultPortion>
+					<speed>1173</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>53 53</piercingPower>
+				</_105mm_HEP_M393_M48A5_A120_M48A5_LS_BOT>
+			</shots>
+		</_105mm_Gun_M68_A120_M48A5_LS_BOT>
+		<_105mm_L7A3_P_A152_M47_Patton_Improved_LS_BOT>
+			<userString>#usa_vehicles:_105mm_L7A3_P</userString>
+			<tags></tags>
+			<level>10</level>
+			<price>290000</price>
+			<notInShop>true</notInShop>
+			<impulse>0.48</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>0.24</amplitude>
+				<recoilEffect>main</recoilEffect>
+			</recoil>
+			<effects>shot_large</effects>
+			<reloadEffect>reload85_107</reloadEffect>
+			<pitchLimits>
+				<minPitch>0.0 -20.0 1.0 -20.0</minPitch>
+				<maxPitch>0.0 10.0 1.0 10.0</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>35.0</rotationSpeed>
+			<reloadTime>7.5</reloadTime>
+			<maxAmmo>72</maxAmmo>
+			<aimingTime>2.28571428571429</aimingTime>
+			<weight>1282</weight>
+			<maxHealth>208</maxHealth>
+			<maxRegenHealth>104</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<invisibilityFactorAtShot>0.1</invisibilityFactorAtShot>
+			<shotDispersionRadius>0.422857142857143</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>0.05</turretRotation>
+				<afterShot>4.0</afterShot>
+				<whileGunDamaged>2.0</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_105mm_M392_AP_A152_M47_Patton_Improved_LS_BOT>
+					<defaultPortion>0.9</defaultPortion>
+					<speed>1080</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>230 220</piercingPower>
+				</_105mm_M392_AP_A152_M47_Patton_Improved_LS_BOT>
+				<_105mm_M456_HEAT_A152_M47_Patton_Improved_LS_BOT>
+					<defaultPortion>0.0</defaultPortion>
+					<speed>1073</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>300 300</piercingPower>
+				</_105mm_M456_HEAT_A152_M47_Patton_Improved_LS_BOT>
+				<_105mm_HE_M11_A152_M47_Patton_Improved_LS_BOT>
+					<defaultPortion>0.1</defaultPortion>
+					<speed>945</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>53 53</piercingPower>
+				</_105mm_HE_M11_A152_M47_Patton_Improved_LS_BOT>
+			</shots>
+		</_105mm_L7A3_P_A152_M47_Patton_Improved_LS_BOT>
+		<_120mm_Gun_T123E8_A182_T803_LS_BOT>
+			<userString>#usa_vehicles:_120mm_Gun_T123E8</userString>
+			<tags></tags>
+			<level>11</level>
+			<price>500000</price>
+			<notInShop>true</notInShop>
+			<impulse>0.68</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>0.19</amplitude>
+				<recoilEffect>large</recoilEffect>
+			</recoil>
+			<effects>shot_large</effects>
+			<reloadEffect>reload115_152</reloadEffect>
+			<pitchLimits>
+				<minPitch>0.0 -15.0 1.0 -15.0</minPitch>
+				<maxPitch>0.0 11.0 1.0 11.0</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>26.25</rotationSpeed>
+			<reloadTime>10.9</reloadTime>
+			<maxAmmo>22</maxAmmo>
+			<aimingTime>2.6</aimingTime>
+			<weight>3200</weight>
+			<maxHealth>240</maxHealth>
+			<maxRegenHealth>120</maxRegenHealth>
+			<repairCost>11</repairCost>
+			<invisibilityFactorAtShot>0.1</invisibilityFactorAtShot>
+			<shotDispersionRadius>0.4</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>0.08</turretRotation>
+				<afterShot>4.0</afterShot>
+				<whileGunDamaged>2.0</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_120mm_AP_T117E8_A182_T803_LS_BOT>
+					<defaultPortion>0.9</defaultPortion>
+					<speed>1100</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>262 242</piercingPower>
+				</_120mm_AP_T117E8_A182_T803_LS_BOT>
+				<_120mm_HEAT_T153E18_A182_T803_LS_BOT>
+					<defaultPortion>0.0</defaultPortion>
+					<speed>1100</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>340 340</piercingPower>
+				</_120mm_HEAT_T153E18_A182_T803_LS_BOT>
+				<_120mm_HE_T15E8_A182_T803_LS_BOT>
+					<defaultPortion>0.1</defaultPortion>
+					<speed>1100</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>60 60</piercingPower>
+				</_120mm_HE_T15E8_A182_T803_LS_BOT>
+			</shots>
+		</_120mm_Gun_T123E8_A182_T803_LS_BOT>
+		<_105mm_Gun_T5E1M2_A63_M46_Patton_LS_PLAYER>
+			<userString>#usa_vehicles:_105mm_Gun_T5E1M2</userString>
+			<tags></tags>
+			<level>9</level>
+			<price>219000</price>
+			<notInShop>true</notInShop>
+			<impulse>0.48</impulse>
+			<recoil>
+				<lodDist>MEDIUM</lodDist>
+				<amplitude>0.24</amplitude>
+				<recoilEffect>main</recoilEffect>
+			</recoil>
+			<effects>shot_large_mb</effects>
+			<reloadEffect>reload85_107</reloadEffect>
+			<pitchLimits>
+				<minPitch>0.0 -20.0 1.0 -20.0</minPitch>
+				<maxPitch>0.0 10.0 1.0 10.0</maxPitch>
+			</pitchLimits>
+			<turretYawLimits>-180 180</turretYawLimits>
+			<rotationSpeed>35.0</rotationSpeed>
+			<reloadTime>8.8</reloadTime>
+			<maxAmmo>46</maxAmmo>
+			<aimingTime>2.28571428571429</aimingTime>
+			<weight>2400</weight>
+			<maxHealth>194</maxHealth>
+			<maxRegenHealth>97</maxRegenHealth>
+			<repairCost>8</repairCost>
+			<invisibilityFactorAtShot>0.1</invisibilityFactorAtShot>
+			<shotDispersionRadius>0.422857142857143</shotDispersionRadius>
+			<shotDispersionFactors>
+				<turretRotation>0.05</turretRotation>
+				<afterShot>4.0</afterShot>
+				<whileGunDamaged>2.0</whileGunDamaged>
+			</shotDispersionFactors>
+			<shots>
+				<_105mm_AP_T32M2_A63_M46_Patton_LS_PLAYER>
+					<defaultPortion>0.9</defaultPortion>
+					<speed>945</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>231 206</piercingPower>
+				</_105mm_AP_T32M2_A63_M46_Patton_LS_PLAYER>
+				<_105mm_APCR_T29E3M2_A63_M46_Patton_LS_PLAYER>
+					<defaultPortion>0.0</defaultPortion>
+					<speed>1181</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>265 221</piercingPower>
+				</_105mm_APCR_T29E3M2_A63_M46_Patton_LS_PLAYER>
+				<_105mm_HE_M11A2_A63_M46_Patton_LS_PLAYER>
+					<defaultPortion>0.1</defaultPortion>
+					<speed>945</speed>
+					<gravity>9.81</gravity>
+					<maxDistance>720</maxDistance>
+					<piercingPower>53 53</piercingPower>
+				</_105mm_HE_M11A2_A63_M46_Patton_LS_PLAYER>
+			</shots>
+		</_105mm_Gun_T5E1M2_A63_M46_Patton_LS_PLAYER>
 	</shared>
 </root>

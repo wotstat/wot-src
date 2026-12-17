@@ -126,6 +126,38 @@
   font-size: 22rem;
 } /* stylelint-disable selector-no-qualifying-type */
 /* stylelint-disable selector-no-qualifying-type */
+.DefaultReward_1679266a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 1;
+}
+
+.DefaultReward_name_9915040a {
+  color: rgba(var(--color-general-primary-rgb), 0.9);
+  font-size: 22rem;
+  font-weight: 500;
+  line-height: 26rem;
+}
+.mediaLarge .DefaultReward_name_9915040a {
+  font-size: 28rem;
+}
+.mediaExtraLarge .DefaultReward_name_9915040a {
+  font-size: 30rem;
+}
+
+.DefaultReward_label_7e8d7400 {
+  margin-top: 5rem;
+  color: rgba(238, 237, 233, 0.5);
+  font-size: 18rem;
+  font-weight: 400;
+  line-height: 115%;
+}
+.mediaLarge .DefaultReward_label_7e8d7400 {
+  margin-top: 10rem;
+  font-size: 22rem;
+} /* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable selector-no-qualifying-type */
 .ImprovedEquipment_4bafe1ca {
   display: flex;
   flex-direction: column;
@@ -154,6 +186,41 @@
   line-height: 115%;
 }
 .mediaLarge .ImprovedEquipment_label_a7a4323c {
+  margin-top: 10rem;
+  font-size: 22rem;
+} /* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable selector-no-qualifying-type */
+.PremiumDescription_941c8171 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  z-index: 1;
+}
+
+.PremiumDescription_title_6ebd475c {
+  color: rgba(254, 204, 136, 0.9);
+  font-size: 22rem;
+  font-weight: 500;
+  line-height: 26rem;
+}
+.mediaLarge .PremiumDescription_title_6ebd475c {
+  font-size: 28rem;
+}
+.mediaExtraLarge .PremiumDescription_title_6ebd475c {
+  font-size: 30rem;
+}
+.PremiumDescription_title_6ebd475c {
+  text-shadow: 0 1rem 7rem rgba(0, 0, 0, 0.3);
+}
+
+.PremiumDescription_description_c89184d2 {
+  margin-top: 5rem;
+  color: rgba(238, 237, 233, 0.5);
+  font-size: 18rem;
+  font-weight: 400;
+  line-height: 115%;
+}
+.mediaLarge .PremiumDescription_description_c89184d2 {
   margin-top: 10rem;
   font-size: 22rem;
 } /* stylelint-disable selector-no-qualifying-type */
@@ -432,37 +499,6 @@
 }
 .mediaExtraLarge .ConditionItem_multiline_6e29776a {
   height: 90rem;
-} /* stylelint-disable selector-no-qualifying-type */
-/* stylelint-disable selector-no-qualifying-type */
-.OrSeparator_6a9b8792 {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin: 15rem 0;
-  color: rgb(236, 202, 157);
-  font-size: 18rem;
-  font-weight: 600;
-  line-height: 20rem;
-}
-.mediaLarge .OrSeparator_6a9b8792 {
-  margin: 20rem 0;
-}
-.mediaExtraLarge .OrSeparator_6a9b8792 {
-  margin: 25rem 0;
-  font-size: 22rem;
-}
-
-.OrSeparator_separatorArrow_99267c4f {
-  width: 16rem;
-  height: 16rem;
-  margin-left: 4rem;
-  background: url(R.images.gui.maps.icons.userMissions.challenges.icons.arrow) no-repeat
-    center/contain;
-}
-.OrSeparator_separatorArrow__rotate_d7353f8f {
-  margin-left: 0;
-  margin-right: 4rem;
-  transform: rotate(180deg);
 } /* stylelint-disable selector-no-qualifying-type */
 /* stylelint-disable selector-no-qualifying-type */
 .ConditionsList_77f64f73 {
@@ -1399,15 +1435,11 @@
   opacity: 0.7;
 }
 
-.Info_attemptsIcon_cc763bd9 {
+.Info_attemptsIcon_4580b956 {
   width: 24rem;
   height: 24rem;
   margin-left: 4rem;
-  background: url("R.images.gui.maps.icons.userMissions.hub.challenge.shield") no-repeat
-    center/contain;
-}
-.Info_attempts__disabled_e68e1244 .Info_attemptsIcon_cc763bd9 {
-  background-image: url("R.images.gui.maps.icons.userMissions.hub.challenge.shield_disabled");
+  background: no-repeat center/contain;
 }
 
 .Info_completed_5702881a {
@@ -1582,14 +1614,13 @@
   width: 66rem;
   height: 40rem;
 }
-.Header_complexityIcon__hard_4a94b878 {
-  background-image: url("R.images.gui.maps.icons.userMissions.hub.challenge.complexity.hard");
+.Header_complexityIcon__custom_71218629 {
+  width: 32rem;
+  height: 32rem;
 }
-.Header_complexityIcon__medium_c8f36b2a {
-  background-image: url("R.images.gui.maps.icons.userMissions.hub.challenge.complexity.medium");
-}
-.Header_complexityIcon__easy_1d4962ab {
-  background-image: url("R.images.gui.maps.icons.userMissions.hub.challenge.complexity.easy");
+.mediaLarge .Header_complexityIcon__custom_71218629 {
+  width: 40rem;
+  height: 40rem;
 } /* stylelint-disable selector-no-qualifying-type */
 /* stylelint-disable selector-no-qualifying-type */
 .Complexity_card__selected_cd2a2f69 {
@@ -1638,33 +1669,22 @@
   align-items: center;
 }
 
-.ProgressInfo_shieldIcon_55d5061d {
+.ProgressInfo_shieldIcon_c22d095 {
   width: 48rem;
   height: 48rem;
-  background: url(R.images.gui.maps.icons.userMissions.challenges.icons.shields.shield_s) no-repeat
-    center/contain;
+  background: no-repeat center/contain;
 }
-.mediaLarge .ProgressInfo_shieldIcon_55d5061d {
+.mediaLarge .ProgressInfo_shieldIcon_c22d095 {
   width: 64rem;
   height: 64rem;
-  background-image: url(R.images.gui.maps.icons.userMissions.challenges.icons.shields.shield_m);
 }
-.mediaExtraLarge .ProgressInfo_shieldIcon_55d5061d {
+.mediaExtraLarge .ProgressInfo_shieldIcon_c22d095 {
   width: 80rem;
   height: 80rem;
-  background-image: url(R.images.gui.maps.icons.userMissions.challenges.icons.shields.shield_l);
 }
-.ProgressInfo_shieldIcon__fault_f4da6e67 {
-  background: url(R.images.gui.maps.icons.userMissions.challenges.icons.shields.loseShield_s)
-    no-repeat center/contain;
+.ProgressInfo_shieldIcon__fault_60b51f80 {
   filter: brightness(0.7);
   opacity: 0.5;
-}
-.mediaMedium .ProgressInfo_shieldIcon__fault_f4da6e67 {
-  background-image: url(R.images.gui.maps.icons.userMissions.challenges.icons.shields.loseShield_m);
-}
-.mediaExtraLarge .ProgressInfo_shieldIcon__fault_f4da6e67 {
-  background-image: url(R.images.gui.maps.icons.userMissions.challenges.icons.shields.loseShield_l);
 }
 
 .ProgressInfo_dashIcon_fe02568c {
@@ -2238,6 +2258,15 @@
   letter-spacing: 0.6rem;
 } /* stylelint-disable selector-no-qualifying-type */
 /* stylelint-disable selector-no-qualifying-type */
+.ChallengeMissions_background_10aa5f54,
+.ChallengeMissions_image_35f48402 {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+}
+
 .ChallengeMissions_f1737fb7 {
   display: flex;
   width: 100%;
@@ -2246,9 +2275,13 @@
   position: relative;
 }
 
-.ChallengeMissions_background_d02d89f3 {
-  position: absolute;
+.ChallengeMissions_background_10aa5f54 {
+  background-color: #24232d;
   z-index: -1;
+}
+
+.ChallengeMissions_image_35f48402 {
+  background: no-repeat center/contain;
 }
 
 .ChallengeMissions_empty_6a671d3b {

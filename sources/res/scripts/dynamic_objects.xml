@@ -390,7 +390,6 @@
 	</lootCorpse>
 	<TrapPoint>
 		<vehicleEffect>
-			<path_fwd>particles/Environment/Battle_Royal/Trap_Area/br_trapdamage.eff</path_fwd>
 			<path>particles/Environment/Battle_Royal/Trap_Area/br_trapdamage.eff</path>
 			<rate>10.0</rate>
 			<offset>0.0 0.0 0.0</offset>
@@ -399,7 +398,6 @@
 	<RepairPoint>
 		<enemy>
 			<effect>
-				<path_fwd>particles/Environment/Battle_Royal/RepairArea_2/br_repairarea_2_enemy.seq</path_fwd>
 				<path>particles/Environment/Battle_Royal/RepairArea_2/br_repairarea_2_enemy.seq</path>
 				<rate>10.0</rate>
 				<scaleRatio>1.5</scaleRatio>
@@ -408,7 +406,6 @@
 		</enemy>
 		<ally>
 			<effect>
-				<path_fwd>particles/Environment/Battle_Royal/RepairArea_2/br_repairarea_2_friendly.seq</path_fwd>
 				<path>particles/Environment/Battle_Royal/RepairArea_2/br_repairarea_2_friendly.seq</path>
 				<rate>10.0</rate>
 				<scaleRatio>1.5</scaleRatio>
@@ -419,7 +416,6 @@
 	<VehicleUpgrade>
 		<effect>
 			<path>particles/Environment/Battle_Royal/Vehicle_Upgrade/br_module_change.eff</path>
-			<path_fwd>particles/Environment/Battle_Royal/Vehicle_Upgrade/br_module_change.eff</path_fwd>
 			<rate>10.0</rate>
 			<offset>0.0 0.0 0.0</offset>
 		</effect>
@@ -433,7 +429,6 @@
 	<KamikazeActivated>
 		<effect>
 			<path>particles/Environment/Battle_Royal/Kamikadze/br_kamikadze_glow.ssm</path>
-			<path_fwd>particles/Environment/Battle_Royal/Kamikadze/br_kamikadze_glow.ssm</path_fwd>
 			<rate>10.0</rate>
 			<offset>0.0 0.0 0.0</offset>
 		</effect>
@@ -441,7 +436,6 @@
 	<BotDeliveryArea>
 		<enemy>
 			<effect>
-				<path_fwd>particles/Environment/Battle_Royal/Bot_delivery_area/br_bot_delivery_area_enemy.seq</path_fwd>
 				<path>particles/Environment/Battle_Royal/Bot_delivery_area/br_bot_delivery_area_enemy.seq</path>
 				<rate>10.0</rate>
 				<offset>0.0 0.0 0.0</offset>
@@ -449,7 +443,6 @@
 		</enemy>
 		<ally>
 			<effect>
-				<path_fwd>particles/Environment/Battle_Royal/Bot_delivery_area/br_bot_delivery_area_friendly.seq</path_fwd>
 				<path>particles/Environment/Battle_Royal/Bot_delivery_area/br_bot_delivery_area_friendly.seq</path>
 				<rate>10.0</rate>
 				<offset>0.0 0.0 0.0</offset>
@@ -459,7 +452,6 @@
 	<BotDeliveryEffect>
 		<enemy>
 			<effect>
-				<path_fwd>particles/Environment/Battle_Royal/Kamikadze/br_kamikadze_drop.seq</path_fwd>
 				<path>particles/Environment/Battle_Royal/Kamikadze/br_kamikadze_drop.seq</path>
 				<rate>10.0</rate>
 				<offset>0.0 0.0 0.0</offset>
@@ -467,7 +459,6 @@
 		</enemy>
 		<ally>
 			<effect>
-				<path_fwd>particles/Environment/Battle_Royal/Kamikadze/br_kamikadze_drop.seq</path_fwd>
 				<path>particles/Environment/Battle_Royal/Kamikadze/br_kamikadze_drop.seq</path>
 				<rate>10.0</rate>
 				<offset>0.0 0.0 0.0</offset>
@@ -477,7 +468,6 @@
 	<BotClingDeliveryEffect>
 		<enemy>
 			<effect>
-				<path_fwd>particles/Environment/Battle_Royal/Clingebot/br_clingebot_drop.seq</path_fwd>
 				<path>particles/Environment/Battle_Royal/Clingebot/br_clingebot_drop.seq</path>
 				<rate>10.0</rate>
 				<offset>0.0 0.0 0.0</offset>
@@ -485,7 +475,6 @@
 		</enemy>
 		<ally>
 			<effect>
-				<path_fwd>particles/Environment/Battle_Royal/Clingebot/br_clingebot_drop.seq</path_fwd>
 				<path>particles/Environment/Battle_Royal/Clingebot/br_clingebot_drop.seq</path>
 				<rate>10.0</rate>
 				<offset>0.0 0.0 0.0</offset>
@@ -494,7 +483,6 @@
 	</BotClingDeliveryEffect>
 	<minesPlantEffect>
 		<effect>
-			<path_fwd>particles/Environment/Battle_Royal/Minefield/mines_plant.seq</path_fwd>
 			<path>particles/Environment/Battle_Royal/Minefield/mines_plant.seq</path>
 		</effect>
 	</minesPlantEffect>
@@ -552,13 +540,11 @@
 	<minesIdleEffect>
 		<ally>
 			<effect>
-				<path_fwd>particles/Environment/Battle_Royal/Minefield/mines_idle_friendly.seq</path_fwd>
 				<path>particles/Environment/Battle_Royal/Minefield/mines_idle_friendly.seq</path>
 			</effect>
 		</ally>
 		<enemy>
 			<effect>
-				<path_fwd>particles/Environment/Battle_Royal/Minefield/mines_idle_enemy.seq</path_fwd>
 				<path>particles/Environment/Battle_Royal/Minefield/mines_idle_enemy.seq</path>
 			</effect>
 		</enemy>
@@ -566,13 +552,11 @@
 	<epicMinesIdleEffect>
 		<ally>
 			<effect>
-				<path_fwd>particles/Environment/Battle_Royal/Minefield/mines_allies.seq</path_fwd>
 				<path>particles/Environment/Battle_Royal/Minefield/mines_allies.seq</path>
 			</effect>
 		</ally>
 		<enemy>
 			<effect>
-				<path_fwd>particles/Environment/Battle_Royal/Minefield/mines_enemy.seq</path_fwd>
 				<path>particles/Environment/Battle_Royal/Minefield/mines_enemy.seq</path>
 			</effect>
 		</enemy>
@@ -701,19 +685,16 @@
 	</epicMinesBlowUpEffect>
 	<minesDestroyEffect>
 		<effect>
-			<path_fwd>particles/Environment/Battle_Royal/Minefield/mines_destroy.seq</path_fwd>
 			<path>particles/Environment/Battle_Royal/Minefield/mines_destroy.seq</path>
 		</effect>
 	</minesDestroyEffect>
 	<berserkerHullEffect>
 		<effect>
-			<path_fwd>particles/Environment/Battle_Royal/Berserk/br_berserk_hull.ssm</path_fwd>
 			<path>particles/Environment/Battle_Royal/Berserk/br_berserk_hull.ssm</path>
 		</effect>
 	</berserkerHullEffect>
 	<berserkerTurretEffect>
 		<effect>
-			<path_fwd>particles/Environment/Battle_Royal/Berserk/br_berserk_turret.ssm</path_fwd>
 			<path>particles/Environment/Battle_Royal/Berserk/br_berserk_turret.ssm</path>
 		</effect>
 	</berserkerTurretEffect>
@@ -851,16 +832,6 @@
 		</visualsPath>
 		<areaSize>5.5 9</areaSize>
 		<colors>
-			<forward>
-				<own>
-					<notConfirmed>0xffffa44f</notConfirmed>
-					<confirmed>0xa1cfa44f</confirmed>
-				</own>
-				<ally>
-					<notConfirmed>0xffc7c7c7</notConfirmed>
-					<confirmed>0xa1c7c7c7</confirmed>
-				</ally>
-			</forward>
 			<deferred>
 				<own>
 					<notConfirmed>0xffff6400</notConfirmed>

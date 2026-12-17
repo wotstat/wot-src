@@ -1004,17 +1004,13 @@
 						<armor_9>40</armor_9>
 						<gun>35</gun>
 					</armor>
-					<reloadTime>20.0</reloadTime>
+					<reloadTime>8.0</reloadTime>
 					<invisibilityFactorAtShot>0.238</invisibilityFactorAtShot>
 					<shotDispersionFactors>
 						<turretRotation>0.12</turretRotation>
 						<afterShot>4</afterShot>
 						<whileGunDamaged>2.0</whileGunDamaged>
 					</shotDispersionFactors>
-					<clip>
-						<count>5</count>
-						<rate>50.0</rate>
-					</clip>
 					<aimingTime>2.11</aimingTime>
 					<shotDispersionRadius>0.33</shotDispersionRadius>
 					<models>

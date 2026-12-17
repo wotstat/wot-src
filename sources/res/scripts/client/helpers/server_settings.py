@@ -643,6 +643,8 @@ class SeniorityAwardsConfig(typing.NamedTuple(b'SeniorityAwardsConfig', (
  (
   b'reminders', list),
  (
+  b'notificationStart', int),
+ (
   b'clockOnNotification', int),
  (
   b'showRewardNotification', bool),
@@ -667,7 +669,7 @@ class SeniorityAwardsConfig(typing.NamedTuple(b'SeniorityAwardsConfig', (
     __slots__ = ()
 
     def __new__(cls, **kwargs):
-        defaults = dict(enabled=False, active=False, endTime=0, reminders=[], clockOnNotification=0, showRewardNotification=False, eventPrefix=b'', receivedRewardsToken=b'', rewardEligibilityToken=b'', claimRewardToken=b'', claimVehicleRewardTokenPattern=b'', vehicleSelectionTokenPattern=b'', rewardQuestsPrefix=b'', categories={}, vehicleSelectionQuestPattern=b'')
+        defaults = dict(enabled=False, active=False, endTime=0, reminders=[], notificationStart=0, clockOnNotification=0, showRewardNotification=False, eventPrefix=b'', receivedRewardsToken=b'', rewardEligibilityToken=b'', claimRewardToken=b'', claimVehicleRewardTokenPattern=b'', vehicleSelectionTokenPattern=b'', rewardQuestsPrefix=b'', categories={}, vehicleSelectionQuestPattern=b'')
         defaults.update(kwargs)
         return super(SeniorityAwardsConfig, cls).__new__(cls, **defaults)
 
@@ -718,7 +720,7 @@ class LootBoxesTooltipConfig(namedtuple(b'LootBoxesTooltipConfig', (b'boxes',)))
         return self._replace(**{b'boxes': data})
 
 
-_crystalRewardInfo = namedtuple(b'_crystalRewardInfo', b'level, arenaType, winTop3, loseTop3, winTop10, loseTop10, topLength, firstTopLength')
+_crystalRewardInfo = namedtuple(b'_crystalRewardInfo', b'level, arenaType, winTop3, loseTop3, winTop10, loseTop10, topLength, firstTopLength, vehTypeCompDescr')
 
 class _crystalRewardConfigSection(namedtuple(b'_crystalRewardConfigSection', (b'level', b'vehicle'))):
     __slots__ = ()
@@ -751,15 +753,28 @@ class _crystalRewardsConfig(namedtuple(b'_crystalRewardsConfig', (b'limits', b'r
 
         return False
 
-    def getRewardInfoData(self):
+    def getLevelsRewardInfoData(self):
         results = []
         for level, rewardData in viewitems(self.rewards.level):
             for arenaBonusType, scoreData in viewitems(rewardData):
-                topWinRewards = listvalues(scoreData[True])
-                winTop3 = max(topWinRewards)
-                results.append(_crystalRewardInfo(level, arenaBonusType, winTop3=winTop3, loseTop3=max(viewvalues(scoreData[False])), winTop10=min(viewvalues(scoreData[True])), loseTop10=min(viewvalues(scoreData[False])), topLength=len(scoreData[True]), firstTopLength=topWinRewards.count(winTop3)))
+                results.append(self.__makeRewardInfo(level, arenaBonusType, scoreData))
 
         return results
+
+    def getVehiclesRewardInfoData(self):
+        results = []
+        for vehTypeCompDescr, rewardData in viewitems(self.rewards.vehicle):
+            level = vehicles.getVehicleType(vehTypeCompDescr).level
+            for arenaBonusType, scoreData in viewitems(rewardData):
+                results.append(self.__makeRewardInfo(level, arenaBonusType, scoreData, vehTypeCompDescr=vehTypeCompDescr))
+
+        return results
+
+    @staticmethod
+    def __makeRewardInfo(level, arenaBonusType, scoreData, vehTypeCompDescr=0):
+        topWinRewards = listvalues(scoreData[True])
+        winTop3 = max(topWinRewards)
+        return _crystalRewardInfo(level, arenaBonusType, winTop3=winTop3, loseTop3=max(viewvalues(scoreData[False])), winTop10=min(viewvalues(scoreData[True])), loseTop10=min(viewvalues(scoreData[False])), topLength=len(scoreData[True]), firstTopLength=topWinRewards.count(winTop3), vehTypeCompDescr=vehTypeCompDescr)
 
     def __isCrystalEarnPossible(self, arenaType, rewardData):
         if arenaType in rewardData:
@@ -1753,8 +1768,8 @@ class ServerSettings(object):
             self.__updateEventBattles(serverSettingsDiff)
         if BonusCapsConst.CONFIG_NAME in serverSettingsDiff:
             BONUS_CAPS.OVERRIDE_BONUS_CAPS = serverSettingsDiff[BonusCapsConst.CONFIG_NAME]
-        if PremiumConfigs.PIGGYBANK in serverSettingsDiff:
-            self.__serverSettings[PremiumConfigs.PIGGYBANK] = serverSettingsDiff[PremiumConfigs.PIGGYBANK]
+        if PremiumConfigs.PIGGY_BANK in serverSettingsDiff:
+            self.__serverSettings[PremiumConfigs.PIGGY_BANK] = serverSettingsDiff[PremiumConfigs.PIGGY_BANK]
         if PremiumConfigs.DAILY_BONUS in serverSettingsDiff:
             self.__serverSettings[PremiumConfigs.DAILY_BONUS] = serverSettingsDiff[PremiumConfigs.DAILY_BONUS]
         if PremiumConfigs.PREM_QUESTS in serverSettingsDiff:
@@ -2128,7 +2143,7 @@ class ServerSettings(object):
         return self.__getGlobalSetting(b'lootBoxes_config', {})
 
     def getPiggyBankConfig(self):
-        return self.__getGlobalSetting(PremiumConfigs.PIGGYBANK, {})
+        return self.__getGlobalSetting(PremiumConfigs.PIGGY_BANK, {})
 
     def getAdditionalBonusConfig(self):
         return self.__getGlobalSetting(PremiumConfigs.DAILY_BONUS, {})

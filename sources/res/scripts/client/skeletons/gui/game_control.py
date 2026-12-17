@@ -3012,14 +3012,6 @@ class IWotPlusController(IGameController):
         raise NotImplementedError
         return
 
-    def setReservesDev(self, creditsVal, goldVal):
-        raise NotImplementedError
-        return
-
-    def smashPiggyBankDev(self):
-        raise NotImplementedError
-        return
-
     def isWotPlusVisible(self):
         raise NotImplementedError
         return
@@ -3289,19 +3281,11 @@ class ISeniorityAwardsController(IGameController):
     onUpdated = None
     onVehicleSelectionChanged = None
     onQuestsReceived = None
+    onBalanceUpdated = None
+    onEntryPointUpdated = None
 
     @property
     def config(self):
-        raise NotImplementedError
-        return
-
-    @property
-    def isEnabled(self):
-        raise NotImplementedError
-        return
-
-    @property
-    def isActive(self):
         raise NotImplementedError
         return
 
@@ -3316,12 +3300,12 @@ class ISeniorityAwardsController(IGameController):
         return
 
     @property
-    def endTime(self):
+    def isNotificationClockOn(self):
         raise NotImplementedError
         return
 
     @property
-    def clockOnNotification(self):
+    def isNotificationBlocked(self):
         raise NotImplementedError
         return
 
@@ -3331,7 +3315,12 @@ class ISeniorityAwardsController(IGameController):
         return
 
     @property
-    def seniorityQuestPrefix(self):
+    def isEntryPointEnabled(self):
+        raise NotImplementedError
+        return
+
+    @property
+    def isEntryPointActive(self):
         raise NotImplementedError
         return
 
@@ -3356,22 +3345,12 @@ class ISeniorityAwardsController(IGameController):
         return
 
     @property
-    def categories(self):
-        raise NotImplementedError
-        return
-
-    @property
     def maxCategory(self):
         raise NotImplementedError
         return
 
     @property
     def isEligibleToReward(self):
-        raise NotImplementedError
-        return
-
-    @property
-    def showRewardNotification(self):
         raise NotImplementedError
         return
 
@@ -3460,6 +3439,14 @@ class ISeniorityAwardsController(IGameController):
 
     @staticmethod
     def getSeniorityLevel(completedQuests, regexp):
+        raise NotImplementedError
+        return
+
+    def getTestGroupForQuests(self, completedQuests):
+        raise NotImplementedError
+        return
+
+    def getCategoryForQuests(self, completedQuests):
         raise NotImplementedError
         return
 

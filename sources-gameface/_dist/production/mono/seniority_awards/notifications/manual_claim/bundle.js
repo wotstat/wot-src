@@ -1,24 +1,25 @@
 import {
-  $ as s,
-  D as a,
-  E as o,
-  H as t,
-  L as e,
-  O as r,
-  R as n,
-  U as i,
-  V as l,
-  g as c,
-  r as m,
-  rt as d,
-  xt as u,
-  z as p,
+  B as s,
+  Dt as a,
+  F as t,
+  G as o,
+  H as e,
+  I as i,
+  K as n,
+  L as r,
+  R as l,
+  V as c,
+  W as m,
+  it as d,
+  st as u,
+  wt as p,
+  z as b,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
-import { t as b } from "../../chunks/sounds.js";
-import { n as j } from "../../chunks/vendor.js";
-import { n as h, t as f } from "../../chunks/common.module.js";
-var [g, k] = l()(
+import { t as j } from "../../chunks/sounds.js";
+import { i as h } from "../../chunks/vendor.js";
+import { n as f, t as C } from "../../chunks/common.module.js";
+var [k, g] = m()(
     ({ observableModel: s }) => ({ root: s.object() }),
     ({ externalModel: s }) => ({
       submit: s.createCallbackNoArgs("onClick"),
@@ -26,43 +27,45 @@ var [g, k] = l()(
     }),
   ),
   x = "Content_image_95b0bad",
-  C = d(),
-  y = u.resolve("strings"),
-  v = j(function () {
-    const { model: e, controls: n } = k(),
-      { isPopUp: i } = e.root.get(),
-      l = t();
+  y = "Content_title_ea1c7547",
+  _ = u(),
+  v = a.resolve("strings"),
+  w = h(function () {
+    const { model: s, controls: a } = g(),
+      { isPopUp: e, isDisabled: n } = s.root.get(),
+      c = o();
     return (
-      s(() => {
-        i && l.play("notificationAppear", { target: "enter" });
+      d(() => {
+        e && c.play("notificationAppear", { target: "enter" });
       }),
-      (0, C.jsxs)(h, {
-        isPopUp: i,
-        onClose: n.close,
+      (0, _.jsxs)(f, {
+        isPopUp: e,
+        onClose: a.close,
         children: [
-          (0, C.jsx)(c, { className: x, path: "seniorityAwards.notifications.manual_claim" }),
-          (0, C.jsx)("div", {
-            className: f.title,
-            children: y.readOrEmpty("seniority_awards.notifications.manualClaim.title"),
+          (0, _.jsx)("div", {
+            className: p(C.title, y),
+            children: v.readOrEmpty("seniority_awards.notifications.manualClaim.title"),
           }),
-          (0, C.jsx)(o, {
-            onClick: n.submit,
+          (0, _.jsx)(l, { className: x, path: "seniorityAwards.notifications.manual_claim" }),
+          (0, _.jsx)(t, {
+            onClick: a.submit,
+            disabled: n,
             theme: r.secondary,
-            size: a.small,
-            className: f.button,
-            children: y.readOrEmpty("seniority_awards.notifications.manualClaim.button"),
+            size: i.small,
+            className: C.button,
+            children: v.readOrEmpty("seniority_awards.notifications.manualClaim.button"),
           }),
         ],
       })
     );
   });
-function _() {
-  return (0, C.jsx)(m, { children: (0, C.jsx)(v, {}) });
+function N() {
+  return (0, _.jsx)(b, { children: (0, _.jsx)(w, {}) });
 }
-var w = i(b);
-n(
-  new p()
-    .add(g)
-    .addWithProps(e, { soundsOverrides: w })
-    .render((0, C.jsx)(_, {})),
+var A = n(j);
+c(
+  new e()
+    .add(k)
+    .addWithProps(s, { soundsOverrides: A })
+    .render((0, _.jsx)(N, {})),
 );

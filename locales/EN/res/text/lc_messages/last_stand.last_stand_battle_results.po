@@ -1,8 +1,8 @@
 msgid ""
 msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation-Date: 2022-05-01 10:00+0300\nPO-Revision-Date: 2022-05-01 10:00+0300\nLast-Translator: WoT Translator <noreply@wargaming.net>\nLanguage-Team: WoT Team <noreply@wargaming.net>\nMIME-Version: 1.0\nContent-Type: text/plain; charset=utf-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: \n"
 
-msgid "info/dateAndDuration"
-msgstr "%(date)s, duration: %(duration)s"
+msgid "info/date"
+msgstr "{{date}}, "
 
 msgid "info/difficult/1"
 msgstr "Regular Difficulty"
@@ -12,6 +12,9 @@ msgstr "Advanced Difficulty"
 
 msgid "info/difficult/3"
 msgstr "Brutal Difficulty"
+
+msgid "info/duration"
+msgstr "duration: {{duration}}"
 
 msgid "info/mapName"
 msgstr "Last Stand • {mapName} • {difficulty}"

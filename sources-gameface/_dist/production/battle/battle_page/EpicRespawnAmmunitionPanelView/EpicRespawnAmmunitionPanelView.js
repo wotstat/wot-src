@@ -2275,7 +2275,7 @@
             },
           ),
           ot = "notUsableSection",
-          lt = ["shellCalibration", "lowChargeShot"],
+          lt = ["shellCalibration", "lowChargeShot", "replaceableStacks", "menacingGaze"],
           ct = "Section_base_d8925",
           _t = "Section_label_c40ad",
           dt = "Section_counter_c122b",

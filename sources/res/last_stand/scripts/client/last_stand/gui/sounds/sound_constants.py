@@ -9,11 +9,11 @@ from last_stand.gui.sounds.voiceovers import Voiceover
 
 class SoundLanguage(CONST_CONTAINER):
     RU_VOICEOVER_REALM_CODES = (b'RU', b'ST', b'QA', b'DEV', b'SB')
-    VOICEOVER_LOCALIZATION_SWITCH = b'SWITCH_ext_ev_hw_vo'
-    VOICEOVER_CN = b'SWITCH_ext_ev_hw_vo_CN'
-    VOICEOVER_RU = b'SWITCH_ext_ev_hw_vo_RU'
-    VOICEOVER_UA = b'SWITCH_ext_ev_hw_vo_UA'
-    VOICEOVER_EN = b'SWITCH_ext_ev_hw_vo_EN'
+    VOICEOVER_LOCALIZATION_SWITCH = b'SWITCH_ext_ev_last_stand_vo'
+    VOICEOVER_CN = b'SWITCH_ext_ev_last_stand_vo_CN'
+    VOICEOVER_RU = b'SWITCH_ext_ev_last_stand_vo_RU'
+    VOICEOVER_UA = b'SWITCH_ext_ev_last_stand_vo_UA'
+    VOICEOVER_EN = b'SWITCH_ext_ev_last_stand_vo_EN'
     LANGUAGE_UA = b'uk'
     LANGUAGE_RU = b'ru'
 
@@ -31,8 +31,6 @@ CONSUMABLES_VIEW_ENTER = b'ev_last_stand_consumables_enter'
 CONSUMABLES_VIEW_EXIT = b'ev_last_stand_consumables_exit'
 PRE_QUEUE_ENTER = b'ev_last_stand_matchmaker_enter'
 PRE_QUEUE_EXIT = b'ev_last_stand_matchmaker_exit'
-LS_PREVIEW_ENTER = b'ev_hw_hangar_tank_preview_enter'
-LS_PREVIEW_EXIT = b'ev_hw_hangar_tank_preview_exit'
 META_STORY_POINT_OPEN_SOUND = b'ev_last_stand_quantum{}_enter'
 META_STORY_POINT_CLOSE_SOUND = b'ev_last_stand_quantum{}_exit'
 META_VOICEOVER_UNMUTE = b'ev_last_stand_quantum_sound_on'
@@ -103,6 +101,9 @@ BOTS_EXPLOSION = {b'germany:G00_Bomber_LS_BOT': b'ev_gp_bot_bomber_explosion',
 BATTLE_START = b'ev_last_stand_gameplay_start'
 BATTLE_FINISH = b'ev_last_stand_gameplay_stop'
 CONVOY_PROGRESS_RTPC = b'RTPC_ext_ls_boss_bomber'
+INVISIBILITY_TIMER_SECONDS_CORRECTION = 2.0
+ABILITY_DURATION_RTPC = {b'LS_invisibility': (
+                      b'RTPC_ext_ls_invis_timer', INVISIBILITY_TIMER_SECONDS_CORRECTION)}
 
 class DeathZoneSounds(CONST_CONTAINER):
     ENTER = b'ev_gp_red_death_zone_enter'
@@ -163,7 +164,7 @@ class LootSounds(CONST_CONTAINER):
         PICKUP_SUCCEED = {b'LS_lootSoulsSmall': b'ev_last_stand_collect_pc_player', 
            b'LS_lootSoulsMedium': b'ev_last_stand_collect_pc_player', 
            b'LS_lootSoulsBig': b'ev_last_stand_collect_pc_player', 
-           b'LS_lootShells': b'ev_halloween_2020_gameplay_collect_buff'}
+           b'LS_lootShells': b'ev_last_stand_collect_pc_player'}
 
     class Ally(CONST_CONTAINER):
         PICKUP_SUCCEED = b'ev_last_stand_collect_all_players'

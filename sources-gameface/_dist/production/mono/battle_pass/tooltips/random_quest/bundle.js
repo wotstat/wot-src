@@ -2,18 +2,18 @@ import { r as s } from "../../chunks/rolldown-runtime.js";
 import {
   Yn as e,
   _n as t,
-  bt as a,
-  ci as i,
-  fn as n,
+  ci as a,
+  fn as i,
+  ln as n,
   n as r,
   oi as d,
   pn as c,
-  t as o,
-  tn as l,
+  rn as o,
+  t as l,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { h as x } from "../../chunks/vendor.js";
-var m = s(i(), 1),
+var m = s(a(), 1),
   [j, _] = t()(
     ({ observableModel: s }) => ({ root: s.object() }),
     () => ({}),
@@ -42,33 +42,33 @@ var m = s(i(), 1),
   y = R.strings.battle_pass.tooltips.RandomQuestTooltip,
   D = x(() => {
     const { model: s } = _(),
-      { vehicleName: e, expireTime: t, condition: i } = s.root.get(),
-      n = new Date(1e3 * t);
+      { vehicleName: e, expireTime: t, condition: a } = s.root.get(),
+      i = new Date(1e3 * t);
     return (0, b.jsxs)("div", {
       className: w,
       children: [
         (0, b.jsx)("div", { className: N }),
-        (0, b.jsx)(a, { text: y.title(), binding: { vehicleName: e }, classMix: M }),
-        i && (0, b.jsx)(a, { text: y.condition(), binding: { condition: i }, classMix: g }),
+        (0, b.jsx)(n, { text: y.title(), binding: { vehicleName: e }, classMix: M }),
+        a && (0, b.jsx)(n, { text: y.condition(), binding: { condition: a }, classMix: g }),
         (0, b.jsx)("div", { className: g, children: y.rewardsTitle() }),
         (0, b.jsx)("div", { className: f }),
         (0, b.jsxs)(u, {
           className: C,
           children: [
-            (0, b.jsx)(o, { text: y.rewards.consumables(), classMix: T }),
-            (0, b.jsx)(o, { text: y.rewards.directives(), classMix: T }),
-            (0, b.jsx)(o, { text: y.rewards.personal_reserves(), classMix: T }),
-            (0, b.jsx)(o, { text: y.rewards.premium(), classMix: T }),
-            (0, b.jsx)(o, { text: y.rewards.money(), classMix: T }),
-            (0, b.jsx)(o, { text: y.rewards.standardEquipment(), classMix: T }),
+            (0, b.jsx)(l, { text: y.rewards.consumables(), classMix: T }),
+            (0, b.jsx)(l, { text: y.rewards.directives(), classMix: T }),
+            (0, b.jsx)(l, { text: y.rewards.personal_reserves(), classMix: T }),
+            (0, b.jsx)(l, { text: y.rewards.premium(), classMix: T }),
+            (0, b.jsx)(l, { text: y.rewards.money(), classMix: T }),
+            (0, b.jsx)(l, { text: y.rewards.standardEquipment(), classMix: T }),
           ],
         }),
         (0, b.jsx)("div", { className: f }),
-        (0, b.jsx)(o, {
+        (0, b.jsx)(l, {
           text: y.expireTime(),
           binding: {
-            day: n.getDate(),
-            month: R.strings.menu.dateTime.months.$num(n.getMonth() + 1),
+            day: i.getDate(),
+            month: R.strings.menu.dateTime.months.$num(i.getMonth() + 1),
           },
           classMix: k,
         }),
@@ -76,9 +76,9 @@ var m = s(i(), 1),
     });
   }),
   L = () => (0, b.jsx)(r, { children: (0, b.jsx)(r.Decorator, { children: (0, b.jsx)(D, {}) }) });
-n(
+i(
   new c()
-    .add(l)
+    .add(o)
     .addWithProps(j, {})
     .render((0, b.jsx)(L, {})),
 );

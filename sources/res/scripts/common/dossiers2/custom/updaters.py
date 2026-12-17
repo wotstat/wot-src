@@ -15,7 +15,7 @@ from dossiers2.custom.config import RECORD_CONFIGS
 from VersionUpdater import VersionUpdaterBase
 from wotdecorators import singleton
 from debug_utils import LOG_DEBUG_DEV
-ACCOUNT_DOSSIER_VERSION = 172
+ACCOUNT_DOSSIER_VERSION = 173
 ACCOUNT_DOSSIER_UPDATE_FUNCTION_TEMPLATE = b'__updateFromAccountDossier%d'
 VEHICLE_DOSSIER_VERSION = 117
 VEHICLE_DOSSIER_UPDATE_FUNCTION_TEMPLATE = b'__updateFromVehicleDossier%d'
@@ -4152,6 +4152,52 @@ def __updateFromAccountDossier171(compDescr):
     setVersion(updateCtx, 172)
     return (
      172, updateCtx[b'dossierCompDescr'])
+
+
+def __updateFromAccountDossier172(compDescr):
+    blocksLayout = [
+     1, 2, 3, 4, 5, 6, 7, 8, 9, 
+     10, 11, 12, 13, 
+     14, 15, 16, 17, 
+     18, 19, 20, 21, 22, 
+     23, 
+     24, 25, 26, 27, 28, 
+     29, 30, 31, 32, 33, 
+     34, 
+     35, 36, 37, 38, 39, 
+     40, 41, 42, 43, 44, 
+     45, 
+     46, 47, 48, 49, 50, 51, 
+     52, 53, 54, 55, 56, 57, 
+     58, 
+     59, 60, 61, 62, 63, 64, 
+     65, 66, 67, 
+     68, 69, 
+     70, 71, 72, 73, 74, 
+     75, 76, 77, 
+     78, 79, 
+     80, 81, 82, 83, 84, 85, 
+     86, 87, 
+     88, 89, 90, 
+     91, 92, 93, 94, 
+     95, 96, 97, 
+     98, 
+     99, 100, 101, 102, 
+     103, 104, 105, 106]
+    updateCtx = {b'dossierCompDescr': compDescr, 
+       b'blockSizeFormat': b'H', 
+       b'versionFormat': b'H', 
+       b'blocksLayout': blocksLayout}
+    getHeader(updateCtx)
+    BADGES_TO_REMOVE = (239, 240, 241)
+    playerBadges = getDictBlockRecordValues(updateCtx, b'playerBadges', b'I', b'I')
+    for badge_id in BADGES_TO_REMOVE:
+        playerBadges.pop((badge_id,), None)
+
+    updateDictRecords(updateCtx, b'playerBadges', b'I', b'I', playerBadges)
+    setVersion(updateCtx, 173)
+    return (
+     173, updateCtx[b'dossierCompDescr'])
 
 
 def __updateFromVehicleDossier64(compDescr):

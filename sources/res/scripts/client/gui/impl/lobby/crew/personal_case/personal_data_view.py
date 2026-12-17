@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import typing
+from future.utils import viewitems
 from account_helpers import AccountSettings
 from account_helpers.AccountSettings import CREW_SKINS_VIEWED
 from frameworks.wulf import ViewSettings, ViewFlags
@@ -263,9 +265,7 @@ class PersonalDataView(IPersonalTab, ViewImpl):
             card.setCardState(DataCardState.DISABLED)
         restrictions = card.getRestrictions()
         if not isValid:
-            restrictionsLoc = list(restrictionsLocales.iteritems())
-            restrictionsLoc.sort(key=(lambda position: position[0]))
-            for key, loc in restrictionsLoc:
+            for key, loc in sorted(viewitems(restrictionsLocales)):
                 if key & validationMask:
                     restrictions.addString(loc)
 

@@ -123,8 +123,7 @@ class FunSubModesWatcher(object):
 
     @hasSingleSubMode(abortAction=b'showCommonInfoPage')
     def showSubModesInfoPage(self):
-        selectorUtils.setBattleTypeAsKnown(SELECTOR_BATTLE_TYPES.FUN_RANDOM)
-        showFunRandomInfoPage(first(self.getSubModes()).getSettings().client.infoPageUrl)
+        self.showSubModeInfoPage(first(self.getSubModes()).getSubModeID())
         return
 
     def startSubSelectionListening(self, method):

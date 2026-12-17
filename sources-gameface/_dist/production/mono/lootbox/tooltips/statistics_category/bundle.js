@@ -1,33 +1,33 @@
 import { r as e } from "../../chunks/rolldown-runtime.js";
 import {
-  At as s,
-  B as a,
-  C as t,
-  Ct as c,
-  Et as r,
-  Ht as n,
-  It as i,
-  Jt as o,
-  L as l,
-  R as m,
-  Rt as d,
-  Tt as u,
-  V as _,
-  Vt as p,
-  b as y,
-  ft as h,
-  j as g,
-  jt as b,
+  Bt as s,
+  C as a,
+  Dt as t,
+  Et as c,
+  Ft as r,
+  Gt as n,
+  H as i,
+  Ht as o,
+  Kt as l,
+  M as m,
+  Ot as d,
+  Pt as u,
+  Qt as _,
+  R as p,
+  V as y,
+  b as h,
+  kt as g,
+  pt as b,
   s as x,
-  wt as v,
+  z as v,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { r as f, t as j } from "../../chunks/resources.js";
 import { t as w } from "../../chunks/getRewardImage.js";
 import { t as N } from "../../chunks/tank_name.js";
 import { i as C, s as k, t as L } from "../../chunks/statistics.js";
-import { t as A } from "../../chunks/vehicle_info.js";
-var $ = {
+import { t as $ } from "../../chunks/vehicle_info.js";
+var A = {
     texts: {
       multiplier: "common.rewards.multiplier",
       vehicle: "statisticsRewards.tooltips.category.vehicle",
@@ -47,18 +47,18 @@ var $ = {
       hiddenRewardsCount: "statisticsRewards.tooltips.category.hiddenRewardsCount",
     },
   },
-  [S, T] = _()(({ observableModel: e }) => {
-    const t = {
+  [S, T] = i()(({ observableModel: e }) => {
+    const s = {
         root: e.object(),
         ...e.primitives(["bonusesCategory", "eventName", "compensatedCount"]),
         bonuses: e.arrayClone("bonuses.items"),
       },
-      c = a(() => f($, t.eventName.get()), { equals: s }),
-      r = a(() => j(I, t.eventName.get()), { equals: s }),
-      n = a(() => t.bonuses.get(), { equals: s });
-    return { ...t, computes: { bonuses: n, resources: c, dynamicResources: r } };
-  }, b),
-  B = (e, s) => {
+      a = y(() => f(A, s.eventName.get()), { equals: u }),
+      t = y(() => j(I, s.eventName.get()), { equals: u }),
+      c = y(() => s.bonuses.get(), { equals: u });
+    return { ...s, computes: { bonuses: c, resources: a, dynamicResources: t } };
+  }, r),
+  D = (e, s) => {
     switch (e) {
       case k.Style3D:
         return s.style3D;
@@ -70,7 +70,7 @@ var $ = {
         return s.name;
     }
   },
-  D = (e, s) => r(e, Math.max(0, e.length - s), c(e)),
+  B = (e, s) => g(e, Math.max(0, e.length - s), c(e)),
   E = {
     base: "AttachmentRarity_da893673",
     icoWrapper: "AttachmentRarity_icoWrapper_f4b68af1",
@@ -81,112 +81,112 @@ var $ = {
     base__legendary: "AttachmentRarity_base__legendary_43c6f01c",
     fadeIn: "AttachmentRarity_fadeIn_43c6f01c",
   },
-  q = e(h(), 1);
-function M({ rarity: e }) {
-  const s = o.resolve("strings");
-  return (0, q.jsxs)("div", {
-    className: p(E.base, E[`base__${e}`]),
+  M = e(b(), 1);
+function q({ rarity: e }) {
+  const s = _.resolve("strings");
+  return (0, M.jsxs)("div", {
+    className: n(E.base, E[`base__${e}`]),
     children: [
-      (0, q.jsx)("div", {
+      (0, M.jsx)("div", {
         className: E.icoWrapper,
-        children: (0, q.jsx)("div", {
+        children: (0, M.jsx)("div", {
           className: E.ico,
           style: {
             backgroundImage: `url(${R.images.gui.maps.icons.customization.rarity.sign.s20x20.$dyn(e)})`,
           },
         }),
       }),
-      (0, q.jsx)("div", {
+      (0, M.jsx)("div", {
         className: E.text,
         children: s.readOrEmpty(`vehicle_customization.customization.rarity.${e}`),
       }),
     ],
   });
 }
-var V = "List_3e9032c6",
-  z = "List_row_49ca88d5",
+var z = "List_3e9032c6",
+  V = "List_row_49ca88d5",
   W = "List_compensation_92fa1e98",
   G = "List_compensation__big_90932e64",
   H = "List_count_7de0112",
-  J = "List_name_d724db8b",
-  O = "List_vehicleType_7f88ba1e",
-  F = l(function () {
+  O = "List_name_d724db8b",
+  F = "List_vehicleType_7f88ba1e",
+  K = p(function () {
     const { model: e } = T(),
       { texts: s } = e.computes.resources(),
-      { dynamicTexts: a } = e.computes.dynamicResources(),
-      c = e.bonusesCategory.get(),
-      r = e.compensatedCount.get(),
-      n = e.computes.bonuses();
-    return (0, q.jsxs)("div", {
-      className: V,
+      { dynamicTexts: c } = e.computes.dynamicResources(),
+      r = e.bonusesCategory.get(),
+      i = e.compensatedCount.get(),
+      o = e.computes.bonuses();
+    return (0, M.jsxs)("div", {
+      className: z,
       children: [
-        v(n, (a, c) => {
-          const { vehicle: r, label: n, count: i } = a,
+        t(o, (t, c) => {
+          const { vehicle: r, label: n, count: i } = t,
             o = r && {
               label: r.vehicleName,
               level: r.vehicleLvl,
               type: r.vehicleType,
               isElite: r.isElite,
             };
-          return (0, q.jsx)(
-            t,
+          return (0, M.jsx)(
+            a,
             {
-              className: z,
-              text: B(e.bonusesCategory.get(), s),
+              className: V,
+              text: D(e.bonusesCategory.get(), s),
               upgradeLegacy: !0,
               params: {
                 num: c + 1,
-                name: (0, q.jsx)(t, {
+                name: (0, M.jsx)(a, {
                   text: s.label,
                   upgradeLegacy: !0,
                   params: { label: n },
-                  className: J,
+                  className: O,
                 }),
-                label: a.label,
-                vehicle: o ? (0, q.jsx)(N, { reward: o, className: J }) : "",
-                vehicleInfo: r ? (0, q.jsx)(A, { ...r, classNames: { base: J, type: O } }) : "",
+                label: t.label,
+                vehicle: o ? (0, M.jsx)(N, { reward: o, className: O }) : "",
+                vehicleInfo: r ? (0, M.jsx)($, { ...r, classNames: { base: O, type: F } }) : "",
                 count:
                   i > 1
-                    ? (0, q.jsx)(t, {
+                    ? (0, M.jsx)(a, {
                         text: s.nameCount,
                         upgradeLegacy: !0,
                         params: { count: i },
                         className: H,
                       })
                     : "",
-                rarity: (0, q.jsx)(M, { rarity: a.icon }),
+                rarity: (0, M.jsx)(q, { rarity: t.icon }),
               },
             },
             c,
           );
         }),
-        Boolean(r) &&
-          (0, q.jsx)(t, {
-            className: p(W, n.length && G),
-            text: c === k.Vehicles ? s.vehicleCompensation : s.styleCompensation,
+        Boolean(i) &&
+          (0, M.jsx)(a, {
+            className: n(W, o.length && G),
+            text: r === k.Vehicles ? s.vehicleCompensation : s.styleCompensation,
             upgradeLegacy: !0,
             params: {
-              count: (0, q.jsx)(t, {
-                text: a.compensationCount.plural("count", r),
+              count: (0, M.jsx)(a, {
+                text: c.compensationCount.plural("count", i),
                 upgradeLegacy: !0,
-                params: { count: r },
+                params: { count: String(i) },
               }),
             },
           }),
       ],
     });
   }),
-  K = e(n(), 1),
-  P = "Skills_b058d2b1",
-  Q = "Skills_skill_8ccace3c";
+  P = e(l(), 1),
+  Q = "Skills_b058d2b1",
+  J = "Skills_skill_8ccace3c";
 function U({ skills: e = [], className: s = "" }) {
-  return (0, q.jsx)("div", {
-    className: p(P, s),
+  return (0, M.jsx)("div", {
+    className: n(Q, s),
     children: e.map((e, s) =>
-      (0, q.jsx)(
+      (0, M.jsx)(
         "div",
         {
-          className: Q,
+          className: J,
           style: { backgroundImage: `url('R.images.gui.maps.icons.tankmen.skills.medium.${e}')` },
         },
         `${e}_${s}`,
@@ -204,36 +204,36 @@ var X = {
     skills: "Reward_skills_b1d62052",
     fadeIn: "Reward_fadeIn_21f091ec",
   },
-  Y = l(function ({ reward: e, className: s }) {
+  Y = p(function ({ reward: e, className: s }) {
     const { model: a } = T(),
-      t = a.bonusesCategory.get(),
-      { texts: c } = a.computes.resources(),
-      { count: r, label: n, overlayType: i, name: o, icon: l, tankman: m, value: u } = e,
-      _ = { name: o, icon: l, value: u };
-    return (0, q.jsxs)("div", {
-      className: p(X.base, s),
+      c = a.bonusesCategory.get(),
+      { texts: r } = a.computes.resources(),
+      { count: i, label: l, overlayType: d, name: u, icon: _, tankman: p, value: y } = e,
+      g = { name: u, icon: _, value: y };
+    return (0, M.jsxs)("div", {
+      className: n(X.base, s),
       children: [
-        (0, q.jsxs)("div", {
+        (0, M.jsxs)("div", {
           className: X.icon,
-          style: { backgroundImage: `url(${w(_, g.Small)})` },
+          style: { backgroundImage: `url(${w(g, m.Small)})` },
           children: [
-            r > 1 &&
-              (0, q.jsx)("div", { className: X.count, children: y(c.multiplier, { count: r }) }),
-            Boolean(i) &&
-              (0, q.jsx)("div", {
-                className: p(X.overlay, X[`overlay__${g.Small}`]),
+            i > 1 &&
+              (0, M.jsx)("div", { className: X.count, children: h(r.multiplier, { count: i }) }),
+            Boolean(d) &&
+              (0, M.jsx)("div", {
+                className: n(X.overlay, X[`overlay__${m.Small}`]),
                 style: {
-                  backgroundImage: `url(R.images.gui.maps.icons.quests.bonuses.${g.Small}.${i}_overlay)`,
+                  backgroundImage: `url(R.images.gui.maps.icons.quests.bonuses.${m.Small}.${d}_overlay)`,
                 },
               }),
           ],
         }),
-        (0, q.jsxs)("div", {
+        (0, M.jsxs)("div", {
           className: X.description,
           children: [
-            (0, q.jsx)("div", { className: X.name, children: d(n) }),
-            t === k.CrewMember &&
-              (0, q.jsx)(U, { skills: v(m.skills, (e) => e), className: X.skills }),
+            (0, M.jsx)("div", { className: X.name, children: o(l) }),
+            c === k.CrewMember &&
+              (0, M.jsx)(U, { skills: t(p.skills, (e) => e), className: X.skills }),
           ],
         }),
       ],
@@ -243,36 +243,36 @@ var X = {
   ee = "Rewards_reward_e4f396cf",
   se = "Rewards_reward__last_8dfd597c",
   ae = "Rewards_rewardsLeft_12966701",
-  te = l(function () {
+  te = p(function () {
     const { model: e } = T(),
-      { dynamicTexts: s } = e.computes.dynamicResources(),
-      a = e.computes.bonuses(),
-      c = i("rem").height,
-      [n, o] = (0, K.useState)(a),
-      [l, m] = (0, K.useState)(0);
+      { dynamicTexts: c } = e.computes.dynamicResources(),
+      r = e.computes.bonuses(),
+      i = s("rem").height,
+      [o, l] = (0, P.useState)(r),
+      [m, u] = (0, P.useState)(0);
     return (
-      (0, K.useEffect)(() => {
-        const e = Math.floor((c - 100) / 60);
-        if (a.length > e) {
-          const s = [...r(a, 0, e - 1)],
-            t = [...D(a, a.length - e)],
-            c = u(t, (e, s) => e + s.count, 0);
-          (o(s), m(c));
+      (0, P.useEffect)(() => {
+        const e = Math.floor((i - 100) / 60);
+        if (r.length > e) {
+          const s = [...g(r, 0, e - 1)],
+            a = [...B(r, r.length - e)],
+            t = d(a, (e, s) => e + s.count, 0);
+          (l(s), u(t));
         }
-      }, [a, c]),
-      (0, q.jsxs)("div", {
+      }, [r, i]),
+      (0, M.jsxs)("div", {
         className: Z,
         children: [
-          v(n, (e, s) =>
-            (0, q.jsx)(Y, { reward: e, className: p(ee, s === n.length - 1 && se) }, s),
+          t(o, (e, s) =>
+            (0, M.jsx)(Y, { reward: e, className: n(ee, s === o.length - 1 && se) }, s),
           ),
-          l > 0 &&
-            (0, q.jsx)("div", {
+          m > 0 &&
+            (0, M.jsx)("div", {
               className: ae,
-              children: (0, q.jsx)(t, {
-                text: s.hiddenRewardsCount.plural("hiddenRewardsCount", l),
+              children: (0, M.jsx)(a, {
+                text: c.hiddenRewardsCount.plural("hiddenRewardsCount", m),
                 upgradeLegacy: !0,
-                params: { count: l },
+                params: { count: m },
               }),
             }),
         ],
@@ -280,18 +280,18 @@ var X = {
     );
   }),
   ce = "Content_15fab6f0",
-  re = l(function () {
+  re = p(function () {
     const { model: e } = T(),
       s = e.bonusesCategory.get();
-    return (0, q.jsx)("div", {
+    return (0, M.jsx)("div", {
       className: ce,
-      children: L.includes(s) ? (0, q.jsx)(F, {}) : (0, q.jsx)(te, {}),
+      children: L.includes(s) ? (0, M.jsx)(K, {}) : (0, M.jsx)(te, {}),
     });
   }),
   ne = "App_4978ff0e",
   ie = "App_title_ec55c661",
   oe = [k.CrewBook, k.Guide, k.Brochure],
-  le = l(function () {
+  le = p(function () {
     const { model: e } = T(),
       { dynamicTexts: s } = e.computes.dynamicResources(),
       a = e.bonusesCategory.get(),
@@ -301,15 +301,15 @@ var X = {
           return oe.includes(e) ? `${s}_tooltip` : s;
         })(a),
       );
-    return (0, q.jsxs)("div", {
+    return (0, M.jsxs)("div", {
       className: ne,
-      children: [(0, q.jsx)("div", { className: ie, children: t }), (0, q.jsx)(re, {})],
+      children: [(0, M.jsx)("div", { className: ie, children: t }), (0, M.jsx)(re, {})],
     });
   });
-m(
-  (0, q.jsx)(S, {
-    children: (0, q.jsx)(x, {
-      children: (0, q.jsx)(x.Decorator, { children: (0, q.jsx)(le, {}) }),
+v(
+  (0, M.jsx)(S, {
+    children: (0, M.jsx)(x, {
+      children: (0, M.jsx)(x.Decorator, { children: (0, M.jsx)(le, {}) }),
     }),
   }),
 );

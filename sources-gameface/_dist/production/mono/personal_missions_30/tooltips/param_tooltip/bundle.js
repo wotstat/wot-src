@@ -1,19 +1,19 @@
 import { n as s } from "../../chunks/rolldown-runtime.js";
 import {
   B as e,
-  Gt as n,
-  J as o,
-  Q as i,
-  U as t,
-  V as a,
-  X as r,
-  a as l,
-  i as c,
-  ln as p,
+  J as n,
+  Q as o,
+  U as i,
+  V as t,
+  X as a,
+  a as r,
+  cn as l,
+  dn as c,
+  i as p,
   n as d,
   o as m,
-  on as _,
-  q as x,
+  q as _,
+  qt as x,
   r as j,
   t as h,
   xt as u,
@@ -21,17 +21,17 @@ import {
 import "../../chunks/global.js";
 import { a as b } from "../../chunks/vendor.js";
 import { t as f } from "../../chunks/gradient_decorator.js";
-var [v, N] = i()((s) => {
+var [v, N] = o()((s) => {
   const e = s.observableModel.primitives(["params", "type"]);
   return {
     type: e.type,
     computes: {
-      params: r.primitive(function (s) {
+      params: a.primitive(function (s) {
         return s(e.params.get());
       }),
     },
   };
-}, n);
+}, x);
 var k,
   I = "Index_42aa9bb9",
   B = "Index_base__withHeader_7d114cd0",
@@ -39,7 +39,7 @@ var k,
   y = "Index_body_b1cb19fb",
   M = s({ SimpleTooltipParamsSchema: () => T, default: () => O }),
   P = u(),
-  T = j({ body: l(), header: c(l()), split: c(d()) }),
+  T = j({ body: r(), header: p(r()), split: p(d()) }),
   w =
     ((k = h(T)),
     function () {
@@ -50,57 +50,57 @@ function O() {
     e = Boolean(s.header);
   return (0, P.jsx)(m.Decorator, {
     children: (0, P.jsxs)("div", {
-      className: _(I, e && B),
+      className: l(I, e && B),
       children: [
         e && (0, P.jsx)("div", { className: g, children: s.header }),
-        (0, P.jsx)(a, { split: void 0 === s.split || s.split, text: s.body, className: y }),
+        (0, P.jsx)(t, { split: void 0 === s.split || s.split, text: s.body, className: y }),
       ],
     }),
   });
 }
 var D = "BulletListTem_71e7474e",
   L = "BulletListTem_bullet_5d2661b1",
-  A = "BulletListTem_content_74f42074",
-  C = ({ className: s, children: e }) => {
-    const n = p.resolve("strings");
+  q = "BulletListTem_content_74f42074",
+  A = ({ className: s, children: e }) => {
+    const n = c.resolve("strings");
     return (0, P.jsxs)("div", {
-      className: _(D, s),
+      className: l(D, s),
       children: [
         (0, P.jsx)("div", { className: L, children: n.readOrEmpty("common.common.bullet") }),
-        (0, P.jsx)("div", { className: A, children: e }),
+        (0, P.jsx)("div", { className: q, children: e }),
       ],
     });
   },
-  E = "InnerBlock_ea6c3fd8",
-  S = "InnerBlock_title_15bf72a",
-  U = "InnerBlock_description_20b6cccd",
-  q = "InnerBlock_subTitle_b0d5cb4f",
-  G = "InnerBlock_bullets_813d7b5";
-function H() {
+  C = "InnerBlock_ea6c3fd8",
+  E = "InnerBlock_title_15bf72a",
+  S = "InnerBlock_description_20b6cccd",
+  U = "InnerBlock_subTitle_b0d5cb4f",
+  H = "InnerBlock_bullets_813d7b5";
+function J() {
   return (0, P.jsxs)("div", {
-    className: E,
+    className: C,
     children: [
       (0, P.jsx)(e, {
         path: "personal_missions_30.tooltip.personalMissionsPoints.innerBlock.title",
-        className: S,
+        className: E,
       }),
       (0, P.jsx)(e, {
         path: "personal_missions_30.tooltip.personalMissionsPoints.innerBlock.description",
-        className: U,
+        className: S,
       }),
       (0, P.jsx)(e, {
         path: "personal_missions_30.tooltip.personalMissionsPoints.innerBlock.subTitle",
-        className: q,
+        className: U,
       }),
       (0, P.jsxs)("div", {
-        className: G,
+        className: H,
         children: [
-          (0, P.jsx)(C, {
+          (0, P.jsx)(A, {
             children: (0, P.jsx)(e, {
               path: "personal_missions_30.tooltip.personalMissionsPoints.innerBlock.bulletItem1",
             }),
           }),
-          (0, P.jsx)(C, {
+          (0, P.jsx)(A, {
             children: (0, P.jsx)(e, {
               path: "personal_missions_30.tooltip.personalMissionsPoints.innerBlock.bulletItem2",
             }),
@@ -110,34 +110,34 @@ function H() {
     ],
   });
 }
-var J = "Index_3644a37a",
-  Q = "Index_icon_d52a6788",
-  V = "Index_footer_b90ef2bf",
-  X = s({ default: () => z });
-function z() {
+var Q = "Index_3644a37a",
+  V = "Index_icon_d52a6788",
+  X = "Index_footer_b90ef2bf",
+  z = s({ default: () => F });
+function F() {
   return (0, P.jsx)(m.Decorator, {
     children: (0, P.jsxs)("div", {
-      className: J,
+      className: Q,
       children: [
-        (0, P.jsx)(t, { path: "personal_missions_30.points.c_296x222", className: Q }),
-        (0, P.jsx)(f, { children: (0, P.jsx)(H, {}) }),
+        (0, P.jsx)(i, { path: "personal_missions_30.points.c_296x222", className: V }),
+        (0, P.jsx)(f, { children: (0, P.jsx)(J, {}) }),
         (0, P.jsx)(e, {
           split: !0,
           path: "personal_missions_30.tooltip.personalMissionsPoints.footer",
-          className: V,
+          className: X,
         }),
       ],
     }),
   });
 }
-var F = "InnerBlock_196a7ac9",
+var G = "InnerBlock_196a7ac9",
   K = "InnerBlock_icon_be2c6db5",
   R = "InnerBlock_textBlock_fedd1516",
   W = "InnerBlock_title_5e7e6bb2",
   Y = "InnerBlock_description_37b78534";
 function Z() {
   return (0, P.jsxs)("div", {
-    className: F,
+    className: G,
     children: [
       (0, P.jsx)("div", { className: K }),
       (0, P.jsxs)("div", {
@@ -150,12 +150,12 @@ function Z() {
           (0, P.jsxs)("div", {
             className: Y,
             children: [
-              (0, P.jsx)(C, {
+              (0, P.jsx)(A, {
                 children: (0, P.jsx)(e, {
                   path: "personal_missions_30.tooltip.progression.innerBlock.bulletItem1",
                 }),
               }),
-              (0, P.jsx)(C, {
+              (0, P.jsx)(A, {
                 children: (0, P.jsx)(e, {
                   path: "personal_missions_30.tooltip.progression.innerBlock.bulletItem2",
                 }),
@@ -195,7 +195,7 @@ function rs({ type: s }) {
     className: ts,
     children: [
       "Unknown tooltip type:",
-      (0, P.jsx)("span", { className: _(ts, as), children: s.length > 0 ? s : "<empty>" }),
+      (0, P.jsx)("span", { className: l(ts, as), children: s.length > 0 ? s : "<empty>" }),
     ],
   });
 }
@@ -203,7 +203,7 @@ var ls = Object.fromEntries(
   Object.entries(
     Object.assign({
       "./custom_simple/index.tsx": M,
-      "./pm3_points/index.tsx": X,
+      "./pm3_points/index.tsx": z,
       "./progression/index.tsx": os,
     }),
   ).map(([s, e]) => [s.split("/").at(-2), { Component: e.default }]),
@@ -214,4 +214,4 @@ var cs = b(function () {
     n = ls[e]?.Component;
   return (0, P.jsx)(m, { children: n ? (0, P.jsx)(n, {}) : (0, P.jsx)(rs, { type: e }) });
 });
-x(new o().add(v).render((0, P.jsx)(cs, {})));
+_(new n().add(v).render((0, P.jsx)(cs, {})));

@@ -1,12 +1,11 @@
 from __future__ import absolute_import
-import os, enum
+import os, enum, typing
 from past.builtins import unicode
 from future.utils import viewitems
 import BigWorld, ResMgr, constants
 from aih_constants import CTRL_MODE_NAME, CTRL_MODES
 from debug_utils import LOG_CURRENT_EXCEPTION
 from helpers import i18n
-from math_common import round_py2_style_int
 from soft_exception import SoftException
 from external_strings_utils import unicode_from_utf8
 VERSION_FILE_PATH = b'../version.xml'
@@ -129,22 +128,14 @@ _g_alphabetOrderExcept = {1105: 1077.5,
    1108: 1077.5}
 
 def _getSymOrderIdx(symbol):
-    if not isinstance(symbol, unicode):
-        raise SoftException(b'')
     symIdx = ord(symbol)
     return _g_alphabetOrderExcept.get(symIdx, symIdx)
 
 
-def strcmp(word1, word2):
-    if not isinstance(word1, unicode):
-        raise SoftException(b'First argument should be unicode')
-    if not isinstance(word2, unicode):
-        raise SoftException(b'Second argument should be unicode')
-    for sym1, sym2 in zip(word1, word2):
-        if sym1 != sym2:
-            return round_py2_style_int(_getSymOrderIdx(sym1) - _getSymOrderIdx(sym2))
-
-    return len(word1) - len(word2)
+def strSortKey(word):
+    if not isinstance(word, unicode):
+        raise SoftException((b'strSortKey expects a unicode string, got {}').format(type(word).__name__))
+    return [_getSymOrderIdx(c) for c in word]
 
 
 def setHangarVisibility(isVisible):

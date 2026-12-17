@@ -38,6 +38,10 @@ class _PlatoonTankAppearance(HangarVehicleAppearance):
         return
 
     def _getActiveOutfit(self, vDesc):
+        if vDesc is not None:
+            modeOutfit = self.hangarGuiController.currentGuiProvider.getHangarVehicleOutfit(vDesc)
+            if modeOutfit is not None:
+                return modeOutfit
         tankInfo = self.__tankInfo
         if tankInfo is None:
             if vDesc:

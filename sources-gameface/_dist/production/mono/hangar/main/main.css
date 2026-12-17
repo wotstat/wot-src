@@ -2728,6 +2728,7 @@
 .Background_1089bc1c,
 .Background_wotPlus_3cf6035a,
 .Background_crystal_6112fa42,
+.Background_freeXP_6b1a03f6,
 .Background_bpBonus_cf76872,
 .Background_multiplier_284cda6c {
   position: absolute;
@@ -2824,6 +2825,14 @@
 }
 .Background_crystal__limit_61072361 {
   background-image: url(R.images.gui.maps.icons.hangar.carousel.cards.corners.crystal_limit);
+}
+
+.Background_freeXP_6b1a03f6 {
+  background: url(R.images.gui.maps.icons.hangar.carousel.cards.corners.freeXP) no-repeat right
+    bottom/contain;
+}
+.Background_freeXP__limit_5753f79d {
+  background-image: url(R.images.gui.maps.icons.hangar.carousel.cards.corners.freeXP_limit);
 }
 
 .Background_bpBonus_cf76872 {
@@ -8701,6 +8710,9 @@ html[lang="vi"] .FilterPopover_inputPlaceholder_5ac00a5 {
   top: 0;
   left: 0;
 }
+.BannerBackground_video__withBlending_20e3bdad {
+  mix-blend-mode: screen;
+}
 
 .BannerBackground_background_53ce4ef2 {
   width: 100%;
@@ -9076,18 +9088,10 @@ html[lang="th"] .Banner_container__medium_be866d52 {
   width: 101rem;
 }
 
-.Banner_dynamicImage_83800a0a {
-  visibility: visible;
-}
-.Banner_32bb473c:hover .Banner_dynamicImage_83800a0a {
-  visibility: hidden;
-}
-
-.Banner_dynamicVideo_c748e4ad {
+.Banner_dynamicVideo_c8a5a255 {
   display: none;
-  z-index: -1;
 }
-.Banner_32bb473c:hover .Banner_dynamicVideo_c748e4ad {
+.Banner_32bb473c:hover .Banner_dynamicVideo_c8a5a255 {
   display: flex;
 } /* stylelint-disable selector-no-qualifying-type */
 /* stylelint-disable selector-no-qualifying-type */
@@ -9915,46 +9919,34 @@ html[lang="th"] .Banner_container__medium_be866d52 {
   top: 58rem;
 }
 
-.HangarScreen_mainMenu_4e4165cc {
+.HangarScreen_mainMenu_13b3e69c {
   position: absolute;
-  top: 70rem;
+  top: 39rem;
   left: 0;
 }
-.mediaMedium .HangarScreen_mainMenu_4e4165cc {
+.mediaMedium .HangarScreen_mainMenu_13b3e69c {
   top: 78rem;
 }
-.mediaLarge .HangarScreen_mainMenu_4e4165cc {
+.mediaLarge .HangarScreen_mainMenu_13b3e69c {
   top: 86rem;
 }
-.mediaExtraLarge .HangarScreen_mainMenu_4e4165cc {
-  top: 128rem;
+.mediaExtraLarge .HangarScreen_mainMenu_13b3e69c {
+  top: 87rem;
 }
 
-.HangarScreen_userMissions_22518280 {
+.HangarScreen_userMissions_e8fa3ea3 {
   position: absolute;
   top: 23rem;
   right: 0;
 }
-.mediaMedium .HangarScreen_userMissions_22518280 {
+.mediaMedium .HangarScreen_userMissions_e8fa3ea3 {
   top: 61rem;
 }
-.mediaLarge .HangarScreen_userMissions_22518280 {
-  top: 36rem;
+.mediaLarge .HangarScreen_userMissions_e8fa3ea3 {
+  top: 72rem;
 }
-.mediaExtraLarge .HangarScreen_userMissions_22518280 {
-  top: 218rem;
-}
-
-.HangarScreen_centeredHeader_5bc58d96 {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  margin: 0 auto;
-}
-
-.HangarScreen_centeredElement_3c724a8e {
-  display: flex;
-  position: relative;
+.mediaExtraLarge .HangarScreen_userMissions_e8fa3ea3 {
+  top: 73rem;
 } /* stylelint-disable selector-no-qualifying-type */
 /* stylelint-disable selector-no-qualifying-type */
 .ConfirmationPanel_afa99a14 {
@@ -10284,26 +10276,30 @@ html[lang="th"] .Banner_container__medium_be866d52 {
   color: rgba(254, 254, 236, 0.2);
 }
 
-.Properties_values_52eb3f96 {
+.Properties_values_54b5f963 {
   display: flex;
   position: relative;
+  padding-left: 3rem;
+}
+.mediaLarge .Properties_values_54b5f963 {
+  padding-left: 6rem;
+}
+.mediaExtraLarge .Properties_values_54b5f963 {
+  padding-left: 10rem;
 }
 
-.Properties_value_98068bf {
+.Properties_value_65a0ce0 {
   width: 42rem;
-  padding-left: 3rem;
   color: var(--color-currency-credits);
   text-align: right;
 }
-.mediaLarge .Properties_value_98068bf {
+.mediaLarge .Properties_value_65a0ce0 {
   width: 68rem;
-  padding-left: 6rem;
 }
-.mediaExtraLarge .Properties_value_98068bf {
+.mediaExtraLarge .Properties_value_65a0ce0 {
   width: 94rem;
-  padding-left: 10rem;
 }
-.Properties_value_98068bf:first-child {
+.Properties_value_65a0ce0:first-child {
   width: auto;
 }
 .Properties_value__multi_35bc3052 {
@@ -10315,7 +10311,19 @@ html[lang="th"] .Banner_container__medium_be866d52 {
 .mediaExtraLarge .Properties_value__multi_35bc3052 {
   max-width: 94rem;
 }
-.Properties_values_52eb3f96 .Properties_value__special_7baac271 {
+.Properties_value__range_b1785fb1 {
+  width: 66rem;
+  padding-left: 4rem;
+}
+.mediaLarge .Properties_value__range_b1785fb1 {
+  width: 106rem;
+  padding-left: 6rem;
+}
+.mediaExtraLarge .Properties_value__range_b1785fb1 {
+  width: 149rem;
+  padding-left: 10rem;
+}
+.Properties_values_54b5f963 .Properties_value__special_7baac271 {
   display: flex;
   width: auto;
 }
@@ -10367,6 +10375,24 @@ html[lang="th"] .Banner_container__medium_be866d52 {
   margin-right: -2rem;
 }
 
+.Properties_rangeLabel_85e2ce11 {
+  width: auto;
+  margin-right: 0;
+  white-space: nowrap;
+}
+
+.Properties_rangeIcon_93d0bf8d {
+  width: 66rem;
+  margin-right: 0;
+  background-position: right center;
+}
+.mediaLarge .Properties_rangeIcon_93d0bf8d {
+  width: 106rem;
+}
+.mediaExtraLarge .Properties_rangeIcon_93d0bf8d {
+  width: 149rem;
+}
+
 .Properties_paramNameInfo_723b6284 {
   transform: translate(1rem, 2rem);
 }
@@ -10389,31 +10415,35 @@ html[lang="th"] .Banner_container__medium_be866d52 {
   max-width: 100%;
 }
 
-.Properties_specialIconContainer_d0657e5 {
+.Properties_specialIconContainer_aed45a13 {
   display: flex;
   align-items: center;
-  padding-left: 2rem;
+  padding-left: 3rem;
   padding-bottom: 1rem;
 }
-.mediaLarge .Properties_specialIconContainer_d0657e5 {
-  padding-left: 4rem;
+.mediaLarge .Properties_specialIconContainer_aed45a13 {
+  padding-left: 5rem;
 }
 
-.Properties_slash_d36afb1c {
-  padding-left: 3rem;
+.Properties_separator__slash_91dcf656 {
+  padding: 0 3rem;
 }
-.mediaLarge .Properties_slash_d36afb1c {
-  padding-left: 6rem;
+.mediaLarge .Properties_separator__slash_91dcf656 {
+  padding: 0 6rem;
 }
-.mediaExtraLarge .Properties_slash_d36afb1c {
-  padding-left: 10rem;
+.mediaExtraLarge .Properties_separator__slash_91dcf656 {
+  padding: 0 10rem;
 }
 
-.Properties_specialIcon_6ce31e02 {
+.Properties_specialIcon_791f2310 {
   width: 16rem;
   height: 16rem;
 }
-.mediaExtraLarge .Properties_specialIcon_6ce31e02 {
+.mediaLarge .Properties_specialIcon_791f2310 {
+  width: 20rem;
+  height: 20rem;
+}
+.mediaExtraLarge .Properties_specialIcon_791f2310 {
   width: 24rem;
   height: 24rem;
 } /* stylelint-disable selector-no-qualifying-type */

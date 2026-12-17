@@ -609,6 +609,8 @@ class CustomizationMode(object):
     def _configureAttachmentComponent(self, component, item, slotId):
         slot = g_currentVehicle.item.getAnchorBySlotId(slotId.slotType, slotId.areaId, slotId.regionIdx)
         component.setScaleFactorId(item.scaleFactorId, slot.scaleFactorId)
+        if item.isWithSerialNumber and item.serialNumber:
+            component.serialNumber = item.serialNumber
         return
 
     def _playInstallEffect(self, item, slotId):

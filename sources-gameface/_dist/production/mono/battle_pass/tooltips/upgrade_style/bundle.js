@@ -3,18 +3,18 @@ import {
   Vr as e,
   Yn as t,
   _n as a,
-  bt as n,
-  ci as o,
-  fn as l,
+  ci as n,
+  fn as o,
+  ln as l,
   n as i,
   oi as r,
   pn as c,
-  tn as d,
+  rn as d,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { h as m } from "../../chunks/vendor.js";
 import { n as h } from "../../chunks/utils.js";
-o();
+n();
 var [_, j] = a()(({ observableModel: s }) => ({ root: s.object() }), e),
   x = "Content_7bb15980",
   v = "Content_separator_9582cf97",
@@ -33,8 +33,8 @@ var [_, j] = a()(({ observableModel: s }) => ({ root: s.object() }), e),
   W = R.strings.battle_pass.tooltips.styleUpgrade,
   B = m(() => {
     const { model: s } = j(),
-      { level: e, styleId: t, styleName: a, vehicles: o } = s.root.get(),
-      l = {
+      { level: e, styleId: t, styleName: a, vehicles: n } = s.root.get(),
+      o = {
         level: (0, T.jsx)("div", { className: y, children: h(e) }),
         levelWord: (0, T.jsx)("div", { className: y, children: W.chosen.levelWord() }),
       };
@@ -59,14 +59,14 @@ var [_, j] = a()(({ observableModel: s }) => ({ root: s.object() }), e),
             (0, T.jsx)("div", {
               className: N,
               children: t
-                ? (0, T.jsx)(n, { text: W.chosen.title(), binding: { styleName: a } })
+                ? (0, T.jsx)(l, { text: W.chosen.title(), binding: { styleName: a } })
                 : W.notChosen.title(),
             }),
             !t && (0, T.jsx)("div", { className: C, children: W.notChosen.warning() }),
             (0, T.jsx)("div", {
               className: u,
               children: t
-                ? (0, T.jsx)(n, { text: W.chosen.text(), binding: l })
+                ? (0, T.jsx)(l, { text: W.chosen.text(), binding: o })
                 : W.notChosen.text(),
             }),
             (0, T.jsx)("div", { className: v }),
@@ -85,14 +85,14 @@ var [_, j] = a()(({ observableModel: s }) => ({ root: s.object() }), e),
             children: [
               (0, T.jsx)("div", { className: v }),
               (0, T.jsx)("div", { className: k, children: W.chosen.subtitle() }),
-              (0, T.jsx)("div", { className: u, children: o }),
+              (0, T.jsx)("div", { className: u, children: n }),
             ],
           }),
       ],
     });
   }),
   I = () => (0, T.jsx)(i, { children: (0, T.jsx)(i.Decorator, { children: (0, T.jsx)(B, {}) }) });
-l(
+o(
   new c()
     .add(d)
     .addWithProps(_, {})

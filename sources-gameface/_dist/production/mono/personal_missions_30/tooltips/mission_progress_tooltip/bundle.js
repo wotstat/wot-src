@@ -1,23 +1,23 @@
 import {
   B as s,
-  Dt as e,
-  Gt as o,
-  Q as i,
-  o as t,
-  on as l,
+  Q as e,
+  Vt as o,
+  cn as i,
+  kt as t,
+  o as l,
   q as a,
-  xt as n,
-  zt as c,
+  qt as n,
+  xt as c,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { a as r } from "../../chunks/vendor.js";
 import { t as m } from "../../chunks/gradient_decorator.js";
-var [d, _] = i()(
+var [d, _] = e()(
     ({ observableModel: s }) => ({
       ...s.primitives(["totalMissionsAmount", "completedMissionsAmount"]),
       vehicles: s.arrayClone("vehicles"),
     }),
-    o,
+    n,
   ),
   p = "VehicleItem_586f927b",
   h = "VehicleItem_vehicleIcon_be065974",
@@ -25,10 +25,10 @@ var [d, _] = i()(
   x = "VehicleItem_label_d360b547",
   v = "VehicleItem_line_45efcf11",
   g = "VehicleItem_line__vertical_b60df039",
-  b = n(),
-  u = ({ vehicleName: e, completed: o, last: i }) =>
+  b = c(),
+  u = ({ vehicleName: e, completed: o, last: t }) =>
     (0, b.jsxs)("div", {
-      className: l(p, o && j),
+      className: i(p, o && j),
       children: [
         (0, b.jsx)("div", { className: h }),
         (0, b.jsx)("div", {
@@ -37,8 +37,8 @@ var [d, _] = i()(
             e ||
             (0, b.jsx)(s, { path: "personal_missions_30.tooltip.missionProgress.unknownVehicle" }),
         }),
-        (0, b.jsx)("div", { className: l(v, g) }),
-        !i && (0, b.jsx)("div", { className: v }),
+        (0, b.jsx)("div", { className: i(v, g) }),
+        !t && (0, b.jsx)("div", { className: v }),
       ],
     }),
   N = "InnerBlock_a92b837",
@@ -46,23 +46,23 @@ var [d, _] = i()(
   M = "InnerBlock_total_6e746610",
   I = "InnerBlock_vehicles_16d11ceb",
   P = r(function () {
-    const { model: o } = _(),
-      i = o.completedMissionsAmount.get(),
-      t = o.totalMissionsAmount.get();
+    const { model: e } = _(),
+      i = e.completedMissionsAmount.get(),
+      l = e.totalMissionsAmount.get();
     return (0, b.jsxs)("div", {
       className: N,
       children: [
         (0, b.jsx)(s, {
           path: "personal_missions_30.tooltip.missionProgress.completed",
-          params: { completed: i, total: t, totalClass: M },
+          params: { completed: i, total: l, totalClass: M },
           className: f,
         }),
         (0, b.jsx)("div", {
           className: I,
-          children: e(t, (s) =>
+          children: t(l, (s) =>
             (0, b.jsx)(
               u,
-              { vehicleName: c(o.vehicles.get(), s), completed: s + 1 <= i, last: s + 1 === t },
+              { vehicleName: o(e.vehicles.get(), s), completed: s + 1 <= i, last: s + 1 === l },
               s,
             ),
           ),
@@ -75,13 +75,13 @@ var [d, _] = i()(
   A = "MissionProgressTooltip_description_56cc6402",
   T = "MissionProgressTooltip_content_6844579",
   B = "MissionProgressTooltip_footer_f9c0540d",
-  C = r(function () {
+  q = r(function () {
     const { model: e } = _(),
       o = e.completedMissionsAmount.get(),
       i = e.totalMissionsAmount.get();
-    return (0, b.jsx)(t, {
+    return (0, b.jsx)(l, {
       "data-name": "MissionProgressTooltip",
-      children: (0, b.jsx)(t.Decorator, {
+      children: (0, b.jsx)(l.Decorator, {
         children: (0, b.jsxs)("div", {
           className: k,
           children: [
@@ -108,4 +108,4 @@ var [d, _] = i()(
       }),
     });
   });
-a((0, b.jsx)(d, { children: (0, b.jsx)(C, {}) }));
+a((0, b.jsx)(d, { children: (0, b.jsx)(q, {}) }));

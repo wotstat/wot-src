@@ -3,19 +3,19 @@ import {
   Er as r,
   Vr as a,
   Yn as s,
-  _n as _,
-  ci as n,
-  fn as d,
-  n as c,
-  oi as l,
-  on as t,
+  Zt as _,
+  _n as n,
+  ci as d,
+  fn as c,
+  n as l,
+  oi as t,
   pn as i,
   r as o,
-  tn as u,
+  rn as u,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { h as b } from "../../chunks/vendor.js";
-n();
+d();
 var y = {
     base: "CurrencyReward_1a2de39e",
     icon: "CurrencyReward_icon_fc335ed4",
@@ -41,20 +41,20 @@ var y = {
   },
   v = s(),
   w = ({ value: e, type: r }) => {
-    const a = l(y.value, y[`value__${r}`]),
-      s = l(y.icon, y[`icon__${r}`]);
+    const a = t(y.value, y[`value__${r}`]),
+      s = t(y.icon, y[`icon__${r}`]);
     return (0, v.jsxs)("div", {
       className: y.base,
       children: [
         (0, v.jsx)("span", { className: s }),
         (0, v.jsx)("span", {
           className: a,
-          children: (0, v.jsx)(t, { value: e, format: r === o.gold ? "gold" : "integral" }),
+          children: (0, v.jsx)(_, { value: e, format: r === o.gold ? "gold" : "integral" }),
         }),
       ],
     });
   },
-  [C, f] = _()(({ observableModel: e }) => ({ rewards: e.array("rewards") }), a),
+  [C, f] = n()(({ observableModel: e }) => ({ rewards: e.array("rewards") }), a),
   x = "Content_7bb15980",
   m = "Content_separator_9582cf97",
   j = "Content_image_c31329d1",
@@ -91,8 +91,8 @@ var y = {
       ],
     });
   }),
-  S = () => (0, v.jsx)(c, { children: (0, v.jsx)(c.Decorator, { children: (0, v.jsx)(O, {}) }) });
-d(
+  S = () => (0, v.jsx)(l, { children: (0, v.jsx)(l.Decorator, { children: (0, v.jsx)(O, {}) }) });
+c(
   new i()
     .add(u)
     .addWithProps(C, {})

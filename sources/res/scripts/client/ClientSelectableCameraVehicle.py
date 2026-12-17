@@ -23,7 +23,7 @@ class ClientSelectableCameraVehicle(ClientSelectableCameraObject):
         self._isVehicleLoaded = False
         self.__vehicleTransform = None
         cfg = hangarCFG()
-        shadowModelYOffset = cfg[b'shadow_forward_y_offset'] if BigWorld.getGraphicsSetting(b'RENDER_PIPELINE') == 1 else cfg[b'shadow_deferred_y_offset']
+        shadowModelYOffset = cfg[b'shadow_deferred_y_offset']
         self.__defaultTransform = _VehicleTransformParams(Math.Vector3(0, 0, 0), Math.Vector3(0, 0, 0), shadowModelYOffset)
         return
 

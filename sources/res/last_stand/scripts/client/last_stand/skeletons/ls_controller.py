@@ -39,6 +39,10 @@ class ILSController(IGameController):
         raise NotImplementedError
         return
 
+    def isWelcomeScreenEnabled(self):
+        raise NotImplementedError
+        return
+
     def isLootBoxEntryPointEnabled(self):
         raise NotImplementedError
         return

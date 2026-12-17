@@ -643,6 +643,12 @@ msgstr "Максимальная серия побед в режиме в оди
 msgid "profile/params/tooltip/maxWinSeries/header"
 msgstr "Максимальная серия побед (соло и взвод/супервзвод)"
 
+msgid "profile/params/tooltip/maxWinSeriesSoloPlatoon/body"
+msgstr "Максимальная серия побед в этом режиме, как в одиночку, так и во взводе."
+
+msgid "profile/params/tooltip/maxWinSeriesSoloPlatoon/header"
+msgstr "Максимальная серия побед (в одиночку/взводом)"
+
 msgid "profile/params/tooltip/poiCaptured/body"
 msgstr "Количество захваченных ключевых позиций"
 
@@ -1383,6 +1389,9 @@ msgstr "Максимум очков победы за бой"
 
 msgid "section/statistics/scores/maxWinSeries"
 msgstr "Максимальная серия побед (соло и взвод/супервзвод)"
+
+msgid "section/statistics/scores/maxWinSeriesSoloPlatoon"
+msgstr "Максимальная серия побед (в одиночку/взводом)"
 
 msgid "section/statistics/scores/poiCaptured"
 msgstr "Захваченные ключевые позиции"

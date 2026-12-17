@@ -9,7 +9,7 @@ import {
   n as i,
   oi as l,
   pn as r,
-  tn as d,
+  rn as d,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { h as m } from "../../chunks/vendor.js";

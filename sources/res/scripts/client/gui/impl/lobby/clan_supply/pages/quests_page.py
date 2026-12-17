@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import json, logging, typing, SoundGroups
 from adisp import adisp_process
 from frameworks.wulf.view.submodel_presenter import SubModelPresenter
@@ -130,7 +131,7 @@ class QuestsPage(SubModelPresenter):
                     status = ScreenStatus.PLAYER_NOT_IN_CLAN
                 elif not isPrevRewardsEmpty:
                     status = ScreenStatus.PREVIOUS_REWARDS
-                elif any([q for q in questsInfo.quests if q.status == DataQuestStatus.REWARD_AVAILABLE]):
+                elif any(q for q in questsInfo.quests if q.status == DataQuestStatus.REWARD_AVAILABLE):
                     status = ScreenStatus.REWARD_AVAILABLE
                 else:
                     status = ScreenStatus.IN_PROGRESS

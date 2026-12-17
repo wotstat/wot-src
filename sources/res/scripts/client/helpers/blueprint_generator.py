@@ -29,11 +29,15 @@ class BlueprintGenerator(object):
         return
 
     def fini(self):
+        BigWorld.enableBlueprintBuilding(False)
+        self.clear()
+        return
+
+    def clear(self):
         self.__cachedCompound.clear()
         self.__pendingCompound.clear()
         self.__layouts = None
         self.__inProgress = None
-        BigWorld.enableBlueprintBuilding(False)
         return
 
     def generate(self, vehicleCD=None, vehicleName=None, clear=False):

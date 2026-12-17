@@ -1,6 +1,6 @@
 import { r as a } from "./rolldown-runtime.js";
-import { Yn as s, bt as e, ci as l, oi as i } from "./lib.js";
-var t = a(l(), 1),
+import { Yn as s, ci as e, ln as l, oi as i } from "./lib.js";
+var t = a(e(), 1),
   n = {
     base: "Styles_f631575c",
     separator: "Styles_separator_46f5d10f",
@@ -36,8 +36,8 @@ var t = a(l(), 1),
   r = "Point_2663b7cb",
   _ = "Point_points_2ee84436",
   c = "Point_points__special_d4c6e82f",
-  b = "Point_base__hasAdditionalPoints_d8b7e333",
-  p = "Point_value_bcd55687",
+  p = "Point_base__hasAdditionalPoints_d8b7e333",
+  b = "Point_value_bcd55687",
   m = "Point_additionalPoints_6e14e8ef",
   h = "Point_additionalPoints__special_235764b3",
   x = "Point_additionalPointsGlow_4455fb4d",
@@ -52,12 +52,12 @@ var t = a(l(), 1),
     showIcon: t = !0,
   }) =>
     (0, o.jsxs)("div", {
-      className: i(r, s && b),
+      className: i(r, s && p),
       children: [
         (0, o.jsxs)("div", {
           className: i(_, l && c),
           children: [
-            (0, o.jsx)("div", { className: p, children: a }),
+            (0, o.jsx)("div", { className: b, children: a }),
             s &&
               (0, o.jsxs)("div", {
                 className: i(m, l && h),
@@ -108,7 +108,7 @@ var t = a(l(), 1),
   C = ({
     rewardPoints: a,
     hasAdditionalPoints: s = !1,
-    topPlace: l = N.topPlace(),
+    topPlace: e = N.topPlace(),
     hasDraw: i = !0,
     tableColumnWidth: t = 180,
     battleType: n = "",
@@ -122,7 +122,7 @@ var t = a(l(), 1),
           }),
           columnWidth: t,
           labels: a.items.map(({ value: a }) =>
-            (0, o.jsx)(e, { text: l, binding: { place: a.topCount } }),
+            (0, o.jsx)(l, { text: e, binding: { place: a.topCount } }),
           ),
         }),
         (0, o.jsx)(u, { points: a, hasAdditionalPoints: s, win: !0, battleType: n }),

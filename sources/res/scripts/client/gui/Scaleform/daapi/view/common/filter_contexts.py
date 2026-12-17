@@ -29,5 +29,6 @@ def getFilterPopoverSetupContexts(xpRateMultiplier):
        b'event': (FilterSetupContext(asset=b'event_small_icon')), 
        b'isCommonProgression': (FilterSetupContext(asset=b'common_progression')), 
        b'crystals': (FilterSetupContext(asset=b'bons_small')), 
+       b'freeXpReserve': (FilterSetupContext(asset=b'freeXpReserve_small')), 
        b'clanRented': (FilterSetupContext(asset=b'clan_wars')), 
        b'ranked': (FilterSetupContext(asset=b'ranked'))}

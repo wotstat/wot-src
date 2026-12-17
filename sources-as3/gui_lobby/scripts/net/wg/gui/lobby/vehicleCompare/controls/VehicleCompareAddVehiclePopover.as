@@ -9,6 +9,12 @@ package net.wg.gui.lobby.vehicleCompare.controls
       {
          super();
       }
+      
+      override protected function configAddButton() : void
+      {
+         super.configAddButton();
+         addButton.useHtmlText = true;
+      }
    }
 }
 

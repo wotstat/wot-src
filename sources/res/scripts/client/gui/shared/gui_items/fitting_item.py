@@ -23,7 +23,7 @@ from rent_common import SeasonRentDuration
 from telecom_rentals_common import TELECOM_RENTALS_RENT_KEY
 if typing.TYPE_CHECKING:
     from items.vehicle_mechanics_types import VehicleMechanicKey
-    from items.vehicles import VehicleDescr
+    from items.vehicles import VehicleDescriptor
 ICONS_MASK = b'../maps/icons/%(type)s/%(subtype)s%(unicName)s.png'
 _RentalInfoProvider = namedtuple(b'RentalInfoProvider', (b'rentExpiryTime', b'compensations', b'battlesLeft', b'winsLeft', b'seasonRent', b'isRented', b'isTelecomRent', b'anyExpires', b'isExternalRent'))
 SeasonRentInfo = namedtuple(b'SeasonRentInfo', (b'seasonType', b'seasonID', b'duration', b'expiryTime'))

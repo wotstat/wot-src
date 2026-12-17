@@ -1,5 +1,203 @@
 /* stylelint-disable selector-no-qualifying-type */
+/* This file has been edited with the assistance of an AI tool. */
+.StateIcon_31ef9ff8 {
+  width: 80rem;
+  height: 80rem;
+  position: absolute;
+  top: 120rem;
+  left: 120rem;
+}
+
+.StateIcon_disabled_93a8fc2a,
+.StateIcon_ring_5668079c {
+  width: 100%;
+  height: 100%;
+  background: no-repeat center/contain;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.StateIcon_core_5668079c {
+  width: 100%;
+  height: 100%;
+  background: no-repeat center/contain;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.StateIcon_core__init_f012b4c1 {
+  opacity: 0.5;
+} /* stylelint-disable selector-no-qualifying-type */
+/* This file has been edited with the assistance of an AI tool. */
+/* This file has been edited with the assistance of an AI tool. */
+@keyframes AbilityWidget_pulseActivated_21add7eb {
+  0% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes AbilityWidget_pulseAvailable_21add7eb {
+  0% {
+    transform: scale(1.15);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+@keyframes AbilityWidget_flashPulse_21add7eb {
+  from,
+  to {
+    opacity: 0;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+@keyframes AbilityWidget_shake_21add7eb {
+  0% {
+    transform: translateX(0);
+  }
+  15% {
+    transform: translateX(-8rem);
+  }
+  30% {
+    transform: translateX(8rem);
+  }
+  45% {
+    transform: translateX(-6rem);
+  }
+  60% {
+    transform: translateX(6rem);
+  }
+  75% {
+    transform: translateX(-3rem);
+  }
+  90% {
+    transform: translateX(3rem);
+  }
+  100% {
+    transform: translateX(0);
+  }
+}
+@keyframes AbilityWidget_fadeOut_21add7eb {
+  to {
+    opacity: 0;
+  }
+}
+@keyframes AbilityWidget_fadeIn_21add7eb {
+  to {
+    opacity: 1;
+  }
+}
+.AbilityWidget_3cce7c68 {
+  position: relative;
+}
+
+.AbilityWidget_container_b82e5787 {
+  width: 320rem;
+  height: 320rem;
+  position: relative;
+  z-index: 0;
+}
+.AbilityWidget_base__disabled_21add7eb .AbilityWidget_container_b82e5787 {
+  animation: AbilityWidget_shake_21add7eb 0.6s ease-in-out forwards;
+}
+
+.AbilityWidget_composition_56ea6cec {
+  width: 100%;
+  height: 100%;
+  mix-blend-mode: screen;
+  backdrop-filter: empty;
+  position: relative;
+}
+
+.AbilityWidget_glow_c1e5ef {
+  width: 100%;
+  height: 100%;
+  background: no-repeat center/contain;
+  opacity: 1;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.AbilityWidget_base__disabled_21add7eb .AbilityWidget_glow_c1e5ef {
+  background-image: url("R.images.gui.maps.icons.battle.mechanics.glow.disabled");
+}
+.AbilityWidget_base__ready_21add7eb .AbilityWidget_glow_c1e5ef {
+  background-image: url("R.images.gui.maps.icons.battle.mechanics.glow.ready");
+}
+.AbilityWidget_base__notReady_21add7eb .AbilityWidget_glow_c1e5ef {
+  background-image: url("R.images.gui.maps.icons.battle.mechanics.glow.ready");
+  opacity: 0.5;
+}
+.AbilityWidget_base__activated_21add7eb .AbilityWidget_glow_c1e5ef {
+  animation: AbilityWidget_fadeOut_21add7eb 0.1s 0.4s forwards;
+}
+
+.AbilityWidget_shadow_96e3351d {
+  width: 100%;
+  height: 100%;
+  background: url("R.images.gui.maps.icons.battle.mechanics.shadow") no-repeat center/contain;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.AbilityWidget_flash_f523b0f2 {
+  width: 100%;
+  height: 100%;
+  background: url("R.images.gui.maps.icons.battle.mechanics.flash") no-repeat center/contain;
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+.AbilityWidget_base__activated_21add7eb .AbilityWidget_flash_f523b0f2 {
+  animation: AbilityWidget_flashPulse_21add7eb 0.5s;
+}
+
+.AbilityWidget_pulse_b61d34d5 {
+  transform-origin: center;
+}
+.AbilityWidget_pulse__activated_d9f05f38 {
+  animation: AbilityWidget_pulseActivated_21add7eb 0.2s;
+}
+.AbilityWidget_pulse__available_3be1240b {
+  animation: AbilityWidget_pulseAvailable_21add7eb 0.2s;
+}
+
+.AbilityWidget_default_e82a2814 {
+  opacity: 1;
+  transition: opacity 0.1s;
+}
+.AbilityWidget_base__activated_21add7eb .AbilityWidget_default_e82a2814 {
+  animation: AbilityWidget_fadeOut_21add7eb 0.1s 0.4s forwards;
+}
+.AbilityWidget_base__preBattle_21add7eb .AbilityWidget_default_e82a2814,
+.AbilityWidget_base__cooldown_21add7eb .AbilityWidget_default_e82a2814,
+.AbilityWidget_base__deploying_21add7eb .AbilityWidget_default_e82a2814 {
+  opacity: 0;
+}
+
+.AbilityWidget_init_950847d8 {
+  opacity: 0;
+  transition: opacity 0.1s;
+}
+.AbilityWidget_base__activated_21add7eb .AbilityWidget_init_950847d8 {
+  animation: AbilityWidget_fadeIn_21add7eb 0.1s 0.4s forwards;
+}
+.AbilityWidget_base__preBattle_21add7eb .AbilityWidget_init_950847d8,
+.AbilityWidget_base__cooldown_21add7eb .AbilityWidget_init_950847d8,
+.AbilityWidget_base__deploying_21add7eb .AbilityWidget_init_950847d8 {
+  opacity: 1;
+} /* stylelint-disable selector-no-qualifying-type */
+/* This file has been edited with the assistance of an AI tool. */
 .crosshair {
+  --hotkey-left: auto;
+  --hotkey-right: 67rem;
   position: absolute;
   top: 50%;
   left: 50%;
@@ -8,4 +206,44 @@
 .crosshair__type-Arcade {
   top: 42.5%;
   left: 50%;
+}
+.crosshair__slot-central,
+.crosshair__slot-left,
+.crosshair__slot-right,
+.crosshair__slot-info {
+  position: absolute;
+}
+.crosshair__slot-central {
+  top: 0;
+  left: 0;
+}
+.crosshair__slot-left {
+  --hotkey-left: auto;
+  --hotkey-right: 180rem;
+  top: 100rem;
+  left: -150rem;
+}
+.crosshair__slot-right {
+  --hotkey-left: 180rem;
+  --hotkey-right: auto;
+  top: 100rem;
+  left: 150rem;
+}
+.crosshair__slot-info {
+  top: 47rem;
+  left: 47rem;
+}
+.crosshair__type-Sniper .crosshair__slot-left {
+  top: 190rem;
+  left: -190rem;
+}
+.crosshair__type-Sniper .crosshair__slot-right {
+  top: 190rem;
+  left: 190rem;
+}
+.crosshair__hotkey {
+  position: absolute;
+  top: 180rem;
+  right: var(--hotkey-right);
+  left: var(--hotkey-left);
 }

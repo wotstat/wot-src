@@ -70,6 +70,9 @@ msgstr "Own the&nbsp;Pz.Kpfw.&nbsp;IV Ausf.&nbsp;F2 (Tier&nbsp;%(level)s)"
 msgid "description/G200_Chi_Go"
 msgstr "Own the&nbsp;Chi-Go (Tier&nbsp;%(level)s)"
 
+msgid "description/G205_Jagdpanzer_7_Pfanne"
+msgstr "Own the&nbsp;Jagdpanzer&nbsp;7&nbsp;Pfanne (Tier&nbsp;%(level)s)"
+
 msgid "description/G32_PzV_PzIV_CN"
 msgstr "Own the&nbsp;Pz.Kpfw.&nbsp;V Berge-Panther (Tier&nbsp;%(level)s)"
 
@@ -169,6 +172,9 @@ msgstr "Own the&nbsp;Object&nbsp;907 (Tier&nbsp;%(level)s)"
 msgid "description/R99_T44_122"
 msgstr "Own the&nbsp;T-44-122 (Tier&nbsp;%(level)s)"
 
+msgid "description/S40_Tornrigg"
+msgstr "Own the&nbsp;Tornrigg (Tier&nbsp;%(level)s)"
+
 msgid "description/branch_china_Ch19_121"
 msgstr "Research all vehicles in the Chinese medium branch that leads to the&nbsp;121 (Tier&nbsp;%(level)s)"
 
@@ -198,6 +204,9 @@ msgstr "Research all vehicles in the Czechoslovakian light branch that leads to 
 
 msgid "description/branch_czech_Cz46_Vz_63P"
 msgstr "Research all vehicles in the Czechoslovakian heavy branch that leads to the&nbsp;Vz.&nbsp;63P (Tier&nbsp;%(level)s)"
+
+msgid "description/branch_czech_Cz47_Vz_75"
+msgstr "Research all vehicles in the Czechoslovakian TD branch that leads to the&nbsp;Vz.&nbsp;75&nbsp;Lovec (Tier&nbsp;%(level)s)"
 
 msgid "description/branch_france_F108_Panhard_EBR_105"
 msgstr "Research all vehicles in the French light branch that leads to the Panhard EBR&nbsp;105 (Tier&nbsp;%(level)s)"
@@ -250,6 +259,9 @@ msgstr "Research all vehicles in the German TD branch that leads to the&nbsp;Hir
 msgid "description/branch_germany_G197_Pz_Kpfw_Neu"
 msgstr "Research all vehicles in the German heavy branch that leads to the&nbsp;Pz.Kpfw.&nbsp;Neu (Tier&nbsp;%(level)s)"
 
+msgid "description/branch_germany_G203_E_55"
+msgstr "Research all vehicles in the German medium branch that leads to the E 55 (Tier&nbsp;%(level)s)"
+
 msgid "description/branch_germany_G42_Maus"
 msgstr "Research all vehicles in the German heavy branch that leads to the&nbsp;Maus (Tier&nbsp;%(level)s)"
 
@@ -261,9 +273,6 @@ msgstr "Research all vehicles in the German SPG branch that leads to the&nbsp;G.
 
 msgid "description/branch_germany_G72_JagdPz_E100"
 msgstr "Research all vehicles in the German TD branch that leads to the Jagdpanzer E&nbsp;100 (Tier&nbsp;%(level)s)"
-
-msgid "description/branch_germany_G73_E50_Ausf_M"
-msgstr "Research all vehicles in the German medium branch that leads to the&nbsp;E&nbsp;50 Ausf.&nbsp;M (Tier&nbsp;%(level)s)"
 
 msgid "description/branch_germany_G89_Leopard1"
 msgstr "Research all vehicles in the German medium branch that leads to the Leopard&nbsp;1 (Tier&nbsp;%(level)s)"
@@ -408,6 +417,9 @@ msgstr "Research all vehicles in the Soviet heavy branch that leads to the&nbsp;
 
 msgid "description/branch_ussr_R230_Object_432U"
 msgstr "Research all vehicles in the Soviet medium branch that leads to the&nbsp;Object&nbsp;432U (Tier&nbsp;%(level)s)"
+
+msgid "description/branch_ussr_R245_Object_720"
+msgstr "Research all vehicles in the Soviet heavy branch that leads to the&nbsp;Object&nbsp;720 (Tier&nbsp;%(level)s)"
 
 msgid "description/branch_ussr_R45_IS_7"
 msgstr "Research all vehicles in the Soviet heavy branch that leads to the&nbsp;IS-7 (Tier&nbsp;%(level)s)"
@@ -910,6 +922,18 @@ msgstr "DBV-152"
 msgid "name/Cz46_Vz_63P"
 msgstr "Vz.&nbsp;63P"
 
+msgid "name/Cz47_Vz_75"
+msgstr "Vz.&nbsp;75&nbsp;Lovec"
+
+msgid "name/Cz48_STP_50"
+msgstr "STP-50"
+
+msgid "name/Cz50_STP_65"
+msgstr "STP-65"
+
+msgid "name/Cz51_STP_85"
+msgstr "STP-85"
+
 msgid "name/F06_ARL_44"
 msgstr "ARL&nbsp;44"
 
@@ -1104,6 +1128,12 @@ msgstr "Kampfpanzer&nbsp;67"
 
 msgid "name/G200_Chi_Go"
 msgstr "Chi-Go"
+
+msgid "name/G203_E_55"
+msgstr "E 55"
+
+msgid "name/G205_Jagdpanzer_7_Pfanne"
+msgstr "Jagdpanzer 7 Pfanne"
 
 msgid "name/G24_VK3002DB"
 msgstr "VK&nbsp;30.02&nbsp;(D)"
@@ -1639,6 +1669,9 @@ msgstr "Object&nbsp;432U"
 msgid "name/R23_T_43"
 msgstr "T-43"
 
+msgid "name/R245_Object_720"
+msgstr "Object&nbsp;720"
+
 msgid "name/R26_SU_8"
 msgstr "SU-8"
 
@@ -1768,6 +1801,9 @@ msgstr "UDES&nbsp;14 Alt&nbsp;5"
 msgid "name/S36_Strv_107_12"
 msgstr "Strv&nbsp;107-12"
 
+msgid "name/S40_Tornrigg"
+msgstr "Tornrigg"
+
 msgid "name/S41_BV_111"
 msgstr "BV-111"
 
@@ -1800,6 +1836,9 @@ msgstr "Czechoslovakia: Vz.&nbsp;71&nbsp;Tesák"
 
 msgid "name/branch_czech_Cz46_Vz_63P"
 msgstr "Czechoslovakia: Vz.&nbsp;63P"
+
+msgid "name/branch_czech_Cz47_Vz_75"
+msgstr "Czechoslovakia: Vz.&nbsp;75&nbsp;Lovec"
 
 msgid "name/branch_france_F108_Panhard_EBR_105"
 msgstr "France: Panhard EBR&nbsp;105"
@@ -1852,6 +1891,9 @@ msgstr "Germany: Hirschkäfer"
 msgid "name/branch_germany_G197_Pz_Kpfw_Neu"
 msgstr "Germany: Pz.Kpfw.&nbsp;Neu"
 
+msgid "name/branch_germany_G203_E_55"
+msgstr "Germany: E 55"
+
 msgid "name/branch_germany_G42_Maus"
 msgstr "Germany: Maus"
 
@@ -1863,9 +1905,6 @@ msgstr "Germany: G.W.&nbsp;E&nbsp;100"
 
 msgid "name/branch_germany_G72_JagdPz_E100"
 msgstr "Germany: Jagdpanzer&nbsp;E&nbsp;100"
-
-msgid "name/branch_germany_G73_E50_Ausf_M"
-msgstr "Germany: E&nbsp;50 Ausf.&nbsp;M"
 
 msgid "name/branch_germany_G89_Leopard1"
 msgstr "Germany: Leopard&nbsp;1"
@@ -2010,6 +2049,9 @@ msgstr "U.S.S.R.: KR-1"
 
 msgid "name/branch_ussr_R230_Object_432U"
 msgstr "U.S.S.R.: Object&nbsp;432U"
+
+msgid "name/branch_ussr_R245_Object_720"
+msgstr "U.S.S.R.: Object&nbsp;720"
 
 msgid "name/branch_ussr_R45_IS_7"
 msgstr "U.S.S.R.: IS-7"

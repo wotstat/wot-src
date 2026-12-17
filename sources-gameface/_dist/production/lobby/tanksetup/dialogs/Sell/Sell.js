@@ -3132,7 +3132,7 @@
                   }
               }),
               (this.allowOnlyNumbers = (u) => {
-                u.which in te || u.preventDefault();
+                (u.which >= te.ZERO && u.which <= te.NINE) || u.preventDefault();
               }),
               (this.increment = () => {
                 const u = Math.min(

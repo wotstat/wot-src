@@ -89,6 +89,7 @@ class BattleParams(object):
     VEHICLE_AOI_RADIUS = b'vehicleAoIRadius'
     SOUND_NOTIFICATIONS = b'soundNotifications'
     DIVING_DESTRUCTION_DELAY = b'divingDestructionDelay'
+    LIFT_OVER_DELAY = b'liftOverDelay'
     STUN_FACTOR_ENGINE_POWER = b'stunFactorEnginePower'
     STUN_FACTOR_VEHICLE_ROTATION_SPEED = b'stunFactorVehicleRotationSpeed'
     STUN_FACTOR_TURRET_TRAVERSE = b'stunFactorTurretTraverse'

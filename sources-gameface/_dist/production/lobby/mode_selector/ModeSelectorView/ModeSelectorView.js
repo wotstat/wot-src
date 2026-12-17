@@ -4877,8 +4877,10 @@
           Fa = {
             widgetOverlay: "FunRandomCard_widgetOverlay_bbcf6",
             subtitle: "FunRandomCard_subtitle_f020f",
+            subtitle__disabled: "FunRandomCard_subtitle__disabled_a8e65",
             belowStatus: "FunRandomCard_belowStatus_ce3c5",
             belowStatus__hidden: "FunRandomCard_belowStatus__hidden_fdc51",
+            belowStatus__disabled: "FunRandomCard_belowStatus__disabled_c8272",
           },
           pa = ["size", "showWidget", "widget", "isContentVisible", "resourcesFolderName"];
         function fa() {
@@ -4928,8 +4930,12 @@
                       l &&
                       n().createElement(Ca, fa({}, _, { isContentVisible: r, assetsPointer: i })),
                     classNames: {
-                      belowStatus: s()(Fa.belowStatus, !l && Fa.belowStatus__hidden),
-                      subtitle: Fa.subtitle,
+                      belowStatus: s()(
+                        Fa.belowStatus,
+                        !l && Fa.belowStatus__hidden,
+                        o.isDisabled && Fa.belowStatus__disabled,
+                      ),
+                      subtitle: s()(Fa.subtitle, o.isDisabled && Fa.subtitle__disabled),
                     },
                     resourcesFolderName: i,
                   },

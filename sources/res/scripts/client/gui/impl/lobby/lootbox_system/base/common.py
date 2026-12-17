@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import weakref
+from future.utils import viewvalues
 from typing import TYPE_CHECKING
 from frameworks.wulf import View, ViewEvent, Window
 from gui.impl.pub.view_component import ViewComponent
@@ -97,11 +99,11 @@ class PresentersMap(object):
 
         return
 
-    def itervalues(self):
-        return self.__presenters.itervalues()
+    def values(self):
+        return viewvalues(self.__presenters)
 
     def clear(self):
-        for presenter in self.__presenters.itervalues():
+        for presenter in viewvalues(self.__presenters):
             presenter.finalize()
             presenter.clear()
 

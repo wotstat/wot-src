@@ -18,12 +18,12 @@
       },
       85: (e, u, t) => {
         "use strict";
-        t.d(u, { O: () => _e });
+        t.d(u, { O: () => Ee });
         var n = {};
         (t.r(n),
           t.d(n, {
             mouse: () => A,
-            off: () => _,
+            off: () => E,
             on: () => m,
             onMinimize: () => d,
             onResize: () => c,
@@ -90,8 +90,8 @@
           l = s("self.onScaleUpdated"),
           d = s("clientMinimized"),
           m = (e, u) => engine.on(e, u),
-          _ = (e, u) => engine.off(e, u),
-          E = { down: s("mousedown"), up: s("mouseup"), move: s("mousemove") };
+          E = (e, u) => engine.off(e, u),
+          _ = { down: s("mousedown"), up: s("mouseup"), move: s("mousemove") };
         const A = (function () {
           const e = { listeners: 0, enabled: !0, initialized: !1 };
           function u() {
@@ -119,7 +119,7 @@
                   e.listeners += 1;
                   let r = !0;
                   const a = `mouse${u}`,
-                    i = E[u]((e) => t([e, "outside"]));
+                    i = _[u]((e) => t([e, "outside"]));
                   function s(e) {
                     t([e, "inside"]);
                   }
@@ -365,7 +365,7 @@
           }
           (u(), engine.on("self.onPaddingsUpdated", () => u()));
         }
-        const _e = { view: i, client: r, sound: v, intl: C };
+        const Ee = { view: i, client: r, sound: v, intl: C };
       },
       20: (e, u, t) => {
         "use strict";
@@ -662,8 +662,8 @@
           l = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1 }),
           d = Object.freeze({ SHORT_FORMAT: 0, LONG_FORMAT: 1, YEAR_MONTH: 2 });
         var m = t(20),
-          _ = t(85);
-        const E = ["args"];
+          E = t(85);
+        const _ = ["args"];
         function A(e, u, t, n, r, a, i) {
           try {
             var s = e[a](i),
@@ -722,7 +722,7 @@
                       t[n] = e[n];
                     }
                   return t;
-                })(u, E);
+                })(u, _);
               void 0 !== r
                 ? viewEnv.handleViewEvent(
                     Object.assign({ __Type: t, type: e }, a, {
@@ -776,17 +776,17 @@
               });
             },
             sendShowPopOverEvent: (e, u, t, n, r = R.invalid("resId"), a) => {
-              const i = _.O.view.getViewGlobalPosition(),
+              const i = E.O.view.getViewGlobalPosition(),
                 o = t.getBoundingClientRect(),
                 c = o.x,
                 l = o.y,
                 d = o.width,
                 m = o.height,
-                E = {
-                  x: _.O.view.pxToRem(c) + i.x,
-                  y: _.O.view.pxToRem(l) + i.y,
-                  width: _.O.view.pxToRem(d),
-                  height: _.O.view.pxToRem(m),
+                _ = {
+                  x: E.O.view.pxToRem(c) + i.x,
+                  y: E.O.view.pxToRem(l) + i.y,
+                  width: E.O.view.pxToRem(d),
+                  height: E.O.view.pxToRem(m),
                 };
               g(s.POP_OVER, {
                 isMouseEvent: !0,
@@ -794,7 +794,7 @@
                 decoratorID: n || R.invalid("resId"),
                 targetID: r,
                 direction: u,
-                bbox: F(E),
+                bbox: F(_),
                 on: !0,
                 args: a,
               });
@@ -967,7 +967,7 @@
         }
         const d = l(),
           m = (0, a.createContext)(d),
-          _ = ["children"];
+          E = ["children"];
         (0, a.memo)((e) => {
           let u = e.children,
             t = (function (e, u) {
@@ -979,7 +979,7 @@
                   t[n] = e[n];
                 }
               return t;
-            })(e, _);
+            })(e, E);
           const n = (0, a.useContext)(m),
             r = n.extraLarge,
             i = n.large,
@@ -987,7 +987,7 @@
             c = n.small,
             l = n.extraSmall,
             d = n.extraLargeWidth,
-            E = n.largeWidth,
+            _ = n.largeWidth,
             A = n.mediumWidth,
             F = n.smallWidth,
             D = n.extraSmallWidth,
@@ -1005,7 +1005,7 @@
             if (t.extraSmall && l) return u;
           } else {
             if (t.extraLargeWidth && d) return s(u, t, f);
-            if (t.largeWidth && E) return s(u, t, f);
+            if (t.largeWidth && _) return s(u, t, f);
             if (t.mediumWidth && A) return s(u, t, f);
             if (t.smallWidth && F) return s(u, t, f);
             if (t.extraSmallWidth && D) return s(u, t, f);
@@ -1025,7 +1025,7 @@
           }
           return null;
         });
-        const E = ({ children: e }) => {
+        const _ = ({ children: e }) => {
           const u = (0, a.useState)(l),
             t = u[0],
             n = u[1],
@@ -1216,7 +1216,7 @@
                 }
               return t;
             })(e, S);
-          return i().createElement(E, null, i().createElement(w, t, u));
+          return i().createElement(_, null, i().createElement(w, t, u));
         };
         var M = t(533),
           P = t.n(M),
@@ -1452,9 +1452,9 @@
               l = e.onMouseDown,
               d = e.onMouseUp,
               m = e.side,
-              _ = void 0 === m ? "left" : m,
-              E = e.type,
-              A = void 0 === E ? "back" : E,
+              E = void 0 === m ? "left" : m,
+              _ = e.type,
+              A = void 0 === _ ? "back" : _,
               D = e.soundHover,
               g = void 0 === D ? "highlight" : D,
               p = e.soundClick,
@@ -1500,7 +1500,7 @@
                   className: F()(
                     Y.base,
                     Y[`base__${A}`],
-                    Y[`base__${_}`],
+                    Y[`base__${E}`],
                     null == r ? void 0 : r.base,
                   ),
                   onMouseEnter: B,
@@ -1518,7 +1518,7 @@
                   className: F()(
                     Y.icon,
                     Y[`icon__${A}`],
-                    Y[`icon__${_}`],
+                    Y[`icon__${E}`],
                     null == r ? void 0 : r.icon,
                   ),
                 },
@@ -1597,8 +1597,8 @@
               l = void 0 !== c && c,
               d = e.ignoreMouseClick,
               m = void 0 !== d && d,
-              _ = e.decoratorId,
-              E = void 0 === _ ? 0 : _,
+              E = e.decoratorId,
+              _ = void 0 === E ? 0 : E,
               A = e.isEnabled,
               F = void 0 === A || A,
               D = e.targetId,
@@ -1646,19 +1646,19 @@
               ),
               v = (0, a.useCallback)(() => {
                 (B.current.isVisible && B.current.timeoutId) ||
-                  (te(t, E, { isMouseEvent: !0, on: !0, arguments: ue(n) }, f),
+                  (te(t, _, { isMouseEvent: !0, on: !0, arguments: ue(n) }, f),
                   p && p(),
                   (B.current.isVisible = !0));
-              }, [t, E, n, f, p]),
+              }, [t, _, n, f, p]),
               b = (0, a.useCallback)(() => {
                 if (B.current.isVisible || B.current.timeoutId) {
                   const e = B.current.timeoutId;
                   (e > 0 && (clearTimeout(e), (B.current.timeoutId = 0)),
-                    te(t, E, { on: !1 }, f),
+                    te(t, _, { on: !1 }, f),
                     B.current.isVisible && h && h(),
                     (B.current.isVisible = !1));
                 }
-              }, [t, E, f, h]),
+              }, [t, _, f, h]),
               y = (0, a.useCallback)((e) => {
                 B.current.isVisible &&
                   ((B.current.prevTarget = document.elementFromPoint(e.clientX, e.clientY)),
@@ -1838,8 +1838,8 @@
               ? i().createElement(ne, de({}, u, { contentId: r }), n)
               : i().createElement(ie, u, n);
           },
-          _e = "ExceededMessage_wrapper_c0dbd",
-          Ee = "ExceededMessage_base_ead29",
+          Ee = "ExceededMessage_wrapper_c0dbd",
+          _e = "ExceededMessage_base_ead29",
           Ae = "ExceededMessage_limitIcon_b2fef",
           Fe = "ExceededMessage_hidden_a6592",
           De = "ExceededMessage_limitWrapper__enter_a8cb6",
@@ -1854,7 +1854,7 @@
           ve = ({ className: e, exceeded: u, amountOfPersonalDiscounts: t, onClick: n }) =>
             i().createElement(
               q.Z,
-              { className: F()(e, _e) },
+              { className: F()(e, Ee) },
               i().createElement(
                 K.Z,
                 { key: String(`${u}${t > 5}`), timeout: 350, classNames: fe },
@@ -1865,7 +1865,7 @@
                     ? t > 5
                       ? i().createElement(
                           "div",
-                          { className: F()(Ee) },
+                          { className: F()(_e) },
                           i().createElement(
                             "div",
                             null,
@@ -1881,7 +1881,7 @@
                         )
                       : i().createElement(
                           me,
-                          { tooltipArgs: Be, className: F()(Ee) },
+                          { tooltipArgs: Be, className: F()(_e) },
                           i().createElement(
                             i().Fragment,
                             null,
@@ -1895,7 +1895,7 @@
                         )
                     : i().createElement(
                         "div",
-                        { className: F()(Ee, Fe) },
+                        { className: F()(_e, Fe) },
                         i().createElement(
                           "div",
                           null,
@@ -2093,7 +2093,7 @@
           mu = {
             contentId: R.views.lobby.personal_exchange_rates.tooltips.ExchangeLimitTooltip("resId"),
           },
-          _u = ({
+          Eu = ({
             primaryCurrency: e,
             rate: u,
             discount: t,
@@ -2149,7 +2149,7 @@
               )
             );
           };
-        let Eu = (function (e) {
+        let _u = (function (e) {
           return (
             (e[(e.LEFT = 0)] = "LEFT"),
             (e[(e.WHEEL = 1)] = "WHEEL"),
@@ -2219,8 +2219,8 @@
             onMouseLeave: l,
             onClick: d,
             isFocused: m = !1,
-            type: _ = Du.primary,
-            soundHover: E = "highlight",
+            type: E = Du.primary,
+            soundHover: _ = "highlight",
             soundClick: A = "play",
           }) => {
             const D = (0, a.useRef)(null),
@@ -2251,7 +2251,7 @@
                   ref: D,
                   className: F()(
                     Fu.base,
-                    Fu[`base__${_}`],
+                    Fu[`base__${E}`],
                     t && Fu.base__disabled,
                     u && Fu[`base__${u}`],
                     p && Fu.base__focus,
@@ -2259,7 +2259,7 @@
                     n,
                   ),
                   onMouseEnter: function (e) {
-                    t || (null !== E && Au(E), r && r(e));
+                    t || (null !== _ && Au(_), r && r(e));
                   },
                   onMouseMove: function (e) {
                     s && s(e);
@@ -2269,7 +2269,7 @@
                   },
                   onMouseDown: function (e) {
                     if (t) return;
-                    const u = e.button === Eu.LEFT;
+                    const u = e.button === _u.LEFT;
                     (null !== A && u && Au(A),
                       o && o(e),
                       m && (t || (D.current && (D.current.focus(), h(!0)))),
@@ -2282,7 +2282,7 @@
                     t || (d && d(e));
                   },
                 },
-                _ !== Du.ghost &&
+                E !== Du.ghost &&
                   i().createElement(
                     i().Fragment,
                     null,
@@ -2602,25 +2602,25 @@
                       },
                       cleanup: d,
                     }),
-                    _ = { mode: t, model: m, externalModel: s, cleanup: d };
+                    E = { mode: t, model: m, externalModel: s, cleanup: d };
                   return {
                     model: m,
-                    controls: "mocks" === t && r ? r.controls(_) : u(_),
+                    controls: "mocks" === t && r ? r.controls(E) : u(E),
                     externalModel: s,
                     mode: t,
                   };
                 },
                 m = (0, a.useRef)(!1),
-                _ = (0, a.useState)(n),
-                E = _[0],
-                A = _[1],
+                E = (0, a.useState)(n),
+                _ = E[0],
+                A = E[1],
                 F = (0, a.useState)(() => d(n, r, c)),
                 D = F[0],
                 g = F[1];
               return (
                 (0, a.useEffect)(() => {
-                  m.current ? g(d(E, r, c)) : (m.current = !0);
-                }, [c, E, r]),
+                  m.current ? g(d(_, r, c)) : (m.current = !0);
+                }, [c, _, r]),
                 (0, a.useEffect)(() => {
                   A(n);
                 }, [n]),
@@ -2751,7 +2751,7 @@
             (e, u, t) => ((e[u] = t), e),
             {},
           );
-        function _t(e) {
+        function Et(e) {
           var u = (function (e, u) {
             if ("object" != typeof e || !e) return e;
             var t = e[Symbol.toPrimitive];
@@ -2764,7 +2764,7 @@
           })(e, "string");
           return "symbol" == typeof u ? u : u + "";
         }
-        const Et = 2147483647,
+        const _t = 2147483647,
           At = { field: ct, direction: dt },
           Ft = Vu()(
             ({ observableModel: e, externalModel: u, readByPath: t }) => {
@@ -2848,7 +2848,7 @@
                         const a = u === lt ? [t, r] : [r, t];
                         return n[e](...a) || n[ct](...a) || n[st](...a);
                       };
-                    })(u.field, u.direction, (e) => E(e.vehicleCD));
+                    })(u.field, u.direction, (e) => _(e.vehicleCD));
                   return [...s.vehicles.get()].sort(t);
                 }),
                 l = (0, tt.Om)(() => o(ut.gold)),
@@ -2856,7 +2856,7 @@
                 m = (0, tt.Om)(() => s.vehicles.get().reduce((e, u) => e + u.amountOfCombatXp, 0), {
                   keepAlive: !0,
                 }),
-                _ = (0, tt.Om)(
+                E = (0, tt.Om)(
                   () =>
                     Object.values(s.selectedVehicles.get()).reduce(
                       (e, { amountOfCombatXp: u }) => e + u,
@@ -2864,7 +2864,7 @@
                     ),
                   { keepAlive: !0 },
                 ),
-                E = (0, tt.Om)((e) => Boolean(s.selectedVehicles.get()[e])),
+                _ = (0, tt.Om)((e) => Boolean(s.selectedVehicles.get()[e])),
                 A = (0, tt.Om)(
                   () =>
                     Boolean(s.vehicles.get().length) &&
@@ -2877,8 +2877,8 @@
                   ],
                   { keepAlive: !0 },
                 ),
-                D = (0, tt.Om)(() => Math.min(Et, r.maxResourceAmountForExchange.get())),
-                g = (0, tt.Om)(() => Math.min(Et, r.maxGoldAmountForExchange.get())),
+                D = (0, tt.Om)(() => Math.min(_t, r.maxResourceAmountForExchange.get())),
+                g = (0, tt.Om)(() => Math.min(_t, r.maxGoldAmountForExchange.get())),
                 p = (0, tt.Om)(() => {
                   const e = s.discount.get();
                   return (
@@ -2888,8 +2888,8 @@
               return Object.assign({}, s, {
                 computes: {
                   afterExchange: F,
-                  vehicle: { sorted: c, selected: E, allSelected: A },
-                  xp: { balance: d, maximum: D, allAvailable: m, available: _ },
+                  vehicle: { sorted: c, selected: _, allSelected: A },
+                  xp: { balance: d, maximum: D, allAvailable: m, available: E },
                   gold: { balance: l, maximum: g },
                   exceeded: p,
                 },
@@ -2948,7 +2948,7 @@
                                 t[n] = e[n];
                               }
                             return t;
-                          })(t, [n].map(_t)));
+                          })(t, [n].map(Et)));
                       u.selectedVehicles.set(r);
                     } else
                       u.selectedVehicles.set(
@@ -3241,19 +3241,19 @@
                   d = this.props.currencyType ? T.Z5.getNumberFormat(l, T.B3.GOLD) : l.toString(),
                   m = !isNaN(Number(i.replace(" ", "")));
                 n.value = d;
-                const _ = new RegExp(/\d/g);
-                let E = 0;
+                const E = new RegExp(/\d/g);
+                let _ = 0;
                 for (let e = 0; e < o; e++) {
                   const u = i[e] || "",
-                    t = d[E] || "";
-                  if (u.match(_) || u === t) {
-                    for (; u !== d[E] && E < d.length;) E++;
-                    E++;
+                    t = d[_] || "";
+                  if (u.match(E) || u === t) {
+                    for (; u !== d[_] && _ < d.length;) _++;
+                    _++;
                   }
                 }
-                ("" === i ? (E = 1) : m || (E = i.length),
+                ("" === i ? (_ = 1) : m || (_ = i.length),
                   this.input.current && this.input.current.setSelectionRange(0, 0),
-                  this.setCursorPosition(E, E),
+                  this.setCursorPosition(_, _),
                   this.changeValue(l),
                   this.validationTimer && clearTimeout(this.validationTimer),
                   (this.validationTimer = setTimeout(() => {
@@ -3383,7 +3383,7 @@
                   }
               }),
               (this.allowOnlyNumbers = (e) => {
-                e.which in Nt || e.preventDefault();
+                (e.which >= Nt.ZERO && e.which <= Nt.NINE) || e.preventDefault();
               }),
               (this.increment = () => {
                 const e = this.props.onIncrement ? this.props.onIncrement() : this.props.stepSize,
@@ -3820,8 +3820,8 @@
                 l = void 0 === c ? cn : c,
                 d = (0, a.useRef)(null),
                 m = (0, a.useRef)(null),
-                _ = (0, a.useRef)(!1),
-                E = an(),
+                E = (0, a.useRef)(!1),
+                _ = an(),
                 A = (function (e, u, t) {
                   const n = (0, a.useMemo)(() => xt(t, e), u);
                   return ((0, a.useEffect)(() => n.cancel, [n]), n);
@@ -3836,11 +3836,11 @@
                   scrollPosition: 0,
                   onChange: (e) => {
                     const u = d.current;
-                    u && (t(u, e), E.trigger("change", e), i && _.current && A());
+                    u && (t(u, e), _.trigger("change", e), i && E.current && A());
                   },
-                  onRest: (e) => E.trigger("rest", e),
-                  onStart: (e) => E.trigger("start", e),
-                  onPause: (e) => E.trigger("pause", e),
+                  onRest: (e) => _.trigger("rest", e),
+                  onStart: (e) => _.trigger("start", e),
+                  onPause: (e) => _.trigger("pause", e),
                 })),
                 D = F[0],
                 g = F[1],
@@ -3888,9 +3888,9 @@
                 B = (0, a.useCallback)(
                   (e) => {
                     (0 !== e.deltaY && C(n(e)),
-                      d.current && E.trigger("mouseWheel", e, D.scrollPosition, u(d.current)));
+                      d.current && _.trigger("mouseWheel", e, D.scrollPosition, u(d.current)));
                   },
-                  [D.scrollPosition, C, E],
+                  [D.scrollPosition, C, _],
                 ),
                 f = ((e, u = []) => {
                   const t = (0, a.useRef)(),
@@ -3912,7 +3912,7 @@
                       const e = d.current;
                       e &&
                         (h(s(e, D.scrollPosition.goal), { immediate: !0 }),
-                        E.trigger("resizeHandled"));
+                        _.trigger("resizeHandled"));
                     }),
                   [h, D.scrollPosition.goal],
                 ),
@@ -3921,7 +3921,7 @@
                   if (!e) return;
                   const u = s(e, D.scrollPosition.goal);
                   (u !== D.scrollPosition.goal && h(u, { immediate: !0 }),
-                    E.trigger("recalculateContent"));
+                    _.trigger("recalculateContent"));
                 });
               ((0, a.useEffect)(
                 () => (
@@ -3936,10 +3936,10 @@
                   const e = d.current;
                   if (!e || !i) return;
                   const u = () => {
-                      _.current = !0;
+                      E.current = !0;
                     },
                     t = () => {
-                      _.current = !1;
+                      E.current = !1;
                     };
                   return (
                     e.addEventListener("mouseenter", u),
@@ -3968,9 +3968,9 @@
                   scrollPosition: g,
                   animationScroll: D,
                   recalculateContent: v,
-                  events: { on: E.on, off: E.off },
+                  events: { on: _.on, off: _.off },
                 }),
-                [D.scrollPosition, h, C, E.off, E.on, v, B, g, l.step.clampedArrowStepTimeout],
+                [D.scrollPosition, h, C, _.off, _.on, v, B, g, l.step.clampedArrowStepTimeout],
               );
             };
           },
@@ -3993,8 +3993,8 @@
             forceTriggerMouseMove: o.O.view.forceTriggerMouseMove,
           }),
           mn = "HorizontalBar_base_fa517",
-          _n = "HorizontalBar_base__active_ad89b",
-          En = "HorizontalBar_leftButton_eb8c3",
+          En = "HorizontalBar_base__active_ad89b",
+          _n = "HorizontalBar_leftButton_eb8c3",
           An = "HorizontalBar_rightButton_f5116",
           Fn = "HorizontalBar_track_fd3af",
           Dn = "HorizontalBar_thumb_bb7e0",
@@ -4015,9 +4015,9 @@
                 l = (0, a.useRef)(null),
                 d = (0, a.useRef)(null),
                 m = e.stepTimeout || 100,
-                _ = (0, a.useState)(hn),
-                E = _[0],
-                A = _[1],
+                E = (0, a.useState)(hn),
+                _ = E[0],
+                A = E[1],
                 D = (0, a.useCallback)(
                   (e) => {
                     (A(e),
@@ -4063,7 +4063,7 @@
                     ((u.style.width = `${fn(t, i)}px`),
                       (u.style.display = "flex"),
                       r.current &&
-                        (1 !== i ? r.current.classList.add(_n) : r.current.classList.remove(_n)));
+                        (1 !== i ? r.current.classList.add(En) : r.current.classList.remove(En)));
                   })(),
                     g());
                 });
@@ -4095,7 +4095,7 @@
                   [e],
                 ),
                 (0, a.useEffect)(() => {
-                  if (!E.pending) return;
+                  if (!_.pending) return;
                   const u = o.O.client.events.mouse.move(([u, t]) => {
                       var r;
                       const a = e.contentRef.current,
@@ -4105,7 +4105,7 @@
                         o = d.current;
                       if (!s || !o) return;
                       if ("inside" === t && u.clientX < 0) return;
-                      const c = u.clientX - E.offset - s.getBoundingClientRect().x,
+                      const c = u.clientX - _.offset - s.getBoundingClientRect().x,
                         m = (c / s.offsetWidth) * (null != (r = e.getContainerSize()) ? r : 0);
                       (e.scrollPosition.start({
                         scrollPosition: e.clampPosition(a, m),
@@ -4121,7 +4121,7 @@
                   return () => {
                     (u(), t());
                   };
-                }, [e, E.offset, E.pending, n, D]));
+                }, [e, _.offset, _.pending, n, D]));
               const h = tn((u) => e.applyStepTo(u), m, [e]),
                 C = h[0],
                 B = h[1];
@@ -4139,7 +4139,7 @@
                 "div",
                 { className: F()(mn, u.base), ref: r, onWheel: e.handleMouseWheel },
                 i().createElement("div", {
-                  className: F()(En, u.leftButton),
+                  className: F()(_n, u.leftButton),
                   onMouseDown: (e) => {
                     e.target.classList.contains(pn) || 0 !== e.button || (Au("play"), C(on.Next));
                   },
@@ -4272,9 +4272,9 @@
                 l = (0, a.useRef)(null),
                 d = (0, a.useRef)(null),
                 m = e.stepTimeout || 100,
-                _ = (0, a.useState)(kn),
-                E = _[0],
-                A = _[1],
+                E = (0, a.useState)(kn),
+                _ = E[0],
+                A = E[1],
                 D = (0, a.useCallback)(
                   (e) => {
                     (A(e),
@@ -4355,7 +4355,7 @@
                   );
                 }, [e]),
                 (0, a.useEffect)(() => {
-                  if (!E.pending) return;
+                  if (!_.pending) return;
                   const u = o.O.client.events.mouse.up(() => {
                       D(kn);
                     }),
@@ -4365,7 +4365,7 @@
                           a = d.current,
                           i = e.getContainerSize();
                         if (!r || !a || !i) return;
-                        const s = u.screenY - E.offset - r.getBoundingClientRect().y,
+                        const s = u.screenY - _.offset - r.getBoundingClientRect().y,
                           o = (s / r.offsetHeight) * i;
                         (e.scrollPosition.start({
                           scrollPosition: e.clampPosition(t, o),
@@ -4379,7 +4379,7 @@
                   return () => {
                     (u(), t());
                   };
-                }, [e, E.offset, E.pending, n, D]));
+                }, [e, _.offset, _.pending, n, D]));
               const C = tn((u) => e.applyStepTo(u), m, [e]),
                 B = C[0],
                 f = C[1];
@@ -4536,10 +4536,10 @@
             paddingBottom: d = 0,
           }) => {
             const m = r.scrollApi,
-              _ = (0, a.useRef)(0),
-              E = (0, a.useState)(0),
-              A = E[0],
-              D = E[1],
+              E = (0, a.useRef)(0),
+              _ = (0, a.useState)(0),
+              A = _[0],
+              D = _[1],
               g = (0, a.useState)(null),
               p = g[0],
               h = g[1],
@@ -4567,11 +4567,11 @@
                           (parseFloat(e.paddingLeft) + parseFloat(e.paddingRight)),
                         i = Math.floor(a / u),
                         s = Math.ceil(o.O.view.pxToRem(n.height) / t) + 2 * c;
-                      ((_.current = i), h(i), f(s), r.layoutCalculated(i, s));
+                      ((E.current = i), h(i), f(s), r.layoutCalculated(i, s));
                     }
                   },
                   n = () => {
-                    const u = _.current;
+                    const u = E.current;
                     (e(), r.scrollToIndex(A * u));
                   };
                 return (
@@ -4584,7 +4584,7 @@
               }, [r, m, t, u, c, A]),
               (0, a.useEffect)(() => {
                 const e = (e, u = !0) => {
-                  p && m.applyScroll(Math.floor(e / p) * t + l, { immediate: u });
+                  p && m.applyScroll(e > 0 ? Math.floor(e / p) * t + l : 0, { immediate: u });
                 };
                 return (r.events.on("scrollToIndex", e), () => r.events.off("scrollToIndex", e));
               }, [r, t, p, l, m]),
@@ -4762,14 +4762,14 @@
           lr = "VehicleItemWrapper_base_d9354",
           dr = "VehicleItemWrapper_base__withContent_ac9be",
           mr = "VehicleItemWrapper_background_f6da5",
-          _r = ({ children: e, className: u }) =>
+          Er = ({ children: e, className: u }) =>
             i().createElement(
               "div",
               { className: F()(lr, e && dr, u) },
               i().createElement("div", { className: mr }),
               e,
             ),
-          Er = "VehicleItem_base_fa3b4",
+          _r = "VehicleItem_base_fa3b4",
           Ar = "VehicleItem_checkboxContainer_b0bbc",
           Fr = "VehicleItem_nationContainer_bb46c",
           Dr = "VehicleItem_base__selected_af5f2",
@@ -4793,12 +4793,12 @@
               a = n.computes.vehicle.sorted()[e],
               s = n.computes.vehicle.selected(a.vehicleCD);
             return i().createElement(
-              _r,
+              Er,
               null,
               i().createElement(
                 "div",
                 {
-                  className: F()(Er, s && Dr),
+                  className: F()(_r, s && Dr),
                   onClick: () => {
                     (Au("play"), r.toggleVehicleSelect(a));
                   },
@@ -4913,7 +4913,7 @@
                   (e) =>
                     e < n
                       ? i().createElement(Mr, { key: e, index: e, small: r })
-                      : i().createElement(_r, { key: e }),
+                      : i().createElement(Er, { key: e }),
                 ),
                 i().createElement("div", { className: Lr }),
               ),
@@ -4947,7 +4947,7 @@
                 i().createElement(
                   "div",
                   { className: pt },
-                  i().createElement(_u, {
+                  i().createElement(Eu, {
                     primaryCurrency: O.freeXP,
                     rate: u.exchangeRate.get(),
                     discount: u.discount.get(),

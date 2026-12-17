@@ -39,7 +39,7 @@ class OverviewSubPresenter(SubPresenterBase):
             else:
                 tankman = self._itemsCache.items.getTankman(tankmanID)
                 role = tankman.role
-                for idx, roles in enumerate(tankman.vehicleNativeDescr.type.crewRoles):
+                for idx, roles in enumerate(tankman.vehicleNativeVehType.crewRoles):
                     if roles and role == roles[0]:
                         slotIdx = idx
                         break
@@ -110,6 +110,8 @@ class OverviewSubPresenter(SubPresenterBase):
                 benefits.append(BenefitsEnum.CREDITS)
         if veh.isEarnCrystals:
             benefits.append(BenefitsEnum.BONDS)
+        if veh.isFreeXpReserve:
+            benefits.append(BenefitsEnum.FREE_XP_RESERVE)
         if not veh.isCrewLocked:
             benefits.append(BenefitsEnum.CREWS_TRAIN)
         equipmentsMap = {b'builtinRepairkit': (BenefitsEnum.REPAIR_KIT)}

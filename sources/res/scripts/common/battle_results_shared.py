@@ -3,6 +3,7 @@ import struct
 from builtins import zip
 from future.utils import viewitems
 from past.builtins import xrange
+from math_common import round_py2_style_int
 from constants import PREMIUM_TYPE, PREM_BONUS_TYPES
 VEH_INTERACTION_DETAILS = (
  (b'spotted', b'B', 1, 0),
@@ -51,6 +52,130 @@ _PREM_TYPE_TO_FACTOR100_NAMES = {(PREM_BONUS_TYPES.CREDITS): {(PREMIUM_TYPE.BASI
    (PREM_BONUS_TYPES.DYN_CURRENCIES): {(PREMIUM_TYPE.BASIC): b'premiumFactor100', 
                                        (PREMIUM_TYPE.PLUS): b'premiumPlusFactor100', 
                                        (PREMIUM_TYPE.VIP): b'premiumVipFactor100'}}
+BONUS_CATEGORIES = (
+ (
+  b'credits/damage', b'damage_credits', round_py2_style_int),
+ (
+  b'credits/spotting', b'spotting_credits', round_py2_style_int),
+ (
+  b'credits/spgSpotting', b'spg_spotting_credits', round_py2_style_int),
+ (
+  b'credits/baseCapture', b'base_capture_credits', round_py2_style_int),
+ (
+  b'credits/assistPlus', b'assist_plus_credits', round_py2_style_int),
+ (
+  b'credits/assistPlusTrack', b'assist_plus_track_credits', round_py2_style_int),
+ (
+  b'credits/assistPlusRadio', b'assist_plus_radio_credits', round_py2_style_int),
+ (
+  b'credits/assistPlusStun', b'assist_plus_stun_credits', round_py2_style_int),
+ (
+  b'credits/assistPlusSmoke', b'assist_plus_smoke_credits', round_py2_style_int),
+ (
+  b'credits/assistPlusInspire', b'assist_plus_inspire_credits', round_py2_style_int),
+ (
+  b'credits/assistMinus', b'assist_minus_credits', round_py2_style_int),
+ (
+  b'credits/flagPickupFromBase', b'flag_pickup_base_credits', round_py2_style_int),
+ (
+  b'credits/flagPickupFromGround', b'flag_pickup_ground_credits', round_py2_style_int),
+ (
+  b'credits/flagCapture', b'flag_capture_credits', round_py2_style_int),
+ (
+  b'credits/resourceAbsorption', b'resource_absorption_credits', round_py2_style_int),
+ (
+  b'credits/droppedCapturePoints', b'dropped_capture_points_credits', round_py2_style_int),
+ (
+  b'credits/destructibleDamaged', b'destructible_damaged_credits', round_py2_style_int),
+ (
+  b'credits/destructibleDestroyed', b'destructible_destroyed_credits', round_py2_style_int),
+ (
+  b'credits/sectorCaptured', b'sector_captured_credits', round_py2_style_int),
+ (
+  b'credits/defenderBonus', b'defender_bonus_credits', round_py2_style_int),
+ (
+  b'xp/damage', b'damage_exp', round_py2_style_int),
+ (
+  b'xp/crits', b'crits_exp', round_py2_style_int),
+ (
+  b'xp/kills', b'kill_exp', round_py2_style_int),
+ (
+  b'xp/spotting', b'spotting_exp', round_py2_style_int),
+ (
+  b'xp/spgSpotting', b'spg_spotting_exp', round_py2_style_int),
+ (
+  b'xp/baseCapture', b'base_capture_exp', round_py2_style_int),
+ (
+  b'xp/teamDamage', b'team_damage_exp', round_py2_style_int),
+ (
+  b'xp/cap', b'cap_exp', round_py2_style_int),
+ (
+  b'xp/assistPlus', b'assist_plus_exp', round_py2_style_int),
+ (
+  b'xp/assistPlusTrack', b'assist_plus_track_exp', round_py2_style_int),
+ (
+  b'xp/assistPlusRadio', b'assist_plus_radio_exp', round_py2_style_int),
+ (
+  b'xp/assistPlusStun', b'assist_plus_stun_exp', round_py2_style_int),
+ (
+  b'xp/assistPlusSmoke', b'assist_plus_smoke_exp', round_py2_style_int),
+ (
+  b'xp/assistPlusInspire', b'assist_plus_inspire_exp', round_py2_style_int),
+ (
+  b'xp/assistMinus', b'assist_minus_exp', round_py2_style_int),
+ (
+  b'xp/tanking', b'tanking_exp', round_py2_style_int),
+ (
+  b'xp/tanking2', b'tanking2_exp', round_py2_style_int),
+ (
+  b'xp/flagPickupFromBase', b'flag_pickup_base_exp', round_py2_style_int),
+ (
+  b'xp/flagPickupFromGround', b'flag_pickup_ground_exp', round_py2_style_int),
+ (
+  b'xp/flagCapture', b'flag_capture_exp', round_py2_style_int),
+ (
+  b'xp/resourceAbsorption', b'resource_absorption_exp', round_py2_style_int),
+ (
+  b'xp/droppedCapturePoints', b'dropped_capture_points_exp', round_py2_style_int),
+ (
+  b'xp/destructibleDamaged', b'destructible_damaged_exp', round_py2_style_int),
+ (
+  b'xp/destructibleDestroyed', b'destructible_destroyed_exp', round_py2_style_int),
+ (
+  b'xp/sectorCaptured', b'sector_captured_exp', round_py2_style_int),
+ (
+  b'xp/defenderBonus', b'defender_bonus_exp', round_py2_style_int),
+ (
+  b'xp/role', b'role_exp', round_py2_style_int),
+ (
+  b'assistKill', b'assist_kill', round_py2_style_int),
+ (
+  b'blockAndTakeDamage', b'block_and_take_damage', float),
+ (
+  b'doNearDamage', b'do_near_damage', float),
+ (
+  b'doOwnDamage', b'do_own_damage', float),
+ (
+  b'blockDamage', b'block_damage', float),
+ (
+  b'searchEnemy', b'search_enemy', float),
+ (
+  b'doFarDamage', b'do_far_damage', float),
+ (
+  b'fragAssist', b'frag_assist', float),
+ (
+  b'doStun', b'do_stun', float),
+ (
+  b'doSpgDamage', b'do_spg_damage', float),
+ (
+  b'damageOwnRadio', b'damage_own_radio', round_py2_style_int),
+ (
+  b'doNearDamageSq', b'do_near_damage_sq', float),
+ (
+  b'doGroupStun', b'do_group_stun', float),
+ (
+  b'doInvisAssist', b'do_invis_assist', float))
+BONUS_CATEGORIES_INDICES = dict((x[1][0], x[0]) for x in enumerate(BONUS_CATEGORIES))
 
 class UNIT_CLAN_MEMBERSHIP(object):
     NONE = 0

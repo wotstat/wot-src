@@ -6732,6 +6732,28 @@
 			</value>
 		</badge>
 		<badge>
+			<name>ls26_3_01</name>
+			<type>dict</type>
+			<value>
+				<item>252
+					<name>id</name>
+					<type>int</type>
+				</item>
+				<item>7.07
+					<name>weight</name>
+					<type>float</type>
+				</item>
+				<item>gold
+					<name>highlight</name>
+					<type>string</type>
+				</item>
+				<item>False
+					<name>achievable</name>
+					<type>bool</type>
+				</item>
+			</value>
+		</badge>
+		<badge>
 			<name>comp7_5_3_master</name>
 			<type>dict</type>
 			<value>
@@ -6995,7 +7017,7 @@
 					<name>highlight</name>
 					<type>string</type>
 				</item>
-				<item>True
+				<item>False
 					<name>achievable</name>
 					<type>bool</type>
 				</item>
@@ -7025,7 +7047,7 @@
 					<name>highlight</name>
 					<type>string</type>
 				</item>
-				<item>True
+				<item>False
 					<name>achievable</name>
 					<type>bool</type>
 				</item>
@@ -7059,7 +7081,7 @@
 					<name>type</name>
 					<type>int</type>
 				</item>
-				<item>True
+				<item>False
 					<name>achievable</name>
 					<type>bool</type>
 				</item>
@@ -7354,6 +7376,126 @@
 				<item>gold
 					<name>highlight</name>
 					<type>string</type>
+				</item>
+				<item>True
+					<name>achievable</name>
+					<type>bool</type>
+				</item>
+			</value>
+		</badge>
+		<badge>
+			<name>ho_2027</name>
+			<type>dict</type>
+			<value>
+				<item>253
+					<name>id</name>
+					<type>int</type>
+				</item>
+				<item>4.16
+					<name>weight</name>
+					<type>float</type>
+				</item>
+				<item>23
+					<name>group</name>
+					<type>int</type>
+				</item>
+				<item>gold
+					<name>highlight</name>
+					<type>string</type>
+				</item>
+				<item>False
+					<name>achievable</name>
+					<type>bool</type>
+				</item>
+			</value>
+		</badge>
+		<badge>
+			<name>comp7_6_2_master</name>
+			<type>dict</type>
+			<value>
+				<item>254
+					<name>id</name>
+					<type>int</type>
+				</item>
+				<item>4.25
+					<name>weight</name>
+					<type>float</type>
+				</item>
+				<item>14
+					<name>group</name>
+					<type>int</type>
+				</item>
+				<item>1
+					<name>class</name>
+					<type>int</type>
+				</item>
+				<item>gold
+					<name>highlight</name>
+					<type>string</type>
+				</item>
+				<item>True
+					<name>achievable</name>
+					<type>bool</type>
+				</item>
+			</value>
+		</badge>
+		<badge>
+			<name>comp7_6_2_elite</name>
+			<type>dict</type>
+			<value>
+				<item>255
+					<name>id</name>
+					<type>int</type>
+				</item>
+				<item>4.25
+					<name>weight</name>
+					<type>float</type>
+				</item>
+				<item>14
+					<name>group</name>
+					<type>int</type>
+				</item>
+				<item>1
+					<name>class</name>
+					<type>int</type>
+				</item>
+				<item>gold
+					<name>highlight</name>
+					<type>string</type>
+				</item>
+				<item>True
+					<name>achievable</name>
+					<type>bool</type>
+				</item>
+			</value>
+		</badge>
+		<badge>
+			<name>comp7_6_2_elite_suffix</name>
+			<type>dict</type>
+			<value>
+				<item>256
+					<name>id</name>
+					<type>int</type>
+				</item>
+				<item>1.0
+					<name>weight</name>
+					<type>float</type>
+				</item>
+				<item>19
+					<name>group</name>
+					<type>int</type>
+				</item>
+				<item>3
+					<name>class</name>
+					<type>int</type>
+				</item>
+				<item>2
+					<name>layout</name>
+					<type>int</type>
+				</item>
+				<item>1
+					<name>type</name>
+					<type>int</type>
 				</item>
 				<item>True
 					<name>achievable</name>

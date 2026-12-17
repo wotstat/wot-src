@@ -1,10 +1,10 @@
 import { r as s } from "../../chunks/rolldown-runtime.js";
-import { Nn as o, St as t, ln as e, qt as i, yt as r } from "../../chunks/lib.js";
+import { Ct as o, Jt as t, Pn as e, bt as i, un as r } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
 /* empty css                 */ import { t as l } from "../../chunks/extended_tooltip_decorator.js";
-var [n, a] = t()(({ observableModel: s }) => ({ ...s.primitives(["countdown"]) }), e),
-  d = s(i(), 1),
-  m = o.resolve("strings"),
+var [n, a] = o()(({ observableModel: s }) => ({ ...s.primitives(["countdown"]) }), r),
+  d = s(t(), 1),
+  m = e.resolve("strings"),
   u = () => {
     const { model: s } = a();
     return (0, d.jsx)(l, {
@@ -15,4 +15,4 @@ var [n, a] = t()(({ observableModel: s }) => ({ ...s.primitives(["countdown"]) }
       timerPath: "user_missions.tooltip.daily_quests.new_daily_missions",
     });
   };
-r((0, d.jsx)(n, { children: (0, d.jsx)(u, {}) }));
+i((0, d.jsx)(n, { children: (0, d.jsx)(u, {}) }));

@@ -154,11 +154,17 @@ msgstr "Updated every {{weekDay}}"
 msgid "hub/challenge_missions/card/activeLabel"
 msgstr "Active Mission"
 
+msgid "hub/challenge_missions/card/and"
+msgstr "AND"
+
 msgid "hub/challenge_missions/card/or"
 msgstr "OR"
 
 msgid "hub/challenge_missions/challenges_empty/title"
 msgstr "New missions coming soon..."
+
+msgid "hub/challenge_missions/complexity/custom"
+msgstr "SPOTLIGHT"
 
 msgid "hub/challenge_missions/complexity/easy"
 msgstr "FIGHTER"
@@ -171,6 +177,9 @@ msgstr "ELITE"
 
 msgid "hub/challenge_missions/complexity/tooltip/body"
 msgstr "There are three categories of missions: Fighter, Elite and Ace. Each category brings unique challenges and valuable rewards."
+
+msgid "hub/challenge_missions/complexity/tooltip/custom"
+msgstr "This category features special Crucible missions with valuable rewards."
 
 msgid "hub/challenge_missions/header"
 msgstr "CRUCIBLE"
@@ -271,6 +280,12 @@ msgstr "Enter the Crucible and take on sets of demanding missions with valuable 
 msgid "hub/challenge_missions/notification/start/newChallengesTitle"
 msgstr "NEW CRUCIBLE MISSIONS AVAILABLE!"
 
+msgid "hub/challenge_missions/notification/start/specialText"
+msgstr "Take on the Crucible: a set of demanding missions with valuable rewards waiting at the end."
+
+msgid "hub/challenge_missions/notification/start/specialTitle"
+msgstr "CRUCIBLE: {{ challengeName }} STARTED!"
+
 msgid "hub/challenge_missions/notification/start/text"
 msgstr "Forge your way to glory in the Crucible: take on sets of demanding missions with valuable rewards for those who conquer them."
 
@@ -291,6 +306,9 @@ msgstr "×{{count}}"
 
 msgid "hub/challenge_missions/reward/style2DTitle"
 msgstr "2D style"
+
+msgid "hub/challenge_missions/reward/style3DTitle"
+msgstr "3D style"
 
 msgid "hub/challenge_missions/reward/tankmanTitle"
 msgstr "Crew member"

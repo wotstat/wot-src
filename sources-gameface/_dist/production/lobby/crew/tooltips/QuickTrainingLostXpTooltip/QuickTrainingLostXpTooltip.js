@@ -8,8 +8,8 @@
           t.d(o, {
             mouse: () => w,
             off: () => p,
-            on: () => f,
-            onMinimize: () => g,
+            on: () => g,
+            onMinimize: () => f,
             onResize: () => c,
             onScaleUpdated: () => v,
           }));
@@ -34,7 +34,7 @@
             children: () => r,
             displayStatus: () => j,
             displayStatusIs: () => ue,
-            enableFullScreenModeSupported: () => ge,
+            enableFullScreenModeSupported: () => fe,
             events: () => k,
             extraSize: () => ce,
             forceTriggerMouseMove: () => re,
@@ -46,7 +46,7 @@
             getScale: () => Y,
             getSize: () => q,
             getViewGlobalPosition: () => J,
-            initExternalPaddings: () => fe,
+            initExternalPaddings: () => ge,
             isEventHandled: () => ie,
             isFocused: () => te,
             pxToRem: () => Z,
@@ -74,8 +74,8 @@
         }
         const c = l("clientResized"),
           v = l("self.onScaleUpdated"),
-          g = l("clientMinimized"),
-          f = (e, n) => engine.on(e, n),
+          f = l("clientMinimized"),
+          g = (e, n) => engine.on(e, n),
           p = (e, n) => engine.off(e, n),
           m = { down: l("mousedown"), up: l("mouseup"), move: l("mousemove") };
         const w = (function () {
@@ -334,10 +334,10 @@
             }),
             engine.whenReady,
           ]);
-        function ge() {
+        function fe() {
           viewEnv.setFullscreenModeSupported(!0);
         }
-        function fe(e) {
+        function ge(e) {
           function n() {
             const n = viewEnv.getExternalPaddingsRem(),
               t = n.top,
@@ -406,6 +406,7 @@
               const n = new ResizeObserver(() => {
                 const n = e.scrollWidth,
                   t = e.scrollHeight;
+                if (n <= 0 || t <= 0) return;
                 (pe.view.resize(n, t),
                   (document.body.style.width = `${n}px`),
                   (document.body.style.height = `${t}px`));
@@ -417,7 +418,7 @@
                   bottom: parseInt(o.getPropertyValue("padding-bottom"), 10),
                 });
               });
-              return (n.observe(e), n.disconnect);
+              return (n.observe(e), () => n.disconnect());
             }),
             (0, me.useEffect)(l, []),
             we().createElement(

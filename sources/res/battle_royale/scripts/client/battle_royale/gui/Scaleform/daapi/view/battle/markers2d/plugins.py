@@ -12,7 +12,7 @@ from battle_royale.gui.Scaleform.daapi.view.battle.markers2d import settings
 from battle_royale.gui.Scaleform.daapi.view.battle.shared.utils import getVehicleLevel
 from cgf_components.zone_components import avatar_getter
 from gui.Scaleform.daapi.view.battle.shared.markers2d import markers
-from gui.Scaleform.daapi.view.battle.shared.markers2d.vehicle_plugins import VehicleMarkerPlugin
+from gui.Scaleform.daapi.view.battle.shared.markers2d.vehicle_plugins import MarkerState, VehicleMarkerPlugin
 from gui.Scaleform.genConsts.BATTLE_MARKER_STATES import BATTLE_MARKER_STATES
 from gui.battle_control.battle_constants import FEEDBACK_EVENT_ID, VEHICLE_VIEW_STATE, PLAYER_GUI_PROPS
 from gui.doc_loaders.battle_royale_settings_loader import getBattleRoyaleSettings
@@ -81,6 +81,7 @@ class BattleRoyaleVehicleMarkerPlugin(VehicleMarkerPlugin):
     def _hideVehicleMarker(self, vehicleID):
         if vehicleID in self.__markersStatesExtended:
             del self.__markersStatesExtended[vehicleID]
+            self._markersStates.pop(vehicleID, None)
         if vehicleID in self.__cache:
             del self.__cache[vehicleID]
         self._destroyVehicleMarker(vehicleID)
@@ -175,7 +176,7 @@ class BattleRoyaleVehicleMarkerPlugin(VehicleMarkerPlugin):
         return data.get(eventID)
 
     def __updateMarker(self, vehicleID, handle, isShown, isSourceVehicle, duration, animated, markerID):
-        self._updateStatusMarkerState(vehicleID, isShown, handle, markerID, duration, animated, isSourceVehicle)
+        self._updateStatusMarkerState(vehicleID, isShown, handle, markerID, animated, isSourceVehicle)
         if markerID in _MARKERS_WITH_TIMER:
             self._updateMarkerTimer(vehicleID, handle, duration, markerID)
         return
@@ -186,26 +187,29 @@ class BattleRoyaleVehicleMarkerPlugin(VehicleMarkerPlugin):
             self.__hideStunMarker(vehicleID, self._markers[vehicleID].getMarkerID())
         return
 
-    def _updateStatusMarkerState(self, vehicleID, isShown, handle, statusID, duration, animated, isSourceVehicle, blinkAnim=True):
+    def _updateStatusMarkerState(self, vehicleID, isShown, handle, statusID, animated, isSourceVehicle, blinkAnim=True, showCountdown=True):
         extendedStatuses = self.__markersStatesExtended[vehicleID]
         if isShown and not self.__statusInActive(vehicleID, statusID):
             hasNeighbor = self.__hasNeighborInPrioritizes
-            extendedStatuses.append((statusID, -BigWorld.serverTime() if hasNeighbor(statusID) else 0.0))
+            extendedStatuses.append((
+             MarkerState(statusID, isSourceVehicle),
+             -BigWorld.serverTime() if hasNeighbor(statusID) else 0.0))
         elif not isShown and self.__statusInActive(vehicleID, statusID):
             self.__removeStatus(vehicleID, statusID)
         if self.__markersStatesExtended[vehicleID]:
             activeStatuses = sorted(self.__markersStatesExtended[vehicleID], key=(lambda x: (
-             x[1], self._getMarkerStatusPriority(x[0]))))
+             x[1], self._getMarkerStatusPriority(x[0].statusID))))
             self.__markersStatesExtended[vehicleID] = activeStatuses
         self._markersStates[vehicleID] = [state for state, _ in self.__markersStatesExtended[vehicleID]]
-        currentlyActiveStatusID = self._markersStates[vehicleID][0] if self._markersStates[vehicleID] else -1
+        activeStates = self._markersStates[vehicleID]
+        currentlyActiveStatusID = activeStates[0].statusID if activeStates else -1
         if statusID in (BATTLE_MARKER_STATES.STUN_STATE, BATTLE_MARKER_STATES.HEALING_STATE,
          BATTLE_MARKER_STATES.INSPIRING_STATE):
             isSourceVehicle = True
         elif statusID == BATTLE_MARKER_STATES.DEBUFF_STATE:
             isSourceVehicle = False
         if isShown:
-            self._invokeMarker(handle, b'showStatusMarker', statusID, self._getMarkerStatusPriority(statusID), isSourceVehicle, duration, currentlyActiveStatusID, self._getMarkerStatusPriority(currentlyActiveStatusID), animated, blinkAnim)
+            self._invokeMarker(handle, b'showStatusMarker', statusID, self._getMarkerStatusPriority(statusID), isSourceVehicle, currentlyActiveStatusID, self._getMarkerStatusPriority(currentlyActiveStatusID), animated, blinkAnim, showCountdown)
         else:
             self._invokeMarker(handle, b'hideStatusMarker', statusID, currentlyActiveStatusID, animated)
         return
@@ -230,15 +234,15 @@ class BattleRoyaleVehicleMarkerPlugin(VehicleMarkerPlugin):
         return super(BattleRoyaleVehicleMarkerPlugin, self)._getVehicleDamageType(attackerInfo, targetID)
 
     def __statusInActive(self, vehicleID, statusID):
-        for status, _ in self.__markersStatesExtended[vehicleID]:
-            if status == statusID:
+        for state, _ in self.__markersStatesExtended[vehicleID]:
+            if state.statusID == statusID:
                 return True
 
         return False
 
     def __removeStatus(self, vehicleID, statusID):
         for data in self.__markersStatesExtended[vehicleID]:
-            if data[0] == statusID:
+            if data[0].statusID == statusID:
                 self.__markersStatesExtended[vehicleID].remove(data)
                 return
 

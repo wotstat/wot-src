@@ -1,37 +1,37 @@
 import { r as e } from "../../chunks/rolldown-runtime.js";
 import {
-  I as s,
-  Vr as a,
-  Yn as t,
-  _n as o,
-  an as l,
-  bt as r,
-  ci as n,
-  cn as i,
-  f as d,
-  fn as c,
-  l as _,
-  ln as m,
-  n as b,
-  ni as h,
-  oi as u,
-  pn as p,
-  ri as x,
-  rn as f,
-  sn as w,
-  tn as g,
-  un as P,
-  xt as j,
-  zt as N,
+  $t as s,
+  I as a,
+  Jt as t,
+  Pt as o,
+  Qt as l,
+  Vr as r,
+  Xt as n,
+  Yn as i,
+  _n as d,
+  ci as c,
+  en as _,
+  f as m,
+  fn as b,
+  l as h,
+  ln as u,
+  n as p,
+  ni as x,
+  oi as f,
+  pn as w,
+  ri as g,
+  rn as P,
+  tn as j,
+  un as N,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { h as v } from "../../chunks/vendor.js";
 import { u as k } from "../../chunks/utils.js";
 import { t as I } from "../../chunks/types.js";
-import { t as T } from "../../chunks/icon_text_block.js";
-import { a as y, i as B, n as C, r as E, t as S } from "../../chunks/per_battle_points_table.js";
-import { t as O } from "../../chunks/separator.js";
-var W = e(n(), 1),
+import { a as T, i as y, n as B, r as C, t as E } from "../../chunks/per_battle_points_table.js";
+import { t as S } from "../../chunks/separator.js";
+import { t as O } from "../../chunks/icon_text_block.js";
+var W = e(c(), 1),
   L = (function (e) {
     return (
       (e.COMMON = "common"),
@@ -41,7 +41,7 @@ var W = e(n(), 1),
       e
     );
   })({}),
-  [M, H] = o()(
+  [M, H] = d()(
     ({ observableModel: e }) => ({
       root: e.object(),
       rewardPoints: e.array("rewardPoints"),
@@ -49,12 +49,12 @@ var W = e(n(), 1),
       rewardsCommon: e.array("rewardsCommon"),
       rewardsElite: e.array("rewardsElite"),
     }),
-    a,
+    r,
   ),
   A = "Rewards_3f324c43",
-  U = t(),
+  U = i(),
   D = ({ className: e = "", children: s = null }) =>
-    (0, U.jsx)("div", { className: u(A, e), children: s }),
+    (0, U.jsx)("div", { className: f(A, e), children: s }),
   G = "ClaimInfo_63bb6cbd",
   $ = "ClaimInfo_unlock_c22806f7",
   F = R.strings.battle_pass.tooltips.claimRewards,
@@ -62,8 +62,8 @@ var W = e(n(), 1),
     const { model: s } = H(),
       { notChosenRewardCount: a } = s.root.get();
     return (0, U.jsx)("div", {
-      className: u(G, e),
-      children: (0, U.jsx)(T, {
+      className: f(G, e),
+      children: (0, U.jsx)(O, {
         icon: R.images.gui.maps.icons.battlePass.tooltips.bow_small(),
         text: F[a > 1 ? "multiple" : "c_1"](),
         className: $,
@@ -72,15 +72,15 @@ var W = e(n(), 1),
   }),
   V = (0, W.memo)(({ header: e, points: s, columnClassMix: a, hasAdditionalPoints: t }) =>
     (0, U.jsxs)("div", {
-      className: u(y.pointsColumn, a),
+      className: f(T.pointsColumn, a),
       children: [
-        (0, U.jsx)("div", { className: y.tableHeader, children: e }),
+        (0, U.jsx)("div", { className: T.tableHeader, children: e }),
         s.map((e, s) =>
           (0, U.jsx)(
             "div",
             {
-              className: y.label,
-              children: (0, U.jsx)(E, {
+              className: T.label,
+              children: (0, U.jsx)(C, {
                 value: e.points,
                 hasAdditionalPoints: t,
                 externalValue: e.externalPoints,
@@ -107,12 +107,12 @@ var W = e(n(), 1),
     fadeOut: "BattleRoyaleTable_fadeOut_13433de7",
     fadeIn: "BattleRoyaleTable_fadeIn_13433de7",
   },
-  z = R.strings.battle_pass.tooltips.pointsTable,
-  X = ({ rewardPoints: e, hasAdditionalPoints: s }) => {
+  X = R.strings.battle_pass.tooltips.pointsTable,
+  z = ({ rewardPoints: e, hasAdditionalPoints: s }) => {
     const a = (0, W.useMemo)(
         () =>
           e.soloMode.map(({ value: e }) =>
-            (0, U.jsx)(r, { text: z.places(), binding: { place: e.place } }),
+            (0, U.jsx)(u, { text: X.places(), binding: { place: e.place } }),
           ),
         [e],
       ),
@@ -120,16 +120,16 @@ var W = e(n(), 1),
       o = (0, W.useMemo)(
         () =>
           e.squadMode.map(({ value: e }, s) =>
-            (0, U.jsx)(r, { text: s > 0 ? z.places() : z.place(), binding: { place: e.place } }),
+            (0, U.jsx)(u, { text: s > 0 ? X.places() : X.place(), binding: { place: e.place } }),
           ),
         [e],
       ),
       l = (0, W.useMemo)(() => e.squadMode.map(({ value: e }) => e), [e]);
     return (0, U.jsxs)(U.Fragment, {
       children: [
-        (0, U.jsx)(B, {
+        (0, U.jsx)(y, {
           columnWidth: 140,
-          header: z.solo(),
+          header: X.solo(),
           headerClassMix: q.header,
           labels: a,
           labelClassMix: q.label,
@@ -140,9 +140,9 @@ var W = e(n(), 1),
           hasAdditionalPoints: s,
           header: (0, U.jsx)("div", { className: q.pointsIcon }),
         }),
-        (0, U.jsx)(B, {
+        (0, U.jsx)(y, {
           columnWidth: 140,
-          header: z.squad(),
+          header: X.squad(),
           headerClassMix: q.header,
           labels: o,
           labelClassMix: q.label,
@@ -171,7 +171,7 @@ var W = e(n(), 1),
     fadeOut: "HeaderWithPoints_fadeOut_46eb29ed",
     fadeIn: "HeaderWithPoints_fadeIn_46eb29ed",
   },
-  K = v(() => {
+  Q = v(() => {
     const { model: e } = H(),
       { battleType: s, customBattleTypeIcon: a } = e.root.get(),
       t = k(s),
@@ -179,8 +179,8 @@ var W = e(n(), 1),
     return (0, U.jsxs)("div", {
       className: J.base,
       children: [
-        (0, U.jsx)("div", { className: u(J.modeIcon, J[`modeIcon__${t}`]), style: o }),
-        (0, U.jsx)(r, {
+        (0, U.jsx)("div", { className: f(J.modeIcon, J[`modeIcon__${t}`]), style: o }),
+        (0, U.jsx)(u, {
           text: R.strings.battle_pass.tooltips.inProgress.getPointsFrom(),
           binding: {
             battleType: (0, U.jsx)("div", {
@@ -192,8 +192,8 @@ var W = e(n(), 1),
       ],
     });
   }),
-  Q = {
-    header: "RulesTable_header_3dadec54",
+  K = {
+    header: "RulesTable_header_cc948589",
     playGame: "RulesTable_playGame_8b1d2ff9",
     perBattlePointsTable: "RulesTable_perBattlePointsTable_9ccd09af",
     footer: "RulesTable_footer_3838100b",
@@ -226,28 +226,28 @@ var W = e(n(), 1),
     const { model: e } = H(),
       { battleType: s, isWotPlusShown: a } = e.root.get(),
       t = e.rewardPoints.get(),
-      o = e.battleRoyaleRewardPoints.get(),
-      l = s === I.BATTLE_ROYALE,
-      r =
+      l = e.battleRoyaleRewardPoints.get(),
+      r = s === I.BATTLE_ROYALE,
+      n =
         null !== Z.inProgress.playGame.$dyn(s)
-          ? (0, U.jsx)(T, {
+          ? (0, U.jsx)(O, {
               icon: R.images.gui.maps.icons.battleTypes.$dyn(ee[s]),
               text: Z.inProgress.playGame.$dyn(s),
-              className: Q.playGame,
+              className: K.playGame,
             })
           : null;
     return (0, U.jsxs)(U.Fragment, {
       children: [
         (0, U.jsx)("div", {
-          className: Q.header,
-          children: te.includes(s) ? (0, U.jsx)(K, {}) : r,
+          className: K.header,
+          children: te.includes(s) ? (0, U.jsx)(Q, {}) : n,
         }),
-        (0, U.jsx)(S, {
-          mixClass: Q.perBattlePointsTable,
-          separatorRows: l ? o.soloMode : t.items,
-          children: l
-            ? (0, U.jsx)(X, { rewardPoints: o, hasAdditionalPoints: a })
-            : (0, U.jsx)(C, {
+        (0, U.jsx)(E, {
+          mixClass: K.perBattlePointsTable,
+          separatorRows: r ? l.soloMode : t.items,
+          children: r
+            ? (0, U.jsx)(z, { rewardPoints: l, hasAdditionalPoints: a })
+            : (0, U.jsx)(B, {
                 rewardPoints: t,
                 hasAdditionalPoints: a,
                 hasDraw: s !== I.FRONTLINE,
@@ -257,18 +257,18 @@ var W = e(n(), 1),
         }),
         a &&
           (0, U.jsxs)("div", {
-            className: Q.footer,
+            className: K.footer,
             children: [
-              (0, U.jsx)(N, {
+              (0, U.jsx)(o, {
                 width: 32,
                 height: 32,
                 src: R.images.gui.maps.icons.battlePass.tooltips.plus_logo(),
-                className: Q.footerIcon,
+                className: K.footerIcon,
               }),
-              (0, U.jsx)("div", { className: Q.extraPointsDivider }),
-              (0, U.jsx)("div", { className: Q.extraPointsGlow }),
+              (0, U.jsx)("div", { className: K.extraPointsDivider }),
+              (0, U.jsx)("div", { className: K.extraPointsGlow }),
               (0, U.jsx)("div", {
-                className: Q.footer_text,
+                className: K.footer_text,
                 children: Z.inProgress.wotPlusProFooter(),
               }),
             ],
@@ -290,7 +290,7 @@ var W = e(n(), 1),
     return (0, U.jsx)("div", {
       className: re,
       children: (0, U.jsx)("div", {
-        className: u(e, ne),
+        className: f(e, ne),
         children: (0, U.jsxs)("div", {
           className: de,
           children: [
@@ -322,7 +322,7 @@ var W = e(n(), 1),
   Pe = "Points_pointsIcon_615fd6e8",
   je = ({ currentPoints: e, maxPoints: s, className: a = "" }) =>
     (0, U.jsxs)("div", {
-      className: u(we, a),
+      className: f(we, a),
       children: [
         (0, U.jsx)("div", { className: Re, children: e }),
         "/",
@@ -337,17 +337,17 @@ var W = e(n(), 1),
     const { model: a } = H(),
       { currentPoints: t, maxPoints: o } = a.root.get();
     return (0, U.jsxs)("div", {
-      className: u(Ne, s),
+      className: f(Ne, s),
       children: [
         (0, U.jsx)("div", {
           className: ve,
-          children: (0, U.jsx)(_, { value: t, maxValue: o, theme: d, disabled: e }),
+          children: (0, U.jsx)(h, { value: t, maxValue: o, theme: m, disabled: e }),
         }),
         (0, U.jsx)(je, { maxPoints: o, currentPoints: t, className: ke }),
       ],
     });
   }),
-  Te = (Date.now(), w.getRegionalDateTime, w.getFormattedDateTime, "ExpireTime_d2bc0e02"),
+  Te = (Date.now(), l.getRegionalDateTime, l.getFormattedDateTime, "ExpireTime_d2bc0e02"),
   ye = "ExpireTime_light_ff99b79d",
   Be = "ExpireTime_icon_8036e60f",
   Ce = "ExpireTime_value_6d799e0c",
@@ -356,16 +356,16 @@ var W = e(n(), 1),
       { expireTime: s } = e.root.get(),
       a = ((e, s = !0) =>
         e.days > 7 && s
-          ? j(R.strings.common.duration.days(), { days: e.days })
+          ? N(R.strings.common.duration.days(), { days: e.days })
           : e.days >= 1
             ? 0 === e.hours
-              ? j(R.strings.common.duration.days(), { days: e.days })
-              : `${j(R.strings.common.duration.days(), { days: e.days })} ${j(R.strings.common.duration.hours(), { hours: e.hours })}`
+              ? N(R.strings.common.duration.days(), { days: e.days })
+              : `${N(R.strings.common.duration.days(), { days: e.days })} ${N(R.strings.common.duration.hours(), { hours: e.hours })}`
             : e.hours >= 1
               ? 0 === e.minutes
-                ? j(R.strings.common.duration.hours(), { hours: e.hours })
-                : `${j(R.strings.common.duration.hours(), { hours: e.hours })} ${j(R.strings.common.duration.minutes(), { minutes: e.minutes })}`
-              : j(R.strings.common.duration.minutes(), { minutes: e.minutes || 1 }))(x(s), !1);
+                ? N(R.strings.common.duration.hours(), { hours: e.hours })
+                : `${N(R.strings.common.duration.hours(), { hours: e.hours })} ${N(R.strings.common.duration.minutes(), { minutes: e.minutes })}`
+              : N(R.strings.common.duration.minutes(), { minutes: e.minutes || 1 }))(g(s), !1);
     return (0, U.jsxs)("div", {
       className: Te,
       children: [
@@ -400,7 +400,7 @@ var W = e(n(), 1),
               className: We,
               children:
                 s &&
-                (0, U.jsx)(r, {
+                (0, U.jsx)(u, {
                   text: R.strings.battle_pass.tooltips.inProgress.chapter(),
                   binding: { name: R.strings.battle_pass.chapter.fullName.$dyn(`c_${s}`) },
                 }),
@@ -436,17 +436,17 @@ var W = e(n(), 1),
     fadeIn: "RewardsBlock_fadeIn_5feff608",
   },
   He = [
-    P.PROGRESSION_STYLE_UPGRADED_1,
-    P.PROGRESSION_STYLE_UPGRADED_2,
-    P.PROGRESSION_STYLE_UPGRADED_3,
-    P.PROGRESSION_STYLE_UPGRADED_4,
+    j.PROGRESSION_STYLE_UPGRADED_1,
+    j.PROGRESSION_STYLE_UPGRADED_2,
+    j.PROGRESSION_STYLE_UPGRADED_3,
+    j.PROGRESSION_STYLE_UPGRADED_4,
   ],
-  Ae = ({ label: e, isLocked: a = !1, rewards: { items: t } }) => {
-    const o = t.length > 1 && t.length % 2 == 1,
-      r = 1 === t.length,
-      n = 2 === t.length,
-      d = r ? i.S180x135 : i.Small,
-      c = t.every(({ value: e }) => {
+  Ae = ({ label: e, isLocked: o = !1, rewards: { items: l } }) => {
+    const r = l.length > 1 && l.length % 2 == 1,
+      i = 1 === l.length,
+      d = 2 === l.length,
+      c = i ? s.S180x135 : s.Small,
+      m = l.every(({ value: e }) => {
         const s = Number(e.value);
         return !isNaN(s) && s > 1;
       });
@@ -455,33 +455,33 @@ var W = e(n(), 1),
       children: [
         (0, U.jsxs)("div", {
           className: Me.nextRewards,
-          children: [a && (0, U.jsx)("div", { className: Me.lockIcon }), e],
+          children: [o && (0, U.jsx)("div", { className: Me.lockIcon }), e],
         }),
         (0, U.jsx)("div", {
-          className: u(Me.rewardsList, a && Me.rewardsList__locked),
-          children: t.map((e, a) => {
-            const t = ((e, s) => ({
+          className: f(Me.rewardsList, o && Me.rewardsList__locked),
+          children: l.map((e, s) => {
+            const o = ((e, s) => ({
                 name: e.item || e.name,
-                image: f(e, s),
+                image: t(e, s),
                 special: e.overlayType,
                 value: e.value,
-                valueType: l(e.name),
-              }))(e.value, d),
-              i = t.name === m.Attachment,
-              _ = t.special && He.includes(t.special);
-            return (0, W.createElement)(s, {
-              ...t,
-              size: d,
-              key: `${t.name}_${a}`,
-              className: u(
-                !n && Me.reward,
-                a > 0 && Me.reward__next,
-                _ && Me.reward__styleUpgrade,
-                c && !o && Me.reward__wide,
-                o && a % 2 == 1 && Me.reward__shiftUp,
-                r && Me.reward__single,
+                valueType: n(e.name),
+              }))(e.value, c),
+              l = o.name === _.Attachment,
+              b = o.special && He.includes(o.special);
+            return (0, W.createElement)(a, {
+              ...o,
+              size: c,
+              key: `${o.name}_${s}`,
+              className: f(
+                !d && Me.reward,
+                s > 0 && Me.reward__next,
+                b && Me.reward__styleUpgrade,
+                m && !r && Me.reward__wide,
+                r && s % 2 == 1 && Me.reward__shiftUp,
+                i && Me.reward__single,
               ),
-              classNames: { overlay: u(!i && r && Me.overlay) },
+              classNames: { overlay: f(!l && i && Me.overlay) },
             });
           }),
         }),
@@ -517,7 +517,7 @@ var W = e(n(), 1),
             }),
             !r &&
               !a &&
-              (0, U.jsx)(T, {
+              (0, U.jsx)(O, {
                 icon: R.images.gui.maps.icons.battlePass.progression.icon_lock_current_small(),
                 text: Ye.unlockBattlePass(),
                 className: $e,
@@ -527,25 +527,25 @@ var W = e(n(), 1),
         (0, U.jsx)(le, {}),
         n &&
           (0, U.jsxs)(U.Fragment, {
-            children: [(0, U.jsx)(O, {}), (0, U.jsx)(Y, { className: Fe })],
+            children: [(0, U.jsx)(S, {}), (0, U.jsx)(Y, { className: Fe })],
           }),
         r && (0, U.jsx)(he, {}),
       ],
     });
   }),
   qe = "Header_71860ac",
-  ze = "Header_name_1aee0b18",
-  Xe = R.strings.battle_pass.tooltips.inProgress.postProgression,
+  Xe = "Header_name_1aee0b18",
+  ze = R.strings.battle_pass.tooltips.inProgress.postProgression,
   Je = ({ className: e = "" }) =>
     (0, U.jsxs)("div", {
-      className: u(qe, e),
+      className: f(qe, e),
       children: [
-        (0, U.jsx)("div", { className: ze, children: Xe.header() }),
+        (0, U.jsx)("div", { className: Xe, children: ze.header() }),
         (0, U.jsx)(fe, {}),
         (0, U.jsx)(Ie, {}),
       ],
     }),
-  Ke = {
+  Qe = {
     base: "RewardsBlock_f8eba448",
     ribbon: "RewardsBlock_ribbon_63a6acee",
     rewards: "RewardsBlock_rewards_259e5467",
@@ -559,26 +559,26 @@ var W = e(n(), 1),
     fadeOut: "RewardsBlock_fadeOut_5feff608",
     fadeIn: "RewardsBlock_fadeIn_5feff608",
   },
-  Qe = (e, s) => ({
+  Ke = (e, s) => ({
     name: e.item || e.name,
-    image: f(e, s),
+    image: t(e, s),
     special: e.overlayType,
     value: e.value,
-    valueType: l(e.name),
+    valueType: n(e.name),
   }),
-  Ze = ({ rewards: { items: e }, className: a = "" }) => {
-    const t = e.length < 3 ? i.S180x135 : i.Big;
+  Ze = ({ rewards: { items: e }, className: t = "" }) => {
+    const o = e.length < 3 ? s.S180x135 : s.Big;
     return (0, U.jsxs)("div", {
-      className: u(Ke.base, a),
+      className: f(Qe.base, t),
       children: [
-        (0, U.jsx)("div", { className: Ke.ribbon }),
+        (0, U.jsx)("div", { className: Qe.ribbon }),
         (0, U.jsx)("div", {
-          className: Ke.rewards,
-          children: e.map((e, a) =>
+          className: Qe.rewards,
+          children: e.map((e, s) =>
             (0, U.jsx)(
-              s,
-              { ...Qe(e.value, t), className: Ke[`reward__${t}`], size: t },
-              `${e.name}_${a}`,
+              a,
+              { ...Ke(e.value, o), className: Qe[`reward__${o}`], size: o },
+              `${e.name}_${s}`,
             ),
           ),
         }),
@@ -603,15 +603,15 @@ var W = e(n(), 1),
         (0, U.jsx)(Je, { className: ss }),
         (0, U.jsx)(Ze, { rewards: e.rewardsCommon.get(), className: ts }),
         (0, U.jsx)(le, {}),
-        (t || !s) && (0, U.jsx)(O, {}),
+        (t || !s) && (0, U.jsx)(S, {}),
         (0, U.jsxs)("div", {
           className: as,
           children: [
-            t && (0, U.jsx)(Y, { className: u(s && os) }),
-            t && !s && (0, U.jsx)(O, { className: ls }),
+            t && (0, U.jsx)(Y, { className: f(s && os) }),
+            t && !s && (0, U.jsx)(S, { className: ls }),
             !s &&
               (0, U.jsx)("div", {
-                children: (0, U.jsx)(T, {
+                children: (0, U.jsx)(O, {
                   icon: R.images.gui.maps.icons.battlePass.progression.icon_lock_current_small(),
                   text: ns.unlockBattlePassForPostProgression(),
                   className: rs,
@@ -626,11 +626,11 @@ var W = e(n(), 1),
     const { model: e } = H(),
       { chapterType: s } = e.root.get(),
       a = s === L.POST_PROGRESSION ? (0, U.jsx)(is, {}) : (0, U.jsx)(Ve, {});
-    return (0, U.jsx)(b, { children: (0, U.jsx)(b.Decorator, { children: a }) });
+    return (0, U.jsx)(p, { children: (0, U.jsx)(p.Decorator, { children: a }) });
   });
-c(
-  new p()
-    .add(g)
+b(
+  new w()
+    .add(P)
     .addWithProps(M, {})
     .render((0, U.jsx)(ds, {})),
 );

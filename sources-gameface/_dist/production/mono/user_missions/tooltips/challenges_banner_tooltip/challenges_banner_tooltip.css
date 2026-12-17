@@ -105,12 +105,11 @@
   color: rgba(var(--color-general-primary-rgb), 0.9);
 }
 
-.Header_shieldIcon_155019e1 {
+.Header_shieldIcon_78471502 {
   width: 24rem;
   height: 24rem;
   margin-left: 4rem;
-  background: url(R.images.gui.maps.icons.userMissions.challenges.icons.shields.shield_s) no-repeat
-    center/contain;
+  background: no-repeat center/contain;
   position: relative;
   top: 2rem;
 } /* stylelint-disable selector-no-qualifying-type */
@@ -148,30 +147,6 @@
   font-size: 18rem;
   font-weight: 400;
   line-height: 110%;
-} /* stylelint-disable selector-no-qualifying-type */
-/* stylelint-disable selector-no-qualifying-type */
-.OrSeparator_b6b48c7a {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  margin: 10rem 0;
-  color: rgb(236, 202, 157);
-  font-size: 14rem;
-  font-weight: 600;
-  line-height: 115%;
-}
-
-.OrSeparator_arrow_4d71dcce {
-  width: 16rem;
-  height: 16rem;
-  margin-left: 3rem;
-  background: url(R.images.gui.maps.icons.userMissions.challenges.icons.arrow) no-repeat
-    center/contain;
-}
-.OrSeparator_arrow__rotate_1d0c168d {
-  margin-left: 0;
-  margin-right: 3rem;
-  transform: rotate(180deg);
 } /* stylelint-disable selector-no-qualifying-type */
 /* stylelint-disable selector-no-qualifying-type */
 .ConditionsList_ee6c89f3 {

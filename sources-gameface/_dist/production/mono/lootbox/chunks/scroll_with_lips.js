@@ -1,5 +1,5 @@
 import { r as e } from "./rolldown-runtime.js";
-import { D as s, E as a, Ht as l, O as t, Vt as o, ft as c, ot as i, w as r } from "./lib.js";
+import { D as s, Gt as a, Kt as l, O as t, T as o, k as c, pt as i, st as r } from "./lib.js";
 var n = e(l()),
   d = "ScrollWithLips_7a136195",
   p = "ScrollWithLips_lip_5ca29cc2",
@@ -8,18 +8,18 @@ var n = e(l()),
   m = "ScrollWithLips_scroll_8e476a4",
   h = "ScrollWithLips_scroll__loaded_76bcfcc5",
   u = "ScrollWithLips_scrollContent_e516a6a5",
-  v = e(c()),
+  v = e(i()),
   S = "Idle",
   b = "Start",
   g = "Between",
   j = "End";
 var x,
   W =
-    ((x = function ({ classNames: e, children: l, lipImage: c }) {
-      const [r, x] = (0, n.useState)(g),
-        { api: W } = t(),
-        L = r !== S,
-        N = i(() => {
+    ((x = function ({ classNames: e, children: l, lipImage: o }) {
+      const [i, x] = (0, n.useState)(g),
+        { api: W } = c(),
+        L = i !== S,
+        N = r(() => {
           const [e, s] = W.getBounds(),
             a = W.animationScroll.scrollPosition.goal,
             l = W.getContainerSize(),
@@ -53,25 +53,25 @@ var x,
           [W.events, N],
         ),
         (0, v.jsxs)("div", {
-          className: o(d, e?.base || ""),
+          className: a(d, e?.base || ""),
           children: [
-            r !== b &&
-              r !== S &&
+            i !== b &&
+              i !== S &&
               (0, v.jsx)("div", {
-                className: o(p, _, e?.lip || ""),
-                style: { backgroundImage: `url(${c})` },
+                className: a(p, _, e?.lip || ""),
+                style: { backgroundImage: `url(${o})` },
               }),
-            r !== j &&
-              r !== S &&
+            i !== j &&
+              i !== S &&
               (0, v.jsx)("div", {
-                className: o(p, f, e?.lip || ""),
-                style: { backgroundImage: `url(${c})` },
+                className: a(p, f, e?.lip || ""),
+                style: { backgroundImage: `url(${o})` },
               }),
-            (0, v.jsx)(a, { className: o(u, e?.scrollContent || ""), children: l }),
-            (0, v.jsx)(s, { classNames: { base: o(m, L && h, e?.scrollBar) } }),
+            (0, v.jsx)(s, { className: a(u, e?.scrollContent || ""), children: l }),
+            (0, v.jsx)(t, { classNames: { base: a(m, L && h, e?.scrollBar) } }),
           ],
         })
       );
     }),
-    (e) => (0, v.jsx)(r, { children: (0, v.jsx)(x, { ...e }) }));
+    (e) => (0, v.jsx)(o, { children: (0, v.jsx)(x, { ...e }) }));
 export { W as t };

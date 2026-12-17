@@ -6,6 +6,11 @@
 			<Flags>ALL_CLIENTS</Flags>
 			<Default>0.0</Default>
 		</deathTime>
+		<isCollisionRemoved>
+			<Type>BOOL</Type>
+			<Flags>ALL_CLIENTS</Flags>
+			<Default>0</Default>
+		</isCollisionRemoved>
 	</Properties>
 	<ofEntity>
 		<Vehicle></Vehicle>

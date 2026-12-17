@@ -1,5 +1,5 @@
 import { r } from "./rolldown-runtime.js";
-import { ft as o } from "./lib.js";
+import { pt as o } from "./lib.js";
 import { r as s } from "./resources.js";
 import { t as i } from "./divider.js";
 var e = { images: { divider: "common.noise" } },

@@ -1,36 +1,36 @@
 import { r as e } from "../chunks/rolldown-runtime.js";
 import {
   $ as a,
-  B as t,
-  G as o,
-  Gt as i,
+  At as t,
+  B as o,
+  G as i,
   H as s,
-  Ht as r,
-  K as n,
-  L as c,
-  Ot as l,
-  Q as p,
-  U as d,
-  Vt as _,
+  K as r,
+  L as n,
+  Q as c,
+  U as l,
+  Ut as p,
+  Vt as d,
+  Wt as _,
   X as m,
-  Yt as g,
-  an as f,
-  cn as u,
-  ct as h,
+  Zt as g,
+  cn as f,
+  ct as u,
+  dn as h,
   dt as b,
   et as C,
-  ln as S,
-  lt as v,
-  mt as x,
-  nt as y,
-  on as O,
-  pt as N,
-  q as I,
-  rt as w,
-  xt as j,
-  yt as T,
-  z as k,
-  zt as E,
+  lt as S,
+  mt as v,
+  nt as x,
+  pt as y,
+  q as O,
+  qt as N,
+  rt as I,
+  sn as w,
+  un as j,
+  xt as T,
+  yt as k,
+  z as E,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
 import { a as L } from "../chunks/vendor.js";
@@ -46,8 +46,8 @@ import {
   t as P,
 } from "../chunks/common.js";
 import { n as B, r as F } from "../chunks/enums.js";
-var K = e(u(), 1),
-  [U, Y] = p()(
+var K = e(j(), 1),
+  [U, Y] = c()(
     ({ observableModel: e }) => {
       const a = {
           ...e.primitives(["campaignSelectorViewState", "blockedByVehicle", "firstTimeEntrance"]),
@@ -64,7 +64,7 @@ var K = e(u(), 1),
           return e && o.completedWithHonor && s.completedWithHonor ? A.FIRST_TWO : t();
         }),
         i = m.model(() =>
-          _(
+          p(
             a.campaigns.get(),
             (e, { campaignName: a, completedWithHonor: t }, o) => {
               const i = P[o];
@@ -75,7 +75,7 @@ var K = e(u(), 1),
         ),
         s = m.model((e) => {
           const t = a.campaigns.get(),
-            o = E(t, e);
+            o = d(t, e);
           if (!o) throw new Error(`There is no campaign with index ${e}`);
           return 2 === e ? t.slice(2).flatMap(({ operations: e }) => e) : o.operations;
         }),
@@ -116,8 +116,8 @@ var K = e(u(), 1),
       switchCampaign: e.createCallback((e) => ({ [M]: e }), "switchCampaign"),
     }),
   ),
-  G = j(),
-  z = [
+  G = T(),
+  q = [
     { opacity: 0.7, config: { duration: 100 } },
     { opacity: 0, config: { duration: 100 } },
     { opacity: 1, config: { duration: 100 } },
@@ -134,7 +134,7 @@ var K = e(u(), 1),
     { opacity: 0.9, config: { duration: 100 } },
     { opacity: 1, config: { duration: 100 } },
   ],
-  q = [
+  z = [
     { opacity: 0, config: { duration: 100 } },
     { opacity: 1, config: { duration: 100 } },
     { opacity: 0, config: { duration: 100 } },
@@ -151,8 +151,8 @@ var K = e(u(), 1),
     { opacity: 0.1, config: { duration: 100 } },
     { opacity: 0, config: { duration: 100 } },
   ],
-  Q = (0, K.createContext)(null),
-  X = L(function ({ children: e }) {
+  Z = (0, K.createContext)(null),
+  Q = L(function ({ children: e }) {
     const { model: a, controls: t } = Y(),
       o = a.computes.disabledCampaign(),
       i = a.campaignSelectorViewState.get(),
@@ -165,20 +165,20 @@ var K = e(u(), 1),
       n(e);
     }
     function _() {
-      (N.stop(), y.stop(), S.stop());
+      (O.stop(), x.stop(), b.stop());
     }
-    const [m, g] = v(() => ({
+    const [m, g] = S(() => ({
         from: { opacity: 0, transform: "scale(1)" },
-        config: { duration: 300, easing: f.easeInCirc },
+        config: { duration: 300, easing: w.easeInCirc },
       })),
-      [u, h] = v(() => ({
+      [f, u] = S(() => ({
         from: { opacity: 0, transform: "translateY(0rem)", pointerEvents: "none" },
-        config: { duration: 300, easing: f.easeInOutCirc },
+        config: { duration: 300, easing: w.easeInOutCirc },
       })),
-      [b, S] = v(() => ({ from: { opacity: p ? 0 : 1 } })),
-      [x, y] = v(() => ({ from: { opacity: p ? 1 : 0 } })),
-      [O, N] = v(() => ({ from: { opacity: 0 } })),
-      [I, w] = v(() => ({ from: { opacity: 0 }, config: { duration: 300 } }));
+      [h, b] = S(() => ({ from: { opacity: p ? 0 : 1 } })),
+      [v, x] = S(() => ({ from: { opacity: p ? 1 : 0 } })),
+      [y, O] = S(() => ({ from: { opacity: 0 } })),
+      [N, I] = S(() => ({ from: { opacity: 0 }, config: { duration: 300 } }));
     return (
       (0, K.useEffect)(() => {
         g.start({ to: { opacity: 1 }, onRest: () => d("fadeIn") });
@@ -186,53 +186,53 @@ var K = e(u(), 1),
       (0, K.useEffect)(() => {
         switch (r) {
           case "fadeOut":
-            (h.start({ to: { opacity: 0, transform: "translateY(20rem)", pointerEvents: "none" } }),
-              S.start({ to: { opacity: 1 }, config: { duration: 100, easing: f.easeInOutCirc } }),
-              y.start({ to: { opacity: 0 }, config: { duration: 100, easing: f.easeInOutCirc } }),
-              N.start({ to: { opacity: 0 }, config: { duration: 100, easing: f.easeInOutCirc } }),
-              w.start({ to: { opacity: 1 }, onRest: () => d("startLoading") }));
+            (u.start({ to: { opacity: 0, transform: "translateY(20rem)", pointerEvents: "none" } }),
+              b.start({ to: { opacity: 1 }, config: { duration: 100, easing: w.easeInOutCirc } }),
+              x.start({ to: { opacity: 0 }, config: { duration: 100, easing: w.easeInOutCirc } }),
+              O.start({ to: { opacity: 0 }, config: { duration: 100, easing: w.easeInOutCirc } }),
+              I.start({ to: { opacity: 1 }, onRest: () => d("startLoading") }));
             break;
           case "startLoading":
             (d("endLoading"), t.switchCampaign(o));
             break;
           case "endLoading":
-            w.start({ to: { opacity: 0 }, onRest: () => d("fadeIn"), config: { duration: 300 } });
+            I.start({ to: { opacity: 0 }, onRest: () => d("fadeIn"), config: { duration: 300 } });
             break;
           case "fadeIn":
             if (p)
-              return void h.start({
+              return void u.start({
                 from: { opacity: 0, transform: "translateY(20rem)" },
                 to: { opacity: 1, transform: "translateY(0rem)", pointerEvents: "auto" },
                 onRest: () => d("idle"),
               });
-            (h.start({
+            (u.start({
               from: { opacity: 0, transform: "translateY(20rem)" },
               to: { opacity: 1, transform: "translateY(0rem)", pointerEvents: "auto" },
             }),
-              S.start({ from: { opacity: 1 }, to: q, config: { easing: f.easeInOutCirc } }),
+              b.start({ from: { opacity: 1 }, to: z, config: { easing: w.easeInOutCirc } }),
               c.play("lightsOn"),
-              y.start({
+              x.start({
                 from: { opacity: 0 },
-                to: z,
-                config: { easing: f.easeInOutCirc },
+                to: q,
+                config: { easing: w.easeInOutCirc },
                 onRest() {
                   (d("idle"),
-                    N.start({
+                    O.start({
                       to: { opacity: 1 },
-                      config: { duration: 2e3, easing: f.easeInCirc },
+                      config: { duration: 2e3, easing: w.easeInCirc },
                     }));
                 },
               }));
         }
-      }, [y, S, o, g, h, w, p, N, t, c, r]),
-      (0, G.jsx)(Q.Provider, {
+      }, [x, b, o, g, u, I, p, O, t, c, r]),
+      (0, G.jsx)(Z.Provider, {
         value: {
           currentStep: r,
-          bugsStyle: O,
-          backgroundStyle: x,
-          boardItemStyle: b,
+          bugsStyle: y,
+          backgroundStyle: v,
+          boardItemStyle: h,
           contentStyle: m,
-          footerStyle: u,
+          footerStyle: f,
           UIBlocked: l,
           closeRef: s,
           getAnimationShade: function (e) {
@@ -248,7 +248,7 @@ var K = e(u(), 1),
               n("openOperation"),
               g.start({
                 to: { transform: "scale(1.1)", opacity: 0 },
-                config: { duration: 300, easing: f.easeInOutCirc },
+                config: { duration: 300, easing: w.easeInOutCirc },
                 onRest: () => e(),
               }));
           },
@@ -257,8 +257,8 @@ var K = e(u(), 1),
       })
     );
   }),
-  Z = () => {
-    const e = (0, K.useContext)(Q);
+  X = () => {
+    const e = (0, K.useContext)(Z);
     if (!e) throw new Error("useAnimation must be used within an AnimationProvider");
     return e;
   },
@@ -271,27 +271,27 @@ var K = e(u(), 1),
   se = "Particles_wrapper_7a6969a2",
   re = "Particles_wrapper__hidden_efb078a7",
   ne = L(function ({ className: e }) {
-    const a = S.resolve("videos"),
+    const a = h.resolve("videos"),
       { model: t } = Y(),
-      i = t.campaignSelectorViewState.get(),
-      s = i === A.COMPLETED_WITH_HONOR,
-      r = t.firstTimeEntrance.get() && i !== A.LOCKED;
+      o = t.campaignSelectorViewState.get(),
+      s = o === A.COMPLETED_WITH_HONOR,
+      r = t.firstTimeEntrance.get() && o !== A.LOCKED;
     return s || r
       ? (0, G.jsxs)("div", {
-          className: O(J, e),
+          className: f(J, e),
           children: [
             s &&
               (0, G.jsxs)(G.Fragment, {
                 children: [
-                  (0, G.jsx)(o, {
+                  (0, G.jsx)(i, {
                     src: a.readOrEmpty("personal_missions_30.campaign_selector.new_campaign_glow"),
-                    className: O(ee, ae),
+                    className: f(ee, ae),
                     loop: !0,
                     autoplay: !0,
                   }),
-                  (0, G.jsx)(o, {
+                  (0, G.jsx)(i, {
                     src: a.readOrEmpty("personal_missions_30.campaign_selector.sparks"),
-                    className: O(ee, te),
+                    className: f(ee, te),
                     loop: !0,
                     autoplay: !0,
                   }),
@@ -299,19 +299,19 @@ var K = e(u(), 1),
               }),
             r &&
               (0, G.jsxs)("div", {
-                className: O(se, t.blockedByVehicle.get() && re),
+                className: f(se, t.blockedByVehicle.get() && re),
                 children: [
-                  (0, G.jsx)(o, {
+                  (0, G.jsx)(i, {
                     src: a.readOrEmpty("personal_missions_30.campaign_selector.new_campaign_glow"),
-                    className: O(ee, ie),
+                    className: f(ee, ie),
                     loop: !0,
                     autoplay: !0,
                   }),
-                  (0, G.jsx)(o, {
+                  (0, G.jsx)(i, {
                     src: a.readOrEmpty(
                       "personal_missions_30.campaign_selector.new_campaign_sparks",
                     ),
-                    className: O(ee, oe),
+                    className: f(ee, oe),
                     loop: !0,
                     autoplay: !0,
                   }),
@@ -332,13 +332,13 @@ var K = e(u(), 1),
   le = L(function (e) {
     const { model: a } = Y(),
       t = a.campaignSelectorViewState.get(),
-      { backgroundStyle: o } = Z();
+      { backgroundStyle: o } = X();
     return (0, G.jsxs)("div", {
-      className: O(ce.base, ce[`base__${t}`], e.className),
+      className: f(ce.base, ce[`base__${t}`], e.className),
       children: [
         (0, G.jsx)("div", { className: ce.content, children: e.children }),
-        (0, G.jsx)(h.div, { style: t === A.FIRST_TWO ? o : void 0, className: ce.lightLeft }),
-        (0, G.jsx)(h.div, { style: t === A.THIRD ? o : void 0, className: ce.lightRight }),
+        (0, G.jsx)(u.div, { style: t === A.FIRST_TWO ? o : void 0, className: ce.lightLeft }),
+        (0, G.jsx)(u.div, { style: t === A.THIRD ? o : void 0, className: ce.lightRight }),
       ],
     });
   }),
@@ -460,23 +460,23 @@ var K = e(u(), 1),
     extraLarge: { width: 780, height: 750 },
   };
 function he({ operationId: e, animationShade: a, className: t }) {
-  const { boardItemStyle: o } = Z(),
-    i = T(me[e]?.extraSmall ?? pe, me[e]);
+  const { boardItemStyle: o } = X(),
+    i = k(me[e]?.extraSmall ?? pe, me[e]);
   return (0, G.jsxs)("div", {
-    className: O(ge, t),
+    className: f(ge, t),
     style: { top: i?.top && g(i.top), left: i?.left && g(i.left) },
     children: [
-      (0, G.jsx)(d, {
+      (0, G.jsx)(l, {
         path: `personal_missions_30.campaign_selector.threads.threads_${e}_light`,
         width: 404,
         height: 389,
         adaptive: ue,
         className: fe,
       }),
-      (0, G.jsx)(h.div, {
+      (0, G.jsx)(u.div, {
         style: "light" === a ? o : void 0,
         className: fe,
-        children: (0, G.jsx)(d, {
+        children: (0, G.jsx)(l, {
           path: `personal_missions_30.campaign_selector.threads.threads_${e}_dark`,
           width: 404,
           height: 389,
@@ -496,12 +496,12 @@ var be = {
 function ve({ completed: e, operationId: a, iconShade: t, className: o }) {
   const i = e ? Ce : Se,
     s = _e[a],
-    { top: r, left: n } = T(s?.extraSmall ?? pe, s),
-    { boardItemStyle: c, getAnimationShade: l } = Z(),
-    p = l(t);
+    { top: r, left: n } = k(s?.extraSmall ?? pe, s),
+    { boardItemStyle: c, getAnimationShade: p } = X(),
+    d = p(t);
   return (0, G.jsxs)(G.Fragment, {
     children: [
-      (0, G.jsx)(d, {
+      (0, G.jsx)(l, {
         path: `personal_missions_30.campaign_selector.arrow.${i}_${a}_light`,
         className: o,
         width: "82rem",
@@ -509,9 +509,9 @@ function ve({ completed: e, operationId: a, iconShade: t, className: o }) {
         adaptive: be,
         style: { top: g(r), left: g(n) },
       }),
-      (0, G.jsx)(h.div, {
-        style: "light" === p ? c : void 0,
-        children: (0, G.jsx)(d, {
+      (0, G.jsx)(u.div, {
+        style: "light" === d ? c : void 0,
+        children: (0, G.jsx)(l, {
           path: `personal_missions_30.campaign_selector.arrow.${i}_${a}_dark`,
           className: o,
           width: "82rem",
@@ -555,42 +555,42 @@ var xe = e(s(), 1),
     className: o,
     operation: { completed: i, operationIcon: s, operationId: r, operationName: n, state: c },
   }) {
-    const l = S.resolve("strings"),
-      p = S.resolve("sounds"),
+    const p = h.resolve("strings"),
+      d = h.resolve("sounds"),
       [_, m] = (0, K.useState)(0),
       { model: g, controls: f } = Y(),
-      u = g.computes.isAttention(r, c),
-      { boardItemStyle: C, currentStep: O, getAnimationShade: N, openOperation: I } = Z(),
+      C = g.computes.isAttention(r, c),
+      { boardItemStyle: y, currentStep: O, getAnimationShade: N, openOperation: w } = X(),
       j = N(e),
       T = H[c],
       k = t === r,
       E = k ? Oe : Ne,
       L = c === B.COMPLETED_WITH_HONORS ? B.COMPLETED_WITH_HONORS : B.COMPLETED,
       A = c === B.LOCKED,
-      W = w(
+      W = I(
         "operation",
         (0, K.useMemo)(() => [r], [r]),
       ),
-      R = y(
+      R = x(
         F.CUSTOM_SIMPLE,
         (0, K.useMemo)(
           () => ({
-            body: l.readOrEmpty("personal_missions_30.campaignSelector.operation.tooltip.locked"),
-            resId: S.resolve("views").read((e) =>
-              e.mono.personal_missions_30.tooltips.param_tooltip("resId"),
-            ),
+            body: p.readOrEmpty("personal_missions_30.campaignSelector.operation.tooltip.locked"),
+            resId: h
+              .resolve("views")
+              .read((e) => e.mono.personal_missions_30.tooltips.param_tooltip("resId")),
           }),
-          [l],
+          [p],
         ),
       ),
-      [$, D] = v(() => ({
+      [$, D] = S(() => ({
         from: { transform: "translate(10%, -220%) rotate(30deg)" },
         config: { duration: 1e3, easing: b.easeOutCirc },
         loop: !1,
         onRest: () => m((e) => e + 1),
       }));
     return (
-      x(() => {
+      v(() => {
         D.start({ to: { transform: "translate(-45%, 30%) rotate(30deg)" }, loop: !0, delay: 3e3 });
       }),
       (0, K.useEffect)(() => {
@@ -609,20 +609,20 @@ var xe = e(s(), 1),
             className: (0, xe.default)(ye.hoverArea, !A && ye.hoverArea__available),
             ...(A ? R : W),
             onClick: function () {
-              A ? R.onClick() : (p.play("yes1"), W.onClick(), I(() => f.openOperation(r)));
+              A ? R.onClick() : (d.play("yes1"), W.onClick(), w(() => f.openOperation(r)));
             },
             onMouseEnter: function (e) {
-              (A ? R.onMouseEnter(e) : W.onMouseEnter(e), A || p.play("gui_hangar_hover"));
+              (A ? R.onMouseEnter(e) : W.onMouseEnter(e), A || d.play("gui_hangar_hover"));
             },
           }),
           (0, G.jsx)("div", { className: ye.glowHover }),
-          (0, G.jsx)(d, {
+          (0, G.jsx)(l, {
             path: `personal_missions_30.campaign_selector.card.${a}.${k ? "active" : T}.${s}_light`,
             className: ye.background,
           }),
-          (0, G.jsx)(h.div, {
-            style: "light" === j ? C : void 0,
-            children: (0, G.jsx)(d, {
+          (0, G.jsx)(u.div, {
+            style: "light" === j ? y : void 0,
+            children: (0, G.jsx)(l, {
               path: `personal_missions_30.campaign_selector.card.${a}.${k ? "active" : T}.${s}_dark`,
               className: (0, xe.default)(ye.background, ye.background__dark),
             }),
@@ -631,13 +631,13 @@ var xe = e(s(), 1),
             className: ye.maskedArea,
             children: [
               (0, G.jsx)("div", { className: ye.glareHover }),
-              _ < 5 && u && (0, G.jsx)(h.div, { style: $, className: ye.glareAttention }),
+              _ < 5 && C && (0, G.jsx)(u.div, { style: $, className: ye.glareAttention }),
             ],
           }),
           c === B.LOCKED
             ? (0, G.jsx)("div", {
                 className: ye.wrapper,
-                children: (0, G.jsx)(d, {
+                children: (0, G.jsx)(l, {
                   path: "personal_missions_30.common.card.alert",
                   width: "48rem",
                   height: "48rem",
@@ -647,14 +647,14 @@ var xe = e(s(), 1),
             : i
               ? (0, G.jsxs)(G.Fragment, {
                   children: [
-                    (0, G.jsx)(d, {
+                    (0, G.jsx)(l, {
                       path: `personal_missions_30.campaign_selector.card.${a}.badge.${L}_light_${E}_${r}`,
                       className: ye.badge,
                     }),
-                    (0, G.jsx)(h.div, {
+                    (0, G.jsx)(u.div, {
                       className: (0, xe.default)(ye.badge, ye.badge__dark),
-                      style: "light" === j ? C : void 0,
-                      children: (0, G.jsx)(d, {
+                      style: "light" === j ? y : void 0,
+                      children: (0, G.jsx)(l, {
                         path: `personal_missions_30.campaign_selector.card.${a}.badge.${L}_dark_${E}_${r}`,
                         width: "100%",
                         height: "100%",
@@ -671,7 +671,7 @@ var xe = e(s(), 1),
   we = "Operation_campaignCard_8ac4ca25";
 function je({ className: e, ...a }) {
   const t = de[a.operation.operationId],
-    { top: o, left: i } = T(t?.extraSmall ?? pe, t);
+    { top: o, left: i } = k(t?.extraSmall ?? pe, t);
   return (0, G.jsx)("div", {
     className: e,
     style: { top: g(o), left: g(i) },
@@ -697,7 +697,7 @@ var Ae = L(function ({ campaignIndex: e, className: a }) {
       o = t.campaignSelectorViewState.get(),
       i = t.computes.campaignOperations(e),
       s = t.computes.activeOperationId(),
-      { getAnimationShade: r } = Z(),
+      { getAnimationShade: r } = X(),
       n = V(e),
       c = He(o, n),
       l = r(c),
@@ -711,7 +711,7 @@ var Ae = L(function ({ campaignIndex: e, className: a }) {
       })(i, n);
     return p
       ? (0, G.jsxs)("div", {
-          className: O(Te, a),
+          className: f(Te, a),
           children: [
             i.map((e, a) =>
               (0, G.jsxs)(
@@ -754,28 +754,28 @@ var Ae = L(function ({ campaignIndex: e, className: a }) {
     campaign__third: "Content_campaign__third_5147ffb6",
   },
   Re = L(function () {
-    const e = S.resolve("videos"),
+    const e = h.resolve("videos"),
       { model: a } = Y(),
       t = a.campaigns.get(),
-      i = a.campaignSelectorViewState.get(),
-      { bugsStyle: s } = Z();
+      o = a.campaignSelectorViewState.get(),
+      { bugsStyle: s } = X();
     return (0, G.jsxs)("div", {
-      className: O(We.base, We[`base__${i}`]),
+      className: f(We.base, We[`base__${o}`]),
       children: [
         t
           .slice(0, 3)
           .map((e, a) =>
             (0, G.jsx)(
               Ae,
-              { campaignIndex: a, className: O(We.campaign, We[`campaign__${P[a]}`]) },
+              { campaignIndex: a, className: f(We.campaign, We[`campaign__${P[a]}`]) },
               e.campaignName,
             ),
           ),
-        i !== A.FIRST_TWO &&
-          (0, G.jsx)(h.div, {
+        o !== A.FIRST_TWO &&
+          (0, G.jsx)(u.div, {
             style: s,
             className: We.videoWrapper,
-            children: (0, G.jsx)(o, {
+            children: (0, G.jsx)(i, {
               src: e.readOrEmpty("personal_missions_30.campaign_selector.bugs"),
               className: We.video,
               loop: !0,
@@ -791,9 +791,9 @@ var Ae = L(function ({ campaignIndex: e, className: a }) {
   Me = "Completed_subtitle_446b5d0f";
 function Pe({ className: e }) {
   return (0, G.jsxs)("div", {
-    className: O($e, e),
+    className: f($e, e),
     children: [
-      (0, G.jsx)(d, {
+      (0, G.jsx)(l, {
         path: "personal_missions_30.campaign_selector.done_160",
         width: "160rem",
         height: "160rem",
@@ -806,11 +806,11 @@ function Pe({ className: e }) {
         },
         className: De,
       }),
-      (0, G.jsx)(t, {
+      (0, G.jsx)(o, {
         className: Ve,
         path: "personal_missions_30.campaignSelector.completedAll.title",
       }),
-      (0, G.jsx)(t, {
+      (0, G.jsx)(o, {
         className: Me,
         path: "personal_missions_30.campaignSelector.completedAll.subtitle",
       }),
@@ -822,37 +822,37 @@ var Be = "Locked_33fcc4e0",
   Ke = "Locked_subtitle_2b8a289f";
 function Ue({ className: e }) {
   return (0, G.jsxs)("div", {
-    className: O(Be, e),
+    className: f(Be, e),
     children: [
-      (0, G.jsx)(d, {
+      (0, G.jsx)(l, {
         path: "personal_missions_30.campaign_selector.lock_64",
         width: "64rem",
         height: "64rem",
         className: Fe,
       }),
-      (0, G.jsx)(t, { className: Ke, path: "personal_missions_30.campaignSelector.locked" }),
+      (0, G.jsx)(o, { className: Ke, path: "personal_missions_30.campaignSelector.locked" }),
     ],
   });
 }
 var Ye = "Congratulations_d8cbc768",
   Ge = "Congratulations_status_c5e8d951",
-  ze = L(function ({ className: e }) {
+  qe = L(function ({ className: e }) {
     const { model: a } = Y(),
-      { first: o, second: i, third: s } = a.computes.campaignsInfo(),
+      { first: t, second: i, third: s } = a.computes.campaignsInfo(),
       r = a.computes.completedCampaign();
     return (0, G.jsxs)("div", {
-      className: O(Ye, e),
+      className: f(Ye, e),
       children: [
-        (0, G.jsx)(d, {
+        (0, G.jsx)(l, {
           path: "personal_missions_30.campaign_selector.done",
           width: "80rem",
           height: "80rem",
         }),
-        (0, G.jsx)(t, {
+        (0, G.jsx)(o, {
           className: Ge,
           path: `personal_missions_30.campaignSelector.status.completed.${r}`,
           params: {
-            firstCampaign: o.campaignName,
+            firstCampaign: t.campaignName,
             secondCampaign: i.campaignName,
             thirdCampaign: s.campaignName,
           },
@@ -860,10 +860,10 @@ var Ye = "Congratulations_d8cbc768",
       ],
     });
   }),
-  qe = "Control_9644b6b9",
-  Qe = "Control_status_40fde3b8",
-  Xe = "Control_base__firstTimeEntrance_da09528a",
-  Ze = "Control_base__blocked_da09528a",
+  ze = "Control_9644b6b9",
+  Ze = "Control_status_40fde3b8",
+  Qe = "Control_base__firstTimeEntrance_da09528a",
+  Xe = "Control_base__blocked_da09528a",
   Je = "Control_wrapper_76264813",
   ea = "Control_alert_4069240a",
   aa = "Control_info_a90b2e50",
@@ -878,19 +878,19 @@ var ia = { content: "Control_buttonContent_8e527c3" },
     activate: "activate",
   },
   ra = L(function () {
-    const e = S.resolve("views"),
-      a = S.resolve("strings"),
-      { model: o, controls: i } = Y(),
-      s = o.blockedByVehicle.get(),
-      r = o.firstTimeEntrance.get(),
-      n = o.campaignSelectorViewState.get(),
-      l = o.campaigns.get()[2]?.operations[0]?.state === B.LOCKED,
-      { first: p, second: _, third: m } = o.computes.campaignsInfo(),
-      g = o.computes.disabledCampaign(),
-      f = r && !s,
-      u = oa(r, n),
-      { UIBlocked: C, startAnimation: x, openOperation: N } = Z();
-    const I = y(
+    const e = h.resolve("views"),
+      a = h.resolve("strings"),
+      { model: t, controls: i } = Y(),
+      s = t.blockedByVehicle.get(),
+      r = t.firstTimeEntrance.get(),
+      c = t.campaignSelectorViewState.get(),
+      p = t.campaigns.get()[2]?.operations[0]?.state === B.LOCKED,
+      { first: d, second: _, third: m } = t.computes.campaignsInfo(),
+      g = t.computes.disabledCampaign(),
+      C = r && !s,
+      v = oa(r, c),
+      { UIBlocked: y, startAnimation: O, openOperation: N } = X();
+    const I = x(
         F.CUSTOM_SIMPLE,
         (0, K.useMemo)(
           () => ({
@@ -900,7 +900,7 @@ var ia = { content: "Control_buttonContent_8e527c3" },
           [a, e],
         ),
       ),
-      w = y(
+      w = x(
         F.CUSTOM_SIMPLE,
         (0, K.useMemo)(
           () => ({
@@ -911,7 +911,7 @@ var ia = { content: "Control_buttonContent_8e527c3" },
           [g, a, e],
         ),
       ),
-      [j, T] = v(() => ({
+      [j, T] = S(() => ({
         from: { transform: "translate(10%, -220%) rotate(30deg)" },
         to: { transform: "translate(-60%, 30%) rotate(30deg)" },
         loop: !0,
@@ -919,16 +919,16 @@ var ia = { content: "Control_buttonContent_8e527c3" },
         config: { duration: 1e3, easing: b.easeOutCirc },
       }));
     return (0, G.jsxs)("div", {
-      className: O(qe, r && Xe, C && Ze),
+      className: f(ze, r && Qe, y && Xe),
       children: [
-        (0, G.jsx)(t, {
-          className: Qe,
-          path: `personal_missions_30.campaignSelector.status.text.${u}`,
+        (0, G.jsx)(o, {
+          className: Ze,
+          path: `personal_missions_30.campaignSelector.status.text.${v}`,
           params: {
-            firstCampaign: p.campaignName,
+            firstCampaign: d.campaignName,
             secondCampaign: _.campaignName,
             thirdCampaign: m.campaignName,
-            icon: (0, G.jsx)(d, {
+            icon: (0, G.jsx)(l, {
               className: aa,
               path: "personal_missions_30.campaign_selector.info",
               width: "24rem",
@@ -941,24 +941,24 @@ var ia = { content: "Control_buttonContent_8e527c3" },
           className: Je,
           ...(s && I),
           children: [
-            (0, G.jsx)(c, {
-              theme: r ? k.primary : k.secondary,
+            (0, G.jsx)(n, {
+              theme: r ? E.primary : E.secondary,
               size: "small",
-              disabled: s || (r && l),
+              disabled: s || (r && p),
               classNames: ia,
               onClick: function () {
-                s || (r ? N(() => i.switchCampaign(g)) : x());
+                s || (r ? N(() => i.switchCampaign(g)) : O());
               },
-              children: a.readOrEmpty(`personal_missions_30.campaignSelector.status.button.${u}`),
+              children: a.readOrEmpty(`personal_missions_30.campaignSelector.status.button.${v}`),
             }),
             s &&
-              (0, G.jsx)(d, {
+              (0, G.jsx)(l, {
                 className: ea,
                 path: "personal_missions_30.campaign_selector.alert",
                 width: "24rem",
                 height: "24rem",
               }),
-            f && (0, G.jsx)(h.div, { style: j, className: ta }),
+            C && (0, G.jsx)(u.div, { style: j, className: ta }),
           ],
         }),
       ],
@@ -985,14 +985,14 @@ var ca = L(function ({ className: e }) {
         };
       })(a.computes.campaignsInfo());
     return (0, G.jsx)("div", {
-      className: O(na.base, na[`base__${t}`], o && na.base__firstTimeEntrance, e),
+      className: f(na.base, na[`base__${t}`], o && na.base__firstTimeEntrance, e),
       children: Object.keys($).map((e) => {
         const a = i[e];
         return (0, G.jsx)(
           "div",
           {
-            className: O(na.content, na[`content__${e}`], a && na.content__visible),
-            children: a ? (0, G.jsx)(ze, {}) : (0, G.jsx)(ra, {}),
+            className: f(na.content, na[`content__${e}`], a && na.content__visible),
+            children: a ? (0, G.jsx)(qe, {}) : (0, G.jsx)(ra, {}),
           },
           e,
         );
@@ -1010,10 +1010,10 @@ var ca = L(function ({ className: e }) {
   pa = L(function ({ className: e }) {
     const { model: a } = Y(),
       t = a.campaignSelectorViewState.get(),
-      { footerStyle: o } = Z();
-    return (0, G.jsx)(h.div, {
+      { footerStyle: o } = X();
+    return (0, G.jsx)(u.div, {
       style: o,
-      className: O(la.base, la[`base__${t}`], e),
+      className: f(la.base, la[`base__${t}`], e),
       children: (() => {
         switch (t) {
           case A.FIRST_TWO:
@@ -1042,24 +1042,24 @@ var ca = L(function ({ className: e }) {
     video: "CampaignSelector_video_8f009bf0",
   },
   _a = L(function () {
-    const e = S.resolve("videos"),
+    const e = h.resolve("videos"),
       { model: a, controls: t } = Y(),
-      i = a.campaignSelectorViewState.get(),
-      { contentStyle: s, UIBlocked: n, closeRef: c } = Z();
+      o = a.campaignSelectorViewState.get(),
+      { contentStyle: s, UIBlocked: r, closeRef: n } = X();
     return (
-      N(r.ESCAPE, function () {
-        if (c.current) return;
+      y(_.ESCAPE, function () {
+        if (n.current) return;
         t.close();
       }),
       (0, G.jsx)("div", {
-        className: O(da.base, da[`base__${i}`], n && da.base__blocked),
-        children: (0, G.jsxs)(h.div, {
+        className: f(da.base, da[`base__${o}`], r && da.base__blocked),
+        children: (0, G.jsxs)(u.div, {
           style: s,
           className: da.content,
           children: [
             (0, G.jsx)(le, { className: da.background, children: (0, G.jsx)(Re, {}) }),
             (0, G.jsx)(ne, { className: da.particles }),
-            (0, G.jsx)(o, {
+            (0, G.jsx)(i, {
               src: e.readOrEmpty("personal_missions_30.campaign_selector.smoke"),
               className: da.video,
               loop: !0,
@@ -1186,15 +1186,15 @@ var ca = L(function ({ className: e }) {
       campaignSelectorViewState: A.THIRD,
     }),
     controls: ({ model: e }) =>
-      l({ switchCampaign: (a) => e.campaignSelectorViewState.set(a), openOperation: i }),
+      t({ switchCampaign: (a) => e.campaignSelectorViewState.set(a), openOperation: N }),
   };
-I(
-  (0, G.jsx)(n, {
+O(
+  (0, G.jsx)(r, {
     soundsOverrides: D,
     children: (0, G.jsx)(U, {
       mocks: ma,
       mode: "real",
-      children: (0, G.jsx)(X, { children: (0, G.jsx)(_a, {}) }),
+      children: (0, G.jsx)(Q, { children: (0, G.jsx)(_a, {}) }),
     }),
   }),
   { fullScreen: !0 },

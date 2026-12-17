@@ -812,7 +812,7 @@ class PREM_BONUS_TYPES:
 class PremiumConfigs(object):
     DAILY_BONUS = b'additionalBonus_config'
     PREM_QUESTS = b'premQuests_config'
-    PIGGYBANK = b'piggyBank_config'
+    PIGGY_BANK = b'piggyBank_config'
     IS_PREFERRED_MAPS_ENABLED = b'isPreferredMapsEnabled'
     PREFERRED_MAPS = b'preferredMaps_config'
     PREM_SQUAD = b'premSquad_config'
@@ -826,7 +826,6 @@ PLAYER_SUBSCRIPTIONS_CONFIG = b'player_subscriptions_config'
 IS_LOOT_BOXES_ENABLED = b'isLootBoxesEnabled'
 MAGNETIC_AUTO_AIM_CONFIG = b'magnetic_auto_aim_config'
 BATTLE_NOTIFIER_CONFIG = b'battle_notifier_config'
-BATTLE_ACHIEVEMENTS_CONFIG = b'battle_achievements_config'
 ACTIVE_TEST_CONFIRMATION_CONFIG = b'active_test_confirmation_config'
 TOURNAMENT_CONFIG = b'tournament_config'
 MISC_GUI_SETTINGS = b'misc_gui_settings'
@@ -882,14 +881,15 @@ class Configs(enum.Enum):
     CHALLENGES_CONFIG = b'challenges_config'
     PRE_BATTLE_HIGHLIGHTS_CONFIG = b'pbh_config'
     GAMEFACE_HUD_CONFIG = b'gameface_hud_config'
+    BATTLE_ACHIEVEMENTS_CONFIG = b'battle_achievements_config'
 
 
 INBATTLE_CONFIGS = [
+ 241, 
  242, 
  243, 
  244, 
- 245, 
- 246]
+ 245]
 
 class RESTRICTION_TYPE:
     NONE = 0
@@ -1265,6 +1265,7 @@ class ATTACK_REASON(object):
     ULTIMATE = b'ultimate'
     OVERHEAT_EXECUTE = b'overheat_execute'
     HE_ROCKET = b'he_rocket'
+    HEAL = b'heal'
     NONE = b'none'
 
     @classmethod
@@ -1291,7 +1292,7 @@ ATTACK_REASONS = [
  ATTACK_REASON.CGF_WORLD, ATTACK_REASON.VEHICLE_EXPLOSION, ATTACK_REASON.BUNKER_DESTROYED,
  ATTACK_REASON.MINEFIELD_ZONE, ATTACK_REASON.BATTLESHIP, ATTACK_REASON.DESTROYER, ATTACK_REASON.DAMAGE_ZONE,
  ATTACK_REASON.ULTIMATE,
- ATTACK_REASON.OVERHEAT_EXECUTE, ATTACK_REASON.HE_ROCKET]
+ ATTACK_REASON.OVERHEAT_EXECUTE, ATTACK_REASON.HE_ROCKET, ATTACK_REASON.HEAL]
 ATTACK_REASON_INDICES = {value: index for index, value in enumerate(ATTACK_REASONS)}
 BOT_RAM_REASONS = (
  ATTACK_REASON.BRANDER_RAM, ATTACK_REASON.CLING_BRANDER_RAM)
@@ -1373,6 +1374,7 @@ VEHICLE_HIT_FLAGS_BY_NAME = {k: v for k, v in viewitems(VEHICLE_HIT_FLAGS.__dict
 FIRE_NOTIFICATION_CODES = (b'DEVICE_STARTED_FIRE_AT_SHOT', b'DEVICE_STARTED_FIRE_AT_RAMMING', b'FIRE_STOPPED')
 FIRE_NOTIFICATION_INDICES = dict((x[1], x[0]) for x in enumerate(FIRE_NOTIFICATION_CODES))
 DAMAGE_INFO_CODES = [
+ 310, 
  311, 
  312, 
  313, 
@@ -1421,8 +1423,7 @@ DAMAGE_INFO_CODES = [
  356, 
  357, 
  358, 
- 359, 
- 360]
+ 359]
 
 class IGR_TYPE:
     NONE = 0
@@ -3167,6 +3168,7 @@ class DUAL_GUN:
         COUNT = 4
 
 
+UNKNOWN_ENTITY_ID = 0
 UNKNOWN_VEHICLE_ID = 0
 UNKNOWN_RESPAWN_ID = -1
 UNKNOWN_GUN_INDEX = -1
@@ -3464,16 +3466,16 @@ class LoadoutParams(object):
 
 
 BATTLE_MODE_VEHICLE_TAGS = {
- 931, 
- 444, 
+ 930, 
+ 443, 
  109, 
+ 931, 
  932, 
+ 441, 
  933, 
- 442, 
  934, 
- 935, 
  122, 
- 936}
+ 935}
 BATTLE_MODE_VEH_TAGS_EXCEPT_REGULAR = BATTLE_MODE_VEHICLE_TAGS - {b'regular_battles'}
 BATTLE_MODE_VEH_TAGS_EXCEPT_EVENT = BATTLE_MODE_VEHICLE_TAGS - {b'event_battles'}
 BATTLE_MODE_VEH_TAGS_EXCEPT_EPIC = BATTLE_MODE_VEHICLE_TAGS - {b'epic_battles'}
@@ -3578,7 +3580,7 @@ class IMPACT_TYPES:
 
 
 QUESTS_SUPPORTED_EXCLUDE_TAGS = {
- 954, 955, 956, 957, 958, 444}
+ 953, 954, 955, 956, 957, 443}
 VEHICLE_HEALTH_DECIMALS = 1
 
 class VehicleDirection(object):
@@ -4182,6 +4184,20 @@ class TARGET_DESIGNATOR_STATE:
     PRE_BATTLE = 3
 
 
+class MENACING_GAZE_MARK_STATE:
+    NOT_MARKED = 0
+    INCREASE = 1
+    DECREASE_DELAY = 2
+    DECREASE = 3
+    FULL = 4
+
+
+class MOBILITY_RAMMING_ENERGY_SOURCE(object):
+    PASSIVE = 0
+    NON_PEN_HIT = 1
+    PEN_HIT = 2
+
+
 VEHICLE_MIN_ABS_INITIAL_SPEED_IN_KM_PER_HOUR = 1
 VEHICLE_MIN_ABS_INITIAL_SPEED_IN_METERS_PER_SECOND = 0.1
 
@@ -4224,6 +4240,7 @@ class PHASED_MECHANIC_STATE:
     ACTIVE = 4
     DISABLED = 5
     EMPTY = 6
+    UNAVAILABLE = 7
 
     @classmethod
     def toString(cls, value):
@@ -4233,7 +4250,8 @@ class PHASED_MECHANIC_STATE:
            (cls.READY): b'ready', 
            (cls.ACTIVE): b'active', 
            (cls.DISABLED): b'disabled', 
-           (cls.EMPTY): b'empty'}.get(value)
+           (cls.EMPTY): b'empty', 
+           (cls.UNAVAILABLE): b'unavailable'}.get(value)
 
 
 class AcceleratorStatus(enum.IntEnum):
@@ -4284,15 +4302,15 @@ class SHELL_CALIBRATION_STATE(enum.IntEnum):
 VEHICLE_MIN_ABS_INITIAL_SPEED = 0.1
 SHOT_PREDICTION_BUFFER = 0.3
 QUEST_BONUS_TYPES = {
- 1108, 1109, 1110, 1111, 1112, 1113, 1114, 1115, 1116, 
- 958, 1117, 
- 1118, 1119, 1120, 1121, 1122, 1123, 
- 1124, 1125, 1126, 1127, 1128, 
- 1129, 
- 1130, 1131, 1132, 1133, 1134, 1135, 
- 1136, 1137, 1138, 1139, 
- 1140, 
- 1141, 1142, 1143}
+ 1111, 1112, 1113, 1114, 1115, 1116, 1117, 1118, 1119, 
+ 957, 1120, 
+ 1121, 1122, 1123, 1124, 1125, 1126, 
+ 1127, 1128, 1129, 1130, 1131, 
+ 1132, 
+ 1133, 1134, 1135, 1136, 1137, 1138, 
+ 1139, 1140, 1141, 1142, 
+ 1143, 
+ 1144, 1145, 1146}
 
 class W2GT_STAGES(object):
     STAGE1 = b'stage1'
@@ -4354,3 +4372,19 @@ class BUSTLE_FEED_SWITCH_ACCESS:
     @staticmethod
     def isDisabled(status):
         return bool(status & BUSTLE_FEED_SWITCH_ACCESS.DISABLED)
+
+
+class SELF_HP_RECOVERY_INTERRUPT_REASON(enum.IntEnum):
+    NONE = 0
+    NATURAL = 1
+    MANUAL = 2
+    DAMAGE = 3
+    OTHER = 4
+
+    @classmethod
+    def toString(cls, value):
+        return {(cls.NONE): b'reason not set', 
+           (cls.NATURAL): b'successfully finished', 
+           (cls.MANUAL): b'interrupted by user', 
+           (cls.DAMAGE): b'interrupted by damage', 
+           (cls.OTHER): b'interrupted by other reason'}.get(value)

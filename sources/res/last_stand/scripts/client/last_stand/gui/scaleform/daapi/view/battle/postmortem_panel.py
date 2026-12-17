@@ -5,7 +5,7 @@ from gui.battle_control import avatar_getter
 from last_stand.gui.scaleform.daapi.view.meta.PostmortemPanelMeta import PostmortemPanelMeta
 from LSArenaPhasesComponent import LSArenaPhasesComponent
 from helpers.CallbackDelayer import CallbackDelayer
-from last_stand.gui.ls_vehicle_role_helper import getVehicleRole
+from last_stand_common.ls_utils.ls_vehicle_role_helper import getVehicleRole
 _ATTACK_REASON_MSG_TO_EVENT = {b'DEATH_FROM_SHOT': b'DEATH_FROM_LS_SHOT', 
    b'DEATH_FROM_FIRE': b'DEATH_FROM_LS_FIRE', 
    b'DEATH_FROM_DEVICE_EXPLOSION_AT_SHOT': b'DEATH_FROM_LS_DEVICE_EXPLOSION_AT_SHOT'}

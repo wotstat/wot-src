@@ -3277,7 +3277,7 @@
                   }
               }),
               (this.allowOnlyNumbers = (e) => {
-                e.which in Eu || e.preventDefault();
+                (e.which >= Eu.ZERO && e.which <= Eu.NINE) || e.preventDefault();
               }),
               (this.increment = () => {
                 const e = Math.min(

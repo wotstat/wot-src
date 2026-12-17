@@ -1,45 +1,45 @@
 import { r as e } from "../chunks/rolldown-runtime.js";
 import {
-  Er as a,
-  Et as t,
-  Fr as n,
-  In as l,
-  Jn as s,
-  Jt as i,
+  Ct as a,
+  Er as n,
+  Fr as t,
+  Ht as l,
+  In as s,
+  Jn as i,
   Kn as o,
   Kt as c,
   Ln as _,
-  Ot as d,
+  Nt as d,
   Rr as r,
-  Rt as m,
-  Tt as b,
-  Yn as p,
-  Yr as u,
-  Yt as T,
+  Ut as m,
+  Vt as b,
+  Wt as p,
+  Yn as u,
+  Yr as T,
   Zn as g,
-  Zt as x,
-  _n as h,
-  br as v,
-  ci as f,
+  _n as x,
+  br as h,
+  ci as v,
+  cn as f,
   di as C,
-  en as j,
-  fn as E,
-  gn as I,
-  hr as N,
+  fn as j,
+  gn as N,
+  hr as E,
+  in as I,
   oi as y,
-  pn as A,
-  qt as L,
-  rr as w,
-  tn as O,
-  ur as P,
-  wr as B,
-  wt as S,
+  on as A,
+  pn as L,
+  rn as w,
+  rr as P,
+  sn as O,
+  ur as B,
+  wr as S,
   xr as k,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
 import { h as M } from "../chunks/vendor.js";
 import { t as F } from "../chunks/tank_name.js";
-var G = e(f(), 1),
+var G = e(v(), 1),
   D = (function (e) {
     return (
       (e[(e.REGULAR = 1)] = "REGULAR"),
@@ -54,46 +54,46 @@ var G = e(f(), 1),
   $ = (function (e) {
     return ((e[(e.LIMIT = 0)] = "LIMIT"), (e[(e.DAILY = 1)] = "DAILY"), e);
   })({}),
-  [W, z] = h()(
+  [W, z] = x()(
     ({ observableModel: e }) => {
       const a = {
           root: e.object(),
           gameModes: e.array("gameModes"),
-          selectedGameMode: N.box(D.REGULAR),
+          selectedGameMode: E.box(D.REGULAR),
         },
-        t = I(() => a.gameModes.get(), { equals: r }),
-        n = I(() => k(t(), (e) => e.arenaBonusType === a.selectedGameMode.get()) || 0, {
+        n = N(() => a.gameModes.get(), { equals: r }),
+        t = N(() => k(n(), (e) => e.arenaBonusType === a.selectedGameMode.get()) || 0, {
           equals: r,
         }),
-        l = I(() => v(t(), (e) => e.arenaBonusType === a.selectedGameMode.get()), { equals: r }),
-        s = I((e) => v(t(), (a) => e === a.arenaBonusType), { equals: r });
+        l = N(() => h(n(), (e) => e.arenaBonusType === a.selectedGameMode.get()), { equals: r }),
+        s = N((e) => h(n(), (a) => e === a.arenaBonusType), { equals: r });
       return {
         ...a,
-        computes: { getItems: t, getSlide: s, activeIndex: n, activeGameModeInfo: l },
+        computes: { getItems: n, getSlide: s, activeIndex: t, activeGameModeInfo: l },
       };
     },
     ({ externalModel: e, model: a }) => {
-      const t = P((e) => {
+      const n = B((e) => {
         a.selectedGameMode.set(e);
       });
       return {
         openWotPlus: e.createCallbackNoArgs("onWotPlusClick"),
         onGoToMissions: e.createCallbackNoArgs("onGoToMissions"),
-        setSelectedGameMode: t,
+        setSelectedGameMode: n,
       };
     },
   ),
-  Y = R.images.gui.maps.icons,
-  U = Y.battleTypes.c_136x136,
-  H = Y.battleTypes.c_136x136,
-  q = {
-    [D.REGULAR]: { small: U.random(), large: H.random() },
-    [D.BATTLE_ROYALE_SOLO]: { small: U.battle_royale(), large: H.battle_royale() },
-    [D.EPIC_BATTLE]: { small: U.epicbattle(), large: H.epicbattle() },
-    [D.COMP7]: { small: U.comp7(), large: H.comp7() },
-    [D.COMP7_LIGHT]: { small: U.comp7Light(), large: H.comp7Light() },
+  U = R.images.gui.maps.icons,
+  Y = U.battleTypes.c_136x136,
+  H = U.battleTypes.c_136x136,
+  V = {
+    [D.REGULAR]: { small: Y.random(), large: H.random() },
+    [D.BATTLE_ROYALE_SOLO]: { small: Y.battle_royale(), large: H.battle_royale() },
+    [D.EPIC_BATTLE]: { small: Y.epicbattle(), large: H.epicbattle() },
+    [D.COMP7]: { small: Y.comp7(), large: H.comp7() },
+    [D.COMP7_LIGHT]: { small: Y.comp7Light(), large: H.comp7Light() },
   },
-  K = {
+  q = {
     [D.REGULAR]: { levelRange: [4, 11] },
     [D.RANKED]: { levelRange: [10] },
     [D.BATTLE_ROYALE_SOLO]: { levelRange: [1] },
@@ -101,42 +101,42 @@ var G = e(f(), 1),
     [D.COMP7]: { levelRange: [10] },
     [D.COMP7_LIGHT]: { levelRange: [8] },
   },
-  V = "Tab_c3955d2a",
+  K = "Tab_c3955d2a",
   J = "Tab_asset_5cd5cc49",
   Z = "Tab_base__active_0",
   Q = "Tab_container_e3bc117d",
   X = "Tab_title_960e90b1",
   ee = "Tab_conditions_5d132c9",
-  ae = p(),
-  te = C.resolve("strings"),
-  ne = "battle_pass.howToEarnPoints",
+  ae = u(),
+  ne = C.resolve("strings"),
+  te = "battle_pass.howToEarnPoints",
   le = function ({ gameMode: e, isActive: a }) {
-    const t = e.arenaBonusType,
-      { breakpoint: n } = s(),
-      l = n.weight >= g.medium.weight,
-      { large: i, small: o } = q[t],
-      c = K[t]?.levelRange ?? [],
-      _ =
-        2 === c.length
-          ? { startLevel: w(c[0]), endLevel: w(c[1]) }
-          : { level: void 0 !== c[0] ? w(c[0]) : void 0 };
+    const n = e.arenaBonusType,
+      { breakpoint: t } = i(),
+      l = t.weight >= g.medium.weight,
+      { large: s, small: o } = V[n],
+      _ = q[n]?.levelRange ?? [],
+      d =
+        2 === _.length
+          ? { startLevel: P(_[0]), endLevel: P(_[1]) }
+          : { level: void 0 !== _[0] ? P(_[0]) : void 0 };
     return (0, ae.jsxs)("div", {
-      className: y(V, a && Z),
+      className: y(K, a && Z),
       children: [
-        (0, ae.jsx)("div", { className: J, style: { backgroundImage: `url(${l ? i : o})` } }),
+        (0, ae.jsx)("div", { className: J, style: { backgroundImage: `url(${l ? s : o})` } }),
         (0, ae.jsxs)("div", {
           className: Q,
           children: [
             (0, ae.jsx)("div", {
               className: X,
-              children: te.readOrEmpty(`${ne}.battleTypeTitle.c_${t}`),
+              children: ne.readOrEmpty(`${te}.battleTypeTitle.c_${n}`),
             }),
             (0, ae.jsx)("div", {
               className: ee,
-              children: (0, ae.jsx)(j, {
-                text: te.readOrEmpty(`${ne}.text.c_${t}`),
+              children: (0, ae.jsx)(c, {
+                text: ne.readOrEmpty(`${te}.text.c_${n}`),
                 upgradeLegacy: !0,
-                params: _,
+                params: d,
               }),
             }),
           ],
@@ -174,22 +174,22 @@ var G = e(f(), 1),
     fadeOut: "CellContent_fadeOut_da760857",
     fadeIn: "CellContent_fadeIn_da760857",
   },
-  ie = ({ points: e, externalPoints: a, text: t, tableType: n, vehicleInfo: l }) => {
-    const s = e > 0,
-      i = a > 0,
-      c = Boolean(t),
-      _ = !s && !i,
-      r = o({ vehicleTypeIconSize: d.x48x48 }, { extraLarge: { vehicleTypeIconSize: d.x64x64 } });
-    if (_)
-      return n !== Me.VEHICLES || c
+  ie = ({ points: e, externalPoints: n, text: t, tableType: l, vehicleInfo: s }) => {
+    const i = e > 0,
+      c = n > 0,
+      _ = Boolean(t),
+      d = !i && !c,
+      r = o({ vehicleTypeIconSize: a.x48x48 }, { extraLarge: { vehicleTypeIconSize: a.x64x64 } });
+    if (d)
+      return l !== Me.VEHICLES || _
         ? t
         : (0, ae.jsxs)(ae.Fragment, {
             children: [
               (0, ae.jsx)("div", {
-                className: y(se.nationFlag, se[`nationFlag__${l.vehicleNation}`]),
+                className: y(se.nationFlag, se[`nationFlag__${s.vehicleNation}`]),
               }),
               (0, ae.jsx)(F, {
-                ...l,
+                ...s,
                 vehicleTypeIconSize: r.vehicleTypeIconSize,
                 classNames: { level: se.level, name: se.name },
                 isShortName: !0,
@@ -197,25 +197,25 @@ var G = e(f(), 1),
             ],
           });
     const m =
-      i &&
+      c &&
       (0, ae.jsx)("div", {
         className: se.additionalPoints,
-        children: s
+        children: i
           ? (0, ae.jsxs)(ae.Fragment, {
               children: [
                 (0, ae.jsx)("div", { className: se.additionalPointsGlow }),
                 (0, ae.jsx)("div", { className: se.additionalPointsDivider, children: "/" }),
-                (0, ae.jsx)("div", { className: se.additionalPointsText, children: e + a }),
+                (0, ae.jsx)("div", { className: se.additionalPointsText, children: e + n }),
               ],
             })
-          : (0, ae.jsx)("div", { className: se.additionalPointsText, children: `+ ${a}` }),
+          : (0, ae.jsx)("div", { className: se.additionalPointsText, children: `+ ${n}` }),
       });
     return (0, ae.jsxs)("div", {
-      className: y(se.base, se[`base__${n}`]),
+      className: y(se.base, se[`base__${l}`]),
       children: [
-        s && (0, ae.jsx)("div", { className: se.points, children: e }),
+        i && (0, ae.jsx)("div", { className: se.points, children: e }),
         m,
-        (i || !s) && (0, ae.jsx)("div", { className: se.icon }),
+        (c || !i) && (0, ae.jsx)("div", { className: se.icon }),
       ],
     });
   },
@@ -239,30 +239,30 @@ var G = e(f(), 1),
     fadeOut: "Table_fadeOut_ef69bf65",
     fadeIn: "Table_fadeIn_ef69bf65",
   },
-  ce = ({ tableRows: e, tableType: t, shouldEnableTruncate: n = !1 }) => {
+  ce = ({ tableRows: e, tableType: a, shouldEnableTruncate: t = !1 }) => {
     const l = o({ isSmallScreen: !0 }, { medium: { isSmallScreen: !1 } }),
-      s = B(e, 0)?.cell;
+      s = S(e, 0)?.cell;
     if (!s) return null;
-    const i = a(s, (t, n) => a(e, (e) => e.cell?.[n])),
-      _ = R.strings.settings.LANGUAGE_CODE();
+    const i = n(s, (a, t) => n(e, (e) => e.cell?.[t])),
+      c = R.strings.settings.LANGUAGE_CODE();
     return (0, ae.jsx)("div", {
-      className: y(oe.base, oe[`base__${t}`]),
-      children: a(i, (e, s) =>
+      className: y(oe.base, oe[`base__${a}`]),
+      children: n(i, (e, s) =>
         (0, ae.jsx)(
           "div",
           {
             className: oe.column,
-            children: a(e, (a, i) => {
-              if (!a) return null;
-              const { text: o, points: d, externalPoints: r, vehicleInfo: m } = a.value,
-                b = Boolean(o),
-                p = b && 0 === d && 0 === r,
-                u = n && l.isSmallScreen && p,
+            children: n(e, (n, i) => {
+              if (!n) return null;
+              const { text: o, points: _, externalPoints: d, vehicleInfo: r } = n.value,
+                m = Boolean(o),
+                p = m && 0 === _ && 0 === d,
+                u = t && l.isSmallScreen && p,
                 T = 0 === i,
                 g = i === e.length - 1,
                 x = y(
                   oe.cell,
-                  b && oe.cell__text,
+                  m && oe.cell__text,
                   T ? oe.cell__inFirstRow : oe.cell__content,
                   oe[`cell__column_${s}`],
                   u && oe.cell__truncated,
@@ -272,31 +272,31 @@ var G = e(f(), 1),
                 {
                   children: [
                     u
-                      ? (0, ae.jsx)(c, {
+                      ? (0, ae.jsx)(b, {
                           text: o,
                           className: x,
                           tooltipParams: { body: o },
-                          lang: _,
+                          lang: c,
                         })
                       : (0, ae.jsx)("div", {
                           className: x,
-                          lang: _,
+                          lang: c,
                           children: (0, ae.jsx)(ie, {
-                            points: d,
-                            externalPoints: r,
+                            points: _,
+                            externalPoints: d,
                             text: o,
-                            tableType: t,
-                            vehicleInfo: m,
+                            tableType: a,
+                            vehicleInfo: r,
                           }),
                         }),
                     !g && (0, ae.jsx)("div", { className: oe.rowDivider }),
                   ],
                 },
-                `cell_${i}_${t}`,
+                `cell_${i}_${a}`,
               );
             }),
           },
-          `column_${s}_${t}`,
+          `column_${s}_${a}`,
         ),
       ),
     });
@@ -308,19 +308,19 @@ var G = e(f(), 1),
   be = M(() => {
     const { controls: e } = z(),
       a = me.readOrEmpty("battle_pass.howToEarnPoints.plusBanner.link"),
-      t = o({ imageSize: 52 }, { large: { imageSize: 64 } });
+      n = o({ imageSize: 52 }, { large: { imageSize: 64 } });
     return (0, ae.jsxs)("div", {
       className: _e,
       children: [
-        (0, ae.jsx)(m, {
+        (0, ae.jsx)(d, {
           path: "battlePass.how_to_earn_points.plus_logo",
-          width: t.imageSize,
-          height: t.imageSize,
+          width: n.imageSize,
+          height: n.imageSize,
         }),
         (0, ae.jsxs)("div", {
           className: de,
           children: [
-            (0, ae.jsx)(j, {
+            (0, ae.jsx)(c, {
               text: me.readOrEmpty("battle_pass.howToEarnPoints.plusBanner.line1"),
               params: {
                 link: (0, ae.jsx)("a", { className: re, onClick: e.openWotPlus, children: a }),
@@ -342,7 +342,7 @@ var G = e(f(), 1),
   ve = M(function () {
     const { model: e } = z(),
       { isWotPlusShown: a } = e.root.get(),
-      { battleRoyaleCondtions: t } = e.computes.activeGameModeInfo();
+      { battleRoyaleCondtions: n } = e.computes.activeGameModeInfo();
     return (0, ae.jsxs)("div", {
       className: y(ue, Te),
       children: [
@@ -356,7 +356,7 @@ var G = e(f(), 1),
                   className: xe,
                   children: he.readOrEmpty("battle_pass.howToEarnPoints.battleRoyal.solo"),
                 }),
-                (0, ae.jsx)(ce, { tableRows: t.solo, tableType: Me.BATTLE_ROYAL }),
+                (0, ae.jsx)(ce, { tableRows: n.solo, tableType: Me.BATTLE_ROYAL }),
               ],
             }),
             (0, ae.jsxs)("div", {
@@ -366,7 +366,7 @@ var G = e(f(), 1),
                   className: xe,
                   children: he.readOrEmpty("battle_pass.howToEarnPoints.battleRoyal.platoon"),
                 }),
-                (0, ae.jsx)(ce, { tableRows: t.squad, tableType: Me.BATTLE_ROYAL }),
+                (0, ae.jsx)(ce, { tableRows: n.squad, tableType: Me.BATTLE_ROYAL }),
               ],
             }),
           ],
@@ -390,7 +390,7 @@ var G = e(f(), 1),
       image: Ce.how_to_earn_points.daily(),
     },
   },
-  Ee = {
+  Ne = {
     base: "Card_8b9276",
     description: "Card_description_60408b2f",
     text: "Card_text_c006a64b",
@@ -406,33 +406,33 @@ var G = e(f(), 1),
     fadeOut: "Card_fadeOut_f4c22d1c",
     fadeIn: "Card_fadeIn_f4c22d1c",
   },
-  Ie = ({ card: e }) => {
+  Ee = ({ card: e }) => {
     const { controls: a } = z(),
       n = je[e],
-      l = o(
-        { buttonSize: b.extraSmall },
-        { large: { buttonSize: b.small }, extraLarge: { buttonSize: b.medium } },
+      t = o(
+        { buttonSize: A.extraSmall },
+        { large: { buttonSize: A.small }, extraLarge: { buttonSize: A.medium } },
       );
     return (0, ae.jsxs)("div", {
-      className: Ee.base,
+      className: Ne.base,
       children: [
         n?.image &&
           (0, ae.jsx)("div", {
-            className: y(Ee.image, Ee[`image__${e}`]),
+            className: y(Ne.image, Ne[`image__${e}`]),
             style: { backgroundImage: `url(${n?.image})` },
           }),
         (0, ae.jsxs)("div", {
-          className: Ee.description,
+          className: Ne.description,
           children: [
-            (0, ae.jsx)("div", { className: Ee.cardTitle, children: je[e].title }),
-            (0, ae.jsx)("div", { className: Ee.text, children: n?.text }),
+            (0, ae.jsx)("div", { className: Ne.cardTitle, children: je[e].title }),
+            (0, ae.jsx)("div", { className: Ne.text, children: n?.text }),
             "linkText" in n &&
               n?.linkText &&
-              (0, ae.jsx)(S, {
+              (0, ae.jsx)(I, {
                 onClick: a.onGoToMissions,
-                size: l.buttonSize,
-                theme: t.secondary,
-                className: Ee.linkButton,
+                size: t.buttonSize,
+                theme: O.secondary,
+                className: Ne.linkButton,
                 children: n?.linkText,
               }),
           ],
@@ -440,45 +440,45 @@ var G = e(f(), 1),
       ],
     });
   },
-  Ne = "DefaultTab_63c3b559",
+  Ie = "DefaultTab_63c3b559",
   ye = "DefaultTab_conditions__hasVehiclesTable_af1a115f",
   Ae = "DefaultTab_conditions_e2f32c0d",
   Le = "DefaultTab_vehicles_c9db3cba",
   Re = "DefaultTab_wotPlusBanner_74c26ec6",
   we = "DefaultTab_wotPlusBanner__hasVehicles_a5409707",
-  Oe = "DefaultTab_title_1d604cc7",
-  Pe = "DefaultTab_cards_c1bfc92c",
+  Pe = "DefaultTab_title_1d604cc7",
+  Oe = "DefaultTab_cards_c1bfc92c",
   Be = C.resolve("strings"),
   Se = "battle_pass.howToEarnPoints",
   ke = M(function () {
     const { model: e } = z(),
-      { isWotPlusShown: t } = e.root.get(),
-      { cards: n, conditions: l, vehicles: s } = e.computes.activeGameModeInfo(),
+      { isWotPlusShown: a } = e.root.get(),
+      { cards: t, conditions: l, vehicles: s } = e.computes.activeGameModeInfo(),
       i = s.length > 0,
-      o = n.length > 0;
+      o = t.length > 0;
     return (0, ae.jsxs)("div", {
-      className: Ne,
+      className: Ie,
       children: [
         (0, ae.jsxs)("div", {
           className: y(Ae, i && ye),
           children: [
-            (0, ae.jsx)("div", { className: Oe, children: Be.readOrEmpty(`${Se}.conditions`) }),
+            (0, ae.jsx)("div", { className: Pe, children: Be.readOrEmpty(`${Se}.conditions`) }),
             (0, ae.jsx)(ce, { tableRows: l, tableType: Me.CONDITIONS, shouldEnableTruncate: i }),
-            t && (0, ae.jsx)("div", { className: y(Re, i && we), children: (0, ae.jsx)(be, {}) }),
+            a && (0, ae.jsx)("div", { className: y(Re, i && we), children: (0, ae.jsx)(be, {}) }),
           ],
         }),
         i &&
           (0, ae.jsxs)("div", {
             className: Le,
             children: [
-              (0, ae.jsx)("div", { className: Oe, children: Be.readOrEmpty(`${Se}.vehicles`) }),
+              (0, ae.jsx)("div", { className: Pe, children: Be.readOrEmpty(`${Se}.vehicles`) }),
               (0, ae.jsx)(ce, { tableRows: s, tableType: Me.VEHICLES, shouldEnableTruncate: !0 }),
             ],
           }),
         o &&
           (0, ae.jsx)("div", {
-            className: Pe,
-            children: a(n, (e, a) => (0, ae.jsx)(Ie, { card: e }, `card-${a}`)),
+            className: Oe,
+            children: n(t, (e, a) => (0, ae.jsx)(Ee, { card: e }, `card-${a}`)),
           }),
       ],
     });
@@ -494,47 +494,47 @@ var G = e(f(), 1),
   $e = "App_animationBg_1dccac61",
   We = "App_mainBg_4662d711",
   ze = "App_dimBg_e8187a2a",
-  Ye = "App_content_ffc5f1c8",
-  Ue = "App_close_fbc86043",
+  Ue = "App_content_ffc5f1c8",
+  Ye = "App_close_fbc86043",
   He = "App_titleContainer_ef2e4d7b",
-  qe = "App_title_b6b0162",
-  Ke = "App_description_79d7b229",
-  Ve = "App_tabs_b46e68d",
+  Ve = "App_title_b6b0162",
+  qe = "App_description_79d7b229",
+  Ke = "App_tabs_b46e68d",
   Je = "App_tabBase_8445bc2d",
   Ze = "App_tabBase__active_c7ebc4ed",
   Qe = "App_tabBorderImage_abbc895d",
   Xe = "App_tabBorderImage__active_f5aee4bf",
   ea = "App_tabBorderImage__hover_bd175ff0",
   aa = "App_tabBackground_3445b93d",
-  ta = "App_tabBackground__active_8643ea94",
-  na = "App_tabBackground__hover_498f3901",
+  na = "App_tabBackground__active_8643ea94",
+  ta = "App_tabBackground__hover_498f3901",
   la = "App_tabContent_a32e480",
   sa = "App_contentTab_22347cf",
   ia = C.resolve("strings"),
   oa = "battle_pass.howToEarnPoints",
   ca = M(function () {
     const e = (0, G.useRef)(!1),
-      [t, s] = (0, G.useState)(null),
-      { model: o, controls: c } = z(),
-      d = o.computes.getItems(),
-      r = o.selectedGameMode.get(),
-      m = o.computes.activeIndex();
+      [a, i] = (0, G.useState)(null),
+      { model: o, controls: d } = z(),
+      r = o.computes.getItems(),
+      b = o.selectedGameMode.get(),
+      u = o.computes.activeIndex();
     return (
-      l(),
+      s(),
       (0, G.useEffect)(() => {
         const a = (a) => {
-          (a.code !== n.ARROW_LEFT && a.code !== n.ARROW_RIGHT) || (e.current = !1);
+          (a.code !== t.ARROW_LEFT && a.code !== t.ARROW_RIGHT) || (e.current = !1);
         };
         return (window.addEventListener("keyup", a), () => window.removeEventListener("keyup", a));
       }, []),
-      _(n.ARROW_LEFT, () => {
+      _(t.ARROW_LEFT, () => {
         e.current ||
-          ((e.current = !0), 0 !== m && c.setSelectedGameMode(B(d, m - 1)?.arenaBonusType || 1));
+          ((e.current = !0), 0 !== u && d.setSelectedGameMode(S(r, u - 1)?.arenaBonusType || 1));
       }),
-      _(n.ARROW_RIGHT, () => {
+      _(t.ARROW_RIGHT, () => {
         e.current ||
           ((e.current = !0),
-          m !== d.length - 1 && c.setSelectedGameMode(B(d, m + 1)?.arenaBonusType || 1));
+          u !== r.length - 1 && d.setSelectedGameMode(S(r, u + 1)?.arenaBonusType || 1));
       }),
       (0, ae.jsxs)("div", {
         className: Ge,
@@ -547,57 +547,57 @@ var G = e(f(), 1),
                 className: We,
                 children: (0, ae.jsx)("div", { className: ze }),
               }),
-              (0, ae.jsx)(x, { className: Ue, onClose: u.close }),
+              (0, ae.jsx)(f, { className: Ye, onClose: T.close }),
               (0, ae.jsxs)("div", {
-                className: Ye,
+                className: Ue,
                 children: [
                   (0, ae.jsxs)("div", {
                     className: He,
                     children: [
                       (0, ae.jsx)("div", {
-                        className: qe,
+                        className: Ve,
                         children: ia.readOrEmpty(`${oa}.title`),
                       }),
                       (0, ae.jsx)("div", {
-                        className: Ke,
-                        children: (0, ae.jsx)(j, { text: ia.readOrEmpty(`${oa}.description`) }),
+                        className: qe,
+                        children: (0, ae.jsx)(c, { text: ia.readOrEmpty(`${oa}.description`) }),
                       }),
                     ],
                   }),
-                  (0, ae.jsxs)(L, {
-                    size: i.large,
-                    theme: T.custom,
-                    active: r,
-                    onActiveChange: c.setSelectedGameMode,
+                  (0, ae.jsxs)(l, {
+                    size: m.large,
+                    theme: p.custom,
+                    active: b,
+                    onActiveChange: d.setSelectedGameMode,
                     children: [
                       (0, ae.jsx)("div", {
-                        className: Ve,
-                        children: a(d, (e) => {
-                          const a = r === e.arenaBonusType,
-                            n = t === e.arenaBonusType && !a,
-                            l = {
-                              base: y(Je, a && Ze),
-                              background: y(aa, a && ta, n && na),
-                              borderImage: y(Qe, a && Xe, n && ea),
+                        className: Ke,
+                        children: n(r, (e) => {
+                          const n = b === e.arenaBonusType,
+                            t = a === e.arenaBonusType && !n,
+                            s = {
+                              base: y(Je, n && Ze),
+                              background: y(aa, n && na, t && ta),
+                              borderImage: y(Qe, n && Xe, t && ea),
                               content: la,
                             };
                           return (0, ae.jsx)(
-                            L.Tab,
+                            l.Tab,
                             {
                               tabId: e.arenaBonusType,
-                              classNames: l,
-                              onMouseEnter: () => s(e.arenaBonusType),
-                              onMouseLeave: () => s(null),
+                              classNames: s,
+                              onMouseEnter: () => i(e.arenaBonusType),
+                              onMouseLeave: () => i(null),
                               children: (0, ae.jsx)(le, {
                                 gameMode: e,
-                                isActive: r === e.arenaBonusType,
+                                isActive: b === e.arenaBonusType,
                               }),
                             },
                             e.arenaBonusType,
                           );
                         }),
                       }),
-                      (0, ae.jsx)(L.Content, {
+                      (0, ae.jsx)(l.Content, {
                         children: () =>
                           (0, ae.jsx)("div", { className: sa, children: (0, ae.jsx)(Fe, {}) }),
                       }),
@@ -611,9 +611,9 @@ var G = e(f(), 1),
       })
     );
   });
-E(
-  new A()
-    .add(O)
+j(
+  new L()
+    .add(w)
     .addWithProps(W, {})
     .render((0, ae.jsx)(ca, {})),
 );

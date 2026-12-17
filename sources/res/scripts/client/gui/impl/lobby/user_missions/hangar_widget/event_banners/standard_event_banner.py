@@ -63,6 +63,10 @@ class StandardEventBanner(BaseEventBanner):
     def playAppearAnim(self):
         return False
 
+    @property
+    def isVideoWithBlending(self):
+        return False
+
     def fillModel(self, model):
         super(StandardEventBanner, self).fillModel(model)
         model.setIsMode(self.isMode)
@@ -76,6 +80,7 @@ class StandardEventBanner(BaseEventBanner):
         model.setBorderColor(self.borderColor)
         model.setTimerText(self.timerText)
         model.setTimerValue(self.timerValue)
-        model.setEventEndDate(self.eventEndDate)
         model.setEventStartDate(self.eventStartDate)
+        model.setEventEndDate(self.eventEndDate)
+        model.setIsVideoWithBlending(self.isVideoWithBlending)
         return

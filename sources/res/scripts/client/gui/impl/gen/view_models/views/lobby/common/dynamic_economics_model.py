@@ -3,7 +3,7 @@ from frameworks.wulf import ViewModel
 class DynamicEconomicsModel(ViewModel):
     __slots__ = ()
 
-    def __init__(self, properties=3, commands=0):
+    def __init__(self, properties=4, commands=0):
         super(DynamicEconomicsModel, self).__init__(properties=properties, commands=commands)
         return
 
@@ -28,9 +28,17 @@ class DynamicEconomicsModel(ViewModel):
         self._setBool(2, value)
         return
 
+    def getIsFreeXpReserveEnabled(self):
+        return self._getBool(3)
+
+    def setIsFreeXpReserveEnabled(self, value):
+        self._setBool(3, value)
+        return
+
     def _initialize(self):
         super(DynamicEconomicsModel, self)._initialize()
         self._addBoolProperty(b'isCrystalEarnEnabled', True)
         self._addBoolProperty(b'isDailyMultipliedXpEnabled', True)
         self._addBoolProperty(b'isInfiniteAmmo', False)
+        self._addBoolProperty(b'isFreeXpReserveEnabled', False)
         return

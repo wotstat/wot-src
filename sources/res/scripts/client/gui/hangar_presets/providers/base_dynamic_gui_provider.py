@@ -12,6 +12,8 @@ if typing.TYPE_CHECKING:
     from gui.Scaleform.daapi.view.lobby.header.helpers.controls_helpers import ILobbyHeaderControlsHelper
     from gui.impl.lobby.hangar.base.vehicle_playlists_helper import IVehiclePlaylistsGuiHelper
     from gui.prb_control.prb_helpers import IVehicleAutoSearchHelper
+    from items.vehicles import VehicleDescrType
+    from vehicle_outfit.outfit import Outfit
 
 class IHangarDynamicGuiProvider(object):
 
@@ -28,6 +30,10 @@ class IHangarDynamicGuiProvider(object):
         return
 
     def getBonusCapsOverrides(self):
+        raise NotImplementedError
+        return
+
+    def getHangarVehicleOutfit(self, vehicleDescr):
         raise NotImplementedError
         return
 
@@ -113,6 +119,9 @@ class EmptyHangarDynamicGuiProvider(IHangarDynamicGuiProvider):
 
     def getBonusCapsOverrides(self):
         return self.getDefaultBonusCapsOverrides()
+
+    def getHangarVehicleOutfit(self, vehicleDescr):
+        return
 
     def getLobbyHeaderHelper(self):
         return self.getDefaultLobbyHeaderHelper()

@@ -2015,7 +2015,7 @@
                   }
               }),
               (this.allowOnlyNumbers = (e) => {
-                e.which in ie || e.preventDefault();
+                (e.which >= ie.ZERO && e.which <= ie.NINE) || e.preventDefault();
               }),
               (this.increment = () => {
                 const e = Math.min(

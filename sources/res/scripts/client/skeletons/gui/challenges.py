@@ -71,6 +71,10 @@ class IChallengesController(IGameController):
         raise NotImplementedError
         return
 
+    def getHangarChallenge(self):
+        raise NotImplementedError
+        return
+
     def getChallengeProgress(self, challengeID):
         raise NotImplementedError
         return

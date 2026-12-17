@@ -26,32 +26,32 @@ import {
   Yn as g,
   Zn as v,
   ai as x,
-  ci as w,
-  cr as C,
-  dr as B,
-  ei as N,
-  eo as j,
+  ao as w,
+  ci as C,
+  cr as B,
+  dr as N,
+  ei as j,
   fi as M,
-  ga as R,
-  gn as k,
-  hi as S,
-  hn as P,
-  hr as E,
-  ir as I,
-  ji as O,
-  jn as z,
-  kr as V,
-  li as W,
-  lr as A,
-  mr as L,
-  nr as D,
-  pa as F,
-  pr as $,
-  qr as G,
-  ro as T,
-  to as H,
-  ui as U,
-  uo as q,
+  fo as R,
+  ga as k,
+  gn as S,
+  hi as P,
+  hn as E,
+  hr as I,
+  ir as O,
+  ji as z,
+  jn as V,
+  kr as W,
+  li as A,
+  lr as L,
+  mr as D,
+  no as F,
+  nr as $,
+  pa as G,
+  pr as T,
+  qr as H,
+  ro as U,
+  ui as q,
   ur as Q,
   wa as K,
   xr as X,
@@ -61,10 +61,10 @@ import {
 } from "../chunks/lib.js";
 import "../chunks/global.js";
 import { t as ee } from "../chunks/divider.js";
-var [te, ae] = E("ChatsProvider")(
+var [te, ae] = I("ChatsProvider")(
     ({ observableModel: e }) => {
       const t = { chats: e.dict("messages") },
-        a = $.shallow(() =>
+        a = T.shallow(() =>
           Array.from(
             t.chats.values().sort((e, t) => {
               const { order: a, prebattle: o } = e.get(),
@@ -82,48 +82,48 @@ var [te, ae] = E("ChatsProvider")(
       openChannelsWindow: e.createCallback((e) => e, "onChatsAction"),
     }),
   ),
-  [oe, ne] = E("ContactsListModel")(
+  [oe, ne] = I("ContactsListModel")(
     ({ observableModel: e }) => ({ ...e.primitives(["contactsCount"]) }),
-    R,
+    k,
   ),
-  [se, re] = E()(
+  [se, re] = I()(
     ({ observableModel: e }) => ({ ...e.primitives(["oldStyle"]) }),
     ({ externalModel: e }) => ({ openGameMenu: e.createCallbackNoArgs("onOpenGameMenu") }),
   ),
-  [ie, le] = E()(
+  [ie, le] = I()(
     ({ observableModel: e }) => ({
       ...e.primitives({
         newNotificationsCount: "newNotificationsCount",
         hasImportantNotification: "importantNotificationPresent",
       }),
     }),
-    R,
+    k,
   ),
-  [ce, de] = E("ReferralProgramProvider")(
+  [ce, de] = I("ReferralProgramProvider")(
     ({ observableModel: e }) => ({
       ...e.primitives(["firstIndication", "enabled", "bubbleCount"]),
     }),
     ({ externalModel: e }) => ({ openReferralProgram: e.createCallbackNoArgs("onClick") }),
   ),
-  [ue, me] = E("ServerInfoProvider")(
+  [ue, me] = I("ServerInfoProvider")(
     ({ observableModel: e }) => ({ ...e.primitives(["serverName", "status", "colorBlind"]) }),
-    R,
+    k,
   ),
-  [_e, he] = E("SessionStatisticProvider")(
+  [_e, he] = I("SessionStatisticProvider")(
     ({ observableModel: e }) => ({
       ...e.primitives(["battleCount", "enabled", "sessionStatsEnabled", "winback"]),
     }),
-    R,
+    k,
   ),
-  [fe, ye] = E("VehicleCompareProvider")(
+  [fe, ye] = I("VehicleCompareProvider")(
     ({ observableModel: e }) => {
       const o = {
           ...e.primitives({ isEnabled: "enabled" }),
           vehicles: e.arrayClone("vehicles"),
           compareButtonDOMRect: a.box({ left: 0, width: 0 }, { deep: !1 }),
         },
-        n = L(() => t(o.vehicles.get())),
-        s = L(() => o.vehicles.get().length);
+        n = D(() => t(o.vehicles.get())),
+        s = D(() => o.vehicles.get().length);
       return { ...o, computes: { getLastVehicle: n, getVehiclesCount: s } };
     },
     ({ model: e }) => ({
@@ -132,7 +132,7 @@ var [te, ae] = E("ChatsProvider")(
       }),
     }),
   ),
-  be = e(T(), 1),
+  be = e(w(), 1),
   pe = {
     frames: {
       commanderPlayer_ready: { h: 64, w: 64, x: 0, y: 0 },
@@ -292,13 +292,13 @@ var Ie = "ChatButton_58c17ddd",
   We = "ChatButton_content_1735f2eb",
   Ae = "ChatButton_name_a3b5f0d7",
   Le = "ChatButton_closeIcon_7b57d2d1",
-  De = e(S(), 1),
+  De = e(P(), 1),
   Fe = /^#.*?:/,
-  $e = q.resolve("strings");
+  $e = R.resolve("strings");
 function Ge(e) {
   return e.match(Fe) ? $e.readOrEmpty(e.slice(1).replace(/[:/]/g, ".")) : e;
 }
-var Te = C(
+var Te = B(
     (0, be.forwardRef)(function (
       {
         id: e,
@@ -328,7 +328,7 @@ var Te = C(
           const { left: a, top: o } = t.currentTarget.getBoundingClientRect();
           (m.onClick(), l(e, Me(a, o)));
         },
-        className: H(Ie, (n || r) && Oe, r && Ve, i),
+        className: U(Ie, (n || r) && Oe, r && Ve, i),
         classNames: { overlay: ze, content: We },
         autoAlignContent: !1,
         children: [
@@ -381,10 +381,10 @@ function Ue({ itemWidth: e, api: t, children: a }) {
           onMouseUp: _,
           onMouseLeave: _,
           disabled: i,
-          className: H(He.arrowButton, He.arrowButton__left, i && He.arrowButton__disabled),
+          className: U(He.arrowButton, He.arrowButton__left, i && He.arrowButton__disabled),
         }),
       (0, De.jsx)("div", {
-        className: H(
+        className: U(
           He.content,
           He[`content__${((f = i), (y = l), f || y ? (y ? (f ? Pe : Re) : ke) : Se)}`],
         ),
@@ -399,7 +399,7 @@ function Ue({ itemWidth: e, api: t, children: a }) {
           onMouseUp: _,
           onMouseLeave: _,
           disabled: l,
-          className: H(He.arrowButton, He.arrowButton__right, l && He.arrowButton__disabled),
+          className: U(He.arrowButton, He.arrowButton__right, l && He.arrowButton__disabled),
         }),
     ],
   });
@@ -411,11 +411,11 @@ var qe = "ChatCarousel_545467f0",
   Xe = "ChatCarousel_button_8bb458f8",
   Ye = "ChatCarousel_button__firstItem_e66db7f4",
   Ze = "ChatCarousel_divider_312a4ca4",
-  Je = C(function ({ className: e }) {
+  Je = B(function ({ className: e }) {
     const { api: t } = v(),
       { model: a, controls: o } = ae(),
       n = a.computes.sortedChats(),
-      s = w(n),
+      s = C(n),
       [r, i] = (0, be.useState)(-1),
       [l, d] = (0, be.useState)(!1),
       u = (0, be.useRef)(null),
@@ -442,7 +442,7 @@ var qe = "ChatCarousel_545467f0",
         };
         return (
           e(),
-          new F().add(t.events.on("resizeHandled", e)).add(t.events.on("recalculateContent", e))
+          new G().add(t.events.on("resizeHandled", e)).add(t.events.on("recalculateContent", e))
             .dispose
         );
       }, [t, n.length]),
@@ -451,7 +451,7 @@ var qe = "ChatCarousel_545467f0",
           const e = t.contentRef.current?.getBoundingClientRect();
           e && o.updateWindowAnchor(Me(e.right, e.top));
         }
-        return new F()
+        return new G()
           .add(t.events.on("resizeHandled", e))
           .add(t.events.on("recalculateContent", e)).dispose;
       }, [t, o]),
@@ -462,7 +462,7 @@ var qe = "ChatCarousel_545467f0",
         }
       }, [n, s, t]));
     const _ = (0, be.useRef)(0);
-    (G(() => {
+    (H(() => {
       if (-1 !== r && u.current && t.wrapperRef.current && l) {
         const e = t.animationScroll.scrollPosition.get(),
           a = u.current.getBoundingClientRect(),
@@ -472,13 +472,13 @@ var qe = "ChatCarousel_545467f0",
           d(!1));
       }
     }, [r, t, l]),
-      N(() => clearTimeout(_.current)));
+      j(() => clearTimeout(_.current)));
     const h = c(92, []);
     return (0, De.jsxs)(De.Fragment, {
       children: [
         n.length > 0 && (0, De.jsx)(ee, { className: Ze }),
         (0, De.jsx)("div", {
-          className: H(qe, e),
+          className: U(qe, e),
           children: (0, De.jsx)(Ue, {
             api: t,
             itemWidth: h,
@@ -498,7 +498,7 @@ var qe = "ChatCarousel_545467f0",
                     tooltipId: c,
                     onClick: o.openChat,
                     onClose: o.deleteChat,
-                    className: H(Xe, 0 === t && Ye),
+                    className: U(Xe, 0 === t && Ye),
                   },
                   n,
                 );
@@ -514,11 +514,11 @@ function et(e) {
 }
 var tt = "ChatChannels_c801bb1d",
   at = "ChatChannels_icon_a3ff928f";
-var ot = C(function ({ className: e }) {
+var ot = B(function ({ className: e }) {
     const { controls: t } = ae(),
       a = X(),
-      o = q.resolve("strings"),
-      n = M(W({ value: Be.small }, { medium: { value: Be.medium } }).value, U),
+      o = R.resolve("strings"),
+      n = M(A({ value: Be.small }, { medium: { value: Be.medium } }).value, q),
       s = d({
         header: o.readOrEmpty("tooltips.loby_messenger.channels_button.header"),
         body: o.readOrEmpty("tooltips.loby_messenger.channels_button.body"),
@@ -539,19 +539,19 @@ var ot = C(function ({ className: e }) {
       onMouseEnter: function (e) {
         (a.play("mouse-enter", { target: "ChannelsButton", original: e }), s.onMouseEnter(e));
       },
-      className: H(tt, e),
-      children: (0, De.jsx)(I, { ...je(n, "chat"), className: at }),
+      className: U(tt, e),
+      children: (0, De.jsx)(O, { ...je(n, "chat"), className: at }),
     });
   }),
   nt = "Contacts_51abbb46",
   st = "Contacts_icon_a516b2cd",
   rt = "Contacts_friendsOnlineCount_20e5b06c",
-  it = C(function () {
-    const e = q.resolve("intl"),
-      t = q.resolve("strings"),
+  it = B(function () {
+    const e = R.resolve("intl"),
+      t = R.resolve("strings"),
       { model: a } = ne(),
       o = a.contactsCount.get(),
-      n = M(W({ value: Be.small }, { medium: { value: Be.medium } }).value, U),
+      n = M(A({ value: Be.small }, { medium: { value: Be.medium } }).value, q),
       s = d({
         header: t.readOrEmpty("tooltips.loby_messenger.contacts_button.header"),
         body: t.readOrEmpty("tooltips.loby_messenger.contacts_button.body"),
@@ -570,7 +570,7 @@ var ot = C(function ({ className: e }) {
       },
       "data-test-id": "contacts",
       children: [
-        (0, De.jsx)(I, { ...je(n, "contacts"), className: st }),
+        (0, De.jsx)(O, { ...je(n, "contacts"), className: st }),
         o > 0 && (0, De.jsx)("div", { className: rt, children: e.formatNumber("integral", o) }),
       ],
     });
@@ -599,17 +599,17 @@ var ot = C(function ({ className: e }) {
 function _t(e, t) {
   return 0 === e && t === lt.High ? ut : e < t ? dt : mt;
 }
-var ht = C(function () {
+var ht = B(function () {
     const { model: e } = me(),
       t = e.serverName.get(),
       a = e.status.get(),
       o = e.colorBlind.get();
     return (0, De.jsxs)("div", {
-      ...V(
+      ...W(
         "serversInfo",
         (0, be.useMemo)(() => [], []),
       ),
-      className: H(ct.base, ct[`base__${o}`]),
+      className: U(ct.base, ct[`base__${o}`]),
       children: [
         (0, De.jsx)("div", { className: ct.serverName, children: t }),
         (0, De.jsx)("div", {
@@ -617,7 +617,7 @@ var ht = C(function () {
           children: s(3, (e) =>
             (0, De.jsx)(
               "div",
-              { className: H(ct.indicatorBar, ct[`indicatorBar__${_t(e, a)}`]) },
+              { className: U(ct.indicatorBar, ct[`indicatorBar__${_t(e, a)}`]) },
               `indicatorBar-${e}`,
             ),
           ),
@@ -643,14 +643,14 @@ var bt = "ReferralProgram_valueContainer_a1a1e336",
   vt = "ReferralProgram_icon_219cf8",
   xt = "ReferralProgram_icon__highlighted_77ea5c59",
   wt = "ReferralProgram_notifications_d09a7c8a",
-  Ct = C(function ({ className: e }) {
+  Ct = B(function ({ className: e }) {
     const t = X(),
-      a = q.resolve("strings"),
+      a = R.resolve("strings"),
       { model: o, controls: n } = de(),
       s = o.bubbleCount.get() > 0,
       r = o.firstIndication.get(),
-      i = W({ value: D.small }, { medium: { value: D.medium } }),
-      l = M(i.value, U),
+      i = A({ value: $.small }, { medium: { value: $.medium } }),
+      l = M(i.value, q),
       c = d({
         header: s
           ? a.readOrEmpty("tooltips.loby_messenger.referral_button.new_season.header")
@@ -661,7 +661,7 @@ var bt = "ReferralProgram_valueContainer_a1a1e336",
       });
     return (0, De.jsxs)("div", {
       "data-test-id": "referral-program",
-      className: H(gt, e),
+      className: U(gt, e),
       onClick: function (e) {
         (t.play("click", { target: "ReferralProgram", original: e }),
           n.openReferralProgram(),
@@ -672,7 +672,7 @@ var bt = "ReferralProgram_valueContainer_a1a1e336",
       },
       onMouseLeave: c?.onMouseLeave,
       children: [
-        (0, De.jsx)(I, { ...je(l, "referral_program", r), className: H(vt, r && xt) }),
+        (0, De.jsx)(O, { ...je(l, "referral_program", r), className: U(vt, r && xt) }),
         (0, De.jsx)(m.Root, {
           hidden: !s,
           className: wt,
@@ -693,8 +693,8 @@ var bt = "ReferralProgram_valueContainer_a1a1e336",
   kt = "enabled",
   St = "disabled",
   Pt = "winback";
-var Et = C(function () {
-    const e = q.resolve("intl"),
+var Et = B(function () {
+    const e = R.resolve("intl"),
       { model: t } = he(),
       a = t.battleCount.get(),
       o = t.enabled.get(),
@@ -705,8 +705,8 @@ var Et = C(function () {
           ? { sessionStatisticState: Pt, iconEnabled: !1 }
           : { sessionStatisticState: l ? kt : St, iconEnabled: l });
     var l;
-    const c = M(W({ value: Be.small }, { medium: { value: Be.medium } }).value, U),
-      u = q.resolve("strings"),
+    const c = M(A({ value: Be.small }, { medium: { value: Be.medium } }).value, q),
+      u = R.resolve("strings"),
       m = d({
         header: u.readOrEmpty("session_stats.tooltip.mainBtn.header"),
         body: u.readOrEmpty(`session_stats.tooltip.mainBtn.body.${s}`),
@@ -718,7 +718,7 @@ var Et = C(function () {
       (0, De.jsxs)("div", {
         ..._,
         ...m,
-        className: H(Bt, r && Nt),
+        className: U(Bt, r && Nt),
         onClick: function (e) {
           (r && (h.play("click", { target: "SessionStatisticButton", original: e }), _?.onClick(e)),
             m?.onClick());
@@ -728,9 +728,9 @@ var Et = C(function () {
             m?.onMouseEnter(e));
         },
         children: [
-          (0, De.jsx)(I, {
+          (0, De.jsx)(O, {
             ...je(c, r ? "session_stats" : "session_stats_disabled"),
-            className: H(jt, r && Mt),
+            className: U(jt, r && Mt),
           }),
           a > 0 && (0, De.jsx)("div", { className: Rt, children: e.formatNumber("integral", a) }),
         ],
@@ -740,18 +740,18 @@ var Et = C(function () {
   It = "VehicleCompare_cff2d129",
   Ot = "VehicleCompare_icon_cbce43e9",
   zt = "VehicleCompare_vehicleCount_691224b7",
-  Vt = C(function (e) {
+  Vt = B(function (e) {
     const { model: t } = ye(),
       a = t.computes.getVehiclesCount(),
       o = a > 0 && t.enabled.get();
     return (0, De.jsx)(Wt, { className: e.className, count: a, visible: o });
   }),
-  Wt = C(function ({ count: e, visible: t, className: a }) {
+  Wt = B(function ({ count: e, visible: t, className: a }) {
     const { controls: o } = ye(),
-      n = w(e),
+      n = C(e),
       s = (0, be.useRef)(null),
-      r = q.resolve("intl"),
-      l = q.resolve("strings"),
+      r = R.resolve("intl"),
+      l = R.resolve("strings"),
       c = i("VehicleCompareCartPopover");
     ((0, be.useEffect)(() => {
       if (void 0 !== n) {
@@ -767,7 +767,7 @@ var Et = C(function () {
           s.current && o.setCompareButtonDOMRect(s.current.getBoundingClientRect());
         });
       }));
-    const m = M(W({ value: Be.small }, { medium: { value: Be.medium } }).value, U),
+    const m = M(A({ value: Be.small }, { medium: { value: Be.medium } }).value, q),
       _ = d({ body: l.readOrEmpty("tooltips.loby_messenger.vehicle_compare_button.body") }),
       h = X();
     if (t)
@@ -775,7 +775,7 @@ var Et = C(function () {
         ...c,
         ..._,
         ref: s,
-        className: H(It, a),
+        className: U(It, a),
         onClick: function (e) {
           (h.play("click", { target: "VehicleCompareButton", original: e }),
             c?.onClick(e),
@@ -786,7 +786,7 @@ var Et = C(function () {
             _?.onMouseEnter(e));
         },
         children: [
-          (0, De.jsx)(I, { ...je(m, "comparison"), className: Ot }),
+          (0, De.jsx)(O, { ...je(m, "comparison"), className: Ot }),
           (0, De.jsx)("div", { className: zt, children: r.formatNumber("integral", e) }),
         ],
       });
@@ -802,7 +802,7 @@ var Et = C(function () {
   Ut = "Footer_notifications_d2687e3",
   qt = "Footer_divider_4ccd0230",
   Qt = "Footer_vehicleCompare_531bca52";
-var Kt = C(
+var Kt = B(
     (0, be.forwardRef)(function ({ className: e }, t) {
       const { model: a } = le(),
         { model: o } = de(),
@@ -810,12 +810,12 @@ var Kt = C(
         s = n > 0,
         { controls: r } = re(),
         l = X(),
-        c = q.resolve("strings"),
+        c = R.resolve("strings"),
         u = (0, be.useMemo)(() => [], []),
-        _ = w(n) ?? n,
-        h = W({ value: D.small }, { medium: { value: D.medium } }),
-        f = M(h.value, U),
-        y = V("settingsButton", u),
+        _ = C(n) ?? n,
+        h = A({ value: $.small }, { medium: { value: $.medium } }),
+        f = M(h.value, q),
+        y = W("settingsButton", u),
         b = d({
           header: c.readOrEmpty("tooltips.loby_messenger.service_button.header"),
           body: c.readOrEmpty("tooltips.loby_messenger.service_button.body"),
@@ -823,13 +823,13 @@ var Kt = C(
         p = i("notificationsList");
       const g = (0, be.useMemo)(
         () => ({
-          rootId: q.resolve("aliases").read((e) => e.lobby_footer.default.Platoon("resId")),
+          rootId: R.resolve("aliases").read((e) => e.lobby_footer.default.Platoon("resId")),
         }),
         [],
       );
       return (0, De.jsxs)("div", {
         ref: t,
-        className: H(Dt, e),
+        className: U(Dt, e),
         children: [
           (0, De.jsxs)("div", {
             className: Ft,
@@ -861,13 +861,13 @@ var Kt = C(
                   (l.play("mouse-enter", { target: "GameMenuButton", original: e }),
                     y?.onMouseEnter(e));
                 },
-                children: (0, De.jsx)(I, { ...je(f, "game_menu_button"), className: Ht }),
+                children: (0, De.jsx)(O, { ...je(f, "game_menu_button"), className: Ht }),
               }),
               (0, De.jsx)(ee, { className: qt }),
               (0, De.jsxs)("div", {
                 ...p,
                 ...b,
-                className: H(Gt, Tt),
+                className: U(Gt, Tt),
                 "data-test-id": "notificationCenter",
                 onClick: function (e) {
                   (l.play("click", { target: "GameMenuButton", original: e }),
@@ -879,7 +879,7 @@ var Kt = C(
                     b?.onMouseEnter(e));
                 },
                 children: [
-                  (0, De.jsx)(I, { ...je(f, "notification_button", s), className: Ht }),
+                  (0, De.jsx)(O, { ...je(f, "notification_button", s), className: Ht }),
                   (0, De.jsx)(m.Root, {
                     hidden: n <= 0,
                     className: Ut,
@@ -906,9 +906,9 @@ function ea({ tier: e, type: t, isPremium: a, longName: o, onRest: n }) {
   const [s] = b(() => ({
     from: { opacity: 0, y: 0 },
     to: async (e) => {
-      (await e({ opacity: 1, y: y(20) }), await O(1e3), await e({ opacity: 0, y: y(40) }));
+      (await e({ opacity: 1, y: y(20) }), await z(1e3), await e({ opacity: 0, y: y(40) }));
     },
-    config: { duration: 300, easing: j.easeInQuad },
+    config: { duration: 300, easing: F.easeInQuad },
     onRest: n,
   }));
   return (0, De.jsxs)(J.div, {
@@ -916,8 +916,8 @@ function ea({ tier: e, type: t, isPremium: a, longName: o, onRest: n }) {
     style: s,
     children: [
       (0, De.jsx)("div", { className: Xt }),
-      (0, De.jsx)(z, { value: e, className: Zt }),
-      (0, De.jsx)(P, { className: Jt, type: t, size: k.x24x24, premium: a }),
+      (0, De.jsx)(V, { value: e, className: Zt }),
+      (0, De.jsx)(E, { className: Jt, type: t, size: S.x24x24, premium: a }),
       (0, De.jsx)("div", { className: Zt, children: o }),
     ],
   });
@@ -926,13 +926,13 @@ var ta = "App_bcf56f63",
   aa = "App_bubble_ce2d4ee4",
   oa = "App_footer_8633140e",
   na = "App_footer__oldStyle_ed955e9f";
-var sa = C(function () {
+var sa = B(function () {
   const e = x(250, 0),
     { model: t } = re(),
     { model: a } = ye(),
     o = a.computes.getVehiclesCount(),
     n = a.compareButtonDOMRect.get(),
-    s = w(o),
+    s = C(o),
     r = (0, be.useRef)(0),
     [i, l] = (0, be.useState)(!1),
     c = o > 0 && a.enabled.get() && i,
@@ -959,48 +959,48 @@ var sa = C(function () {
               },
             }),
           }),
-        (0, De.jsx)(Kt, { ref: e, className: H(oa, t.oldStyle.get() && na) }),
+        (0, De.jsx)(Kt, { ref: e, className: U(oa, t.oldStyle.get() && na) }),
       ],
     })
   );
 });
 Q(
-  new B()
-    .add(A)
+  new N()
+    .add(L)
     .add(se)
     .addWithProps(oe, {
       options: {
-        rootId: q.resolve("aliases").read((e) => e.lobby_footer.default.ContactsList("resId")),
+        rootId: R.resolve("aliases").read((e) => e.lobby_footer.default.ContactsList("resId")),
       },
     })
     .addWithProps(ce, {
       options: {
-        rootId: q.resolve("aliases").read((e) => e.lobby_footer.default.ReferralProgram("resId")),
+        rootId: R.resolve("aliases").read((e) => e.lobby_footer.default.ReferralProgram("resId")),
       },
     })
     .addWithProps(fe, {
       options: {
-        rootId: q.resolve("aliases").read((e) => e.lobby_footer.default.VehicleCompare("resId")),
+        rootId: R.resolve("aliases").read((e) => e.lobby_footer.default.VehicleCompare("resId")),
       },
     })
     .addWithProps(_e, {
       options: {
-        rootId: q.resolve("aliases").read((e) => e.lobby_footer.default.SessionStats("resId")),
+        rootId: R.resolve("aliases").read((e) => e.lobby_footer.default.SessionStats("resId")),
       },
     })
     .addWithProps(ie, {
       options: {
-        rootId: q
-          .resolve("aliases")
-          .read((e) => e.lobby_footer.default.NotificationsCenter("resId")),
+        rootId: R.resolve("aliases").read((e) =>
+          e.lobby_footer.default.NotificationsCenter("resId"),
+        ),
       },
     })
     .addWithProps(te, {
-      options: { rootId: q.resolve("aliases").read((e) => e.lobby_footer.default.Chats("resId")) },
+      options: { rootId: R.resolve("aliases").read((e) => e.lobby_footer.default.Chats("resId")) },
     })
     .addWithProps(ue, {
       options: {
-        rootId: q.resolve("aliases").read((e) => e.lobby_footer.default.ServerInfo("resId")),
+        rootId: R.resolve("aliases").read((e) => e.lobby_footer.default.ServerInfo("resId")),
       },
     })
     .render((0, De.jsx)(sa, {})),

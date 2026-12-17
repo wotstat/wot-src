@@ -4,10 +4,19 @@ msgstr "Project-Id-Version: World Of Tanks\nReport-Msgid-Bugs-To: \nPOT-Creation
 msgid "LS_aoeDamageInstantShotReady"
 msgstr "Energy Shot is ready to use."
 
+msgid "LS_aoeDamageNonTargetReady"
+msgstr "Energy Shot is ready to use."
+
 msgid "LS_aoeDrainEnemyHpInstantShotReady"
 msgstr "Vampiric Shot is ready to use."
 
+msgid "LS_aoeDrainEnemyHpNonTargetReady"
+msgstr "Vampiric Shot is ready to use."
+
 msgid "LS_aoeStunInstantShotReady"
+msgstr "Stun Shot is ready to use."
+
+msgid "LS_aoeStunNonTargetReady"
 msgstr "Stun Shot is ready to use."
 
 msgid "LS_damageShieldReady"
@@ -154,11 +163,20 @@ msgstr "Regroup and get ready!"
 msgid "battleHint/waveReinforcements"
 msgstr "Enemy reinforcements have&nbsp;arrived!"
 
+msgid "battle_carousel/confirm"
+msgstr "Confirm Selection"
+
+msgid "battle_carousel/tooltip/confirm"
+msgstr "After confirmation, you will not be able to select another vehicle."
+
 msgid "common/close"
 msgstr "CLOSE"
 
 msgid "consumablesPanel/tooltip/durationTime"
 msgstr "Duration: %(time)s s"
+
+msgid "consumablesPanelMessages/warning"
+msgstr "Tactical Devices Incomplete"
 
 msgid "damageLog/personal_death_zone"
 msgstr "Damage by zone"
@@ -199,6 +217,9 @@ msgstr "Module Invulnerability"
 msgid "efficiencyRibbons/nitroActivated"
 msgstr "Situational Mobility activated"
 
+msgid "efficiencyRibbons/passiveReflect"
+msgstr "Damage by Reflective Armor"
+
 msgid "efficiencyRibbons/passiveVampire"
 msgstr "Restoration"
 
@@ -221,7 +242,7 @@ msgid "eventStats/difficulty"
 msgstr "Difficulty: %(difficulty)s"
 
 msgid "eventStats/eventName"
-msgstr "Last Stand: Terra Nord"
+msgstr "Last Stand: Resonance"
 
 msgid "eventStats/globalTask"
 msgstr "Objective: Destroy all enemy waves"
@@ -245,7 +266,7 @@ msgid "help/description_3"
 msgstr "Protect ATLAS from the final echo tank, Zero, at all costs. If it reaches ATLAS, it will destroy it and the battle will be lost."
 
 msgid "help/title"
-msgstr "LAST STAND: TERRA NORD"
+msgstr "LAST STAND: RESONANCE"
 
 msgid "help/title_0"
 msgstr "ENEMY ATTACK WAVES"
@@ -268,32 +289,11 @@ msgstr "Press"
 msgid "hitMarker/useless"
 msgstr "No use!"
 
-msgid "loading/description_0"
-msgstr "Destroy all enemy waves to win.\nThe enemy grows stronger with each successive wave."
-
-msgid "loading/description_1"
-msgstr "The right combination of Tactical Devices can prove extremely powerful.\nRemember: directives and all shell types are free to use in Last Stand mode."
-
-msgid "loading/description_2"
-msgstr "Damaging an Obelisk transmits part of that damage to enemy vehicles, while destroying one grants a random bonus."
-
-msgid "loading/description_3"
-msgstr "Protect ATLAS from the final echo tank, Zero, at all costs. If it reaches ATLAS, it will destroy it and the battle will be lost."
+msgid "loading/difficulty"
+msgstr "Difficulty: {{difficultyName}}"
 
 msgid "loading/title"
 msgstr "Loading..."
-
-msgid "loading/title_0"
-msgstr "ENEMY ATTACK WAVES"
-
-msgid "loading/title_1"
-msgstr "SURVIVAL TIPS"
-
-msgid "loading/title_2"
-msgstr "USE OBELISKS IN BATTLE"
-
-msgid "loading/title_3"
-msgstr "DEFEND ATLAS"
 
 msgid "player_errors/equipment/LS_engineIsDestroyed"
 msgstr "Unable to use [%(name)s]: engine is destroyed."
@@ -330,6 +330,12 @@ msgstr "Ally %(target)s destroyed by the destruction zone."
 
 msgid "player_messages/killedByPhaseTimerAlly"
 msgstr "Ally %(target)s destroyed."
+
+msgid "player_messages/killedEnemyByReflectAlly"
+msgstr "Enemy %(target)s destroyed by Reflective Armor (%(attacker)s)."
+
+msgid "player_messages/killedEnemyByReflectSelf"
+msgstr "Enemy %(target)s destroyed by Reflective Armor."
 
 msgid "postmortemPanel/doNotLeaveGame/desc"
 msgstr "If your squad manages to eliminate this Wave."
@@ -374,7 +380,7 @@ msgid "prebattle/description/message"
 msgstr "Objective: Destroy all enemy waves"
 
 msgid "prebattle/description/title"
-msgstr "Last Stand: %(difficulty)s Difficulty"
+msgstr "Difficulty: %(difficulty)s"
 
 msgid "prebattle/difficulty/107"
 msgstr "Regular"
@@ -384,6 +390,15 @@ msgstr "Advanced"
 
 msgid "prebattle/difficulty/109"
 msgstr "Brutal"
+
+msgid "prebattle/playerSelectVehicleMessage"
+msgstr "Team assembled. Select your vehicle and let's battle!"
+
+msgid "prebattle/vehicleSelection/title"
+msgstr "Vehicle Selection Stage"
+
+msgid "prebattle/waiting/additionalInfo"
+msgstr "Select the best vehicle for the current map and your team."
 
 msgid "prebattle/waiting/title"
 msgstr "Awaiting players..."
@@ -408,6 +423,9 @@ msgstr "I'll take the Obelisk!"
 
 msgid "radialMenu/obeliskHelp"
 msgstr "Destroy the Obelisk!"
+
+msgid "statusNotificationTimers/fatalBlock"
+msgstr "Emergency Protocol"
 
 msgid "statusNotificationTimers/obeliskShield"
 msgstr "Energy Shield"

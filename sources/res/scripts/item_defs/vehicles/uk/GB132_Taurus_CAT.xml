@@ -1758,7 +1758,7 @@
 					<staticPitch>0</staticPitch>
 					<turretYawLimits>-3 3</turretYawLimits>
 					<staticTurretYaw>0</staticTurretYaw>
-					<reloadTime>27</reloadTime>
+					<reloadTime>32</reloadTime>
 					<aimingTime>3.0</aimingTime>
 					<clip>
 						<count>3</count>
@@ -1902,7 +1902,7 @@
 			<wheelCorrectionCenterZ>-0.1</wheelCorrectionCenterZ>
 			<wheelsCorrectionSpeed>7.5</wheelsCorrectionSpeed>
 			<wheelsCorrectionAngles>
-				<pitchMin>-10</pitchMin>
+				<pitchMin>-8</pitchMin>
 				<pitchMax>10</pitchMax>
 			</wheelsCorrectionAngles>
 		</pitch>

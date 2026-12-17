@@ -339,6 +339,10 @@ class KillCamMode(KillModeBase):
         self.__simulatedScene.create()
         return
 
+    def clear(self):
+        self.__simulatedScene.clear()
+        return
+
     def destroy(self):
         super(KillCamMode, self).destroy()
         ctrl = self.guiSessionProvider.shared.vehicleState

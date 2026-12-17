@@ -43,15 +43,19 @@ class StatsSubPresenter(SubPresenterBase):
                 fillVehicleMechanicModel(model.specialMechanic, specialMechanic)
                 specialParams = model.getSpecialMechanicParams()
                 specialParams.clear()
-                for paramName, data in specialMechanic.staticParams:
-                    paramState = (
-                     PARAM_STATE.NORMAL, None)
-                    item = {b'id': paramName, 
-                       b'value': (formatParameterValue(paramName, data[b'value'], False, paramState, allowSmartRound=False)), 
-                       b'measureUnit': (getMeasureUnitsForParameter(currentVehicle, paramName)), 
-                       b'template': (data[b'template']), 
-                       b'name': (self.__getKpiName(paramName, data[b'kpiSign'])), 
-                       b'tooltipID': (TOOLTIPS_CONSTANTS.VEHICLE_PREVIEW_ADVANCED_PARAMETERS)}
+                paramsToProcess = []
+                if specialMechanic.hasParamGroups:
+                    for group in specialMechanic.paramGroups:
+                        groupId = group.get(b'id', b'')
+                        for paramName, data in group.get(b'params', []):
+                            paramsToProcess.append((paramName, data, groupId))
+
+                else:
+                    for paramName, data in specialMechanic.staticParams:
+                        paramsToProcess.append((paramName, data, b'main'))
+
+                for paramName, data, groupId in paramsToProcess:
+                    item = self.__createParamItem(paramName, data, groupId)
                     specialParams.addViewModel(self.__fillModel(SpecialVehicleParamModel(), item))
 
                 specialParams.invalidate()
@@ -78,6 +82,18 @@ class StatsSubPresenter(SubPresenterBase):
              shellCD, 0, None, None, vehicleId))
         else:
             return
+
+    def __createParamItem(self, paramName, data, groupId=None):
+        currentVehicle = self.currentVehicle
+        paramState = (PARAM_STATE.NORMAL, None)
+        item = {b'id': paramName, 
+           b'value': (formatParameterValue(paramName, data[b'value'], False, paramState, allowSmartRound=False)), 
+           b'measureUnit': (getMeasureUnitsForParameter(currentVehicle, paramName)), 
+           b'template': (data[b'template']), 
+           b'name': (self.__getKpiName(paramName, data[b'kpiSign'])), 
+           b'tooltipID': (TOOLTIPS_CONSTANTS.VEHICLE_PREVIEW_ADVANCED_PARAMETERS), 
+           b'groupId': (groupId if groupId is not None else b'')}
+        return item
 
     def __fillViewModelsArray(self, shellArrayModel, mechanic):
         shellArrayModel.clear()

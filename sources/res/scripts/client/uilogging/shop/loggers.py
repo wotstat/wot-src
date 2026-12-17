@@ -162,11 +162,12 @@ class ShopVehicleStylePreviewMetricsLogger(ShopPreviewMetricsLogger):
         return
 
 
-def getPreviewUILoggers(isBundlePack, vehicleCD, buyParams):
+def getPreviewUILoggers(isBundlePack, vehicleCD, buyParams, isStorePreview):
     if isBundlePack:
         productCode = getProductCodeForPreviewLog(buyParams)
         if not productCode:
-            _logger.warning(b'[SHOPUILOG] ShopBundleVehiclePreviewMetricsLogger expects uniqueItemCode but it is none.')
+            if isStorePreview:
+                _logger.warning(b'[SHOPUILOG] ShopBundleVehiclePreviewMetricsLogger expects uniqueItemCode but it is none.')
             productCode = (b'UNKNOWN_PRODUCT_CODE_{0}').format(vehicleCD)
         return (ShopBundleVehiclePreviewMetricsLogger(productCode), ShopBundleVehiclePreviewFlowLogger())
     return (

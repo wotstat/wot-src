@@ -1,20 +1,20 @@
 import { r as e } from "../chunks/rolldown-runtime.js";
 import {
   B as a,
-  F as s,
-  I as i,
-  L as c,
-  N as o,
-  R as l,
-  U as n,
-  V as r,
-  Z as d,
-  _t as t,
-  ft as p,
-  q as m,
+  I as s,
+  L as i,
+  P as c,
+  U as o,
+  V as l,
+  Z as n,
+  _ as r,
+  _t as d,
+  ft as t,
+  q as p,
+  z as m,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
-var [b, _] = n("WinbackLeaveModeDialogViewModel")(p, ({ externalModel: e }) => ({
+var [b, _] = o("WinbackLeaveModeDialogViewModel")(t, ({ externalModel: e }) => ({
     close: e.createCallbackNoArgs("onClose"),
     confirm: e.createCallbackNoArgs("onLeaveMode"),
   })),
@@ -26,55 +26,55 @@ var [b, _] = n("WinbackLeaveModeDialogViewModel")(p, ({ externalModel: e }) => (
   h = "App_alert_47e07ad4",
   u = "App_alertIcon_3798e60f",
   A = "App_divider_d1dc8925",
-  N = "App_actions_cb654453",
-  g = "App_button_3cdb7609",
-  y = e(d(), 1),
-  f = t.resolve("strings"),
-  L = l(function () {
+  g = "App_actions_cb654453",
+  y = "App_button_3cdb7609",
+  N = e(n(), 1),
+  f = d.resolve("strings"),
+  L = m(function () {
     const { controls: e } = _();
     return (
-      m(e.close),
-      (0, y.jsxs)("div", {
+      p(e.close),
+      (0, N.jsxs)("div", {
         className: k,
         children: [
-          (0, y.jsx)("div", {
+          (0, N.jsx)("div", {
             className: j,
-            children: (0, y.jsx)(c, {
+            children: (0, N.jsx)(r, {
               caption: f.readOrEmpty("winback.winbackLeaveModeDialogView.buttons.close"),
               type: "close",
               side: "right",
               onClick: e.close,
             }),
           }),
-          (0, y.jsxs)("div", {
+          (0, N.jsxs)("div", {
             className: v,
             children: [
-              (0, y.jsx)("div", { className: x }),
-              (0, y.jsx)("div", {
+              (0, N.jsx)("div", { className: x }),
+              (0, N.jsx)("div", {
                 className: w,
                 children: f.readOrEmpty("winback.winbackLeaveModeDialogView.title"),
               }),
-              (0, y.jsxs)("div", {
+              (0, N.jsxs)("div", {
                 className: h,
                 children: [
-                  (0, y.jsx)("span", { className: u }),
+                  (0, N.jsx)("span", { className: u }),
                   f.readOrEmpty("winback.winbackLeaveModeDialogView.alert"),
                 ],
               }),
-              (0, y.jsx)("div", { className: A }),
-              (0, y.jsxs)("div", {
-                className: N,
+              (0, N.jsx)("div", { className: A }),
+              (0, N.jsxs)("div", {
+                className: g,
                 children: [
-                  (0, y.jsx)(o, {
+                  (0, N.jsx)(c, {
                     size: s.medium,
-                    mixClass: g,
+                    mixClass: y,
                     type: i.primary,
                     onClick: e.confirm,
                     children: f.readOrEmpty("winback.winbackLeaveModeDialogView.buttons.confirm"),
                   }),
-                  (0, y.jsx)(o, {
+                  (0, N.jsx)(c, {
                     size: s.medium,
-                    mixClass: g,
+                    mixClass: y,
                     type: i.secondary,
                     onClick: e.close,
                     children: f.readOrEmpty("winback.winbackLeaveModeDialogView.buttons.cancel"),
@@ -87,6 +87,6 @@ var [b, _] = n("WinbackLeaveModeDialogViewModel")(p, ({ externalModel: e }) => (
       })
     );
   });
-r((0, y.jsx)(b, { children: (0, y.jsx)(a, { children: (0, y.jsx)(L, {}) }) }), {
+l((0, N.jsx)(b, { children: (0, N.jsx)(a, { children: (0, N.jsx)(L, {}) }) }), {
   immediateLayout: !1,
 });

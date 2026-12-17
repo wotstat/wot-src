@@ -46,6 +46,9 @@ class IControlMode(object):
     def create(self):
         return
 
+    def clear(self):
+        return
+
     def destroy(self):
         return
 
@@ -2025,9 +2028,12 @@ class DeathFreeCamMode(VideoCameraControlMode, CallbackDelayer):
         g_eventBus.addListener(events.MarkersManagerEvent.MARKERS_CREATED, self.__onMarkersManagerMarkersCreated, EVENT_BUS_SCOPE.BATTLE)
         return
 
+    def clear(self):
+        g_eventBus.removeListener(events.MarkersManagerEvent.MARKERS_CREATED, self.__onMarkersManagerMarkersCreated, EVENT_BUS_SCOPE.BATTLE)
+        return
+
     def destroy(self):
         CallbackDelayer.destroy(self)
-        g_eventBus.removeListener(events.MarkersManagerEvent.MARKERS_CREATED, self.__onMarkersManagerMarkersCreated, EVENT_BUS_SCOPE.BATTLE)
         self.disable()
         super(DeathFreeCamMode, self).destroy()
         return

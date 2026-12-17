@@ -1,43 +1,43 @@
 import { r as e } from "../../chunks/rolldown-runtime.js";
 import {
   H as a,
-  R as t,
-  U as s,
-  V as r,
-  Z as l,
-  _t as i,
-  ft as c,
-  gt as d,
-  lt as n,
-  t as o,
+  O as t,
+  R as s,
+  U as r,
+  V as l,
+  Z as i,
+  _t as c,
+  ft as d,
+  gt as n,
+  lt as o,
   tt as w,
-  x as u,
+  v as u,
   z as m,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
-var b = e(m(), 1),
-  [_, p] = s("SelectedRewardsTooltipModel")(({ observableModel: e }) => {
+var b = e(s(), 1),
+  [_, p] = r("SelectedRewardsTooltipModel")(({ observableModel: e }) => {
     const t = { selectedRewards: e.array("selectedRewards", []) },
       s = a(() => t.selectedRewards.get().length);
     return { ...t, computes: { selectedRewardsLength: s } };
-  }, c),
+  }, d),
   R = "Header_75115423",
   f = "Header_title_93e43275",
   h = "Header_subtitle_446e5135",
-  v = e(l(), 1),
-  x = i.resolve("strings");
-function N({ className: e, rewardsAmount: a }) {
+  v = e(i(), 1),
+  N = c.resolve("strings");
+function x({ className: e, rewardsAmount: a }) {
   return (0, v.jsxs)("div", {
     className: (0, b.default)(R, e),
     children: [
-      (0, v.jsx)(u, {
+      (0, v.jsx)(t, {
         path: "winback.winbackSelectableRewardView.selectedReward.tooltip.title",
         params: { amountRewards: a, color: "#fefeec" },
         className: f,
       }),
       (0, v.jsx)("div", {
         className: h,
-        children: x.readOrEmpty(
+        children: N.readOrEmpty(
           "winback.winbackSelectableRewardView.selectedReward.tooltip.subtitle",
         ),
       }),
@@ -60,7 +60,7 @@ var j = (function (e) {
   L = "Reward_text_e816b397",
   F = "Reward_rewardTitle_79e6dd3d",
   g = "Reward_rewardSubtitle_e9a91fb3",
-  C = i.resolve("strings"),
+  C = c.resolve("strings"),
   H = (e) => {
     switch (e) {
       case j.VEHICLE_FOR_GIFT:
@@ -80,22 +80,22 @@ var j = (function (e) {
 function D({
   name: e,
   vehicleLvl: a,
-  userName: t,
-  discount: s,
-  count: r,
-  nation: l,
-  classNames: i,
+  userName: s,
+  discount: r,
+  count: l,
+  nation: i,
+  classNames: c,
 }) {
-  const c = w(a);
+  const d = w(a);
   return (0, v.jsxs)("div", {
-    className: (0, b.default)(k, i),
+    className: (0, b.default)(k, c),
     children: [
       (0, v.jsxs)("div", {
         className: E,
         children: [
           (0, v.jsx)("div", {
             className: V,
-            children: (0, v.jsx)("div", { className: S, children: c }),
+            children: (0, v.jsx)("div", { className: S, children: d }),
           }),
           e !== j.VEHICLE_FOR_GIFT && (0, v.jsx)("div", { className: I }),
         ],
@@ -103,15 +103,15 @@ function D({
       (0, v.jsxs)("div", {
         className: L,
         children: [
-          (0, v.jsx)(u, { path: T(e), params: { level: c }, className: F }),
-          (0, v.jsx)(u, {
+          (0, v.jsx)(t, { path: T(e), params: { level: d }, className: F }),
+          (0, v.jsx)(t, {
             path: H(e),
             params: {
-              name: t,
-              bluePrintsAmount: r,
-              countryName: C.readOrEmpty(`blueprints.nations.${l}`),
-              expDiscount: s.exp,
-              priceDiscount: s.credit,
+              name: s,
+              bluePrintsAmount: l,
+              countryName: C.readOrEmpty(`blueprints.nations.${i}`),
+              expDiscount: r.exp,
+              priceDiscount: r.credit,
               color: "#f2f2f7",
             },
             split: !0,
@@ -122,22 +122,22 @@ function D({
     ],
   });
 }
-var A = "App_980cfdcc",
-  G = "App_header_50f09035",
-  O = "App_divider_206a979d",
+var O = "App_980cfdcc",
+  A = "App_header_50f09035",
+  G = "App_divider_206a979d",
   y = "App_reward_e895979a",
   U = "App_reward__lastInColumn_6a1828d9",
-  P = e(d(), 1),
+  P = e(n(), 1),
   B = (e) => ({ exp: e.expDiscount, credit: e.creditDiscount }),
-  M = t(function () {
+  M = m(function () {
     const { model: e } = p(),
       a = e.computes.selectedRewardsLength();
     return (0, v.jsxs)("div", {
-      className: A,
+      className: O,
       children: [
-        (0, v.jsx)(N, { rewardsAmount: a, className: G }),
-        (0, v.jsx)("div", { className: O }),
-        n(e.selectedRewards.get(), (e, t) =>
+        (0, v.jsx)(x, { rewardsAmount: a, className: A }),
+        (0, v.jsx)("div", { className: G }),
+        o(e.selectedRewards.get(), (e, t) =>
           (0, P.createElement)(D, {
             ...e,
             discount: B(e),
@@ -148,6 +148,6 @@ var A = "App_980cfdcc",
       ],
     });
   });
-r((0, v.jsx)(_, { children: (0, v.jsx)(o, { children: (0, v.jsx)(M, {}) }) }), {
+l((0, v.jsx)(_, { children: (0, v.jsx)(u, { children: (0, v.jsx)(M, {}) }) }), {
   immediateLayout: !1,
 });

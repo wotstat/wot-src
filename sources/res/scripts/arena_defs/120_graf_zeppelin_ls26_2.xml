@@ -5,7 +5,8 @@
 	<geometry>spaces/120_graf_zeppelin_ls26_2</geometry>
 	<estimatedLoad>0.3</estimatedLoad>
 	<roundLength>1400</roundLength>
-	<runDelay>15</runDelay>
+	<runDelay>30</runDelay>
+	<runDelayDev>30</runDelayDev>
 	<explicitRequestOnly>true</explicitRequestOnly>
 	<boundingBox>
 		<bottomLeft>-600 -600</bottomLeft>
@@ -401,6 +402,8 @@
 			<module>BW::VehicleStatusesModule</module>
 			<module>BW::VehicleTriggersModule</module>
 			<module>BW::CGF::CGFBWCompatibilityModule</module>
+			<module>script::LSBattleClientModule</module>
+			<module>script::LSBattleServerModule</module>
 		</common>
 	</modules>
 	<roadMap></roadMap>

@@ -1,5 +1,5 @@
 from __future__ import absolute_import
-import typing
+import re, typing
 from CurrentVehicle import g_currentVehicle, g_currentPreviewVehicle
 from constants import PREBATTLE_TYPE
 from gui.Scaleform.daapi.view.lobby.header.helpers.fight_btn_tooltips import getEpicBattlesOnlyVehicleTooltipData, getPreviewTooltipData
@@ -13,6 +13,7 @@ from skeletons.gui.game_control import IPlatoonController, IHangarGuiController
 from skeletons.gui.lobby_context import ILobbyContext
 from gui.Scaleform.lobby_entry import getLobbyStateMachine
 from gui.lobby_state_machine.states import LobbyStateFlags
+_TOOLTIP_TAG_RE = re.compile(b'\\{(HEADER|BODY|NOTE|ATTENTION)\\}(.*?)\\{/\\1\\}')
 
 def isNotPBSPreview():
     lsm = getLobbyStateMachine()
@@ -56,7 +57,7 @@ class FightStartPresenter(ViewComponent[FightStartModel], IPrbListener):
         self._onFightButtonUpdate()
         return
 
-    def __createTooltipText(self):
+    def __createTooltipData(self):
         prbEntity, prbDispatcher = self.prbEntity, self.prbDispatcher
         pFuncState = prbDispatcher.getFunctionalState()
         pValidation = prbEntity.canPlayerDoAction()
@@ -71,13 +72,23 @@ class FightStartPresenter(ViewComponent[FightStartModel], IPrbListener):
             else:
                 tooltip = findExtensionTooltip(pValidation)
             if tooltip is None and not g_currentVehicle.isPresent() and isNotPBSPreview():
-                return getPreviewTooltipData()
+                return (getPreviewTooltipData(), 0)
         if controlsHelper is not None:
             tooltip, _ = controlsHelper.getFightControlTooltipData(pValidation, isInSquad, isButtonLocked, isNavigationEnabled)
-            return tooltip
+            contentId = controlsHelper.getFightControlTooltipContentId(pValidation, isInSquad, isButtonLocked, isNavigationEnabled)
+            return (
+             tooltip, contentId)
         else:
-            return
+            return (None, 0)
 
     def _onFightButtonUpdate(self):
-        self.viewModel.setTooltip(self.__createTooltipText())
+        tooltipText, contentId = self.__createTooltipData()
+        tags = dict(_TOOLTIP_TAG_RE.findall(tooltipText or b''))
+        with self.viewModel.transaction() as model:
+            tooltipModel = model.tooltip
+            tooltipModel.setHeader(tags.get(b'HEADER', b''))
+            tooltipModel.setBody(tags.get(b'BODY', b''))
+            tooltipModel.setNote(tags.get(b'NOTE', b''))
+            tooltipModel.setAlert(tags.get(b'ATTENTION', b''))
+            tooltipModel.setContentId(contentId)
         return

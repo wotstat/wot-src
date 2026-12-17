@@ -12,6 +12,18 @@ class _ClientUpdateManager(object):
         self.__removedHandlers = set()
         return
 
+    def __repr__(self):
+        return (b'_ClientUpdateManager(handlers={}, removedHandlers={}').format(self.__handlers, self.__removedHandlers)
+
+    @property
+    def hasHandlers(self):
+        return bool(self.__handlers) or bool(self.__removedHandlers)
+
+    def clear(self):
+        self.__handlers.clear()
+        self.__removedHandlers.clear()
+        return
+
     def update(self, diff):
         self.__clearRemoved()
         for handler, diffpaths in self.__handlers.items():
@@ -64,6 +76,10 @@ class _ClientUpdateManager(object):
             self.__removedHandlers |= removed
         return
 
+    def processRemoved(self):
+        self.__clearRemoved()
+        return
+
     def __subscribeHandler(self, handler, diffpath):
         self.__clearRemoved()
         if handler not in self.__handlers:
@@ -78,6 +94,7 @@ class _ClientUpdateManager(object):
                 self.__handlers[handler].remove(diffpath)
             if not self.__handlers[handler]:
                 del self.__handlers[handler]
+                self.__removedHandlers.discard(handler)
         return
 
     def __processPath(self, diffpath, diff):

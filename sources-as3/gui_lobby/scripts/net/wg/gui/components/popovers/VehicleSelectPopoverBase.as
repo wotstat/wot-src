@@ -2,7 +2,6 @@ package net.wg.gui.components.popovers
 {
    import flash.text.TextField;
    import net.wg.data.VO.ButtonPropertiesVO;
-   import net.wg.gui.components.controls.IconTextButton;
    import net.wg.gui.components.interfaces.IVehicleSelector;
    import net.wg.gui.components.popovers.data.VehicleSelectPopoverVO;
    import net.wg.gui.components.popovers.events.VehicleSelectRendererEvent;
@@ -20,7 +19,7 @@ package net.wg.gui.components.popovers
       
       public var selector:IVehicleSelector;
       
-      public var addButton:IconTextButton;
+      public var addButton:ISoundButtonEx;
       
       public var cancelButton:ISoundButtonEx;
       
@@ -98,7 +97,6 @@ package net.wg.gui.components.popovers
          this.addButton.tooltip = param1.btnTooltip;
          this.addButton.label = param1.btnLabel;
          this.addButton.enabled = param1.btnEnabled;
-         this.addButton.iconSource = param1.btnIcon;
       }
       
       public function as_getTableDP() : Object

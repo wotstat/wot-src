@@ -43,6 +43,12 @@ msgstr "• For a magazine loading system:\nThe remaining magazine reload time i
 msgid "comp7_fast_recharge/name"
 msgstr "Sleight of Hand"
 
+msgid "comp7_gaze_sniper/descr/active"
+msgstr "For {colorTagOpen}%(duration_1)s/%(duration_2)s/%(duration_3)s s{colorTagClose}, dispersion at 100 m is equal to {colorTagOpen}%(dispersionFactor)s m{colorTagClose}.\n\nIf your vehicle has not been spotted at the moment of the shot, the damage caused with your shell will increase by {colorTagOpen}%(damageFactors_1)s/%(damageFactors_2)s/%(damageFactors_3)s%%{colorTagClose}. \n\nThe timer will be reset for damage caused by shooting from a distance of over {colorTagOpen}%(damageDistance)s m{colorTagClose}."
+
+msgid "comp7_gaze_sniper/name"
+msgstr "Bullseye"
+
 msgid "comp7_hunter/descr/active"
 msgstr "Resets the number of enemy vehicles damaged by shots.\n\nFor {colorTagOpen}%(duration)s s{colorTagClose}, your vehicle will restore {colorTagOpen}%(heal_1)s/%(heal_2)s/%(heal_3)s{colorTagClose} hit points for each enemy vehicle damaged by a shot at the moment of activation."
 

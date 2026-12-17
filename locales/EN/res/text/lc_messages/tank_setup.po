@@ -1114,6 +1114,9 @@ msgstr "to ammo capacity"
 msgid "kpi/bonus/positive/allShellDamage"
 msgstr "to damage of all shells"
 
+msgid "kpi/bonus/positive/allShellsPenetration"
+msgstr "to penetration of all shells"
+
 msgid "kpi/bonus/positive/allShellsVelocity"
 msgstr "to shell velocity for all shell types"
 
@@ -2124,6 +2127,18 @@ msgstr "Basic"
 
 msgid "tooltips/shellMechanics/lowChargeShot/on"
 msgstr "Parameters for single-charge shots"
+
+msgid "tooltips/shellMechanics/menacingGaze/modified/description"
+msgstr "Mark an enemy vehicle to increase your shots' accuracy and damage."
+
+msgid "tooltips/shellMechanics/menacingGaze/off"
+msgstr "Basic values when Target Tracking Radar is not active."
+
+msgid "tooltips/shellMechanics/menacingGaze/offLabel"
+msgstr "Basic"
+
+msgid "tooltips/shellMechanics/menacingGaze/on"
+msgstr "Target Tracking Radar"
 
 msgid "tooltips/shellMechanics/shellParamsSwitcher/angled_armor/description"
 msgstr "In Calibrated mode, this shell type is effective against sloped armor."

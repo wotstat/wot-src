@@ -56,6 +56,8 @@ package net.wg.gui.battle.random.views
       
       private static const MINIMAP_MARGIN_WIDTH:int = 0;
       
+      private static const FULL_TEAM_LIST_HEIGHT:int = 385;
+      
       private static const TWEEN_DURATION:uint = 300;
       
       private static const TEAM_BASES_PANEL_OFFSET:uint = 10;
@@ -479,7 +481,7 @@ package net.wg.gui.battle.random.views
          var _loc1_:Number = Number(Values.ZERO);
          if(Boolean(this.playersPanel))
          {
-            _loc1_ = this.playersPanel.panelHeight;
+            _loc1_ = Math.max(this.playersPanel.panelHeight,this.playersPanel.y + this.playersPanel.listRight.y + FULL_TEAM_LIST_HEIGHT);
          }
          return App.appHeight - _loc1_;
       }

@@ -381,6 +381,7 @@ class KPI(object):
         COOLING_PER_SEC = b'coolingPerSec'
         HE_SHELL_VELOCITY = b'HEshellVelocity'
         MINIMUM_DAMAGE_AND_PIERCING_POWER = b'minimumDamageAndPiercingPower'
+        ALL_SHELL_PENETRATION = b'allShellsPenetration'
         VEHICLE_CAMOUFLAGE_GROUP = b'vehicleCamouflageGroup'
         VEHICLE_STILL_CAMOUFLAGE_GROUP = b'vehicleStillCamouflageGroup'
         VEHICLE_STILL_CAMOUFLAGE_GROUP_DELUXE = b'vehicleStillCamouflageGroupDeluxe'

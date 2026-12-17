@@ -1073,30 +1073,30 @@
 				<node>
 					<isLeft>true</isLeft>
 					<name>Track_VD_L0</name>
-					<forwardElastK>0.65</forwardElastK>
+					<forwardElastK>0.74</forwardElastK>
 					<backwardElastK>1.7</backwardElastK>
-					<offset>-0.1</offset>
+					<offset>-0.04</offset>
 				</node>
 				<node>
 					<isLeft>false</isLeft>
 					<name>Track_VD_R0</name>
-					<forwardElastK>0.65</forwardElastK>
+					<forwardElastK>0.74</forwardElastK>
 					<backwardElastK>1.7</backwardElastK>
-					<offset>-0.1</offset>
+					<offset>-0.04</offset>
 				</node>
 				<node>
 					<isLeft>true</isLeft>
 					<name>Track_VD_L1</name>
 					<forwardElastK>1.7</forwardElastK>
 					<backwardElastK>0.66</backwardElastK>
-					<offset>-0.14</offset>
+					<offset>-0.04</offset>
 				</node>
 				<node>
 					<isLeft>false</isLeft>
 					<name>Track_VD_R1</name>
 					<forwardElastK>1.7</forwardElastK>
 					<backwardElastK>0.66</backwardElastK>
-					<offset>-0.14</offset>
+					<offset>-0.04</offset>
 				</node>
 				<node>
 					<isLeft>true</isLeft>

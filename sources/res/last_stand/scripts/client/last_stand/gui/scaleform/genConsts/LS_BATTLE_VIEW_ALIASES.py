@@ -6,3 +6,5 @@ class LS_BATTLE_VIEW_ALIASES(object):
     CONVOY_BATTLE_HINT = b'convoyBattleHint'
     PROGRESS_BAR_BATTLE_HINT = b'progressBarBattleHint'
     LS_PLAYERS_PANEL = b'lsPlayersPanel'
+    ROLE_PASSIVE_PANEL = b'rolePassivePanel'
+    CAROUSEL_WIDGET = b'carouselWidget'

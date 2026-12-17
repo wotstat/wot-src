@@ -11,7 +11,7 @@ msgid "bannerTooltip/description"
 msgstr "A special PvE mode that pits you against waves of enemy forces. Choose your favorite vehicle, destroy echo tanks, and hold off the assault. Exclusive rewards and much more await you!"
 
 msgid "bannerTooltip/header"
-msgstr "Last Stand: Terra Nord"
+msgstr "Last Stand: Resonance"
 
 msgid "bannerTooltip/performanceRisk/text/highRisk"
 msgstr "Your computer's performance is insufficient for this mode. You may experience issues with graphics and vehicle movement. Game client crashes are also likely."
@@ -26,7 +26,7 @@ msgid "bannerTooltip/performanceRisk/title/mediumRisk"
 msgstr "Possible Reduced Performance"
 
 msgid "battlePass/playGame"
-msgstr "Earn Points in Last Stand by progressing through the event (Tier VIII vehicles required)"
+msgstr "Earn Points in Last Stand by progressing through the event (Tier IX vehicles required)"
 
 msgid "battleResult/interaction/friend/friend"
 msgstr "You are already Friends."
@@ -190,6 +190,18 @@ msgstr "Event available for {{timer}}"
 msgid "rewardPath/tooltip/title"
 msgstr "Progression"
 
+msgid "rolePassives/passive/role"
+msgstr "Role:{{icon}}{{role}}"
+
+msgid "rolePassives/passive/value"
+msgstr "How it works:"
+
+msgid "rolePassives/role/body"
+msgstr "Each vehicle in Last Stand has one passive ability depending on its role. This ability is active from the start of battle."
+
+msgid "rolePassives/role/header"
+msgstr "Role features in Last Stand:"
+
 msgid "shopWidget/body"
 msgstr "Click to open a special section of the in-game Store with exclusive event items."
 
@@ -209,7 +221,7 @@ msgid "teamList/damage/header"
 msgstr "Damage Caused"
 
 msgid "teamList/keys/body"
-msgstr "Sort by data earned. The value displayed does not count additional data received for completing daily missions or from daily vehicle bonuses."
+msgstr "Sort by data earned. The value displayed does not count additional data received for completing daily missions."
 
 msgid "teamList/keys/header"
 msgstr "Data"

@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import iteritems
 from frameworks.wulf import ViewSettings
 from gui.impl.auxiliary.rewards_helper import BlueprintBonusTypes
 from gui.impl.gen import R
@@ -25,13 +27,13 @@ class SelectedRewardsTooltip(ViewImpl):
         vmType = self.viewModel.getSelectedRewardsType()
         with self.viewModel.getSelectedRewards().transaction() as tx:
             tx.clear()
-            for level, reward in selectedRewards.iteritems():
+            for level, reward in iteritems(selectedRewards):
                 option = reward[b'option']
                 name = option.getName()
                 vm = vmType()
                 vm.setVehicleLvl(level)
                 vm.setName(name)
-                if name == RewardName.VEHICLE_FOR_GIFT.value or name == RewardName.VEHICLE_DISCOUNT.value:
+                if name in (RewardName.VEHICLE_FOR_GIFT.value, RewardName.VEHICLE_DISCOUNT.value):
                     vm.setUserName(reward[b'vehicle'].userName)
                 if name == RewardName.VEHICLE_DISCOUNT.value:
                     goodieId, blueprintsCount = option.getResources(reward[b'vehCD'])

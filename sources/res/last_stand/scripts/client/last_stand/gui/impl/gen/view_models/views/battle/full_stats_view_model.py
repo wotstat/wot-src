@@ -3,7 +3,7 @@ from frameworks.wulf import ViewModel
 class FullStatsViewModel(ViewModel):
     __slots__ = ()
 
-    def __init__(self, properties=3, commands=0):
+    def __init__(self, properties=4, commands=0):
         super(FullStatsViewModel, self).__init__(properties=properties, commands=commands)
         return
 
@@ -28,9 +28,17 @@ class FullStatsViewModel(ViewModel):
         self._setNumber(2, value)
         return
 
+    def getArenaGeometryName(self):
+        return self._getString(3)
+
+    def setArenaGeometryName(self, value):
+        self._setString(3, value)
+        return
+
     def _initialize(self):
         super(FullStatsViewModel, self)._initialize()
         self._addStringProperty(b'missionTitle', b'')
         self._addStringProperty(b'missionTask', b'')
         self._addNumberProperty(b'difficultyLevel', 0)
+        self._addStringProperty(b'arenaGeometryName', b'')
         return

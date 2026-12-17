@@ -30,6 +30,7 @@ C11nComponent: Any
 C11nEditComponent: Any
 CollisionObstaclesCollector: Any
 CompositeTrack: Any
+CustomHighlightRequestComponent: Any
 DetailedEngineState: Any
 DetailedGunState: Any
 DirtComponent: Any

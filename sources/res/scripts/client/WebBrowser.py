@@ -779,6 +779,10 @@ class WebBrowserManager(object):
         self.__browsers = set()
         return
 
+    def clear(self):
+        self.__browsers.clear()
+        return
+
     def addBrowser(self, browser):
         self.__browsers.add(browser)
         browser.onFocusChanged += self.__unFocusChanged

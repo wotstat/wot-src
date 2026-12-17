@@ -30,6 +30,11 @@ class LSVehicleDissolveComponent(DynamicScriptComponent):
         super(LSVehicleDissolveComponent, self).onDestroy()
         return
 
+    def set_isCollisionRemoved(self, _prev):
+        if self.isCollisionRemoved:
+            self.__ignoreCollision()
+        return
+
     def _onAvatarReady(self):
         appearance = self.entity.appearance
         self.entity.events.onAppearanceReady += self.__onAppearanceReady
@@ -61,6 +66,8 @@ class LSVehicleDissolveComponent(DynamicScriptComponent):
         vehicle = self.entity
         if vehicle.isDestroyed or vehicle.health > 0:
             return
+        if self.isCollisionRemoved:
+            self.__ignoreCollision()
         if self.__dissolveHandler is not None:
             return
         else:
@@ -99,4 +106,11 @@ class LSVehicleDissolveComponent(DynamicScriptComponent):
         self.entity.show(False)
         self.entity.appearance.boundEffects.stop()
         self.lsBattleGuiCtrl.setVehicleHidden(self.entity.id, True)
+        return
+
+    def __ignoreCollision(self):
+        appearance = self.entity.appearance
+        if appearance is None or not appearance.isConstructed:
+            return
+        BigWorld.wgAddIgnoredCollisionEntity(self.entity, appearance.collisions, True)
         return

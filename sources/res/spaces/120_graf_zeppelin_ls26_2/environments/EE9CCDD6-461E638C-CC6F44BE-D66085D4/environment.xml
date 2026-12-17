@@ -52,8 +52,9 @@
 		<enable>true</enable>
 		<adaptationSpeed>100</adaptationSpeed>
 		<bloom>
+			<pbsBloom>true</pbsBloom>
 			<threshold>0.330000013</threshold>
-			<amount>0.140000001</amount>
+			<amount>0.270000011</amount>
 			<dirtAmount>0.879999995</dirtAmount>
 		</bloom>
 		<environment>
@@ -149,6 +150,10 @@
 		<amplify>0.699999988</amplify>
 	</SSShadows>
 	<VFX>
+		<vfxModelsMultiplier>0.25</vfxModelsMultiplier>
+		<cpuParticlesMultiplier>0.25</cpuParticlesMultiplier>
+		<gpuParticlesMultiplier>0.25</gpuParticlesMultiplier>
+		<emissiveMaterialsMultiplier>0.25</emissiveMaterialsMultiplier>
 		<particlesConfigXml>system/data/particles.xml</particlesConfigXml>
 		<particlesSpaceConfigXml>spaces/120_graf_zeppelin_ls26_2/particles.xml</particlesSpaceConfigXml>
 	</VFX>
@@ -299,6 +304,6 @@
 		<waterReflectionAttenuation>0.449999988</waterReflectionAttenuation>
 	</SimplifiedDeferred>
 	<VisibilityTunnel>
-		<shouldOverrideSettings>false</shouldOverrideSettings>
+		<overrideMode>none</overrideMode>
 	</VisibilityTunnel>
 </root>

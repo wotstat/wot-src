@@ -5375,7 +5375,7 @@
               }, [r, _, n, t, l, E]),
               (0, i.useEffect)(() => {
                 const e = (e, t = !0) => {
-                  h && _.applyScroll(Math.floor(e / h) * n + o, { immediate: t });
+                  h && _.applyScroll(e > 0 ? Math.floor(e / h) * n + o : 0, { immediate: t });
                 };
                 return (r.events.on("scrollToIndex", e), () => r.events.off("scrollToIndex", e));
               }, [r, n, h, o, _]),

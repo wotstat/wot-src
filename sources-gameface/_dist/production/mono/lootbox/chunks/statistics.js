@@ -1,4 +1,4 @@
-import { Jt as e } from "./lib.js";
+import { Qt as e } from "./lib.js";
 import { a as t, i as o } from "./getRewardImage.js";
 var r = (function (e) {
     return (

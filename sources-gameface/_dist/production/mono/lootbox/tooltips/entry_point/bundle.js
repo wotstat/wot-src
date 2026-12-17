@@ -1,17 +1,17 @@
 import { r as e } from "../../chunks/rolldown-runtime.js";
 import {
-  Ht as s,
-  L as t,
-  R as r,
-  V as i,
-  Vt as a,
-  ft as o,
-  h as n,
-  jt as c,
-  s as l,
-  u as d,
-  v as m,
-  yt as x,
+  B as s,
+  Ft as t,
+  Gt as r,
+  H as i,
+  Kt as a,
+  R as o,
+  St as n,
+  p as c,
+  pt as l,
+  s as d,
+  u as m,
+  y as x,
   z as _,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
@@ -28,13 +28,13 @@ var j = {
   },
   [u, b] = i()(({ observableModel: e }) => {
     const s = e.object().get().eventName;
-    return { root: e.object(), resources: x.box(p(j, s)), computes: {} };
-  }, c),
+    return { root: e.object(), resources: n.box(p(j, s)), computes: {} };
+  }, t),
   h = "Timer_f577f798",
   v = "Timer_text_fda9edbe",
   f = "Timer_9f04d336",
-  g = e(o(), 1);
-var T = t(function () {
+  g = e(l(), 1);
+var T = o(function () {
     const { model: e } = b(),
       { eventExpireTime: s } = e.root.get(),
       { texts: t } = e.resources.get();
@@ -42,7 +42,7 @@ var T = t(function () {
       className: h,
       children: [
         (0, g.jsx)("div", { className: v, children: t.timerText }),
-        (0, g.jsx)(m, { className: f, start: s }),
+        (0, g.jsx)(c, { className: f, start: s }),
       ],
     });
   }),
@@ -51,14 +51,14 @@ var T = t(function () {
     description: "BaseTooltip_description_85752c32",
     fadeIn: "BaseTooltip_fadeIn_93d80cba",
   };
-var w = t(function () {
+var w = o(function () {
     const { model: e } = b(),
       { texts: s } = e.resources.get();
     return (0, g.jsxs)("div", {
       className: N.base,
       children: [
         (0, g.jsx)("div", { className: N.title, children: s.title }),
-        (0, g.jsx)(n, { classMix: N.description, text: s.description }),
+        (0, g.jsx)(m, { classMix: N.description, text: s.description }),
         (0, g.jsx)(T, {}),
       ],
     });
@@ -71,9 +71,9 @@ var w = t(function () {
     fadeIn: "AlertIcon_fadeIn_a8a4098d",
   },
   y = "small";
-function E({ icon: e, hasShadow: s = !1, size: t = y, className: r }) {
+function E({ icon: e, hasShadow: s = !1, size: t = y, className: i }) {
   return (0, g.jsxs)("div", {
-    className: a(I.base, I[`base__${t}`], r),
+    className: r(I.base, I[`base__${t}`], i),
     children: [
       s && (0, g.jsx)("div", { className: I.shadow }),
       (0, g.jsx)("div", { className: I.icon, style: { backgroundImage: `url(${e})` } }),
@@ -83,9 +83,9 @@ function E({ icon: e, hasShadow: s = !1, size: t = y, className: r }) {
 var A = "ErrorTooltip_1a899ce5",
   k = "ErrorTooltip_alertIcon_5a74f389",
   P = "ErrorTooltip_title_1e223726",
-  D = "ErrorTooltip_text_fd3d5167",
-  B = "ErrorTooltip_description_ad6fcc31";
-var z = t(function () {
+  B = "ErrorTooltip_text_fd3d5167",
+  D = "ErrorTooltip_description_ad6fcc31";
+var z = o(function () {
     const { model: e } = b(),
       { images: s, texts: t } = e.resources.get();
     return (0, g.jsxs)("div", {
@@ -95,19 +95,19 @@ var z = t(function () {
           className: P,
           children: [
             (0, g.jsx)(E, { className: k, icon: s.alert }),
-            (0, g.jsx)("div", { className: D, children: (0, g.jsx)(n, { text: t.warningTitle }) }),
+            (0, g.jsx)("div", { className: B, children: (0, g.jsx)(m, { text: t.warningTitle }) }),
           ],
         }),
-        (0, g.jsx)("div", { className: B, children: t.warningDescription }),
+        (0, g.jsx)("div", { className: D, children: t.warningDescription }),
       ],
     });
   }),
   M = "App_70d855b6";
-var V = t(function () {
+var S = o(function () {
   const { model: e } = b(),
     { isEnabled: s } = e.root.get();
-  return (0, g.jsx)(l, {
-    children: (0, g.jsx)(l.Decorator, {
+  return (0, g.jsx)(d, {
+    children: (0, g.jsx)(d.Decorator, {
       children: (0, g.jsx)("div", {
         className: M,
         children: s ? (0, g.jsx)(w, {}) : (0, g.jsx)(z, {}),
@@ -115,10 +115,10 @@ var V = t(function () {
     }),
   });
 });
-s();
-r(
-  new _()
-    .add(d)
+a();
+_(
+  new s()
+    .add(x)
     .addWithProps(u, {})
-    .render((0, g.jsx)(V, {})),
+    .render((0, g.jsx)(S, {})),
 );

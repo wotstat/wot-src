@@ -1,6 +1,6 @@
 import { r as a } from "./rolldown-runtime.js";
-import { Ht as e, Vt as i, ft as r } from "./lib.js";
-e();
+import { Gt as e, Kt as i, pt as r } from "./lib.js";
+i();
 var s = {
     base: "Divider_45f20b1a",
     base__horizontal: "Divider_base__horizontal_80a19f4b",
@@ -10,9 +10,9 @@ var s = {
   },
   t = a(r()),
   o = { horizontal: "horizontal", vertical: "vertical" };
-function _({ src: a, orientation: e = o.horizontal, className: r }) {
+function _({ src: a, orientation: i = o.horizontal, className: r }) {
   return (0, t.jsx)("div", {
-    className: i(s.base, s[`base__${e}`], r),
+    className: e(s.base, s[`base__${i}`], r),
     children: (0, t.jsx)("div", { className: s.image, style: { backgroundImage: `url(${a})` } }),
   });
 }

@@ -462,11 +462,13 @@
 }
 /* stylelint-disable selector-no-qualifying-type */
 /* stylelint-disable selector-no-qualifying-type */
-.RulesTable_header_3dadec54 {
+.RulesTable_header_cc948589 {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   align-items: center;
   width: 100%;
+  min-height: 40rem;
   padding: 0 28rem;
 }
 

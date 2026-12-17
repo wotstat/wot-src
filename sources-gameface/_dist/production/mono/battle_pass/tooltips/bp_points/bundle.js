@@ -2,29 +2,29 @@ import { r as s } from "../../chunks/rolldown-runtime.js";
 import {
   Er as e,
   Jn as t,
-  Qt as i,
-  Vr as a,
-  Yn as n,
-  Zn as l,
-  _n as o,
-  bt as r,
-  ci as c,
-  fn as d,
+  Vr as i,
+  Yn as a,
+  Zn as n,
+  _n as l,
+  ci as o,
+  dn as r,
+  fn as c,
+  ln as d,
   n as h,
   pn as _,
-  tn as m,
+  rn as m,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { h as x } from "../../chunks/vendor.js";
 import { n as j, t as p } from "../../chunks/wot_plus_banner.js";
 import { n as v, t as b } from "../../chunks/per_battle_points_table.js";
-c();
-var u = s(i(), 1),
+o();
+var u = s(r(), 1),
   f = "VehicleList_82a6a4d",
   N = "VehicleList_info_41a84ef",
   g = "VehicleList_points_9c8e2f92",
   w = "VehicleList_top_af361d05",
-  P = n(),
+  P = a(),
   C = ({ vehiclesList: s }) => {
     const t = ({
       vehicleLevel: s,
@@ -43,7 +43,7 @@ var u = s(i(), 1),
         "div",
         {
           className: g,
-          children: (0, P.jsx)(r, {
+          children: (0, P.jsx)(d, {
             text: R.strings.battle_pass.howToEarnPoints.bonus(),
             binding: { bonus: i },
           }),
@@ -54,7 +54,7 @@ var u = s(i(), 1),
         "div",
         {
           className: w,
-          children: (0, P.jsx)(r, {
+          children: (0, P.jsx)(d, {
             text: R.strings.battle_pass.points.topCount(),
             binding: { top: a },
           }),
@@ -65,17 +65,17 @@ var u = s(i(), 1),
     return (0, P.jsx)("div", {
       className: f,
       children: e(s, (s, e) =>
-        (0, P.jsx)(r, { classMix: N, text: s.textResource, binding: t(s) }, e),
+        (0, P.jsx)(d, { classMix: N, text: s.textResource, binding: t(s) }, e),
       ),
     });
   },
-  [L, k] = o()(
+  [L, k] = l()(
     ({ observableModel: s }) => ({
       ...s.primitives(["isWotPlusShown"]),
       rewardPoints: s.array("rewardPoints"),
       vehiclesList: s.array("vehiclesList"),
     }),
-    a,
+    i,
   ),
   V = "Header_a103bd21",
   S = "Header_icon_eed746ab",
@@ -118,7 +118,7 @@ var u = s(i(), 1),
             separatorRows: e.items,
             mixClass: D,
             children: (0, P.jsx)(v, {
-              tableColumnWidth: a.weight < l.small.weight ? 210 : 230,
+              tableColumnWidth: a.weight < n.small.weight ? 210 : 230,
               rewardPoints: e,
               hasAdditionalPoints: i,
             }),
@@ -128,15 +128,15 @@ var u = s(i(), 1),
     });
   }),
   J = "Content_d4d03eba",
-  Q = "Content_separator_774f59ff",
-  Y = "Content_subtitleRules_2104a67e",
-  Z = "Content_subtitleVehicles_ead57094",
-  q = "Content_pointsWrapper_21e79339",
-  z = "Content_footerSeparator_a66c0c84",
-  G = "Content_footer_92eb1524",
-  I = "Content_footer__offset_9202885e",
-  K = R.strings.battle_pass.tooltips.points,
-  O = x(() => {
+  Y = "Content_separator_774f59ff",
+  Z = "Content_subtitleRules_2104a67e",
+  q = "Content_subtitleVehicles_ead57094",
+  z = "Content_pointsWrapper_21e79339",
+  G = "Content_footerSeparator_a66c0c84",
+  I = "Content_footer_92eb1524",
+  K = "Content_footer__offset_9202885e",
+  O = R.strings.battle_pass.tooltips.points,
+  Q = x(() => {
     const { model: s } = k(),
       { items: e } = s.vehiclesList.get(),
       t = s.isWotPlusShown.get();
@@ -144,32 +144,32 @@ var u = s(i(), 1),
       className: J,
       children: [
         (0, P.jsx)(T, {}),
-        (0, P.jsx)("div", { className: Y, children: K.rules() }),
+        (0, P.jsx)("div", { className: Z, children: O.rules() }),
         (0, P.jsxs)("div", {
-          className: q,
+          className: z,
           children: [
             (0, P.jsx)(F, {}),
             t && (0, P.jsx)(p, {}),
-            (0, P.jsx)("div", { className: Q }),
+            (0, P.jsx)("div", { className: Y }),
           ],
         }),
         e.length > 0 &&
           (0, P.jsxs)(P.Fragment, {
             children: [
-              (0, P.jsx)("div", { className: Z, children: K.specialVehicles() }),
+              (0, P.jsx)("div", { className: q, children: O.specialVehicles() }),
               (0, P.jsx)(C, { vehiclesList: e }),
-              (0, P.jsx)("div", { className: z, children: (0, P.jsx)("div", { className: Q }) }),
+              (0, P.jsx)("div", { className: G, children: (0, P.jsx)("div", { className: Y }) }),
             ],
           }),
         (0, P.jsx)("div", {
-          className: (0, u.default)(G, !e.length && I),
-          children: (0, P.jsx)(r, { text: K.footer() }),
+          className: (0, u.default)(I, !e.length && K),
+          children: (0, P.jsx)(d, { text: O.footer() }),
         }),
       ],
     });
   }),
-  U = () => (0, P.jsx)(h, { children: (0, P.jsx)(h.Decorator, { children: (0, P.jsx)(O, {}) }) });
-d(
+  U = () => (0, P.jsx)(h, { children: (0, P.jsx)(h.Decorator, { children: (0, P.jsx)(Q, {}) }) });
+c(
   new _()
     .add(m)
     .addWithProps(L, {})

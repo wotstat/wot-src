@@ -7,6 +7,7 @@
 			<enemy>1.0 0.070 0.027 1</enemy>
 			<friend>0.488 0.839 0.023 1</friend>
 			<flag>1 1 1 1</flag>
+			<custom>1 0.957 0.843 1</custom>
 			<hangar>0.992 0.780 0.259 1</hangar>
 			<overlaySolidColors>
 				<enemy>
@@ -17,6 +18,10 @@
 					<overlay>0.486 0.835 0.023 0.5</overlay>
 					<destructible>0.282 0.502 0 0.5</destructible>
 				</friend>
+				<custom>
+					<overlay>1 0.957 0.843 0.5</overlay>
+					<destructible>0.5 0.5 0.5 0.5</destructible>
+				</custom>
 			</overlaySolidColors>
 			<overlayPatternColors>
 				<enemy>
@@ -31,6 +36,12 @@
 					<destructible>0.192 0.337 0 0.25</destructible>
 					<destructibleForeground>0.482 0.835 0.023 1</destructibleForeground>
 				</friend>
+				<custom>
+					<overlay>0.298 0.298 0.298 0.25</overlay>
+					<overlayForeground>1 0.957 0.843 1</overlayForeground>
+					<destructible>0.298 0.298 0.298 0.25</destructible>
+					<destructibleForeground>1 1 1 1</destructibleForeground>
+				</custom>
 			</overlayPatternColors>
 		</common>
 		<colorBlind>

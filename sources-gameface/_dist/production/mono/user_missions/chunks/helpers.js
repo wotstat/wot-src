@@ -1,7 +1,7 @@
-import { Nn as e, dt as t, ft as s, on as a, pt as i } from "./lib.js";
+import { Pn as e, dt as t, lt as s, sn as a, ut as i } from "./lib.js";
 var o = e.resolve("strings"),
   n = e.resolve("images"),
-  r = s({ id: t(), textPath: i(), iconPath: i() }),
+  r = i({ id: s(), textPath: t(), iconPath: t() }),
   c = (e) =>
     a(
       e,

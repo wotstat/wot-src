@@ -2834,6 +2834,10 @@ This bug is reproduced in Google Chrome 81.0.4044.113
   max-height: 390rem;
 }
 
+.SkillsMatrix_bonusSkills_d8304 {
+  overflow-y: hidden;
+}
+
 .PersonalFileViewApp_base_c6495 {
   display: flex;
   padding-left: 378rem;

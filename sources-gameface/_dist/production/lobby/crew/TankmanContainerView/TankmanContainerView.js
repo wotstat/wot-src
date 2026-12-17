@@ -7172,7 +7172,7 @@
               }, [i, m, n, t, l, E]),
               (0, a.useEffect)(() => {
                 const e = (e, t = !0) => {
-                  f && m.applyScroll(Math.floor(e / f) * n + c, { immediate: t });
+                  f && m.applyScroll(e > 0 ? Math.floor(e / f) * n + c : 0, { immediate: t });
                 };
                 return (i.events.on("scrollToIndex", e), () => i.events.off("scrollToIndex", e));
               }, [i, n, f, c, m]),
@@ -7638,7 +7638,7 @@
       },
       9672: (e, t, n) => {
         "use strict";
-        (n.r(t), n.d(t, { PERSONAL_FILE_VIEW_RES_ID: () => sa, default: () => ia }));
+        (n.r(t), n.d(t, { PERSONAL_FILE_VIEW_RES_ID: () => ia, default: () => oa }));
         var a = n(7363),
           r = n.n(a),
           s = n(8925),
@@ -9470,7 +9470,8 @@
           Xn = "SkillsMatrix_scrollableSection_e747d",
           Jn = "SkillsMatrix_bonusScrollBar_d2f01",
           ea = "SkillsMatrix_bonusScrollContent_d79e3",
-          ta = (0, i.Pi)(() => {
+          ta = "SkillsMatrix_bonusSkills_d8304",
+          na = (0, i.Pi)(() => {
             const e = (0, s.GS)().mediaSize,
               t = p(),
               n = t.model,
@@ -9535,30 +9536,34 @@
                 r().createElement(
                   Le.z,
                   { className: Xn, classNames: { bar: Jn, content: ea } },
-                  r().createElement(Yn, {
-                    isBonusQualifications: !0,
-                    title: R.strings.crew.matrix.skills.bonus(),
-                    componentKey: l,
-                    isUntrained: m,
-                  }),
-                  d.map((t, n) =>
-                    r().createElement(jn, {
-                      isBonusQualification: !0,
-                      key: `${t.role}-${n}`,
-                      mediaSize: e,
+                  r().createElement(
+                    "div",
+                    { className: ta },
+                    r().createElement(Yn, {
+                      isBonusQualifications: !0,
+                      title: R.strings.crew.matrix.skills.bonus(),
                       componentKey: l,
                       isUntrained: m,
-                      isLowEfficiency: _,
-                      qualificationIndex: n + 1,
-                      role: t.role,
-                      directiveId: t.directiveId,
-                      directiveName: t.directiveName,
-                      selectedSkillsCount: t.selectedSkillsCount,
-                      skills: t.skills,
-                      onSkillClick: h,
-                      selectedMajorSkillsAmount: E,
-                      tankmanId: o,
                     }),
+                    d.map((t, n) =>
+                      r().createElement(jn, {
+                        isBonusQualification: !0,
+                        key: `${t.role}-${n}`,
+                        mediaSize: e,
+                        componentKey: l,
+                        isUntrained: m,
+                        isLowEfficiency: _,
+                        qualificationIndex: n + 1,
+                        role: t.role,
+                        directiveId: t.directiveId,
+                        directiveName: t.directiveName,
+                        selectedSkillsCount: t.selectedSkillsCount,
+                        skills: t.skills,
+                        onSkillClick: h,
+                        selectedMajorSkillsAmount: E,
+                        tankmanId: o,
+                      }),
+                    ),
                   ),
                 ),
               r().createElement(Et, {
@@ -9576,9 +9581,9 @@
               }),
             );
           }),
-          na = "PersonalFileViewApp_base_c6495",
-          aa = "PersonalFileViewApp_content_b805e",
-          ra = (0, i.Pi)(({ setTTCVisibility: e }) => {
+          aa = "PersonalFileViewApp_base_c6495",
+          ra = "PersonalFileViewApp_content_b805e",
+          sa = (0, i.Pi)(({ setTTCVisibility: e }) => {
             const t = (0, s.GS)().mediaSize,
               n = p(),
               i = n.model,
@@ -9594,25 +9599,25 @@
               }, [c]),
               r().createElement(
                 "div",
-                { className: na },
+                { className: aa },
                 r().createElement(
                   "div",
-                  { className: aa },
+                  { className: ra },
                   r().createElement(o.J, {
                     rootId: R.views.lobby.crew.personal_case.PersonalFileView("resId"),
                   }),
                   i.hasPostProgression.get() && r().createElement(xe, null),
-                  r().createElement(ta, null),
+                  r().createElement(na, null),
                 ),
               )
             );
           }),
-          sa = R.views.lobby.crew.personal_case.PersonalFileView("resId"),
-          ia = r().memo(({ setTTCVisibility: e }) =>
+          ia = R.views.lobby.crew.personal_case.PersonalFileView("resId"),
+          oa = r().memo(({ setTTCVisibility: e }) =>
             r().createElement(
               b,
-              { options: { rootId: sa } },
-              r().createElement(ra, { setTTCVisibility: e }),
+              { options: { rootId: ia } },
+              r().createElement(sa, { setTTCVisibility: e }),
             ),
           );
       },

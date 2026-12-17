@@ -1,143 +1,102 @@
 from __future__ import absolute_import
-import Event
+import typing
+from itertools import chain
+from events_containers.common.containers import ClientEventsContainer
 
-class _ChannelsSharedEvents(object):
-    __slots__ = (b'__eventManager', b'onChannelInited', b'onPlayerEnterChannelByAction', b'onChannelDestroyed', b'onConnectingToSecureChannel', b'onChannelInfoUpdated', b'onConnectStateChanged', b'onMessageReceived', b'onHistoryReceived', b'onCommandReceived')
+class _ChannelsSharedEvents(ClientEventsContainer):
 
     def __init__(self):
         super(_ChannelsSharedEvents, self).__init__()
-        self.__eventManager = Event.EventManager()
-        self.onChannelInited = Event.Event(self.__eventManager)
-        self.onPlayerEnterChannelByAction = Event.Event(self.__eventManager)
-        self.onChannelDestroyed = Event.Event(self.__eventManager)
-        self.onConnectingToSecureChannel = Event.Event(self.__eventManager)
-        self.onChannelInfoUpdated = Event.Event(self.__eventManager)
-        self.onConnectStateChanged = Event.Event(self.__eventManager)
-        self.onMessageReceived = Event.Event(self.__eventManager)
-        self.onHistoryReceived = Event.Event(self.__eventManager)
-        self.onCommandReceived = Event.Event(self.__eventManager)
-        return
-
-    def clear(self):
-        self.__eventManager.clear()
+        self.onChannelInited = self._createEvent()
+        self.onPlayerEnterChannelByAction = self._createEvent()
+        self.onChannelDestroyed = self._createEvent()
+        self.onConnectingToSecureChannel = self._createEvent()
+        self.onChannelInfoUpdated = self._createEvent()
+        self.onConnectStateChanged = self._createEvent()
+        self.onMessageReceived = self._createEvent()
+        self.onHistoryReceived = self._createEvent()
+        self.onCommandReceived = self._createEvent()
         return
 
 
-class ChannelEvents(object):
-    __slots__ = (b'onConnectStateChanged', b'onChannelInfoUpdated', b'onMembersListChanged', b'onMemberStatusChanged', b'__eventManager')
+class ChannelEvents(ClientEventsContainer):
 
     def __init__(self):
         super(ChannelEvents, self).__init__()
-        self.__eventManager = Event.EventManager()
-        self.onConnectStateChanged = Event.Event(self.__eventManager)
-        self.onChannelInfoUpdated = Event.Event(self.__eventManager)
-        self.onMembersListChanged = Event.Event(self.__eventManager)
-        self.onMemberStatusChanged = Event.Event(self.__eventManager)
-        return
-
-    def clear(self):
-        self.__eventManager.clear()
+        self.onConnectStateChanged = self._createEvent()
+        self.onChannelInfoUpdated = self._createEvent()
+        self.onMembersListChanged = self._createEvent()
+        self.onMemberStatusChanged = self._createEvent()
         return
 
 
-class MemberEvents(object):
-    __slots__ = (b'onMemberStatusChanged', b'__eventManager')
+class MemberEvents(ClientEventsContainer):
 
     def __init__(self):
         super(MemberEvents, self).__init__()
-        self.__eventManager = Event.EventManager()
-        self.onMemberStatusChanged = Event.Event(self.__eventManager)
-        return
-
-    def clear(self):
-        self.__eventManager.clear()
+        self.onMemberStatusChanged = self._createEvent()
         return
 
 
-class _VOIPSharedEvents(object):
-    __slots__ = (b'__eventManager', b'onCredentialReceived', b'onCredentialFailed', b'onChannelAvailable', b'onChannelLost', b'onChannelEntered', b'onChannelLeft', b'onVoiceChatInitSucceeded', b'onVoiceChatInitFailed', b'onPlayerSpeaking', b'onCaptureDeviceSetFailed')
+class _VOIPSharedEvents(ClientEventsContainer):
 
     def __init__(self):
         super(_VOIPSharedEvents, self).__init__()
-        self.__eventManager = Event.EventManager()
-        self.onCredentialReceived = Event.Event()
-        self.onCredentialFailed = Event.Event(self.__eventManager)
-        self.onChannelAvailable = Event.Event(self.__eventManager)
-        self.onChannelLost = Event.Event(self.__eventManager)
-        self.onChannelEntered = Event.Event(self.__eventManager)
-        self.onChannelLeft = Event.Event(self.__eventManager)
-        self.onVoiceChatInitSucceeded = Event.Event(self.__eventManager)
-        self.onVoiceChatInitFailed = Event.Event(self.__eventManager)
-        self.onPlayerSpeaking = Event.Event(self.__eventManager)
-        self.onCaptureDeviceSetFailed = Event.Event(self.__eventManager)
-        return
-
-    def clear(self):
-        self.__eventManager.clear()
+        self.onCredentialReceived = self._createEvent()
+        self.onCredentialFailed = self._createEvent()
+        self.onChannelAvailable = self._createEvent()
+        self.onChannelLost = self._createEvent()
+        self.onChannelEntered = self._createEvent()
+        self.onChannelLeft = self._createEvent()
+        self.onVoiceChatInitSucceeded = self._createEvent()
+        self.onVoiceChatInitFailed = self._createEvent()
+        self.onPlayerSpeaking = self._createEvent()
+        self.onCaptureDeviceSetFailed = self._createEvent()
         return
 
 
-class _UsersSharedEvents(object):
-    __slots__ = (b'__eventManager', b'onUsersListReceived', b'onFriendsReceived', b'onIgnoredReceived', b'onMutedReceived', b'onUserActionReceived', b'onBattleUserActionReceived', b'onUserStatusUpdated', b'onEmptyGroupsChanged', b'onClanMembersListChanged', b'onFindUsersComplete', b'onFindUsersFailed', b'onNotesListReceived', b'onFriendshipRequestsAdded', b'onFriendshipRequestsUpdated')
+class _UsersSharedEvents(ClientEventsContainer):
 
     def __init__(self):
         super(_UsersSharedEvents, self).__init__()
-        self.__eventManager = Event.EventManager()
-        self.onFriendsReceived = Event.Event()
-        self.onIgnoredReceived = Event.Event()
-        self.onMutedReceived = Event.Event()
-        self.onUsersListReceived = Event.Event()
-        self.onUserActionReceived = Event.Event(self.__eventManager)
-        self.onBattleUserActionReceived = Event.Event(self.__eventManager)
-        self.onEmptyGroupsChanged = Event.Event(self.__eventManager)
-        self.onUserStatusUpdated = Event.Event(self.__eventManager)
-        self.onClanMembersListChanged = Event.Event(self.__eventManager)
-        self.onFindUsersComplete = Event.Event(self.__eventManager)
-        self.onFindUsersFailed = Event.Event(self.__eventManager)
-        self.onFriendshipRequestsAdded = Event.Event(self.__eventManager)
-        self.onFriendshipRequestsUpdated = Event.Event(self.__eventManager)
-        self.onNotesListReceived = Event.Event(self.__eventManager)
-        return
-
-    def clear(self):
-        self.__eventManager.clear()
+        self.onFriendsReceived = self._createEvent()
+        self.onIgnoredReceived = self._createEvent()
+        self.onMutedReceived = self._createEvent()
+        self.onUsersListReceived = self._createEvent()
+        self.onUserActionReceived = self._createEvent()
+        self.onBattleUserActionReceived = self._createEvent()
+        self.onEmptyGroupsChanged = self._createEvent()
+        self.onUserStatusUpdated = self._createEvent()
+        self.onClanMembersListChanged = self._createEvent()
+        self.onFindUsersComplete = self._createEvent()
+        self.onFindUsersFailed = self._createEvent()
+        self.onFriendshipRequestsAdded = self._createEvent()
+        self.onFriendshipRequestsUpdated = self._createEvent()
+        self.onNotesListReceived = self._createEvent()
         return
 
 
-class _ServiceChannelEvents(object):
-    __slots__ = (b'__eventManager', b'onServerMessageReceived', b'onCustomMessageDataReceived', b'onClientMessageReceived', b'onChatMessageReceived')
+class _ServiceChannelEvents(ClientEventsContainer):
 
     def __init__(self):
         super(_ServiceChannelEvents, self).__init__()
-        self.__eventManager = Event.EventManager()
-        self.onServerMessageReceived = Event.Event(self.__eventManager)
-        self.onCustomMessageDataReceived = Event.Event(self.__eventManager)
-        self.onClientMessageReceived = Event.Event(self.__eventManager)
-        self.onChatMessageReceived = Event.Event(self.__eventManager)
-        return
-
-    def clear(self):
-        self.__eventManager.clear()
+        self.onServerMessageReceived = self._createEvent()
+        self.onCustomMessageDataReceived = self._createEvent()
+        self.onClientMessageReceived = self._createEvent()
+        self.onChatMessageReceived = self._createEvent()
         return
 
 
-class _ShadowEvents(object):
-    __slots__ = (b'__eventManager', b'onActionDone', b'onActionFailed')
+class _ShadowEvents(ClientEventsContainer):
 
     def __init__(self):
         super(_ShadowEvents, self).__init__()
-        self.__eventManager = Event.EventManager()
-        self.onActionDone = Event.Event(self.__eventManager)
-        self.onActionFailed = Event.Event(self.__eventManager)
-        return
-
-    def clear(self):
-        self.__eventManager.clear()
+        self.onActionDone = self._createEvent()
+        self.onActionFailed = self._createEvent()
         return
 
 
-class _MessengerEvents(object):
-    __slots__ = (b'__channels', b'__users', b'__serviceChannel', b'__voip', b'__shadow', b'onErrorReceived', b'onCustomMessage', b'onPluginConnected', b'onPluginDisconnected', b'onPluginConnectFailed', b'onLockPopUpMessages', b'onUnlockPopUpMessages')
+class _MessengerEvents(ClientEventsContainer):
 
     def __init__(self):
         super(_MessengerEvents, self).__init__()
@@ -146,13 +105,13 @@ class _MessengerEvents(object):
         self.__serviceChannel = _ServiceChannelEvents()
         self.__voip = _VOIPSharedEvents()
         self.__shadow = _ShadowEvents()
-        self.onErrorReceived = Event.Event()
-        self.onCustomMessage = Event.Event()
-        self.onPluginConnected = Event.Event()
-        self.onPluginDisconnected = Event.Event()
-        self.onPluginConnectFailed = Event.Event()
-        self.onLockPopUpMessages = Event.Event()
-        self.onUnlockPopUpMessages = Event.Event()
+        self.onErrorReceived = self._createEvent()
+        self.onCustomMessage = self._createEvent()
+        self.onPluginConnected = self._createEvent()
+        self.onPluginDisconnected = self._createEvent()
+        self.onPluginConnectFailed = self._createEvent()
+        self.onLockPopUpMessages = self._createEvent()
+        self.onUnlockPopUpMessages = self._createEvent()
         return
 
     @property
@@ -175,14 +134,24 @@ class _MessengerEvents(object):
     def shadow(self):
         return self.__shadow
 
+    @property
+    def listeners(self):
+        return chain.from_iterable((
+         super(_MessengerEvents, self).listeners,
+         self.__channels.listeners, self.__users.listeners, self.__serviceChannel.listeners,
+         self.__voip.listeners, self.__shadow.listeners))
+
+    @property
+    def hasListeners(self):
+        return super(_MessengerEvents, self).hasListeners or self.__channels.hasListeners or self.__users.hasListeners or self.__serviceChannel.hasListeners or self.__voip.hasListeners or self.__shadow.hasListeners
+
     def clear(self):
+        super(_MessengerEvents, self).clear()
         self.__channels.clear()
         self.__users.clear()
         self.__serviceChannel.clear()
         self.__voip.clear()
         self.__shadow.clear()
-        self.onErrorReceived.clear()
-        self.onCustomMessage.clear()
         return
 
 

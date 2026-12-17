@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging, typing
 from adisp import adisp_process
 from constants import RentType
@@ -162,7 +163,7 @@ class MultipleAwardsView(ViewImpl):
 
                         else:
                             _logger.warning(b"Couldn't get offer by tokenID = %s", str(rewardItemID))
-                    elif rewardItemName == b'vehicles' or rewardItemName == b'vehicles_rent':
+                    elif rewardItemName in (b'vehicles', b'vehicles_rent'):
                         vehicles.append(rewardItemID)
                         if reward.getVehicleRentType() != RentTypeEnum.NONE:
                             rentVehicles += 1

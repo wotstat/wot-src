@@ -56,7 +56,7 @@ class SiegeModeNotifier(object):
         notificationsCls = None
         if hasVehicleDescrMechanic(typeDescr, VehicleMechanicKeys.PILLBOX_SIEGE_MODE):
             notificationsCls = PillboxSiegeSoundNotifications
-        elif typeDescr.hasHydraulicChassis or typeDescr.isWheeledVehicle:
+        elif typeDescr.hasHydraulicChassis:
             notificationsCls = SiegeModeSoundNotifications
         elif typeDescr.hasTurboshaftEngine:
             notificationsCls = TurboshaftModeSoundNotifications

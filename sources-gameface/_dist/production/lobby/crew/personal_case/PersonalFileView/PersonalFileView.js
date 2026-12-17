@@ -5975,7 +5975,8 @@
           Xt = "SkillsMatrix_scrollableSection_e747d",
           Jt = "SkillsMatrix_bonusScrollBar_d2f01",
           Qt = "SkillsMatrix_bonusScrollContent_d79e3",
-          en = (0, i.Pi)(() => {
+          en = "SkillsMatrix_bonusSkills_d8304",
+          un = (0, i.Pi)(() => {
             const e = (0, a.GS)().mediaSize,
               u = F(),
               t = u.model,
@@ -6040,30 +6041,34 @@
                 r().createElement(
                   Pe.z,
                   { className: Xt, classNames: { bar: Jt, content: Qt } },
-                  r().createElement(qt, {
-                    isBonusQualifications: !0,
-                    title: R.strings.crew.matrix.skills.bonus(),
-                    componentKey: l,
-                    isUntrained: m,
-                  }),
-                  d.map((u, t) =>
-                    r().createElement(Vt, {
-                      isBonusQualification: !0,
-                      key: `${u.role}-${t}`,
-                      mediaSize: e,
+                  r().createElement(
+                    "div",
+                    { className: en },
+                    r().createElement(qt, {
+                      isBonusQualifications: !0,
+                      title: R.strings.crew.matrix.skills.bonus(),
                       componentKey: l,
                       isUntrained: m,
-                      isLowEfficiency: E,
-                      qualificationIndex: t + 1,
-                      role: u.role,
-                      directiveId: u.directiveId,
-                      directiveName: u.directiveName,
-                      selectedSkillsCount: u.selectedSkillsCount,
-                      skills: u.skills,
-                      onSkillClick: D,
-                      selectedMajorSkillsAmount: g,
-                      tankmanId: s,
                     }),
+                    d.map((u, t) =>
+                      r().createElement(Vt, {
+                        isBonusQualification: !0,
+                        key: `${u.role}-${t}`,
+                        mediaSize: e,
+                        componentKey: l,
+                        isUntrained: m,
+                        isLowEfficiency: E,
+                        qualificationIndex: t + 1,
+                        role: u.role,
+                        directiveId: u.directiveId,
+                        directiveName: u.directiveName,
+                        selectedSkillsCount: u.selectedSkillsCount,
+                        skills: u.skills,
+                        onSkillClick: D,
+                        selectedMajorSkillsAmount: g,
+                        tankmanId: s,
+                      }),
+                    ),
                   ),
                 ),
               r().createElement(gu, {
@@ -6081,9 +6086,9 @@
               }),
             );
           }),
-          un = "PersonalFileViewApp_base_c6495",
-          tn = "PersonalFileViewApp_content_b805e",
-          nn = (0, i.Pi)(({ setTTCVisibility: e }) => {
+          tn = "PersonalFileViewApp_base_c6495",
+          nn = "PersonalFileViewApp_content_b805e",
+          rn = (0, i.Pi)(({ setTTCVisibility: e }) => {
             const u = (0, a.GS)().mediaSize,
               t = F(),
               i = t.model,
@@ -6099,25 +6104,25 @@
               }, [c]),
               r().createElement(
                 "div",
-                { className: un },
+                { className: tn },
                 r().createElement(
                   "div",
-                  { className: tn },
+                  { className: nn },
                   r().createElement(s.J, {
                     rootId: R.views.lobby.crew.personal_case.PersonalFileView("resId"),
                   }),
                   i.hasPostProgression.get() && r().createElement(Ne, null),
-                  r().createElement(en, null),
+                  r().createElement(un, null),
                 ),
               )
             );
           }),
-          rn = R.views.lobby.crew.personal_case.PersonalFileView("resId");
+          an = R.views.lobby.crew.personal_case.PersonalFileView("resId");
         r().memo(({ setTTCVisibility: e }) =>
           r().createElement(
             A,
-            { options: { rootId: rn } },
-            r().createElement(nn, { setTTCVisibility: e }),
+            { options: { rootId: an } },
+            r().createElement(rn, { setTTCVisibility: e }),
           ),
         );
       },

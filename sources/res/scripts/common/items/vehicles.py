@@ -294,10 +294,10 @@ def vehicleAttributeFactors():
        b'gun/extraReloadTime': 0.0, 
        b'gun/isExtraFullGunReload': False, 
        b'gun/needToAdjustPotentialDamage': False, 
-       b'inConeVision/visionFactor': 1.0, 
-       b'inConeVision/demaskFoliageFactor': 1.0, 
-       b'inConeVision/demaskMovingFactor': 1.0, 
-       b'inConeVision/circularVisionRadiusFactor': 1.0}
+       b'inSectorVision/visionFactor': 1.0, 
+       b'inSectorVision/demaskFoliageFactor': 1.0, 
+       b'inSectorVision/demaskMovingFactor': 1.0, 
+       b'inSectorVision/circularVisionRadiusFactor': 1.0}
     return factors
 
 
@@ -1638,10 +1638,10 @@ class VehicleDescriptor(with_metaclass(ReflectionMetaclass, object)):
            b'discreteDamageFactor': 1.0, 
            b'damageDistributionLowerBound': 0.0, 
            b'piercingDistributionLowerBound': 0.0, 
-           b'inConeVision/visionFactor': 1.0, 
-           b'inConeVision/demaskFoliageFactor': 1.0, 
-           b'inConeVision/demaskMovingFactor': 1.0, 
-           b'inConeVision/circularVisionRadiusFactor': 1.0}
+           b'inSectorVision/visionFactor': 1.0, 
+           b'inSectorVision/demaskFoliageFactor': 1.0, 
+           b'inSectorVision/demaskMovingFactor': 1.0, 
+           b'inSectorVision/circularVisionRadiusFactor': 1.0}
         for name, params in viewitems(type.mechanicsParams):
             self.mechanicsParams[name] = params.createMechanicsParamsOrigin()
 
@@ -7084,15 +7084,6 @@ def _readCustomization(xmlPath, nationID, idsRange):
 
     res[b'camouflageGroups'] = camouflageGroups
     res[b'camouflages'] = camouflages
-    insigniaOnGun = {}
-    for _, insigniaSubsection in _xml.getChildren(xmlCtx, section, b'insigniaOnGun'):
-        rank = _xml.readInt(xmlCtx, insigniaSubsection, b'id', 0)
-        textureName = _xml.readNonEmptyString(xmlCtx, insigniaSubsection, b'texName')
-        bumpTextureName = insigniaSubsection[b'bumpTexName']
-        bumpTextureName = bumpTextureName.asString if bumpTextureName is not None else b''
-        insigniaOnGun[rank] = (textureName, bumpTextureName, False)
-
-    res[b'insigniaOnGun'] = insigniaOnGun
     tintGroups = {}
     if section.has_key(b'tintGroup'):
         for tintName, subsection in _xml.getChildren(xmlCtx, section, b'tintGroup'):
@@ -7874,6 +7865,14 @@ def _readMuzzleBrake(xmlCtx, section):
     return component_constants.MuzzleBrakeType[muzzleBrakeType]
 
 
+def _readParamFromSection(paramSection):
+    return (
+     paramSection.readString(b'name'),
+     {b'value': (paramSection.asString), 
+        b'template': (paramSection.readString(b'template', b'')), 
+        b'kpiSign': (paramSection.readString(b'kpiSign', b'positive'))})
+
+
 def _readVehicleMechanics(xmlPath):
     res = {}
     section = ResMgr.openSection(xmlPath)
@@ -7889,18 +7888,36 @@ def _readVehicleMechanics(xmlPath):
             if rank not in availableRanks:
                 _xml.raiseWrongXml(xmlPath, mechanicSection, b'invalid rank for mechanic : ' + mechanicName)
             params = []
+            paramGroups = []
             if mechanicSection.has_key(b'params'):
-                for paramSection in _xml.getSubsection(xmlPath, mechanicSection, b'params').values():
-                    params.append((
-                     paramSection.readString(b'name'),
-                     {b'value': (paramSection.asString), 
-                        b'template': (paramSection.readString(b'template', b'')), 
-                        b'kpiSign': (paramSection.readString(b'kpiSign', b'positive'))}))
+                paramsSection = _xml.getSubsection(xmlPath, mechanicSection, b'params')
+                children = list(paramsSection.values())
+                groups = [c for c in children if c.name == b'group']
+                directParams = [c for c in children if c.name != b'group']
+                if groups and directParams:
+                    _xml.raiseWrongXml(xmlPath, mechanicSection, (b'Mixed params and groups not allowed in mechanic {}').format(mechanicName))
+                if groups:
+                    for groupSection in groups:
+                        groupId = groupSection.readString(b'id', b'')
+                        groupParams = []
+                        for key, paramSection in groupSection.items():
+                            if key == b'param':
+                                param = _readParamFromSection(paramSection)
+                                groupParams.append(param)
+                                params.append(param)
+
+                        paramGroups.append({b'id': groupId, 
+                           b'params': groupParams})
+
+                else:
+                    for paramSection in directParams:
+                        params.append(_readParamFromSection(paramSection))
 
             mechanicSubtypes = _readMechanicSubtypes(xmlPath, mechanicSection, mechanicName)
             res[vehTypeCompDescr][mechanicName] = {b'priority': priority, 
                b'rank': rank, 
                b'params': params, 
+               b'paramGroups': paramGroups, 
                b'mechanicSubtypes': mechanicSubtypes}
 
     ResMgr.purge(xmlPath, True)

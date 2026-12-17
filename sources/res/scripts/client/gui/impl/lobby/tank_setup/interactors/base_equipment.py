@@ -1,3 +1,5 @@
+from __future__ import absolute_import
+from future.utils import lrange
 from wg_async import wg_await, wg_async
 from BWUtil import AsyncReturn
 from gui.impl.gen.view_models.views.lobby.tank_setup.sub_views.base_setup_model import BaseSetupModel
@@ -64,7 +66,7 @@ class BaseEquipmentInteractor(BaseInteractor):
         return
 
     def _resetInstalledIndices(self):
-        self._installedIndices = [i for i in range(len(self.getInstalledLayout()))]
+        self._installedIndices = lrange(len(self.getInstalledLayout()))
         return
 
     def _resetPlayerLayout(self):

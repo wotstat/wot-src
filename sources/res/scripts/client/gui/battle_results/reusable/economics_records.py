@@ -75,6 +75,10 @@ class _AdditionalRecords(records.RawRecords):
             cost = results[b'piggyBank']
             if cost is not None:
                 rawRecords[b'piggyBank'] = cost
+        if b'freeXPBankGain' in results:
+            gain = results[b'freeXPBankGain']
+            if gain is not None:
+                rawRecords[b'freeXPBankGain'] = gain
         super(_AdditionalRecords, self).__init__(rawRecords)
         return
 

@@ -411,19 +411,6 @@
 .Title_60f02b6b {
   width: 100%;
 }
-@keyframes Label_fadeIn_e3f8b3ce {
-  from {
-    opacity: 0;
-  }
-  to {
-    opacity: 1;
-  }
-}
-/* stylelint-disable selector-no-qualifying-type */
-/* stylelint-disable selector-no-qualifying-type */
-.Label_e3f8b3ce .Label_text_441a6ebb {
-  justify-content: center;
-}
 @keyframes Card_fadeIn_f4c22d1c {
   from {
     opacity: 0;
@@ -464,12 +451,12 @@
   left: 0;
 }
 
-.Card_e28e6c94 .Card_previewIcon_70556322 {
+.Card_e28e6c94 .Card_previewIcon_247ad2a8 {
   top: 60%;
 }
 
-.Card_base__big_f4c22d1c .Card_previewIcon_70556322 {
-  top: 40%;
+.Card_base__big_f4c22d1c .Card_previewIcon_247ad2a8 {
+  top: 39rem;
 }
 
 .Card_e28e6c94 .Card_receivedIcon_ca251584 {

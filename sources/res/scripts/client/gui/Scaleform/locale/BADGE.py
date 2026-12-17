@@ -542,6 +542,17 @@ class BADGE(object):
     BADGE_250_DESCR = b'#badge:badge_250_descr'
     BADGE_251 = b'#badge:badge_251'
     BADGE_251_DESCR = b'#badge:badge_251_descr'
+    BADGE_252 = b'#badge:badge_252'
+    BADGE_252_DESCR = b'#badge:badge_252_descr'
+    BADGE_253 = b'#badge:badge_253'
+    BADGE_253_DESCR = b'#badge:badge_253_descr'
+    BADGE_254 = b'#badge:badge_254'
+    BADGE_254_DESCR = b'#badge:badge_254_descr'
+    BADGE_255 = b'#badge:badge_255'
+    BADGE_255_DESCR = b'#badge:badge_255_descr'
+    BADGE_256 = b'#badge:badge_256'
+    BADGE_256_DESCR = b'#badge:badge_256_descr'
+    SUFFIX_BADGE_256 = b'#badge:suffix/badge_256'
     BADGE_ENUM = (
      BADGE_0,
      BADGE_0_DESCR,
@@ -1047,7 +1058,17 @@ class BADGE(object):
      BADGE_250,
      BADGE_250_DESCR,
      BADGE_251,
-     BADGE_251_DESCR)
+     BADGE_251_DESCR,
+     BADGE_252,
+     BADGE_252_DESCR,
+     BADGE_253,
+     BADGE_253_DESCR,
+     BADGE_254,
+     BADGE_254_DESCR,
+     BADGE_255,
+     BADGE_255_DESCR,
+     BADGE_256,
+     BADGE_256_DESCR)
     BADGE_ALL_SHORT_ENUM = (
      BADGE_10_SHORT,
      BADGE_11_SHORT,
@@ -1310,7 +1331,12 @@ class BADGE(object):
      BADGE_246_DESCR,
      BADGE_247_DESCR,
      BADGE_250_DESCR,
-     BADGE_251_DESCR)
+     BADGE_251_DESCR,
+     BADGE_252_DESCR,
+     BADGE_253_DESCR,
+     BADGE_254_DESCR,
+     BADGE_255_DESCR,
+     BADGE_256_DESCR)
     BADGE_ALL_DESCR_LONG_ENUM = (
      BADGE_102_DESCR_LONG,)
 

@@ -37,6 +37,8 @@ class TANK_CAROUSEL_FILTER(object):
     TOOLTIP_PREMIUM_BODY = b'#tank_carousel_filter:tooltip/premium/body'
     TOOLTIP_CRYSTALS_HEADER = b'#tank_carousel_filter:tooltip/crystals/header'
     TOOLTIP_CRYSTALS_BODY = b'#tank_carousel_filter:tooltip/crystals/body'
+    TOOLTIP_FREEXPRESERVE_HEADER = b'#tank_carousel_filter:tooltip/freeXpReserve/header'
+    TOOLTIP_FREEXPRESERVE_BODY = b'#tank_carousel_filter:tooltip/freeXpReserve/body'
     TOOLTIP_CLANRENTED_HEADER = b'#tank_carousel_filter:tooltip/clanRented/header'
     TOOLTIP_CLANRENTED_BODY = b'#tank_carousel_filter:tooltip/clanRented/body'
     TOOLTIP_ELITE_HEADER = b'#tank_carousel_filter:tooltip/elite/header'

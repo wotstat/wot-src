@@ -33,7 +33,7 @@
             arabic2roman: () => le,
             children: () => o,
             displayStatus: () => A,
-            displayStatusIs: () => ue,
+            displayStatusIs: () => ce,
             enableFullScreenModeSupported: () => ve,
             events: () => H,
             extraSize: () => de,
@@ -41,7 +41,7 @@
             freezeTextureBeforeResize: () => J,
             getBrowserTexturePath: () => B,
             getDisplayStatus: () => ae,
-            getExternalPaddingsRem: () => ce,
+            getExternalPaddingsRem: () => ue,
             getFontNames: () => se,
             getScale: () => Y,
             getSize: () => Q,
@@ -61,7 +61,7 @@
           }));
         var s = t(9849),
           l = t.n(s);
-        function c(e) {
+        function u(e) {
           return (n) => (
             engine.on(e, n),
             () => {
@@ -69,22 +69,22 @@
             }
           );
         }
-        function u(e) {
+        function c(e) {
           viewEnv.setTrackMouseOnStage(e);
         }
-        const d = c("clientResized"),
-          f = c("self.onScaleUpdated"),
-          v = c("clientMinimized"),
+        const d = u("clientResized"),
+          f = u("self.onScaleUpdated"),
+          v = u("clientMinimized"),
           m = (e, n) => engine.on(e, n),
           p = (e, n) => engine.off(e, n),
-          g = { down: c("mousedown"), up: c("mouseup"), move: c("mousemove") };
+          g = { down: u("mousedown"), up: u("mouseup"), move: u("mousemove") };
         const h = (function () {
           const e = { listeners: 0, enabled: !0, initialized: !1 };
           function n() {
-            e.enabled && u(!1);
+            e.enabled && c(!1);
           }
           function t() {
-            e.enabled && u(!0);
+            e.enabled && c(!0);
           }
           function r() {
             e.enabled
@@ -96,7 +96,7 @@
                   ((e.initialized = !0),
                   document.body.addEventListener("mouseenter", n),
                   document.body.addEventListener("mouseleave", t))
-              : u(!1);
+              : c(!1);
           }
           const i = ["down", "up", "move"].reduce(
             (n, t) => (
@@ -131,10 +131,10 @@
               ((e.enabled = !0), r());
             },
             enableOutside() {
-              e.enabled && u(!0);
+              e.enabled && c(!0);
             },
             disableOutside() {
-              e.enabled && u(!1);
+              e.enabled && c(!1);
             },
           });
         })();
@@ -184,19 +184,19 @@
         }
         const A = { showing: 0, shown: 1, hiding: 2, hidden: 3 },
           H = {
-            onTextureFrozen: c("self.onTextureFrozen"),
-            onTextureReady: c("self.onTextureReady"),
-            onDomBuilt: c("self.onDomBuilt"),
-            onLoaded: c("self.onLoaded"),
-            onDisplayChanged: c("self.onShowingStatusChanged"),
-            onFocusUpdated: c("self.onFocusChanged"),
+            onTextureFrozen: u("self.onTextureFrozen"),
+            onTextureReady: u("self.onTextureReady"),
+            onDomBuilt: u("self.onDomBuilt"),
+            onLoaded: u("self.onLoaded"),
+            onDisplayChanged: u("self.onShowingStatusChanged"),
+            onFocusUpdated: u("self.onFocusChanged"),
             children: {
-              onAdded: c("children.onAdded"),
-              onLoaded: c("children.onLoaded"),
-              onRemoved: c("children.onRemoved"),
-              onAttached: c("children.onAttached"),
-              onTextureReady: c("children.onTextureReady"),
-              onRequestPosition: c("children.requestPosition"),
+              onAdded: u("children.onAdded"),
+              onLoaded: u("children.onLoaded"),
+              onRemoved: u("children.onRemoved"),
+              onAttached: u("children.onAttached"),
+              onTextureReady: u("children.onTextureReady"),
+              onRequestPosition: u("children.requestPosition"),
             },
           },
           j = ["args"];
@@ -313,10 +313,10 @@
             return () => (0 === e.length && (e = Object.keys(viewEnv.getFontsConfig())), e);
           })(),
           le = k;
-        function ce() {
+        function ue() {
           return viewEnv.getExternalPaddingsRem();
         }
-        const ue = Object.keys(A).reduce(
+        const ce = Object.keys(A).reduce(
             (e, n) => ((e[n] = () => viewEnv.getShowingStatus() === A[n]), e),
             {},
           ),
@@ -408,6 +408,7 @@
               const n = new ResizeObserver(() => {
                 const n = e.scrollWidth,
                   t = e.scrollHeight;
+                if (n <= 0 || t <= 0) return;
                 (pe.view.resize(n, t),
                   (document.body.style.width = `${n}px`),
                   (document.body.style.height = `${t}px`));
@@ -419,7 +420,7 @@
                   bottom: parseInt(r.getPropertyValue("padding-bottom"), 10),
                 });
               });
-              return (n.observe(e), n.disconnect);
+              return (n.observe(e), () => n.disconnect());
             }),
             he().createElement(
               "div",
@@ -469,8 +470,8 @@
               a = e.style,
               s = e.loop,
               l = void 0 !== s && s,
-              c = e.isPrebufferKeyframes,
-              u = e.keyframesNameConfig,
+              u = e.isPrebufferKeyframes,
+              c = e.keyframesNameConfig,
               d = e.onClick,
               f = (function (e, n) {
                 if (null == e) return {};
@@ -520,7 +521,7 @@
                     );
                   })(() => {
                     const e = m.current;
-                    if (!v || !e || !c)
+                    if (!v || !e || !u)
                       return void (null != e && e.cohFastSeek && (e.cohFastSeek = !1));
                     const n = e.cohGetKeyframeTimestamps ? e.cohGetKeyframeTimestamps() : [];
                     n.length > 0
@@ -530,7 +531,7 @@
                         }))
                       : console.warn("Can't prebuffered keyframes, keyframes was not found");
                   }),
-                [c, v],
+                [u, v],
               ),
               (0, ge.useEffect)(() => {
                 if (v && m.current) {
@@ -562,7 +563,7 @@
                                   e({ currentTime: r, duration: i }),
                                 ),
                                 (n = r)),
-                              m.current.paused || !v || !c)
+                              m.current.paused || !v || !u)
                             )
                               return;
                             const o = m.current.cohGetKeyframeTimestamps
@@ -573,8 +574,8 @@
                                 r > o[t] - 0.02 &&
                                 r < o[t] &&
                                 e.changeKeyframeHandlers.forEach((e) => {
-                                  const r = Object.keys(null != u ? u : {})[t];
-                                  return e({ time: n, name: `${u ? r : `Point_${t}`}` });
+                                  const r = Object.keys(null != c ? c : {})[t];
+                                  return e({ time: n, name: `${c ? r : `Point_${t}`}` });
                                 });
                             });
                           }
@@ -693,7 +694,7 @@
                     }
                   );
                 }
-              }, [u, v, c]),
+              }, [c, v, u]),
               (0, ge.useEffect)(() => {
                 m.current && o && m.current.play();
               }, [o, l]),
@@ -775,22 +776,22 @@
     (r.O = (n, t, i, o) => {
       if (!t) {
         var a = 1 / 0;
-        for (u = 0; u < e.length; u++) {
-          for (var [t, i, o] = e[u], s = !0, l = 0; l < t.length; l++)
+        for (c = 0; c < e.length; c++) {
+          for (var [t, i, o] = e[c], s = !0, l = 0; l < t.length; l++)
             (!1 & o || a >= o) && Object.keys(r.O).every((e) => r.O[e](t[l]))
               ? t.splice(l--, 1)
               : ((s = !1), o < a && (a = o));
           if (s) {
-            e.splice(u--, 1);
-            var c = i();
-            void 0 !== c && (n = c);
+            e.splice(c--, 1);
+            var u = i();
+            void 0 !== u && (n = u);
           }
         }
         return n;
       }
       o = o || 0;
-      for (var u = e.length; u > 0 && e[u - 1][2] > o; u--) e[u] = e[u - 1];
-      e[u] = [t, i, o];
+      for (var c = e.length; c > 0 && e[c - 1][2] > o; c--) e[c] = e[c - 1];
+      e[c] = [t, i, o];
     }),
     (r.n = (e) => {
       var n = e && e.__esModule ? () => e.default : () => e;
@@ -823,14 +824,14 @@
           var i,
             o,
             [a, s, l] = t,
-            c = 0;
+            u = 0;
           if (a.some((n) => 0 !== e[n])) {
             for (i in s) r.o(s, i) && (r.m[i] = s[i]);
-            if (l) var u = l(r);
+            if (l) var c = l(r);
           }
-          for (n && n(t); c < a.length; c++)
-            ((o = a[c]), r.o(e, o) && e[o] && e[o][0](), (e[o] = 0));
-          return r.O(u);
+          for (n && n(t); u < a.length; u++)
+            ((o = a[u]), r.o(e, o) && e[o] && e[o][0](), (e[o] = 0));
+          return r.O(c);
         },
         t = (self.webpackChunkgameface = self.webpackChunkgameface || []);
       (t.forEach(n.bind(null, 0)), (t.push = n.bind(null, t.push.bind(t))));

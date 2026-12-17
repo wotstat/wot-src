@@ -137,7 +137,7 @@ class BattleResultView(BaseView):
         model.setIsWin(isWin)
         geometryType = ArenaType.g_geometryCache[totalVO[b'geometryId']]
         model.battleInfo.setMapName(geometryType.geometryName)
-        model.battleInfo.setStartDate(commonVO[b'arenaCreateTimeStr'])
+        model.battleInfo.setBattleStartTime(totalVO[b'arenaCreateTime'])
         model.battleInfo.setDuration(commonVO[b'duration'])
         difficulty = ARENA_BONUS_TYPE_TO_LEVEL[commonVO[b'bonusType']]
         model.setDifficultyLevel(difficulty)
@@ -191,7 +191,7 @@ class BattleResultView(BaseView):
         bonusRewards = formatter.getFormattedBonuses(sortedBonuses, AWARDS_SIZES.BIG)
         for bonus in bonusRewards:
             rewardItem = BonusItemViewModel()
-            tooltipId = (b'{}').format(self.__idGen.next())
+            tooltipId = (b'{}').format(self.__idGen.nextSequenceID)
             self.__bonusCache[tooltipId] = bonus
             rewardItem.setName(bonus.bonusName)
             rewardItem.setValue(str(bonus.label))

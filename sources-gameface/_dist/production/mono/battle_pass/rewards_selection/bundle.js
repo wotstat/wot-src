@@ -5,55 +5,55 @@ import {
   Cn as s,
   En as r,
   Er as n,
-  Et as o,
-  Fn as c,
-  Fr as d,
+  Fn as o,
+  Fr as c,
+  Ht as d,
   Jn as l,
-  Jt as i,
-  K as _,
+  K as i,
+  Kt as _,
   Ln as b,
   Mr as u,
   Or as m,
   Rr as p,
   Tn as f,
-  Tt as g,
+  Ut as g,
   Vn as C,
-  Xr as w,
-  Y as h,
-  Yn as v,
-  Yt as x,
+  Wt as w,
+  Xr as h,
+  Y as v,
+  Yn as x,
   Zn as y,
-  Zt as k,
-  _n as j,
-  br as N,
-  ci as I,
+  _n as k,
+  br as j,
+  ci as N,
+  cn as I,
   ct as T,
   di as B,
   dt as S,
-  en as E,
-  fn as O,
-  ft as G,
-  gn as A,
-  hr as $,
+  fn as E,
+  ft as O,
+  gn as G,
+  hr as A,
+  in as $,
   oi as W,
-  or as z,
-  pn as M,
-  qt as L,
-  sr as D,
-  st as U,
-  tn as q,
-  ur as F,
-  ut as P,
-  vt as Y,
-  w as H,
+  on as z,
+  or as M,
+  pn as L,
+  rn as U,
+  sn as D,
+  sr as F,
+  st as P,
+  ur as q,
+  ut as H,
+  vt as K,
+  w as Y,
   wr as J,
-  wt as Z,
-  xr as K,
+  xr as V,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
-import { h as V } from "../chunks/vendor.js";
-import { n as X, t as Q } from "../chunks/filename.js";
-var ee = e(I()),
+import { h as X } from "../chunks/vendor.js";
+import { n as Z, t as Q } from "../chunks/filename.js";
+var ee = e(N()),
   te = "state_limited",
   ae = "state_received",
   se = B.resolve("strings"),
@@ -86,7 +86,7 @@ function ce(e) {
 function de(e, t) {
   return t && "none" !== t ? t : e;
 }
-var le = (e, t = h.Small, a) => {
+var le = (e, t = v.Small, a) => {
     if ("modernized_device" === a) {
       const a = ne(e);
       if (a) return re.readOrEmpty(`quests.bonuses.${t}.modernized_devices_t${a}_gift`, "silent");
@@ -126,33 +126,33 @@ var ue = (e, t = "s180x135", a = "R.images.gui.maps.icons.selectableReward.rewar
 var me = (function (e) {
     return ((e.None = "none"), (e.Accepting = "accepting"), e);
   })({}),
-  [pe, fe] = j()(
+  [pe, fe] = k()(
     ({ observableModel: e }) => {
       const t = {
           root: e.object(),
           tabs: e.array("tabs"),
           rewards: e.array("rewards"),
-          animationState: $.box("none"),
+          animationState: A.box("none"),
         },
-        a = A(
+        a = G(
           (e) => {
             const a = u(t.tabs.get(), e);
             return { ...a, optDeviceType: ce(a.type) };
           },
           { equals: p },
         ),
-        s = A(
+        s = G(
           (e) => {
             const a = u(t.rewards.get(), e);
             return { ...a, optDeviceType: ce(a.type) };
           },
           { equals: p },
         ),
-        r = A(() => m(t.tabs.get(), (e, t) => e + t.limit, 0));
+        r = G(() => m(t.tabs.get(), (e, t) => e + t.limit, 0));
       return { ...t, computes: { tabByIndex: a, rewardByIndex: s, rewardsToClaimTotal: r } };
     },
     ({ externalModel: e, model: t }) => {
-      const a = F((e) => t.animationState.set(e));
+      const a = q((e) => t.animationState.set(e));
       return {
         close: e.createCallbackNoArgs("onCloseClick"),
         submit: e.createCallbackNoArgs("onOkClick"),
@@ -181,48 +181,48 @@ var me = (function (e) {
     fadeOut: "Category_fadeOut_b894c2f0",
     fadeIn: "Category_fadeIn_b894c2f0",
   },
-  Ce = v(),
+  Ce = x(),
   we = B.resolve("strings"),
   he = B.resolve("views").read((e) =>
     e.common.tooltip_window.backport_tooltip_content.BackportTooltipContent("resId"),
   ),
-  ve = V(({ index: e, className: t, classNames: a }) => {
+  ve = X(({ index: e, className: t, classNames: a }) => {
     const {
         breakpoint: { weight: s },
       } = l(),
       { model: r, controls: n } = fe(),
       o = r.animationState.get(),
-      { optDeviceType: c, count: d, limit: i, type: b } = r.computes.tabByIndex(e),
-      u = d === i,
-      m = r.root.get().selectedTab === b,
-      p = we.readOrEmpty(`selectable_reward.tabs.items.${c}`, "silent"),
-      g = s >= y.medium.weight ? h.Big : h.Small,
-      C = f((0, ee.useMemo)(() => ({ contentId: he, args: { type: b } }), [b]));
+      { optDeviceType: c, count: d, limit: b, type: u } = r.computes.tabByIndex(e),
+      m = d === b,
+      p = r.root.get().selectedTab === u,
+      g = we.readOrEmpty(`selectable_reward.tabs.items.${c}`, "silent"),
+      C = s >= y.medium.weight ? v.Big : v.Small,
+      w = f((0, ee.useMemo)(() => ({ contentId: he, args: { type: u } }), [u]));
     return (0, Ce.jsxs)("div", {
-      className: W(ge.base, u && ge.base__completed, !m && d && ge[`base__${o}`], t),
+      className: W(ge.base, m && ge.base__completed, !p && d && ge[`base__${o}`], t),
       onClick: () => {
-        (w.sound("bp_click"), n.openTab(b));
+        (h.sound("bp_click"), n.openTab(u));
       },
-      onMouseEnter: () => w.sound("bp_highlight"),
+      onMouseEnter: () => h.sound("bp_highlight"),
       children: [
         (0, Ce.jsxs)("div", {
-          ...C,
+          ...w,
           className: ge.imageContainer,
           children: [
             (0, Ce.jsx)("div", {
               className: ge.image,
-              style: { backgroundImage: `url(${le(b, g, c)})` },
+              style: { backgroundImage: `url(${le(u, C, c)})` },
             }),
             (0, Ce.jsx)("div", { className: ge.check }),
           ],
         }),
         (0, Ce.jsx)("div", {
           className: ge.counter,
-          children: _(we.readOrEmpty("selectable_reward.tabs.counter"), { count: d, limit: i }),
+          children: i(we.readOrEmpty("selectable_reward.tabs.counter"), { count: d, limit: b }),
         }),
         (0, Ce.jsx)("div", {
           className: W(ge.title, a?.title),
-          children: (0, Ce.jsx)(E, { text: ie(b, c), params: { equipmentType: p } }),
+          children: (0, Ce.jsx)(_, { text: ie(u, c), params: { equipmentType: g } }),
         }),
       ],
     });
@@ -283,7 +283,7 @@ var xe = {
   Ie = B.resolve("views").read((e) =>
     e.common.tooltip_window.backport_tooltip_content.BackportTooltipContent("resId"),
   ),
-  Re = V(({ index: e, className: t }) => {
+  Re = X(({ index: e, className: t }) => {
     const { model: a, controls: r } = fe(),
       n = a.animationState.get(),
       {
@@ -291,16 +291,16 @@ var xe = {
         count: c,
         state: d,
         storageCount: l,
-        packSize: i,
+        packSize: _,
         optDeviceType: b,
       } = a.computes.rewardByIndex(e),
       { addReward: u, reduceReward: m } = r,
       p = "state_normal" === d,
       g = d === te,
       C = d === ae,
-      h = c > 0 && !C,
-      v = h || p,
-      x = n === me.Accepting && h,
+      w = c > 0 && !C,
+      v = w || p,
+      x = n === me.Accepting && w,
       y = s(
         (0, ee.useMemo)(
           () =>
@@ -318,14 +318,14 @@ var xe = {
       className: W(
         je.base,
         t,
-        h && je.base__selected,
+        w && je.base__selected,
         x && je.base__accepting,
         je[`base__${((j = d), j.replace(/_\w/g, (e) => e[1]?.toUpperCase() ?? e))}`],
       ),
       onClick: () => {
-        p ? (w.sound("bp_click"), u(o)) : (g || C) && w.sound("bp_click_limit");
+        p ? (h.sound("bp_click"), u(o)) : (g || C) && h.sound("bp_click_limit");
       },
-      onMouseEnter: () => w.sound("bp_highlight"),
+      onMouseEnter: () => h.sound("bp_highlight"),
       children: [
         (0, Ce.jsxs)("div", {
           className: W(je.storage, l <= 0 && je.storage__hidden),
@@ -344,11 +344,11 @@ var xe = {
                 className: je.optDeviceType,
                 style: { backgroundImage: `url(${be(o, b)})` },
               }),
-            i > 1 &&
+            _ > 1 &&
               (0, Ce.jsx)("div", {
                 className: je.packSize,
-                children: _(Ne.readOrEmpty("selectable_reward.reward.packSizeCount"), {
-                  packSize: i,
+                children: i(Ne.readOrEmpty("selectable_reward.reward.packSizeCount"), {
+                  packSize: _,
                 }),
               }),
           ],
@@ -364,16 +364,16 @@ var xe = {
                   children: [
                     (0, Ce.jsx)(ke, {
                       type: ye.Minus,
-                      isEnabled: h,
+                      isEnabled: w,
                       onClick: () => {
-                        (w.sound("bp_click_minus"), m(o));
+                        (h.sound("bp_click_minus"), m(o));
                       },
                     }),
                     (0, Ce.jsx)(ke, {
                       type: ye.Plus,
                       isEnabled: p,
                       onClick: () => {
-                        p && (w.sound("bp_click_plus"), u(o));
+                        p && (h.sound("bp_click_plus"), u(o));
                       },
                     }),
                   ],
@@ -419,15 +419,15 @@ var xe = {
     fadeOut: "ContentGrid_fadeOut_e365c19f",
     fadeIn: "ContentGrid_fadeIn_e365c19f",
   },
-  Be = V(({ className: e, onScrollableChange: t }) => {
+  Be = X(({ className: e, onScrollableChange: t }) => {
     const { model: s } = fe(),
       { selectedTab: r } = s.root.get(),
       o = s.rewards.get(),
       c = s.tabs.get(),
-      d = N(c, (e) => e.type === r),
+      d = j(c, (e) => e.type === r),
       l = d.count >= d.limit,
-      { api: i } = G(),
-      [_, b] = Y(i),
+      { api: i } = O(),
+      [_, b] = K(i),
       [u, m] = (0, ee.useState)(!1),
       p = (0, ee.useRef)(t);
     return (
@@ -447,7 +447,7 @@ var xe = {
         className: W(Te.base, e),
         children: [
           (0, Ce.jsx)("div", {
-            className: W(Te.mask, Te[`mask__${P(_, b)}`]),
+            className: W(Te.mask, Te[`mask__${H(_, b)}`]),
             children: (0, Ce.jsx)(T, {
               classNames: {
                 content: W(Te.scrollAreaContent, !u && Te.scrollAreaContent__centered),
@@ -470,7 +470,7 @@ var xe = {
                         };
                       })(s, a, l);
                     return (0, Ce.jsx)(
-                      H,
+                      Y,
                       {
                         selected: a > 0,
                         disabled: n,
@@ -501,33 +501,33 @@ var xe = {
   Se = "Footer_775b7239",
   Ee = "Footer_buttons_877c593c",
   Oe = B.resolve("strings"),
-  Ge = V(({ buttonsSize: e, classNames: t }) => {
+  Ge = X(({ buttonsSize: e, classNames: t }) => {
     const { model: a, controls: n } = fe(),
-      { totalRewardCount: c } = a.root.get(),
-      d = c > 0,
+      { totalRewardCount: o } = a.root.get(),
+      c = o > 0,
       {
-        breakpoint: { weight: i },
+        breakpoint: { weight: d },
       } = l(),
-      _ = e ?? ((e) => (e > y.small.weight ? g.medium : g.small))(i),
-      b = r(),
-      u = s(
+      i = e ?? ((e) => (e > y.small.weight ? z.medium : z.small))(d),
+      _ = r(),
+      b = s(
         (0, ee.useMemo)(
-          () => ({ disabled: d, body: Oe.readOrEmpty("selectable_reward.tooltips.footer.body") }),
-          [d],
+          () => ({ disabled: c, body: Oe.readOrEmpty("selectable_reward.tooltips.footer.body") }),
+          [c],
         ),
       );
     return (0, Ce.jsx)("div", {
       className: Se,
       children: (0, Ce.jsx)("div", {
-        ...u,
+        ...b,
         className: Ee,
-        children: (0, Ce.jsx)(Z, {
-          size: _,
-          theme: o.primary,
-          disabled: !d,
+        children: (0, Ce.jsx)($, {
+          size: i,
+          theme: D.primary,
+          disabled: !c,
           className: t?.button,
           onClick: () => {
-            (n.setAnimationState(me.Accepting), b.run(n.submit, 600));
+            (n.setAnimationState(me.Accepting), _.run(n.submit, 600));
           },
           children: Oe.readOrEmpty("selectable_reward.footer.okBtn.label"),
         }),
@@ -564,48 +564,48 @@ var xe = {
     windowIn: "Content_windowIn_da09528a",
     fadeOut: "Content_fadeOut_da09528a",
   },
-  $e = V(({ title: e, subTitle: t, classNames: a, buttonsSize: s }) => {
+  $e = X(({ title: e, subTitle: t, classNames: a, buttonsSize: s }) => {
     const r = (0, ee.useRef)(!1),
-      [o, c] = (0, ee.useState)(!1),
-      [l, _] = (0, ee.useState)(null),
+      [o, l] = (0, ee.useState)(!1),
+      [i, _] = (0, ee.useState)(null),
       [u, m] = (0, ee.useState)(!1),
       { model: p, controls: f } = fe(),
-      g = p.tabs.get(),
-      { selectedTab: C } = p.root.get(),
-      w = p.animationState.get(),
-      h = K(g, (e) => e.type === C) ?? -1;
+      C = p.tabs.get(),
+      { selectedTab: h } = p.root.get(),
+      v = p.animationState.get(),
+      x = V(C, (e) => e.type === h) ?? -1;
     return (
       (0, ee.useEffect)(() => {
         if (!o)
-          return z(() => {
-            c(!0);
+          return M(() => {
+            l(!0);
           }, 300);
       }, [o]),
       (0, ee.useEffect)(() => {
         const e = (e) => {
-          (e.code !== d.ARROW_LEFT && e.code !== d.ARROW_RIGHT) || (r.current = !1);
+          (e.code !== c.ARROW_LEFT && e.code !== c.ARROW_RIGHT) || (r.current = !1);
         };
         return (window.addEventListener("keyup", e), () => window.removeEventListener("keyup", e));
       }, []),
-      b(d.ARROW_LEFT, () => {
+      b(c.ARROW_LEFT, () => {
         if (r.current) return;
-        if (((r.current = !0), h <= 0)) return;
-        const e = J(g, h - 1);
+        if (((r.current = !0), x <= 0)) return;
+        const e = J(C, x - 1);
         f.openTab(e.type);
       }),
-      b(d.ARROW_RIGHT, () => {
+      b(c.ARROW_RIGHT, () => {
         if (r.current) return;
-        if (((r.current = !0), h < 0 || h === g.length - 1)) return;
-        const e = J(g, h + 1);
+        if (((r.current = !0), x < 0 || x === C.length - 1)) return;
+        const e = J(C, x + 1);
         f.openTab(e.type);
       }),
       (0, Ce.jsxs)("div", {
-        className: W(Ae.base, Ae[`base__${w}`]),
+        className: W(Ae.base, Ae[`base__${v}`]),
         children: [
-          (0, Ce.jsxs)(L, {
-            size: i.large,
-            theme: x.custom,
-            active: C,
+          (0, Ce.jsxs)(d, {
+            size: g.large,
+            theme: w.custom,
+            active: h,
             children: [
               (0, Ce.jsxs)("div", {
                 className: W(Ae.wrapper, o && Ae.wrapper__shown),
@@ -619,9 +619,9 @@ var xe = {
                   }),
                   (0, Ce.jsx)("div", {
                     className: Ae.tabs,
-                    children: n(g, (e, t) => {
-                      const s = C === e.type,
-                        r = l === e.type && !s,
+                    children: n(C, (e, t) => {
+                      const s = h === e.type,
+                        r = i === e.type && !s,
                         n = {
                           base: Ae.tabBase,
                           background: W(
@@ -637,7 +637,7 @@ var xe = {
                           content: Ae.tabContent,
                         };
                       return (0, Ce.jsx)(
-                        L.Tab,
+                        d.Tab,
                         {
                           tabId: e.type,
                           classNames: n,
@@ -656,11 +656,11 @@ var xe = {
                   }),
                 ],
               }),
-              (0, Ce.jsx)(L.Content, {
+              (0, Ce.jsx)(d.Content, {
                 children: () =>
                   (0, Ce.jsx)("div", {
                     className: W(Ae.contentTab, o && Ae.contentTab__shown),
-                    children: (0, Ce.jsx)(U, {
+                    children: (0, Ce.jsx)(P, {
                       children: (0, Ce.jsx)(Be, { onScrollableChange: m }),
                     }),
                   }),
@@ -682,75 +682,75 @@ var xe = {
   ze = "Error_title_881f33d",
   Me = "Error_description_9cc31237",
   Le = "Error_footer_2ba80f61",
-  De = "Error_button_1befe7e6",
-  Ue = B.resolve("strings"),
-  qe = V(() => {
+  Ue = "Error_button_1befe7e6",
+  De = B.resolve("strings"),
+  Fe = X(() => {
     const { controls: e } = fe();
     return (0, Ce.jsxs)("div", {
       className: We,
       children: [
         (0, Ce.jsx)("div", {
           className: ze,
-          children: Ue.readOrEmpty("selectable_reward.error.title"),
+          children: De.readOrEmpty("selectable_reward.error.title"),
         }),
         (0, Ce.jsx)("div", {
           className: Me,
-          children: Ue.readOrEmpty("selectable_reward.error.description"),
+          children: De.readOrEmpty("selectable_reward.error.description"),
         }),
         (0, Ce.jsx)("div", {
           className: Le,
-          children: (0, Ce.jsx)(Z, {
-            className: De,
-            theme: o.primary,
-            size: g.medium,
+          children: (0, Ce.jsx)($, {
+            className: Ue,
+            theme: D.primary,
+            size: z.medium,
             onClick: e.close,
-            children: Ue.readOrEmpty("selectable_reward.error.button"),
+            children: De.readOrEmpty("selectable_reward.error.button"),
           }),
         }),
       ],
     });
   }),
-  Fe = "RewardSelection_496b50e",
-  Pe = V(({ title: e, subTitle: t, classNames: a, buttonsSize: s }) => {
+  Pe = "RewardSelection_496b50e",
+  qe = X(({ title: e, subTitle: t, classNames: a, buttonsSize: s }) => {
     const { model: r } = fe(),
       n = r.tabs.get();
     return (0, Ce.jsx)("div", {
-      className: Fe,
+      className: Pe,
       children:
         n.length > 0
           ? (0, Ce.jsx)($e, { title: e, subTitle: t, classNames: a, buttonsSize: s })
-          : (0, Ce.jsx)(qe, {}),
+          : (0, Ce.jsx)(Fe, {}),
     });
   }),
-  Ye = ({ title: e = "", subTitle: t = "", modelProviderContext: a }) =>
+  He = ({ title: e = "", subTitle: t = "", modelProviderContext: a }) =>
     (0, Ce.jsx)(pe, {
       options: { context: a },
-      children: (0, Ce.jsx)(Pe, { title: e, subTitle: t }),
+      children: (0, Ce.jsx)(qe, { title: e, subTitle: t }),
     }),
-  [He, Je] = j()(
+  [Ke, Ye] = k()(
     ({ observableModel: e }) => ({ root: e.object() }),
     ({ externalModel: e }) => ({
       close: e.createCallbackNoArgs("selectableRewardModel.onCloseClick"),
     }),
   ),
-  Ze = "App_285de3af",
-  Ke = "App_background_189ce663",
-  Ve = "App_backgroundBlur_b6c090aa",
-  Xe = "App_shadow_b56b33f2",
+  Je = "App_285de3af",
+  Ve = "App_background_189ce663",
+  Xe = "App_backgroundBlur_b6c090aa",
+  Ze = "App_shadow_b56b33f2",
   Qe = "App_content_54c70e4",
   et = "App_close_fbc86043",
   tt = R.strings.battle_pass.rewardChoice,
-  at = V(() => {
-    const { model: e, controls: t } = Je(),
+  at = X(() => {
+    const { model: e, controls: t } = Ye(),
       { chapterID: a, level: s } = e.root.get(),
       r = Boolean(s),
-      [n, o] = (0, ee.useState)(!1);
+      [n, c] = (0, ee.useState)(!1);
     (C(t.close),
-      c(t.close),
+      o(t.close),
       (0, ee.useEffect)(
         () =>
-          D(() => {
-            o(!0);
+          F(() => {
+            c(!0);
           }),
         [],
       ));
@@ -759,26 +759,26 @@ var xe = {
         ((e, t) =>
           t
             ? {
-                backgroundImage: `url(${X(R.images.gui.maps.icons.battlePass.backgrounds.chapter_general, e)})`,
+                backgroundImage: `url(${Z(R.images.gui.maps.icons.battlePass.backgrounds.chapter_general, e)})`,
               }
             : Q())(a, r),
       [a, r],
     );
     return (0, Ce.jsxs)("div", {
-      className: Ze,
+      className: Je,
       children: [
         (0, Ce.jsx)("div", {
-          className: Ke,
+          className: Ve,
           style: d,
-          children: (0, Ce.jsx)("div", { className: Ve }),
+          children: (0, Ce.jsx)("div", { className: Xe }),
         }),
-        (0, Ce.jsx)("div", { className: Xe }),
+        (0, Ce.jsx)("div", { className: Ze }),
         n &&
           (0, Ce.jsxs)("div", {
             className: Qe,
             children: [
-              (0, Ce.jsx)(k, { className: et, onClose: t.close }),
-              (0, Ce.jsx)(Ye, {
+              (0, Ce.jsx)(I, { className: et, onClose: t.close }),
+              (0, Ce.jsx)(He, {
                 modelProviderContext: "model.selectableRewardModel",
                 title: tt.title(),
               }),
@@ -787,9 +787,9 @@ var xe = {
       ],
     });
   });
-O(
-  new M()
-    .add(q)
-    .add(He)
+E(
+  new L()
+    .add(U)
+    .add(Ke)
     .render((0, Ce.jsx)(at, {})),
 );

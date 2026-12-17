@@ -16,13 +16,13 @@ import {
   da as h,
   di as y,
   dr as v,
-  hi as b,
-  hr as g,
-  lr as _,
-  pr as f,
-  sr as x,
-  to as z,
-  uo as j,
+  fo as b,
+  hi as g,
+  hr as _,
+  lr as f,
+  pr as x,
+  ro as z,
+  sr as j,
   ur as N,
   xr as C,
 } from "../../chunks/lib.js";
@@ -44,8 +44,8 @@ var P = {
     button: "Buttons_button_1de2fcc1",
     base__input: "Buttons_base__input_32d3fada",
   },
-  $ = e(b()),
-  L = j.resolve("strings"),
+  $ = e(g()),
+  L = b.resolve("strings"),
   M = function ({ onClick: e, className: t }) {
     const s = C();
     return (0, $.jsx)("div", {
@@ -94,17 +94,17 @@ function V({ buttons: e, onAction: t }) {
     ),
   });
 }
-var [D, F] = g()(
+var [D, F] = _()(
     ({ observableModel: e }) => {
       const t = e.primitives(["params", "type"]),
-        a = f.primitive(() => {
+        a = x.primitive(() => {
           try {
             return i(A, JSON.parse(t.params.get())).title;
           } catch (e) {
             return (console.error("Can't get playlist title", e), "");
           }
         }),
-        l = f.shallow(() => {
+        l = x.shallow(() => {
           try {
             return i(B, JSON.parse(t.params.get()));
           } catch (e) {
@@ -222,7 +222,7 @@ var ee = p(function () {
     field: "Input_field_17ca5da5",
     placeholder: "Input_placeholder_491fdc9a",
   },
-  se = j.resolve("strings"),
+  se = b.resolve("strings"),
   ae = p(function (e) {
     const t = y({ size: l.sizes.medium }, { medium: { size: l.sizes.large } });
     return (0, $.jsx)(l.Provider, {
@@ -261,7 +261,7 @@ var le = "Import_40d148c8",
   ne = "Import_title_84bfc65",
   ce = "Import_buttons_cfa84075",
   de = "Import_button_4685dd9f",
-  ue = j.resolve("strings"),
+  ue = b.resolve("strings"),
   me = {
     default: { size: o.sizes.extraSmall },
     breakpoints: {
@@ -315,7 +315,7 @@ var le = "Import_40d148c8",
   }),
   he = p(function () {
     const e = F(),
-      t = x(() => {
+      t = j(() => {
         const e = s.box(!0),
           t = s.box("");
         return {
@@ -363,7 +363,7 @@ var le = "Import_40d148c8",
   ve = n(w);
 N(
   new v()
-    .addWithProps(_, { soundsOverrides: ve })
+    .addWithProps(f, { soundsOverrides: ve })
     .add(D)
     .render((0, $.jsx)(ye, {})),
 )

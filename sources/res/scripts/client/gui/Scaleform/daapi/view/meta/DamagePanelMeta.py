@@ -126,3 +126,13 @@ class DamagePanelMeta(BaseDAAPIComponent):
         if self._isDAAPIInited():
             return self.flashObject.as_setRepairTimesVisible(value)
         return
+
+    def as_setHealthRestoreDeltaS(self, value):
+        if self._isDAAPIInited():
+            return self.flashObject.as_setHealthRestoreDelta(value)
+        return
+
+    def as_setIsMovementBlockedS(self, value):
+        if self._isDAAPIInited():
+            return self.flashObject.as_setIsMovementBlocked(value)
+        return

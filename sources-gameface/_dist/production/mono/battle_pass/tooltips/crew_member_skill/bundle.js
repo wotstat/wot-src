@@ -7,7 +7,7 @@ import {
   n as c,
   oi as t,
   pn as n,
-  tn as l,
+  rn as l,
   zr as d,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";

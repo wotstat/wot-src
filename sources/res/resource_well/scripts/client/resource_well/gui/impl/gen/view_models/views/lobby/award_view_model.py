@@ -1,10 +1,11 @@
+from resource_well.gui.impl.gen.view_models.views.lobby.enums import ProductType
 from frameworks.wulf import ViewModel
 from gui.impl.gen.view_models.common.vehicle_info_model import VehicleInfoModel
 
 class AwardViewModel(ViewModel):
     __slots__ = (b'showInHangar', b'close')
 
-    def __init__(self, properties=3, commands=2):
+    def __init__(self, properties=4, commands=2):
         super(AwardViewModel, self).__init__(properties=properties, commands=commands)
         return
 
@@ -30,11 +31,19 @@ class AwardViewModel(ViewModel):
         self._setNumber(2, value)
         return
 
+    def getProductType(self):
+        return ProductType(self._getString(3))
+
+    def setProductType(self, value):
+        self._setString(3, value.value)
+        return
+
     def _initialize(self):
         super(AwardViewModel, self)._initialize()
         self._addViewModelProperty(b'vehicleInfo', VehicleInfoModel())
         self._addStringProperty(b'personalNumber', b'')
         self._addNumberProperty(b'rewardIndex', 0)
+        self._addStringProperty(b'productType', ProductType.STYLE.value)
         self.showInHangar = self._addCommand(b'showInHangar')
         self.close = self._addCommand(b'close')
         return

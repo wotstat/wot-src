@@ -7,12 +7,13 @@ from last_stand.gui.ls_gui_constants import DifficultyLevel, AmmoPanelSwitchPres
 from realm import CURRENT_REALM
 
 class AccountSettingsKeys(object):
-    EVENT_KEY = b'ls26.2_keys_' + CURRENT_REALM
+    EVENT_KEY = b'ls26.3_keys_' + CURRENT_REALM
     PERSISTENT_EVENT_KEY = b'last_stand_persistent_' + CURRENT_REALM
     SELECTED_LEVEL = b'selected_level'
     UNLOCK_LEVELS = b'unlock_levels'
     AWARD_UNLOCK_LEVELS = b'award_unlock_level'
     META_INTRO_VIEW_SHOWED = b'meta_into_view_showed'
+    WELCOME_SCREEN_SHOWED = b'welcome_screen_showed'
     FAVORITES_VEHICLE = b'favorites'
     AMMO_PANEL_PRESET = b'ammo_preset'
     SOUND = b'sound'
@@ -22,11 +23,13 @@ class AccountSettingsKeys(object):
     CAROUSEL_FILTER_DEF = b'carousel_filter_def'
     IS_EVENT_NEW = b'ls_event_is_new'
     IS_BANNER_FIRST_APPEARANCE_SEEN = b'bannerFirstAppearanceSeen'
+    ROLE_PASSIVES_SEEN = b'role_passives_seen'
     IS_VOIP_IN_BATTLE_ACTIVATED = b'isVOIPInBattleActivated'
 
 
 ACCOUNT_DEFAULT_SETTINGS = {(AccountSettingsKeys.EVENT_KEY): {(AccountSettingsKeys.SELECTED_LEVEL): (DifficultyLevel.EASY.value), 
                                      (AccountSettingsKeys.UNLOCK_LEVELS): {}, (AccountSettingsKeys.AWARD_UNLOCK_LEVELS): [], (AccountSettingsKeys.META_INTRO_VIEW_SHOWED): False, 
+                                     (AccountSettingsKeys.WELCOME_SCREEN_SHOWED): False, 
                                      (AccountSettingsKeys.FAVORITES_VEHICLE): 0, 
                                      (AccountSettingsKeys.SOUND): {}, (AccountSettingsKeys.AMMO_PANEL_PRESET): (AmmoPanelSwitchPreset.PRESET_1), 
                                      (AccountSettingsKeys.CHAT_FIRST_SEEN): {(Configs.SYSTEM_CHANNELS.value): False, 
@@ -37,7 +40,8 @@ ACCOUNT_DEFAULT_SETTINGS = {(AccountSettingsKeys.EVENT_KEY): {(AccountSettingsKe
                                      (AccountSettingsKeys.PROMO_SCREEN_SHOWED): False, 
                                      (AccountSettingsKeys.CAROUSEL_FILTER_DEF): {}, (AccountSettingsKeys.IS_EVENT_NEW): True, 
                                      (AccountSettingsKeys.IS_BANNER_FIRST_APPEARANCE_SEEN): False}, 
-   (AccountSettingsKeys.PERSISTENT_EVENT_KEY): {(AccountSettingsKeys.IS_VOIP_IN_BATTLE_ACTIVATED): True}}
+   (AccountSettingsKeys.PERSISTENT_EVENT_KEY): {(AccountSettingsKeys.IS_VOIP_IN_BATTLE_ACTIVATED): True, 
+                                                (AccountSettingsKeys.ROLE_PASSIVES_SEEN): False}}
 
 def getSettings(name, section=AccountSettingsKeys.EVENT_KEY):
     settings = AccountSettings.getSettings(section)
@@ -67,6 +71,15 @@ def setSoundPlayed(name, difficultyLevel):
     soundsByDifficultyLevel = soundsSettings.setdefault(difficultyLevel.value, set())
     soundsByDifficultyLevel.add(name)
     setSettings(AccountSettingsKeys.SOUND, soundsSettings)
+    return
+
+
+def isRolePassivesSeen():
+    return getSettings(AccountSettingsKeys.ROLE_PASSIVES_SEEN, section=AccountSettingsKeys.PERSISTENT_EVENT_KEY)
+
+
+def setRolePassivesSeen():
+    setSettings(AccountSettingsKeys.ROLE_PASSIVES_SEEN, True, section=AccountSettingsKeys.PERSISTENT_EVENT_KEY)
     return
 
 

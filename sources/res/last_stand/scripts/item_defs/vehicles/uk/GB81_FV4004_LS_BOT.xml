@@ -2622,10 +2622,10 @@
 					<turretYawLimits>-180 180</turretYawLimits>
 					<invisibilityFactorAtShot>0.152</invisibilityFactorAtShot>
 					<shotDispersionRadius>0.38</shotDispersionRadius>
-					<reloadTime>14.4</reloadTime>
+					<reloadTime>8</reloadTime>
 					<aimingTime>2.4</aimingTime>
 					<shotDispersionFactors>
-						<turretRotation>0.14</turretRotation>
+						<turretRotation>0.20</turretRotation>
 						<afterShot>4.0</afterShot>
 						<whileGunDamaged>2.0</whileGunDamaged>
 					</shotDispersionFactors>

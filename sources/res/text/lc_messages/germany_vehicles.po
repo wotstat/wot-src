@@ -511,6 +511,9 @@ msgstr "Pz.Kpfw. Neu"
 msgid "Chassis_G198_Kampfpanzer_67"
 msgstr "Kampfpanzer 67"
 
+msgid "Chassis_G199_Kanonenjagdpanzer_70"
+msgstr "Kanonenjagdpanzer 70"
+
 msgid "Chassis_G200_Chi_Go"
 msgstr "Chi-Go"
 
@@ -520,11 +523,17 @@ msgstr "Pz.Jäg. I 7,5 cm"
 msgid "Chassis_G202_PzKpfw_T_34_747_r"
 msgstr "Pz.Kpfw. T 34 747 (r)"
 
+msgid "Chassis_G203_E_55"
+msgstr "E 55"
+
 msgid "Chassis_G204_PzVI_Tiger_P_CFE_A"
 msgstr "Tiger (P) Leoponsan"
 
 msgid "Chassis_G205_Jagdpanzer_7_Pfanne"
 msgstr "Jagdpanzer 7 Pfanne"
+
+msgid "Chassis_G206_VK_29_01"
+msgstr "VK 29.01"
 
 msgid "Chassis_G23_Grille"
 msgstr "Grille"
@@ -1023,6 +1032,9 @@ msgstr "FuG 12"
 
 msgid "FuG12A"
 msgstr "FuG 12 A"
+
+msgid "FuG12B"
+msgstr "FuG 12 B"
 
 msgid "FuG12_MapsTraining_Player_HT_2"
 msgstr "FuG 12"
@@ -2446,6 +2458,21 @@ msgstr "In the 1960s, development of a series of projects for tanks with experim
 msgid "G198_Kampfpanzer_67_short"
 msgstr "KPz 67"
 
+msgid "G199_Kanonenjagdpanzer_70"
+msgstr "Kanonenjagdpanzer 70"
+
+msgid "G199_Kanonenjagdpanzer_70_descr"
+msgstr "In 1977–1978, within the scope of Germany's part in the SP70 program (a joint project between West Germany, the U.K., and Italy to develop a self-propelled howitzer), there was an unofficial initiative to use existing designs to build a next-generation heavy tank destroyer designated as the Kanonenjagdpanzer 70. The main idea was to create a long-range attack vehicle that could destroy tanks before entering the effective zone of fire of Soviet 125 mm guns. The parts would be unified with those of SP70 mockups as far as possible. However, increased weight, difficulty stabilizing the powerful gun, and a change in the NATO doctrine in favor of guided anti-tank missiles led to the project remaining in blueprints."
+
+msgid "G199_Kanonenjagdpanzer_70_long_special"
+msgstr "The Kanonenjagdpanzer 70 is a German Tier X tank destroyer. Its fully rotating turret, decent mobility, and outstanding gun make it self-sufficient. While it mainly deals damage from the second line, it is also suited to urban combat, catching heavy tanks around corners from behind its allies, and can even trade HP when needed."
+
+msgid "G199_Kanonenjagdpanzer_70_short"
+msgstr "KanJPz 70"
+
+msgid "G199_Kanonenjagdpanzer_70_short_special"
+msgstr "Fully rotating turret, gun with high single damage and quick aiming speed"
+
 msgid "G200_Chi_Go"
 msgstr "Chi-Go"
 
@@ -2480,7 +2507,7 @@ msgid "G202_PzKpfw_T_34_747_r"
 msgstr "Pz.Kpfw. T 34 747 (r)"
 
 msgid "G202_PzKpfw_T_34_747_r_descr"
-msgstr "From 1941 through 1943, the German military captured a large number of T-34 tanks on the Eastern Front, which they used both in the rear for fighting partisans and on the front lines. On June 30, 1943, the Army High Command or Oberkommando des Heeres (OKH) launched a program to standardize and redistribute trophy vehicles on the Eastern Front. In particular, they intended to centralize improvements and bring the vehicles in line with German standards. The T-34 was fitted with commander's cupolas from the Pz. III or Pz. IV and German devices, radios, and other equipment. However, despite the attempts at unification, many tanks still had different parts."
+msgstr "From 1941 through 1943, the German military captured a large number of T-34 tanks on the Eastern Front. On June 30, 1943, the Army High Command or Oberkommando des Heeres (OKH) launched a program to standardize and redistribute trophy vehicles on the Eastern Front. In particular, they intended to centralize improvements and bring the vehicles in line with German standards. The T-34 was fitted with commander's cupolas from the Pz. III or Pz. IV and German devices, radios, and other equipment. However, despite the attempts at unification, many tanks still had different parts."
 
 msgid "G202_PzKpfw_T_34_747_r_long_special"
 msgstr "The Pz.Kpfw. T 34 747 (r) is a Tier V German medium tank based on Soviet T-34s captured and modified to German standards during World War II. It keeps the strengths of the T-34, such as sloped armor and a 76 mm gun, but with improved accuracy and gun handling. This versatile vehicle suits many playstyles—at the front and in the rear."
@@ -2490,6 +2517,18 @@ msgstr "Pz. T 34"
 
 msgid "G202_PzKpfw_T_34_747_r_short_special"
 msgstr "Good accuracy, combination of decent armor and good mobility"
+
+msgid "G203_E_55"
+msgstr "E 55"
+
+msgid "G203_E_55_descr"
+msgstr "This vehicle was created as part of the Entwicklung program. The main task was to achieve high-tech production with minimal labor and material expenditure and to present the army with a well-armored tank with good mobility and firepower. Particular attention was paid to protecting the vehicle for operations in contaminated areas, ensuring that it could carry out combat tasks effectively even under such conditions. However, like many other Entwicklung program projects, this one remained in blueprints—primarily because of its novelty and technical complexity, as well as the lack of serious need for such a highly specialized vehicle."
+
+msgid "G203_E_55_long_special"
+msgstr "The E 55 inherits the strengths of the E 50 Ausf. M line: High speed, solid frontal armor, and a very accurate gun. Substantially heavier than a medium tank, it is at its best leading an attack, where a special system adds momentum to use its weight against the enemy vehicles in its path."
+
+msgid "G203_E_55_short"
+msgstr "E 55"
 
 msgid "G204_PzVI_Tiger_P_CFE_A"
 msgstr "Tiger (P) Leoponsan"
@@ -2520,6 +2559,21 @@ msgstr "Jg.Pz. 7 Pfanne"
 
 msgid "G205_Jagdpanzer_7_Pfanne_short_special"
 msgstr "Hydropneumatic suspension, great accuracy"
+
+msgid "G206_VK_29_01"
+msgstr "VK 29.01"
+
+msgid "G206_VK_29_01_descr"
+msgstr "As the new Panther and Tiger II entered service in tank units, the Reich Ministry of Armament and War Production began receiving requests to develop a new vehicle that would surpass the Panther in terms of mobility but could engage enemy tanks, support infantry, and destroy fortified defenses. Since such projects as the Panther II were seriously limited by requirements for maximum unification with the Tiger II, an action team of designers proposed a project for a medium tank with sufficient armor, a wide choice of possible armament, and good maneuverability. However, the state of the industry did not allow for setting up production for a design that differed so significantly from mass-produced vehicles. The work was terminated at the preliminary stage just a few months after it started."
+
+msgid "G206_VK_29_01_long_special"
+msgstr "The VK 29.01 is a Tier IX German assault medium tank. Its defining feature is a 15 cm gun with enormous alpha damage for its class, which makes trading HP with any medium tank and most heavy tanks always favorable and shapes its entire playstyle. With skillful play, its turret and hull armor can also bounce a significant number of shells."
+
+msgid "G206_VK_29_01_short"
+msgstr "VK 29.01"
+
+msgid "G206_VK_29_01_short_special"
+msgstr "Huge single damage, good hull and turret armor"
 
 msgid "G20_Marder_II"
 msgstr "Marder II"
@@ -3313,6 +3367,9 @@ msgstr "MTU MB 838 CaM-500"
 msgid "MTU_MB_838_CaM_501"
 msgstr "MTU MB 838 CaM 501"
 
+msgid "MTU_MB_871"
+msgstr "MTU MB 871"
+
 msgid "MTU_MB_881"
 msgstr "MTU MB 881"
 
@@ -3670,6 +3727,9 @@ msgstr "Maybach HL 230 TRM P30 (50)"
 msgid "Maybach_HL_230_TRM_P30_50_short"
 msgstr "Maybach\nHL 230 TRM P30 (50)"
 
+msgid "Maybach_HL_230_TRM_P30_B"
+msgstr "Maybach HL 230 TRM P30 (B)"
+
 msgid "Maybach_HL_230_TRM_P30_G"
 msgstr "Maybach HL 230 TRM P30 (G)"
 
@@ -3837,6 +3897,9 @@ msgstr "Maybach HL 90\n(WT IV)"
 
 msgid "Maybach_HL_98"
 msgstr "Maybach HL 98"
+
+msgid "Maybach_HL_mit_Methanol_Wasser_Notleistung"
+msgstr "Maybach HL mit Methanol-Wasser-Notleistung"
 
 msgid "Maybach_NL38TR"
 msgstr "Maybach HL 38 TR"
@@ -4399,6 +4462,9 @@ msgstr "SEM 25W"
 msgid "SEM_25_D_funkgerat"
 msgstr "SEM 25D funkgerät"
 
+msgid "SEM_25_VHF_FM"
+msgstr "SEM 25 VHF FM"
+
 msgid "SEM_25_f"
 msgstr "SEM 25F"
 
@@ -4834,6 +4900,9 @@ msgstr "Pz.Kpfw. Neu"
 msgid "Turret_1_G198_Kampfpanzer_67"
 msgstr "Kampfpanzer 67"
 
+msgid "Turret_1_G199_Kanonenjagdpanzer_70"
+msgstr "Kanonenjagdpanzer 70"
+
 msgid "Turret_1_G200_Chi_Go"
 msgstr "Chi-Go"
 
@@ -4843,11 +4912,17 @@ msgstr "Pz.Jäg. I 7,5 cm"
 msgid "Turret_1_G202_PzKpfw_T_34_747_r"
 msgstr "Pz.Kpfw. T 34 747 (r)"
 
+msgid "Turret_1_G203_E_55"
+msgstr "E 55"
+
 msgid "Turret_1_G204_PzVI_Tiger_P_CFE_A"
 msgstr "Tiger (P) Leoponsan"
 
 msgid "Turret_1_G205_Jagdpanzer_7_Pfanne"
 msgstr "Jagdpanzer 7 Pfanne"
+
+msgid "Turret_1_G206_VK_29_01"
+msgstr "VK 29.01"
 
 msgid "Turret_1_G23_Grille"
 msgstr "Grille"
@@ -5734,8 +5809,14 @@ msgstr "10WSc A"
 msgid "_10WSc_j_7x7"
 msgstr "10WSc"
 
+msgid "_10WSh"
+msgstr "10WSh"
+
 msgid "_10_5_cm_Bordkanone_L7W"
 msgstr "10,5 cm Bordkanone L7W"
+
+msgid "_10_5_cm_Gr_39_Hl_mit_Kupfereinlage"
+msgstr "Gr. 39 Hl mit Kupfereinlage"
 
 msgid "_10_5_cm_Hochdruck_Panzerkanone_Muster_56_mit_Zusatzkammern"
 msgstr "10,5 cm Hochdruck-Panzerkanone Muster 56 mit Zusatzkammern"
@@ -5758,6 +5839,9 @@ msgstr "10,5 cm Panzerkanone Muster 55 mit Zusatzkammern"
 msgid "_10_5_cm_Panzerkanone_Muster_55_mit_Zusatzkammern_short"
 msgstr "10,5 cm Pz.K. 55 mit ZK"
 
+msgid "_10_5_cm_Pzgr_40_mit_Wolframkern"
+msgstr "Pzgr. 40 mit Wolframkern"
+
 msgid "_10_5_cm_Pzgr_55_Hartkern_fur_Zusatzkammerbetrieb"
 msgstr "Pzgr. 55 Hartkern für Zusatzkammerbetrieb"
 
@@ -5776,6 +5860,9 @@ msgstr "Pzgr. 57 Hartkern für Zusatzkammerbetrieb"
 msgid "_10_5_cm_Pzgr_57_fur_Zusatzkammerbetrieb"
 msgstr "Pzgr. 57 für Zusatzkammerbetrieb"
 
+msgid "_10_5_cm_Sprgr_18_mit_Hexogenfullung"
+msgstr "Sprgr. 18 mit Hexogenfüllung"
+
 msgid "_10_5_cm_Sprgr_56"
 msgstr "Sprgr. 56"
 
@@ -5784,6 +5871,12 @@ msgstr "Sprgr. 57"
 
 msgid "_10_5_cm_Stu_H_42_L_28_B"
 msgstr "10,5 cm Stu.H. 42 L/28 (B)"
+
+msgid "_10_5_cm_Waffe_1056"
+msgstr "10,5 cm Waffe 1056"
+
+msgid "_10_5_cm_Waffe_1056_short"
+msgstr "10,5 cm Waffe 1056"
 
 msgid "_110mm_MGK"
 msgstr "11 cm Mittelgeschw.-Kanone"
@@ -6304,6 +6397,9 @@ msgstr "Gr. 39 Hl/A L (Grille)"
 msgid "_150mm_Gr_39_Hl_B_G"
 msgstr "Gr. 39 Hl/B G"
 
+msgid "_150mm_Gr_39_Hl_C_B"
+msgstr "Gr. 39 Hl/C B"
+
 msgid "_150mm_Gr_39_Hl_C_G_E_100"
 msgstr "Gr. 39 Hl/C G (E 100)"
 
@@ -6324,6 +6420,9 @@ msgstr "Gr. HL"
 
 msgid "_150mm_Gr_Hl_A"
 msgstr "Gr. Hl/A"
+
+msgid "_150mm_KwK"
+msgstr "15 cm Kw.K."
 
 msgid "_150mm_KwK44_L38"
 msgstr "15 cm Kw.K. L/38"
@@ -6354,6 +6453,9 @@ msgstr "Pzgr 42"
 
 msgid "_150mm_Pzgr"
 msgstr "Pzgr."
+
+msgid "_150mm_Pzgr_42_B"
+msgstr "Pzgr. 42 B"
 
 msgid "_150mm_Pzgr_42_E_100"
 msgstr "Pzgr. 42 (E 100)"
@@ -6393,6 +6495,9 @@ msgstr "Sprgr. 18 (Grille)"
 
 msgid "_150mm_Sprgr_36"
 msgstr "Sprgr. 36"
+
+msgid "_150mm_Sprgr_45_B"
+msgstr "Sprgr. 45 B"
 
 msgid "_150mm_Sprgr_G"
 msgstr "Sprgr. G"
@@ -6453,6 +6558,18 @@ msgstr "15 cm s.F.H. 43"
 
 msgid "_150mm_s_I_G_33_L_11_Grille"
 msgstr "15 cm s.I.G. 33 L/11 (Grille)"
+
+msgid "_155mm_Kanone_FH70_46"
+msgstr "15,5 cm Kanone FH70/46"
+
+msgid "_15_5_cm_Hl_Gr_70"
+msgstr "15,5 cm Hl.Gr. 70"
+
+msgid "_15_5_cm_Pzgr_70_Hartkern"
+msgstr "15,5 cm Pzgr. 70 Hartkern"
+
+msgid "_15_5_cm_Sprgr_70"
+msgstr "15,5 cm Sprgr. 70"
 
 msgid "_170mm_Kanone_72"
 msgstr "17 cm Kanone 72"

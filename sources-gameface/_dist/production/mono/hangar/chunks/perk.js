@@ -1,5 +1,5 @@
 import { r as e } from "./rolldown-runtime.js";
-import { Q as n, hi as a, rr as s, to as i, uo as r } from "./lib.js";
+import { Q as n, fo as a, hi as s, ro as i, rr as r } from "./lib.js";
 import "./tankman_role.js";
 var t = "new_skill",
   l = "doge_role",
@@ -162,9 +162,9 @@ var L = "optDevices",
     perk: "TankmanLevel_perk_390beec8",
     borderImage__noise: "TankmanLevel_borderImage__noise_e53df2b",
   },
-  A = e(a()),
-  S = r.resolve("images"),
-  F = s("Perk");
+  A = e(s()),
+  S = a.resolve("images"),
+  F = r("Perk");
 function V({ value: e, main: n, ...a }) {
   const s = n ? "components.button.default_border_pattern_radius_4" : "loadout.crew.dashed_border";
   return (0, A.jsxs)(F, {

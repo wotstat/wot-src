@@ -1,6 +1,7 @@
+from __future__ import absolute_import
 import SoundGroups
-from base_crew_view import BaseCrewView
-from crew_sounds import SOUNDS
+from gui.impl.lobby.crew.base_crew_view import BaseCrewView
+from gui.impl.lobby.crew.crew_sounds import SOUNDS
 from frameworks.wulf import ViewFlags, ViewSettings
 from gui.impl import backport
 from gui.impl.dialogs import dialogs
@@ -54,7 +55,7 @@ class TankChangeView(BaseCrewView):
     def vehicle(self):
         if self.__vehicle is None:
             if self.tankman:
-                self.__vehicle = self.itemsCache.items.getItemByCD(self.tankman.vehicleNativeDescr.type.compactDescr)
+                self.__vehicle = self.itemsCache.items.getItemByCD(self.tankman.vehicleNativeVehType.compactDescr)
         return self.__vehicle
 
     @property
@@ -147,13 +148,13 @@ class TankChangeView(BaseCrewView):
                 self.__updateModelsData()
         return
 
-    def _onTankmanSlotAutoSelect(self, tankmanID, slotIdx):
-        if self.__selectedTmanInvID == tankmanID:
+    def _onTankmanSlotAutoSelect(self, tankmanInvID, slotIdx):
+        if self.__selectedTmanInvID == tankmanInvID:
             return
         self._clear()
-        if tankmanID != NO_TANKMAN:
-            self.__tankman = self.itemsCache.items.getTankman(tankmanID)
-        self.__selectedTmanInvID = tankmanID
+        if tankmanInvID != NO_TANKMAN:
+            self.__tankman = self.itemsCache.items.getTankman(tankmanInvID)
+        self.__selectedTmanInvID = tankmanInvID
         self.__dataProvider.reinit(self.tankman, self.vehicle)
         self.__dataProvider.update()
         return
@@ -211,7 +212,7 @@ class TankChangeView(BaseCrewView):
         return
 
     def __isValidForTraining(self, vehicle):
-        return not (self.tankman.vehicleNativeDescr.type.compactDescr == vehicle.compactDescr and self.tankman.roleLevel >= MAX_ROLE_LEVEL)
+        return not (self.tankman.vehicleNativeVehType.compactDescr == vehicle.compactDescr and self.tankman.roleLevel >= MAX_ROLE_LEVEL)
 
     def __fillVehicleList(self, tx):
         filteredVehicles = self.__dataProvider.items()

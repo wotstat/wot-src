@@ -1,76 +1,71 @@
 import { n as e } from "../chunks/rolldown-runtime.js";
 import {
-  A as a,
-  B as s,
-  C as n,
-  F as t,
-  G as o,
-  H as r,
-  I as i,
-  L as d,
-  N as l,
-  P as c,
-  Q as p,
-  R as u,
-  S as _,
-  T as m,
-  U as b,
-  V as w,
-  Y as h,
-  Z as A,
-  _t as f,
+  B as a,
+  Ct as s,
+  D as n,
+  Dt as o,
+  E as t,
+  Et as r,
+  G as i,
+  H as d,
+  K as l,
+  M as c,
+  O as w,
+  Q as m,
+  S as p,
+  U as _,
+  V as h,
+  W as u,
+  _ as f,
+  _t as g,
   b as x,
-  bt as g,
-  it as v,
-  j as C,
-  mt as j,
-  nt as y,
-  pt as R,
-  q as S,
-  rt as N,
-  v as E,
-  w as k,
-  x as I,
-  xt as B,
+  ct as v,
+  et as R,
+  g as b,
+  h as y,
+  j as A,
+  ot as S,
+  st as j,
+  v as C,
+  w as N,
+  wt as k,
+  x as E,
+  xt as T,
   y as V,
-  z as W,
 } from "../chunks/lib.js";
 import "../chunks/_wg-global-styles.js";
-import { t as L } from "../chunks/sounds.js";
-import { i as O, n as T, r as M, t as F } from "../chunks/vendor.js";
+import { t as B } from "../chunks/sounds.js";
+import { i as O, n as z, r as I, t as M } from "../chunks/vendor.js";
 import {
-  a as z,
-  c as D,
-  i as U,
-  l as H,
-  o as Y,
-  p as $,
-  t as P,
-  u as G,
+  _ as P,
+  a as F,
+  d as L,
+  f as D,
+  g as G,
+  h as H,
+  i as W,
+  l as Y,
+  o as K,
+  p as U,
+  s as $,
+  t as Q,
+  u as q,
+  v as J,
+  y as X,
 } from "../chunks/easings.js";
-import { n as K } from "../chunks/category.js";
-var q = e(g(), 1),
-  Q = e(i(), 1),
-  Z = (function (e) {
-    return (
-      (e.AVAILABLE = "available"),
-      (e.NOT_AVAILABLE = "notAvailable"),
-      (e.DISABLED = "disabled"),
-      e
-    );
-  })({}),
-  [J, X] = w()(
+import { a as Z, i as ee, r as ae } from "../chunks/category.js";
+var se = e(r(), 1),
+  [ne, oe] = u()(
     ({ observableModel: e }) => {
       const a = { root: e.object(), bonuses: e.array("bonuses", []) },
-        n = s(() => R(a.bonuses.get(), (e) => ({ ...e })));
+        s = _(() => g(a.bonuses.get(), (e) => ({ ...e })));
       return {
         ...a,
         computes: {
-          bonuses: n,
-          bonusesLength: s(() => a.bonuses.get().length),
-          isShopAvailable: s(() => a.root.get().shopOnOpenState === Z.AVAILABLE),
-          coinsCount: s(() => a.root.get().specialCurrencyCount),
-          hasCoins: s(() => a.root.get().specialCurrencyCount > 0),
+          bonuses: s,
+          bonusesLength: _(() => a.bonuses.get().length),
+          isShopAvailable: _(() => a.root.get().shopOnOpenState === G.AVAILABLE),
+          shopState: _(() => a.root.get().shopOnOpenState),
         },
       };
     },
@@ -79,454 +74,419 @@ var q = e(g(), 1),
       openShop: e.createCallbackNoArgs("onShopBtnClick"),
     }),
   ),
-  ee = (e) => (e?.match(/^\d/) ? `c_${e}` : e),
-  ae = "AnimatedReward_d4667790",
-  se = "AnimatedReward_base__withCoins_802dd312",
-  ne = N(),
-  te = T(({ delay: e, duration: a, onRest: s, children: n }) => {
-    const { model: t } = X(),
-      o = t.computes.hasCoins(),
-      i = r(),
-      d = h({
-        from: { opacity: 0, transform: o ? "translateY(30rem)" : "scale(0.5)" },
-        to: { opacity: 1, transform: o ? "translateY(0)" : "scale(1)" },
-        delay: e,
-        config: { duration: a, easing: P },
-        onStart: () => i.play("rewardAppear", { target: "reward" }),
-        onRest: s,
-      });
-    return (0, ne.jsx)(S.div, { style: d, className: (0, Q.default)(ae, o && se), children: n });
+  te = (e) => (e?.match(/^\d/) ? `c_${e}` : e),
+  re = {
+    base: "AnimatedReward_8523f2d1",
+    base__additional: "AnimatedReward_base__additional_11a2568e",
+  },
+  ie = j(),
+  de = "main",
+  le = "additional",
+  ce = s.cubicBezier(0, 0, 0, 1),
+  we = {
+    [de]: {
+      from: { opacity: 0, transform: "scale(1.2)" },
+      to: { opacity: 1, transform: "scale(1)" },
+    },
+    [le]: {
+      from: { opacity: 0, transform: "translateY(20px)" },
+      to: { opacity: 1, transform: "translateY(0px)" },
+    },
+  };
+function me({
+  rewardsGroup: e,
+  delay: a,
+  duration: s,
+  soundTarget: n = "reward",
+  onRest: o,
+  children: t,
+}) {
+  const r = i(),
+    d = R({
+      ...we[e],
+      delay: a,
+      config: { duration: s, easing: ce },
+      onStart: () => r.play("rewardAppear", { target: n }),
+      onRest: o,
+    });
+  return (0, ie.jsx)(m.div, { style: d, className: k(re.base, re[`base__${e}`]), children: t });
+}
+var pe = (0, se.createContext)({
+    mainRewards: [],
+    additionalRewards: [],
+    additionalRewardsPage: 0,
   }),
-  oe = (0, q.createContext)({ rewards: [] }),
-  re = "AdditionalRewards_3cf62007",
-  ie = "AdditionalRewards_rewards_7b82eb11",
-  de = "AdditionalRewards_heading_462b2f17",
-  le = "AdditionalRewards_info_5e2aeab4",
-  ce = "AdditionalRewards_info__multi_3fd9a25a",
-  pe = ({ onAnimationEnd: e }) => {
-    const { rewards: a } = (0, q.useContext)(oe),
-      s = B.resolve("strings"),
-      t = B.resolve("views"),
-      o = h({
-        from: { opacity: 0, transform: "translateY(30rem)" },
-        to: { opacity: 1, transform: "translateY(0)" },
-        config: { ANIMATION_DURATION: 150, easing: P },
-      });
-    return (0, ne.jsxs)("div", {
-      className: re,
-      children: [
-        (0, ne.jsx)(S.div, {
-          className: de,
-          style: o,
-          children: s.readOrEmpty("seniority_awards.rewardsView.subTitle.otherRewards"),
-        }),
-        (0, ne.jsx)("div", {
-          className: ie,
-          children: a.map((s, o) => {
-            const r = n(s.name);
-            return (0, ne.jsx)(
-              te,
-              {
-                delay: 150 * (o + 1),
-                duration: 150,
-                onRest: o === a.length - 1 ? e : void 0,
-                children: (0, ne.jsx)(E, {
-                  ...s,
-                  name: s.name,
-                  image: I({ ...s, icon: "icon" in s && ee(s.icon) }, k.Big),
-                  size: k.Big,
-                  valueType: r,
-                  tooltipArgs: _(
-                    { tooltipId: s.tooltipId },
-                    t.read((e) =>
-                      e.common.tooltip_window.backport_tooltip_content.BackportTooltipContent(
-                        "resId",
-                      ),
+  _e = "AdditionalRewards_52c2d2b",
+  he = "AdditionalRewards_rewards_81a45598",
+  ue = "AdditionalRewards_heading_b006afc",
+  fe = "AdditionalRewards_info_f104db9f",
+  ge = "AdditionalRewards_info__small_d0f17a6",
+  xe = "AdditionalRewards_info__big_e980ccd1",
+  ve = "AdditionalRewards_info__multi_9aa663fc",
+  Re = o.resolve("strings"),
+  be = o.resolve("views");
+function ye({ startDelay: e = 0, onAnimationEnd: a }) {
+  const { additionalRewards: s } = (0, se.useContext)(pe),
+    n = R({
+      from: { opacity: 0, transform: "translateY(30rem)" },
+      to: { opacity: 1, transform: "translateY(0)" },
+      delay: e,
+      config: { ANIMATION_DURATION: 150, easing: Q },
+    }),
+    o = S({ size: E.Small, infoClassName: ge }, { large: { size: E.Big, infoClassName: xe } });
+  return (0, ie.jsxs)("div", {
+    className: _e,
+    children: [
+      (0, ie.jsx)(m.div, {
+        className: ue,
+        style: n,
+        children: Re.readOrEmpty("seniority_awards.rewardsView.subTitle.otherRewards"),
+      }),
+      (0, ie.jsx)("div", {
+        className: he,
+        children: s.map((n, t) => {
+          const r = x(n.name);
+          return (0, ie.jsx)(
+            me,
+            {
+              rewardsGroup: le,
+              delay: e + 150 * (t + 1),
+              duration: 150,
+              onRest: t === s.length - 1 ? a : void 0,
+              children: (0, ie.jsx)(y, {
+                ...n,
+                name: n.name,
+                image: C({ ...n, icon: "icon" in n && te(n.icon) }, o.size),
+                size: o.size,
+                valueType: r,
+                tooltipArgs: V(
+                  { tooltipId: n.tooltipId },
+                  be.read((e) =>
+                    e.common.tooltip_window.backport_tooltip_content.BackportTooltipContent(
+                      "resId",
                     ),
                   ),
-                  classNames: { info: (0, Q.default)(le, r === m.MULTI && ce) },
-                }),
-              },
-              s.index,
-            );
-          }),
-        }),
-      ],
-    });
-  },
-  ue = {
-    base: "SeniorityAwardCoin_8f919fe5",
-    base__large: "SeniorityAwardCoin_base__large_9e92e14",
-    base__medium: "SeniorityAwardCoin_base__medium_97b5d693",
-    base__small: "SeniorityAwardCoin_base__small_b8402787",
-    base__extraSmall: "SeniorityAwardCoin_base__extraSmall_61f28269",
-  },
-  _e = "seniority_awards.specialItem",
-  me = "large",
-  be = "medium",
-  we = ({ size: e, count: a, isTooltipEnabled: s = !0 }) => {
-    const n = B.resolve("strings"),
-      t = o({
-        header: n.readOrEmpty(`${_e}.header`).replace("{count}", a.toString()),
-        body: n.readOrEmpty(`${_e}.body`),
-      });
-    return (0, ne.jsx)("div", {
-      className: (0, Q.default)(ue.base, ue[`base__${e}`]),
-      ...(s && t),
-    });
-  },
-  he = "AnimatedCount_289e911e",
-  Ae = "AnimatedCount_value_a13566f1",
-  fe = ({ goalValue: e, onAnimationEnd: s }) => {
-    const [n, t] = (0, q.useState)(1),
-      [o, i] = (0, q.useState)(!1),
-      d = r(),
-      l = B.resolve("strings");
-    return (
-      (0, q.useEffect)(() => {
-        if (o && n < e)
-          return v(() => {
-            (t((e) => e + 1), d.play("rewardAppear", { target: "coin-count" }));
-          }, 100);
-      }, [e, o, n, d]),
-      (0, q.useEffect)(() => {
-        s && n === e && s();
-      }, [e, s, n]),
-      (0, ne.jsx)("div", {
-        className: he,
-        onAnimationEnd: () => i(!0),
-        children: (0, ne.jsx)(a, {
-          text: l.readOrEmpty("seniority_awards.rewardsView.wdrcoin.counter"),
-          params: { count: n },
-          className: Ae,
-          upgradeLegacy: !0,
-        }),
-      })
-    );
-  },
-  xe = "AwardCoin_cb1f70f6",
-  ge = "AwardCoin_coin_7b7b454f",
-  ve = "AwardCoin_count_1120c4b4",
-  Ce = ({ count: e, onAnimationEnd: a }) => {
-    const [s, n] = (0, q.useState)(!1),
-      t = r();
-    (0, q.useEffect)(() => t.play("rewardAppear", { target: "coin" }), [t]);
-    const o = y({ value: be }, { medium: { value: me } });
-    return (0, ne.jsxs)("div", {
-      className: xe,
-      children: [
-        (0, ne.jsx)("div", {
-          className: ge,
-          onAnimationEnd: () => n(!0),
-          children: (0, ne.jsx)(we, { size: o.value, count: e }),
-        }),
-        s &&
-          (0, ne.jsx)("div", {
-            className: ve,
-            children: (0, ne.jsx)(fe, { goalValue: e, onAnimationEnd: a }),
-          }),
-      ],
-    });
-  },
-  je = "Value_1ad9fa26",
-  ye = "Value_currencyValue_2e5d861e",
-  Re = "Value_label_f36098d",
-  Se = ({ value: e, name: a, label: s }) => {
-    const t = x(e, n(a)),
-      o = V.includes(a);
-    return (0, ne.jsxs)(ne.Fragment, {
-      children: [
-        e && (0, ne.jsx)("div", { className: o ? ye : je, children: t }),
-        !o && (0, ne.jsx)("div", { className: Re, children: s }),
-      ],
-    });
-  },
-  Ne = { base: "SeniorityReward_5dcf93eb" },
-  Ee = ({ reward: e }) => {
-    const { name: a, tooltipId: s, label: n, value: t, icon: o } = e,
-      r = B.resolve("views"),
-      i = y({ size: k.S296x222 }, { medium: { size: k.S400x300 } });
-    return (0, ne.jsxs)("div", {
-      className: Ne.base,
-      children: [
-        (0, ne.jsx)(E, {
-          className: Ne.reward,
-          name: a,
-          image: I({ ...e, icon: ee(o) }, i.size),
-          size: i.size,
-          tooltipArgs: _(
-            { tooltipId: s },
-            r.read((e) =>
-              e.common.tooltip_window.backport_tooltip_content.BackportTooltipContent("resId"),
-            ),
-          ),
-        }),
-        (0, ne.jsx)(Se, { value: t, label: n, name: a }),
-      ],
-    });
-  },
-  ke = "Rewards_54691a8d",
-  Ie = "Rewards_fbd70a88",
-  Be = ({ onAnimationEnd: e }) => {
-    const { rewards: a } = (0, q.useContext)(oe);
-    return (0, ne.jsx)("div", {
-      className: ke,
-      children: (0, ne.jsx)("div", {
-        className: Ie,
-        children: a.map((s, n) =>
-          (0, ne.jsx)(
-            te,
-            {
-              delay: 300 * n,
-              duration: 300,
-              onRest: n === a.length - 1 ? e : void 0,
-              children: (0, ne.jsx)(Ee, { reward: s }),
+                ),
+                classNames: { info: k(fe, o.infoClassName, r === p.MULTI && ve) },
+              }),
             },
-            s.index,
+            n.index,
+          );
+        }),
+      }),
+    ],
+  });
+}
+var Ae = "Value_f7b8f2ce",
+  Se = "Value_value__wdrCoin_81f624ea",
+  je = "Value_currencyValue_a71ba0cc",
+  Ce = "Value_label_8674fb28",
+  Ne = o.resolve("strings");
+function ke({ value: e, name: a, label: s }) {
+  const n = a,
+    o = b.includes(n);
+  return (0, ie.jsxs)(ie.Fragment, {
+    children: [
+      e &&
+        ("wdrcoin" === a
+          ? (0, ie.jsx)(c, {
+              text: Ne.readOrEmpty("seniority_awards.rewardsView.wdrcoin.counter"),
+              params: { count: e },
+              className: k(Ae, Se),
+            })
+          : (0, ie.jsx)("div", { className: o ? je : Ae, children: f(e, x(n)) })),
+      !o && (0, ie.jsx)("div", { className: Ce, children: s }),
+    ],
+  });
+}
+var Ee = "SeniorityReward_394a4db5",
+  Te = o.resolve("views");
+function Ve({ reward: e }) {
+  const { name: a, tooltipId: s, label: n, value: o, icon: t } = e,
+    r = S({ size: E.S296x222 }, { medium: { size: E.S400x300 }, extraLarge: { size: E.S600x450 } });
+  return (0, ie.jsxs)("div", {
+    className: Ee,
+    children: [
+      (0, ie.jsx)(y, {
+        name: a,
+        image: C({ ...e, icon: te(t) }, r.size),
+        size: r.size,
+        tooltipArgs: V(
+          { tooltipId: s },
+          Te.read((e) =>
+            e.common.tooltip_window.backport_tooltip_content.BackportTooltipContent("resId"),
           ),
         ),
       }),
-    });
-  },
-  Ve = "Ribbon_3cc0ec72",
-  We = "Ribbon_5d49f5db",
-  Le = "Ribbon_base__withCoins_18efb3f8",
-  Oe = "Ribbon_rewards_223be208",
-  Te = "Ribbon_awardCoin_85654b42",
-  Me = "Ribbon_radialLines_4d4b0e35",
-  Fe = "Ribbon_linesWrapper_20d691ec",
-  ze = "Ribbon_glow_bbf8d966",
-  De = T(({ onAnimationEnd: e }) => {
-    const { model: a } = X(),
-      s = a.computes.coinsCount(),
-      n = a.computes.hasCoins(),
-      [t, o] = (0, q.useState)(!1),
-      [r, i] = (0, q.useState)(!1);
-    return (0, ne.jsx)("div", {
-      className: (0, Q.default)(Ve, n && Le),
-      onAnimationEnd: () => {
-        n ? o(!0) : i(!0);
-      },
-      children: (0, ne.jsxs)("div", {
-        className: We,
+      (0, ie.jsx)(ke, { value: o, label: n, name: a }),
+    ],
+  });
+}
+var Be = "Rewards_a1e37c96";
+function Oe({ onAnimationEnd: e }) {
+  const { mainRewards: a } = (0, se.useContext)(pe);
+  return (0, ie.jsx)("div", {
+    className: Be,
+    children: a.map((s, n) =>
+      (0, ie.jsx)(
+        me,
+        {
+          rewardsGroup: de,
+          delay: 400 * n,
+          duration: 300,
+          soundTarget: "wdrcoin" === s.name ? "coin" : "reward",
+          onRest: n === a.length - 1 ? e : void 0,
+          children: (0, ie.jsx)(Ve, { reward: s }),
+        },
+        s.index,
+      ),
+    ),
+  });
+}
+var ze = "Content_5701de48",
+  Ie = "Content_rewardsContainer_f9eedd51",
+  Me = "Content_rewardsContainer__hidden_8a08fe48",
+  Pe = "Content_additionalRewards_2db76bee",
+  Fe = "Content_additionalRewards__recruit_117c6ecb";
+function Le({ machineState: e, isFirstEnter: a, years: s, onAnimationEnd: n }) {
+  const o = i(),
+    { mainRewards: t, additionalRewards: r, additionalRewardsPage: d } = (0, se.useContext)(pe),
+    l = r.length > 0,
+    c = 0 === d ? ((w = t.length) > 0 ? 400 * (w - 1) + 300 : 0) : 0;
+  var w;
+  return (
+    (0, se.useLayoutEffect)(
+      () => (
+        a && o.play("rewardsViewAppear", { target: "first-enter" }),
+        o.play("rewardsViewAppear", { target: "enter" }),
+        () => o.play("rewardsViewAppear", { target: "exit" })
+      ),
+      [a, e, o],
+    ),
+    (0, se.useEffect)(() => {
+      a || n();
+    }, [a, n]),
+    (0, ie.jsx)("div", {
+      className: ze,
+      children: (0, ie.jsxs)("div", {
+        className: k(Ie, !a && Me),
         children: [
-          (0, ne.jsx)("div", { className: Fe, children: (0, ne.jsx)("div", { className: Me }) }),
-          t &&
-            (0, ne.jsxs)("div", {
-              className: Te,
-              children: [
-                (0, ne.jsx)("div", { className: ze }),
-                (0, ne.jsx)(Ce, { count: s, onAnimationEnd: () => i(!0) }),
-              ],
+          (0, ie.jsx)(Oe, { onAnimationEnd: l ? void 0 : n }),
+          l &&
+            (0, ie.jsx)("div", {
+              className: k(Pe, s < 1 && Fe),
+              children: (0, ie.jsx)(ye, { startDelay: c, onAnimationEnd: n }),
             }),
-          (0, ne.jsx)("div", {
-            className: Oe,
-            children:
-              r &&
-              (n ? (0, ne.jsx)(pe, { onAnimationEnd: e }) : (0, ne.jsx)(Be, { onAnimationEnd: e })),
-          }),
         ],
       }),
-    });
-  }),
-  Ue = "Content_5701de48",
-  He = "Content_ribbon_f0a1a721",
-  Ye = "Content_ribbon__hidden_8a08fe48",
-  $e = ({ machineState: e, isFirstEnter: a, onAnimationEnd: s }) => {
-    const n = r();
-    return (
-      (0, q.useLayoutEffect)(
-        () => (
-          a && n.play("rewardsViewAppear", { target: "first-enter" }),
-          n.play("rewardsViewAppear", { target: "enter" }),
-          () => n.play("rewardsViewAppear", { target: "exit" })
-        ),
-        [a, e, n],
-      ),
-      (0, q.useEffect)(() => {
-        a || s();
-      }, [a, s]),
-      (0, ne.jsx)("div", {
-        className: Ue,
-        children: (0, ne.jsx)("div", {
-          className: (0, Q.default)(He, !a && Ye),
-          children: (0, ne.jsx)(De, { onAnimationEnd: s }),
-        }),
-      })
-    );
-  },
-  Pe = F(),
+    })
+  );
+}
+var De = M(),
   Ge = (function (e) {
-    return ((e.Ribbon = "ribbon"), e);
-  })({}),
-  Ke = (function (e) {
     return ((e.ShowMoreRewards = "showMoreRewards"), e);
   })({}),
-  qe = {
-    base: "App_154e87fb",
-    bgWrapper: "App_bgWrapper_21766699",
-    bgWrapper__imageLoaded: "App_bgWrapper__imageLoaded_aa356d09",
-    background: "App_background_e5e6217b",
-    shadow: "App_shadow_a68941b6",
-    gradient: "App_gradient_7b9f3ac9",
-    closeButton: "App_closeButton_9412a735",
-    fadeIn: "App_fadeIn_0",
-    header: "App_header_52929dd2",
-    slideDown: "App_slideDown_0",
-    footer: "App_footer_94820e0d",
-    slideUp: "App_slideUp_0",
-    fadeOut: "App_fadeOut_0",
-    raysAppearance: "App_raysAppearance_0",
-    rotate: "App_rotate_0",
-    fadeInWithScale: "App_fadeInWithScale_0",
-    slideRibbonUp: "App_slideRibbonUp_0",
-    scale: "App_scale_0",
-  },
-  Qe = !0,
-  Ze = T(() => {
-    const { model: e, controls: a } = X(),
+  He = "App_39848874",
+  We = "App_base__hidden_1de0b422",
+  Ye = "App_closeButton_9412a735",
+  Ke = "App_congratulations_3d28837b",
+  Ue = "App_header_98e1ceb6",
+  $e = "App_header__rookie_464699c8",
+  Qe = "App_header__collapsed_d32c9e6",
+  qe = "App_info_1e6fa110",
+  Je = "App_info__noAnimation_b8edc0dd",
+  Xe = "App_years_8e28b85c",
+  Ze = "App_years__collapsed_22fce1b4",
+  ea = "App_footer_851ac548",
+  aa = O(function () {
+    const { model: e, controls: a } = oe(),
       { computes: s } = e,
-      { category: n, maxCategory: o } = e.root.get(),
-      i = r(),
-      d = () => i.play("rewardsViewAppear", { target: "exit" }),
-      u = C(Y),
-      [_, m] = l(Y),
-      [b, w] = (0, q.useState)("showHeader"),
-      h = s.bonuses(),
-      x = s.hasCoins(),
-      g = s.isShopAvailable(),
-      [y, R] = M(() =>
-        ((e, a, s) => {
-          const n = s ? 9 : 3;
-          return O({
+      {
+        category: o,
+        maxCategory: r,
+        specialCurrencyCount: d,
+        showWelcomeScreen: l,
+        years: c,
+      } = e.root.get(),
+      m = i(),
+      p = () => m.play("rewardsViewAppear", { target: "exit" }),
+      _ = N($),
+      [h, u] = t($),
+      [f, g] = (0, se.useState)("showHeader"),
+      [x, R] = (0, se.useState)(l),
+      { isBackgroundLoaded: b, isContentReady: y } = X();
+    W(b && x);
+    const {
+        imageRef: S,
+        isTransitionSmooth: j,
+        handleScreenTransitionStart: C,
+        handleScreenTransitionEnd: E,
+      } = F(),
+      V = s.bonuses(),
+      B = s.isShopAvailable(),
+      [O, M] = z(() =>
+        ((e) =>
+          I({
             id: "seniority-awards",
-            initial: e,
-            context: { visibleRewards: a.slice(0, n), rewardWatchedCount: n, isFirstEnter: !0 },
+            initial: "viewReward",
+            context: {
+              mainRewards: e.slice(0, 4),
+              additionalRewards: e.slice(4, 13),
+              additionalRewardsPage: 0,
+              rewardsShown: 13,
+              isFirstEnter: !0,
+            },
             states: {
-              ribbon: {
-                exit: (0, Pe.assign)((e) => ({
-                  visibleRewards: e.visibleRewards,
-                  rewardWatchedCount: e.rewardWatchedCount,
+              viewReward: {
+                exit: (0, De.assign)((e) => ({
+                  mainRewards: e.mainRewards,
+                  additionalRewards: e.additionalRewards,
+                  additionalRewardsPage: e.additionalRewardsPage,
+                  rewardsShown: e.rewardsShown,
                   isFirstEnter: !1,
                 })),
                 on: {
                   showMoreRewards: {
-                    target: "ribbon",
+                    target: "viewReward",
                     internal: !0,
-                    actions: (0, Pe.assign)((e) => {
-                      const s = e.rewardWatchedCount + n;
+                    actions: (0, De.assign)((a) => {
+                      const s = a.rewardsShown + 9;
                       return {
-                        visibleRewards: a.slice(e.rewardWatchedCount, s),
-                        rewardWatchedCount: s,
-                        isRibbonVisited: e.isFirstEnter,
+                        additionalRewards: e.slice(a.rewardsShown, s),
+                        additionalRewardsPage: a.additionalRewardsPage + 1,
+                        rewardsShown: s,
                       };
                     }),
-                    cond: (e) => e.rewardWatchedCount < a.length,
+                    cond: (a) => a.rewardsShown < e.length,
                   },
                 },
               },
             },
-          });
-        })(Ge.Ribbon, h, x),
+          }))(V),
       ),
-      S = s.bonusesLength(),
-      N = y.context.rewardWatchedCount < S,
-      E = S - y.context.rewardWatchedCount,
-      k = z(K, 500) === U.success,
-      I = (0, q.useMemo)(() => ({ rewards: y.context.visibleRewards }), [y.context.visibleRewards]),
-      B = (e = !1) => {
-        (u({ action: e ? c.KeyDown : c.Click, item: D.CloseButton, parentScreen: H.RewardsScreen }),
-          d(),
-          f.close());
+      G = s.bonusesLength(),
+      Q = O.context.rewardsShown < G,
+      Z = G - O.context.rewardsShown,
+      { mainRewards: ee, additionalRewards: ae, additionalRewardsPage: ne } = O.context,
+      te = (0, se.useMemo)(
+        () => ({ mainRewards: ee, additionalRewards: ae, additionalRewardsPage: ne }),
+        [ee, ae, ne],
+      ),
+      re = () => {
+        "showContent" !== f && (g("showContent"), M(Ge.ShowMoreRewards));
       },
-      V = () => {
-        "showContent" !== b && (w("showContent"), R(Ke.ShowMoreRewards));
-      },
-      W = (e = !1) => {
-        (u({
-          action: e ? c.KeyDown : c.Click,
-          item: s.isShopAvailable() ? D.GoToShopButton : D.ConfirmButton,
-          parentScreen: H.RewardsScreen,
+      de = (e = !1) => {
+        (_({
+          action: e ? n.KeyDown : n.Click,
+          item: s.isShopAvailable() ? Y.GoToShopButton : Y.ConfirmButton,
+          parentScreen: q.RewardsScreen,
         }),
-          d(),
-          g && !N && a.openShop(),
+          p(),
+          B && !Q && a.openShop(),
           a.onOpenBtnClick());
-      };
-    A(() => {
-      N ? V() : B(Qe);
+      },
+      le = () => R(!1),
+      { handleCloseClick: ce } = K({
+        footerAction: x ? le : Q ? re : void 0,
+        onClose: (e = !1) => {
+          (_({
+            action: e ? n.KeyDown : n.Click,
+            item: Y.CloseButton,
+            parentScreen: q.RewardsScreen,
+          }),
+            p(),
+            T.close());
+        },
+        onAccept: de,
+      }),
+      we = (0, se.useCallback)(() => {
+        g("showFooter");
+      }, []);
+    (0, se.useEffect)(() => {
+      if (b && "showHeader" === f) return v(() => g("showContent"), 700);
+    }, [f, b]);
+    const me = x
+      ? { variant: "welcome", onContinueClick: le }
+      : Q
+        ? {
+            variant: "moreRewards",
+            count: Z,
+            onShowMoreClick: () => {
+              re();
+            },
+          }
+        : { variant: "accept", shopState: s.shopState(), coinsCount: d, onAcceptClick: de };
+    return (0, ie.jsxs)("div", {
+      className: k(He, !b && We),
+      children: [
+        (0, ie.jsx)(J, { smooth: l ? j : void 0, imageRef: l ? S : void 0 }),
+        y &&
+          (0, ie.jsxs)(ie.Fragment, {
+            children: [
+              !x &&
+                (0, ie.jsx)("div", { className: Ye, children: (0, ie.jsx)(w, { onClose: ce }) }),
+              (0, ie.jsx)("div", { className: Ke, children: (0, ie.jsx)(P, {}) }),
+              c > 0 &&
+                (0, ie.jsx)("div", {
+                  className: k(Xe, !x && Ze),
+                  children: (0, ie.jsx)(L, { count: c, noAnimation: !x }),
+                }),
+              (0, ie.jsx)("div", {
+                className: k(Ue, !x && Qe, 0 === c && $e),
+                children: (0, ie.jsx)(U, {
+                  maxCategory: r,
+                  category: o,
+                  years: c,
+                  noAnimation: !x,
+                  onShowTooltip: () => {
+                    h(n.Viewed);
+                  },
+                  onHideTooltip: () => {
+                    u({
+                      action: n.Viewed,
+                      item: Y.SeniorityAwardsTooltip,
+                      parentScreen: q.RewardsScreen,
+                      timeLimit: 0.5,
+                    });
+                  },
+                }),
+              }),
+              0 === c &&
+                (0, ie.jsx)(A, {
+                  className: k(qe, !x && Je),
+                  path: "seniority_awards.rewardsView.subTitle.info",
+                }),
+              (x || "showFooter" === f || "finished" === f) &&
+                (0, ie.jsx)("div", {
+                  className: ea,
+                  style: { "--delay": (x ? (0 === c ? 2.5 : 1.8) : 0) + "s" },
+                  children: (0, ie.jsx)(H, { ...me }),
+                }),
+              (0, ie.jsx)(D, {
+                hasWelcomeScreen: x,
+                onTransitionStart: l ? C : void 0,
+                onTransitionEnd: l ? E : void 0,
+                children:
+                  "showHeader" !== f &&
+                  (0, ie.jsx)(pe.Provider, {
+                    value: te,
+                    children: (0, ie.jsx)(Le, {
+                      machineState: O.value,
+                      isFirstEnter: O.context.isFirstEnter,
+                      years: c,
+                      onAnimationEnd: we,
+                    }),
+                  }),
+              }),
+            ],
+          }),
+      ],
     });
-    const L = () => {
-      N ? V() : W(Qe);
-    };
-    (p(j.ENTER, L), p(j.SPACE, L));
-    const T = (0, q.useCallback)(() => {
-      w("showFooter");
-    }, []);
-    return (
-      (0, q.useEffect)(() => {
-        if ("showHeader" === b) return v(() => w("showContent"), 700);
-      }, [b]),
-      (0, ne.jsxs)("div", {
-        className: (0, Q.default)(qe.base, qe[`base__${y.value}`]),
-        children: [
-          (0, ne.jsx)("div", {
-            className: (0, Q.default)(qe.bgWrapper, k && qe.bgWrapper__imageLoaded),
-            children: (0, ne.jsx)("div", { className: qe.background }),
-          }),
-          (0, ne.jsx)("div", { className: qe.shadow }),
-          (0, ne.jsx)("div", { className: qe.gradient }),
-          (0, ne.jsx)("div", {
-            className: qe.closeButton,
-            children: (0, ne.jsx)(t, { onClose: () => B() }),
-          }),
-          (0, ne.jsx)("div", {
-            className: qe.header,
-            children: (0, ne.jsx)(G, {
-              maxCategory: o,
-              category: n,
-              onShowTooltip: () => {
-                _(c.Viewed);
-              },
-              onHideTooltip: () => {
-                m({
-                  action: c.Viewed,
-                  item: D.SeniorityAwardsTooltip,
-                  parentScreen: H.RewardsScreen,
-                  timeLimit: 0.5,
-                });
-              },
-            }),
-          }),
-          "showHeader" !== b &&
-            (0, ne.jsx)(oe.Provider, {
-              value: I,
-              children: (0, ne.jsx)($e, {
-                machineState: y.value,
-                isFirstEnter: y.context.isFirstEnter,
-                onAnimationEnd: T,
-              }),
-            }),
-          ("showFooter" === b || "finished" === b) &&
-            (0, ne.jsx)("div", {
-              className: qe.footer,
-              children: (0, ne.jsx)($, {
-                moreReardsCount: E,
-                hasMoreRewards: N,
-                isShopAvailable: g,
-                onShowMoreClick: () => {
-                  V();
-                },
-                onAcceptClick: () => W(),
-              }),
-            }),
-        ],
-      })
-    );
   }),
-  Je = b(L);
-u(
-  new W()
-    .add(J)
-    .addWithProps(d, { soundsOverrides: Je })
-    .render((0, ne.jsx)(Ze, {})),
+  sa = l(B);
+h(
+  new d()
+    .add(ne)
+    .addWithProps(a, { soundsOverrides: sa })
+    .render((0, ie.jsx)(aa, {})),
 );

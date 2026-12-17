@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from sound_gui_manager import CommonSoundSpaceSettings
 from gui.sounds.filters import States, StatesGroup
 FIELD_POST_SOUND_SETTINGS = CommonSoundSpaceSettings(name=b'field_post', entranceStates={b'STATE_hangar_place': b'STATE_hangar_place_garage', 

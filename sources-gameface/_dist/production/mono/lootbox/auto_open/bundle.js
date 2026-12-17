@@ -1,39 +1,40 @@
 import { r as e } from "../chunks/rolldown-runtime.js";
 import {
-  At as a,
-  B as s,
-  C as l,
-  F as r,
-  H as c,
-  Ht as n,
+  C as a,
+  Dt as s,
+  Gt as l,
+  H as r,
   I as t,
-  K as o,
-  L as i,
-  M as m,
-  N as d,
+  Kt as c,
+  L as n,
+  M as o,
+  N as i,
+  P as m,
+  Pt as d,
   R as u,
   S as _,
-  St as b,
-  V as p,
-  Vt as w,
-  ft as h,
-  j as x,
-  lt as v,
-  tt as j,
-  wt as f,
-  x as N,
+  Tt as b,
+  U as p,
+  V as w,
+  nt as x,
+  pt as h,
+  q as j,
+  ut as v,
+  x as f,
+  z as N,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
 import { a as g, s as I } from "../chunks/utils.js";
-import { c as R, r as y, t as C } from "../chunks/resources.js";
+import { c as y, r as R, t as C } from "../chunks/resources.js";
 import { n as k, t as L } from "../chunks/getRewardImage.js";
 import { t as T } from "../chunks/scroll_with_lips.js";
 import { t as P } from "../chunks/loupe_button.js";
-n();
+import { t as z } from "../chunks/reward_label_text.js";
+c();
 var B = "Footer_877c593c",
-  z = e(h());
-function A({ children: e, className: a = "" }) {
-  return (0, z.jsx)("div", { className: w(B, a), children: e });
+  A = e(h());
+function D({ children: e, className: a = "" }) {
+  return (0, A.jsx)("div", { className: l(B, a), children: e });
 }
 var S = {
     images: {
@@ -50,18 +51,18 @@ var S = {
     },
   },
   V = { dynamicTexts: { rewardsPremiumDay: "common.rewards.premiumDay" } },
-  [D, H] = p()(
+  [H, M] = r()(
     ({ observableModel: e }) => {
-      const l = e.object().get().eventName,
-        r = { ...e.primitives(["boxesQuantity"]), rewardRows: e.arrayClone("rewardRows") },
-        c = s((e) => b(r.rewardRows.get(), e)),
-        n = s((e) => c(e)?.rewards.items),
-        t = s(() => y(S, l), { equals: a }),
-        o = s(() => C(V, l), { equals: a });
+      const a = e.object().get().eventName,
+        s = { ...e.primitives(["boxesQuantity"]), rewardRows: e.arrayClone("rewardRows") },
+        l = w((e) => b(s.rewardRows.get(), e)),
+        r = w((e) => l(e)?.rewards.items),
+        t = w(() => R(S, a), { equals: d }),
+        c = w(() => C(V, a), { equals: d });
       return {
-        ...r,
-        eventName: l,
-        computes: { resources: t, dynamicResources: o, getRewards: c, getRewardsList: n },
+        ...s,
+        eventName: a,
+        computes: { resources: t, dynamicResources: c, getRewards: l, getRewardsList: r },
       };
     },
     ({ externalModel: e }) => ({
@@ -69,36 +70,36 @@ var S = {
       showPreview: e.createCallback((e) => e, "onPreview"),
     }),
   ),
-  M = "Content_3cc327d5";
-var $ = "Header_bb6ea0e2",
+  $ = "Content_3cc327d5";
+var G = "Header_bb6ea0e2",
   O = "Header_label_301e7bba";
-var F = "Item_c5163bf";
-var G = "RewardRow_ca050985";
-function q({ className: e = "", children: a }) {
-  return (0, z.jsx)("div", { className: w(G, e), children: a });
+var q = "Item_c5163bf";
+var F = "RewardRow_ca050985";
+function X({ className: e = "", children: a }) {
+  return (0, A.jsx)("div", { className: l(F, e), children: a });
 }
-((q.Header = function ({ label: e, className: a = "" }) {
-  return (0, z.jsx)("div", {
-    className: w($, a),
-    children: (0, z.jsx)("div", { className: O, children: e }),
+((X.Header = function ({ label: e, className: a = "" }) {
+  return (0, A.jsx)("div", {
+    className: l(G, a),
+    children: (0, A.jsx)("div", { className: O, children: e }),
   });
 }),
-  (q.Content = function ({ children: e, className: a }) {
-    return (0, z.jsx)("div", { className: w(M, a), children: e });
+  (X.Content = function ({ children: e, className: a }) {
+    return (0, A.jsx)("div", { className: l($, a), children: e });
   }),
-  (q.Item = function ({ children: e, className: a = "" }) {
-    return (0, z.jsx)("div", { className: w(F, a), children: e });
+  (X.Item = function ({ children: e, className: a = "" }) {
+    return (0, A.jsx)("div", { className: l(q, a), children: e });
   }));
-var X = "Count_36ff5cb1";
-function K({ path: e, children: a, className: s = "" }) {
-  return (0, z.jsx)("div", { className: s, style: { backgroundImage: `url(${e})` }, children: a });
+var K = "Count_36ff5cb1";
+function Q({ path: e, children: a, className: s = "" }) {
+  return (0, A.jsx)("div", { className: s, style: { backgroundImage: `url(${e})` }, children: a });
 }
-var Q = "Image_e025628e",
+var U = "Image_e025628e",
   E = "Image_overlay_ed672d5e",
   J = "Image_overlay__normalize_2bfd2959",
-  U = "Image_iconCompensation_9f702d91",
-  W = x.Big;
-var Y = {
+  W = "Image_iconCompensation_9f702d91",
+  Y = o.Big;
+var Z = {
   label: "Label_25cbbcaf",
   label__credits: "Label_label__credits_c318c9f1",
   label__vehicles: "Label_label__vehicles_e3f8b3ce",
@@ -112,162 +113,169 @@ var Y = {
   accentGold: "Label_accentGold_5d5126e1",
   fadeIn: "Label_fadeIn_e3f8b3ce",
 };
-var Z = "Reward_e23f2c77",
-  ee = "Reward_wrapper_b54b4dc5";
-function ae({ reward: e, children: a }) {
+var ee = "Reward_e23f2c77",
+  ae = "Reward_wrapper_b54b4dc5";
+function se({ reward: e, children: a }) {
   const { tooltipId: s, tooltipContentId: l } = e;
-  return (0, z.jsx)("div", {
-    ...o({ contentId: Number(l), args: { tooltipId: s }, showDelay: 100 }),
-    className: Z,
-    children: (0, z.jsx)("div", { className: ee, children: a }),
+  return (0, A.jsx)("div", {
+    ...j({ contentId: Number(l), args: { tooltipId: s }, showDelay: 100 }),
+    className: ee,
+    children: (0, A.jsx)("div", { className: ae, children: a }),
   });
 }
-((ae.Image = function ({ reward: e, images: a, showPreview: s }) {
-  const { name: l, id: r, isCompensation: c, styleID: n, overlayType: t } = e,
-    o = (() => {
-      switch (l) {
-        case m.Vehicles:
-          return L({ ...e, id: 0, icon: "" }, W, c);
-        case m.PremiumPlus:
-          return L({ ...e, id: 0, icon: "premium_plus_universal" }, W);
+((se.Image = function ({ reward: e, images: a, showPreview: s }) {
+  const { name: r, id: t, isCompensation: c, styleID: n, overlayType: o } = e,
+    m = (() => {
+      switch (r) {
+        case i.Vehicles:
+          return L({ ...e, id: 0, icon: "" }, Y, c);
+        case i.PremiumPlus:
+          return L({ ...e, id: 0, icon: "premium_plus_universal" }, Y);
         default:
-          return L({ ...e, id: 0 }, W);
+          return L({ ...e, id: 0 }, Y);
       }
     })();
-  return (0, z.jsxs)(K, {
-    path: o,
-    className: Q,
+  return (0, A.jsxs)(Q, {
+    path: m,
+    className: U,
     children: [
-      c && (0, z.jsx)(K, { path: a.compensationIcon, className: U }),
-      t && (0, z.jsx)(K, { path: k(W, l, t), className: w(E, R.includes(l) && J) }),
+      c && (0, A.jsx)(Q, { path: a.compensationIcon, className: W }),
+      o && (0, A.jsx)(Q, { path: k(Y, r, o), className: l(E, y.includes(r) && J) }),
       g(e) &&
-        (0, z.jsx)(P, {
+        (0, A.jsx)(P, {
           icon: { img: a.previewIcon },
-          onClick: () => s({ bonusType: l, bonusId: r || "", styleID: n }),
+          onClick: () => s({ bonusType: r, bonusId: t || "", styleID: n }),
         }),
     ],
   });
 }),
-  (ae.Label = function ({ reward: e, premiumText: a }) {
-    const { name: s, compensation: l, isCompensation: r, value: c, vehicleShortName: n } = e,
-      t = _(s),
-      o = r ? l.label : e.label,
-      i = e.name === m.Customizations,
-      d = e.name === m.PremiumPlus,
-      u = e.name === m.TmanToken,
-      b = e.name !== m.Vehicles || r ? c || o : n || o,
-      p = i || d || u ? null : N(b, t);
-    return (0, z.jsxs)(z.Fragment, {
+  (se.Label = function ({ reward: e, premiumText: a }) {
+    const { name: s, compensation: r, isCompensation: t, value: c, vehicleShortName: n } = e,
+      o = _(s),
+      m = t ? r.label : e.label,
+      d = e.name === i.Customizations,
+      u = e.name === i.PremiumPlus,
+      b = e.name === i.TmanToken,
+      p = e.name !== i.Vehicles || t ? c || m : n || m,
+      w = d || u || b ? null : f(p, o);
+    return (0, A.jsxs)(A.Fragment, {
       children: [
-        p && (0, z.jsx)("div", { className: w(Y.label, Y[`label__${e.name}`]), children: p }),
-        i &&
-          (0, z.jsx)("div", { className: w(Y.label, Y.label__customizations), children: e.label }),
+        w &&
+          (0, A.jsx)("div", {
+            className: l(Z.label, Z[`label__${e.name}`]),
+            children: "string" == typeof w ? (0, A.jsx)(z, { text: w }) : w,
+          }),
         d &&
-          (0, z.jsxs)("div", {
-            className: w(Y.label, Y.label__premium),
-            children: [(0, z.jsx)("span", { className: Y.accentGold, children: e.value }), " ", a],
+          (0, A.jsx)("div", {
+            className: l(Z.label, Z.label__customizations),
+            children: (0, A.jsx)(z, { text: e.label }),
+          }),
+        u &&
+          (0, A.jsxs)("div", {
+            className: l(Z.label, Z.label__premium),
+            children: [(0, A.jsx)("span", { className: Z.accentGold, children: e.value }), " ", a],
           }),
       ],
     });
   }),
-  (ae.Count = function ({ text: e, count: a, classNames: s }) {
-    return (0, z.jsx)("div", {
-      className: w(X, s),
-      children: (0, z.jsx)(l, { text: e, params: { count: a }, upgradeLegacy: !0 }),
+  (se.Count = function ({ text: e, count: s, classNames: r }) {
+    return (0, A.jsx)("div", {
+      className: l(K, r),
+      children: (0, A.jsx)(a, { text: e, params: { count: s }, upgradeLegacy: !0 }),
     });
   }));
-var se = i(function ({ reward: e }) {
-    const { model: a, controls: s } = H(),
+var le = u(function ({ reward: e }) {
+    const { model: a, controls: s } = M(),
       { texts: l, images: r } = a.computes.resources(),
-      { dynamicTexts: c } = a.computes.dynamicResources(),
-      { count: n, value: t } = e;
-    return (0, z.jsxs)(ae, {
+      { dynamicTexts: t } = a.computes.dynamicResources(),
+      { count: c, value: n } = e;
+    return (0, A.jsxs)(se, {
       reward: e,
       children: [
-        (0, z.jsx)(ae.Image, {
+        (0, A.jsx)(se.Image, {
           reward: e,
           images: { compensationIcon: r.compensationIcon, previewIcon: r.previewIcon },
           showPreview: s.showPreview,
         }),
-        n > 1
-          ? (0, z.jsx)(ae.Count, { text: l.rewardsMultiplier, count: n })
-          : (0, z.jsx)(ae.Label, {
+        c > 1
+          ? (0, A.jsx)(se.Count, { text: l.rewardsMultiplier, count: c })
+          : (0, A.jsx)(se.Label, {
               reward: e,
-              premiumText: c.rewardsPremiumDay.plural("premiumDay", Number(t)),
+              premiumText: t.rewardsPremiumDay.plural("premiumDay", Number(n)),
             }),
       ],
     });
   }),
-  le = "RewardRow_f98d6058",
-  re = "RewardRow_header_e3184570",
+  re = "RewardRow_f98d6058",
+  te = "RewardRow_header_e3184570",
   ce = "RewardRow_content_9bd36497",
   ne = "RewardRow_base__small_eeac5b76",
-  te = "RewardRow_item_a2938aed";
-function oe({ row: e, isSmall: a }) {
-  const { label: s, rewards: l } = e;
-  return (0, z.jsxs)(q, {
-    className: w(le, a && ne),
+  oe = "RewardRow_item_a2938aed";
+function ie({ row: e, isSmall: a }) {
+  const { label: r, rewards: t } = e;
+  return (0, A.jsxs)(X, {
+    className: l(re, a && ne),
     children: [
-      (0, z.jsx)(q.Header, { label: s, className: re }),
-      (0, z.jsx)(q.Content, {
+      (0, A.jsx)(X.Header, { label: r, className: te }),
+      (0, A.jsx)(X.Content, {
         className: ce,
         children:
-          l &&
-          f(l.items, (e, a) =>
-            (0, z.jsx)(q.Item, { className: te, children: (0, z.jsx)(se, { reward: e }) }, a),
+          t &&
+          s(t.items, (e, a) =>
+            (0, A.jsx)(X.Item, { className: oe, children: (0, A.jsx)(le, { reward: e }) }, a),
           ),
       }),
     ],
   });
 }
-var ie = "Content_a7c73ed5",
-  me = "Content_scroll_9fcfd0ba",
-  de = "Content_scrollBar_32fb5c63",
-  ue = "Content_c61849db";
-var _e = i(function ({ className: e }) {
-    const { model: a } = H(),
-      { images: s } = a.computes.resources(),
-      l = a.rewardRows.get();
-    return (0, z.jsx)("div", {
-      className: w(ie, e),
-      children: (0, z.jsx)(T, {
-        classNames: { base: me, scrollBar: de },
-        lipImage: s.scrollLipTop,
-        children: (0, z.jsx)("div", {
-          className: ue,
-          children: f(l, (e, a) =>
-            (0, z.jsx)(oe, { row: e, isSmall: a === l.length - 1 }, `${e.label}_${a}`),
+var me = "Content_a7c73ed5",
+  de = "Content_scroll_9fcfd0ba",
+  ue = "Content_scrollBar_32fb5c63",
+  _e = "Content_c61849db";
+var be = u(function ({ className: e }) {
+    const { model: a } = M(),
+      { images: r } = a.computes.resources(),
+      t = a.rewardRows.get();
+    return (0, A.jsx)("div", {
+      className: l(me, e),
+      children: (0, A.jsx)(T, {
+        classNames: { base: de, scrollBar: ue },
+        lipImage: r.scrollLipTop,
+        children: (0, A.jsx)("div", {
+          className: _e,
+          children: s(t, (e, a) =>
+            (0, A.jsx)(ie, { row: e, isSmall: a === t.length - 1 }, `${e.label}_${a}`),
           ),
         }),
       }),
     });
   }),
-  be = "App_b494b37e",
-  pe = "App_closeButton_24dcdb0b",
-  we = "App_header_fcbfe4a9",
+  pe = "App_b494b37e",
+  we = "App_closeButton_24dcdb0b",
+  xe = "App_header_fcbfe4a9",
   he = "App_title_903814c5",
-  xe = "App_scrollArea_4a3767fe",
+  je = "App_scrollArea_4a3767fe",
   ve = "App_footer_36d816be";
-var je = i(function () {
-  const { model: e, controls: a } = H(),
+var fe = u(function () {
+  const { model: e, controls: a } = M(),
     { images: s, texts: l } = e.computes.resources(),
-    c = v({ buttonSize: t.medium }, { large: { buttonSize: t.large } });
+    r = v({ buttonSize: n.medium }, { large: { buttonSize: n.large } });
   return (
-    j(a.close),
-    (0, z.jsxs)("div", {
-      className: be,
+    x(a.close),
+    (0, A.jsxs)("div", {
+      className: pe,
       style: { backgroundImage: `url(${s.background})` },
       children: [
-        (0, z.jsx)(d, { className: pe, onClose: a.close }),
-        (0, z.jsx)("div", {
-          className: we,
-          children: (0, z.jsx)(I, { text: l.title, className: he }),
+        (0, A.jsx)(m, { className: we, onClose: a.close }),
+        (0, A.jsx)("div", {
+          className: xe,
+          children: (0, A.jsx)(I, { text: l.title, className: he }),
         }),
-        (0, z.jsx)(_e, { className: xe }),
-        (0, z.jsx)(A, {
+        (0, A.jsx)(be, { className: je }),
+        (0, A.jsx)(D, {
           className: ve,
-          children: (0, z.jsx)(r, {
-            size: c.buttonSize,
+          children: (0, A.jsx)(t, {
+            size: r.buttonSize,
             onClick: a.close,
             children: l.submitButtonText,
           }),
@@ -276,4 +284,4 @@ var je = i(function () {
     })
   );
 });
-u((0, z.jsx)(D, { children: (0, z.jsx)(c, { children: (0, z.jsx)(je, {}) }) }));
+N((0, A.jsx)(H, { children: (0, A.jsx)(p, { children: (0, A.jsx)(fe, {}) }) }));

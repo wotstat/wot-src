@@ -37,6 +37,9 @@ msgstr "The gun can fire continuously without the need for reload. Each shot gen
 msgid "abilities/common/description/rocketAcceleration"
 msgstr "Increase engine power and top speed for rapid movement across the battlefield. When activated, jet boosters reduce maneuverability and cannot be disabled manually."
 
+msgid "abilities/common/description/selfHPRecovery"
+msgstr "This vehicle can stop to perform field repairs, restoring HP and fixing damaged modules. During repairs, the vehicle cannot move, but can fire to defend against enemy attacks."
+
 msgid "abilities/common/description/shellParamsSwitcher"
 msgstr "The vehicle's gun has special devices that allow some shell parameters to be modified before firing. Parameters for different shells vary based on the selected mode, and each mode lets you quickly adapt to different combat situations."
 
@@ -85,11 +88,17 @@ msgstr "Rapid Mode"
 msgid "abilities/common/name/magazineGun"
 msgstr "Autoloader"
 
+msgid "abilities/common/name/menacingGaze"
+msgstr "Target Tracking Radar"
+
 msgid "abilities/common/name/overheatGun"
 msgstr "Thermal Overheat Control Autocannon"
 
 msgid "abilities/common/name/rocketAcceleration"
 msgstr "Jet Boosters"
+
+msgid "abilities/common/name/selfHPRecovery"
+msgstr "Emergency Repair System"
 
 msgid "abilities/common/name/shellParamsSwitcher"
 msgstr "Shell Calibration System"
@@ -111,6 +120,9 @@ msgstr "Salvo Fire Mode"
 
 msgid "abilities/common/shortDescription/combatThrottle"
 msgstr "Boosts maneuverability without harming gun handling."
+
+msgid "abilities/common/shortDescription/menacingGaze"
+msgstr "Mark an enemy vehicle to increase your shots' accuracy and damage."
 
 msgid "abilities/common/shortDescription/overheatGun"
 msgstr "The system allows for continuous fire without reload and controls how the gun generates heat when firing."
@@ -154,6 +166,12 @@ msgstr "Drawing on design experience from earlier models, this vehicle is specia
 msgid "abilities/special/description/lowChargeShot"
 msgstr "This vehicle's gun can fire early: single-charge shots, fired during reload, have reduced effectiveness, while regular full-charge shots fired after reloading have optimal ballistic parameters."
 
+msgid "abilities/special/description/menacingGaze"
+msgstr "Mark an enemy vehicle to gain tracking levels that increase your shots' accuracy and damage the longer you aim or fire at that vehicle. When you aim elsewhere, the effects are gradually lost until you aim at the marked vehicle again."
+
+msgid "abilities/special/description/mobilityRamming"
+msgstr "At full charge, can be activated to boost mobility and ramming protection, but reduce hull traverse speed. Charges passively and through hits on enemies. Causing enough frontal ramming damage while active reduces enemy mobility and reload speed."
+
 msgid "abilities/special/description/overheatGun"
 msgstr "The gun can fire continuously without the need for reload. Each shot generates heat: the higher its temperature, the more some of its parameters change. Continuous firing will cause the gun to overheat, preventing further firing until it cools down."
 
@@ -171,6 +189,12 @@ msgstr "The system accumulates a charge over time, with a higher charge granting
 
 msgid "abilities/special/description/rechargeableNitro"
 msgstr "Activate the Liquid Fuel Boosters at any time for a burst of speed when you need it most. The boosters heat up and must cool down before they can be reused, while exceeding the critical heat level will temporarily disable them completely."
+
+msgid "abilities/special/description/replaceableStacks"
+msgstr "?empty?"
+
+msgid "abilities/special/description/selfHPRecovery"
+msgstr "This vehicle can stop to perform field repairs, restoring HP and fixing damaged modules. During repairs, the vehicle cannot move, but can fire to defend against enemy attacks."
 
 msgid "abilities/special/description/shellCalibration"
 msgstr "When you hit a visible enemy vehicle with a shell, the fuze setter on the next shell is adjusted. If the initial shot penetrated enemy armor, the next shot's damage is increased. If it did not, the next shot's penetration is increased."
@@ -238,6 +262,12 @@ msgstr "Ramming Configuration"
 msgid "abilities/special/name/lowChargeShot"
 msgstr "Multi-Pack Charge System"
 
+msgid "abilities/special/name/menacingGaze"
+msgstr "Target Tracking Radar"
+
+msgid "abilities/special/name/mobilityRamming"
+msgstr "Impulse Compression Assist"
+
 msgid "abilities/special/name/overheatGun"
 msgstr "Thermal Overheat Control Autocannon"
 
@@ -255,6 +285,12 @@ msgstr "Induction Propellant Afterburner"
 
 msgid "abilities/special/name/rechargeableNitro"
 msgstr "Liquid Fuel Boosters"
+
+msgid "abilities/special/name/replaceableStacks"
+msgstr "?empty?"
+
+msgid "abilities/special/name/selfHPRecovery"
+msgstr "Emergency Repair System"
 
 msgid "abilities/special/name/shellCalibration"
 msgstr "Adjustable Fuze Setter"
@@ -322,6 +358,12 @@ msgstr "Increases ramming damage caused to enemy vehicles."
 msgid "abilities/special/shortDescription/lowChargeShot"
 msgstr "A special gun mechanic that allows for earlier firing at the cost of shot effectiveness."
 
+msgid "abilities/special/shortDescription/menacingGaze"
+msgstr "Mark an enemy vehicle to increase your shots' accuracy and damage."
+
+msgid "abilities/special/shortDescription/mobilityRamming"
+msgstr "Boosts mobility, reduces ramming damage taken, and worsens enemy mobility and reload speed."
+
 msgid "abilities/special/shortDescription/overheatGun"
 msgstr "The system allows for continuous fire without reload and controls how the gun generates heat when firing."
 
@@ -339,6 +381,12 @@ msgstr "The system charges to boost damage. The higher the charge, the greater t
 
 msgid "abilities/special/shortDescription/rechargeableNitro"
 msgstr "Boosters that can be activated at any time to provide a sharp burst of speed."
+
+msgid "abilities/special/shortDescription/replaceableStacks"
+msgstr "?empty?"
+
+msgid "abilities/special/shortDescription/selfHPRecovery"
+msgstr "This vehicle can stop for field repairs, restoring HP and fixing damaged modules."
 
 msgid "abilities/special/shortDescription/shellCalibration"
 msgstr "Hitting a visible enemy vehicle increases the next shell's damage or penetration."
@@ -373,11 +421,20 @@ msgstr "A special mechanic that boosts engine power, acceleration, and top speed
 msgid "characteristics/abilities/common/description/combatThrottle"
 msgstr "Activate the throttle for a temporary boost to engine power, speed, and maneuverability while maintaining reliable gun handling. This allows for agile, dynamic play without compromising combat effectiveness."
 
+msgid "characteristics/abilities/common/description/menacingGaze"
+msgstr "Mark an enemy vehicle to gain tracking levels that increase your shots' accuracy and damage the longer you aim or fire at that vehicle. When you aim elsewhere, the effects are gradually lost until you aim at the marked vehicle again."
+
 msgid "characteristics/abilities/common/description/overheatGun"
 msgstr "The gun can fire continuously without the need for reload. Each shot generates heat: the higher its temperature, the more some of its parameters change. Continuous firing will cause the gun to overheat, preventing further firing until it cools down."
 
 msgid "characteristics/abilities/common/description/shellParamsSwitcher"
 msgstr "The vehicle's gun has special devices that allow some shell parameters to be modified before firing. The loadout shows which parameters will be affected by switching between firing modes."
+
+msgid "characteristics/abilities/section_header/mobilityRamming/rammingEffect/description"
+msgstr "Cause at least {{icon}} {{@ class highlighted}}100 HP{{/}} of damage by ramming an enemy with the front of your vehicle to apply a ramming effect that reduces their mobility and reload speed."
+
+msgid "characteristics/abilities/section_header/mobilityRamming/rammingEffect/title"
+msgstr "Ramming Effect"
 
 msgid "characteristics/abilities/special/description/accuracyStacks"
 msgstr "Remaining stationary or moving below a certain speed allows your vehicle to calibrate its Analog Ballistic Computing Device and build accuracy levels, increasing the accuracy of your next shot. If you exceed the speed limit, your progress in building accuracy levels will be paused until you slow down. At the highest accuracy level, your vehicle gains decent gun stabilization, with reduced dispersion from movement or turret/hull rotation. The effect is removed upon firing."
@@ -415,6 +472,12 @@ msgstr "This vehicle is specially configured for ramming attacks, with a series 
 msgid "characteristics/abilities/special/description/lowChargeShot"
 msgstr "This vehicle's gun can fire early: single-charge shots, fired during reload, have reduced effectiveness, while regular full-charge shots fired after reloading have optimal ballistic parameters."
 
+msgid "characteristics/abilities/special/description/menacingGaze"
+msgstr "Mark an enemy vehicle to gain tracking levels that increase your shots' accuracy and damage the longer you aim or fire at that vehicle. When you aim elsewhere, the effects are gradually lost until you aim at the marked vehicle again."
+
+msgid "characteristics/abilities/special/description/mobilityRamming"
+msgstr "At full charge, this system can be activated for increased mobility and ramming damage protection, at the cost of hull traverse speed. It charges passively, as well as through both penetrating and non-penetrating hits on enemies. Ramming an enemy with your frontal armor while the system is active temporarily reduces their mobility and reload speed."
+
 msgid "characteristics/abilities/special/description/overheatGun"
 msgstr "The gun can fire continuously without the need for reload. Each shot generates heat: the higher its temperature, the more some of its parameters change. Continuous firing will cause the gun to overheat, preventing further firing until it cools down."
 
@@ -432,6 +495,9 @@ msgstr "Over time, the system automatically accumulates a charge, which is parti
 
 msgid "characteristics/abilities/special/description/rechargeableNitro"
 msgstr "The Liquid Fuel Boosters grant a burst of engine power, allowing you to gain a positional advantage on the battlefield—but limiting your vehicle's reverse and traverse speed. They can be toggled on or off at any time, except after reaching the reactivation limit. The boosters heat up while active and become unavailable until cooled down, meaning they cannot be used nonstop—while exceeding the critical heat level will temporarily disable them completely. Plan your moves carefully to avoid being caught off guard."
+
+msgid "characteristics/abilities/special/description/selfHPRecovery"
+msgstr "This vehicle can stop to perform field repairs, restoring HP and fixing damaged modules. During repairs, the vehicle cannot move, but can fire to defend against enemy attacks."
 
 msgid "characteristics/abilities/special/description/shellCalibration"
 msgstr "Upon hitting a visible enemy vehicle with a shell, the fuze setter on the next shell is adjusted. If the initial shot penetrated enemy armor, the next shot's damage is increased. If it did not, the next shot's penetration is increased."
@@ -568,6 +634,9 @@ msgstr "crew transfer without penalty"
 msgid "overview/benefits/premium/description/experience"
 msgstr "Combat Experience and Crew Experience"
 
+msgid "overview/benefits/premium/description/freeXpReserve"
+msgstr "can be earned for Currency Reserve"
+
 msgid "overview/benefits/premium/name/bonds"
 msgstr "Bonds"
 
@@ -580,6 +649,9 @@ msgstr "Free"
 msgid "overview/benefits/premium/name/experience"
 msgstr "More"
 
+msgid "overview/benefits/premium/name/freeXpReserve"
+msgstr "Free Experience"
+
 msgid "overview/benefits/special/name/bonds"
 msgstr "Earn bonds"
 
@@ -591,6 +663,9 @@ msgstr "Free transfer"
 
 msgid "overview/benefits/special/name/experience"
 msgstr "More experience"
+
+msgid "overview/benefits/special/name/freeXpReserve"
+msgstr "Free Experience"
 
 msgid "overview/benefits/special/name/repairKit"
 msgstr "Free Repair Kit"

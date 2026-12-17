@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import nations
 from PlayerEvents import g_playerEvents
 from frameworks.wulf import ViewFlags, ViewSettings
@@ -40,7 +41,7 @@ class BarracksView(BaseTankmanListView):
     specialSounds = dependency.descriptor(ISpecialSoundCtrl)
     eventsCache = dependency.descriptor(IEventsCache)
     crewController = dependency.descriptor(ICrewController)
-    __slots__ = (b'__dataProviders', b'__filterState', b'__hasFilters', b'__filterPanelWidget', b'__berthPrice', b'__berthsInPack', b'__defaultBerthPrice', b'__tankmenStatsCache', b'__recruitsForVisit')
+    __slots__ = (b'__dataProviders', b'__filterState', b'__hasFilters', b'__filterPanelWidget', b'__berthPrice', b'__berthsInPack', b'__defaultBerthPrice', b'__tankmenStatsCache', b'__recruitsForVisit', b'__newRecruitsCount')
 
     def __init__(self, layoutID=R.views.lobby.crew.BarracksView(), *args, **kwargs):
         settings = ViewSettings(layoutID, flags=ViewFlags.LOBBY_SUB_VIEW, model=BarracksViewModel(), args=args, kwargs=kwargs)
@@ -49,6 +50,7 @@ class BarracksView(BaseTankmanListView):
         self.__berthPrice, self.__berthsInPack = self.itemsCache.items.shop.getTankmanBerthPrice(berths)
         self.__defaultBerthPrice, _ = self.itemsCache.items.shop.defaults.getTankmanBerthPrice(berths)
         self.__refreshRecruitsForVisit()
+        self.__newRecruitsCount = 0
         self.__hasFilters = location == BARRACKS_CONSTANTS.LOCATION_FILTER_NOT_RECRUITED
         self.__filterState = FilterState(initialState={(FilterState.GROUPS.TANKMANKIND.value): (TankmanKind.RECRUIT.value if self.__hasFilters else TankmanKind.TANKMAN.value)}, persistor=Persistor(storageKey=b'barracks', persistentGroups=[
          FilterState.GROUPS.TANKMANKIND.value], ignoreDefault=True))
@@ -185,7 +187,7 @@ class BarracksView(BaseTankmanListView):
 
     def _fillTankmanCard(self, cardsList, tankman):
         tm = TankmanModel()
-        setTankmanModel(tm, tankman, tmanNativeVeh=self.itemsCache.items.getItemByCD(tankman.vehicleNativeDescr.type.compactDescr), tmanVeh=self.itemsCache.items.getVehicle(tankman.vehicleInvID))
+        setTankmanModel(tm, tankman, tmanNativeVeh=self.itemsCache.items.getItemByCD(tankman.vehicleNativeVehType.compactDescr), tmanVeh=self.itemsCache.items.getVehicle(tankman.vehicleInvID))
         setTmanSkillsModel(tm.skills, tankman, fillBonusSkills=False)
         tm.setNation(nations.NAMES[tankman.nationID])
         tm.setHasVoiceover(False)
@@ -284,7 +286,8 @@ class BarracksView(BaseTankmanListView):
             if len(cardsList) > slotIdx:
                 cardsList[slotIdx].setIsNew(False)
                 cardsList.invalidate()
-        self.__filterPanelWidget.updateFilterToggleCounter(TankmanKind.RECRUIT.value, recruit_helper.getNewRecruitsCounter())
+        self.__newRecruitsCount = max(self.__newRecruitsCount - 1, 0)
+        self.__filterPanelWidget.updateFilterToggleCounter(TankmanKind.RECRUIT.value, self.__newRecruitsCount)
         return
 
     @args2params(int)
@@ -324,6 +327,7 @@ class BarracksView(BaseTankmanListView):
             tx.setItemsOffset(self._itemsOffset)
             self.__filterPanelWidget.applyStateToModel()
             newRecruitCount = self._recruitsProvider.newItemsCount
+            self.__newRecruitsCount = newRecruitCount
             if newRecruitCount:
                 self.__refreshRecruitsForVisit()
                 self.__filterPanelWidget.updateFilterToggleCounter(TankmanKind.RECRUIT.value, newRecruitCount)

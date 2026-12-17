@@ -1,73 +1,73 @@
 import { r as e } from "../../chunks/rolldown-runtime.js";
 import {
   At as s,
-  J as a,
+  K as a,
   Mt as t,
   Nt as r,
-  R as n,
+  Q as n,
   St as o,
-  Z as p,
-  n as l,
-  r as c,
-  ut as i,
+  V as p,
+  mt as l,
+  n as c,
+  r as i,
+  tt as m,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
-import { t as m } from "../../chunks/vendor.js";
 import { t as d } from "../../chunks/breed.js";
-import { t as u } from "../../chunks/warning_icon.js";
+import { t as _ } from "../../chunks/warning_icon.js";
 t();
-var [_, j] = p()(({ observableModel: e }) => ({ root: e.object() }), o),
+var [u, j] = m()(({ observableModel: e }) => ({ root: e.object() }), o),
   x = "Bonus_de50af4c",
   N = "Bonus_title_83ec6411",
   h = "Bonus_row_99659264",
-  v = "Bonus_value_70b996b5",
-  b = "Bonus_accentText_83ec6411",
-  g = "Bonus_counter_646ae1fb",
-  y = i(),
+  b = "Bonus_value_70b996b5",
+  v = "Bonus_accentText_83ec6411",
+  y = "Bonus_counter_646ae1fb",
+  g = e(l(), 1),
   f = r.resolve("strings"),
-  A = m(function () {
+  A = a(function () {
     const { model: e } = j(),
       { bonusName: s, bonusValue: a, totalBattleCount: t, currentBattleCount: r } = e.root.get(),
-      o = r <= 0;
-    return (0, y.jsxs)("div", {
+      n = r <= 0;
+    return (0, g.jsxs)("div", {
       className: x,
       children: [
-        (0, y.jsx)("div", {
+        (0, g.jsx)("div", {
           className: N,
           children: f.readOrEmpty("pet_system.petStorageTooltip.bonus.title"),
         }),
-        (0, y.jsxs)("div", {
+        (0, g.jsxs)("div", {
           className: h,
           children: [
-            (0, y.jsx)("div", {
-              className: v,
-              children: (0, y.jsx)(c, {
+            (0, g.jsx)("div", {
+              className: b,
+              children: (0, g.jsx)(i, {
                 type: s,
-                className: b,
+                className: v,
                 reverse: !0,
-                children: (0, y.jsx)(n, {
+                children: (0, g.jsx)(p, {
                   path: "pet_system.plusPercentValue",
                   params: { value: a },
                 }),
               }),
             }),
-            (0, y.jsx)(n, {
+            (0, g.jsx)(p, {
               path: "pet_system.petStorageTooltip.bonus.currentBonus",
-              params: { value: f.readOrEmpty(`quests.bonusName.${s}`) },
+              params: { value: f.readOrEmpty(`pet_system.bonus.${s}.title`) },
             }),
           ],
         }),
-        (0, y.jsxs)("div", {
+        (0, g.jsxs)("div", {
           className: h,
           children: [
-            (0, y.jsx)("div", {
-              className: v,
-              children: (0, y.jsxs)("div", {
-                className: g,
-                children: [(0, y.jsx)("div", { className: b, children: r }), "/", t],
+            (0, g.jsx)("div", {
+              className: b,
+              children: (0, g.jsxs)("div", {
+                className: y,
+                children: [(0, g.jsx)("div", { className: v, children: r }), "/", t],
               }),
             }),
-            f.readOrEmpty("pet_system.petStorageTooltip.bonus." + (o ? "caption" : "inProgress")),
+            f.readOrEmpty("pet_system.petStorageTooltip.bonus." + (n ? "caption" : "inProgress")),
           ],
         }),
       ],
@@ -77,11 +77,11 @@ var [_, j] = p()(({ observableModel: e }) => ({ root: e.object() }), o),
   T = "Warning_warningIcon_c547ee9d",
   k = "Warning_warningText_aecebe45";
 function w({ className: e }) {
-  return (0, y.jsxs)("div", {
+  return (0, g.jsxs)("div", {
     className: s(B, e),
     children: [
-      (0, y.jsx)(u, { className: T }),
-      (0, y.jsx)(n, {
+      (0, g.jsx)(_, { className: T }),
+      (0, g.jsx)(p, {
         className: k,
         path: "pet_system.petStorageTooltip.warning.unsuitableMode",
         split: !0,
@@ -96,46 +96,46 @@ var E = "App_2f55a205",
   M = "App_name_1d781831",
   I = "App_breed_26f2e2f7",
   D = "App_content_7860a5c0",
-  W = "App_warning_141659eb",
-  C = r.resolve("strings"),
-  P = r.resolve("images"),
-  V = m(function () {
+  V = "App_warning_141659eb",
+  W = r.resolve("strings"),
+  C = r.resolve("images"),
+  P = a(function () {
     const { model: e } = j(),
-      { petNameID: s, petType: a, breedName: t, petID: r, isUnsuitableMode: o } = e.root.get();
-    return (0, y.jsx)(l, {
-      children: (0, y.jsx)(l.Decorator, {
+      { petNameID: s, petType: a, breedName: t, petID: r, isUnsuitableMode: n } = e.root.get();
+    return (0, g.jsx)(c, {
+      children: (0, g.jsx)(c.Decorator, {
         className: E,
-        children: (0, y.jsxs)("div", {
+        children: (0, g.jsxs)("div", {
           className: O,
           children: [
-            (0, y.jsxs)("div", {
+            (0, g.jsxs)("div", {
               className: S,
               children: [
-                (0, y.jsx)("div", {
+                (0, g.jsx)("div", {
                   className: $,
                   style: {
-                    backgroundImage: `url(${P.readOrEmpty(`petSystem.pets.x96x96.pet_${r}`)})`,
+                    backgroundImage: `url(${C.readOrEmpty(`petSystem.pets.x96x96.pet_${r}`)})`,
                   },
                 }),
-                (0, y.jsx)(n, {
+                (0, g.jsx)(p, {
                   className: M,
                   path: "pet_system.petHouseMarker.pet",
-                  params: { petName: C.readOrEmpty(`pet_names.petName_${s}`) },
+                  params: { petName: W.readOrEmpty(`pet_names.petName_${s}`) },
                 }),
-                (0, y.jsx)("div", {
+                (0, g.jsx)("div", {
                   className: I,
-                  children: (0, y.jsx)(d, {
-                    petType: C.readOrEmpty(`pet_system.petType.${a}`),
-                    breedName: C.readOrEmpty(`pet_system.breedName.${t}`),
+                  children: (0, g.jsx)(d, {
+                    petType: W.readOrEmpty(`pet_system.petType.${a}`),
+                    breedName: W.readOrEmpty(`pet_system.breedName.${t}`),
                   }),
                 }),
               ],
             }),
-            (0, y.jsx)("div", { className: D, children: (0, y.jsx)(A, {}) }),
-            o && (0, y.jsx)(w, { className: W }),
+            (0, g.jsx)("div", { className: D, children: (0, g.jsx)(A, {}) }),
+            n && (0, g.jsx)(w, { className: V }),
           ],
         }),
       }),
     });
   });
-a((0, y.jsx)(_, { children: (0, y.jsx)(V, {}) }));
+n((0, g.jsx)(u, { children: (0, g.jsx)(P, {}) }));

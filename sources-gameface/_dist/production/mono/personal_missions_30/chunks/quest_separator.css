@@ -1,0 +1,21 @@
+/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable selector-no-qualifying-type */
+/* stylelint-disable selector-no-qualifying-type */
+.QuestSeparator_43fba5a4 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.QuestSeparator_dots_e1abf39e,
+.QuestSeparator_arrow_9ef069fe {
+  transform: rotate(180deg);
+}
+
+.QuestSeparator_text_a5a5c2eb {
+  font-size: 18rem;
+  font-weight: 700;
+  line-height: 1.3em;
+  color: var(--color-currency-free-experience);
+  font-weight: 600;
+}

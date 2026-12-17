@@ -14,11 +14,11 @@ class BattleInfoModel(ViewModel):
         self._setString(0, value)
         return
 
-    def getStartDate(self):
-        return self._getString(1)
+    def getBattleStartTime(self):
+        return self._getNumber(1)
 
-    def setStartDate(self, value):
-        self._setString(1, value)
+    def setBattleStartTime(self, value):
+        self._setNumber(1, value)
         return
 
     def getDuration(self):
@@ -31,6 +31,6 @@ class BattleInfoModel(ViewModel):
     def _initialize(self):
         super(BattleInfoModel, self)._initialize()
         self._addStringProperty(b'mapName', b'')
-        self._addStringProperty(b'startDate', b'')
+        self._addNumberProperty(b'battleStartTime', 0)
         self._addStringProperty(b'duration', b'')
         return

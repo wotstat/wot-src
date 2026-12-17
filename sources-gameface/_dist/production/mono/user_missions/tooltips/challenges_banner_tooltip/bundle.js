@@ -1,33 +1,41 @@
 import { r as e } from "../../chunks/rolldown-runtime.js";
 import {
   A as s,
-  En as a,
-  Jt as r,
-  Kt as i,
-  N as t,
-  Nn as n,
-  P as l,
-  St as c,
-  T as d,
-  _t as o,
-  an as m,
-  cn as _,
-  ct as u,
-  j as g,
-  k as x,
-  ln as j,
-  qt as h,
-  vt as v,
-  yt as p,
+  Ct as a,
+  Dn as t,
+  Jt as i,
+  N as r,
+  P as n,
+  Pn as l,
+  T as c,
+  Yt as o,
+  bt as d,
+  j as m,
+  k as _,
+  ln as u,
+  on as g,
+  ot as x,
+  qt as j,
+  un as h,
+  vt as p,
+  yt as v,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
-/* empty css                 */ import { t as b } from "../../chunks/utils.js";
-import { i as f, t as N } from "../../chunks/get_reward_image.js";
-var w = ["gold", "credits", "freeXP", "crystal", "equipCoin", "bptaler"],
-  [y, I] = c()(
+/* empty css                 */ import {
+  n as b,
+  r as f,
+  t as N,
+} from "../../chunks/challenge_asset.js";
+import { t as w } from "../../chunks/utils.js";
+import { i as y, t as I } from "../../chunks/get_reward_image.js";
+import { t as k } from "../../chunks/condition_separator.js";
+var C = ["gold", "credits", "freeXP", "crystal", "equipCoin", "bptaler"],
+  [L, $] = a()(
     ({ observableModel: e }) => ({
       root: e.object(),
       ...e.primitives([
+        "challengeID",
+        "isActive",
         "time",
         "challengeName",
         "completedMissions",
@@ -37,43 +45,39 @@ var w = ["gold", "credits", "freeXP", "crystal", "equipCoin", "bptaler"],
       bonuses: e.array("mission.bonuses"),
       conditions: e.object("mission.postBattleCondition"),
     }),
-    j,
+    h,
   ),
-  L = "Default_img_81672d94",
-  k = "Default_header_314adb08",
-  C = "Default_description_e8e99be8",
+  D = "Default_img_81672d94",
+  E = "Default_header_314adb08",
+  M = "Default_description_e8e99be8",
   O = "Default_separator_4490ce49",
-  $ = "Default_timerStatus_b2f607e",
-  E = e(h(), 1),
-  M = n.resolve("strings"),
-  B = "hangar_event_banners.event.ChallengeEventBanner.tooltip",
-  H = o(function () {
-    const { model: e } = I(),
-      s = e.time.get();
-    return (0, E.jsxs)(E.Fragment, {
+  H = "Default_timerStatus_b2f607e",
+  T = e(i(), 1),
+  B = l.resolve("strings"),
+  P = "hangar_event_banners.event.ChallengeEventBanner.tooltip",
+  z = p(function () {
+    const { model: e } = $(),
+      s = e.time.get(),
+      a = b(N.tooltipBackground, e.challengeID.get());
+    return (0, T.jsxs)(T.Fragment, {
       children: [
-        (0, E.jsx)("div", {
-          className: L,
-          style: {
-            backgroundImage: `url(${R.images.gui.maps.icons.tooltip.challengesBannerBg()})`,
-          },
+        (0, T.jsx)("div", { className: D, style: { backgroundImage: `url(${a})` } }),
+        (0, T.jsx)("div", {
+          className: E,
+          children: (0, T.jsx)(x, { text: B.readOrEmpty(`${P}.title`) }),
         }),
-        (0, E.jsx)("div", {
-          className: k,
-          children: (0, E.jsx)(u, { text: M.readOrEmpty(`${B}.title`) }),
-        }),
-        (0, E.jsx)("div", {
-          className: C,
-          children: (0, E.jsx)(u, { text: M.readOrEmpty(`${B}.description`) }),
+        (0, T.jsx)("div", {
+          className: M,
+          children: (0, T.jsx)(x, { text: B.readOrEmpty(`${P}.description`) }),
         }),
         s > 0 &&
-          (0, E.jsxs)(E.Fragment, {
+          (0, T.jsxs)(T.Fragment, {
             children: [
-              (0, E.jsx)("div", { className: O }),
-              (0, E.jsx)(u, {
-                text: M.readOrEmpty(`${B}.timer.text`),
-                params: { timer: (0, E.jsx)(g, { size: t.x24x24, type: l.accent, start: s }, s) },
-                className: $,
+              (0, T.jsx)("div", { className: O }),
+              (0, T.jsx)(x, {
+                text: B.readOrEmpty(`${P}.timer.text`),
+                params: { timer: (0, T.jsx)(m, { size: r.x24x24, type: n.accent, start: s }, s) },
+                className: H,
                 upgradeLegacy: !0,
               }),
             ],
@@ -81,53 +85,54 @@ var w = ["gold", "credits", "freeXP", "crystal", "equipCoin", "bptaler"],
       ],
     });
   }),
-  D = "Header_3d842ff",
-  T = "Header_title_a2935114",
-  z = "Header_info_e7e5cf7c",
-  P = "Header_progress_2c5b28cb",
-  S = "Header_accent_78fe2ee9",
-  X = "Header_divider_e9b65048",
-  A = "Header_shields_ae11a84e",
-  F = "Header_shieldsCount_eb5f7f96",
-  q = "Header_shieldIcon_155019e1",
-  K = n.resolve("strings"),
-  J = o(function () {
-    const { model: e } = I(),
+  A = "Header_3d842ff",
+  X = "Header_title_a2935114",
+  F = "Header_info_e7e5cf7c",
+  q = "Header_progress_2c5b28cb",
+  K = "Header_accent_78fe2ee9",
+  S = "Header_divider_e9b65048",
+  J = "Header_shields_ae11a84e",
+  Y = "Header_shieldsCount_eb5f7f96",
+  G = "Header_shieldIcon_78471502",
+  Q = l.resolve("strings"),
+  U = p(function () {
+    const { model: e } = $(),
       s = e.challengeName.get(),
       a = e.completedMissions.get(),
-      r = e.totalMissions.get(),
-      i = e.remainingAttempts.get();
-    return (0, E.jsxs)("div", {
-      className: D,
+      t = e.totalMissions.get(),
+      i = e.remainingAttempts.get(),
+      r = f(e.challengeID.get(), "active", 24);
+    return (0, T.jsxs)("div", {
+      className: A,
       children: [
-        (0, E.jsx)("div", {
-          className: T,
-          children: (0, E.jsx)(u, {
-            text: K.readOrEmpty(
+        (0, T.jsx)("div", {
+          className: X,
+          children: (0, T.jsx)(x, {
+            text: Q.readOrEmpty(
               "user_missions.challenge_missions.entrypoint.tooltip.challengeTitle",
             ),
             params: { challengeName: s },
           }),
         }),
-        (0, E.jsxs)("div", {
-          className: z,
+        (0, T.jsxs)("div", {
+          className: F,
           children: [
-            (0, E.jsx)("div", {
-              className: P,
-              children: (0, E.jsx)(u, {
-                text: K.readOrEmpty("user_missions.hub.challenge_missions.missionsCount"),
+            (0, T.jsx)("div", {
+              className: q,
+              children: (0, T.jsx)(x, {
+                text: Q.readOrEmpty("user_missions.hub.challenge_missions.missionsCount"),
                 params: {
-                  currentMissions: (0, E.jsx)("span", { className: S, children: a }),
-                  totalMissions: r,
+                  currentMissions: (0, T.jsx)("span", { className: K, children: a }),
+                  totalMissions: t,
                 },
               }),
             }),
-            (0, E.jsx)("div", { className: X }),
-            (0, E.jsxs)("div", {
-              className: A,
+            (0, T.jsx)("div", { className: S }),
+            (0, T.jsxs)("div", {
+              className: J,
               children: [
-                (0, E.jsx)("span", { className: F, children: i }),
-                (0, E.jsx)("div", { className: q }),
+                (0, T.jsx)("span", { className: Y, children: i }),
+                (0, T.jsx)("div", { className: G, style: r }),
               ],
             }),
           ],
@@ -135,98 +140,86 @@ var w = ["gold", "credits", "freeXP", "crystal", "equipCoin", "bptaler"],
       ],
     });
   }),
-  G = "ConditionItem_a08966eb",
-  Q = "ConditionItem_icon_3b7a4890",
-  U = "ConditionItem_conditionBg_e5e2cf8e",
-  V = "ConditionItem_text_5a72400a",
-  W = "ConditionItem_description_a047788c",
-  Y = n.resolve("images"),
-  Z = ({ condition: e }) => {
+  V = "ConditionItem_a08966eb",
+  W = "ConditionItem_icon_3b7a4890",
+  Z = "ConditionItem_conditionBg_e5e2cf8e",
+  ee = "ConditionItem_text_5a72400a",
+  se = "ConditionItem_description_a047788c",
+  ae = l.resolve("images"),
+  te = ({ condition: e }) => {
     const { iconKey: s, descrData: a } = e,
-      { breakpoint: t } = i(),
-      n = t.weight >= r.large.weight ? 4 : 3,
-      l = `userMissions.challenges.missionIcons.c_80.${s}`,
-      c =
-        Y.readOrEmpty(l, "silent") ||
-        Y.readOrEmpty("userMissions.challenges.missionIcons.c_80.folder");
-    return (0, E.jsxs)("div", {
-      className: G,
+      { breakpoint: t } = j(),
+      i = t.weight >= o.large.weight ? 4 : 3,
+      r = `userMissions.challenges.missionIcons.c_80.${s}`,
+      n =
+        ae.readOrEmpty(r, "silent") ||
+        ae.readOrEmpty("userMissions.challenges.missionIcons.c_80.folder");
+    return (0, T.jsxs)("div", {
+      className: V,
       children: [
-        (0, E.jsx)("div", {
-          className: Q,
-          children: (0, E.jsx)("div", { className: U, style: { backgroundImage: `url(${c})` } }),
+        (0, T.jsx)("div", {
+          className: W,
+          children: (0, T.jsx)("div", { className: Z, style: { backgroundImage: `url(${n})` } }),
         }),
-        (0, E.jsx)("div", {
-          className: V,
-          children: (0, E.jsx)(x, { text: `${a}`, lines: n, className: W }),
+        (0, T.jsx)("div", {
+          className: ee,
+          children: (0, T.jsx)(_, { text: `${a}`, lines: i, className: se }),
         }),
       ],
     });
   },
-  ee = "OrSeparator_b6b48c7a",
-  se = "OrSeparator_arrow_4d71dcce",
-  ae = "OrSeparator_arrow__rotate_1d0c168d",
-  re = n.resolve("strings"),
-  ie = () =>
-    (0, E.jsxs)("div", {
-      className: ee,
-      children: [
-        (0, E.jsx)("div", { className: a(se, ae) }),
-        (0, E.jsx)("span", {
-          children: re.readOrEmpty("user_missions.hub.challenge_missions.card.or"),
-        }),
-        (0, E.jsx)("div", { className: se }),
-      ],
-    }),
-  te = "ConditionsList_ee6c89f3",
-  ne = "ConditionsList_condition_726a545",
-  le = o(function () {
-    const { model: e } = I(),
+  ie = "ConditionsList_ee6c89f3",
+  re = "ConditionsList_condition_726a545",
+  ne = p(function () {
+    const { model: e } = $(),
       s = e.conditions.get();
-    return (0, E.jsx)("div", {
-      className: te,
-      children: m(s.items, (e, s, a) =>
-        (0, E.jsxs)(
+    return (0, T.jsx)("div", {
+      className: ie,
+      children: g(s.items, (e, a, t) =>
+        (0, T.jsxs)(
           "div",
           {
-            className: ne,
-            children: [(0, E.jsx)(Z, { condition: e }), s < a.length - 1 && (0, E.jsx)(ie, {})],
+            className: re,
+            children: [
+              (0, T.jsx)(te, { condition: e }),
+              a < t.length - 1 && (0, T.jsx)(k, { type: s.conditionType, isTooltip: !0 }),
+            ],
           },
-          e.iconKey || s,
+          e.iconKey || a,
         ),
       ),
     });
   }),
-  ce = "customization";
-var de = "Overlay_7ff640ef",
-  oe = n.resolve("images");
-function me({ size: e, special: s, className: r }) {
-  return (0, E.jsx)("div", {
-    className: a(de, r),
-    style: { backgroundImage: `url(${oe.readOrEmpty(`quests.bonuses.${e}.${d(s)}_overlay`)})` },
+  le = "customization";
+var ce = "Overlay_7ff640ef",
+  oe = l.resolve("images");
+function de({ size: e, special: s, className: a }) {
+  return (0, T.jsx)("div", {
+    className: t(ce, a),
+    style: { backgroundImage: `url(${oe.readOrEmpty(`quests.bonuses.${e}.${c(s)}_overlay`)})` },
   });
 }
-var _e = "RewardImage_98da984",
-  ue = "RewardImage_count_971e488d";
-function ge({ showCounter: e, count: s, image: r, className: i = "" }) {
-  return (0, E.jsx)("div", {
-    className: a(_e, i),
-    style: { backgroundImage: `url(${r})` },
+var me = "RewardImage_98da984",
+  _e = "RewardImage_count_971e488d";
+function ue({ showCounter: e, count: s, image: a, className: i = "" }) {
+  return (0, T.jsx)("div", {
+    className: t(me, i),
+    style: { backgroundImage: `url(${a})` },
     children:
       e &&
-      (0, E.jsx)(u, {
+      (0, T.jsx)(x, {
         text: R.strings.user_missions.hub.challenge_missions.reward.multi(),
-        className: ue,
+        className: _e,
         params: { count: s },
       }),
   });
 }
-var xe = "RewardName_text_79eb0561";
-function je({ reward: e, className: s = "" }) {
-  const { label: r } = e;
-  return (0, E.jsx)(u, { className: a(xe, s), text: b(r), upgradeLegacy: !0 });
+var ge = "RewardName_text_79eb0561";
+function xe({ reward: e, className: s = "" }) {
+  const { label: a } = e;
+  return (0, T.jsx)(x, { className: t(ge, s), text: w(a), upgradeLegacy: !0 });
 }
-var he = {
+var je = {
     base: "RewardsList_397c9761",
     divider: "RewardsList_divider_78e650ae",
     rewardsContainer: "RewardsList_rewardsContainer_aebf6314",
@@ -241,44 +234,44 @@ var he = {
     label__crystal: "RewardsList_label__crystal_ad6e788d",
     label__tankXP: "RewardsList_label__tankXP_2ee96a57",
   },
-  ve = o(function () {
-    const { model: e } = I(),
+  he = p(function () {
+    const { model: e } = $(),
       s = e.bonuses.get(),
-      r = _(s),
+      a = u(s),
       i = (function (e) {
-        const s = e.filter((e) => e.name === ce),
-          a = e.filter((e) => e.name !== ce),
-          r = [];
-        return (s.length > 0 && s[0] && r.push(s[0]), r.push(...a), r.slice(0, 5));
-      })(r);
-    return (0, E.jsxs)("div", {
-      className: he.base,
+        const s = e.filter((e) => e.name === le),
+          a = e.filter((e) => e.name !== le),
+          t = [];
+        return (s.length > 0 && s[0] && t.push(s[0]), t.push(...a), t.slice(0, 5));
+      })(a);
+    return (0, T.jsxs)("div", {
+      className: je.base,
       children: [
-        (0, E.jsx)("div", { className: he.divider }),
-        (0, E.jsx)("div", {
-          className: he.rewardsContainer,
+        (0, T.jsx)("div", { className: je.divider }),
+        (0, T.jsx)("div", {
+          className: je.rewardsContainer,
           children: i.map((e, s) => {
-            const i = w.includes(e.name ?? ""),
-              t = (function (e, s) {
-                const a = s.filter((e) => e.name === ce).length;
+            const i = C.includes(e.name ?? ""),
+              r = (function (e, s) {
+                const a = s.filter((e) => e.name === le).length;
                 return "customization" === e.name && a > 1 ? a : (e.count ?? 0);
-              })(e, r),
-              n = t > 1 && !i,
+              })(e, a),
+              n = r > 1 && !i,
               l = e.overlayType;
-            return (0, E.jsxs)(
+            return (0, T.jsxs)(
               "div",
               {
-                className: he.reward,
+                className: je.reward,
                 children: [
-                  (0, E.jsx)(ge, {
+                  (0, T.jsx)(ue, {
                     showCounter: n,
-                    count: t,
-                    image: f(e, N.Big),
-                    className: a(he.rewardImage, n && he.rewardImage__counter),
+                    count: r,
+                    image: y(e, I.Big),
+                    className: t(je.rewardImage, n && je.rewardImage__counter),
                   }),
-                  l && (0, E.jsx)(me, { special: l, size: N.Small, className: he.overlay }),
+                  l && (0, T.jsx)(de, { special: l, size: I.Small, className: je.overlay }),
                   i &&
-                    (0, E.jsx)(je, { reward: e, className: a(he.label, he[`label__${e.name}`]) }),
+                    (0, T.jsx)(xe, { reward: e, className: t(je.label, je[`label__${e.name}`]) }),
                 ],
               },
               `${e.id}__${s}`,
@@ -289,51 +282,51 @@ var he = {
     });
   }),
   pe = "Mission_1a8e8c9";
-function be() {
-  return (0, E.jsxs)("div", { className: pe, children: [(0, E.jsx)(le, {}), (0, E.jsx)(ve, {})] });
+function ve() {
+  return (0, T.jsxs)("div", { className: pe, children: [(0, T.jsx)(ne, {}), (0, T.jsx)(he, {})] });
 }
-var fe = "TimerBlock_divider_c31a7a65",
-  Ne = "TimerBlock_fbeff754",
-  we = "TimerBlock_timerText_66570163",
-  ye = n.resolve("strings"),
-  Ie = o(function () {
-    const { model: e } = I(),
+var be = "TimerBlock_divider_c31a7a65",
+  fe = "TimerBlock_fbeff754",
+  Ne = "TimerBlock_timerText_66570163",
+  we = l.resolve("strings"),
+  ye = p(function () {
+    const { model: e } = $(),
       s = e.time.get();
-    return (0, E.jsxs)(E.Fragment, {
+    return (0, T.jsxs)(T.Fragment, {
       children: [
-        (0, E.jsx)("div", { className: fe }),
-        (0, E.jsx)("div", {
-          className: Ne,
-          children: (0, E.jsx)(u, {
-            text: ye.readOrEmpty("user_missions.hub.challenge_missions.header.timer.text"),
-            params: { timer: (0, E.jsx)(g, { size: t.x24x24, type: l.accent, start: s }, s) },
-            className: we,
+        (0, T.jsx)("div", { className: be }),
+        (0, T.jsx)("div", {
+          className: fe,
+          children: (0, T.jsx)(x, {
+            text: we.readOrEmpty("user_missions.hub.challenge_missions.header.timer.text"),
+            params: { timer: (0, T.jsx)(m, { size: r.x24x24, type: n.accent, start: s }, s) },
+            className: Ne,
             upgradeLegacy: !0,
           }),
         }),
       ],
     });
   }),
-  Le = "App_b3d5c0d8",
-  Re = "active",
-  ke = "default",
-  Ce = o(function () {
-    const { model: e } = I(),
+  Ie = "App_b3d5c0d8",
+  ke = "active",
+  Ce = "default",
+  Le = p(function () {
+    const { model: e } = $(),
       s = e.time.get() > 0,
       a = e.conditions.get(),
-      r =
-        (e.challengeName.get() ? Re : ke) === Re
-          ? (0, E.jsxs)(E.Fragment, {
-              children: [(0, E.jsx)(J, {}), a && (0, E.jsx)(be, {}), s && (0, E.jsx)(Ie, {})],
+      t =
+        (e.isActive.get() ? ke : Ce) === ke
+          ? (0, T.jsxs)(T.Fragment, {
+              children: [(0, T.jsx)(U, {}), a && (0, T.jsx)(ve, {}), s && (0, T.jsx)(ye, {})],
             })
-          : (0, E.jsx)(H, {});
-    return (0, E.jsx)("div", { className: Le, children: r });
+          : (0, T.jsx)(z, {});
+    return (0, T.jsx)("div", { className: Ie, children: t });
   });
-p(
-  (0, E.jsx)(v, {
-    children: (0, E.jsx)(y, {
-      children: (0, E.jsx)(s, {
-        children: (0, E.jsx)(s.Decorator, { children: (0, E.jsx)(Ce, {}) }),
+d(
+  (0, T.jsx)(v, {
+    children: (0, T.jsx)(L, {
+      children: (0, T.jsx)(s, {
+        children: (0, T.jsx)(s.Decorator, { children: (0, T.jsx)(Le, {}) }),
       }),
     }),
   }),

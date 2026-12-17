@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 import logging
 from gui import GUI_NATIONS_ORDER_INDEX
 from gui.impl.lobby.exchange.exchange_rates_helper import calculateMaxPossibleFreeXp, handleUserValuesInput, handleAndRoundStepperInput
@@ -88,12 +89,12 @@ class ExchangeFreeXPView(BaseExchangeWindow):
         return
 
     @adisp_process(b'exchangeVehiclesXP')
-    def _onExchange(self, data):
-        goldPrice = int(data.get(b'gold', 0))
+    def _onExchange(self, event):
+        goldPrice = int(event.get(b'gold', 0))
         if goldPrice < 1:
             _logger.debug(b"Parameter 'gold' parameter is incorrect %d", goldPrice)
             return
-        selectedVehicles = data.get(b'selectedVehicles', b'')
+        selectedVehicles = event.get(b'selectedVehicles', b'')
         if selectedVehicles:
             selectedVehicles = [int(num) for num in selectedVehicles.strip(b'[]').split(b',')]
         if not selectedVehicles:

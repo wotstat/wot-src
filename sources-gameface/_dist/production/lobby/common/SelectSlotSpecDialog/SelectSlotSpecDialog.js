@@ -2956,7 +2956,7 @@
                   }
               }),
               (this.allowOnlyNumbers = (e) => {
-                e.which in Gu || e.preventDefault();
+                (e.which >= Gu.ZERO && e.which <= Gu.NINE) || e.preventDefault();
               }),
               (this.increment = () => {
                 const e = this.props.onIncrement ? this.props.onIncrement() : this.props.stepSize,

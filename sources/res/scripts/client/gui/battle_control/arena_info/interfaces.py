@@ -386,6 +386,10 @@ class IPrebattleSetupsController(IArenaPeriodController, IArenaLoadController, V
         raise NotImplementedError
         return
 
+    def isSetupsViewShown(self):
+        raise NotImplementedError
+        return
+
     def stopSelection(self):
         raise NotImplementedError
         return
@@ -462,6 +466,7 @@ class IPointsOfInterestController(IBattleController):
     onPoiEquipmentUsed = None
     onPoiCaptured = None
     onPoiInvaderDestroyed = None
+    onCapturedPointsChanged = None
 
     @staticmethod
     def getPoiState(poiID):

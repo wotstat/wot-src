@@ -1647,7 +1647,8 @@ SYS_MESSAGE_TYPE = Enumeration(b'systemMessageType', [
  460, 
  461, 
  462, 
- 463])
+ 463, 
+ 464])
 SYS_MESSAGE_IMPORTANCE = Enumeration(b'systemMessageImportance', [
  b'normal',
  b'high'])

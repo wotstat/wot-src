@@ -54,6 +54,7 @@ class OverlapCtrlMixin(object):
                 continue
             self.__lsmViewAliases.add(stateViewKey.alias)
 
+        self._updateWindowOverlapped()
         return
 
     @property

@@ -384,6 +384,9 @@
 		<G73_E50_Ausf_M>
 			<row>9</row>
 			<column>10</column>
+			<lines>
+				<G203_E_55></G203_E_55>
+			</lines>
 		</G73_E50_Ausf_M>
 		<G89_Leopard1>
 			<row>10</row>
@@ -419,5 +422,9 @@
 			<row>11</row>
 			<column>11</column>
 		</G188_LeKpz_Borkenkafer>
+		<G203_E_55>
+			<row>9</row>
+			<column>11</column>
+		</G203_E_55>
 	</nodes>
 </root>

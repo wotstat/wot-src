@@ -2532,7 +2532,7 @@
             },
           ),
           De = "notUsableSection",
-          ve = ["shellCalibration", "lowChargeShot"];
+          ve = ["shellCalibration", "lowChargeShot", "replaceableStacks", "menacingGaze"];
         var Ce = u(9538);
         const Se = "Section_base_d8925",
           Be = "Section_label_c40ad",

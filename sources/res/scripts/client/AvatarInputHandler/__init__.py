@@ -93,6 +93,8 @@ _CTRLS_DESC_MAP = {(_CTRL_MODE.ARCADE): (
                                kill_cam_modes.LookAtKillerMode, b'killCamMode', _CTRL_TYPE.USUAL), 
    (_CTRL_MODE.VEHICLES_SELECTION): (
                                    VehiclesSelectionControlMode, b'vehiclesSelection', _CTRL_TYPE.USUAL)}
+_SNIPER_CTRL_MODES = (
+ _CTRL_MODE.SNIPER, _CTRL_MODE.DUAL_GUN, _CTRL_MODE.TWIN_GUN)
 
 def addEmptyIfNotExits(name):
     if name not in _CTRLS_DESC_MAP:
@@ -226,6 +228,10 @@ class AvatarInputHandler(CallbackDelayer, ComponentController):
     @property
     def ctrlModeName(self):
         return self.__ctrlModeName
+
+    @property
+    def isSniperCamera(self):
+        return self.__ctrlModeName in _SNIPER_CTRL_MODES
 
     siegeModeControl = ComponentDescriptor()
     dualGunControl = ComponentDescriptor()
@@ -529,6 +535,14 @@ class AvatarInputHandler(CallbackDelayer, ComponentController):
         self.__constructComponents()
         return
 
+    def setArcadeCameraYawAngle(self, yaw):
+        if self.__ctrlModeName == _CTRL_MODE.ARCADE:
+            arcadeMode = self.__ctrls[b'arcade']
+            arcadeMode.camera.setYawPitch(yaw, 0.0)
+        else:
+            _logger.warning(b'The Camera is not in Arcade mode: %s', self.__ctrlModeName)
+        return
+
     def setKillerVehicleID(self, killerVehicleID, deathReasonID=None):
         self.__killerVehicleID = killerVehicleID
         self.__deathReasonID = deathReasonID
@@ -582,7 +596,7 @@ class AvatarInputHandler(CallbackDelayer, ComponentController):
         self.__isStarted = False
         import SoundGroups
         SoundGroups.g_instance.changePlayMode(0)
-        aih_global_binding.clear()
+        self.clear()
         for control in viewvalues(self.__ctrls):
             control.destroy()
 
@@ -612,6 +626,13 @@ class AvatarInputHandler(CallbackDelayer, ComponentController):
         CallbackDelayer.destroy(self)
         if self.__inputDebug:
             self.__inputDebug.stop()
+        return
+
+    def clear(self):
+        aih_global_binding.clear()
+        for control in viewvalues(self.__ctrls):
+            control.clear()
+
         return
 
     def __onVehicleMatrixBindingChanged(self, isStatic):

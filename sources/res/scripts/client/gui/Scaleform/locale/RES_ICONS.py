@@ -107,10 +107,12 @@ class RES_ICONS(object):
     MAPS_ICONS_ACCOUNT_DASHBOARD_PREMIUM_MISSIONS_MISSION_INPROGRESS = b'../maps/icons/account_dashboard/premium_missions/mission_inprogress.png'
     MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_BG_DEFAULT_LARGE = b'../maps/icons/account_dashboard/reserve_stock/bg_default_large.png'
     MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_BG_DEFAULT_SMALL = b'../maps/icons/account_dashboard/reserve_stock/bg_default_small.png'
-    MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_BG_LOCKED_LARGE = b'../maps/icons/account_dashboard/reserve_stock/bg_locked_large.png'
-    MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_BG_LOCKED_SMALL = b'../maps/icons/account_dashboard/reserve_stock/bg_locked_small.png'
     MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_CARD_CORNER = b'../maps/icons/account_dashboard/reserve_stock/card_corner.png'
     MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_DISABLED_GLOW = b'../maps/icons/account_dashboard/reserve_stock/disabled_glow.png'
+    MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_DIVIDER_BIG = b'../maps/icons/account_dashboard/reserve_stock/divider_big.png'
+    MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_DIVIDER_SMALL = b'../maps/icons/account_dashboard/reserve_stock/divider_small.png'
+    MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_ERROR_ICON = b'../maps/icons/account_dashboard/reserve_stock/error_icon.png'
+    MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_FREEXP_ICON = b'../maps/icons/account_dashboard/reserve_stock/freeXP_icon.png'
     MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_GOLD_RESERVE_250X340_OFF02 = b'../maps/icons/account_dashboard/reserve_stock/gold-Reserve_250x340_off02.png'
     MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_GOLD_RESERVE_250X340_OFF03 = b'../maps/icons/account_dashboard/reserve_stock/gold-Reserve_250x340_off03.png'
     MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_GOLD_RESERVE_360X398_0FF2 = b'../maps/icons/account_dashboard/reserve_stock/gold-Reserve_360x398_0ff2.png'
@@ -118,7 +120,11 @@ class RES_ICONS(object):
     MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_HOVER_OVERLAY = b'../maps/icons/account_dashboard/reserve_stock/hover_overlay.png'
     MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_ICON_CHECK = b'../maps/icons/account_dashboard/reserve_stock/icon_check.png'
     MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_ICON_LOCK = b'../maps/icons/account_dashboard/reserve_stock/icon_lock.png'
+    MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_ICON_LOCK_BIG = b'../maps/icons/account_dashboard/reserve_stock/icon_lock_big.png'
+    MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_ICON_LOCK_SMALL = b'../maps/icons/account_dashboard/reserve_stock/icon_lock_small.png'
     MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_LOCKED_GLOW = b'../maps/icons/account_dashboard/reserve_stock/locked_glow.png'
+    MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_WOTPLUS_ICON = b'../maps/icons/account_dashboard/reserve_stock/wotPlus_icon.png'
+    MAPS_ICONS_ACCOUNT_DASHBOARD_RESERVE_STOCK_WOTPREMIUM_ICON = b'../maps/icons/account_dashboard/reserve_stock/wotPremium_icon.png'
     MAPS_ICONS_ACHIEVEMENTS_BG = b'../maps/icons/achievements/bg.png'
     MAPS_ICONS_ACHIEVEMENTS_BG_SUMMARY = b'../maps/icons/achievements/bg_summary.png'
     MAPS_ICONS_ACHIEVEMENTS_INFO_ICON = b'../maps/icons/achievements/info_icon.png'
@@ -1219,6 +1225,26 @@ class RES_ICONS(object):
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ46_VZ_63P_TIER_3_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz46_Vz_63P_tier_3_s52x44.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ46_VZ_63P_TIER_3_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz46_Vz_63P_tier_3_s68x56.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ46_VZ_63P_TIER_3_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz46_Vz_63P_tier_3_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_0_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_0_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_0_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_0_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_0_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_0_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_0_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_0_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_0_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_0_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_1_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_1_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_1_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_1_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_1_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_1_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_1_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_1_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_1_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_1_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_2_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_2_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_2_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_2_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_2_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_2_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_2_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_2_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_2_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_2_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_3_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_3_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_3_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_3_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_3_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_3_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_3_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_3_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_CZECH_CZ47_VZ_75_TIER_3_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_czech_Cz47_Vz_75_tier_3_s94x80.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_FRANCE_F108_PANHARD_EBR_105_TIER_0_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_france_F108_Panhard_EBR_105_tier_0_s144x116.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_FRANCE_F108_PANHARD_EBR_105_TIER_0_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_france_F108_Panhard_EBR_105_tier_0_s218x176.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_FRANCE_F108_PANHARD_EBR_105_TIER_0_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_france_F108_Panhard_EBR_105_tier_0_s52x44.png'
@@ -1479,6 +1505,26 @@ class RES_ICONS(object):
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G197_PZ_KPFW_NEU_TIER_3_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_germany_G197_Pz_Kpfw_Neu_tier_3_s52x44.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G197_PZ_KPFW_NEU_TIER_3_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_germany_G197_Pz_Kpfw_Neu_tier_3_s68x56.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G197_PZ_KPFW_NEU_TIER_3_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_germany_G197_Pz_Kpfw_Neu_tier_3_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_0_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_0_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_0_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_0_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_0_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_0_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_0_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_0_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_0_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_0_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_1_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_1_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_1_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_1_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_1_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_1_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_1_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_1_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_1_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_1_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_2_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_2_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_2_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_2_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_2_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_2_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_2_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_2_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_2_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_2_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_3_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_3_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_3_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_3_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_3_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_3_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_3_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_3_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G203_E_55_TIER_3_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_germany_G203_E_55_tier_3_s94x80.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G56_E_100_TIER_0_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_germany_G56_E_100_tier_0_s144x116.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G56_E_100_TIER_0_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_germany_G56_E_100_tier_0_s218x176.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_GERMANY_G56_E_100_TIER_0_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_germany_G56_E_100_tier_0_s52x44.png'
@@ -2444,6 +2490,26 @@ class RES_ICONS(object):
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R230_OBJECT_432U_TIER_3_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R230_Object_432U_tier_3_s52x44.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R230_OBJECT_432U_TIER_3_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R230_Object_432U_tier_3_s68x56.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R230_OBJECT_432U_TIER_3_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R230_Object_432U_tier_3_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_0_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_0_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_0_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_0_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_0_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_0_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_0_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_0_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_0_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_0_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_1_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_1_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_1_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_1_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_1_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_1_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_1_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_1_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_1_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_1_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_2_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_2_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_2_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_2_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_2_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_2_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_2_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_2_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_2_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_2_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_3_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_3_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_3_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_3_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_3_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_3_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_3_S68X56 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_3_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R245_OBJECT_720_TIER_3_S94X80 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R245_Object_720_tier_3_s94x80.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R52_OBJECT_261_TIER_0_S144X116 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R52_Object_261_tier_0_s144x116.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R52_OBJECT_261_TIER_0_S218X176 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R52_Object_261_tier_0_s218x176.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_BRANCH_USSR_R52_OBJECT_261_TIER_0_S52X44 = b'../maps/icons/advanced_achievements/icons/branch_ussr_R52_Object_261_tier_0_s52x44.png'
@@ -2835,6 +2901,26 @@ class RES_ICONS(object):
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ46_VZ_63P_S52X44 = b'../maps/icons/advanced_achievements/icons/Cz46_Vz_63P_s52x44.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ46_VZ_63P_S68X56 = b'../maps/icons/advanced_achievements/icons/Cz46_Vz_63P_s68x56.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ46_VZ_63P_S94X80 = b'../maps/icons/advanced_achievements/icons/Cz46_Vz_63P_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ47_VZ_75_S144X116 = b'../maps/icons/advanced_achievements/icons/Cz47_Vz_75_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ47_VZ_75_S218X176 = b'../maps/icons/advanced_achievements/icons/Cz47_Vz_75_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ47_VZ_75_S52X44 = b'../maps/icons/advanced_achievements/icons/Cz47_Vz_75_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ47_VZ_75_S68X56 = b'../maps/icons/advanced_achievements/icons/Cz47_Vz_75_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ47_VZ_75_S94X80 = b'../maps/icons/advanced_achievements/icons/Cz47_Vz_75_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ48_STP_50_S144X116 = b'../maps/icons/advanced_achievements/icons/Cz48_STP_50_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ48_STP_50_S218X176 = b'../maps/icons/advanced_achievements/icons/Cz48_STP_50_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ48_STP_50_S52X44 = b'../maps/icons/advanced_achievements/icons/Cz48_STP_50_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ48_STP_50_S68X56 = b'../maps/icons/advanced_achievements/icons/Cz48_STP_50_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ48_STP_50_S94X80 = b'../maps/icons/advanced_achievements/icons/Cz48_STP_50_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ50_STP_65_S144X116 = b'../maps/icons/advanced_achievements/icons/Cz50_STP_65_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ50_STP_65_S218X176 = b'../maps/icons/advanced_achievements/icons/Cz50_STP_65_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ50_STP_65_S52X44 = b'../maps/icons/advanced_achievements/icons/Cz50_STP_65_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ50_STP_65_S68X56 = b'../maps/icons/advanced_achievements/icons/Cz50_STP_65_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ50_STP_65_S94X80 = b'../maps/icons/advanced_achievements/icons/Cz50_STP_65_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ51_STP_85_S144X116 = b'../maps/icons/advanced_achievements/icons/Cz51_STP_85_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ51_STP_85_S218X176 = b'../maps/icons/advanced_achievements/icons/Cz51_STP_85_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ51_STP_85_S52X44 = b'../maps/icons/advanced_achievements/icons/Cz51_STP_85_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ51_STP_85_S68X56 = b'../maps/icons/advanced_achievements/icons/Cz51_STP_85_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZ51_STP_85_S94X80 = b'../maps/icons/advanced_achievements/icons/Cz51_STP_85_s94x80.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZECH_EARLY_ERA_S144X116 = b'../maps/icons/advanced_achievements/icons/czech_early_era_s144x116.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZECH_EARLY_ERA_S218X176 = b'../maps/icons/advanced_achievements/icons/czech_early_era_s218x176.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_CZECH_EARLY_ERA_S52X44 = b'../maps/icons/advanced_achievements/icons/czech_early_era_s52x44.png'
@@ -3200,6 +3286,16 @@ class RES_ICONS(object):
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G200_CHI_GO_TROPHY_S52X44 = b'../maps/icons/advanced_achievements/icons/G200_Chi_Go_trophy_s52x44.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G200_CHI_GO_TROPHY_S68X56 = b'../maps/icons/advanced_achievements/icons/G200_Chi_Go_trophy_s68x56.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G200_CHI_GO_TROPHY_S94X80 = b'../maps/icons/advanced_achievements/icons/G200_Chi_Go_trophy_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G203_E_55_S144X116 = b'../maps/icons/advanced_achievements/icons/G203_E_55_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G203_E_55_S218X176 = b'../maps/icons/advanced_achievements/icons/G203_E_55_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G203_E_55_S52X44 = b'../maps/icons/advanced_achievements/icons/G203_E_55_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G203_E_55_S68X56 = b'../maps/icons/advanced_achievements/icons/G203_E_55_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G203_E_55_S94X80 = b'../maps/icons/advanced_achievements/icons/G203_E_55_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G205_JAGDPANZER_7_PFANNE_TROPHY_S144X116 = b'../maps/icons/advanced_achievements/icons/G205_Jagdpanzer_7_Pfanne_trophy_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G205_JAGDPANZER_7_PFANNE_TROPHY_S218X176 = b'../maps/icons/advanced_achievements/icons/G205_Jagdpanzer_7_Pfanne_trophy_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G205_JAGDPANZER_7_PFANNE_TROPHY_S52X44 = b'../maps/icons/advanced_achievements/icons/G205_Jagdpanzer_7_Pfanne_trophy_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G205_JAGDPANZER_7_PFANNE_TROPHY_S68X56 = b'../maps/icons/advanced_achievements/icons/G205_Jagdpanzer_7_Pfanne_trophy_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G205_JAGDPANZER_7_PFANNE_TROPHY_S94X80 = b'../maps/icons/advanced_achievements/icons/G205_Jagdpanzer_7_Pfanne_trophy_s94x80.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G24_VK3002DB_S144X116 = b'../maps/icons/advanced_achievements/icons/G24_VK3002DB_s144x116.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G24_VK3002DB_S218X176 = b'../maps/icons/advanced_achievements/icons/G24_VK3002DB_s218x176.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_G24_VK3002DB_S52X44 = b'../maps/icons/advanced_achievements/icons/G24_VK3002DB_s52x44.png'
@@ -4184,6 +4280,11 @@ class RES_ICONS(object):
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_R23_T_43_S52X44 = b'../maps/icons/advanced_achievements/icons/R23_T_43_s52x44.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_R23_T_43_S68X56 = b'../maps/icons/advanced_achievements/icons/R23_T_43_s68x56.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_R23_T_43_S94X80 = b'../maps/icons/advanced_achievements/icons/R23_T_43_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_R245_OBJECT_720_S144X116 = b'../maps/icons/advanced_achievements/icons/R245_Object_720_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_R245_OBJECT_720_S218X176 = b'../maps/icons/advanced_achievements/icons/R245_Object_720_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_R245_OBJECT_720_S52X44 = b'../maps/icons/advanced_achievements/icons/R245_Object_720_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_R245_OBJECT_720_S68X56 = b'../maps/icons/advanced_achievements/icons/R245_Object_720_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_R245_OBJECT_720_S94X80 = b'../maps/icons/advanced_achievements/icons/R245_Object_720_s94x80.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_R26_SU_8_S144X116 = b'../maps/icons/advanced_achievements/icons/R26_SU_8_s144x116.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_R26_SU_8_S218X176 = b'../maps/icons/advanced_achievements/icons/R26_SU_8_s218x176.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_R26_SU_8_S52X44 = b'../maps/icons/advanced_achievements/icons/R26_SU_8_s52x44.png'
@@ -4409,6 +4510,11 @@ class RES_ICONS(object):
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_S36_STRV_107_12_S52X44 = b'../maps/icons/advanced_achievements/icons/S36_Strv_107_12_s52x44.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_S36_STRV_107_12_S68X56 = b'../maps/icons/advanced_achievements/icons/S36_Strv_107_12_s68x56.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_S36_STRV_107_12_S94X80 = b'../maps/icons/advanced_achievements/icons/S36_Strv_107_12_s94x80.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_S40_TORNRIGG_TROPHY_S144X116 = b'../maps/icons/advanced_achievements/icons/S40_Tornrigg_trophy_s144x116.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_S40_TORNRIGG_TROPHY_S218X176 = b'../maps/icons/advanced_achievements/icons/S40_Tornrigg_trophy_s218x176.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_S40_TORNRIGG_TROPHY_S52X44 = b'../maps/icons/advanced_achievements/icons/S40_Tornrigg_trophy_s52x44.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_S40_TORNRIGG_TROPHY_S68X56 = b'../maps/icons/advanced_achievements/icons/S40_Tornrigg_trophy_s68x56.png'
+    MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_S40_TORNRIGG_TROPHY_S94X80 = b'../maps/icons/advanced_achievements/icons/S40_Tornrigg_trophy_s94x80.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_S41_BV_111_S144X116 = b'../maps/icons/advanced_achievements/icons/S41_BV_111_s144x116.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_S41_BV_111_S218X176 = b'../maps/icons/advanced_achievements/icons/S41_BV_111_s218x176.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_ICONS_S41_BV_111_S52X44 = b'../maps/icons/advanced_achievements/icons/S41_BV_111_s52x44.png'
@@ -4653,64 +4759,6 @@ class RES_ICONS(object):
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_STAGE_STAGE_S48X48 = b'../maps/icons/advanced_achievements/stage/stage_s48x48.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_STAGE_STAGE_S64X64 = b'../maps/icons/advanced_achievements/stage/stage_s64x64.png'
     MAPS_ICONS_ADVANCED_ACHIEVEMENTS_STAGE_STAGE_S96X96 = b'../maps/icons/advanced_achievements/stage/stage_s96x96.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_ARMOR_PIERCING = b'../maps/icons/ammopanel/ammo/ARMOR_PIERCING.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_ARMOR_PIERCING_CR = b'../maps/icons/ammopanel/ammo/ARMOR_PIERCING_CR.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_ARMOR_PIERCING_CR_NPD = b'../maps/icons/ammopanel/ammo/ARMOR_PIERCING_CR_NPD.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_ARMOR_PIERCING_CR_NPD_PREMIUM = b'../maps/icons/ammopanel/ammo/ARMOR_PIERCING_CR_NPD_PREMIUM.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_ARMOR_PIERCING_CR_PREMIUM = b'../maps/icons/ammopanel/ammo/ARMOR_PIERCING_CR_PREMIUM.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_ARMOR_PIERCING_CR_PREMIUM_TRAY = b'../maps/icons/ammopanel/ammo/ARMOR_PIERCING_CR_PREMIUM_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_ARMOR_PIERCING_CR_TRAY = b'../maps/icons/ammopanel/ammo/ARMOR_PIERCING_CR_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_ARMOR_PIERCING_HE = b'../maps/icons/ammopanel/ammo/ARMOR_PIERCING_HE.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_ARMOR_PIERCING_NPD = b'../maps/icons/ammopanel/ammo/ARMOR_PIERCING_NPD.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_ARMOR_PIERCING_PREMIUM = b'../maps/icons/ammopanel/ammo/ARMOR_PIERCING_PREMIUM.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_ARMOR_PIERCING_PREMIUM_TRAY = b'../maps/icons/ammopanel/ammo/ARMOR_PIERCING_PREMIUM_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_ARMOR_PIERCING_TRAY = b'../maps/icons/ammopanel/ammo/ARMOR_PIERCING_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HIGH_EXPLOSIVE = b'../maps/icons/ammopanel/ammo/HIGH_EXPLOSIVE.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HIGH_EXPLOSIVE_MODERN = b'../maps/icons/ammopanel/ammo/HIGH_EXPLOSIVE_MODERN.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HIGH_EXPLOSIVE_MODERN_PREMIUM = b'../maps/icons/ammopanel/ammo/HIGH_EXPLOSIVE_MODERN_PREMIUM.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HIGH_EXPLOSIVE_MODERN_PREMIUM_TRAY = b'../maps/icons/ammopanel/ammo/HIGH_EXPLOSIVE_MODERN_PREMIUM_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HIGH_EXPLOSIVE_MODERN_TRAY = b'../maps/icons/ammopanel/ammo/HIGH_EXPLOSIVE_MODERN_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HIGH_EXPLOSIVE_PREMIUM = b'../maps/icons/ammopanel/ammo/HIGH_EXPLOSIVE_PREMIUM.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HIGH_EXPLOSIVE_PREMIUM_TRAY = b'../maps/icons/ammopanel/ammo/HIGH_EXPLOSIVE_PREMIUM_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HIGH_EXPLOSIVE_SPG = b'../maps/icons/ammopanel/ammo/HIGH_EXPLOSIVE_SPG.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HIGH_EXPLOSIVE_SPG_STUN = b'../maps/icons/ammopanel/ammo/HIGH_EXPLOSIVE_SPG_STUN.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HIGH_EXPLOSIVE_SPG_STUN_TRAY = b'../maps/icons/ammopanel/ammo/HIGH_EXPLOSIVE_SPG_STUN_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HIGH_EXPLOSIVE_SPG_TRAY = b'../maps/icons/ammopanel/ammo/HIGH_EXPLOSIVE_SPG_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HIGH_EXPLOSIVE_TRAY = b'../maps/icons/ammopanel/ammo/HIGH_EXPLOSIVE_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HIGH_EXPLOSIVE_ZERO_SPLASH = b'../maps/icons/ammopanel/ammo/HIGH_EXPLOSIVE_ZERO_SPLASH.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HOLLOW_CHARGE = b'../maps/icons/ammopanel/ammo/HOLLOW_CHARGE.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HOLLOW_CHARGE_PREMIUM = b'../maps/icons/ammopanel/ammo/HOLLOW_CHARGE_PREMIUM.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HOLLOW_CHARGE_PREMIUM_TRAY = b'../maps/icons/ammopanel/ammo/HOLLOW_CHARGE_PREMIUM_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_HOLLOW_CHARGE_TRAY = b'../maps/icons/ammopanel/ammo/HOLLOW_CHARGE_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_ARMOR_PIERCING = b'../maps/icons/ammopanel/ammo/NO_ARMOR_PIERCING.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_ARMOR_PIERCING_CR = b'../maps/icons/ammopanel/ammo/NO_ARMOR_PIERCING_CR.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_ARMOR_PIERCING_CR_NPD = b'../maps/icons/ammopanel/ammo/NO_ARMOR_PIERCING_CR_NPD.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_ARMOR_PIERCING_CR_NPD_PREMIUM = b'../maps/icons/ammopanel/ammo/NO_ARMOR_PIERCING_CR_NPD_PREMIUM.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_ARMOR_PIERCING_CR_PREMIUM = b'../maps/icons/ammopanel/ammo/NO_ARMOR_PIERCING_CR_PREMIUM.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_ARMOR_PIERCING_CR_PREMIUM_TRAY = b'../maps/icons/ammopanel/ammo/NO_ARMOR_PIERCING_CR_PREMIUM_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_ARMOR_PIERCING_CR_TRAY = b'../maps/icons/ammopanel/ammo/NO_ARMOR_PIERCING_CR_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_ARMOR_PIERCING_HE = b'../maps/icons/ammopanel/ammo/NO_ARMOR_PIERCING_HE.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_ARMOR_PIERCING_NPD = b'../maps/icons/ammopanel/ammo/NO_ARMOR_PIERCING_NPD.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_ARMOR_PIERCING_PREMIUM = b'../maps/icons/ammopanel/ammo/NO_ARMOR_PIERCING_PREMIUM.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_ARMOR_PIERCING_PREMIUM_TRAY = b'../maps/icons/ammopanel/ammo/NO_ARMOR_PIERCING_PREMIUM_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_ARMOR_PIERCING_TRAY = b'../maps/icons/ammopanel/ammo/NO_ARMOR_PIERCING_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HIGH_EXPLOSIVE = b'../maps/icons/ammopanel/ammo/NO_HIGH_EXPLOSIVE.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HIGH_EXPLOSIVE_MODERN = b'../maps/icons/ammopanel/ammo/NO_HIGH_EXPLOSIVE_MODERN.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HIGH_EXPLOSIVE_MODERN_PREMIUM = b'../maps/icons/ammopanel/ammo/NO_HIGH_EXPLOSIVE_MODERN_PREMIUM.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HIGH_EXPLOSIVE_MODERN_PREMIUM_TRAY = b'../maps/icons/ammopanel/ammo/NO_HIGH_EXPLOSIVE_MODERN_PREMIUM_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HIGH_EXPLOSIVE_MODERN_TRAY = b'../maps/icons/ammopanel/ammo/NO_HIGH_EXPLOSIVE_MODERN_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HIGH_EXPLOSIVE_PREMIUM = b'../maps/icons/ammopanel/ammo/NO_HIGH_EXPLOSIVE_PREMIUM.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HIGH_EXPLOSIVE_PREMIUM_TRAY = b'../maps/icons/ammopanel/ammo/NO_HIGH_EXPLOSIVE_PREMIUM_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HIGH_EXPLOSIVE_SPG = b'../maps/icons/ammopanel/ammo/NO_HIGH_EXPLOSIVE_SPG.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HIGH_EXPLOSIVE_SPG_STUN = b'../maps/icons/ammopanel/ammo/NO_HIGH_EXPLOSIVE_SPG_STUN.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HIGH_EXPLOSIVE_SPG_STUN_TRAY = b'../maps/icons/ammopanel/ammo/NO_HIGH_EXPLOSIVE_SPG_STUN_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HIGH_EXPLOSIVE_SPG_TRAY = b'../maps/icons/ammopanel/ammo/NO_HIGH_EXPLOSIVE_SPG_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HIGH_EXPLOSIVE_TRAY = b'../maps/icons/ammopanel/ammo/NO_HIGH_EXPLOSIVE_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HIGH_EXPLOSIVE_ZERO_SPLASH = b'../maps/icons/ammopanel/ammo/NO_HIGH_EXPLOSIVE_ZERO_SPLASH.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HOLLOW_CHARGE = b'../maps/icons/ammopanel/ammo/NO_HOLLOW_CHARGE.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HOLLOW_CHARGE_PREMIUM = b'../maps/icons/ammopanel/ammo/NO_HOLLOW_CHARGE_PREMIUM.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HOLLOW_CHARGE_PREMIUM_TRAY = b'../maps/icons/ammopanel/ammo/NO_HOLLOW_CHARGE_PREMIUM_TRAY.png'
-    MAPS_ICONS_AMMOPANEL_AMMO_NO_HOLLOW_CHARGE_TRAY = b'../maps/icons/ammopanel/ammo/NO_HOLLOW_CHARGE_TRAY.png'
     MAPS_ICONS_ARMOR_INSPECTOR_MAIN_ARMOR = b'../maps/icons/armor_inspector/main_armor.png'
     MAPS_ICONS_ARMOR_INSPECTOR_MAIN_ARMOR_CB = b'../maps/icons/armor_inspector/main_armor_cb.png'
     MAPS_ICONS_ARMOR_INSPECTOR_PENETRATION_CHANCE = b'../maps/icons/armor_inspector/penetration_chance.png'
@@ -4880,6 +4928,10 @@ class RES_ICONS(object):
     MAPS_ICONS_BATTLEHELP_MECHANICS_HEATINGZONESGUN_PAGE1 = b'../maps/icons/battleHelp/mechanics/heatingZonesGun/page1.png'
     MAPS_ICONS_BATTLEHELP_MECHANICS_IMPROVEDRAMMING_PAGE1 = b'../maps/icons/battleHelp/mechanics/improvedRamming/page1.png'
     MAPS_ICONS_BATTLEHELP_MECHANICS_LOWCHARGESHOT_PAGE1 = b'../maps/icons/battleHelp/mechanics/lowChargeShot/page1.png'
+    MAPS_ICONS_BATTLEHELP_MECHANICS_MENACINGGAZE_PAGE1 = b'../maps/icons/battleHelp/mechanics/menacingGaze/page1.png'
+    MAPS_ICONS_BATTLEHELP_MECHANICS_MENACINGGAZE_PAGE2 = b'../maps/icons/battleHelp/mechanics/menacingGaze/page2.png'
+    MAPS_ICONS_BATTLEHELP_MECHANICS_MOBILITYRAMMING_PAGE1 = b'../maps/icons/battleHelp/mechanics/mobilityRamming/page1.png'
+    MAPS_ICONS_BATTLEHELP_MECHANICS_MOBILITYRAMMING_PAGE2 = b'../maps/icons/battleHelp/mechanics/mobilityRamming/page2.png'
     MAPS_ICONS_BATTLEHELP_MECHANICS_OVERHEATSTACKS_PAGE1 = b'../maps/icons/battleHelp/mechanics/overheatStacks/page1.png'
     MAPS_ICONS_BATTLEHELP_MECHANICS_OVERHEATSTACKS_PAGE2 = b'../maps/icons/battleHelp/mechanics/overheatStacks/page2.png'
     MAPS_ICONS_BATTLEHELP_MECHANICS_POWERMODE_PAGE1 = b'../maps/icons/battleHelp/mechanics/powerMode/page1.png'
@@ -4889,6 +4941,7 @@ class RES_ICONS(object):
     MAPS_ICONS_BATTLEHELP_MECHANICS_RECHARGEABLENITRO_PAGE2 = b'../maps/icons/battleHelp/mechanics/rechargeableNitro/page2.png'
     MAPS_ICONS_BATTLEHELP_MECHANICS_ROCKETACCELERATION_PAGE1 = b'../maps/icons/battleHelp/mechanics/rocketAcceleration/page1.png'
     MAPS_ICONS_BATTLEHELP_MECHANICS_ROCKETACCELERATION_PAGE2 = b'../maps/icons/battleHelp/mechanics/rocketAcceleration/page2.png'
+    MAPS_ICONS_BATTLEHELP_MECHANICS_SELFHPRECOVERY_PAGE1 = b'../maps/icons/battleHelp/mechanics/selfHPRecovery/page1.png'
     MAPS_ICONS_BATTLEHELP_MECHANICS_SHELLCALIBRATION_PAGE1 = b'../maps/icons/battleHelp/mechanics/shellCalibration/page1.png'
     MAPS_ICONS_BATTLEHELP_MECHANICS_SHELLPARAMSSWITCHER_PAGE1 = b'../maps/icons/battleHelp/mechanics/shellParamsSwitcher/page1.png'
     MAPS_ICONS_BATTLEHELP_MECHANICS_SIGHTPOINTER_PAGE1 = b'../maps/icons/battleHelp/mechanics/sightPointer/page1.png'
@@ -5063,6 +5116,8 @@ class RES_ICONS(object):
     MAPS_ICONS_BATTLELOADING_TIPS_TIP211 = b'../maps/icons/battleLoading/tips/tip211.png'
     MAPS_ICONS_BATTLELOADING_TIPS_TIP212 = b'../maps/icons/battleLoading/tips/tip212.png'
     MAPS_ICONS_BATTLELOADING_TIPS_TIP213 = b'../maps/icons/battleLoading/tips/tip213.png'
+    MAPS_ICONS_BATTLELOADING_TIPS_TIP214 = b'../maps/icons/battleLoading/tips/tip214.png'
+    MAPS_ICONS_BATTLELOADING_TIPS_TIP215 = b'../maps/icons/battleLoading/tips/tip215.png'
     MAPS_ICONS_BATTLELOADING_TIPS_TIP23 = b'../maps/icons/battleLoading/tips/tip23.png'
     MAPS_ICONS_BATTLELOADING_TIPS_TIP25 = b'../maps/icons/battleLoading/tips/tip25.png'
     MAPS_ICONS_BATTLELOADING_TIPS_TIP28 = b'../maps/icons/battleLoading/tips/tip28.png'
@@ -6987,16 +7042,16 @@ class RES_ICONS(object):
     MAPS_ICONS_BUTTONS_TAB_SORT_BUTTON_TEAMSCORE = b'../maps/icons/buttons/tab_sort_button/teamScore.png'
     MAPS_ICONS_BUTTONS_TAB_SORT_BUTTON_VICTORYSCORE = b'../maps/icons/buttons/tab_sort_button/victoryScore.png'
     MAPS_ICONS_BUTTONS_TAB_SORT_BUTTON_XP = b'../maps/icons/buttons/tab_sort_button/xp.png'
-    MAPS_ICONS_CHALLENGES_AWARDS_VIEW_BG = b'../maps/icons/challenges/awards_view/bg.png'
     MAPS_ICONS_CHALLENGES_AWARDS_VIEW_COMPENSATION_BIG = b'../maps/icons/challenges/awards_view/compensation_big.png'
     MAPS_ICONS_CHALLENGES_AWARDS_VIEW_COMPENSATION_EXTRA_BIG = b'../maps/icons/challenges/awards_view/compensation_extra_big.png'
     MAPS_ICONS_CHALLENGES_AWARDS_VIEW_COMPENSATION_MID = b'../maps/icons/challenges/awards_view/compensation_mid.png'
     MAPS_ICONS_CHALLENGES_AWARDS_VIEW_COMPENSATION_SMALL = b'../maps/icons/challenges/awards_view/compensation_small.png'
     MAPS_ICONS_CHALLENGES_AWARDS_VIEW_FOOTER_LINE = b'../maps/icons/challenges/awards_view/footer_line.png'
-    MAPS_ICONS_CHALLENGES_AWARDS_VIEW_RIBBON = b'../maps/icons/challenges/awards_view/ribbon.png'
-    MAPS_ICONS_CHALLENGES_AWARDS_VIEW_RIBBON_BIG = b'../maps/icons/challenges/awards_view/ribbon_big.png'
-    MAPS_ICONS_CHALLENGES_AWARDS_VIEW_RIBBON_MEDIUM = b'../maps/icons/challenges/awards_view/ribbon_medium.png'
-    MAPS_ICONS_CHALLENGES_AWARDS_VIEW_RIBBON_SMALL = b'../maps/icons/challenges/awards_view/ribbon_small.png'
+    MAPS_ICONS_CHALLENGES_AWARDS_VIEW_BG_DEFAULT = b'../maps/icons/challenges/awards_view/bg/default.png'
+    MAPS_ICONS_CHALLENGES_AWARDS_VIEW_RIBBON_DEFAULT_EXTRALARGE = b'../maps/icons/challenges/awards_view/ribbon/default_extraLarge.png'
+    MAPS_ICONS_CHALLENGES_AWARDS_VIEW_RIBBON_DEFAULT_LARGE = b'../maps/icons/challenges/awards_view/ribbon/default_large.png'
+    MAPS_ICONS_CHALLENGES_AWARDS_VIEW_RIBBON_DEFAULT_MEDIUM = b'../maps/icons/challenges/awards_view/ribbon/default_medium.png'
+    MAPS_ICONS_CHALLENGES_AWARDS_VIEW_RIBBON_DEFAULT_SMALL = b'../maps/icons/challenges/awards_view/ribbon/default_small.png'
     MAPS_ICONS_CLANS_CLAN_CARD_HEADER = b'../maps/icons/clans/clan_card_header.png'
     MAPS_ICONS_CLANS_DEFAULT_CLAN_ICON128X128 = b'../maps/icons/clans/default_clan_icon128x128.png'
     MAPS_ICONS_CLANS_DEFAULT_CLAN_ICON16X16 = b'../maps/icons/clans/default_clan_icon16x16.png'
@@ -8478,6 +8533,8 @@ class RES_ICONS(object):
     MAPS_ICONS_CREWWIDGET_SLOT_SMALL_UNTRAINEDTANKMANHIGHLIGHT = b'../maps/icons/crewWidget/slot/small/untrainedTankmanHighlight.png'
     MAPS_ICONS_CREWWIDGET_SLOT_SMALL_UNTRAINEDTANKMANHIGHLIGHTHIGH = b'../maps/icons/crewWidget/slot/small/untrainedTankmanHighlightHigh.png'
     MAPS_ICONS_CRYSTALSINFO_BG = b'../maps/icons/crystalsInfo/bg.png'
+    MAPS_ICONS_CRYSTALSINFO_BONES_32X32 = b'../maps/icons/crystalsInfo/bones_32x32.png'
+    MAPS_ICONS_CRYSTALSINFO_CROWN = b'../maps/icons/crystalsInfo/crown.png'
     MAPS_ICONS_CRYSTALSINFO_GLOW_CARD_BIG = b'../maps/icons/crystalsInfo/glow_card_big.png'
     MAPS_ICONS_CRYSTALSINFO_GLOW_CARD_MAIN = b'../maps/icons/crystalsInfo/glow_card_main.png'
     MAPS_ICONS_CRYSTALSINFO_GLOW_CARD_SMALL = b'../maps/icons/crystalsInfo/glow_card_small.png'
@@ -8496,23 +8553,6 @@ class RES_ICONS(object):
     MAPS_ICONS_CRYSTALSINFO_SPEND_INSTRUCTIONS = b'../maps/icons/crystalsInfo/spend/instructions.png'
     MAPS_ICONS_CRYSTALSINFO_SPEND_SPECIALEQUIPMENT = b'../maps/icons/crystalsInfo/spend/specialEquipment.png'
     MAPS_ICONS_CRYSTALSINFO_SPEND_TANKS = b'../maps/icons/crystalsInfo/spend/tanks.png'
-    MAPS_ICONS_CURRENCY_RESERVES_ALERT = b'../maps/icons/currency_reserves/alert.png'
-    MAPS_ICONS_CURRENCY_RESERVES_AWARD_BACKGROUND = b'../maps/icons/currency_reserves/award_background.png'
-    MAPS_ICONS_CURRENCY_RESERVES_CHECK = b'../maps/icons/currency_reserves/check.png'
-    MAPS_ICONS_CURRENCY_RESERVES_HIGHLIGHT_ALERT = b'../maps/icons/currency_reserves/highlight_alert.png'
-    MAPS_ICONS_CURRENCY_RESERVES_HIGHLIGHT_COUNTDOWN = b'../maps/icons/currency_reserves/highlight_countdown.png'
-    MAPS_ICONS_CURRENCY_RESERVES_HIGHLIGHT_FULL = b'../maps/icons/currency_reserves/highlight_full.png'
-    MAPS_ICONS_CURRENCY_RESERVES_HIGHLIGHT_INACTIVE = b'../maps/icons/currency_reserves/highlight_inactive.png'
-    MAPS_ICONS_CURRENCY_RESERVES_ICON_INFO = b'../maps/icons/currency_reserves/icon_info.png'
-    MAPS_ICONS_CURRENCY_RESERVES_INFORMATION = b'../maps/icons/currency_reserves/information.png'
-    MAPS_ICONS_CURRENCY_RESERVES_LOCK = b'../maps/icons/currency_reserves/lock.png'
-    MAPS_ICONS_CURRENCY_RESERVES_PREMIUM_GLOW = b'../maps/icons/currency_reserves/premium_glow.png'
-    MAPS_ICONS_CURRENCY_RESERVES_PREMIUM_ICON = b'../maps/icons/currency_reserves/premium_icon.png'
-    MAPS_ICONS_CURRENCY_RESERVES_RIBBON = b'../maps/icons/currency_reserves/ribbon.png'
-    MAPS_ICONS_CURRENCY_RESERVES_TIME = b'../maps/icons/currency_reserves/time.png'
-    MAPS_ICONS_CURRENCY_RESERVES_UNAVAILABLE = b'../maps/icons/currency_reserves/unavailable.png'
-    MAPS_ICONS_CURRENCY_RESERVES_WOTPLUS_GLOW = b'../maps/icons/currency_reserves/wotplus_glow.png'
-    MAPS_ICONS_CURRENCY_RESERVES_WOTPLUS_ICON = b'../maps/icons/currency_reserves/wotplus_icon.png'
     MAPS_ICONS_CUSTOMIZATION_BRUSH_RARE = b'../maps/icons/customization/brush_rare.png'
     MAPS_ICONS_CUSTOMIZATION_CHAINED_ICO = b'../maps/icons/customization/chained_ico.png'
     MAPS_ICONS_CUSTOMIZATION_CHAINED_SLOT = b'../maps/icons/customization/chained_slot.png'
@@ -11188,7 +11228,13 @@ class RES_ICONS(object):
     MAPS_ICONS_DOGTAGS_BIG_BACKGROUNDS_BACKGROUND_683_0 = b'../maps/icons/dogtags/big/backgrounds/background_683_0.png'
     MAPS_ICONS_DOGTAGS_BIG_BACKGROUNDS_BACKGROUND_684_0 = b'../maps/icons/dogtags/big/backgrounds/background_684_0.png'
     MAPS_ICONS_DOGTAGS_BIG_BACKGROUNDS_BACKGROUND_685_0 = b'../maps/icons/dogtags/big/backgrounds/background_685_0.png'
+    MAPS_ICONS_DOGTAGS_BIG_BACKGROUNDS_BACKGROUND_686_0 = b'../maps/icons/dogtags/big/backgrounds/background_686_0.png'
+    MAPS_ICONS_DOGTAGS_BIG_BACKGROUNDS_BACKGROUND_687_0 = b'../maps/icons/dogtags/big/backgrounds/background_687_0.png'
+    MAPS_ICONS_DOGTAGS_BIG_BACKGROUNDS_BACKGROUND_688_0 = b'../maps/icons/dogtags/big/backgrounds/background_688_0.png'
+    MAPS_ICONS_DOGTAGS_BIG_BACKGROUNDS_BACKGROUND_689_0 = b'../maps/icons/dogtags/big/backgrounds/background_689_0.png'
     MAPS_ICONS_DOGTAGS_BIG_BACKGROUNDS_BACKGROUND_68_0 = b'../maps/icons/dogtags/big/backgrounds/background_68_0.png'
+    MAPS_ICONS_DOGTAGS_BIG_BACKGROUNDS_BACKGROUND_690_0 = b'../maps/icons/dogtags/big/backgrounds/background_690_0.png'
+    MAPS_ICONS_DOGTAGS_BIG_BACKGROUNDS_BACKGROUND_691_0 = b'../maps/icons/dogtags/big/backgrounds/background_691_0.png'
     MAPS_ICONS_DOGTAGS_BIG_BACKGROUNDS_BACKGROUND_69_0 = b'../maps/icons/dogtags/big/backgrounds/background_69_0.png'
     MAPS_ICONS_DOGTAGS_BIG_BACKGROUNDS_BACKGROUND_700_0 = b'../maps/icons/dogtags/big/backgrounds/background_700_0.png'
     MAPS_ICONS_DOGTAGS_BIG_BACKGROUNDS_BACKGROUND_70_0 = b'../maps/icons/dogtags/big/backgrounds/background_70_0.png'
@@ -11823,7 +11869,13 @@ class RES_ICONS(object):
     MAPS_ICONS_DOGTAGS_MINI_BACKGROUNDS_BACKGROUND_683_0 = b'../maps/icons/dogtags/mini/backgrounds/background_683_0.png'
     MAPS_ICONS_DOGTAGS_MINI_BACKGROUNDS_BACKGROUND_684_0 = b'../maps/icons/dogtags/mini/backgrounds/background_684_0.png'
     MAPS_ICONS_DOGTAGS_MINI_BACKGROUNDS_BACKGROUND_685_0 = b'../maps/icons/dogtags/mini/backgrounds/background_685_0.png'
+    MAPS_ICONS_DOGTAGS_MINI_BACKGROUNDS_BACKGROUND_686_0 = b'../maps/icons/dogtags/mini/backgrounds/background_686_0.png'
+    MAPS_ICONS_DOGTAGS_MINI_BACKGROUNDS_BACKGROUND_687_0 = b'../maps/icons/dogtags/mini/backgrounds/background_687_0.png'
+    MAPS_ICONS_DOGTAGS_MINI_BACKGROUNDS_BACKGROUND_688_0 = b'../maps/icons/dogtags/mini/backgrounds/background_688_0.png'
+    MAPS_ICONS_DOGTAGS_MINI_BACKGROUNDS_BACKGROUND_689_0 = b'../maps/icons/dogtags/mini/backgrounds/background_689_0.png'
     MAPS_ICONS_DOGTAGS_MINI_BACKGROUNDS_BACKGROUND_68_0 = b'../maps/icons/dogtags/mini/backgrounds/background_68_0.png'
+    MAPS_ICONS_DOGTAGS_MINI_BACKGROUNDS_BACKGROUND_690_0 = b'../maps/icons/dogtags/mini/backgrounds/background_690_0.png'
+    MAPS_ICONS_DOGTAGS_MINI_BACKGROUNDS_BACKGROUND_691_0 = b'../maps/icons/dogtags/mini/backgrounds/background_691_0.png'
     MAPS_ICONS_DOGTAGS_MINI_BACKGROUNDS_BACKGROUND_69_0 = b'../maps/icons/dogtags/mini/backgrounds/background_69_0.png'
     MAPS_ICONS_DOGTAGS_MINI_BACKGROUNDS_BACKGROUND_700_0 = b'../maps/icons/dogtags/mini/backgrounds/background_700_0.png'
     MAPS_ICONS_DOGTAGS_MINI_BACKGROUNDS_BACKGROUND_70_0 = b'../maps/icons/dogtags/mini/backgrounds/background_70_0.png'
@@ -12176,6 +12228,12 @@ class RES_ICONS(object):
     MAPS_ICONS_DOGTAGS_S232X174_BACKGROUNDS_BACKGROUND_683_0 = b'../maps/icons/dogtags/s232x174/backgrounds/background_683_0.png'
     MAPS_ICONS_DOGTAGS_S232X174_BACKGROUNDS_BACKGROUND_684_0 = b'../maps/icons/dogtags/s232x174/backgrounds/background_684_0.png'
     MAPS_ICONS_DOGTAGS_S232X174_BACKGROUNDS_BACKGROUND_685_0 = b'../maps/icons/dogtags/s232x174/backgrounds/background_685_0.png'
+    MAPS_ICONS_DOGTAGS_S232X174_BACKGROUNDS_BACKGROUND_686_0 = b'../maps/icons/dogtags/s232x174/backgrounds/background_686_0.png'
+    MAPS_ICONS_DOGTAGS_S232X174_BACKGROUNDS_BACKGROUND_687_0 = b'../maps/icons/dogtags/s232x174/backgrounds/background_687_0.png'
+    MAPS_ICONS_DOGTAGS_S232X174_BACKGROUNDS_BACKGROUND_688_0 = b'../maps/icons/dogtags/s232x174/backgrounds/background_688_0.png'
+    MAPS_ICONS_DOGTAGS_S232X174_BACKGROUNDS_BACKGROUND_689_0 = b'../maps/icons/dogtags/s232x174/backgrounds/background_689_0.png'
+    MAPS_ICONS_DOGTAGS_S232X174_BACKGROUNDS_BACKGROUND_690_0 = b'../maps/icons/dogtags/s232x174/backgrounds/background_690_0.png'
+    MAPS_ICONS_DOGTAGS_S232X174_BACKGROUNDS_BACKGROUND_691_0 = b'../maps/icons/dogtags/s232x174/backgrounds/background_691_0.png'
     MAPS_ICONS_DOGTAGS_S232X174_BACKGROUNDS_BACKGROUND_700_0 = b'../maps/icons/dogtags/s232x174/backgrounds/background_700_0.png'
     MAPS_ICONS_DOGTAGS_S232X174_ENGRAVINGS_ENGRAVING_600_0 = b'../maps/icons/dogtags/s232x174/engravings/engraving_600_0.png'
     MAPS_ICONS_DOGTAGS_S232X174_ENGRAVINGS_ENGRAVING_601_0 = b'../maps/icons/dogtags/s232x174/engravings/engraving_601_0.png'
@@ -12256,6 +12314,12 @@ class RES_ICONS(object):
     MAPS_ICONS_DOGTAGS_S296X222_BACKGROUNDS_BACKGROUND_683_0 = b'../maps/icons/dogtags/s296x222/backgrounds/background_683_0.png'
     MAPS_ICONS_DOGTAGS_S296X222_BACKGROUNDS_BACKGROUND_684_0 = b'../maps/icons/dogtags/s296x222/backgrounds/background_684_0.png'
     MAPS_ICONS_DOGTAGS_S296X222_BACKGROUNDS_BACKGROUND_685_0 = b'../maps/icons/dogtags/s296x222/backgrounds/background_685_0.png'
+    MAPS_ICONS_DOGTAGS_S296X222_BACKGROUNDS_BACKGROUND_686_0 = b'../maps/icons/dogtags/s296x222/backgrounds/background_686_0.png'
+    MAPS_ICONS_DOGTAGS_S296X222_BACKGROUNDS_BACKGROUND_687_0 = b'../maps/icons/dogtags/s296x222/backgrounds/background_687_0.png'
+    MAPS_ICONS_DOGTAGS_S296X222_BACKGROUNDS_BACKGROUND_688_0 = b'../maps/icons/dogtags/s296x222/backgrounds/background_688_0.png'
+    MAPS_ICONS_DOGTAGS_S296X222_BACKGROUNDS_BACKGROUND_689_0 = b'../maps/icons/dogtags/s296x222/backgrounds/background_689_0.png'
+    MAPS_ICONS_DOGTAGS_S296X222_BACKGROUNDS_BACKGROUND_690_0 = b'../maps/icons/dogtags/s296x222/backgrounds/background_690_0.png'
+    MAPS_ICONS_DOGTAGS_S296X222_BACKGROUNDS_BACKGROUND_691_0 = b'../maps/icons/dogtags/s296x222/backgrounds/background_691_0.png'
     MAPS_ICONS_DOGTAGS_S296X222_BACKGROUNDS_BACKGROUND_700_0 = b'../maps/icons/dogtags/s296x222/backgrounds/background_700_0.png'
     MAPS_ICONS_DOGTAGS_S296X222_ENGRAVINGS_ENGRAVING_600_0 = b'../maps/icons/dogtags/s296x222/engravings/engraving_600_0.png'
     MAPS_ICONS_DOGTAGS_S296X222_ENGRAVINGS_ENGRAVING_601_0 = b'../maps/icons/dogtags/s296x222/engravings/engraving_601_0.png'
@@ -12336,6 +12400,12 @@ class RES_ICONS(object):
     MAPS_ICONS_DOGTAGS_S400X300_BACKGROUNDS_BACKGROUND_683_0 = b'../maps/icons/dogtags/s400x300/backgrounds/background_683_0.png'
     MAPS_ICONS_DOGTAGS_S400X300_BACKGROUNDS_BACKGROUND_684_0 = b'../maps/icons/dogtags/s400x300/backgrounds/background_684_0.png'
     MAPS_ICONS_DOGTAGS_S400X300_BACKGROUNDS_BACKGROUND_685_0 = b'../maps/icons/dogtags/s400x300/backgrounds/background_685_0.png'
+    MAPS_ICONS_DOGTAGS_S400X300_BACKGROUNDS_BACKGROUND_686_0 = b'../maps/icons/dogtags/s400x300/backgrounds/background_686_0.png'
+    MAPS_ICONS_DOGTAGS_S400X300_BACKGROUNDS_BACKGROUND_687_0 = b'../maps/icons/dogtags/s400x300/backgrounds/background_687_0.png'
+    MAPS_ICONS_DOGTAGS_S400X300_BACKGROUNDS_BACKGROUND_688_0 = b'../maps/icons/dogtags/s400x300/backgrounds/background_688_0.png'
+    MAPS_ICONS_DOGTAGS_S400X300_BACKGROUNDS_BACKGROUND_689_0 = b'../maps/icons/dogtags/s400x300/backgrounds/background_689_0.png'
+    MAPS_ICONS_DOGTAGS_S400X300_BACKGROUNDS_BACKGROUND_690_0 = b'../maps/icons/dogtags/s400x300/backgrounds/background_690_0.png'
+    MAPS_ICONS_DOGTAGS_S400X300_BACKGROUNDS_BACKGROUND_691_0 = b'../maps/icons/dogtags/s400x300/backgrounds/background_691_0.png'
     MAPS_ICONS_DOGTAGS_S400X300_BACKGROUNDS_BACKGROUND_700_0 = b'../maps/icons/dogtags/s400x300/backgrounds/background_700_0.png'
     MAPS_ICONS_DOGTAGS_S400X300_ENGRAVINGS_ENGRAVING_600_0 = b'../maps/icons/dogtags/s400x300/engravings/engraving_600_0.png'
     MAPS_ICONS_DOGTAGS_S400X300_ENGRAVINGS_ENGRAVING_601_0 = b'../maps/icons/dogtags/s400x300/engravings/engraving_601_0.png'
@@ -12526,7 +12596,13 @@ class RES_ICONS(object):
     MAPS_ICONS_DOGTAGS_SMALL_BACKGROUNDS_BACKGROUND_683_0 = b'../maps/icons/dogtags/small/backgrounds/background_683_0.png'
     MAPS_ICONS_DOGTAGS_SMALL_BACKGROUNDS_BACKGROUND_684_0 = b'../maps/icons/dogtags/small/backgrounds/background_684_0.png'
     MAPS_ICONS_DOGTAGS_SMALL_BACKGROUNDS_BACKGROUND_685_0 = b'../maps/icons/dogtags/small/backgrounds/background_685_0.png'
+    MAPS_ICONS_DOGTAGS_SMALL_BACKGROUNDS_BACKGROUND_686_0 = b'../maps/icons/dogtags/small/backgrounds/background_686_0.png'
+    MAPS_ICONS_DOGTAGS_SMALL_BACKGROUNDS_BACKGROUND_687_0 = b'../maps/icons/dogtags/small/backgrounds/background_687_0.png'
+    MAPS_ICONS_DOGTAGS_SMALL_BACKGROUNDS_BACKGROUND_688_0 = b'../maps/icons/dogtags/small/backgrounds/background_688_0.png'
+    MAPS_ICONS_DOGTAGS_SMALL_BACKGROUNDS_BACKGROUND_689_0 = b'../maps/icons/dogtags/small/backgrounds/background_689_0.png'
     MAPS_ICONS_DOGTAGS_SMALL_BACKGROUNDS_BACKGROUND_68_0 = b'../maps/icons/dogtags/small/backgrounds/background_68_0.png'
+    MAPS_ICONS_DOGTAGS_SMALL_BACKGROUNDS_BACKGROUND_690_0 = b'../maps/icons/dogtags/small/backgrounds/background_690_0.png'
+    MAPS_ICONS_DOGTAGS_SMALL_BACKGROUNDS_BACKGROUND_691_0 = b'../maps/icons/dogtags/small/backgrounds/background_691_0.png'
     MAPS_ICONS_DOGTAGS_SMALL_BACKGROUNDS_BACKGROUND_69_0 = b'../maps/icons/dogtags/small/backgrounds/background_69_0.png'
     MAPS_ICONS_DOGTAGS_SMALL_BACKGROUNDS_BACKGROUND_700_0 = b'../maps/icons/dogtags/small/backgrounds/background_700_0.png'
     MAPS_ICONS_DOGTAGS_SMALL_BACKGROUNDS_BACKGROUND_70_0 = b'../maps/icons/dogtags/small/backgrounds/background_70_0.png'
@@ -14120,6 +14196,8 @@ class RES_ICONS(object):
     MAPS_ICONS_HANGAR_CAROUSEL_CARDS_CORNERS_BP_POINTS_BONUS = b'../maps/icons/hangar/carousel/cards/corners/bp_points_bonus.png'
     MAPS_ICONS_HANGAR_CAROUSEL_CARDS_CORNERS_CRYSTAL = b'../maps/icons/hangar/carousel/cards/corners/crystal.png'
     MAPS_ICONS_HANGAR_CAROUSEL_CARDS_CORNERS_CRYSTAL_LIMIT = b'../maps/icons/hangar/carousel/cards/corners/crystal_limit.png'
+    MAPS_ICONS_HANGAR_CAROUSEL_CARDS_CORNERS_FREEXP = b'../maps/icons/hangar/carousel/cards/corners/freeXP.png'
+    MAPS_ICONS_HANGAR_CAROUSEL_CARDS_CORNERS_FREEXP_LIMIT = b'../maps/icons/hangar/carousel/cards/corners/freeXP_limit.png'
     MAPS_ICONS_HANGAR_CAROUSEL_CARDS_CORNERS_MULTIPLIER = b'../maps/icons/hangar/carousel/cards/corners/multiplier.png'
     MAPS_ICONS_HANGAR_CAROUSEL_CARDS_CORNERS_WOT_PLUS = b'../maps/icons/hangar/carousel/cards/corners/wot_plus.png'
     MAPS_ICONS_HANGAR_CAROUSEL_CARDS_FLAGS_X400X300_CHINA = b'../maps/icons/hangar/carousel/cards/flags/x400x300/china.png'
@@ -14151,6 +14229,8 @@ class RES_ICONS(object):
     MAPS_ICONS_HANGAR_FILTER_SPECIAL_ELITE_UPSCALE = b'../maps/icons/hangar/filter/special/elite_upscale.png'
     MAPS_ICONS_HANGAR_FILTER_SPECIAL_FAVORITE = b'../maps/icons/hangar/filter/special/favorite.png'
     MAPS_ICONS_HANGAR_FILTER_SPECIAL_FAVORITE_UPSCALE = b'../maps/icons/hangar/filter/special/favorite_upscale.png'
+    MAPS_ICONS_HANGAR_FILTER_SPECIAL_FREEXPRESERVE = b'../maps/icons/hangar/filter/special/freeXpReserve.png'
+    MAPS_ICONS_HANGAR_FILTER_SPECIAL_FREEXPRESERVE_UPSCALE = b'../maps/icons/hangar/filter/special/freeXpReserve_upscale.png'
     MAPS_ICONS_HANGAR_FILTER_SPECIAL_ISCOMMONPROGRESSION = b'../maps/icons/hangar/filter/special/isCommonProgression.png'
     MAPS_ICONS_HANGAR_FILTER_SPECIAL_ISCOMMONPROGRESSION_UPSCALE = b'../maps/icons/hangar/filter/special/isCommonProgression_upscale.png'
     MAPS_ICONS_HANGAR_FILTER_SPECIAL_OWN3DSTYLE = b'../maps/icons/hangar/filter/special/own3DStyle.png'
@@ -14444,6 +14524,18 @@ class RES_ICONS(object):
     MAPS_ICONS_HANGAREVENTBANNERS_EVENT_PM4ENTRYPOINT_ADAPTIVE_BG_BIG = b'../maps/icons/hangarEventBanners/event/PM4EntryPoint/adaptive/bg_big.png'
     MAPS_ICONS_HANGAREVENTBANNERS_EVENT_PM4ENTRYPOINT_ADAPTIVE_BG_MEDIUM = b'../maps/icons/hangarEventBanners/event/PM4EntryPoint/adaptive/bg_medium.png'
     MAPS_ICONS_HANGAREVENTBANNERS_EVENT_PM4ENTRYPOINT_ADAPTIVE_BG_SMALL = b'../maps/icons/hangarEventBanners/event/PM4EntryPoint/adaptive/bg_small.png'
+    MAPS_ICONS_HANGAREVENTBANNERS_EVENT_SENIORITYAWARDSEVENTBANNER_BG_BIG = b'../maps/icons/hangarEventBanners/event/SeniorityAwardsEventBanner/bg_big.png'
+    MAPS_ICONS_HANGAREVENTBANNERS_EVENT_SENIORITYAWARDSEVENTBANNER_BG_BIG_DISABLED = b'../maps/icons/hangarEventBanners/event/SeniorityAwardsEventBanner/bg_big_disabled.png'
+    MAPS_ICONS_HANGAREVENTBANNERS_EVENT_SENIORITYAWARDSEVENTBANNER_BG_MEDIUM = b'../maps/icons/hangarEventBanners/event/SeniorityAwardsEventBanner/bg_medium.png'
+    MAPS_ICONS_HANGAREVENTBANNERS_EVENT_SENIORITYAWARDSEVENTBANNER_BG_MEDIUM_DISABLED = b'../maps/icons/hangarEventBanners/event/SeniorityAwardsEventBanner/bg_medium_disabled.png'
+    MAPS_ICONS_HANGAREVENTBANNERS_EVENT_SENIORITYAWARDSEVENTBANNER_BG_SMALL = b'../maps/icons/hangarEventBanners/event/SeniorityAwardsEventBanner/bg_small.png'
+    MAPS_ICONS_HANGAREVENTBANNERS_EVENT_SENIORITYAWARDSEVENTBANNER_BG_SMALL_DISABLED = b'../maps/icons/hangarEventBanners/event/SeniorityAwardsEventBanner/bg_small_disabled.png'
+    MAPS_ICONS_HANGAREVENTBANNERS_EVENT_SENIORITYAWARDSEVENTBANNER_ADAPTIVE_BG_BIG = b'../maps/icons/hangarEventBanners/event/SeniorityAwardsEventBanner/adaptive/bg_big.png'
+    MAPS_ICONS_HANGAREVENTBANNERS_EVENT_SENIORITYAWARDSEVENTBANNER_ADAPTIVE_BG_BIG_DISABLED = b'../maps/icons/hangarEventBanners/event/SeniorityAwardsEventBanner/adaptive/bg_big_disabled.png'
+    MAPS_ICONS_HANGAREVENTBANNERS_EVENT_SENIORITYAWARDSEVENTBANNER_ADAPTIVE_BG_MEDIUM = b'../maps/icons/hangarEventBanners/event/SeniorityAwardsEventBanner/adaptive/bg_medium.png'
+    MAPS_ICONS_HANGAREVENTBANNERS_EVENT_SENIORITYAWARDSEVENTBANNER_ADAPTIVE_BG_MEDIUM_DISABLED = b'../maps/icons/hangarEventBanners/event/SeniorityAwardsEventBanner/adaptive/bg_medium_disabled.png'
+    MAPS_ICONS_HANGAREVENTBANNERS_EVENT_SENIORITYAWARDSEVENTBANNER_ADAPTIVE_BG_SMALL = b'../maps/icons/hangarEventBanners/event/SeniorityAwardsEventBanner/adaptive/bg_small.png'
+    MAPS_ICONS_HANGAREVENTBANNERS_EVENT_SENIORITYAWARDSEVENTBANNER_ADAPTIVE_BG_SMALL_DISABLED = b'../maps/icons/hangarEventBanners/event/SeniorityAwardsEventBanner/adaptive/bg_small_disabled.png'
     MAPS_ICONS_HANGAREVENTBANNERS_EVENT_STRONGHOLDEVENTBANNER_BG_BIG = b'../maps/icons/hangarEventBanners/event/StrongholdEventBanner/bg_big.png'
     MAPS_ICONS_HANGAREVENTBANNERS_EVENT_STRONGHOLDEVENTBANNER_BG_BIG_DISABLED = b'../maps/icons/hangarEventBanners/event/StrongholdEventBanner/bg_big_disabled.png'
     MAPS_ICONS_HANGAREVENTBANNERS_EVENT_STRONGHOLDEVENTBANNER_BG_MEDIUM = b'../maps/icons/hangarEventBanners/event/StrongholdEventBanner/bg_medium.png'
@@ -14795,6 +14887,7 @@ class RES_ICONS(object):
     MAPS_ICONS_LIBRARY_FREEXPICONBIG24X24 = b'../maps/icons/library/freeXPIconBig24x24.png'
     MAPS_ICONS_LIBRARY_FREEXPICONINACTIVE_1 = b'../maps/icons/library/FreeXpIconInactive-1.png'
     MAPS_ICONS_LIBRARY_FREEXPICON_23X22 = b'../maps/icons/library/freeXpIcon_23x22.png'
+    MAPS_ICONS_LIBRARY_FREEXPRESERVE_SMALL = b'../maps/icons/library/freeXpReserve_small.png'
     MAPS_ICONS_LIBRARY_FREEXPSMALLICON_1 = b'../maps/icons/library/freeXPSmallIcon-1.png'
     MAPS_ICONS_LIBRARY_FREE_XP_ICON_80X80 = b'../maps/icons/library/free_xp_icon_80x80.png'
     MAPS_ICONS_LIBRARY_FRIENDSHIPICON_1 = b'../maps/icons/library/friendshipIcon-1.png'
@@ -14813,6 +14906,7 @@ class RES_ICONS(object):
     MAPS_ICONS_LIBRARY_GIFTICONDISABLED = b'../maps/icons/library/giftIconDisabled.png'
     MAPS_ICONS_LIBRARY_GIFTICONENABLED = b'../maps/icons/library/giftIconEnabled.png'
     MAPS_ICONS_LIBRARY_GOLD = b'../maps/icons/library/gold.png'
+    MAPS_ICONS_LIBRARY_GOLDANDCREDITSANDFREEXPICON_1 = b'../maps/icons/library/GoldAndCreditsAndFreeXPIcon-1.png'
     MAPS_ICONS_LIBRARY_GOLDANDCREDITSICON_1 = b'../maps/icons/library/GoldAndCreditsIcon-1.png'
     MAPS_ICONS_LIBRARY_GOLDICON_1 = b'../maps/icons/library/GoldIcon-1.png'
     MAPS_ICONS_LIBRARY_GOLDICON_2 = b'../maps/icons/library/GoldIcon-2.png'
@@ -15138,6 +15232,9 @@ class RES_ICONS(object):
     MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_247 = b'../maps/icons/library/badges/110x110/badge_247.png'
     MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_250 = b'../maps/icons/library/badges/110x110/badge_250.png'
     MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_251 = b'../maps/icons/library/badges/110x110/badge_251.png'
+    MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_253 = b'../maps/icons/library/badges/110x110/badge_253.png'
+    MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_254 = b'../maps/icons/library/badges/110x110/badge_254.png'
+    MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_255 = b'../maps/icons/library/badges/110x110/badge_255.png'
     MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_36 = b'../maps/icons/library/badges/110x110/badge_36.png'
     MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_37 = b'../maps/icons/library/badges/110x110/badge_37.png'
     MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_38 = b'../maps/icons/library/badges/110x110/badge_38.png'
@@ -15314,6 +15411,11 @@ class RES_ICONS(object):
     MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_249 = b'../maps/icons/library/badges/220x220/badge_249.png'
     MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_250 = b'../maps/icons/library/badges/220x220/badge_250.png'
     MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_251 = b'../maps/icons/library/badges/220x220/badge_251.png'
+    MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_252 = b'../maps/icons/library/badges/220x220/badge_252.png'
+    MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_253 = b'../maps/icons/library/badges/220x220/badge_253.png'
+    MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_254 = b'../maps/icons/library/badges/220x220/badge_254.png'
+    MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_255 = b'../maps/icons/library/badges/220x220/badge_255.png'
+    MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_256 = b'../maps/icons/library/badges/220x220/badge_256.png'
     MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_36 = b'../maps/icons/library/badges/220x220/badge_36.png'
     MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_37 = b'../maps/icons/library/badges/220x220/badge_37.png'
     MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_38 = b'../maps/icons/library/badges/220x220/badge_38.png'
@@ -15525,6 +15627,11 @@ class RES_ICONS(object):
     MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_25 = b'../maps/icons/library/badges/24x24/badge_25.png'
     MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_250 = b'../maps/icons/library/badges/24x24/badge_250.png'
     MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_251 = b'../maps/icons/library/badges/24x24/badge_251.png'
+    MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_252 = b'../maps/icons/library/badges/24x24/badge_252.png'
+    MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_253 = b'../maps/icons/library/badges/24x24/badge_253.png'
+    MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_254 = b'../maps/icons/library/badges/24x24/badge_254.png'
+    MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_255 = b'../maps/icons/library/badges/24x24/badge_255.png'
+    MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_256 = b'../maps/icons/library/badges/24x24/badge_256.png'
     MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_26 = b'../maps/icons/library/badges/24x24/badge_26.png'
     MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_27 = b'../maps/icons/library/badges/24x24/badge_27.png'
     MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_28 = b'../maps/icons/library/badges/24x24/badge_28.png'
@@ -15638,6 +15745,7 @@ class RES_ICONS(object):
     MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_233 = b'../maps/icons/library/badges/32x32/badge_233.png'
     MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_241 = b'../maps/icons/library/badges/32x32/badge_241.png'
     MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_244 = b'../maps/icons/library/badges/32x32/badge_244.png'
+    MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_256 = b'../maps/icons/library/badges/32x32/badge_256.png'
     MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_56 = b'../maps/icons/library/badges/32x32/badge_56.png'
     MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_57 = b'../maps/icons/library/badges/32x32/badge_57.png'
     MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_94 = b'../maps/icons/library/badges/32x32/badge_94.png'
@@ -15730,6 +15838,10 @@ class RES_ICONS(object):
     MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_247 = b'../maps/icons/library/badges/400x300/badge_247.png'
     MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_250 = b'../maps/icons/library/badges/400x300/badge_250.png'
     MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_251 = b'../maps/icons/library/badges/400x300/badge_251.png'
+    MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_252 = b'../maps/icons/library/badges/400x300/badge_252.png'
+    MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_254 = b'../maps/icons/library/badges/400x300/badge_254.png'
+    MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_255 = b'../maps/icons/library/badges/400x300/badge_255.png'
+    MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_256 = b'../maps/icons/library/badges/400x300/badge_256.png'
     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_1 = b'../maps/icons/library/badges/48x48/badge_1.png'
     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_10 = b'../maps/icons/library/badges/48x48/badge_10.png'
     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_100 = b'../maps/icons/library/badges/48x48/badge_100.png'
@@ -15893,6 +16005,11 @@ class RES_ICONS(object):
     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_25 = b'../maps/icons/library/badges/48x48/badge_25.png'
     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_250 = b'../maps/icons/library/badges/48x48/badge_250.png'
     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_251 = b'../maps/icons/library/badges/48x48/badge_251.png'
+    MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_252 = b'../maps/icons/library/badges/48x48/badge_252.png'
+    MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_253 = b'../maps/icons/library/badges/48x48/badge_253.png'
+    MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_254 = b'../maps/icons/library/badges/48x48/badge_254.png'
+    MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_255 = b'../maps/icons/library/badges/48x48/badge_255.png'
+    MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_256 = b'../maps/icons/library/badges/48x48/badge_256.png'
     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_26 = b'../maps/icons/library/badges/48x48/badge_26.png'
     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_27 = b'../maps/icons/library/badges/48x48/badge_27.png'
     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_28 = b'../maps/icons/library/badges/48x48/badge_28.png'
@@ -16144,6 +16261,11 @@ class RES_ICONS(object):
     MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_25 = b'../maps/icons/library/badges/80x80/badge_25.png'
     MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_250 = b'../maps/icons/library/badges/80x80/badge_250.png'
     MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_251 = b'../maps/icons/library/badges/80x80/badge_251.png'
+    MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_252 = b'../maps/icons/library/badges/80x80/badge_252.png'
+    MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_253 = b'../maps/icons/library/badges/80x80/badge_253.png'
+    MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_254 = b'../maps/icons/library/badges/80x80/badge_254.png'
+    MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_255 = b'../maps/icons/library/badges/80x80/badge_255.png'
+    MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_256 = b'../maps/icons/library/badges/80x80/badge_256.png'
     MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_26 = b'../maps/icons/library/badges/80x80/badge_26.png'
     MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_27 = b'../maps/icons/library/badges/80x80/badge_27.png'
     MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_28 = b'../maps/icons/library/badges/80x80/badge_28.png'
@@ -16248,6 +16370,7 @@ class RES_ICONS(object):
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_233 = b'../maps/icons/library/badges/strips/100x40/strip_233.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_241 = b'../maps/icons/library/badges/strips/100x40/strip_241.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_244 = b'../maps/icons/library/badges/strips/100x40/strip_244.png'
+    MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_256 = b'../maps/icons/library/badges/strips/100x40/strip_256.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_56 = b'../maps/icons/library/badges/strips/100x40/strip_56.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_57 = b'../maps/icons/library/badges/strips/100x40/strip_57.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_94 = b'../maps/icons/library/badges/strips/100x40/strip_94.png'
@@ -16270,6 +16393,7 @@ class RES_ICONS(object):
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_233 = b'../maps/icons/library/badges/strips/64x24/strip_233.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_241 = b'../maps/icons/library/badges/strips/64x24/strip_241.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_244 = b'../maps/icons/library/badges/strips/64x24/strip_244.png'
+    MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_256 = b'../maps/icons/library/badges/strips/64x24/strip_256.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_56 = b'../maps/icons/library/badges/strips/64x24/strip_56.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_57 = b'../maps/icons/library/badges/strips/64x24/strip_57.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_94 = b'../maps/icons/library/badges/strips/64x24/strip_94.png'
@@ -16292,6 +16416,7 @@ class RES_ICONS(object):
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_233 = b'../maps/icons/library/badges/strips/68x28/strip_233.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_241 = b'../maps/icons/library/badges/strips/68x28/strip_241.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_244 = b'../maps/icons/library/badges/strips/68x28/strip_244.png'
+    MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_256 = b'../maps/icons/library/badges/strips/68x28/strip_256.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_56 = b'../maps/icons/library/badges/strips/68x28/strip_56.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_57 = b'../maps/icons/library/badges/strips/68x28/strip_57.png'
     MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_94 = b'../maps/icons/library/badges/strips/68x28/strip_94.png'
@@ -16782,6 +16907,16 @@ class RES_ICONS(object):
     MAPS_ICONS_LOADOUT_SHELL_MECHANICS_LOWCHARGESHOT_PROPERTIES_X16X16_MODIFIED = b'../maps/icons/loadout/shell_mechanics/lowChargeShot/properties/x16x16/modified.png'
     MAPS_ICONS_LOADOUT_SHELL_MECHANICS_LOWCHARGESHOT_PROPERTIES_X24X24_MODIFIED = b'../maps/icons/loadout/shell_mechanics/lowChargeShot/properties/x24x24/modified.png'
     MAPS_ICONS_LOADOUT_SHELL_MECHANICS_LOWCHARGESHOT_PROPERTIES_X32X32_MODIFIED = b'../maps/icons/loadout/shell_mechanics/lowChargeShot/properties/x32x32/modified.png'
+    MAPS_ICONS_LOADOUT_SHELL_MECHANICS_MENACINGGAZE_PROPERTIES_SPECIAL_X120X120_MODIFIED = b'../maps/icons/loadout/shell_mechanics/menacingGaze/properties/special/x120x120/modified.png'
+    MAPS_ICONS_LOADOUT_SHELL_MECHANICS_MENACINGGAZE_PROPERTIES_SPECIAL_X16X16_MODIFIED = b'../maps/icons/loadout/shell_mechanics/menacingGaze/properties/special/x16x16/modified.png'
+    MAPS_ICONS_LOADOUT_SHELL_MECHANICS_MENACINGGAZE_PROPERTIES_SPECIAL_X24X24_MODIFIED = b'../maps/icons/loadout/shell_mechanics/menacingGaze/properties/special/x24x24/modified.png'
+    MAPS_ICONS_LOADOUT_SHELL_MECHANICS_MENACINGGAZE_PROPERTIES_SPECIAL_X32X32_MODIFIED = b'../maps/icons/loadout/shell_mechanics/menacingGaze/properties/special/x32x32/modified.png'
+    MAPS_ICONS_LOADOUT_SHELL_MECHANICS_MENACINGGAZE_PROPERTIES_SPECIAL_X60X60_MODIFIED = b'../maps/icons/loadout/shell_mechanics/menacingGaze/properties/special/x60x60/modified.png'
+    MAPS_ICONS_LOADOUT_SHELL_MECHANICS_MENACINGGAZE_PROPERTIES_X120X120_MODIFIED = b'../maps/icons/loadout/shell_mechanics/menacingGaze/properties/x120x120/modified.png'
+    MAPS_ICONS_LOADOUT_SHELL_MECHANICS_MENACINGGAZE_PROPERTIES_X16X16_MODIFIED = b'../maps/icons/loadout/shell_mechanics/menacingGaze/properties/x16x16/modified.png'
+    MAPS_ICONS_LOADOUT_SHELL_MECHANICS_MENACINGGAZE_PROPERTIES_X24X24_MODIFIED = b'../maps/icons/loadout/shell_mechanics/menacingGaze/properties/x24x24/modified.png'
+    MAPS_ICONS_LOADOUT_SHELL_MECHANICS_MENACINGGAZE_PROPERTIES_X32X32_MODIFIED = b'../maps/icons/loadout/shell_mechanics/menacingGaze/properties/x32x32/modified.png'
+    MAPS_ICONS_LOADOUT_SHELL_MECHANICS_MENACINGGAZE_PROPERTIES_X60X60_MODIFIED = b'../maps/icons/loadout/shell_mechanics/menacingGaze/properties/x60x60/modified.png'
     MAPS_ICONS_LOADOUT_SHELL_MECHANICS_SHELLPARAMSSWITCHER_PROPERTIES_X120X120_ANGLED_ARMOR = b'../maps/icons/loadout/shell_mechanics/shellParamsSwitcher/properties/x120x120/angled_armor.png'
     MAPS_ICONS_LOADOUT_SHELL_MECHANICS_SHELLPARAMSSWITCHER_PROPERTIES_X120X120_NOSCREEN = b'../maps/icons/loadout/shell_mechanics/shellParamsSwitcher/properties/x120x120/noscreen.png'
     MAPS_ICONS_LOADOUT_SHELL_MECHANICS_SHELLPARAMSSWITCHER_PROPERTIES_X120X120_SCREEN = b'../maps/icons/loadout/shell_mechanics/shellParamsSwitcher/properties/x120x120/screen.png'
@@ -16972,6 +17107,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_03_CAMPANIA_BIG = b'../maps/icons/map/03_campania_big.png'
     MAPS_ICONS_MAP_04_HIMMELSDORF = b'../maps/icons/map/04_himmelsdorf.png'
     MAPS_ICONS_MAP_05_PROHOROVKA = b'../maps/icons/map/05_prohorovka.png'
+    MAPS_ICONS_MAP_05_PROHOROVKA_COMP7_NB = b'../maps/icons/map/05_prohorovka_comp7_nb.png'
     MAPS_ICONS_MAP_06_ENSK = b'../maps/icons/map/06_ensk.png'
     MAPS_ICONS_MAP_06_ENSK_BIG = b'../maps/icons/map/06_ensk_big.png'
     MAPS_ICONS_MAP_07_LAKEVILLE = b'../maps/icons/map/07_lakeville.png'
@@ -16986,6 +17122,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_112_EIFFEL_TOWER_CTF = b'../maps/icons/map/112_eiffel_tower_ctf.png'
     MAPS_ICONS_MAP_114_CZECH = b'../maps/icons/map/114_czech.png'
     MAPS_ICONS_MAP_115_SWEDEN = b'../maps/icons/map/115_sweden.png'
+    MAPS_ICONS_MAP_115_SWEDEN_HC = b'../maps/icons/map/115_sweden_hc.png'
     MAPS_ICONS_MAP_11_MUROVANKA = b'../maps/icons/map/11_murovanka.png'
     MAPS_ICONS_MAP_120_GRAF_ZEPPELIN = b'../maps/icons/map/120_graf_zeppelin.png'
     MAPS_ICONS_MAP_120_GRAF_ZEPPELIN_SCC = b'../maps/icons/map/120_graf_zeppelin_scc.png'
@@ -16993,6 +17130,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_127_JAPORT = b'../maps/icons/map/127_japort.png'
     MAPS_ICONS_MAP_128_LAST_FRONTIER_V = b'../maps/icons/map/128_last_frontier_v.png'
     MAPS_ICONS_MAP_13_ERLENBERG = b'../maps/icons/map/13_erlenberg.png'
+    MAPS_ICONS_MAP_13_ERLENBERG_HC = b'../maps/icons/map/13_erlenberg_hc.png'
     MAPS_ICONS_MAP_140_FALL_TANKS = b'../maps/icons/map/140_fall_tanks.png'
     MAPS_ICONS_MAP_141_DASH_TO_GO = b'../maps/icons/map/141_dash_to_go.png'
     MAPS_ICONS_MAP_142_ROAD_TO_DASH = b'../maps/icons/map/142_road_to_dash.png'
@@ -17023,6 +17161,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_36_FISHING_BAY = b'../maps/icons/map/36_fishing_bay.png'
     MAPS_ICONS_MAP_37_CAUCASUS = b'../maps/icons/map/37_caucasus.png'
     MAPS_ICONS_MAP_38_MANNERHEIM_LINE = b'../maps/icons/map/38_mannerheim_line.png'
+    MAPS_ICONS_MAP_38_MANNERHEIM_LINE_HC = b'../maps/icons/map/38_mannerheim_line_hc.png'
     MAPS_ICONS_MAP_44_NORTH_AMERICA = b'../maps/icons/map/44_north_america.png'
     MAPS_ICONS_MAP_45_NORTH_AMERICA = b'../maps/icons/map/45_north_america.png'
     MAPS_ICONS_MAP_47_CANADA_A = b'../maps/icons/map/47_canada_a.png'
@@ -17036,6 +17175,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_BATTLELOADING_03_CAMPANIA_BIG = b'../maps/icons/map/battleLoading/03_campania_big.png'
     MAPS_ICONS_MAP_BATTLELOADING_04_HIMMELSDORF = b'../maps/icons/map/battleLoading/04_himmelsdorf.png'
     MAPS_ICONS_MAP_BATTLELOADING_05_PROHOROVKA = b'../maps/icons/map/battleLoading/05_prohorovka.png'
+    MAPS_ICONS_MAP_BATTLELOADING_05_PROHOROVKA_COMP7_NB = b'../maps/icons/map/battleLoading/05_prohorovka_comp7_nb.png'
     MAPS_ICONS_MAP_BATTLELOADING_06_ENSK = b'../maps/icons/map/battleLoading/06_ensk.png'
     MAPS_ICONS_MAP_BATTLELOADING_06_ENSK_BIG = b'../maps/icons/map/battleLoading/06_ensk_big.png'
     MAPS_ICONS_MAP_BATTLELOADING_07_LAKEVILLE = b'../maps/icons/map/battleLoading/07_lakeville.png'
@@ -17051,6 +17191,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_BATTLELOADING_114_CZECH = b'../maps/icons/map/battleLoading/114_czech.png'
     MAPS_ICONS_MAP_BATTLELOADING_115_SWEDEN = b'../maps/icons/map/battleLoading/115_sweden.png'
     MAPS_ICONS_MAP_BATTLELOADING_115_SWEDEN_COMP7_NB = b'../maps/icons/map/battleLoading/115_sweden_comp7_nb.png'
+    MAPS_ICONS_MAP_BATTLELOADING_115_SWEDEN_HC = b'../maps/icons/map/battleLoading/115_sweden_hc.png'
     MAPS_ICONS_MAP_BATTLELOADING_11_MUROVANKA = b'../maps/icons/map/battleLoading/11_murovanka.png'
     MAPS_ICONS_MAP_BATTLELOADING_120_GRAF_ZEPPELIN = b'../maps/icons/map/battleLoading/120_graf_zeppelin.png'
     MAPS_ICONS_MAP_BATTLELOADING_120_GRAF_ZEPPELIN_SCC = b'../maps/icons/map/battleLoading/120_graf_zeppelin_scc.png'
@@ -17059,6 +17200,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_BATTLELOADING_128_LAST_FRONTIER_V = b'../maps/icons/map/battleLoading/128_last_frontier_v.png'
     MAPS_ICONS_MAP_BATTLELOADING_128_LAST_FRONTIER_V_COMP7_NB = b'../maps/icons/map/battleLoading/128_last_frontier_v_comp7_nb.png'
     MAPS_ICONS_MAP_BATTLELOADING_13_ERLENBERG = b'../maps/icons/map/battleLoading/13_erlenberg.png'
+    MAPS_ICONS_MAP_BATTLELOADING_13_ERLENBERG_HC = b'../maps/icons/map/battleLoading/13_erlenberg_hc.png'
     MAPS_ICONS_MAP_BATTLELOADING_14_SIEGFRIED_LINE = b'../maps/icons/map/battleLoading/14_siegfried_line.png'
     MAPS_ICONS_MAP_BATTLELOADING_17_MUNCHEN = b'../maps/icons/map/battleLoading/17_munchen.png'
     MAPS_ICONS_MAP_BATTLELOADING_18_CLIFF = b'../maps/icons/map/battleLoading/18_cliff.png'
@@ -17080,6 +17222,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_BATTLELOADING_36_FISHING_BAY = b'../maps/icons/map/battleLoading/36_fishing_bay.png'
     MAPS_ICONS_MAP_BATTLELOADING_37_CAUCASUS = b'../maps/icons/map/battleLoading/37_caucasus.png'
     MAPS_ICONS_MAP_BATTLELOADING_38_MANNERHEIM_LINE = b'../maps/icons/map/battleLoading/38_mannerheim_line.png'
+    MAPS_ICONS_MAP_BATTLELOADING_38_MANNERHEIM_LINE_HC = b'../maps/icons/map/battleLoading/38_mannerheim_line_hc.png'
     MAPS_ICONS_MAP_BATTLELOADING_44_NORTH_AMERICA = b'../maps/icons/map/battleLoading/44_north_america.png'
     MAPS_ICONS_MAP_BATTLELOADING_45_NORTH_AMERICA = b'../maps/icons/map/battleLoading/45_north_america.png'
     MAPS_ICONS_MAP_BATTLELOADING_47_CANADA_A = b'../maps/icons/map/battleLoading/47_canada_a.png'
@@ -17091,13 +17234,16 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_BATTLELOADING_NOIMAGE = b'../maps/icons/map/battleLoading/noImage.png'
     MAPS_ICONS_MAP_COMP7_04_HIMMELSDORF = b'../maps/icons/map/comp7/04_himmelsdorf.png'
     MAPS_ICONS_MAP_COMP7_05_PROHOROVKA = b'../maps/icons/map/comp7/05_prohorovka.png'
+    MAPS_ICONS_MAP_COMP7_05_PROHOROVKA_COMP7_NB = b'../maps/icons/map/comp7/05_prohorovka_comp7_nb.png'
     MAPS_ICONS_MAP_COMP7_06_ENSK = b'../maps/icons/map/comp7/06_ensk.png'
     MAPS_ICONS_MAP_COMP7_08_RUINBERG = b'../maps/icons/map/comp7/08_ruinberg.png'
     MAPS_ICONS_MAP_COMP7_101_DDAY = b'../maps/icons/map/comp7/101_dday.png'
     MAPS_ICONS_MAP_COMP7_10_HILLS = b'../maps/icons/map/comp7/10_hills.png'
+    MAPS_ICONS_MAP_COMP7_112_EIFFEL_TOWER_CTF = b'../maps/icons/map/comp7/112_eiffel_tower_ctf.png'
     MAPS_ICONS_MAP_COMP7_114_CZECH = b'../maps/icons/map/comp7/114_czech.png'
     MAPS_ICONS_MAP_COMP7_115_SWEDEN = b'../maps/icons/map/comp7/115_sweden.png'
     MAPS_ICONS_MAP_COMP7_115_SWEDEN_COMP7_NB = b'../maps/icons/map/comp7/115_sweden_comp7_nb.png'
+    MAPS_ICONS_MAP_COMP7_115_SWEDEN_HC = b'../maps/icons/map/comp7/115_sweden_hc.png'
     MAPS_ICONS_MAP_COMP7_11_MUROVANKA = b'../maps/icons/map/comp7/11_murovanka.png'
     MAPS_ICONS_MAP_COMP7_121_LOST_PARADISE_V = b'../maps/icons/map/comp7/121_lost_paradise_v.png'
     MAPS_ICONS_MAP_COMP7_127_JAPORT = b'../maps/icons/map/comp7/127_japort.png'
@@ -17125,6 +17271,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_SMALL_03_CAMPANIA_BIG = b'../maps/icons/map/small/03_campania_big.png'
     MAPS_ICONS_MAP_SMALL_04_HIMMELSDORF = b'../maps/icons/map/small/04_himmelsdorf.png'
     MAPS_ICONS_MAP_SMALL_05_PROHOROVKA = b'../maps/icons/map/small/05_prohorovka.png'
+    MAPS_ICONS_MAP_SMALL_05_PROHOROVKA_COMP7_NB = b'../maps/icons/map/small/05_prohorovka_comp7_nb.png'
     MAPS_ICONS_MAP_SMALL_06_ENSK = b'../maps/icons/map/small/06_ensk.png'
     MAPS_ICONS_MAP_SMALL_06_ENSK_BIG = b'../maps/icons/map/small/06_ensk_big.png'
     MAPS_ICONS_MAP_SMALL_07_LAKEVILLE = b'../maps/icons/map/small/07_lakeville.png'
@@ -17139,6 +17286,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_SMALL_114_CZECH = b'../maps/icons/map/small/114_czech.png'
     MAPS_ICONS_MAP_SMALL_115_SWEDEN = b'../maps/icons/map/small/115_sweden.png'
     MAPS_ICONS_MAP_SMALL_115_SWEDEN_COMP7_NB = b'../maps/icons/map/small/115_sweden_comp7_nb.png'
+    MAPS_ICONS_MAP_SMALL_115_SWEDEN_HC = b'../maps/icons/map/small/115_sweden_hc.png'
     MAPS_ICONS_MAP_SMALL_11_MUROVANKA = b'../maps/icons/map/small/11_murovanka.png'
     MAPS_ICONS_MAP_SMALL_120_GRAF_ZEPPELIN = b'../maps/icons/map/small/120_graf_zeppelin.png'
     MAPS_ICONS_MAP_SMALL_120_GRAF_ZEPPELIN_SCC = b'../maps/icons/map/small/120_graf_zeppelin_scc.png'
@@ -17147,6 +17295,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_SMALL_128_LAST_FRONTIER_V = b'../maps/icons/map/small/128_last_frontier_v.png'
     MAPS_ICONS_MAP_SMALL_128_LAST_FRONTIER_V_COMP7_NB = b'../maps/icons/map/small/128_last_frontier_v_comp7_nb.png'
     MAPS_ICONS_MAP_SMALL_13_ERLENBERG = b'../maps/icons/map/small/13_erlenberg.png'
+    MAPS_ICONS_MAP_SMALL_13_ERLENBERG_HC = b'../maps/icons/map/small/13_erlenberg_hc.png'
     MAPS_ICONS_MAP_SMALL_14_SIEGFRIED_LINE = b'../maps/icons/map/small/14_siegfried_line.png'
     MAPS_ICONS_MAP_SMALL_17_MUNCHEN = b'../maps/icons/map/small/17_munchen.png'
     MAPS_ICONS_MAP_SMALL_18_CLIFF = b'../maps/icons/map/small/18_cliff.png'
@@ -17168,6 +17317,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_SMALL_36_FISHING_BAY = b'../maps/icons/map/small/36_fishing_bay.png'
     MAPS_ICONS_MAP_SMALL_37_CAUCASUS = b'../maps/icons/map/small/37_caucasus.png'
     MAPS_ICONS_MAP_SMALL_38_MANNERHEIM_LINE = b'../maps/icons/map/small/38_mannerheim_line.png'
+    MAPS_ICONS_MAP_SMALL_38_MANNERHEIM_LINE_HC = b'../maps/icons/map/small/38_mannerheim_line_hc.png'
     MAPS_ICONS_MAP_SMALL_44_NORTH_AMERICA = b'../maps/icons/map/small/44_north_america.png'
     MAPS_ICONS_MAP_SMALL_45_NORTH_AMERICA = b'../maps/icons/map/small/45_north_america.png'
     MAPS_ICONS_MAP_SMALL_47_CANADA_A = b'../maps/icons/map/small/47_canada_a.png'
@@ -17182,6 +17332,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_STATS_03_CAMPANIA_BIG = b'../maps/icons/map/stats/03_campania_big.png'
     MAPS_ICONS_MAP_STATS_04_HIMMELSDORF = b'../maps/icons/map/stats/04_himmelsdorf.png'
     MAPS_ICONS_MAP_STATS_05_PROHOROVKA = b'../maps/icons/map/stats/05_prohorovka.png'
+    MAPS_ICONS_MAP_STATS_05_PROHOROVKA_COMP7_NB = b'../maps/icons/map/stats/05_prohorovka_comp7_nb.png'
     MAPS_ICONS_MAP_STATS_06_ENSK = b'../maps/icons/map/stats/06_ensk.png'
     MAPS_ICONS_MAP_STATS_06_ENSK_BIG = b'../maps/icons/map/stats/06_ensk_big.png'
     MAPS_ICONS_MAP_STATS_07_LAKEVILLE = b'../maps/icons/map/stats/07_lakeville.png'
@@ -17196,6 +17347,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_STATS_114_CZECH = b'../maps/icons/map/stats/114_czech.png'
     MAPS_ICONS_MAP_STATS_115_SWEDEN = b'../maps/icons/map/stats/115_sweden.png'
     MAPS_ICONS_MAP_STATS_115_SWEDEN_COMP7_NB = b'../maps/icons/map/stats/115_sweden_comp7_nb.png'
+    MAPS_ICONS_MAP_STATS_115_SWEDEN_HC = b'../maps/icons/map/stats/115_sweden_hc.png'
     MAPS_ICONS_MAP_STATS_11_MUROVANKA = b'../maps/icons/map/stats/11_murovanka.png'
     MAPS_ICONS_MAP_STATS_120_GRAF_ZEPPELIN = b'../maps/icons/map/stats/120_graf_zeppelin.png'
     MAPS_ICONS_MAP_STATS_120_GRAF_ZEPPELIN_SCC = b'../maps/icons/map/stats/120_graf_zeppelin_scc.png'
@@ -17204,6 +17356,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_STATS_128_LAST_FRONTIER_V = b'../maps/icons/map/stats/128_last_frontier_v.png'
     MAPS_ICONS_MAP_STATS_128_LAST_FRONTIER_V_COMP7_NB = b'../maps/icons/map/stats/128_last_frontier_v_comp7_nb.png'
     MAPS_ICONS_MAP_STATS_13_ERLENBERG = b'../maps/icons/map/stats/13_erlenberg.png'
+    MAPS_ICONS_MAP_STATS_13_ERLENBERG_HC = b'../maps/icons/map/stats/13_erlenberg_hc.png'
     MAPS_ICONS_MAP_STATS_14_SIEGFRIED_LINE = b'../maps/icons/map/stats/14_siegfried_line.png'
     MAPS_ICONS_MAP_STATS_17_MUNCHEN = b'../maps/icons/map/stats/17_munchen.png'
     MAPS_ICONS_MAP_STATS_18_CLIFF = b'../maps/icons/map/stats/18_cliff.png'
@@ -17225,6 +17378,7 @@ class RES_ICONS(object):
     MAPS_ICONS_MAP_STATS_36_FISHING_BAY = b'../maps/icons/map/stats/36_fishing_bay.png'
     MAPS_ICONS_MAP_STATS_37_CAUCASUS = b'../maps/icons/map/stats/37_caucasus.png'
     MAPS_ICONS_MAP_STATS_38_MANNERHEIM_LINE = b'../maps/icons/map/stats/38_mannerheim_line.png'
+    MAPS_ICONS_MAP_STATS_38_MANNERHEIM_LINE_HC = b'../maps/icons/map/stats/38_mannerheim_line_hc.png'
     MAPS_ICONS_MAP_STATS_44_NORTH_AMERICA = b'../maps/icons/map/stats/44_north_america.png'
     MAPS_ICONS_MAP_STATS_45_NORTH_AMERICA = b'../maps/icons/map/stats/45_north_america.png'
     MAPS_ICONS_MAP_STATS_47_CANADA_A = b'../maps/icons/map/stats/47_canada_a.png'
@@ -19139,7 +19293,6 @@ class RES_ICONS(object):
     MAPS_ICONS_PERSONAL_MISSIONS_30_TOOLTIPS_UMG_FLAG = b'../maps/icons/personal_missions_30/tooltips/umg/flag.png'
     MAPS_ICONS_PERSONAL_MISSIONS_30_TOOLTIPS_UMG_ICON_TANK = b'../maps/icons/personal_missions_30/tooltips/umg/icon_tank.png'
     MAPS_ICONS_PERSONAL_MISSIONS_30_TOOLTIPS_UMG_LOCK = b'../maps/icons/personal_missions_30/tooltips/umg/lock.png'
-    MAPS_ICONS_PERSONAL_MISSIONS_30_TOOLTIPS_UMG_OR = b'../maps/icons/personal_missions_30/tooltips/umg/or.png'
     MAPS_ICONS_PERSONAL_MISSIONS_30_TOOLTIPS_UMG_RED_LITE = b'../maps/icons/personal_missions_30/tooltips/umg/red_lite.png'
     MAPS_ICONS_PERSONAL_MISSIONS_30_TOOLTIPS_UMG_TANK_COMPLETE = b'../maps/icons/personal_missions_30/tooltips/umg/tank_complete.png'
     MAPS_ICONS_PERSONAL_MISSIONS_30_TOOLTIPS_UMG_WARNING = b'../maps/icons/personal_missions_30/tooltips/umg/warning.png'
@@ -19433,6 +19586,7 @@ class RES_ICONS(object):
     MAPS_ICONS_PETSYSTEM_ARCPROGRESSBAR_ROUND_PROGRESS_HIGHLIGHT = b'../maps/icons/petSystem/arcProgressbar/round_progress_highlight.png'
     MAPS_ICONS_PETSYSTEM_ARCPROGRESSBAR_ROUND_PROGRESS_POINTER = b'../maps/icons/petSystem/arcProgressbar/round_progress_pointer.png'
     MAPS_ICONS_PETSYSTEM_BACKGROUNDS_X184X84_DEFAULT = b'../maps/icons/petSystem/backgrounds/x184x84/default.png'
+    MAPS_ICONS_PETSYSTEM_BACKGROUNDS_X184X84_PET_3 = b'../maps/icons/petSystem/backgrounds/x184x84/pet_3.png'
     MAPS_ICONS_PETSYSTEM_EVENT_VIEW_BACKGROUND_BASIC = b'../maps/icons/petSystem/event_view/background_basic.png'
     MAPS_ICONS_PETSYSTEM_EVENT_VIEW_BACKGROUND_UNIQUE = b'../maps/icons/petSystem/event_view/background_unique.png'
     MAPS_ICONS_PETSYSTEM_EVENT_VIEW_CLOSE_BTN = b'../maps/icons/petSystem/event_view/close_btn.png'
@@ -19460,13 +19614,13 @@ class RES_ICONS(object):
     MAPS_ICONS_PETSYSTEM_EVENT_VIEW_SYNERGY_80X80 = b'../maps/icons/petSystem/event_view/synergy_80x80.png'
     MAPS_ICONS_PETSYSTEM_PETS_X184X108_PET_1 = b'../maps/icons/petSystem/pets/x184x108/pet_1.png'
     MAPS_ICONS_PETSYSTEM_PETS_X184X108_PET_2 = b'../maps/icons/petSystem/pets/x184x108/pet_2.png'
+    MAPS_ICONS_PETSYSTEM_PETS_X184X108_PET_3 = b'../maps/icons/petSystem/pets/x184x108/pet_3.png'
     MAPS_ICONS_PETSYSTEM_PETS_X96X96_PET_1 = b'../maps/icons/petSystem/pets/x96x96/pet_1.png'
     MAPS_ICONS_PETSYSTEM_PETS_X96X96_PET_2 = b'../maps/icons/petSystem/pets/x96x96/pet_2.png'
+    MAPS_ICONS_PETSYSTEM_PETS_X96X96_PET_3 = b'../maps/icons/petSystem/pets/x96x96/pet_3.png'
     MAPS_ICONS_PETSYSTEM_PROMOTION_BONDS = b'../maps/icons/petSystem/promotion/bonds.png'
     MAPS_ICONS_PETSYSTEM_PROMOTION_BONDS_SM = b'../maps/icons/petSystem/promotion/bonds_sm.png'
     MAPS_ICONS_PETSYSTEM_PROMOTION_BONUSES_BORDER = b'../maps/icons/petSystem/promotion/bonuses_border.png'
-    MAPS_ICONS_PETSYSTEM_PROMOTION_COMBAT = b'../maps/icons/petSystem/promotion/combat.png'
-    MAPS_ICONS_PETSYSTEM_PROMOTION_COMBAT_SM = b'../maps/icons/petSystem/promotion/combat_sm.png'
     MAPS_ICONS_PETSYSTEM_PROMOTION_CREDITS = b'../maps/icons/petSystem/promotion/credits.png'
     MAPS_ICONS_PETSYSTEM_PROMOTION_CREDITS_SM = b'../maps/icons/petSystem/promotion/credits_sm.png'
     MAPS_ICONS_PETSYSTEM_PROMOTION_CREW = b'../maps/icons/petSystem/promotion/crew.png'
@@ -19475,6 +19629,8 @@ class RES_ICONS(object):
     MAPS_ICONS_PETSYSTEM_PROMOTION_EVENTS_SM = b'../maps/icons/petSystem/promotion/events_sm.png'
     MAPS_ICONS_PETSYSTEM_PROMOTION_SHOWOFF = b'../maps/icons/petSystem/promotion/showoff.png'
     MAPS_ICONS_PETSYSTEM_PROMOTION_SHOWOFF_SM = b'../maps/icons/petSystem/promotion/showoff_sm.png'
+    MAPS_ICONS_PETSYSTEM_PROMOTION_TANKXP = b'../maps/icons/petSystem/promotion/tankXP.png'
+    MAPS_ICONS_PETSYSTEM_PROMOTION_TANKXP_SM = b'../maps/icons/petSystem/promotion/tankXP_sm.png'
     MAPS_ICONS_PETSYSTEM_SETTINGS_BORDERS = b'../maps/icons/petSystem/settings/borders.png'
     MAPS_ICONS_PETSYSTEM_SETTINGS_HOVER = b'../maps/icons/petSystem/settings/hover.png'
     MAPS_ICONS_PETSYSTEM_SETTINGS_NAMING = b'../maps/icons/petSystem/settings/naming.png'
@@ -20614,6 +20770,9 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_247 = b'../maps/icons/quests/bonuses/badges/110x110/badge_247.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_250 = b'../maps/icons/quests/bonuses/badges/110x110/badge_250.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_251 = b'../maps/icons/quests/bonuses/badges/110x110/badge_251.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_253 = b'../maps/icons/quests/bonuses/badges/110x110/badge_253.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_254 = b'../maps/icons/quests/bonuses/badges/110x110/badge_254.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_255 = b'../maps/icons/quests/bonuses/badges/110x110/badge_255.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_36 = b'../maps/icons/quests/bonuses/badges/110x110/badge_36.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_37 = b'../maps/icons/quests/bonuses/badges/110x110/badge_37.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_38 = b'../maps/icons/quests/bonuses/badges/110x110/badge_38.png'
@@ -20778,6 +20937,11 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_249 = b'../maps/icons/quests/bonuses/badges/220x220/badge_249.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_250 = b'../maps/icons/quests/bonuses/badges/220x220/badge_250.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_251 = b'../maps/icons/quests/bonuses/badges/220x220/badge_251.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_252 = b'../maps/icons/quests/bonuses/badges/220x220/badge_252.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_253 = b'../maps/icons/quests/bonuses/badges/220x220/badge_253.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_254 = b'../maps/icons/quests/bonuses/badges/220x220/badge_254.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_255 = b'../maps/icons/quests/bonuses/badges/220x220/badge_255.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_256 = b'../maps/icons/quests/bonuses/badges/220x220/badge_256.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_36 = b'../maps/icons/quests/bonuses/badges/220x220/badge_36.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_37 = b'../maps/icons/quests/bonuses/badges/220x220/badge_37.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_38 = b'../maps/icons/quests/bonuses/badges/220x220/badge_38.png'
@@ -20892,6 +21056,9 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_247 = b'../maps/icons/quests/bonuses/badges/232x174/badge_247.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_250 = b'../maps/icons/quests/bonuses/badges/232x174/badge_250.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_251 = b'../maps/icons/quests/bonuses/badges/232x174/badge_251.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_254 = b'../maps/icons/quests/bonuses/badges/232x174/badge_254.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_255 = b'../maps/icons/quests/bonuses/badges/232x174/badge_255.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_256 = b'../maps/icons/quests/bonuses/badges/232x174/badge_256.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_1 = b'../maps/icons/quests/bonuses/badges/24x24/badge_1.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_10 = b'../maps/icons/quests/bonuses/badges/24x24/badge_10.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_100 = b'../maps/icons/quests/bonuses/badges/24x24/badge_100.png'
@@ -21036,6 +21203,11 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_25 = b'../maps/icons/quests/bonuses/badges/24x24/badge_25.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_250 = b'../maps/icons/quests/bonuses/badges/24x24/badge_250.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_251 = b'../maps/icons/quests/bonuses/badges/24x24/badge_251.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_252 = b'../maps/icons/quests/bonuses/badges/24x24/badge_252.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_253 = b'../maps/icons/quests/bonuses/badges/24x24/badge_253.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_254 = b'../maps/icons/quests/bonuses/badges/24x24/badge_254.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_255 = b'../maps/icons/quests/bonuses/badges/24x24/badge_255.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_256 = b'../maps/icons/quests/bonuses/badges/24x24/badge_256.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_26 = b'../maps/icons/quests/bonuses/badges/24x24/badge_26.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_27 = b'../maps/icons/quests/bonuses/badges/24x24/badge_27.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_28 = b'../maps/icons/quests/bonuses/badges/24x24/badge_28.png'
@@ -21189,6 +21361,10 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_247 = b'../maps/icons/quests/bonuses/badges/296x222/badge_247.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_250 = b'../maps/icons/quests/bonuses/badges/296x222/badge_250.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_251 = b'../maps/icons/quests/bonuses/badges/296x222/badge_251.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_252 = b'../maps/icons/quests/bonuses/badges/296x222/badge_252.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_254 = b'../maps/icons/quests/bonuses/badges/296x222/badge_254.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_255 = b'../maps/icons/quests/bonuses/badges/296x222/badge_255.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_256 = b'../maps/icons/quests/bonuses/badges/296x222/badge_256.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_320X320_BADGE_102 = b'../maps/icons/quests/bonuses/badges/320x320/badge_102.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_124 = b'../maps/icons/quests/bonuses/badges/400x300/badge_124.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_125 = b'../maps/icons/quests/bonuses/badges/400x300/badge_125.png'
@@ -21280,6 +21456,10 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_247 = b'../maps/icons/quests/bonuses/badges/400x300/badge_247.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_250 = b'../maps/icons/quests/bonuses/badges/400x300/badge_250.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_251 = b'../maps/icons/quests/bonuses/badges/400x300/badge_251.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_252 = b'../maps/icons/quests/bonuses/badges/400x300/badge_252.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_254 = b'../maps/icons/quests/bonuses/badges/400x300/badge_254.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_255 = b'../maps/icons/quests/bonuses/badges/400x300/badge_255.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_256 = b'../maps/icons/quests/bonuses/badges/400x300/badge_256.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_1 = b'../maps/icons/quests/bonuses/badges/48x48/badge_1.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_10 = b'../maps/icons/quests/bonuses/badges/48x48/badge_10.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_100 = b'../maps/icons/quests/bonuses/badges/48x48/badge_100.png'
@@ -21424,6 +21604,11 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_25 = b'../maps/icons/quests/bonuses/badges/48x48/badge_25.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_250 = b'../maps/icons/quests/bonuses/badges/48x48/badge_250.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_251 = b'../maps/icons/quests/bonuses/badges/48x48/badge_251.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_252 = b'../maps/icons/quests/bonuses/badges/48x48/badge_252.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_253 = b'../maps/icons/quests/bonuses/badges/48x48/badge_253.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_254 = b'../maps/icons/quests/bonuses/badges/48x48/badge_254.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_255 = b'../maps/icons/quests/bonuses/badges/48x48/badge_255.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_256 = b'../maps/icons/quests/bonuses/badges/48x48/badge_256.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_26 = b'../maps/icons/quests/bonuses/badges/48x48/badge_26.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_27 = b'../maps/icons/quests/bonuses/badges/48x48/badge_27.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_28 = b'../maps/icons/quests/bonuses/badges/48x48/badge_28.png'
@@ -21644,6 +21829,11 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_25 = b'../maps/icons/quests/bonuses/badges/80x80/badge_25.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_250 = b'../maps/icons/quests/bonuses/badges/80x80/badge_250.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_251 = b'../maps/icons/quests/bonuses/badges/80x80/badge_251.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_252 = b'../maps/icons/quests/bonuses/badges/80x80/badge_252.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_253 = b'../maps/icons/quests/bonuses/badges/80x80/badge_253.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_254 = b'../maps/icons/quests/bonuses/badges/80x80/badge_254.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_255 = b'../maps/icons/quests/bonuses/badges/80x80/badge_255.png'
+    MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_256 = b'../maps/icons/quests/bonuses/badges/80x80/badge_256.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_26 = b'../maps/icons/quests/bonuses/badges/80x80/badge_26.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_27 = b'../maps/icons/quests/bonuses/badges/80x80/badge_27.png'
     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_28 = b'../maps/icons/quests/bonuses/badges/80x80/badge_28.png'
@@ -21763,6 +21953,7 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_BIG_CAMOUFLAGEBATTLEBOOSTER = b'../maps/icons/quests/bonuses/big/camouflageBattleBooster.png'
     MAPS_ICONS_QUESTS_BONUSES_BIG_CAMOUFLAGENET = b'../maps/icons/quests/bonuses/big/camouflageNet.png'
     MAPS_ICONS_QUESTS_BONUSES_BIG_CARBONDIOXIDE = b'../maps/icons/quests/bonuses/big/carbonDioxide.png'
+    MAPS_ICONS_QUESTS_BONUSES_BIG_CHALLENGEACCESSTOKEN = b'../maps/icons/quests/bonuses/big/challengeAccessToken.png'
     MAPS_ICONS_QUESTS_BONUSES_BIG_CHALLENGERSBOUNTY = b'../maps/icons/quests/bonuses/big/challengersBounty.png'
     MAPS_ICONS_QUESTS_BONUSES_BIG_CHOCOLATE = b'../maps/icons/quests/bonuses/big/chocolate.png'
     MAPS_ICONS_QUESTS_BONUSES_BIG_COATEDOPTICS = b'../maps/icons/quests/bonuses/big/coatedOptics.png'
@@ -22101,6 +22292,7 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S180X135_CAMOUFLAGE = b'../maps/icons/quests/bonuses/s180x135/camouflage.png'
     MAPS_ICONS_QUESTS_BONUSES_S180X135_CAMOUFLAGEBATTLEBOOSTER = b'../maps/icons/quests/bonuses/s180x135/camouflageBattleBooster.png'
     MAPS_ICONS_QUESTS_BONUSES_S180X135_CAMOUFLAGENET = b'../maps/icons/quests/bonuses/s180x135/camouflageNet.png'
+    MAPS_ICONS_QUESTS_BONUSES_S180X135_CHALLENGEACCESSTOKEN = b'../maps/icons/quests/bonuses/s180x135/challengeAccessToken.png'
     MAPS_ICONS_QUESTS_BONUSES_S180X135_CHOCOLATE = b'../maps/icons/quests/bonuses/s180x135/chocolate.png'
     MAPS_ICONS_QUESTS_BONUSES_S180X135_COATEDOPTICS = b'../maps/icons/quests/bonuses/s180x135/coatedOptics.png'
     MAPS_ICONS_QUESTS_BONUSES_S180X135_COATEDOPTICSBATTLEBOOSTER = b'../maps/icons/quests/bonuses/s180x135/coatedOpticsBattleBooster.png'
@@ -22227,6 +22419,7 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_1362 = b'../maps/icons/quests/bonuses/s180x135/style_1362.png'
     MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_1363 = b'../maps/icons/quests/bonuses/s180x135/style_1363.png'
     MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_195 = b'../maps/icons/quests/bonuses/s180x135/style_195.png'
+    MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_215 = b'../maps/icons/quests/bonuses/s180x135/style_215.png'
     MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_337 = b'../maps/icons/quests/bonuses/s180x135/style_337.png'
     MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_3D = b'../maps/icons/quests/bonuses/s180x135/style_3d.png'
     MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_447 = b'../maps/icons/quests/bonuses/s180x135/style_447.png'
@@ -22310,6 +22503,7 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S232X174_BRCOIN = b'../maps/icons/quests/bonuses/s232x174/brcoin.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_CAMOUFLAGE = b'../maps/icons/quests/bonuses/s232x174/camouflage.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_CAMOUFLAGENET = b'../maps/icons/quests/bonuses/s232x174/camouflageNet.png'
+    MAPS_ICONS_QUESTS_BONUSES_S232X174_CHALLENGEACCESSTOKEN = b'../maps/icons/quests/bonuses/s232x174/challengeAccessToken.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_CHOCOLATE = b'../maps/icons/quests/bonuses/s232x174/chocolate.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_COATEDOPTICS = b'../maps/icons/quests/bonuses/s232x174/coatedOptics.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_COCACOLA = b'../maps/icons/quests/bonuses/s232x174/cocacola.png'
@@ -22452,6 +22646,10 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1361 = b'../maps/icons/quests/bonuses/s232x174/style_1361.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1362 = b'../maps/icons/quests/bonuses/s232x174/style_1362.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1363 = b'../maps/icons/quests/bonuses/s232x174/style_1363.png'
+    MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1388 = b'../maps/icons/quests/bonuses/s232x174/style_1388.png'
+    MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1390 = b'../maps/icons/quests/bonuses/s232x174/style_1390.png'
+    MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1418 = b'../maps/icons/quests/bonuses/s232x174/style_1418.png'
+    MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_215 = b'../maps/icons/quests/bonuses/s232x174/style_215.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_3D = b'../maps/icons/quests/bonuses/s232x174/style_3d.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_972 = b'../maps/icons/quests/bonuses/s232x174/style_972.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1026_1 = b'../maps/icons/quests/bonuses/s232x174/style_progress_1026_1.png'
@@ -22491,6 +22689,12 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1328_5 = b'../maps/icons/quests/bonuses/s232x174/style_progress_1328_5.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1328_6 = b'../maps/icons/quests/bonuses/s232x174/style_progress_1328_6.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1328_7 = b'../maps/icons/quests/bonuses/s232x174/style_progress_1328_7.png'
+    MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_1 = b'../maps/icons/quests/bonuses/s232x174/style_progress_1464_1.png'
+    MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_2 = b'../maps/icons/quests/bonuses/s232x174/style_progress_1464_2.png'
+    MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_3 = b'../maps/icons/quests/bonuses/s232x174/style_progress_1464_3.png'
+    MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_4 = b'../maps/icons/quests/bonuses/s232x174/style_progress_1464_4.png'
+    MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_5 = b'../maps/icons/quests/bonuses/s232x174/style_progress_1464_5.png'
+    MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_6 = b'../maps/icons/quests/bonuses/s232x174/style_progress_1464_6.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_648_1 = b'../maps/icons/quests/bonuses/s232x174/style_progress_648_1.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_648_2 = b'../maps/icons/quests/bonuses/s232x174/style_progress_648_2.png'
     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_648_3 = b'../maps/icons/quests/bonuses/s232x174/style_progress_648_3.png'
@@ -22574,6 +22778,7 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S296X222_BRCOIN = b'../maps/icons/quests/bonuses/s296x222/brcoin.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_CAMOUFLAGE = b'../maps/icons/quests/bonuses/s296x222/camouflage.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_CAMOUFLAGENET = b'../maps/icons/quests/bonuses/s296x222/camouflageNet.png'
+    MAPS_ICONS_QUESTS_BONUSES_S296X222_CHALLENGEACCESSTOKEN = b'../maps/icons/quests/bonuses/s296x222/challengeAccessToken.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_CHOCOLATE = b'../maps/icons/quests/bonuses/s296x222/chocolate.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_COATEDOPTICS = b'../maps/icons/quests/bonuses/s296x222/coatedOptics.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_COCACOLA = b'../maps/icons/quests/bonuses/s296x222/cocacola.png'
@@ -22713,6 +22918,10 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1361 = b'../maps/icons/quests/bonuses/s296x222/style_1361.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1362 = b'../maps/icons/quests/bonuses/s296x222/style_1362.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1363 = b'../maps/icons/quests/bonuses/s296x222/style_1363.png'
+    MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1388 = b'../maps/icons/quests/bonuses/s296x222/style_1388.png'
+    MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1390 = b'../maps/icons/quests/bonuses/s296x222/style_1390.png'
+    MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1418 = b'../maps/icons/quests/bonuses/s296x222/style_1418.png'
+    MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_215 = b'../maps/icons/quests/bonuses/s296x222/style_215.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_3D = b'../maps/icons/quests/bonuses/s296x222/style_3d.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_46 = b'../maps/icons/quests/bonuses/s296x222/style_46.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_582 = b'../maps/icons/quests/bonuses/s296x222/style_582.png'
@@ -22755,6 +22964,12 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1328_5 = b'../maps/icons/quests/bonuses/s296x222/style_progress_1328_5.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1328_6 = b'../maps/icons/quests/bonuses/s296x222/style_progress_1328_6.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1328_7 = b'../maps/icons/quests/bonuses/s296x222/style_progress_1328_7.png'
+    MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_1 = b'../maps/icons/quests/bonuses/s296x222/style_progress_1464_1.png'
+    MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_2 = b'../maps/icons/quests/bonuses/s296x222/style_progress_1464_2.png'
+    MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_3 = b'../maps/icons/quests/bonuses/s296x222/style_progress_1464_3.png'
+    MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_4 = b'../maps/icons/quests/bonuses/s296x222/style_progress_1464_4.png'
+    MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_5 = b'../maps/icons/quests/bonuses/s296x222/style_progress_1464_5.png'
+    MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_6 = b'../maps/icons/quests/bonuses/s296x222/style_progress_1464_6.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_648_1 = b'../maps/icons/quests/bonuses/s296x222/style_progress_648_1.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_648_2 = b'../maps/icons/quests/bonuses/s296x222/style_progress_648_2.png'
     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_648_3 = b'../maps/icons/quests/bonuses/s296x222/style_progress_648_3.png'
@@ -22827,6 +23042,7 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S360X270_BOOSTER_XP_PREMIUM_EXPIRABLE = b'../maps/icons/quests/bonuses/s360x270/booster_xp_premium_expirable.png'
     MAPS_ICONS_QUESTS_BONUSES_S360X270_CAMOUFLAGE = b'../maps/icons/quests/bonuses/s360x270/camouflage.png'
     MAPS_ICONS_QUESTS_BONUSES_S360X270_CAMOUFLAGENET = b'../maps/icons/quests/bonuses/s360x270/camouflageNet.png'
+    MAPS_ICONS_QUESTS_BONUSES_S360X270_CHALLENGEACCESSTOKEN = b'../maps/icons/quests/bonuses/s360x270/challengeAccessToken.png'
     MAPS_ICONS_QUESTS_BONUSES_S360X270_CHALLENGERSBOUNTY = b'../maps/icons/quests/bonuses/s360x270/challengersBounty.png'
     MAPS_ICONS_QUESTS_BONUSES_S360X270_CHOCOLATE = b'../maps/icons/quests/bonuses/s360x270/chocolate.png'
     MAPS_ICONS_QUESTS_BONUSES_S360X270_COATEDOPTICS = b'../maps/icons/quests/bonuses/s360x270/coatedOptics.png'
@@ -22902,6 +23118,7 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_1362 = b'../maps/icons/quests/bonuses/s360x270/style_1362.png'
     MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_1363 = b'../maps/icons/quests/bonuses/s360x270/style_1363.png'
     MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_195 = b'../maps/icons/quests/bonuses/s360x270/style_195.png'
+    MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_215 = b'../maps/icons/quests/bonuses/s360x270/style_215.png'
     MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_337 = b'../maps/icons/quests/bonuses/s360x270/style_337.png'
     MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_3D = b'../maps/icons/quests/bonuses/s360x270/style_3d.png'
     MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_447 = b'../maps/icons/quests/bonuses/s360x270/style_447.png'
@@ -22945,6 +23162,7 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S400X300_BRCOIN = b'../maps/icons/quests/bonuses/s400x300/brcoin.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_CAMOUFLAGE = b'../maps/icons/quests/bonuses/s400x300/camouflage.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_CAMOUFLAGENET = b'../maps/icons/quests/bonuses/s400x300/camouflageNet.png'
+    MAPS_ICONS_QUESTS_BONUSES_S400X300_CHALLENGEACCESSTOKEN = b'../maps/icons/quests/bonuses/s400x300/challengeAccessToken.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_CHALLENGERSBOUNTY = b'../maps/icons/quests/bonuses/s400x300/challengersBounty.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_CHOCOLATE = b'../maps/icons/quests/bonuses/s400x300/chocolate.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_COATEDOPTICS = b'../maps/icons/quests/bonuses/s400x300/coatedOptics.png'
@@ -23088,6 +23306,10 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1361 = b'../maps/icons/quests/bonuses/s400x300/style_1361.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1362 = b'../maps/icons/quests/bonuses/s400x300/style_1362.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1363 = b'../maps/icons/quests/bonuses/s400x300/style_1363.png'
+    MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1388 = b'../maps/icons/quests/bonuses/s400x300/style_1388.png'
+    MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1390 = b'../maps/icons/quests/bonuses/s400x300/style_1390.png'
+    MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1418 = b'../maps/icons/quests/bonuses/s400x300/style_1418.png'
+    MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_215 = b'../maps/icons/quests/bonuses/s400x300/style_215.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_3D = b'../maps/icons/quests/bonuses/s400x300/style_3d.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_46 = b'../maps/icons/quests/bonuses/s400x300/style_46.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_582 = b'../maps/icons/quests/bonuses/s400x300/style_582.png'
@@ -23130,6 +23352,12 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1328_5 = b'../maps/icons/quests/bonuses/s400x300/style_progress_1328_5.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1328_6 = b'../maps/icons/quests/bonuses/s400x300/style_progress_1328_6.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1328_7 = b'../maps/icons/quests/bonuses/s400x300/style_progress_1328_7.png'
+    MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_1 = b'../maps/icons/quests/bonuses/s400x300/style_progress_1464_1.png'
+    MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_2 = b'../maps/icons/quests/bonuses/s400x300/style_progress_1464_2.png'
+    MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_3 = b'../maps/icons/quests/bonuses/s400x300/style_progress_1464_3.png'
+    MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_4 = b'../maps/icons/quests/bonuses/s400x300/style_progress_1464_4.png'
+    MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_5 = b'../maps/icons/quests/bonuses/s400x300/style_progress_1464_5.png'
+    MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_6 = b'../maps/icons/quests/bonuses/s400x300/style_progress_1464_6.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_648_1 = b'../maps/icons/quests/bonuses/s400x300/style_progress_648_1.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_648_2 = b'../maps/icons/quests/bonuses/s400x300/style_progress_648_2.png'
     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_648_3 = b'../maps/icons/quests/bonuses/s400x300/style_progress_648_3.png'
@@ -23216,6 +23444,7 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S600X450_CAMOUFLAGE = b'../maps/icons/quests/bonuses/s600x450/camouflage.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_CAMOUFLAGEBATTLEBOOSTER = b'../maps/icons/quests/bonuses/s600x450/camouflageBattleBooster.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_CAMOUFLAGENET = b'../maps/icons/quests/bonuses/s600x450/camouflageNet.png'
+    MAPS_ICONS_QUESTS_BONUSES_S600X450_CHALLENGEACCESSTOKEN = b'../maps/icons/quests/bonuses/s600x450/challengeAccessToken.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_CHALLENGERSBOUNTY = b'../maps/icons/quests/bonuses/s600x450/challengersBounty.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_CHOCOLATE = b'../maps/icons/quests/bonuses/s600x450/chocolate.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_COATEDOPTICS = b'../maps/icons/quests/bonuses/s600x450/coatedOptics.png'
@@ -23373,7 +23602,11 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1361 = b'../maps/icons/quests/bonuses/s600x450/style_1361.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1362 = b'../maps/icons/quests/bonuses/s600x450/style_1362.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1363 = b'../maps/icons/quests/bonuses/s600x450/style_1363.png'
+    MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1388 = b'../maps/icons/quests/bonuses/s600x450/style_1388.png'
+    MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1390 = b'../maps/icons/quests/bonuses/s600x450/style_1390.png'
+    MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1418 = b'../maps/icons/quests/bonuses/s600x450/style_1418.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_195 = b'../maps/icons/quests/bonuses/s600x450/style_195.png'
+    MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_215 = b'../maps/icons/quests/bonuses/s600x450/style_215.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_337 = b'../maps/icons/quests/bonuses/s600x450/style_337.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_3D = b'../maps/icons/quests/bonuses/s600x450/style_3d.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_447 = b'../maps/icons/quests/bonuses/s600x450/style_447.png'
@@ -23426,6 +23659,12 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1328_5 = b'../maps/icons/quests/bonuses/s600x450/style_progress_1328_5.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1328_6 = b'../maps/icons/quests/bonuses/s600x450/style_progress_1328_6.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1328_7 = b'../maps/icons/quests/bonuses/s600x450/style_progress_1328_7.png'
+    MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_1 = b'../maps/icons/quests/bonuses/s600x450/style_progress_1464_1.png'
+    MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_2 = b'../maps/icons/quests/bonuses/s600x450/style_progress_1464_2.png'
+    MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_3 = b'../maps/icons/quests/bonuses/s600x450/style_progress_1464_3.png'
+    MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_4 = b'../maps/icons/quests/bonuses/s600x450/style_progress_1464_4.png'
+    MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_5 = b'../maps/icons/quests/bonuses/s600x450/style_progress_1464_5.png'
+    MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_6 = b'../maps/icons/quests/bonuses/s600x450/style_progress_1464_6.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_648_1 = b'../maps/icons/quests/bonuses/s600x450/style_progress_648_1.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_648_2 = b'../maps/icons/quests/bonuses/s600x450/style_progress_648_2.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_648_3 = b'../maps/icons/quests/bonuses/s600x450/style_progress_648_3.png'
@@ -23491,6 +23730,7 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_S600X450_VEHICLES = b'../maps/icons/quests/bonuses/s600x450/vehicles.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_VEHICLES_RENT = b'../maps/icons/quests/bonuses/s600x450/vehicles_rent.png'
     MAPS_ICONS_QUESTS_BONUSES_S600X450_VIRTUOSOBATTLEBOOSTER = b'../maps/icons/quests/bonuses/s600x450/virtuosoBattleBooster.png'
+    MAPS_ICONS_QUESTS_BONUSES_S600X450_WDRCOIN = b'../maps/icons/quests/bonuses/s600x450/wdrcoin.png'
     MAPS_ICONS_QUESTS_BONUSES_SMALL_ABILITYTOKEN = b'../maps/icons/quests/bonuses/small/abilityToken.png'
     MAPS_ICONS_QUESTS_BONUSES_SMALL_ADDITINVISIBILITYDEVICEBATTLEBOOSTER = b'../maps/icons/quests/bonuses/small/additInvisibilityDeviceBattleBooster.png'
     MAPS_ICONS_QUESTS_BONUSES_SMALL_ADDITIONALBRIEFING = b'../maps/icons/quests/bonuses/small/additionalBriefing.png'
@@ -23541,6 +23781,7 @@ class RES_ICONS(object):
     MAPS_ICONS_QUESTS_BONUSES_SMALL_CAMOUFLAGE = b'../maps/icons/quests/bonuses/small/camouflage.png'
     MAPS_ICONS_QUESTS_BONUSES_SMALL_CAMOUFLAGEBATTLEBOOSTER = b'../maps/icons/quests/bonuses/small/camouflageBattleBooster.png'
     MAPS_ICONS_QUESTS_BONUSES_SMALL_CAMOUFLAGENET = b'../maps/icons/quests/bonuses/small/camouflageNet.png'
+    MAPS_ICONS_QUESTS_BONUSES_SMALL_CHALLENGEACCESSTOKEN = b'../maps/icons/quests/bonuses/small/challengeAccessToken.png'
     MAPS_ICONS_QUESTS_BONUSES_SMALL_CHALLENGERSBOUNTY = b'../maps/icons/quests/bonuses/small/challengersBounty.png'
     MAPS_ICONS_QUESTS_BONUSES_SMALL_CHOCOLATE = b'../maps/icons/quests/bonuses/small/chocolate.png'
     MAPS_ICONS_QUESTS_BONUSES_SMALL_COATEDOPTICS = b'../maps/icons/quests/bonuses/small/coatedOptics.png'
@@ -23875,6 +24116,41 @@ class RES_ICONS(object):
     MAPS_ICONS_REFERRAL_TANKMANMALE = b'../maps/icons/referral/tankmanMale.png'
     MAPS_ICONS_RESEARCH_ICON_INFO_WHITE = b'../maps/icons/research/icon_info_white.png'
     MAPS_ICONS_RESEARCH_LINE = b'../maps/icons/research/line.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_BACKGROUND = b'../maps/icons/reserves/currency_reserves/background.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_BUTTON_INFO_ICON = b'../maps/icons/reserves/currency_reserves/button_info_icon.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_DIVIDER = b'../maps/icons/reserves/currency_reserves/divider.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_GLOW_CREDIT = b'../maps/icons/reserves/currency_reserves/glow_credit.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_GLOW_FREE_XP = b'../maps/icons/reserves/currency_reserves/glow_free_xp.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_GLOW_GOLD = b'../maps/icons/reserves/currency_reserves/glow_gold.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_ICON_CHECK = b'../maps/icons/reserves/currency_reserves/icon_check.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_ICON_CREDIT = b'../maps/icons/reserves/currency_reserves/icon_credit.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_ICON_ERROR = b'../maps/icons/reserves/currency_reserves/icon_error.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_ICON_FREE_XP = b'../maps/icons/reserves/currency_reserves/icon_free_xp.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_ICON_GOLD = b'../maps/icons/reserves/currency_reserves/icon_gold.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_ICON_INFO = b'../maps/icons/reserves/currency_reserves/icon_info.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_INACTIVE_ICON_CREDIT = b'../maps/icons/reserves/currency_reserves/inactive_icon_credit.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_INACTIVE_ICON_FREE_XP = b'../maps/icons/reserves/currency_reserves/inactive_icon_free_xp.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_INACTIVE_ICON_GOLD = b'../maps/icons/reserves/currency_reserves/inactive_icon_gold.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_PROMO_ICON_CREDIT = b'../maps/icons/reserves/currency_reserves/promo_icon_credit.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_PROMO_ICON_FREE_XP = b'../maps/icons/reserves/currency_reserves/promo_icon_free_xp.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_PROMO_ICON_GOLD = b'../maps/icons/reserves/currency_reserves/promo_icon_gold.png'
+    MAPS_ICONS_RESERVES_CURRENCY_RESERVES_TIMER_GLOW = b'../maps/icons/reserves/currency_reserves/timer_glow.png'
+    MAPS_ICONS_RESERVES_NOTIFICATIONS_FREEXPBACKGROUND = b'../maps/icons/reserves/notifications/freeXPBackground.png'
+    MAPS_ICONS_RESERVES_REWARDS_BACKGROUND = b'../maps/icons/reserves/rewards/background.png'
+    MAPS_ICONS_RESERVES_REWARDS_CREDIT_WARNING = b'../maps/icons/reserves/rewards/credit_warning.png'
+    MAPS_ICONS_RESERVES_REWARDS_CREDIT_WARNING_BIG = b'../maps/icons/reserves/rewards/credit_warning_big.png'
+    MAPS_ICONS_RESERVES_REWARDS_GOLD_WARNING = b'../maps/icons/reserves/rewards/gold_warning.png'
+    MAPS_ICONS_RESERVES_REWARDS_GOLD_WARNING_BIG = b'../maps/icons/reserves/rewards/gold_warning_big.png'
+    MAPS_ICONS_RESERVES_REWARDS_LINE = b'../maps/icons/reserves/rewards/line.png'
+    MAPS_ICONS_RESERVES_REWARDS_RIBBON_BIG = b'../maps/icons/reserves/rewards/ribbon_big.png'
+    MAPS_ICONS_RESERVES_REWARDS_RIBBON_MEDIUM = b'../maps/icons/reserves/rewards/ribbon_medium.png'
+    MAPS_ICONS_RESERVES_REWARDS_RIBBON_SMALL = b'../maps/icons/reserves/rewards/ribbon_small.png'
+    MAPS_ICONS_RESERVES_REWARDS_WARNING_GLOW = b'../maps/icons/reserves/rewards/warning_glow.png'
+    MAPS_ICONS_RESERVES_REWARDS_WARNING_GLOW_BIG = b'../maps/icons/reserves/rewards/warning_glow_big.png'
+    MAPS_ICONS_RESERVES_REWARDS_WING = b'../maps/icons/reserves/rewards/wing.png'
+    MAPS_ICONS_RESERVES_REWARDS_WING_BIG = b'../maps/icons/reserves/rewards/wing_big.png'
+    MAPS_ICONS_RESERVES_REWARDS_XP_WARNING = b'../maps/icons/reserves/rewards/xp_warning.png'
+    MAPS_ICONS_RESERVES_REWARDS_XP_WARNING_BIG = b'../maps/icons/reserves/rewards/xp_warning_big.png'
     MAPS_ICONS_RESERVETYPES_ARTILLERYSUPPORT = b'../maps/icons/reserveTypes/artillerySupport.png'
     MAPS_ICONS_RESERVETYPES_ARTILLERYSUPPORTBIG = b'../maps/icons/reserveTypes/artillerySupportBig.png'
     MAPS_ICONS_RESERVETYPES_ARTILLERYSUPPORTBIGGLOW = b'../maps/icons/reserveTypes/artillerySupportBigGlow.png'
@@ -24050,6 +24326,7 @@ class RES_ICONS(object):
     MAPS_ICONS_ROLESKILLS_128X128_COMP7_BERSERK = b'../maps/icons/roleSkills/128x128/comp7_berserk.png'
     MAPS_ICONS_ROLESKILLS_128X128_COMP7_CONCENTRATION = b'../maps/icons/roleSkills/128x128/comp7_concentration.png'
     MAPS_ICONS_ROLESKILLS_128X128_COMP7_FAST_RECHARGE = b'../maps/icons/roleSkills/128x128/comp7_fast_recharge.png'
+    MAPS_ICONS_ROLESKILLS_128X128_COMP7_GAZE_SNIPER = b'../maps/icons/roleSkills/128x128/comp7_gaze_sniper.png'
     MAPS_ICONS_ROLESKILLS_128X128_COMP7_HUNTER = b'../maps/icons/roleSkills/128x128/comp7_hunter.png'
     MAPS_ICONS_ROLESKILLS_128X128_COMP7_JUGGERNAUT = b'../maps/icons/roleSkills/128x128/comp7_juggernaut.png'
     MAPS_ICONS_ROLESKILLS_128X128_COMP7_LIGHT_AGGRESSIVE_DETECTION = b'../maps/icons/roleSkills/128x128/comp7_light_aggressive_detection.png'
@@ -24080,6 +24357,7 @@ class RES_ICONS(object):
     MAPS_ICONS_ROLESKILLS_180X180_COMP7_BERSERK = b'../maps/icons/roleSkills/180x180/comp7_berserk.png'
     MAPS_ICONS_ROLESKILLS_180X180_COMP7_CONCENTRATION = b'../maps/icons/roleSkills/180x180/comp7_concentration.png'
     MAPS_ICONS_ROLESKILLS_180X180_COMP7_FAST_RECHARGE = b'../maps/icons/roleSkills/180x180/comp7_fast_recharge.png'
+    MAPS_ICONS_ROLESKILLS_180X180_COMP7_GAZE_SNIPER = b'../maps/icons/roleSkills/180x180/comp7_gaze_sniper.png'
     MAPS_ICONS_ROLESKILLS_180X180_COMP7_HUNTER = b'../maps/icons/roleSkills/180x180/comp7_hunter.png'
     MAPS_ICONS_ROLESKILLS_180X180_COMP7_JUGGERNAUT = b'../maps/icons/roleSkills/180x180/comp7_juggernaut.png'
     MAPS_ICONS_ROLESKILLS_180X180_COMP7_LIGHT_AGGRESSIVE_DETECTION = b'../maps/icons/roleSkills/180x180/comp7_light_aggressive_detection.png'
@@ -24110,6 +24388,7 @@ class RES_ICONS(object):
     MAPS_ICONS_ROLESKILLS_43X43_COMP7_BERSERK = b'../maps/icons/roleSkills/43x43/comp7_berserk.png'
     MAPS_ICONS_ROLESKILLS_43X43_COMP7_CONCENTRATION = b'../maps/icons/roleSkills/43x43/comp7_concentration.png'
     MAPS_ICONS_ROLESKILLS_43X43_COMP7_FAST_RECHARGE = b'../maps/icons/roleSkills/43x43/comp7_fast_recharge.png'
+    MAPS_ICONS_ROLESKILLS_43X43_COMP7_GAZE_SNIPER = b'../maps/icons/roleSkills/43x43/comp7_gaze_sniper.png'
     MAPS_ICONS_ROLESKILLS_43X43_COMP7_HUNTER = b'../maps/icons/roleSkills/43x43/comp7_hunter.png'
     MAPS_ICONS_ROLESKILLS_43X43_COMP7_JUGGERNAUT = b'../maps/icons/roleSkills/43x43/comp7_juggernaut.png'
     MAPS_ICONS_ROLESKILLS_43X43_COMP7_LIGHT_AGGRESSIVE_DETECTION = b'../maps/icons/roleSkills/43x43/comp7_light_aggressive_detection.png'
@@ -24140,6 +24419,7 @@ class RES_ICONS(object):
     MAPS_ICONS_ROLESKILLS_48X48_COMP7_BERSERK = b'../maps/icons/roleSkills/48x48/comp7_berserk.png'
     MAPS_ICONS_ROLESKILLS_48X48_COMP7_CONCENTRATION = b'../maps/icons/roleSkills/48x48/comp7_concentration.png'
     MAPS_ICONS_ROLESKILLS_48X48_COMP7_FAST_RECHARGE = b'../maps/icons/roleSkills/48x48/comp7_fast_recharge.png'
+    MAPS_ICONS_ROLESKILLS_48X48_COMP7_GAZE_SNIPER = b'../maps/icons/roleSkills/48x48/comp7_gaze_sniper.png'
     MAPS_ICONS_ROLESKILLS_48X48_COMP7_HUNTER = b'../maps/icons/roleSkills/48x48/comp7_hunter.png'
     MAPS_ICONS_ROLESKILLS_48X48_COMP7_JUGGERNAUT = b'../maps/icons/roleSkills/48x48/comp7_juggernaut.png'
     MAPS_ICONS_ROLESKILLS_48X48_COMP7_LIGHT_AGGRESSIVE_DETECTION = b'../maps/icons/roleSkills/48x48/comp7_light_aggressive_detection.png'
@@ -24170,6 +24450,7 @@ class RES_ICONS(object):
     MAPS_ICONS_ROLESKILLS_80X80_COMP7_BERSERK = b'../maps/icons/roleSkills/80x80/comp7_berserk.png'
     MAPS_ICONS_ROLESKILLS_80X80_COMP7_CONCENTRATION = b'../maps/icons/roleSkills/80x80/comp7_concentration.png'
     MAPS_ICONS_ROLESKILLS_80X80_COMP7_FAST_RECHARGE = b'../maps/icons/roleSkills/80x80/comp7_fast_recharge.png'
+    MAPS_ICONS_ROLESKILLS_80X80_COMP7_GAZE_SNIPER = b'../maps/icons/roleSkills/80x80/comp7_gaze_sniper.png'
     MAPS_ICONS_ROLESKILLS_80X80_COMP7_HUNTER = b'../maps/icons/roleSkills/80x80/comp7_hunter.png'
     MAPS_ICONS_ROLESKILLS_80X80_COMP7_JUGGERNAUT = b'../maps/icons/roleSkills/80x80/comp7_juggernaut.png'
     MAPS_ICONS_ROLESKILLS_80X80_COMP7_LIGHT_AGGRESSIVE_DETECTION = b'../maps/icons/roleSkills/80x80/comp7_light_aggressive_detection.png'
@@ -24379,21 +24660,28 @@ class RES_ICONS(object):
     MAPS_ICONS_SELECTABLEREWARD_TABS_ERROR = b'../maps/icons/selectableReward/tabs/error.png'
     MAPS_ICONS_SELECTABLEREWARD_TABS_GLOW = b'../maps/icons/selectableReward/tabs/glow.png'
     MAPS_ICONS_SELECTABLEREWARD_TOOLTIPS_DIVIDER = b'../maps/icons/selectableReward/tooltips/divider.png'
-    MAPS_ICONS_SENIORITYAWARDS_AWARD_BG = b'../maps/icons/seniorityAwards/award_bg.png'
+    MAPS_ICONS_SENIORITYAWARDS_BG = b'../maps/icons/seniorityAwards/bg.png'
     MAPS_ICONS_SENIORITYAWARDS_STORE_BUTTON_GLOW = b'../maps/icons/seniorityAwards/store_button_glow.png'
+    MAPS_ICONS_SENIORITYAWARDS_VEHICLES_BG = b'../maps/icons/seniorityAwards/vehicles_bg.png'
     MAPS_ICONS_SENIORITYAWARDS_NOTIFICATIONS_BACKGROUND_POP_UP = b'../maps/icons/seniorityAwards/notifications/background_pop_up.png'
     MAPS_ICONS_SENIORITYAWARDS_NOTIFICATIONS_CLOSE = b'../maps/icons/seniorityAwards/notifications/close.png'
-    MAPS_ICONS_SENIORITYAWARDS_NOTIFICATIONS_GLOW = b'../maps/icons/seniorityAwards/notifications/glow.png'
     MAPS_ICONS_SENIORITYAWARDS_NOTIFICATIONS_LIP_BOTTOM = b'../maps/icons/seniorityAwards/notifications/lip_bottom.png'
     MAPS_ICONS_SENIORITYAWARDS_NOTIFICATIONS_LIP_TOP = b'../maps/icons/seniorityAwards/notifications/lip_top.png'
     MAPS_ICONS_SENIORITYAWARDS_NOTIFICATIONS_MANUAL_CLAIM = b'../maps/icons/seniorityAwards/notifications/manual_claim.png'
     MAPS_ICONS_SENIORITYAWARDS_NOTIFICATIONS_TOKENS = b'../maps/icons/seniorityAwards/notifications/tokens.png'
     MAPS_ICONS_SENIORITYAWARDS_NOTIFICATIONS_VEHICLES = b'../maps/icons/seniorityAwards/notifications/vehicles.png'
     MAPS_ICONS_SENIORITYAWARDS_NOTIFICATIONS_VEHICLES_BACKGROUND = b'../maps/icons/seniorityAwards/notifications/vehicles_background.png'
+    MAPS_ICONS_SENIORITYAWARDS_REWARDS_GLOW = b'../maps/icons/seniorityAwards/rewards/glow.png'
+    MAPS_ICONS_SENIORITYAWARDS_REWARDS_PLATE = b'../maps/icons/seniorityAwards/rewards/plate.png'
+    MAPS_ICONS_SENIORITYAWARDS_REWARDS_WDRCOIN_EXTRASMALL = b'../maps/icons/seniorityAwards/rewards/wdrcoin_extraSmall.png'
+    MAPS_ICONS_SENIORITYAWARDS_REWARDS_WDRCOIN_LARGE = b'../maps/icons/seniorityAwards/rewards/wdrcoin_large.png'
+    MAPS_ICONS_SENIORITYAWARDS_REWARDS_WDRCOIN_SMALL = b'../maps/icons/seniorityAwards/rewards/wdrcoin_small.png'
     MAPS_ICONS_SENIORITYAWARDS_RIBBON_RAYS = b'../maps/icons/seniorityAwards/ribbon/rays.png'
     MAPS_ICONS_SENIORITYAWARDS_RIBBON_RIBBON = b'../maps/icons/seniorityAwards/ribbon/ribbon.png'
     MAPS_ICONS_SENIORITYAWARDS_SELECTION_SMOKE = b'../maps/icons/seniorityAwards/selection/smoke.png'
     MAPS_ICONS_SENIORITYAWARDS_TOOLTIPS_BACKGROUND = b'../maps/icons/seniorityAwards/tooltips/background.png'
+    MAPS_ICONS_SENIORITYAWARDS_TOOLTIPS_UMG_BANNER_BG = b'../maps/icons/seniorityAwards/tooltips/umg_banner_bg.png'
+    MAPS_ICONS_SENIORITYAWARDS_TOOLTIPS_UMG_BANNER_BG_DISABLED = b'../maps/icons/seniorityAwards/tooltips/umg_banner_bg_disabled.png'
     MAPS_ICONS_SEQUENCE_CONVERT_PARTICLES_ITEMS_IDLE_00000 = b'../maps/icons/sequence/convert_particles/items_idle_00000.png'
     MAPS_ICONS_SEQUENCE_CONVERT_PARTICLES_ITEMS_IDLE_00001 = b'../maps/icons/sequence/convert_particles/items_idle_00001.png'
     MAPS_ICONS_SEQUENCE_CONVERT_PARTICLES_ITEMS_IDLE_00002 = b'../maps/icons/sequence/convert_particles/items_idle_00002.png'
@@ -24845,6 +25133,7 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_CH70_PTZ_78 = b'../maps/icons/skillTree/notifications/perk_available/vehicles/Ch70_PTZ_78.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_CH71_WZ_219 = b'../maps/icons/skillTree/notifications/perk_available/vehicles/Ch71_WZ_219.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_CZ46_VZ_63P = b'../maps/icons/skillTree/notifications/perk_available/vehicles/Cz46_Vz_63P.png'
+    MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_CZ47_VZ_75 = b'../maps/icons/skillTree/notifications/perk_available/vehicles/Cz47_Vz_75.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_F135_AS_XX_40_T = b'../maps/icons/skillTree/notifications/perk_available/vehicles/F135_AS_XX_40_t.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_F136_AMX_67_IMBATTABLE = b'../maps/icons/skillTree/notifications/perk_available/vehicles/F136_AMX_67_Imbattable.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_F143_FAUTEUR = b'../maps/icons/skillTree/notifications/perk_available/vehicles/F143_Fauteur.png'
@@ -24853,6 +25142,7 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_G188_LEKPZ_BORKENKAFER = b'../maps/icons/skillTree/notifications/perk_available/vehicles/G188_LeKpz_Borkenkafer.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_G189_HIRSCHKAFER = b'../maps/icons/skillTree/notifications/perk_available/vehicles/G189_Hirschkafer.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_G197_PZ_KPFW_NEU = b'../maps/icons/skillTree/notifications/perk_available/vehicles/G197_Pz_Kpfw_Neu.png'
+    MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_G203_E_55 = b'../maps/icons/skillTree/notifications/perk_available/vehicles/G203_E_55.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_GB147_FV4025_CONTRIVER = b'../maps/icons/skillTree/notifications/perk_available/vehicles/GB147_FV4025_Contriver.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_GB152_AT_FV230_BREAKER = b'../maps/icons/skillTree/notifications/perk_available/vehicles/GB152_AT_FV230_Breaker.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_GB158_EXECUTOR = b'../maps/icons/skillTree/notifications/perk_available/vehicles/GB158_Executor.png'
@@ -24862,6 +25152,7 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_PL37_CS_67_SZAKAL = b'../maps/icons/skillTree/notifications/perk_available/vehicles/Pl37_CS_67_Szakal.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_R228_KR_1 = b'../maps/icons/skillTree/notifications/perk_available/vehicles/R228_KR_1.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_R230_OBJECT_432U = b'../maps/icons/skillTree/notifications/perk_available/vehicles/R230_Object_432U.png'
+    MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_R245_OBJECT_720 = b'../maps/icons/skillTree/notifications/perk_available/vehicles/R245_Object_720.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_S36_STRV_107_12 = b'../maps/icons/skillTree/notifications/perk_available/vehicles/S36_Strv_107_12.png'
     MAPS_ICONS_SKILLTREE_NOTIFICATIONS_PERK_AVAILABLE_VEHICLES_S41_BV_111 = b'../maps/icons/skillTree/notifications/perk_available/vehicles/S41_BV_111.png'
     MAPS_ICONS_SKILLTREE_PRESTIGE_ACHIEVED = b'../maps/icons/skillTree/prestige/achieved.png'
@@ -25039,6 +25330,7 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_CH71_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/large/ch71_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_CZ46_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/final/skills/large/cz46_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_CZ46_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/final/skills/large/cz46_mechanic_1.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_CZ47_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/large/cz47_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_F135_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/final/skills/large/f135_mechanic_1.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_F136_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/final/skills/large/f136_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_F143_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/large/f143_mechanic_3.png'
@@ -25046,6 +25338,7 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_G187_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/final/skills/large/g187_mechanic_1.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_G188_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/large/g188_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_G189_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/large/g189_mechanic_3.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_G203_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/large/g203_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_GB147_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/large/gb147_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_GB152_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/large/gb152_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_GB158_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/large/gb158_mechanic_3.png'
@@ -25059,6 +25352,7 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_PL37_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/large/pl37_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_R228_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/final/skills/large/r228_mechanic_2.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_R230_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/large/r230_mechanic_3.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_R245_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/final/skills/large/r245_mechanic_2.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_S36_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/large/s36_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_S41_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/large/s41_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_LARGE_SHELLSWITCHMECHANIC = b'../maps/icons/skillTree/tree/perks/final/skills/large/shellSwitchMechanic.png'
@@ -25071,6 +25365,7 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_CH71_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/small/ch71_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_CZ46_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/final/skills/small/cz46_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_CZ46_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/final/skills/small/cz46_mechanic_1.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_CZ47_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/small/cz47_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_F135_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/final/skills/small/f135_mechanic_1.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_F136_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/final/skills/small/f136_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_F143_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/small/f143_mechanic_3.png'
@@ -25078,6 +25373,7 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_G187_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/final/skills/small/g187_mechanic_1.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_G188_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/small/g188_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_G189_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/small/g189_mechanic_3.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_G203_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/small/g203_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_GB147_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/small/gb147_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_GB152_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/small/gb152_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_GB158_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/small/gb158_mechanic_3.png'
@@ -25091,6 +25387,7 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_PL37_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/small/pl37_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_R228_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/final/skills/small/r228_mechanic_2.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_R230_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/small/r230_mechanic_3.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_R245_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/final/skills/small/r245_mechanic_2.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_S36_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/small/s36_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_S41_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/final/skills/small/s41_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_FINAL_SKILLS_SMALL_SHELLSWITCHMECHANIC = b'../maps/icons/skillTree/tree/perks/final/skills/small/shellSwitchMechanic.png'
@@ -25114,6 +25411,8 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_A195_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/major/skills/large/a195_mechanic_2.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_A195_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/major/skills/large/a195_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_ALLSHELLDAMAGE = b'../maps/icons/skillTree/tree/perks/major/skills/large/allShellDamage.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_ALLSHELLSPENETRATION = b'../maps/icons/skillTree/tree/perks/major/skills/large/allShellsPenetration.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_ALLSHELLSVELOCITY = b'../maps/icons/skillTree/tree/perks/major/skills/large/allShellsVelocity.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_AMMORACKHP = b'../maps/icons/skillTree/tree/perks/major/skills/large/ammoRackHP.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_AUTOSHOOT_DISPERSIONPERSHOT = b'../maps/icons/skillTree/tree/perks/major/skills/large/autoShoot_dispersionPerShot.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_CH67_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/large/ch67_mechanic_0.png'
@@ -25128,6 +25427,9 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_CHASSISREPAIRSPEED = b'../maps/icons/skillTree/tree/perks/major/skills/large/chassisRepairSpeed.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_CZ46_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/large/cz46_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_CZ46_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/large/cz46_mechanic_1.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_CZ47_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/large/cz47_mechanic_0.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_CZ47_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/large/cz47_mechanic_1.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_CZ47_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/major/skills/large/cz47_mechanic_2.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_DRIVEMODEFORWARDSPEED = b'../maps/icons/skillTree/tree/perks/major/skills/large/driveModeForwardSpeed.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_DRIVEMODEREVERSESPEED = b'../maps/icons/skillTree/tree/perks/major/skills/large/driveModeReverseSpeed.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_ENGINEPOWER = b'../maps/icons/skillTree/tree/perks/major/skills/large/enginePower.png'
@@ -25148,6 +25450,9 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_G189_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/large/g189_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_G189_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/large/g189_mechanic_1.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_G189_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/major/skills/large/g189_mechanic_2.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_G203_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/large/g203_mechanic_0.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_G203_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/large/g203_mechanic_1.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_G203_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/major/skills/large/g203_mechanic_2.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_GB147_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/large/gb147_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_GB147_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/large/gb147_mechanic_1.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_GB147_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/major/skills/large/gb147_mechanic_2.png'
@@ -25186,6 +25491,8 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_R230_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/large/r230_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_R230_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/large/r230_mechanic_1.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_R230_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/major/skills/large/r230_mechanic_2.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_R245_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/large/r245_mechanic_0.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_R245_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/large/r245_mechanic_1.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_RELOADTIME = b'../maps/icons/skillTree/tree/perks/major/skills/large/reloadTime.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_S36_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/large/s36_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_LARGE_S36_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/large/s36_mechanic_1.png'
@@ -25214,6 +25521,8 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_A195_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/major/skills/small/a195_mechanic_2.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_A195_MECHANIC_3 = b'../maps/icons/skillTree/tree/perks/major/skills/small/a195_mechanic_3.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_ALLSHELLDAMAGE = b'../maps/icons/skillTree/tree/perks/major/skills/small/allShellDamage.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_ALLSHELLSPENETRATION = b'../maps/icons/skillTree/tree/perks/major/skills/small/allShellsPenetration.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_ALLSHELLSVELOCITY = b'../maps/icons/skillTree/tree/perks/major/skills/small/allShellsVelocity.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_AMMORACKHP = b'../maps/icons/skillTree/tree/perks/major/skills/small/ammoRackHP.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_AUTOSHOOT_DISPERSIONPERSHOT = b'../maps/icons/skillTree/tree/perks/major/skills/small/autoShoot_dispersionPerShot.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_CH67_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/small/ch67_mechanic_0.png'
@@ -25228,6 +25537,9 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_CHASSISREPAIRSPEED = b'../maps/icons/skillTree/tree/perks/major/skills/small/chassisRepairSpeed.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_CZ46_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/small/cz46_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_CZ46_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/small/cz46_mechanic_1.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_CZ47_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/small/cz47_mechanic_0.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_CZ47_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/small/cz47_mechanic_1.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_CZ47_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/major/skills/small/cz47_mechanic_2.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_DRIVEMODEFORWARDSPEED = b'../maps/icons/skillTree/tree/perks/major/skills/small/driveModeForwardSpeed.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_DRIVEMODEREVERSESPEED = b'../maps/icons/skillTree/tree/perks/major/skills/small/driveModeReverseSpeed.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_ENGINEPOWER = b'../maps/icons/skillTree/tree/perks/major/skills/small/enginePower.png'
@@ -25248,6 +25560,9 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_G189_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/small/g189_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_G189_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/small/g189_mechanic_1.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_G189_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/major/skills/small/g189_mechanic_2.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_G203_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/small/g203_mechanic_0.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_G203_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/small/g203_mechanic_1.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_G203_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/major/skills/small/g203_mechanic_2.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_GB147_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/small/gb147_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_GB147_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/small/gb147_mechanic_1.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_GB147_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/major/skills/small/gb147_mechanic_2.png'
@@ -25286,6 +25601,8 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_R230_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/small/r230_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_R230_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/small/r230_mechanic_1.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_R230_MECHANIC_2 = b'../maps/icons/skillTree/tree/perks/major/skills/small/r230_mechanic_2.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_R245_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/small/r245_mechanic_0.png'
+    MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_R245_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/small/r245_mechanic_1.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_RELOADTIME = b'../maps/icons/skillTree/tree/perks/major/skills/small/reloadTime.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_S36_MECHANIC_0 = b'../maps/icons/skillTree/tree/perks/major/skills/small/s36_mechanic_0.png'
     MAPS_ICONS_SKILLTREE_TREE_PERKS_MAJOR_SKILLS_SMALL_S36_MECHANIC_1 = b'../maps/icons/skillTree/tree/perks/major/skills/small/s36_mechanic_1.png'
@@ -25329,6 +25646,7 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_CH70_PTZ_78 = b'../maps/icons/skillTree/tree/tooltips/tankImage/Ch70_PTZ_78.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_CH71_WZ_219 = b'../maps/icons/skillTree/tree/tooltips/tankImage/Ch71_WZ_219.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_CZ46_VZ_63P = b'../maps/icons/skillTree/tree/tooltips/tankImage/Cz46_Vz_63P.png'
+    MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_CZ47_VZ_75 = b'../maps/icons/skillTree/tree/tooltips/tankImage/Cz47_Vz_75.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_F135_AS_XX_40_T = b'../maps/icons/skillTree/tree/tooltips/tankImage/F135_AS_XX_40_t.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_F136_AMX_67_IMBATTABLE = b'../maps/icons/skillTree/tree/tooltips/tankImage/F136_AMX_67_Imbattable.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_F143_FAUTEUR = b'../maps/icons/skillTree/tree/tooltips/tankImage/F143_Fauteur.png'
@@ -25337,6 +25655,7 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_G188_LEKPZ_BORKENKAFER = b'../maps/icons/skillTree/tree/tooltips/tankImage/G188_LeKpz_Borkenkafer.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_G189_HIRSCHKAFER = b'../maps/icons/skillTree/tree/tooltips/tankImage/G189_Hirschkafer.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_G197_PZ_KPFW_NEU = b'../maps/icons/skillTree/tree/tooltips/tankImage/G197_Pz_Kpfw_Neu.png'
+    MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_G203_E_55 = b'../maps/icons/skillTree/tree/tooltips/tankImage/G203_E_55.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_GB147_FV4025_CONTRIVER = b'../maps/icons/skillTree/tree/tooltips/tankImage/GB147_FV4025_Contriver.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_GB152_AT_FV230_BREAKER = b'../maps/icons/skillTree/tree/tooltips/tankImage/GB152_AT_FV230_Breaker.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_GB158_EXECUTOR = b'../maps/icons/skillTree/tree/tooltips/tankImage/GB158_Executor.png'
@@ -25346,6 +25665,7 @@ class RES_ICONS(object):
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_PL37_CS_67_SZAKAL = b'../maps/icons/skillTree/tree/tooltips/tankImage/Pl37_CS_67_Szakal.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_R228_KR_1 = b'../maps/icons/skillTree/tree/tooltips/tankImage/R228_KR_1.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_R230_OBJECT_432U = b'../maps/icons/skillTree/tree/tooltips/tankImage/R230_Object_432U.png'
+    MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_R245_OBJECT_720 = b'../maps/icons/skillTree/tree/tooltips/tankImage/R245_Object_720.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_S36_STRV_107_12 = b'../maps/icons/skillTree/tree/tooltips/tankImage/S36_Strv_107_12.png'
     MAPS_ICONS_SKILLTREE_TREE_TOOLTIPS_TANKIMAGE_S41_BV_111 = b'../maps/icons/skillTree/tree/tooltips/tankImage/S41_BV_111.png'
     MAPS_ICONS_SPECIALIZATION_EMPTY_OFF = b'../maps/icons/specialization/empty_off.png'
@@ -25737,6 +26057,7 @@ class RES_ICONS(object):
     MAPS_ICONS_TANKMEN_ICONS_204X256_GIRLS_UND_PANZER_VANILLA = b'../maps/icons/tankmen/icons/204x256/girls_und_panzer_vanilla.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_GI_JOE_2022_BARONESS = b'../maps/icons/tankmen/icons/204x256/gi_joe_2022_baroness.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_GI_JOE_2022_COVER_GIRL = b'../maps/icons/tankmen/icons/204x256/gi_joe_2022_cover_girl.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_HO27_MEN = b'../maps/icons/tankmen/icons/204x256/ho27_men.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_HUNTER_1 = b'../maps/icons/tankmen/icons/204x256/hunter_1.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_HUNTER_2 = b'../maps/icons/tankmen/icons/204x256/hunter_2.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_HUNTER_3 = b'../maps/icons/tankmen/icons/204x256/hunter_3.png'
@@ -25817,6 +26138,10 @@ class RES_ICONS(object):
     MAPS_ICONS_TANKMEN_ICONS_204X256_NY26_GIRL_3 = b'../maps/icons/tankmen/icons/204x256/ny26_girl_3.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_NY26_GIRL_4 = b'../maps/icons/tankmen/icons/204x256/ny26_girl_4.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_NY26_MEN = b'../maps/icons/tankmen/icons/204x256/ny26_men.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_NY27_GIRL_1 = b'../maps/icons/tankmen/icons/204x256/ny27_girl_1.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_NY27_GIRL_2 = b'../maps/icons/tankmen/icons/204x256/ny27_girl_2.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_NY27_GIRL_3 = b'../maps/icons/tankmen/icons/204x256/ny27_girl_3.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_NY27_GIRL_4 = b'../maps/icons/tankmen/icons/204x256/ny27_girl_4.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_ONSLAUGHT_P3_1 = b'../maps/icons/tankmen/icons/204x256/onslaught_p3_1.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_ONSLAUGHT_P3_2 = b'../maps/icons/tankmen/icons/204x256/onslaught_p3_2.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_ONSLAUGHT_P3_3 = b'../maps/icons/tankmen/icons/204x256/onslaught_p3_3.png'
@@ -25833,7 +26158,9 @@ class RES_ICONS(object):
     MAPS_ICONS_TANKMEN_ICONS_204X256_RACE19_COMMANDER_A = b'../maps/icons/tankmen/icons/204x256/race19-commander-a.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_RACE19_COMMANDER_B = b'../maps/icons/tankmen/icons/204x256/race19-commander-b.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_RACE19_COMMANDER_C = b'../maps/icons/tankmen/icons/204x256/race19-commander-c.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_SCUBA_DIVER = b'../maps/icons/tankmen/icons/204x256/scuba_diver.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_SERVICEWOMAN = b'../maps/icons/tankmen/icons/204x256/servicewoman.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_SKI_TROOPER = b'../maps/icons/tankmen/icons/204x256/ski_trooper.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_SOUTHPAWBOXER = b'../maps/icons/tankmen/icons/204x256/southpawBoxer.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_SWEDEN_33 = b'../maps/icons/tankmen/icons/204x256/sweden-33.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_SWEDEN_34 = b'../maps/icons/tankmen/icons/204x256/sweden-34.png'
@@ -25864,6 +26191,8 @@ class RES_ICONS(object):
     MAPS_ICONS_TANKMEN_ICONS_204X256_TANKMEN_BP1006_4 = b'../maps/icons/tankmen/icons/204x256/tankmen_bp1006_4.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_TANKMEN_BP1006_5 = b'../maps/icons/tankmen/icons/204x256/tankmen_bp1006_5.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_TANKMEN_BP1006_6 = b'../maps/icons/tankmen/icons/204x256/tankmen_bp1006_6.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_TANKMEN_BP1007_1 = b'../maps/icons/tankmen/icons/204x256/tankmen_bp1007_1.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_TANKMEN_BP1007_2 = b'../maps/icons/tankmen/icons/204x256/tankmen_bp1007_2.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_TANKMEN_BP12_5 = b'../maps/icons/tankmen/icons/204x256/tankmen_bp12_5.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_TANKMEN_BP12_6 = b'../maps/icons/tankmen/icons/204x256/tankmen_bp12_6.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_TANKMEN_BP12_7 = b'../maps/icons/tankmen/icons/204x256/tankmen_bp12_7.png'
@@ -26001,6 +26330,11 @@ class RES_ICONS(object):
     MAPS_ICONS_TANKMEN_ICONS_204X256_USA_45 = b'../maps/icons/tankmen/icons/204x256/usa-45.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_USA_46 = b'../maps/icons/tankmen/icons/204x256/usa-46.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_USA_47 = b'../maps/icons/tankmen/icons/204x256/usa-47.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_WDR26_1 = b'../maps/icons/tankmen/icons/204x256/wdr26_1.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_WDR26_2 = b'../maps/icons/tankmen/icons/204x256/wdr26_2.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_WDR26_3 = b'../maps/icons/tankmen/icons/204x256/wdr26_3.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_WDR26_4 = b'../maps/icons/tankmen/icons/204x256/wdr26_4.png'
+    MAPS_ICONS_TANKMEN_ICONS_204X256_WDR26_5 = b'../maps/icons/tankmen/icons/204x256/wdr26_5.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_WT_2022_BOSS = b'../maps/icons/tankmen/icons/204x256/wt_2022_boss.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_WT_2022_HUNTER = b'../maps/icons/tankmen/icons/204x256/wt_2022_hunter.png'
     MAPS_ICONS_TANKMEN_ICONS_204X256_WT_2023_DRIVER = b'../maps/icons/tankmen/icons/204x256/wt_2023_driver.png'
@@ -26150,6 +26484,7 @@ class RES_ICONS(object):
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_GIRLS_UND_PANZER_SUZUKI = b'../maps/icons/tankmen/icons/special/girls_und_panzer_suzuki.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_GIRLS_UND_PANZER_TSUCHIYA = b'../maps/icons/tankmen/icons/special/girls_und_panzer_tsuchiya.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_GIRLS_UND_PANZER_VANILLA = b'../maps/icons/tankmen/icons/special/girls_und_panzer_vanilla.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_HO27_MEN = b'../maps/icons/tankmen/icons/special/ho27_men.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_HW19_COMMANDER1 = b'../maps/icons/tankmen/icons/special/hw19_commander1.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_HW19_COMMANDER2 = b'../maps/icons/tankmen/icons/special/hw19_commander2.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_HW19_COMMANDER3 = b'../maps/icons/tankmen/icons/special/hw19_commander3.png'
@@ -26221,6 +26556,10 @@ class RES_ICONS(object):
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY26_GIRL_3 = b'../maps/icons/tankmen/icons/special/ny26_girl_3.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY26_GIRL_4 = b'../maps/icons/tankmen/icons/special/ny26_girl_4.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY26_MEN = b'../maps/icons/tankmen/icons/special/ny26_men.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY27_GIRL_1 = b'../maps/icons/tankmen/icons/special/ny27_girl_1.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY27_GIRL_2 = b'../maps/icons/tankmen/icons/special/ny27_girl_2.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY27_GIRL_3 = b'../maps/icons/tankmen/icons/special/ny27_girl_3.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY27_GIRL_4 = b'../maps/icons/tankmen/icons/special/ny27_girl_4.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_ONSLAUGHT_P3_1 = b'../maps/icons/tankmen/icons/special/onslaught_p3_1.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_ONSLAUGHT_P3_2 = b'../maps/icons/tankmen/icons/special/onslaught_p3_2.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_ONSLAUGHT_P3_3 = b'../maps/icons/tankmen/icons/special/onslaught_p3_3.png'
@@ -26233,7 +26572,9 @@ class RES_ICONS(object):
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_ONSLAUGHT_P5_2 = b'../maps/icons/tankmen/icons/special/onslaught_p5_2.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_ONSLAUGHT_P5_3 = b'../maps/icons/tankmen/icons/special/onslaught_p5_3.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_ONSLAUGHT_P5_4 = b'../maps/icons/tankmen/icons/special/onslaught_p5_4.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_SCUBA_DIVER = b'../maps/icons/tankmen/icons/special/scuba_diver.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_SERVICEWOMAN = b'../maps/icons/tankmen/icons/special/servicewoman.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_SKI_TROOPER = b'../maps/icons/tankmen/icons/special/ski_trooper.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_SOUTHPAWBOXER = b'../maps/icons/tankmen/icons/special/southpawBoxer.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMAN = b'../maps/icons/tankmen/icons/special/tankman.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP1002_1 = b'../maps/icons/tankmen/icons/special/tankmen_bp1002_1.png'
@@ -26255,6 +26596,8 @@ class RES_ICONS(object):
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP1006_4 = b'../maps/icons/tankmen/icons/special/tankmen_bp1006_4.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP1006_5 = b'../maps/icons/tankmen/icons/special/tankmen_bp1006_5.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP1006_6 = b'../maps/icons/tankmen/icons/special/tankmen_bp1006_6.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP1007_1 = b'../maps/icons/tankmen/icons/special/tankmen_bp1007_1.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP1007_2 = b'../maps/icons/tankmen/icons/special/tankmen_bp1007_2.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP12_5 = b'../maps/icons/tankmen/icons/special/tankmen_bp12_5.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP12_6 = b'../maps/icons/tankmen/icons/special/tankmen_bp12_6.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP12_7 = b'../maps/icons/tankmen/icons/special/tankmen_bp12_7.png'
@@ -26366,6 +26709,11 @@ class RES_ICONS(object):
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_PM4_1 = b'../maps/icons/tankmen/icons/special/tankmen_pm4_1.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TIGERSMIDFIELDER = b'../maps/icons/tankmen/icons/special/tigersMidfielder.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TIGERSWINGER = b'../maps/icons/tankmen/icons/special/tigersWinger.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WDR26_1 = b'../maps/icons/tankmen/icons/special/wdr26_1.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WDR26_2 = b'../maps/icons/tankmen/icons/special/wdr26_2.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WDR26_3 = b'../maps/icons/tankmen/icons/special/wdr26_3.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WDR26_4 = b'../maps/icons/tankmen/icons/special/wdr26_4.png'
+    MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WDR26_5 = b'../maps/icons/tankmen/icons/special/wdr26_5.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WT_2024_DAKILLZOR = b'../maps/icons/tankmen/icons/special/wt_2024_dakillzor.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WT_2024_ERMELINDA = b'../maps/icons/tankmen/icons/special/wt_2024_ermelinda.png'
     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WT_2024_MOUZAKROBAT = b'../maps/icons/tankmen/icons/special/wt_2024_mouzakrobat.png'
@@ -26633,7 +26981,6 @@ class RES_ICONS(object):
     MAPS_ICONS_TOOLTIP_BONDSBACKGROUND = b'../maps/icons/tooltip/bondsBackground.png'
     MAPS_ICONS_TOOLTIP_BOOSTERICON1 = b'../maps/icons/tooltip/boosterIcon1.png'
     MAPS_ICONS_TOOLTIP_BOOSTERICON2 = b'../maps/icons/tooltip/boosterIcon2.png'
-    MAPS_ICONS_TOOLTIP_CHALLENGESBANNERBG = b'../maps/icons/tooltip/challengesBannerBg.png'
     MAPS_ICONS_TOOLTIP_COMPLEX_EQUIPMENT = b'../maps/icons/tooltip/complex_equipment.png'
     MAPS_ICONS_TOOLTIP_CRITS = b'../maps/icons/tooltip/crits.png'
     MAPS_ICONS_TOOLTIP_DAMAGE = b'../maps/icons/tooltip/damage.png'
@@ -26644,9 +26991,11 @@ class RES_ICONS(object):
     MAPS_ICONS_TOOLTIP_FLAGTOOLTIP = b'../maps/icons/tooltip/flagTooltip.png'
     MAPS_ICONS_TOOLTIP_FLASH_TOP_BLUE = b'../maps/icons/tooltip/flash_top_blue.png'
     MAPS_ICONS_TOOLTIP_FLASH_TOP_ORANGE = b'../maps/icons/tooltip/flash_top_orange.png'
+    MAPS_ICONS_TOOLTIP_FREEXP = b'../maps/icons/tooltip/freeXp.png'
     MAPS_ICONS_TOOLTIP_IGR_64X26 = b'../maps/icons/tooltip/igr_64x26.png'
     MAPS_ICONS_TOOLTIP_KILL = b'../maps/icons/tooltip/kill.png'
     MAPS_ICONS_TOOLTIP_LIMITBACKGROUND = b'../maps/icons/tooltip/limitBackground.png'
+    MAPS_ICONS_TOOLTIP_LIMITFREEXP = b'../maps/icons/tooltip/limitFreeXp.png'
     MAPS_ICONS_TOOLTIP_LINE = b'../maps/icons/tooltip/line.png'
     MAPS_ICONS_TOOLTIP_MAIN_TYPE = b'../maps/icons/tooltip/main_type.png'
     MAPS_ICONS_TOOLTIP_MAIN_TYPE_SMALL = b'../maps/icons/tooltip/main_type_small.png'
@@ -26679,6 +27028,8 @@ class RES_ICONS(object):
     MAPS_ICONS_TOOLTIP_MECHANICS_INFO = b'../maps/icons/tooltip/mechanics/info.png'
     MAPS_ICONS_TOOLTIP_MECHANICS_BUSTLEFEED_MODIFIED = b'../maps/icons/tooltip/mechanics/bustleFeed/modified.png'
     MAPS_ICONS_TOOLTIP_MECHANICS_LOWCHARGESHOT_MODIFIED = b'../maps/icons/tooltip/mechanics/lowChargeShot/modified.png'
+    MAPS_ICONS_TOOLTIP_MECHANICS_MENACINGGAZE_MODIFIED = b'../maps/icons/tooltip/mechanics/menacingGaze/modified.png'
+    MAPS_ICONS_TOOLTIP_MECHANICS_REPLACEABLESTACKS_MODIFIED = b'../maps/icons/tooltip/mechanics/replaceableStacks/modified.png'
     MAPS_ICONS_TOOLTIP_MECHANICS_SHELLCALIBRATION_CALIBRATED = b'../maps/icons/tooltip/mechanics/shellCalibration/calibrated.png'
     MAPS_ICONS_TOOLTIP_MECHANICS_SHELLPARAMSSWITCHER_ANGLED_ARMOR = b'../maps/icons/tooltip/mechanics/shellParamsSwitcher/angled_armor.png'
     MAPS_ICONS_TOOLTIP_MECHANICS_SHELLPARAMSSWITCHER_NOSCREEN = b'../maps/icons/tooltip/mechanics/shellParamsSwitcher/noscreen.png'
@@ -26910,8 +27261,10 @@ class RES_ICONS(object):
     MAPS_ICONS_USERMISSIONS_BG_BIG_BG_COMPLETE_GLOW = b'../maps/icons/userMissions/bg/big_bg_complete_glow.png'
     MAPS_ICONS_USERMISSIONS_BG_SMALL_BG_COMPLETE_GLOW = b'../maps/icons/userMissions/bg/small_bg_complete_glow.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_BACKGROUNDS_DEFAULT = b'../maps/icons/userMissions/challenges/backgrounds/default.png'
+    MAPS_ICONS_USERMISSIONS_CHALLENGES_CARDBACKGROUNDS_DEFAULT = b'../maps/icons/userMissions/challenges/cardBackgrounds/default.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_DIALOGS_RESTART_ICON = b'../maps/icons/userMissions/challenges/dialogs/restart_icon.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_DIALOGS_SURRENDER_ICON = b'../maps/icons/userMissions/challenges/dialogs/surrender_icon.png'
+    MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_AND_DIVIDER = b'../maps/icons/userMissions/challenges/icons/and_divider.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_ARROW = b'../maps/icons/userMissions/challenges/icons/arrow.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_CARD_DIVIDER = b'../maps/icons/userMissions/challenges/icons/card_divider.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_CHECK_BIG = b'../maps/icons/userMissions/challenges/icons/check_big.png'
@@ -26944,13 +27297,6 @@ class RES_ICONS(object):
     MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_REPLAY_REPLAY_SMALL = b'../maps/icons/userMissions/challenges/icons/replay/replay_small.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_SHIELDS_LOSESHIELD_32 = b'../maps/icons/userMissions/challenges/icons/shields/loseShield_32.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_SHIELDS_LOSESHIELD_80 = b'../maps/icons/userMissions/challenges/icons/shields/loseShield_80.png'
-    MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_SHIELDS_LOSESHIELD_L = b'../maps/icons/userMissions/challenges/icons/shields/loseShield_l.png'
-    MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_SHIELDS_LOSESHIELD_M = b'../maps/icons/userMissions/challenges/icons/shields/loseShield_m.png'
-    MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_SHIELDS_LOSESHIELD_S = b'../maps/icons/userMissions/challenges/icons/shields/loseShield_s.png'
-    MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_SHIELDS_SHIELD_32 = b'../maps/icons/userMissions/challenges/icons/shields/shield_32.png'
-    MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_SHIELDS_SHIELD_L = b'../maps/icons/userMissions/challenges/icons/shields/shield_l.png'
-    MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_SHIELDS_SHIELD_M = b'../maps/icons/userMissions/challenges/icons/shields/shield_m.png'
-    MAPS_ICONS_USERMISSIONS_CHALLENGES_ICONS_SHIELDS_SHIELD_S = b'../maps/icons/userMissions/challenges/icons/shields/shield_s.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_KINGREWARD_DEFAULT = b'../maps/icons/userMissions/challenges/kingReward/default.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_MISSIONICONS_128_ACHIEVEMENT = b'../maps/icons/userMissions/challenges/missionIcons/128/achievement.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_MISSIONICONS_128_ASSIST = b'../maps/icons/userMissions/challenges/missionIcons/128/assist.png'
@@ -26997,9 +27343,19 @@ class RES_ICONS(object):
     MAPS_ICONS_USERMISSIONS_CHALLENGES_MISSIONICONS_80_MODULE_CRIT = b'../maps/icons/userMissions/challenges/missionIcons/80/module_crit.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_MISSIONICONS_80_RAM = b'../maps/icons/userMissions/challenges/missionIcons/80/ram.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_MISSIONICONS_80_TOP = b'../maps/icons/userMissions/challenges/missionIcons/80/top.png'
+    MAPS_ICONS_USERMISSIONS_CHALLENGES_SHIELDS_DEFAULT_ACTIVE_24 = b'../maps/icons/userMissions/challenges/shields/default_active_24.png'
+    MAPS_ICONS_USERMISSIONS_CHALLENGES_SHIELDS_DEFAULT_ACTIVE_32 = b'../maps/icons/userMissions/challenges/shields/default_active_32.png'
+    MAPS_ICONS_USERMISSIONS_CHALLENGES_SHIELDS_DEFAULT_ACTIVE_48 = b'../maps/icons/userMissions/challenges/shields/default_active_48.png'
+    MAPS_ICONS_USERMISSIONS_CHALLENGES_SHIELDS_DEFAULT_ACTIVE_64 = b'../maps/icons/userMissions/challenges/shields/default_active_64.png'
+    MAPS_ICONS_USERMISSIONS_CHALLENGES_SHIELDS_DEFAULT_ACTIVE_80 = b'../maps/icons/userMissions/challenges/shields/default_active_80.png'
+    MAPS_ICONS_USERMISSIONS_CHALLENGES_SHIELDS_DEFAULT_USED_24 = b'../maps/icons/userMissions/challenges/shields/default_used_24.png'
+    MAPS_ICONS_USERMISSIONS_CHALLENGES_SHIELDS_DEFAULT_USED_48 = b'../maps/icons/userMissions/challenges/shields/default_used_48.png'
+    MAPS_ICONS_USERMISSIONS_CHALLENGES_SHIELDS_DEFAULT_USED_64 = b'../maps/icons/userMissions/challenges/shields/default_used_64.png'
+    MAPS_ICONS_USERMISSIONS_CHALLENGES_SHIELDS_DEFAULT_USED_80 = b'../maps/icons/userMissions/challenges/shields/default_used_80.png'
+    MAPS_ICONS_USERMISSIONS_CHALLENGES_TOOLTIPBACKGROUNDS_DEFAULT = b'../maps/icons/userMissions/challenges/tooltipBackgrounds/default.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_TOOLTIPICONS_RESTART_TOOLTIP_FOOTER_BG = b'../maps/icons/userMissions/challenges/tooltipIcons/restart_tooltip_footer_bg.png'
     MAPS_ICONS_USERMISSIONS_CHALLENGES_TOOLTIPICONS_SEPARATOR = b'../maps/icons/userMissions/challenges/tooltipIcons/separator.png'
-    MAPS_ICONS_USERMISSIONS_CHALLENGES_TOOLTIPICONS_SHIELD_TOOLTIP = b'../maps/icons/userMissions/challenges/tooltipIcons/shield_tooltip.png'
+    MAPS_ICONS_USERMISSIONS_CHALLENGES_TOOLTIPICONS_SHIELD_DEFAULT = b'../maps/icons/userMissions/challenges/tooltipIcons/shield/default.png'
     MAPS_ICONS_USERMISSIONS_HUB_ANIMATIONS_GLOW_GREEN_1200X800 = b'../maps/icons/userMissions/hub/animations/glow_green_1200x800.png'
     MAPS_ICONS_USERMISSIONS_HUB_ANIMATIONS_GLOW_LENS_GREEN_250X250 = b'../maps/icons/userMissions/hub/animations/glow_lens_green_250x250.png'
     MAPS_ICONS_USERMISSIONS_HUB_ANIMATIONS_GLOW_LENS_GREY_250X250 = b'../maps/icons/userMissions/hub/animations/glow_lens_grey_250x250.png'
@@ -27025,17 +27381,14 @@ class RES_ICONS(object):
     MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_DONE_SMALL = b'../maps/icons/userMissions/hub/challenge/done_small.png'
     MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_FAIL_CHALLENGE = b'../maps/icons/userMissions/hub/challenge/fail_challenge.png'
     MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_MISSION_COMPLETE_CHALLENGE = b'../maps/icons/userMissions/hub/challenge/mission_complete_challenge.png'
-    MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_SHIELD = b'../maps/icons/userMissions/hub/challenge/shield.png'
     MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_SHIELD_CHALLENGE = b'../maps/icons/userMissions/hub/challenge/shield_challenge.png'
-    MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_SHIELD_DISABLED = b'../maps/icons/userMissions/hub/challenge/shield_disabled.png'
     MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_SHIMMER = b'../maps/icons/userMissions/hub/challenge/shimmer.png'
     MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_STARTED_CHALLENGE = b'../maps/icons/userMissions/hub/challenge/started_challenge.png'
     MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_TOOLTIP = b'../maps/icons/userMissions/hub/challenge/tooltip.png'
-    MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_BACKGROUND_BASIC = b'../maps/icons/userMissions/hub/challenge/background/basic.png'
-    MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_BACKGROUND_ADDITIONAL_2133231 = b'../maps/icons/userMissions/hub/challenge/background/additional/2133231.png'
     MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_BACKGROUND_PATTERN_EASY = b'../maps/icons/userMissions/hub/challenge/background/pattern/easy.png'
     MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_BACKGROUND_PATTERN_HARD = b'../maps/icons/userMissions/hub/challenge/background/pattern/hard.png'
     MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_BACKGROUND_PATTERN_MEDIUM = b'../maps/icons/userMissions/hub/challenge/background/pattern/medium.png'
+    MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_COMPLEXITY_CUSTOM = b'../maps/icons/userMissions/hub/challenge/complexity/custom.png'
     MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_COMPLEXITY_EASY = b'../maps/icons/userMissions/hub/challenge/complexity/easy.png'
     MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_COMPLEXITY_HARD = b'../maps/icons/userMissions/hub/challenge/complexity/hard.png'
     MAPS_ICONS_USERMISSIONS_HUB_CHALLENGE_COMPLEXITY_MEDIUM = b'../maps/icons/userMissions/hub/challenge/complexity/medium.png'
@@ -27796,6 +28149,9 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHICLE_HUB_VIDEO_ICON_DEFAULT_SMALL = b'../maps/icons/vehicle_hub/video_icon_default_small.png'
     MAPS_ICONS_VEHICLE_HUB_VIDEO_ICON_PRESSED_LARGE = b'../maps/icons/vehicle_hub/video_icon_pressed_large.png'
     MAPS_ICONS_VEHICLE_HUB_VIDEO_ICON_PRESSED_SMALL = b'../maps/icons/vehicle_hub/video_icon_pressed_small.png'
+    MAPS_ICONS_VEHICLE_HUB_ABILITIES_SECTION_HEADER_RAMMINGEFFECT_DESCRIPTION = b'../maps/icons/vehicle_hub/abilities/section_header/rammingEffect_description.png'
+    MAPS_ICONS_VEHICLE_HUB_ABILITIES_SECTION_HEADER_X24X24_RAMMINGEFFECT = b'../maps/icons/vehicle_hub/abilities/section_header/x24x24/rammingEffect.png'
+    MAPS_ICONS_VEHICLE_HUB_ABILITIES_SECTION_HEADER_X32X32_RAMMINGEFFECT = b'../maps/icons/vehicle_hub/abilities/section_header/x32x32/rammingEffect.png'
     MAPS_ICONS_VEHICLE_HUB_BENEFITS_BONDS_GOLD_40X40 = b'../maps/icons/vehicle_hub/benefits/bonds_gold_40x40.png'
     MAPS_ICONS_VEHICLE_HUB_BENEFITS_BONDS_GOLD_48X48 = b'../maps/icons/vehicle_hub/benefits/bonds_gold_48x48.png'
     MAPS_ICONS_VEHICLE_HUB_BENEFITS_BONDS_GOLD_64X64 = b'../maps/icons/vehicle_hub/benefits/bonds_gold_64x64.png'
@@ -27816,8 +28172,17 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHICLE_HUB_BENEFITS_CREW_SILVER_40X40 = b'../maps/icons/vehicle_hub/benefits/crew_silver_40x40.png'
     MAPS_ICONS_VEHICLE_HUB_BENEFITS_CREW_SILVER_48X48 = b'../maps/icons/vehicle_hub/benefits/crew_silver_48x48.png'
     MAPS_ICONS_VEHICLE_HUB_BENEFITS_CREW_SILVER_64X64 = b'../maps/icons/vehicle_hub/benefits/crew_silver_64x64.png'
-    MAPS_ICONS_VEHICLE_HUB_BENEFITS_PREMIUM_BG_LARGE = b'../maps/icons/vehicle_hub/benefits/premium_bg_large.png'
-    MAPS_ICONS_VEHICLE_HUB_BENEFITS_PREMIUM_BG_SMALL = b'../maps/icons/vehicle_hub/benefits/premium_bg_small.png'
+    MAPS_ICONS_VEHICLE_HUB_BENEFITS_FREEXPRESERVE_GOLD_40X40 = b'../maps/icons/vehicle_hub/benefits/freeXpReserve_gold_40x40.png'
+    MAPS_ICONS_VEHICLE_HUB_BENEFITS_FREEXPRESERVE_GOLD_48X48 = b'../maps/icons/vehicle_hub/benefits/freeXpReserve_gold_48x48.png'
+    MAPS_ICONS_VEHICLE_HUB_BENEFITS_FREEXPRESERVE_SILVER_40X40 = b'../maps/icons/vehicle_hub/benefits/freeXpReserve_silver_40x40.png'
+    MAPS_ICONS_VEHICLE_HUB_BENEFITS_FREEXPRESERVE_SILVER_48X48 = b'../maps/icons/vehicle_hub/benefits/freeXpReserve_silver_48x48.png'
+    MAPS_ICONS_VEHICLE_HUB_BENEFITS_PREMIUM_BG_L = b'../maps/icons/vehicle_hub/benefits/premium_bg_l.png'
+    MAPS_ICONS_VEHICLE_HUB_BENEFITS_PREMIUM_BG_M = b'../maps/icons/vehicle_hub/benefits/premium_bg_m.png'
+    MAPS_ICONS_VEHICLE_HUB_BENEFITS_PREMIUM_BG_ONEROW_LARGE = b'../maps/icons/vehicle_hub/benefits/premium_bg_oneRow_large.png'
+    MAPS_ICONS_VEHICLE_HUB_BENEFITS_PREMIUM_BG_ONEROW_SMALL = b'../maps/icons/vehicle_hub/benefits/premium_bg_oneRow_small.png'
+    MAPS_ICONS_VEHICLE_HUB_BENEFITS_PREMIUM_BG_S = b'../maps/icons/vehicle_hub/benefits/premium_bg_s.png'
+    MAPS_ICONS_VEHICLE_HUB_BENEFITS_PREMIUM_BG_XL = b'../maps/icons/vehicle_hub/benefits/premium_bg_xl.png'
+    MAPS_ICONS_VEHICLE_HUB_BENEFITS_PREMIUM_BG_XS = b'../maps/icons/vehicle_hub/benefits/premium_bg_xs.png'
     MAPS_ICONS_VEHICLE_HUB_BENEFITS_STAR_GOLD_40X40 = b'../maps/icons/vehicle_hub/benefits/star_gold_40x40.png'
     MAPS_ICONS_VEHICLE_HUB_BENEFITS_STAR_GOLD_48X48 = b'../maps/icons/vehicle_hub/benefits/star_gold_48x48.png'
     MAPS_ICONS_VEHICLE_HUB_BENEFITS_STAR_GOLD_64X64 = b'../maps/icons/vehicle_hub/benefits/star_gold_64x64.png'
@@ -27850,12 +28215,16 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_HEATINGZONESGUN = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/heatingZonesGun.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_IMPROVEDRAMMING = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/improvedRamming.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_LOWCHARGESHOT = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/lowChargeShot.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_MENACINGGAZE = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/menacingGaze.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_MOBILITYRAMMING = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/mobilityRamming.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_OVERHEATGUN = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/overheatGun.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_OVERHEATSTACKS = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/overheatStacks.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_PILLBOXSIEGEMODE = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/pillboxSiegeMode.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_POWERMODE = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/powerMode.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_PROPELLANTAFTERBURNERGUN = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/propellantAfterburnerGun.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_RECHARGEABLENITRO = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/rechargeableNitro.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_REPLACEABLESTACKS = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/replaceableStacks.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_SELFHPRECOVERY = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/selfHPRecovery.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_SHELLCALIBRATION = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/shellCalibration.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_SHELLPARAMSSWITCHER = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/shellParamsSwitcher.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X128X128_SIGHTPOINTER = b'../maps/icons/vehicle_hub/mechanics/special/x128x128/sightPointer.png'
@@ -27878,12 +28247,16 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_HEATINGZONESGUN = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/heatingZonesGun.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_IMPROVEDRAMMING = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/improvedRamming.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_LOWCHARGESHOT = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/lowChargeShot.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_MENACINGGAZE = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/menacingGaze.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_MOBILITYRAMMING = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/mobilityRamming.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_OVERHEATGUN = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/overheatGun.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_OVERHEATSTACKS = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/overheatStacks.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_PILLBOXSIEGEMODE = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/pillboxSiegeMode.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_POWERMODE = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/powerMode.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_PROPELLANTAFTERBURNERGUN = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/propellantAfterburnerGun.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_RECHARGEABLENITRO = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/rechargeableNitro.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_REPLACEABLESTACKS = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/replaceableStacks.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_SELFHPRECOVERY = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/selfHPRecovery.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_SHELLCALIBRATION = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/shellCalibration.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_SHELLPARAMSSWITCHER = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/shellParamsSwitcher.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X48X48_SIGHTPOINTER = b'../maps/icons/vehicle_hub/mechanics/special/x48x48/sightPointer.png'
@@ -27906,12 +28279,16 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_HEATINGZONESGUN = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/heatingZonesGun.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_IMPROVEDRAMMING = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/improvedRamming.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_LOWCHARGESHOT = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/lowChargeShot.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_MENACINGGAZE = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/menacingGaze.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_MOBILITYRAMMING = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/mobilityRamming.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_OVERHEATGUN = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/overheatGun.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_OVERHEATSTACKS = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/overheatStacks.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_PILLBOXSIEGEMODE = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/pillboxSiegeMode.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_POWERMODE = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/powerMode.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_PROPELLANTAFTERBURNERGUN = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/propellantAfterburnerGun.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_RECHARGEABLENITRO = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/rechargeableNitro.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_REPLACEABLESTACKS = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/replaceableStacks.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_SELFHPRECOVERY = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/selfHPRecovery.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_SHELLCALIBRATION = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/shellCalibration.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_SHELLPARAMSSWITCHER = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/shellParamsSwitcher.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X68X68_SIGHTPOINTER = b'../maps/icons/vehicle_hub/mechanics/special/x68x68/sightPointer.png'
@@ -27934,12 +28311,16 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_HEATINGZONESGUN = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/heatingZonesGun.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_IMPROVEDRAMMING = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/improvedRamming.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_LOWCHARGESHOT = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/lowChargeShot.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_MENACINGGAZE = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/menacingGaze.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_MOBILITYRAMMING = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/mobilityRamming.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_OVERHEATGUN = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/overheatGun.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_OVERHEATSTACKS = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/overheatStacks.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_PILLBOXSIEGEMODE = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/pillboxSiegeMode.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_POWERMODE = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/powerMode.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_PROPELLANTAFTERBURNERGUN = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/propellantAfterburnerGun.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_RECHARGEABLENITRO = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/rechargeableNitro.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_REPLACEABLESTACKS = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/replaceableStacks.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_SELFHPRECOVERY = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/selfHPRecovery.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_SHELLCALIBRATION = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/shellCalibration.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_SHELLPARAMSSWITCHER = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/shellParamsSwitcher.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_SPECIAL_X96X96_SIGHTPOINTER = b'../maps/icons/vehicle_hub/mechanics/special/x96x96/sightPointer.png'
@@ -27960,8 +28341,11 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X128X128_HYDRAULICCHASSIS = b'../maps/icons/vehicle_hub/mechanics/x128x128/hydraulicChassis.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X128X128_HYDRAULICWHEELEDCHASSIS = b'../maps/icons/vehicle_hub/mechanics/x128x128/hydraulicWheeledChassis.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X128X128_MAGAZINEGUN = b'../maps/icons/vehicle_hub/mechanics/x128x128/magazineGun.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_X128X128_MENACINGGAZE = b'../maps/icons/vehicle_hub/mechanics/x128x128/menacingGaze.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X128X128_OVERHEATGUN = b'../maps/icons/vehicle_hub/mechanics/x128x128/overheatGun.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_X128X128_REPLACEABLESTACKS = b'../maps/icons/vehicle_hub/mechanics/x128x128/replaceableStacks.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X128X128_ROCKETACCELERATION = b'../maps/icons/vehicle_hub/mechanics/x128x128/rocketAcceleration.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_X128X128_SELFHPRECOVERY = b'../maps/icons/vehicle_hub/mechanics/x128x128/selfHPRecovery.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X128X128_SHELLCALIBRATION = b'../maps/icons/vehicle_hub/mechanics/x128x128/shellCalibration.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X128X128_SHELLPARAMSSWITCHER = b'../maps/icons/vehicle_hub/mechanics/x128x128/shellParamsSwitcher.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X128X128_SIEGEMODE = b'../maps/icons/vehicle_hub/mechanics/x128x128/siegeMode.png'
@@ -28003,8 +28387,11 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X48X48_HYDRAULICCHASSIS = b'../maps/icons/vehicle_hub/mechanics/x48x48/hydraulicChassis.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X48X48_HYDRAULICWHEELEDCHASSIS = b'../maps/icons/vehicle_hub/mechanics/x48x48/hydraulicWheeledChassis.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X48X48_MAGAZINEGUN = b'../maps/icons/vehicle_hub/mechanics/x48x48/magazineGun.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_X48X48_MENACINGGAZE = b'../maps/icons/vehicle_hub/mechanics/x48x48/menacingGaze.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X48X48_OVERHEATGUN = b'../maps/icons/vehicle_hub/mechanics/x48x48/overheatGun.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_X48X48_REPLACEABLESTACKS = b'../maps/icons/vehicle_hub/mechanics/x48x48/replaceableStacks.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X48X48_ROCKETACCELERATION = b'../maps/icons/vehicle_hub/mechanics/x48x48/rocketAcceleration.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_X48X48_SELFHPRECOVERY = b'../maps/icons/vehicle_hub/mechanics/x48x48/selfHPRecovery.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X48X48_SHELLCALIBRATION = b'../maps/icons/vehicle_hub/mechanics/x48x48/shellCalibration.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X48X48_SHELLPARAMSSWITCHER = b'../maps/icons/vehicle_hub/mechanics/x48x48/shellParamsSwitcher.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X48X48_SIEGEMODE = b'../maps/icons/vehicle_hub/mechanics/x48x48/siegeMode.png'
@@ -28022,8 +28409,11 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X68X68_HYDRAULICCHASSIS = b'../maps/icons/vehicle_hub/mechanics/x68x68/hydraulicChassis.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X68X68_HYDRAULICWHEELEDCHASSIS = b'../maps/icons/vehicle_hub/mechanics/x68x68/hydraulicWheeledChassis.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X68X68_MAGAZINEGUN = b'../maps/icons/vehicle_hub/mechanics/x68x68/magazineGun.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_X68X68_MENACINGGAZE = b'../maps/icons/vehicle_hub/mechanics/x68x68/menacingGaze.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X68X68_OVERHEATGUN = b'../maps/icons/vehicle_hub/mechanics/x68x68/overheatGun.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_X68X68_REPLACEABLESTACKS = b'../maps/icons/vehicle_hub/mechanics/x68x68/replaceableStacks.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X68X68_ROCKETACCELERATION = b'../maps/icons/vehicle_hub/mechanics/x68x68/rocketAcceleration.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_X68X68_SELFHPRECOVERY = b'../maps/icons/vehicle_hub/mechanics/x68x68/selfHPRecovery.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X68X68_SHELLCALIBRATION = b'../maps/icons/vehicle_hub/mechanics/x68x68/shellCalibration.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X68X68_SHELLPARAMSSWITCHER = b'../maps/icons/vehicle_hub/mechanics/x68x68/shellParamsSwitcher.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X68X68_SIEGEMODE = b'../maps/icons/vehicle_hub/mechanics/x68x68/siegeMode.png'
@@ -28041,8 +28431,11 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X96X96_HYDRAULICCHASSIS = b'../maps/icons/vehicle_hub/mechanics/x96x96/hydraulicChassis.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X96X96_HYDRAULICWHEELEDCHASSIS = b'../maps/icons/vehicle_hub/mechanics/x96x96/hydraulicWheeledChassis.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X96X96_MAGAZINEGUN = b'../maps/icons/vehicle_hub/mechanics/x96x96/magazineGun.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_X96X96_MENACINGGAZE = b'../maps/icons/vehicle_hub/mechanics/x96x96/menacingGaze.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X96X96_OVERHEATGUN = b'../maps/icons/vehicle_hub/mechanics/x96x96/overheatGun.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_X96X96_REPLACEABLESTACKS = b'../maps/icons/vehicle_hub/mechanics/x96x96/replaceableStacks.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X96X96_ROCKETACCELERATION = b'../maps/icons/vehicle_hub/mechanics/x96x96/rocketAcceleration.png'
+    MAPS_ICONS_VEHICLE_HUB_MECHANICS_X96X96_SELFHPRECOVERY = b'../maps/icons/vehicle_hub/mechanics/x96x96/selfHPRecovery.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X96X96_SHELLCALIBRATION = b'../maps/icons/vehicle_hub/mechanics/x96x96/shellCalibration.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X96X96_SHELLPARAMSSWITCHER = b'../maps/icons/vehicle_hub/mechanics/x96x96/shellParamsSwitcher.png'
     MAPS_ICONS_VEHICLE_HUB_MECHANICS_X96X96_SIEGEMODE = b'../maps/icons/vehicle_hub/mechanics/x96x96/siegeMode.png'
@@ -28204,6 +28597,33 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHPARAMS_BIG_MAXHEALTH = b'../maps/icons/vehParams/big/maxHealth.png'
     MAPS_ICONS_VEHPARAMS_BIG_MAXSTEERINGLOCKANGLE = b'../maps/icons/vehParams/big/maxSteeringLockAngle.png'
     MAPS_ICONS_VEHPARAMS_BIG_MEDIUMGROUNDFACTOR = b'../maps/icons/vehParams/big/mediumGroundFactor.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MENACINGGAZEABILITYCOOLDOWN = b'../maps/icons/vehParams/big/menacingGazeAbilityCooldown.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MENACINGGAZEABILITYDURATION = b'../maps/icons/vehParams/big/menacingGazeAbilityDuration.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MENACINGGAZEAVERAGEDAMAGE = b'../maps/icons/vehParams/big/menacingGazeAverageDamage.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MENACINGGAZEAVERAGEDAMAGEPERLEVEL = b'../maps/icons/vehParams/big/menacingGazeAverageDamagePerLevel.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MENACINGGAZEDISPERSION = b'../maps/icons/vehParams/big/menacingGazeDispersion.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MENACINGGAZEDISPERSIONPERLEVEL = b'../maps/icons/vehParams/big/menacingGazeDispersionPerLevel.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MENACINGGAZELEVELDECREASEDELAY = b'../maps/icons/vehParams/big/menacingGazeLevelDecreaseDelay.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MENACINGGAZELEVELDECREASETIME = b'../maps/icons/vehParams/big/menacingGazeLevelDecreaseTime.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MENACINGGAZELEVELOBTAINTIME = b'../maps/icons/vehParams/big/menacingGazeLevelObtainTime.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MENACINGGAZELEVELPERHIT = b'../maps/icons/vehParams/big/menacingGazeLevelPerHit.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MENACINGGAZEMAXIMUMLEVEL = b'../maps/icons/vehParams/big/menacingGazeMaximumLevel.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGCHARGEPERHIT = b'../maps/icons/vehParams/big/mobilityRammingChargePerHit.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGCHARGEPERPENETRATION = b'../maps/icons/vehParams/big/mobilityRammingChargePerPenetration.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGDAMAGEABSORPTION = b'../maps/icons/vehParams/big/mobilityRammingDamageAbsorption.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGDURATION = b'../maps/icons/vehParams/big/mobilityRammingDuration.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGEFFECTDURATION = b'../maps/icons/vehParams/big/mobilityRammingEffectDuration.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGEFFECTENGINEPOWER = b'../maps/icons/vehParams/big/mobilityRammingEffectEnginePower.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGEFFECTGUNRELOAD = b'../maps/icons/vehParams/big/mobilityRammingEffectGunReload.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGEFFECTREVERSESPEED = b'../maps/icons/vehParams/big/mobilityRammingEffectReverseSpeed.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGEFFECTTOPSPEED = b'../maps/icons/vehParams/big/mobilityRammingEffectTopSpeed.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGEFFECTTRAVERSESPEED = b'../maps/icons/vehParams/big/mobilityRammingEffectTraverseSpeed.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGENGINEPOWER = b'../maps/icons/vehParams/big/mobilityRammingEnginePower.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGINITIALCHARGE = b'../maps/icons/vehParams/big/mobilityRammingInitialCharge.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGREVERSESPEED = b'../maps/icons/vehParams/big/mobilityRammingReverseSpeed.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGTIMETOFULLCHARGE = b'../maps/icons/vehParams/big/mobilityRammingTimeToFullCharge.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGTOPSPEED = b'../maps/icons/vehParams/big/mobilityRammingTopSpeed.png'
+    MAPS_ICONS_VEHPARAMS_BIG_MOBILITYRAMMINGTRAVERSESPEED = b'../maps/icons/vehParams/big/mobilityRammingTraverseSpeed.png'
     MAPS_ICONS_VEHPARAMS_BIG_MOVEMENTDISPERSIONCOINCIDENCE = b'../maps/icons/vehParams/big/movementDispersionCoincidence.png'
     MAPS_ICONS_VEHPARAMS_BIG_MOVEMENTTRAVERSEDISPERSIONTURBO = b'../maps/icons/vehParams/big/movementTraverseDispersionTurbo.png'
     MAPS_ICONS_VEHPARAMS_BIG_OVERHEATDURATION = b'../maps/icons/vehParams/big/overheatDuration.png'
@@ -28248,6 +28668,12 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHPARAMS_BIG_SECONDARYAVGPIERCINGPOWER = b'../maps/icons/vehParams/big/secondaryAvgPiercingPower.png'
     MAPS_ICONS_VEHPARAMS_BIG_SECONDARYRELOADTIMESECS = b'../maps/icons/vehParams/big/secondaryReloadTimeSecs.png'
     MAPS_ICONS_VEHPARAMS_BIG_SECONDARYTOTALBURSTSIZE = b'../maps/icons/vehParams/big/secondaryTotalBurstSize.png'
+    MAPS_ICONS_VEHPARAMS_BIG_SELFHPRECOVERYABILITYUSESPERBATTLE = b'../maps/icons/vehParams/big/selfHPRecoveryAbilityUsesPerBattle.png'
+    MAPS_ICONS_VEHPARAMS_BIG_SELFHPRECOVERYCOOLDOWN = b'../maps/icons/vehParams/big/selfHPRecoveryCooldown.png'
+    MAPS_ICONS_VEHPARAMS_BIG_SELFHPRECOVERYGUNLOADINGTIME = b'../maps/icons/vehParams/big/selfHPRecoveryGunLoadingTime.png'
+    MAPS_ICONS_VEHPARAMS_BIG_SELFHPRECOVERYGUNTRAVERSESPEED = b'../maps/icons/vehParams/big/selfHPRecoveryGunTraverseSpeed.png'
+    MAPS_ICONS_VEHPARAMS_BIG_SELFHPRECOVERYPOINTRESTORE = b'../maps/icons/vehParams/big/selfHPRecoveryPointRestore.png'
+    MAPS_ICONS_VEHPARAMS_BIG_SELFHPRECOVERYUPTIME = b'../maps/icons/vehParams/big/selfHPRecoveryUptime.png'
     MAPS_ICONS_VEHPARAMS_BIG_SHELLCALIBRATIONAVGDAMAGE = b'../maps/icons/vehParams/big/shellCalibrationAvgDamage.png'
     MAPS_ICONS_VEHPARAMS_BIG_SHELLCALIBRATIONAVGPENETRATION = b'../maps/icons/vehParams/big/shellCalibrationAvgPenetration.png'
     MAPS_ICONS_VEHPARAMS_BIG_SHELLLOADINGTIME = b'../maps/icons/vehParams/big/shellLoadingTime.png'
@@ -28471,6 +28897,33 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHPARAMS_SMALL_MAXHEALTH = b'../maps/icons/vehParams/small/maxHealth.png'
     MAPS_ICONS_VEHPARAMS_SMALL_MAXSTEERINGLOCKANGLE = b'../maps/icons/vehParams/small/maxSteeringLockAngle.png'
     MAPS_ICONS_VEHPARAMS_SMALL_MEDIUMGROUNDFACTOR = b'../maps/icons/vehParams/small/mediumGroundFactor.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MENACINGGAZEABILITYCOOLDOWN = b'../maps/icons/vehParams/small/menacingGazeAbilityCooldown.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MENACINGGAZEABILITYDURATION = b'../maps/icons/vehParams/small/menacingGazeAbilityDuration.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MENACINGGAZEAVERAGEDAMAGE = b'../maps/icons/vehParams/small/menacingGazeAverageDamage.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MENACINGGAZEAVERAGEDAMAGEPERLEVEL = b'../maps/icons/vehParams/small/menacingGazeAverageDamagePerLevel.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MENACINGGAZEDISPERSION = b'../maps/icons/vehParams/small/menacingGazeDispersion.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MENACINGGAZEDISPERSIONPERLEVEL = b'../maps/icons/vehParams/small/menacingGazeDispersionPerLevel.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MENACINGGAZELEVELDECREASEDELAY = b'../maps/icons/vehParams/small/menacingGazeLevelDecreaseDelay.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MENACINGGAZELEVELDECREASETIME = b'../maps/icons/vehParams/small/menacingGazeLevelDecreaseTime.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MENACINGGAZELEVELOBTAINTIME = b'../maps/icons/vehParams/small/menacingGazeLevelObtainTime.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MENACINGGAZELEVELPERHIT = b'../maps/icons/vehParams/small/menacingGazeLevelPerHit.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MENACINGGAZEMAXIMUMLEVEL = b'../maps/icons/vehParams/small/menacingGazeMaximumLevel.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGCHARGEPERHIT = b'../maps/icons/vehParams/small/mobilityRammingChargePerHit.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGCHARGEPERPENETRATION = b'../maps/icons/vehParams/small/mobilityRammingChargePerPenetration.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGDAMAGEABSORPTION = b'../maps/icons/vehParams/small/mobilityRammingDamageAbsorption.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGDURATION = b'../maps/icons/vehParams/small/mobilityRammingDuration.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGEFFECTDURATION = b'../maps/icons/vehParams/small/mobilityRammingEffectDuration.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGEFFECTENGINEPOWER = b'../maps/icons/vehParams/small/mobilityRammingEffectEnginePower.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGEFFECTGUNRELOAD = b'../maps/icons/vehParams/small/mobilityRammingEffectGunReload.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGEFFECTREVERSESPEED = b'../maps/icons/vehParams/small/mobilityRammingEffectReverseSpeed.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGEFFECTTOPSPEED = b'../maps/icons/vehParams/small/mobilityRammingEffectTopSpeed.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGEFFECTTRAVERSESPEED = b'../maps/icons/vehParams/small/mobilityRammingEffectTraverseSpeed.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGENGINEPOWER = b'../maps/icons/vehParams/small/mobilityRammingEnginePower.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGINITIALCHARGE = b'../maps/icons/vehParams/small/mobilityRammingInitialCharge.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGREVERSESPEED = b'../maps/icons/vehParams/small/mobilityRammingReverseSpeed.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGTIMETOFULLCHARGE = b'../maps/icons/vehParams/small/mobilityRammingTimeToFullCharge.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGTOPSPEED = b'../maps/icons/vehParams/small/mobilityRammingTopSpeed.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_MOBILITYRAMMINGTRAVERSESPEED = b'../maps/icons/vehParams/small/mobilityRammingTraverseSpeed.png'
     MAPS_ICONS_VEHPARAMS_SMALL_MOVEMENTDISPERSIONCOINCIDENCE = b'../maps/icons/vehParams/small/movementDispersionCoincidence.png'
     MAPS_ICONS_VEHPARAMS_SMALL_MOVEMENTTRAVERSEDISPERSIONTURBO = b'../maps/icons/vehParams/small/movementTraverseDispersionTurbo.png'
     MAPS_ICONS_VEHPARAMS_SMALL_OVERHEATDURATION = b'../maps/icons/vehParams/small/overheatDuration.png'
@@ -28515,6 +28968,12 @@ class RES_ICONS(object):
     MAPS_ICONS_VEHPARAMS_SMALL_SECONDARYAVGPIERCINGPOWER = b'../maps/icons/vehParams/small/secondaryAvgPiercingPower.png'
     MAPS_ICONS_VEHPARAMS_SMALL_SECONDARYRELOADTIMESECS = b'../maps/icons/vehParams/small/secondaryReloadTimeSecs.png'
     MAPS_ICONS_VEHPARAMS_SMALL_SECONDARYTOTALBURSTSIZE = b'../maps/icons/vehParams/small/secondaryTotalBurstSize.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_SELFHPRECOVERYABILITYUSESPERBATTLE = b'../maps/icons/vehParams/small/selfHPRecoveryAbilityUsesPerBattle.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_SELFHPRECOVERYCOOLDOWN = b'../maps/icons/vehParams/small/selfHPRecoveryCooldown.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_SELFHPRECOVERYGUNLOADINGTIME = b'../maps/icons/vehParams/small/selfHPRecoveryGunLoadingTime.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_SELFHPRECOVERYGUNTRAVERSESPEED = b'../maps/icons/vehParams/small/selfHPRecoveryGunTraverseSpeed.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_SELFHPRECOVERYPOINTRESTORE = b'../maps/icons/vehParams/small/selfHPRecoveryPointRestore.png'
+    MAPS_ICONS_VEHPARAMS_SMALL_SELFHPRECOVERYUPTIME = b'../maps/icons/vehParams/small/selfHPRecoveryUptime.png'
     MAPS_ICONS_VEHPARAMS_SMALL_SHELLCALIBRATIONAVGDAMAGE = b'../maps/icons/vehParams/small/shellCalibrationAvgDamage.png'
     MAPS_ICONS_VEHPARAMS_SMALL_SHELLCALIBRATIONAVGPENETRATION = b'../maps/icons/vehParams/small/shellCalibrationAvgPenetration.png'
     MAPS_ICONS_VEHPARAMS_SMALL_SHELLLOADINGTIME = b'../maps/icons/vehParams/small/shellLoadingTime.png'
@@ -29410,6 +29869,8 @@ class RES_ICONS(object):
      MAPS_ICONS_BATTLELOADING_TIPS_TIP211,
      MAPS_ICONS_BATTLELOADING_TIPS_TIP212,
      MAPS_ICONS_BATTLELOADING_TIPS_TIP213,
+     MAPS_ICONS_BATTLELOADING_TIPS_TIP214,
+     MAPS_ICONS_BATTLELOADING_TIPS_TIP215,
      MAPS_ICONS_BATTLELOADING_TIPS_TIP23,
      MAPS_ICONS_BATTLELOADING_TIPS_TIP25,
      MAPS_ICONS_BATTLELOADING_TIPS_TIP28,
@@ -30025,6 +30486,9 @@ class RES_ICONS(object):
      MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_247,
      MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_250,
      MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_251,
+     MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_253,
+     MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_254,
+     MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_255,
      MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_36,
      MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_37,
      MAPS_ICONS_LIBRARY_BADGES_110X110_BADGE_38,
@@ -30201,6 +30665,11 @@ class RES_ICONS(object):
      MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_249,
      MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_250,
      MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_251,
+     MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_252,
+     MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_253,
+     MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_254,
+     MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_255,
+     MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_256,
      MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_36,
      MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_37,
      MAPS_ICONS_LIBRARY_BADGES_220X220_BADGE_38,
@@ -30412,6 +30881,11 @@ class RES_ICONS(object):
      MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_25,
      MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_250,
      MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_251,
+     MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_252,
+     MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_253,
+     MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_254,
+     MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_255,
+     MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_256,
      MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_26,
      MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_27,
      MAPS_ICONS_LIBRARY_BADGES_24X24_BADGE_28,
@@ -30525,6 +30999,7 @@ class RES_ICONS(object):
      MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_233,
      MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_241,
      MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_244,
+     MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_256,
      MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_56,
      MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_57,
      MAPS_ICONS_LIBRARY_BADGES_32X32_BADGE_94,
@@ -30617,6 +31092,10 @@ class RES_ICONS(object):
      MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_247,
      MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_250,
      MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_251,
+     MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_252,
+     MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_254,
+     MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_255,
+     MAPS_ICONS_LIBRARY_BADGES_400X300_BADGE_256,
      MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_1,
      MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_10,
      MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_100,
@@ -30780,6 +31259,11 @@ class RES_ICONS(object):
      MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_25,
      MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_250,
      MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_251,
+     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_252,
+     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_253,
+     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_254,
+     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_255,
+     MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_256,
      MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_26,
      MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_27,
      MAPS_ICONS_LIBRARY_BADGES_48X48_BADGE_28,
@@ -31031,6 +31515,11 @@ class RES_ICONS(object):
      MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_25,
      MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_250,
      MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_251,
+     MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_252,
+     MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_253,
+     MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_254,
+     MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_255,
+     MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_256,
      MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_26,
      MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_27,
      MAPS_ICONS_LIBRARY_BADGES_80X80_BADGE_28,
@@ -31326,6 +31815,9 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_255,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_36,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_37,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_38,
@@ -31490,6 +31982,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_249,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_36,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_37,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_38,
@@ -31604,6 +32101,9 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_1,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_10,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_100,
@@ -31748,6 +32248,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_25,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_26,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_27,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_28,
@@ -31901,6 +32406,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_320X320_BADGE_102,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_124,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_125,
@@ -31992,6 +32501,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_1,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_10,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_100,
@@ -32136,6 +32649,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_25,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_26,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_27,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_28,
@@ -32356,6 +32874,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_25,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_26,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_27,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_28,
@@ -32442,6 +32965,7 @@ class RES_ICONS(object):
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_233,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_241,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_244,
+     MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_256,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_56,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_57,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_100X40_STRIP_94,
@@ -32464,6 +32988,7 @@ class RES_ICONS(object):
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_233,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_241,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_244,
+     MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_256,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_56,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_57,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_64X24_STRIP_94,
@@ -32486,6 +33011,7 @@ class RES_ICONS(object):
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_233,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_241,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_244,
+     MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_256,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_56,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_57,
      MAPS_ICONS_LIBRARY_BADGES_STRIPS_68X28_STRIP_94)
@@ -32600,6 +33126,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_03_CAMPANIA_BIG,
      MAPS_ICONS_MAP_04_HIMMELSDORF,
      MAPS_ICONS_MAP_05_PROHOROVKA,
+     MAPS_ICONS_MAP_05_PROHOROVKA_COMP7_NB,
      MAPS_ICONS_MAP_06_ENSK,
      MAPS_ICONS_MAP_06_ENSK_BIG,
      MAPS_ICONS_MAP_07_LAKEVILLE,
@@ -32614,6 +33141,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_112_EIFFEL_TOWER_CTF,
      MAPS_ICONS_MAP_114_CZECH,
      MAPS_ICONS_MAP_115_SWEDEN,
+     MAPS_ICONS_MAP_115_SWEDEN_HC,
      MAPS_ICONS_MAP_11_MUROVANKA,
      MAPS_ICONS_MAP_120_GRAF_ZEPPELIN,
      MAPS_ICONS_MAP_120_GRAF_ZEPPELIN_SCC,
@@ -32621,6 +33149,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_127_JAPORT,
      MAPS_ICONS_MAP_128_LAST_FRONTIER_V,
      MAPS_ICONS_MAP_13_ERLENBERG,
+     MAPS_ICONS_MAP_13_ERLENBERG_HC,
      MAPS_ICONS_MAP_140_FALL_TANKS,
      MAPS_ICONS_MAP_141_DASH_TO_GO,
      MAPS_ICONS_MAP_142_ROAD_TO_DASH,
@@ -32651,6 +33180,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_36_FISHING_BAY,
      MAPS_ICONS_MAP_37_CAUCASUS,
      MAPS_ICONS_MAP_38_MANNERHEIM_LINE,
+     MAPS_ICONS_MAP_38_MANNERHEIM_LINE_HC,
      MAPS_ICONS_MAP_44_NORTH_AMERICA,
      MAPS_ICONS_MAP_45_NORTH_AMERICA,
      MAPS_ICONS_MAP_47_CANADA_A,
@@ -32664,6 +33194,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_BATTLELOADING_03_CAMPANIA_BIG,
      MAPS_ICONS_MAP_BATTLELOADING_04_HIMMELSDORF,
      MAPS_ICONS_MAP_BATTLELOADING_05_PROHOROVKA,
+     MAPS_ICONS_MAP_BATTLELOADING_05_PROHOROVKA_COMP7_NB,
      MAPS_ICONS_MAP_BATTLELOADING_06_ENSK,
      MAPS_ICONS_MAP_BATTLELOADING_06_ENSK_BIG,
      MAPS_ICONS_MAP_BATTLELOADING_07_LAKEVILLE,
@@ -32679,6 +33210,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_BATTLELOADING_114_CZECH,
      MAPS_ICONS_MAP_BATTLELOADING_115_SWEDEN,
      MAPS_ICONS_MAP_BATTLELOADING_115_SWEDEN_COMP7_NB,
+     MAPS_ICONS_MAP_BATTLELOADING_115_SWEDEN_HC,
      MAPS_ICONS_MAP_BATTLELOADING_11_MUROVANKA,
      MAPS_ICONS_MAP_BATTLELOADING_120_GRAF_ZEPPELIN,
      MAPS_ICONS_MAP_BATTLELOADING_120_GRAF_ZEPPELIN_SCC,
@@ -32687,6 +33219,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_BATTLELOADING_128_LAST_FRONTIER_V,
      MAPS_ICONS_MAP_BATTLELOADING_128_LAST_FRONTIER_V_COMP7_NB,
      MAPS_ICONS_MAP_BATTLELOADING_13_ERLENBERG,
+     MAPS_ICONS_MAP_BATTLELOADING_13_ERLENBERG_HC,
      MAPS_ICONS_MAP_BATTLELOADING_14_SIEGFRIED_LINE,
      MAPS_ICONS_MAP_BATTLELOADING_17_MUNCHEN,
      MAPS_ICONS_MAP_BATTLELOADING_18_CLIFF,
@@ -32708,6 +33241,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_BATTLELOADING_36_FISHING_BAY,
      MAPS_ICONS_MAP_BATTLELOADING_37_CAUCASUS,
      MAPS_ICONS_MAP_BATTLELOADING_38_MANNERHEIM_LINE,
+     MAPS_ICONS_MAP_BATTLELOADING_38_MANNERHEIM_LINE_HC,
      MAPS_ICONS_MAP_BATTLELOADING_44_NORTH_AMERICA,
      MAPS_ICONS_MAP_BATTLELOADING_45_NORTH_AMERICA,
      MAPS_ICONS_MAP_BATTLELOADING_47_CANADA_A,
@@ -32719,13 +33253,16 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_BATTLELOADING_NOIMAGE,
      MAPS_ICONS_MAP_COMP7_04_HIMMELSDORF,
      MAPS_ICONS_MAP_COMP7_05_PROHOROVKA,
+     MAPS_ICONS_MAP_COMP7_05_PROHOROVKA_COMP7_NB,
      MAPS_ICONS_MAP_COMP7_06_ENSK,
      MAPS_ICONS_MAP_COMP7_08_RUINBERG,
      MAPS_ICONS_MAP_COMP7_101_DDAY,
      MAPS_ICONS_MAP_COMP7_10_HILLS,
+     MAPS_ICONS_MAP_COMP7_112_EIFFEL_TOWER_CTF,
      MAPS_ICONS_MAP_COMP7_114_CZECH,
      MAPS_ICONS_MAP_COMP7_115_SWEDEN,
      MAPS_ICONS_MAP_COMP7_115_SWEDEN_COMP7_NB,
+     MAPS_ICONS_MAP_COMP7_115_SWEDEN_HC,
      MAPS_ICONS_MAP_COMP7_11_MUROVANKA,
      MAPS_ICONS_MAP_COMP7_121_LOST_PARADISE_V,
      MAPS_ICONS_MAP_COMP7_127_JAPORT,
@@ -32753,6 +33290,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_SMALL_03_CAMPANIA_BIG,
      MAPS_ICONS_MAP_SMALL_04_HIMMELSDORF,
      MAPS_ICONS_MAP_SMALL_05_PROHOROVKA,
+     MAPS_ICONS_MAP_SMALL_05_PROHOROVKA_COMP7_NB,
      MAPS_ICONS_MAP_SMALL_06_ENSK,
      MAPS_ICONS_MAP_SMALL_06_ENSK_BIG,
      MAPS_ICONS_MAP_SMALL_07_LAKEVILLE,
@@ -32767,6 +33305,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_SMALL_114_CZECH,
      MAPS_ICONS_MAP_SMALL_115_SWEDEN,
      MAPS_ICONS_MAP_SMALL_115_SWEDEN_COMP7_NB,
+     MAPS_ICONS_MAP_SMALL_115_SWEDEN_HC,
      MAPS_ICONS_MAP_SMALL_11_MUROVANKA,
      MAPS_ICONS_MAP_SMALL_120_GRAF_ZEPPELIN,
      MAPS_ICONS_MAP_SMALL_120_GRAF_ZEPPELIN_SCC,
@@ -32775,6 +33314,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_SMALL_128_LAST_FRONTIER_V,
      MAPS_ICONS_MAP_SMALL_128_LAST_FRONTIER_V_COMP7_NB,
      MAPS_ICONS_MAP_SMALL_13_ERLENBERG,
+     MAPS_ICONS_MAP_SMALL_13_ERLENBERG_HC,
      MAPS_ICONS_MAP_SMALL_14_SIEGFRIED_LINE,
      MAPS_ICONS_MAP_SMALL_17_MUNCHEN,
      MAPS_ICONS_MAP_SMALL_18_CLIFF,
@@ -32796,6 +33336,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_SMALL_36_FISHING_BAY,
      MAPS_ICONS_MAP_SMALL_37_CAUCASUS,
      MAPS_ICONS_MAP_SMALL_38_MANNERHEIM_LINE,
+     MAPS_ICONS_MAP_SMALL_38_MANNERHEIM_LINE_HC,
      MAPS_ICONS_MAP_SMALL_44_NORTH_AMERICA,
      MAPS_ICONS_MAP_SMALL_45_NORTH_AMERICA,
      MAPS_ICONS_MAP_SMALL_47_CANADA_A,
@@ -32810,6 +33351,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_STATS_03_CAMPANIA_BIG,
      MAPS_ICONS_MAP_STATS_04_HIMMELSDORF,
      MAPS_ICONS_MAP_STATS_05_PROHOROVKA,
+     MAPS_ICONS_MAP_STATS_05_PROHOROVKA_COMP7_NB,
      MAPS_ICONS_MAP_STATS_06_ENSK,
      MAPS_ICONS_MAP_STATS_06_ENSK_BIG,
      MAPS_ICONS_MAP_STATS_07_LAKEVILLE,
@@ -32824,6 +33366,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_STATS_114_CZECH,
      MAPS_ICONS_MAP_STATS_115_SWEDEN,
      MAPS_ICONS_MAP_STATS_115_SWEDEN_COMP7_NB,
+     MAPS_ICONS_MAP_STATS_115_SWEDEN_HC,
      MAPS_ICONS_MAP_STATS_11_MUROVANKA,
      MAPS_ICONS_MAP_STATS_120_GRAF_ZEPPELIN,
      MAPS_ICONS_MAP_STATS_120_GRAF_ZEPPELIN_SCC,
@@ -32832,6 +33375,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_STATS_128_LAST_FRONTIER_V,
      MAPS_ICONS_MAP_STATS_128_LAST_FRONTIER_V_COMP7_NB,
      MAPS_ICONS_MAP_STATS_13_ERLENBERG,
+     MAPS_ICONS_MAP_STATS_13_ERLENBERG_HC,
      MAPS_ICONS_MAP_STATS_14_SIEGFRIED_LINE,
      MAPS_ICONS_MAP_STATS_17_MUNCHEN,
      MAPS_ICONS_MAP_STATS_18_CLIFF,
@@ -32853,6 +33397,7 @@ class RES_ICONS(object):
      MAPS_ICONS_MAP_STATS_36_FISHING_BAY,
      MAPS_ICONS_MAP_STATS_37_CAUCASUS,
      MAPS_ICONS_MAP_STATS_38_MANNERHEIM_LINE,
+     MAPS_ICONS_MAP_STATS_38_MANNERHEIM_LINE_HC,
      MAPS_ICONS_MAP_STATS_44_NORTH_AMERICA,
      MAPS_ICONS_MAP_STATS_45_NORTH_AMERICA,
      MAPS_ICONS_MAP_STATS_47_CANADA_A,
@@ -32950,6 +33495,9 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_255,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_36,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_37,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_38,
@@ -33114,6 +33662,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_249,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_36,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_37,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_38,
@@ -33228,6 +33781,9 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_1,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_10,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_100,
@@ -33372,6 +33928,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_25,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_26,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_27,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_28,
@@ -33525,6 +34086,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_320X320_BADGE_102,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_124,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_125,
@@ -33616,6 +34181,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_1,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_10,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_100,
@@ -33760,6 +34329,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_25,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_26,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_27,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_28,
@@ -33980,6 +34554,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_25,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_26,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_27,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_28,
@@ -34099,6 +34678,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BIG_CAMOUFLAGEBATTLEBOOSTER,
      MAPS_ICONS_QUESTS_BONUSES_BIG_CAMOUFLAGENET,
      MAPS_ICONS_QUESTS_BONUSES_BIG_CARBONDIOXIDE,
+     MAPS_ICONS_QUESTS_BONUSES_BIG_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_BIG_CHALLENGERSBOUNTY,
      MAPS_ICONS_QUESTS_BONUSES_BIG_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_BIG_COATEDOPTICS,
@@ -34437,6 +35017,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S180X135_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_CAMOUFLAGEBATTLEBOOSTER,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_S180X135_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_COATEDOPTICS,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_COATEDOPTICSBATTLEBOOSTER,
@@ -34563,6 +35144,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_1363,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_195,
+     MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_337,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_447,
@@ -34646,6 +35228,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S232X174_BRCOIN,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_COATEDOPTICS,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_COCACOLA,
@@ -34788,6 +35371,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1361,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1363,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1388,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1390,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1418,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_972,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1026_1,
@@ -34827,6 +35414,12 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1328_5,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1328_6,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1328_7,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_1,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_2,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_3,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_4,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_5,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_6,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_648_1,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_648_2,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_648_3,
@@ -34910,6 +35503,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S296X222_BRCOIN,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_COATEDOPTICS,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_COCACOLA,
@@ -35049,6 +35643,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1361,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1363,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1388,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1390,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1418,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_46,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_582,
@@ -35091,6 +35689,12 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1328_5,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1328_6,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1328_7,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_1,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_2,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_3,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_4,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_5,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_6,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_648_1,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_648_2,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_648_3,
@@ -35163,6 +35767,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S360X270_BOOSTER_XP_PREMIUM_EXPIRABLE,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_S360X270_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_CHALLENGERSBOUNTY,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_COATEDOPTICS,
@@ -35238,6 +35843,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_1363,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_195,
+     MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_337,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_447,
@@ -35281,6 +35887,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S400X300_BRCOIN,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_CHALLENGERSBOUNTY,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_COATEDOPTICS,
@@ -35424,6 +36031,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1361,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1363,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1388,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1390,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1418,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_46,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_582,
@@ -35466,6 +36077,12 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1328_5,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1328_6,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1328_7,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_1,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_2,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_3,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_4,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_5,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_6,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_648_1,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_648_2,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_648_3,
@@ -35552,6 +36169,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S600X450_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_CAMOUFLAGEBATTLEBOOSTER,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_CHALLENGERSBOUNTY,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_COATEDOPTICS,
@@ -35709,7 +36327,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1361,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1363,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1388,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1390,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1418,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_195,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_337,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_447,
@@ -35762,6 +36384,12 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1328_5,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1328_6,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1328_7,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_1,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_2,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_3,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_4,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_5,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_6,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_648_1,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_648_2,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_648_3,
@@ -35827,6 +36455,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S600X450_VEHICLES,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_VEHICLES_RENT,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_VIRTUOSOBATTLEBOOSTER,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_WDRCOIN,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_ABILITYTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_ADDITINVISIBILITYDEVICEBATTLEBOOSTER,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_ADDITIONALBRIEFING,
@@ -35877,6 +36506,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_SMALL_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_CAMOUFLAGEBATTLEBOOSTER,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_SMALL_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_CHALLENGERSBOUNTY,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_COATEDOPTICS,
@@ -36218,6 +36848,9 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_255,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_36,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_37,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_38,
@@ -36382,6 +37015,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_249,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_36,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_37,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_38,
@@ -36496,6 +37134,9 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_1,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_10,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_100,
@@ -36640,6 +37281,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_25,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_26,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_27,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_28,
@@ -36793,6 +37439,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_320X320_BADGE_102,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_124,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_125,
@@ -36884,6 +37534,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_1,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_10,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_100,
@@ -37028,6 +37682,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_25,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_26,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_27,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_28,
@@ -37248,6 +37907,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_25,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_26,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_27,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_28,
@@ -37627,6 +38291,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_1363,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_195,
+     MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_337,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_447,
@@ -37779,6 +38444,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1361,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1363,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1388,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1390,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1418,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_972,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1026_1,
@@ -37818,6 +38487,12 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1328_5,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1328_6,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1328_7,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_1,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_2,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_3,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_4,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_5,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_6,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_648_1,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_648_2,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_648_3,
@@ -37971,6 +38646,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1361,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1363,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1388,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1390,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1418,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_46,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_582,
@@ -38013,6 +38692,12 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1328_5,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1328_6,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1328_7,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_1,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_2,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_3,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_4,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_5,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_6,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_648_1,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_648_2,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_648_3,
@@ -38115,6 +38800,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_1363,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_195,
+     MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_337,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_447,
@@ -38235,6 +38921,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1361,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1363,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1388,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1390,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1418,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_46,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_582,
@@ -38277,6 +38967,12 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1328_5,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1328_6,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1328_7,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_1,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_2,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_3,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_4,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_5,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_6,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_648_1,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_648_2,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_648_3,
@@ -38434,7 +39130,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1361,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1363,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1388,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1390,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1418,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_195,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_337,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_447,
@@ -38487,6 +39187,12 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1328_5,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1328_6,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1328_7,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_1,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_2,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_3,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_4,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_5,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_6,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_648_1,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_648_2,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_648_3,
@@ -38812,6 +39518,9 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_255,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_36,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_37,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_110X110_BADGE_38,
@@ -38976,6 +39685,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_249,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_36,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_37,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_220X220_BADGE_38,
@@ -39090,6 +39804,9 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_232X174_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_1,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_10,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_100,
@@ -39234,6 +39951,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_25,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_26,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_27,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_24X24_BADGE_28,
@@ -39387,6 +40109,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_296X222_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_320X320_BADGE_102,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_124,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_125,
@@ -39478,6 +40204,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_247,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_400X300_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_1,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_10,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_100,
@@ -39622,6 +40352,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_25,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_26,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_27,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_48X48_BADGE_28,
@@ -39842,6 +40577,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_25,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_250,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_251,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_252,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_253,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_254,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_255,
+     MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_256,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_26,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_27,
      MAPS_ICONS_QUESTS_BONUSES_BADGES_80X80_BADGE_28,
@@ -39961,6 +40701,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_BIG_CAMOUFLAGEBATTLEBOOSTER,
      MAPS_ICONS_QUESTS_BONUSES_BIG_CAMOUFLAGENET,
      MAPS_ICONS_QUESTS_BONUSES_BIG_CARBONDIOXIDE,
+     MAPS_ICONS_QUESTS_BONUSES_BIG_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_BIG_CHALLENGERSBOUNTY,
      MAPS_ICONS_QUESTS_BONUSES_BIG_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_BIG_COATEDOPTICS,
@@ -40299,6 +41040,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S180X135_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_CAMOUFLAGEBATTLEBOOSTER,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_S180X135_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_COATEDOPTICS,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_COATEDOPTICSBATTLEBOOSTER,
@@ -40425,6 +41167,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_1363,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_195,
+     MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_337,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S180X135_STYLE_447,
@@ -40508,6 +41251,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S232X174_BRCOIN,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_COATEDOPTICS,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_COCACOLA,
@@ -40650,6 +41394,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1361,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1363,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1388,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1390,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_1418,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_972,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1026_1,
@@ -40689,6 +41437,12 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1328_5,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1328_6,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1328_7,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_1,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_2,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_3,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_4,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_5,
+     MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_1464_6,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_648_1,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_648_2,
      MAPS_ICONS_QUESTS_BONUSES_S232X174_STYLE_PROGRESS_648_3,
@@ -40772,6 +41526,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S296X222_BRCOIN,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_COATEDOPTICS,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_COCACOLA,
@@ -40911,6 +41666,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1361,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1363,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1388,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1390,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_1418,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_46,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_582,
@@ -40953,6 +41712,12 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1328_5,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1328_6,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1328_7,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_1,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_2,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_3,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_4,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_5,
+     MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_1464_6,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_648_1,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_648_2,
      MAPS_ICONS_QUESTS_BONUSES_S296X222_STYLE_PROGRESS_648_3,
@@ -41025,6 +41790,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S360X270_BOOSTER_XP_PREMIUM_EXPIRABLE,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_S360X270_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_CHALLENGERSBOUNTY,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_COATEDOPTICS,
@@ -41100,6 +41866,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_1363,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_195,
+     MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_337,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S360X270_STYLE_447,
@@ -41143,6 +41910,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S400X300_BRCOIN,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_CHALLENGERSBOUNTY,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_COATEDOPTICS,
@@ -41286,6 +42054,10 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1361,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1363,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1388,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1390,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_1418,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_46,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_582,
@@ -41328,6 +42100,12 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1328_5,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1328_6,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1328_7,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_1,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_2,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_3,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_4,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_5,
+     MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_1464_6,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_648_1,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_648_2,
      MAPS_ICONS_QUESTS_BONUSES_S400X300_STYLE_PROGRESS_648_3,
@@ -41414,6 +42192,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S600X450_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_CAMOUFLAGEBATTLEBOOSTER,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_CHALLENGERSBOUNTY,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_COATEDOPTICS,
@@ -41571,7 +42350,11 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1361,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1362,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1363,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1388,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1390,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_1418,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_195,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_215,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_337,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_3D,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_447,
@@ -41624,6 +42407,12 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1328_5,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1328_6,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1328_7,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_1,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_2,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_3,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_4,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_5,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_1464_6,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_648_1,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_648_2,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_STYLE_PROGRESS_648_3,
@@ -41689,6 +42478,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_S600X450_VEHICLES,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_VEHICLES_RENT,
      MAPS_ICONS_QUESTS_BONUSES_S600X450_VIRTUOSOBATTLEBOOSTER,
+     MAPS_ICONS_QUESTS_BONUSES_S600X450_WDRCOIN,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_ABILITYTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_ADDITINVISIBILITYDEVICEBATTLEBOOSTER,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_ADDITIONALBRIEFING,
@@ -41739,6 +42529,7 @@ class RES_ICONS(object):
      MAPS_ICONS_QUESTS_BONUSES_SMALL_CAMOUFLAGE,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_CAMOUFLAGEBATTLEBOOSTER,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_CAMOUFLAGENET,
+     MAPS_ICONS_QUESTS_BONUSES_SMALL_CHALLENGEACCESSTOKEN,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_CHALLENGERSBOUNTY,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_CHOCOLATE,
      MAPS_ICONS_QUESTS_BONUSES_SMALL_COATEDOPTICS,
@@ -44195,6 +44986,7 @@ class RES_ICONS(object):
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_GIRLS_UND_PANZER_SUZUKI,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_GIRLS_UND_PANZER_TSUCHIYA,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_GIRLS_UND_PANZER_VANILLA,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_HO27_MEN,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_HW19_COMMANDER1,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_HW19_COMMANDER2,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_HW19_COMMANDER3,
@@ -44266,6 +45058,10 @@ class RES_ICONS(object):
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY26_GIRL_3,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY26_GIRL_4,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY26_MEN,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY27_GIRL_1,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY27_GIRL_2,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY27_GIRL_3,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_NY27_GIRL_4,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_ONSLAUGHT_P3_1,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_ONSLAUGHT_P3_2,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_ONSLAUGHT_P3_3,
@@ -44278,7 +45074,9 @@ class RES_ICONS(object):
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_ONSLAUGHT_P5_2,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_ONSLAUGHT_P5_3,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_ONSLAUGHT_P5_4,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_SCUBA_DIVER,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_SERVICEWOMAN,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_SKI_TROOPER,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_SOUTHPAWBOXER,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMAN,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP1002_1,
@@ -44300,6 +45098,8 @@ class RES_ICONS(object):
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP1006_4,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP1006_5,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP1006_6,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP1007_1,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP1007_2,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP12_5,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP12_6,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_BP12_7,
@@ -44411,6 +45211,11 @@ class RES_ICONS(object):
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TANKMEN_PM4_1,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TIGERSMIDFIELDER,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_TIGERSWINGER,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WDR26_1,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WDR26_2,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WDR26_3,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WDR26_4,
+     MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WDR26_5,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WT_2024_DAKILLZOR,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WT_2024_ERMELINDA,
      MAPS_ICONS_TANKMEN_ICONS_SPECIAL_WT_2024_MOUZAKROBAT,

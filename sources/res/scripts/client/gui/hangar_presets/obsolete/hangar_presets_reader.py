@@ -66,7 +66,7 @@ class DefaultPresetReader(IPresetReader):
         if config.has_key(b'presets'):
             presets = cls.__readPresets(config[b'presets'], fullConfig)
         if not config.has_key(b'queueTypePresets'):
-            raise SoftException((b'[HangarGUI] Missing queueTypePresets section in the config').format(configPath))
+            raise SoftException((b'[HangarGUI] Missing queueTypePresets section in the config {}').format(configPath))
         queueTypePresets = cls.__readPresetsForQueueTypes(config[b'queueTypePresets'])
         return HangarGuiSettings(presets, queueTypePresets)
 

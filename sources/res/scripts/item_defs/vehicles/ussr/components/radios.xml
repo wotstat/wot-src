@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<root>
+<root xmlns:xmlref="http://bwt/xmlref">
 	<ids>
 		<_71-TK-1>1</_71-TK-1>
 		<_71-TK-3>2</_71-TK-3>
@@ -75,6 +75,8 @@
 		<_12RT_B>245</_12RT_B>
 		<_12RT_B_CFE_A>249</_12RT_B_CFE_A>
 		<_71_TK_1A>247</_71_TK_1A>
+		<_10RK_26K>253</_10RK_26K>
+		<R_130S>251</R_130S>
 		<_10RK_IGR>60001</_10RK_IGR>
 		<_12RT_IGR>60002</_12RT_IGR>
 		<R113_IGR>60003</R113_IGR>
@@ -428,6 +430,18 @@
 			<maxRegenHealth>75</maxRegenHealth>
 			<repairCost>3.5</repairCost>
 		</_10RK_2>
+		<_10RK_26K>
+			<userString>#ussr_vehicles:_10RK_26K</userString>
+			<tags></tags>
+			<level>9</level>
+			<notInShop>true</notInShop>
+			<price>40000</price>
+			<weight>100</weight>
+			<distance>670</distance>
+			<maxHealth>210</maxHealth>
+			<maxRegenHealth>105</maxRegenHealth>
+			<repairCost>3</repairCost>
+		</_10RK_26K>
 		<_10RK-26_7x7>
 			<userString>#ussr_vehicles:_10RK-26</userString>
 			<tags></tags>
@@ -1061,6 +1075,18 @@
 			<maxRegenHealth>75</maxRegenHealth>
 			<repairCost>3.5</repairCost>
 		</_10RK-26M>
+		<R_130S>
+			<userString>#ussr_vehicles:R_130S</userString>
+			<tags></tags>
+			<level>11</level>
+			<notInShop>true</notInShop>
+			<price>80000</price>
+			<weight>100</weight>
+			<distance>104</distance>
+			<maxHealth>250</maxHealth>
+			<maxRegenHealth>125</maxRegenHealth>
+			<repairCost>4</repairCost>
+		</R_130S>
 		<_10RK_IGR>
 			<userString>#igr_vehicles:_10RK_IGR</userString>
 			<tags></tags>

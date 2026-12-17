@@ -1,7 +1,8 @@
 from __future__ import absolute_import
 import functools, heapq, logging
 from collections import defaultdict
-from future.utils import viewvalues
+from itertools import chain
+from future.utils import viewitems, viewvalues
 from BWUtil import AsyncReturn
 from debug_utils import LOG_CURRENT_EXCEPTION
 from adisp import adisp_process, isAsync
@@ -34,6 +35,9 @@ class _PriorityQueue(object):
         self._finder = {}
         return
 
+    def __repr__(self):
+        return (b'PriorityQueue({})').format(self._queue)
+
     def add(self, item, priority):
         entry = (
          priority, item)
@@ -57,6 +61,11 @@ class _PriorityQueue(object):
 
         return
 
+    def __bool__(self):
+        return bool(self._queue)
+
+    __nonzero__ = __bool__
+
 
 class EventBus(object):
     __slots__ = (b'__handlers', b'__restrictions')
@@ -65,6 +74,17 @@ class EventBus(object):
         self.__handlers = defaultdict((lambda : defaultdict(_PriorityQueue)))
         self.__restrictions = defaultdict((lambda : defaultdict(_PriorityQueue)))
         return
+
+    def __repr__(self):
+        return (b'EventBus(handlers={}, restrictions={})').format({k: {e: q for e, q in viewitems(v) if q} for k, v in viewitems(self.__handlers)}, {k: {r: q for r, q in viewitems(v) if q} for k, v in viewitems(self.__restrictions)})
+
+    @property
+    def hasHandlers(self):
+        return any(chain.from_iterable(viewvalues(events) for events in viewvalues(self.__handlers)))
+
+    @property
+    def hasRestrictions(self):
+        return any(chain.from_iterable(viewvalues(events) for events in viewvalues(self.__restrictions)))
 
     def addListener(self, eventType, handler, scope=EVENT_BUS_SCOPE.DEFAULT, priority=EventPriority.DEFAULT):
         queue = self.__handlers[scope][eventType]
@@ -129,10 +149,12 @@ class EventBus(object):
                     proceed = yield wg_await(restriction(event))
                 else:
                     proceed = restriction(event)
-                if not proceed:
-                    raise AsyncReturn(False)
             except Exception:
                 LOG_CURRENT_EXCEPTION()
+                continue
+
+            if not proceed:
+                raise AsyncReturn(False)
 
         raise AsyncReturn(True)
         return

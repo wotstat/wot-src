@@ -1,31 +1,54 @@
 import { r as e } from "./rolldown-runtime.js";
 import {
   C as a,
-  Ht as s,
-  Jt as t,
-  K as n,
-  Vt as o,
-  et as c,
-  ft as i,
-  i as r,
-  it as l,
-  lt as m,
-  st as d,
+  Gt as s,
+  Kt as t,
+  Qt as n,
+  at as i,
+  ct as o,
+  i as c,
+  pt as r,
+  q as l,
+  tt as d,
+  ut as m,
 } from "./lib.js";
-import { l as x, r as u } from "./resources.js";
-import { a as h, i as N, n as v, t as g } from "./shield.js";
-var _ = {
+import { a as x, l as u, r as h, t as N } from "./resources.js";
+import { a as g, i as v, n as _, t as b } from "./shield.js";
+var j = {
     HOME: { context: "model.home" },
     SINGLE_REWARD: { context: "model.singleBoxRewards" },
     MULTIPLE_REWARD: { context: "model.multipleBoxesRewards" },
   },
-  j = { image: "img", video: "video" },
-  f = { [x.Common]: x.Common, [x.Rare]: x.Rare },
-  b = e(s()),
-  C = (e) => {
-    const { width: a, height: s } = d(),
+  f = (e) => !!e && !e.includes("customizable/default"),
+  p = (e, a) => {
+    return ((s = e), f((t = a)) ? t : f(s) ? s : t || s);
+    var s, t;
+  },
+  y = (e, a) => {
+    const s = p(e, a);
+    return { src: s, type: s.split(":")[0] };
+  },
+  C = { image: "img", video: "video" },
+  w = {
+    dynamicVideos: { boxesOpening: "awardViews.openingBoxVideo" },
+    dynamicImages: { boxesOpening: "awardViews.openingBox" },
+  },
+  B = (e, a, s, t) => {
+    const n = `${a}_${s}`,
+      i = e.dynamicImages.boxesOpening.dynOpt(n, s),
+      { src: o, type: c } = y(i, e.dynamicVideos.boxesOpening.dynOpt(n, s));
+    return c === C.video ? { video: o, image: i, sound: t } : { image: o };
+  },
+  T = (e) => e.some((e) => Boolean(e.video)),
+  k = (e, a) => {
+    const s = N(w, e);
+    return T([B(s, a, u.Common), B(s, a, u.Rare)]);
+  },
+  I = e(t()),
+  A = (e) => {
+    const { width: a, height: s } = o(),
       t = a / s;
-    return (0, b.useMemo)(
+    return (0, I.useMemo)(
       () =>
         e >= t
           ? { width: s * e + "rem", height: `${s}rem` }
@@ -33,137 +56,152 @@ var _ = {
       [s, t, a, e],
     );
   },
-  p = "Loader_a1c28e8a",
-  y = "Loader_icon_aa53996d",
-  T = "Loader_text_9d6119c3",
-  k = e(i());
-function w({ img: e, text: a, className: s }) {
-  return (0, k.jsxs)("div", {
-    className: o(p, s),
+  L = "Loader_a1c28e8a",
+  q = "Loader_icon_aa53996d",
+  O = "Loader_text_9d6119c3",
+  P = e(r());
+function R({ img: e, text: a, className: t }) {
+  return (0, P.jsxs)("div", {
+    className: s(L, t),
     children: [
-      (0, k.jsx)("div", { className: y, style: { backgroundImage: `url(${e})` } }),
-      (0, k.jsx)("div", { className: T, children: a }),
+      (0, P.jsx)("div", { className: q, style: { backgroundImage: `url(${e})` } }),
+      (0, P.jsx)("div", { className: O, children: a }),
     ],
   });
 }
-var A = "AnimationCheckbox_f57b04ae",
-  B = "AnimationCheckbox_check_8cef4f2f",
-  I = "AnimationCheckbox_checkIcon_78c7cede",
-  L = "AnimationCheckbox_label_6d54acd3";
-function R({ className: e, isActive: a, text: s, disable: t = !1, onClick: n }) {
-  return (0, k.jsx)("div", {
-    className: o(A, e),
-    children: (0, k.jsx)(r, {
-      classNames: { check: B, checkIcon: I, label: L },
-      disabled: t,
+var z = "AnimationCheckbox_f57b04ae",
+  E = "AnimationCheckbox_check_8cef4f2f",
+  V = "AnimationCheckbox_checkIcon_78c7cede",
+  $ = "AnimationCheckbox_label_6d54acd3";
+function G({ className: e, isActive: a, text: t, disable: n = !1, onClick: i }) {
+  return (0, P.jsx)("div", {
+    className: s(z, e),
+    children: (0, P.jsx)(c, {
+      classNames: { check: E, checkIcon: V, label: $ },
+      disabled: n,
       checked: a,
-      onCheckedChange: n,
-      children: s,
+      onCheckedChange: i,
+      children: t,
     }),
   });
 }
-var P = "Shadow_90d42d74";
-function q({ className: e = "" }) {
-  return (0, k.jsx)("div", { className: o(P, e) });
+var M = "Shadow_90d42d74";
+function Q({ className: e = "" }) {
+  return (0, P.jsx)("div", { className: s(M, e) });
 }
-var E = (0, b.createContext)({ eventName: "" });
-function z({ eventName: e, children: a }) {
-  return (0, k.jsx)(E.Provider, { value: { eventName: e }, children: a });
+var S = (0, I.createContext)({ eventName: "" });
+function D({ eventName: e, children: a }) {
+  return (0, P.jsx)(S.Provider, { value: { eventName: e }, children: a });
 }
 var H = "Caption_ba85a9b";
-function M({ children: e, className: a, ...s }) {
-  return (0, k.jsx)("div", { className: o(H, a), ...s, children: e });
+function K({ children: e, className: a, ...t }) {
+  return (0, P.jsx)("div", { className: s(H, a), ...t, children: e });
 }
-var S = "Control_fcb22b97";
-function $({ children: e, className: a }) {
-  return (0, k.jsx)("div", { className: o(S, a), children: e });
+var W = "Control_fcb22b97";
+function U({ children: e, className: a }) {
+  return (0, P.jsx)("div", { className: s(W, a), children: e });
 }
-var D = "Controls_9d09936a";
-var G = {
+var F = "Controls_9d09936a";
+var J = {
     images: { infoIcon: "common.icons.info_light.s24x24" },
     texts: {
       guaranteedTitle: "guaranteedTitle.text",
       guaranteedTitleName: "guaranteedTitle.textName",
     },
   },
-  K = "Line_922d96a0",
-  Q = "Line_icon_b09df192";
-function W({ counts: e, category: s, eventName: c, className: i }) {
-  const r = t.resolve("views"),
-    { images: l, texts: d } = u(G, c),
-    x = n({
-      contentId: r.read((e) => e.mono.lootbox.tooltips.guaranteed_reward_info("resId")),
-      args: { category: s, eventName: c },
+  X = "Line_922d96a0",
+  Y = "Line_icon_b09df192";
+function Z({ counts: e, category: t, eventName: i, className: o }) {
+  const c = n.resolve("views"),
+    { images: r, texts: d } = h(J, i),
+    x = l({
+      contentId: c.read((e) => e.mono.lootbox.tooltips.guaranteed_reward_info("resId")),
+      args: { category: t, eventName: i },
     }),
-    _ = m({ size: N.small }, { large: { size: N.large } }),
-    { guaranteed: j } = h(c);
-  return (0, k.jsxs)(v, {
+    u = m({ size: v.small }, { large: { size: v.large } }),
+    { guaranteed: N } = g(i);
+  return (0, P.jsxs)(_, {
     ...x,
-    className: o(K, i),
+    className: s(X, o),
     children: [
-      (0, k.jsx)(a, {
+      (0, P.jsx)(a, {
         text: d.guaranteedTitle,
         upgradeLegacy: !0,
         params: {
-          count: (0, k.jsx)(g, { size: _.size, counts: e, eventName: c }),
-          name: (0, k.jsx)(v.Highlight, {
-            highlight: e <= j.accent,
-            color: j.highlight.color,
+          count: (0, P.jsx)(b, { size: u.size, counts: e, eventName: i }),
+          name: (0, P.jsx)(_.Highlight, {
+            highlight: e <= N.accent,
+            color: N.highlight.color,
             text: d.guaranteedTitleName,
           }),
         },
       }),
-      (0, k.jsx)(v.Info, { className: Q, src: l.infoIcon }),
+      (0, P.jsx)(_.Info, { className: Y, src: r.infoIcon }),
     ],
   });
 }
-function J(e) {
-  const { eventName: a } = b.useContext(E);
-  return (0, k.jsx)(W, { ...e, eventName: a });
+function ee(e) {
+  const { eventName: a } = I.useContext(S);
+  return (0, P.jsx)(Z, { ...e, eventName: a });
 }
-var O = {
+var ae = {
     texts: {
       quantityAvailableTitle: "quantityTitle.boxesAvailable",
       quantityNoBoxesTitle: "quantityTitle.noBoxes",
     },
   },
-  U = "Quantity_count_3dd338ce";
-function V({ boxesCount: e = 0, className: s }) {
-  const { eventName: t } = b.useContext(E),
-    { texts: n } = u(O, t);
-  return (0, k.jsx)(M, {
+  se = "Quantity_count_3dd338ce";
+function te({ boxesCount: e = 0, className: s }) {
+  const { eventName: t } = I.useContext(S),
+    { texts: n } = h(ae, t);
+  return (0, P.jsx)(K, {
     className: s,
     children:
       e > 0
-        ? (0, k.jsx)(a, {
+        ? (0, P.jsx)(a, {
             text: n.quantityAvailableTitle,
-            params: { boxesCount: (0, k.jsx)("span", { className: U, children: e }) },
+            params: { boxesCount: (0, P.jsx)("span", { className: se, children: e }) },
             upgradeLegacy: !0,
           })
         : n.quantityNoBoxesTitle,
   });
 }
-var F = "BoxPanel_4ea90a11",
-  X = "BoxPanel_guaranteed_d08d90be",
-  Y = "BoxPanel_caption_3b168a33",
-  Z = "BoxPanel_control_e99a2e5d",
-  ee = "BoxPanel_shadow_187173ce";
-function ae({ eventName: e, children: a, className: s }) {
-  return (0, k.jsx)(z, {
+var ne = "BoxPanel_4ea90a11",
+  ie = "BoxPanel_guaranteed_d08d90be",
+  oe = "BoxPanel_caption_3b168a33",
+  ce = "BoxPanel_control_e99a2e5d",
+  re = "BoxPanel_shadow_187173ce";
+function le({ eventName: e, children: a, className: t }) {
+  return (0, P.jsx)(D, {
     eventName: e,
-    children: (0, k.jsx)("div", { className: o(F, s), children: a }),
+    children: (0, P.jsx)("div", { className: s(ne, t), children: a }),
   });
 }
-((ae.Controls = function ({ children: e, className: a }) {
-  return (0, k.jsx)("div", { className: o(D, a), children: e });
+((le.Controls = function ({ children: e, className: a }) {
+  return (0, P.jsx)("div", { className: s(F, a), children: e });
 }),
-  (ae.Control = ({ className: e, ...a }) => (0, k.jsx)($, { ...a, className: o(Z, e) })),
-  (ae.Guaranteed = ({ className: e, ...a }) => (0, k.jsx)(J, { ...a, className: o(X, e) })),
-  (ae.Quantity = ({ className: e, ...a }) => (0, k.jsx)(V, { ...a, className: o(Y, e) })),
-  (ae.Caption = ({ className: e, ...a }) => (0, k.jsx)(M, { ...a, className: o(Y, e) })),
-  (ae.Shadow = ({ className: e, ...a }) => (0, k.jsx)(q, { ...a, className: o(ee, e) })));
-var se = (e, a) => {
-  const [s, t] = c(() => !e.current?.getCachedKeyframes()?.length || (a(), !1));
-  l(() => (s(), t));
+  (le.Control = ({ className: e, ...a }) => (0, P.jsx)(U, { ...a, className: s(ce, e) })),
+  (le.Guaranteed = ({ className: e, ...a }) => (0, P.jsx)(ee, { ...a, className: s(ie, e) })),
+  (le.Quantity = ({ className: e, ...a }) => (0, P.jsx)(te, { ...a, className: s(oe, e) })),
+  (le.Caption = ({ className: e, ...a }) => (0, P.jsx)(K, { ...a, className: s(oe, e) })),
+  (le.Shadow = ({ className: e, ...a }) => (0, P.jsx)(Q, { ...a, className: s(re, e) })));
+var de = (e, a) => {
+  const [s, t] = d(() => !e.current?.getCachedKeyframes()?.length || (a(), !1));
+  i(() => (s(), t));
 };
-export { q as a, C as c, _ as d, E as i, j as l, ae as n, R as o, W as r, w as s, se as t, f as u };
+export {
+  Q as a,
+  A as c,
+  k as d,
+  C as f,
+  S as i,
+  B as l,
+  j as m,
+  le as n,
+  G as o,
+  y as p,
+  Z as r,
+  R as s,
+  de as t,
+  T as u,
+};

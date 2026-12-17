@@ -479,6 +479,12 @@ class _VehsListCondition(_Condition, _VehsListParser):
     def getWhileFullHealth(self):
         return _getNodeValue(self._data, b'whileFullHealth', default=False)
 
+    def getEnemyImmobilized(self):
+        return _getNodeValue(self._data, b'enemyImmobilized', default=False)
+
+    def getWhileStill(self):
+        return _getNodeValue(self._data, b'whileStill', default=False)
+
     def getClassesDiversity(self):
         return _getNodeValue(self._data, b'classesDiversity', default=None)
 

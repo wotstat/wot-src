@@ -1,64 +1,64 @@
 import { r as e } from "./rolldown-runtime.js";
 import {
-  At as a,
-  B as s,
-  Bt as r,
-  Dt as i,
-  Ft as t,
-  Ht as n,
-  K as o,
-  L as c,
-  M as l,
-  Q as d,
-  Tt as m,
-  V as p,
-  Vt as u,
-  Z as _,
-  a as f,
-  ft as w,
-  g,
-  h as v,
-  j as b,
-  tt as y,
-  vt as x,
-  wt as h,
-  yt as N,
+  $ as a,
+  At as s,
+  Dt as r,
+  Gt as i,
+  H as t,
+  Kt as n,
+  M as o,
+  N as c,
+  Ot as l,
+  Pt as d,
+  Q as m,
+  R as p,
+  St as u,
+  V as _,
+  Wt as f,
+  a as w,
+  d as g,
+  nt as v,
+  pt as b,
+  q as x,
+  u as h,
+  xt as y,
+  zt as N,
 } from "./lib.js";
 import { a as j, i as C, n as A, r as I, t as O } from "./utils.js";
 import { l as P, n as T, r as k, t as V } from "./resources.js";
-import { a as B, t as E } from "./getRewardImage.js";
-import { t as S } from "./loupe_button.js";
+import { a as S, t as B } from "./getRewardImage.js";
+import { t as E } from "./loupe_button.js";
 import { t as D } from "./sounds.js";
-import { t as $ } from "./divider.js";
-import { d as W, u as G } from "./use_video_loaded.js";
+import { t as W } from "./divider.js";
+import { l as $, m as G, u as H } from "./use_video_loaded.js";
 import {
-  C as H,
-  S as L,
+  C as L,
+  S as z,
   _ as X,
-  a as z,
-  b as M,
-  c as q,
-  d as F,
-  f as U,
-  g as K,
-  h as Q,
-  i as Y,
+  a as M,
+  b as q,
+  c as F,
+  d as U,
+  f as K,
+  g as Q,
+  h as Y,
+  i as J,
   l as Z,
-  m as J,
-  n as ee,
-  o as ae,
-  p as se,
-  r as re,
-  s as ie,
-  t as te,
-  u as ne,
-  v as oe,
-  w as ce,
-  x as le,
-  y as de,
+  m as ee,
+  n as ae,
+  o as se,
+  p as re,
+  r as ie,
+  s as te,
+  t as ne,
+  u as oe,
+  v as ce,
+  w as le,
+  x as de,
+  y as me,
 } from "./consts.js";
-import { t as me } from "./vendor.js";
-var pe = {
+import { t as pe } from "./vendor.js";
+var ue = {
     multiRewardAppear: D.multiRewardAppear,
     compensationAppear: D.compensationAppear,
     rareAnimation: D.rareAnimation,
@@ -66,7 +66,7 @@ var pe = {
     open: D.open,
     openRare: D.openRare,
   },
-  ue = {
+  _e = {
     images: {
       previewIcon: "awardViews.previewIcon",
       compensationIcon: "common.icons.compensation.s24x24",
@@ -90,16 +90,16 @@ var pe = {
       rareOverlayStyleTitle: "rareRewardOverlay.rewardDescription.style.text",
       rareOverlayStyleDescription: "rareRewardOverlay.rewardDescription.style.description.text",
     },
-    sounds: pe,
+    sounds: ue,
   },
-  _e = {
+  fe = {
     dynamicVideos: { boxesOpening: "awardViews.openingBoxVideo" },
     dynamicTexts: { rewardsPremiumDay: "common.rewards.premiumDay" },
     dynamicImages: { boxesOpening: "awardViews.openingBox" },
   },
-  [fe, we] = p()(
+  [we, ge] = t()(
     ({ observableModel: e }) => {
-      const r = {
+      const a = {
           root: e.object(),
           bonuses: e.arrayClone("bonuses"),
           info: e.primitives([
@@ -110,41 +110,41 @@ var pe = {
             "isAwaitingResponse",
             "isReopen",
           ]),
-          activeRareReward: N.box(null),
-          sessionalNumberOpenings: N.box(0),
+          activeRareReward: u.box(null),
+          sessionalNumberOpenings: u.box(0),
         },
-        t = s(() => k(ue, r.info.eventName.get()), { equals: a }),
-        n = s(() => V(_e, r.info.eventName.get()), { equals: a }),
-        o = s(() => r.bonuses.get(), { equals: a }),
-        c = s(() => i(o(), (e) => i(e, (e) => I(e.rarity))), { equals: a }),
-        l = s(() => {
-          const { boxCategory: e } = r.root.get(),
-            a = `${e}_${P.Common}`,
-            s = `${e}_${P.Rare}`,
-            i = n().dynamicImages.boxesOpening.dynOpt(a, P.Common),
-            o = n().dynamicVideos.boxesOpening.dynOpt(a, P.Common),
-            c = n().dynamicImages.boxesOpening.dynOpt(s, P.Rare),
-            l = n().dynamicVideos.boxesOpening.dynOpt(s, P.Rare),
-            d = t().sounds,
-            m = T(B(R.sounds, `${pe.open}_${r.info.eventName.get()}_${e}`), d.open, pe.open),
-            p = T(
-              B(R.sounds, `${pe.openRare}_${r.info.eventName.get()}_${e}`),
-              d.openRare,
-              pe.openRare,
+        r = _(() => k(_e, a.info.eventName.get()), { equals: d }),
+        i = _(() => V(fe, a.info.eventName.get()), { equals: d }),
+        t = _(() => a.bonuses.get(), { equals: d }),
+        n = _(() => s(t(), (e) => s(e, (e) => I(e.rarity))), { equals: d }),
+        o = _(() => {
+          const { boxCategory: e } = a.root.get(),
+            s = r().sounds,
+            t = T(S(R.sounds, `${ue.open}_${a.info.eventName.get()}_${e}`), s.open, ue.open),
+            n = T(
+              S(R.sounds, `${ue.openRare}_${a.info.eventName.get()}_${e}`),
+              s.openRare,
+              ue.openRare,
             );
-          return {
-            [G.common]: { video: o, image: i, sound: m },
-            [G.rare]: { video: l, image: c, sound: p },
-          };
+          return { [P.Common]: $(i(), e, P.Common, t), [P.Rare]: $(i(), e, P.Rare, n) };
+        }),
+        c = _(() => (n() ? P.Rare : P.Common)),
+        l = _(() => Boolean(o()[c()].video)),
+        m = _(() => {
+          const e = o();
+          return H([e[P.Common], e[P.Rare]]);
         });
       return {
-        ...r,
+        ...a,
         computes: {
-          rewardsListByBoxes: o,
-          resources: t,
-          dynamicResources: n,
-          hasRareReward: c,
-          multimediaResource: l,
+          rewardsListByBoxes: t,
+          resources: r,
+          dynamicResources: i,
+          hasRareReward: n,
+          multimediaResource: o,
+          openingRarity: c,
+          isOpeningComplex: l,
+          hasOpeningVideo: m,
         },
       };
     },
@@ -162,99 +162,99 @@ var pe = {
         "onAnimationStateChanged",
       ),
       setIsVideoPlaying: e.createCallback((e) => ({ isPlaying: e }), "onVideoPlaying"),
-      setActiveRareReward: x((e) => a.activeRareReward.set(e)),
-      clearActiveRareReward: x(() => a.activeRareReward.set(null)),
-      incSessionalNumberOpenings: x(() =>
+      setActiveRareReward: y((e) => a.activeRareReward.set(e)),
+      clearActiveRareReward: y(() => a.activeRareReward.set(null)),
+      incSessionalNumberOpenings: y(() =>
         a.sessionalNumberOpenings.set(a.sessionalNumberOpenings.get() + 1),
       ),
     }),
   ),
-  ge = e(n(), 1),
-  ve = (0, ge.createContext)(null),
-  be = "INIT_ROW",
-  ye = "CONCURRENT_APPEAR",
-  xe = "REWARD",
-  he = "OVERLAY_REWARD",
-  Re = "RARE_VIDEO",
-  Ne = "COMPENSATION",
-  je = "TWITCH",
-  Ce = "FINISH",
-  Ae = {
-    [be]: { duration: 300 },
-    [ye]: { duration: 200 },
-    [xe]: { duration: 150 },
-    [he]: { duration: 0, pauseNextSteps: !0 },
+  ve = e(n(), 1),
+  be = (0, ve.createContext)(null),
+  xe = "INIT_ROW",
+  he = "CONCURRENT_APPEAR",
+  ye = "REWARD",
+  Re = "OVERLAY_REWARD",
+  Ne = "RARE_VIDEO",
+  je = "COMPENSATION",
+  Ce = "TWITCH",
+  Ae = "FINISH",
+  Ie = {
+    [xe]: { duration: 300 },
+    [he]: { duration: 200 },
+    [ye]: { duration: 150 },
     [Re]: { duration: 0, pauseNextSteps: !0 },
-    [je]: { duration: 2e3 },
-    [Ne]: { duration: 1e3, delay: 50 },
-    [Ce]: { name: Ce, duration: 0, delay: 100 },
+    [Ne]: { duration: 0, pauseNextSteps: !0 },
+    [Ce]: { duration: 2e3 },
+    [je]: { duration: 1e3, delay: 50 },
+    [Ae]: { name: Ae, duration: 0, delay: 100 },
   },
-  Ie = (e, a, s) => {
+  Oe = (e, a, s) => {
     switch (e) {
-      case be:
+      case xe:
         return `animation_${a}`;
-      case ye:
-        return `animation_${a}_${ye}`;
+      case he:
+        return `animation_${a}_${he}`;
       default:
         return `animation_${a}_${s}_${e}`;
     }
   },
-  Oe = (e, a, s) => ({ ...Ae[e], name: Ie(e, a, s) }),
-  Pe = (e, a) => {
+  Pe = (e, a, s) => ({ ...Ie[e], name: Oe(e, a, s) }),
+  Te = (e, a) => {
     const s = [];
     return (
-      m(
+      l(
         e,
-        (e, s, r) => (
-          0 !== r && e.push(Oe(be, r)),
-          e.push(Oe(ye, r)),
-          h(s, (s, i) => {
+        (e, s, i) => (
+          0 !== i && e.push(Pe(xe, i)),
+          e.push(Pe(he, i)),
+          r(s, (s, r) => {
             const t = C(s),
-              n = le(a, s);
+              n = de(a, s);
             (t
-              ? (n ? e.push(Oe(he, r, i)) : e.push(Oe(Re, r, i)), e.push(Oe(xe, r, i)))
-              : 0 !== i && e.push(Oe(xe, r, i)),
-              s.isCompensation && (e.push(Oe(je, r, i)), e.push(Oe(Ne, r, i))));
+              ? (n ? e.push(Pe(Re, i, r)) : e.push(Pe(Ne, i, r)), e.push(Pe(ye, i, r)))
+              : 0 !== r && e.push(Pe(ye, i, r)),
+              s.isCompensation && (e.push(Pe(Ce, i, r)), e.push(Pe(je, i, r))));
           }),
           e
         ),
         s,
       ),
-      s.push(Ae.FINISH),
+      s.push(Ie.FINISH),
       s
     );
   },
-  Te = e(w(), 1),
-  ke = c(function ({ children: e }) {
-    const { model: a } = we(),
+  ke = e(b(), 1),
+  Ve = p(function ({ children: e }) {
+    const { model: a } = ge(),
       s = a.info.eventName.get(),
-      r = H({ steps: Pe(a.computes.rewardsListByBoxes(), s), autoStart: !1 })();
-    return (0, Te.jsx)(ve.Provider, { value: r, children: e });
+      r = L({ steps: Te(a.computes.rewardsListByBoxes(), s), autoStart: !1 })();
+    return (0, ke.jsx)(be.Provider, { value: r, children: e });
   }),
-  Ve = "Ordinal_c2d1e05",
+  Se = "Ordinal_c2d1e05",
   Be = "Ordinal_number_dae68cd8",
   Ee = "Ordinal_divider_7beeb965";
-var Se = "Rewards_881b1493",
-  De = "Rewards_divider_44d40928";
+var De = "Rewards_881b1493",
+  We = "Rewards_divider_44d40928";
 function $e({ children: e, className: a, ...s }) {
-  return (0, Te.jsx)("div", { ...s, className: u(Se, a), children: e });
+  return (0, ke.jsx)("div", { ...s, className: i(De, a), children: e });
 }
 (($e.Ordinal = function ({ children: e, src: a, className: s }) {
-  return (0, Te.jsxs)("div", {
-    className: u(Ve, s),
+  return (0, ke.jsxs)("div", {
+    className: i(Se, s),
     children: [
-      (0, Te.jsx)("div", { className: Be, children: e }),
-      (0, Te.jsx)($, { src: a, orientation: $.orientation.vertical, className: Ee }),
+      (0, ke.jsx)("div", { className: Be, children: e }),
+      (0, ke.jsx)(W, { src: a, orientation: W.orientation.vertical, className: Ee }),
     ],
   });
 }),
-  ($e.Divider = ({ className: e, ...a }) => (0, Te.jsx)($, { ...a, className: u(De, e) })));
-var We = "Compensation_22c7fec0";
-var Ge = "Content_8f2fef40";
-var He = "Glow_86ec1932";
-var Le = "PreviewButton_fdc3bedf",
+  ($e.Divider = ({ className: e, ...a }) => (0, ke.jsx)(W, { ...a, className: i(We, e) })));
+var Ge = "Compensation_22c7fec0";
+var He = "Content_8f2fef40";
+var Le = "Glow_86ec1932";
+var ze = "PreviewButton_fdc3bedf",
   Xe = "PreviewButton_loupeButton_3b872270";
-var ze = {
+var Me = {
   base: "Title_4a8f0758",
   base__premium_plus: "Title_base__premium_plus_8be25f37",
   value: "Title_value_5c3353d2",
@@ -266,164 +266,164 @@ var ze = {
   plural: "Title_plural_6d2ab7fe",
   fadeIn: "Title_fadeIn_2e63cf3",
 };
-var Me = "VehicleTitle_cc85cff9";
-var qe = "RewardCard_447f9fb1";
-function Fe({ children: e, className: a, ...s }) {
-  return (0, Te.jsx)("div", { className: u(qe, a), ...s, children: e });
+var qe = "VehicleTitle_cc85cff9";
+var Fe = "RewardCard_447f9fb1";
+function Ue({ children: e, className: a, ...s }) {
+  return (0, ke.jsx)("div", { className: i(Fe, a), ...s, children: e });
 }
-((Fe.Content = function ({ children: e, className: a }) {
-  return (0, Te.jsx)("div", { className: u(Ge, a), children: e });
+((Ue.Content = function ({ children: e, className: a }) {
+  return (0, ke.jsx)("div", { className: i(He, a), children: e });
 }),
-  (Fe.Glow = function ({ className: e, src: a }) {
-    const s = (0, ge.useRef)(null);
-    return (M(s), (0, Te.jsx)(f, { className: u(He, e), src: a, autoplay: !0, loop: !0, ref: s }));
+  (Ue.Glow = function ({ className: e, src: a }) {
+    const s = (0, ve.useRef)(null);
+    return (q(s), (0, ke.jsx)(w, { className: i(Le, e), src: a, autoplay: !0, loop: !0, ref: s }));
   }),
-  (Fe.VehicleTitle = function ({ vehicleName: e, className: a = "" }) {
-    return (0, Te.jsx)("div", { className: u(Me, a), children: e });
+  (Ue.VehicleTitle = function ({ vehicleName: e, className: a = "" }) {
+    return (0, ke.jsx)("div", { className: i(qe, a), children: e });
   }),
-  (Fe.Title = function ({ type: e, plural: a, text: s, className: r = "" }) {
-    return (0, Te.jsxs)("div", {
-      className: u(ze.base, ze[`base__${e}`], r),
+  (Ue.Title = function ({ type: e, plural: a, text: s, className: r = "" }) {
+    return (0, ke.jsxs)("div", {
+      className: i(Me.base, Me[`base__${e}`], r),
       children: [
-        (0, Te.jsx)("div", { className: ze.value, children: (0, Te.jsx)(v, { text: O(s) }) }),
-        a && (0, Te.jsx)("span", { className: ze.plural, children: a }),
+        (0, ke.jsx)("div", { className: Me.value, children: (0, ke.jsx)(h, { text: O(s) }) }),
+        a && (0, ke.jsx)("span", { className: Me.plural, children: a }),
       ],
     });
   }),
-  (Fe.Preview = function ({ image: e, onClick: a, className: s }) {
-    return (0, Te.jsx)("div", {
-      className: u(Le, s),
-      children: (0, Te.jsx)(S, { className: Xe, icon: { img: e }, onClick: a }),
+  (Ue.Preview = function ({ image: e, onClick: a, className: s }) {
+    return (0, ke.jsx)("div", {
+      className: i(ze, s),
+      children: (0, ke.jsx)(E, { className: Xe, icon: { img: e }, onClick: a }),
     });
   }),
-  (Fe.Compensation = function ({ children: e, className: a }) {
-    return (0, Te.jsx)("div", { className: u(We, a), children: e });
+  (Ue.Compensation = function ({ children: e, className: a }) {
+    return (0, ke.jsx)("div", { className: i(Ge, a), children: e });
   }));
-var Ue = { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
-  Ke = { opacity: 1, transform: "scale(1)", filter: "brightness(1)" },
-  Qe = { opacity: 0, transform: "scale(1)", filter: "brightness(1)" },
-  Ye = () => ({ from: { opacity: 0, transform: "translateX(-10rem)", filter: "brightness(1)" } }),
+var Ke = { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
+  Qe = { opacity: 1, transform: "scale(1)", filter: "brightness(1)" },
+  Ye = { opacity: 0, transform: "scale(1)", filter: "brightness(1)" },
+  Je = () => ({ from: { opacity: 0, transform: "translateX(-10rem)", filter: "brightness(1)" } }),
   Ze = () => ({
     to: [
       { opacity: 1, transform: "translateX(-8rem)", filter: "brightness(1.5)" },
       { opacity: 1, transform: "translateX(-6rem)", filter: "brightness(1.5)" },
       { opacity: 1, transform: "translateX(-4rem)", filter: "brightness(1.3)" },
       { opacity: 1, transform: "translateX(-2rem)", filter: "brightness(1.1)" },
-      Ue,
+      Ke,
     ],
-    config: { duration: 30, easing: r.easeOutCubic },
+    config: { duration: 30, easing: f.easeOutCubic },
   }),
-  Je = () => ({ from: { opacity: 0, transform: "scale(1.4)", filter: "brightness(3)" } }),
-  ea = (e = 400) => ({
-    to: [{ opacity: 1, transform: "scale(1.4)", filter: "brightness(3)" }, Ke],
-    config: { duration: e, easing: r.easeOutCubic },
+  ea = () => ({ from: { opacity: 0, transform: "scale(1.4)", filter: "brightness(3)" } }),
+  aa = (e = 400) => ({
+    to: [{ opacity: 1, transform: "scale(1.4)", filter: "brightness(3)" }, Qe],
+    config: { duration: e, easing: f.easeOutCubic },
   }),
-  aa = () => ({ from: { opacity: 1, filter: "brightness(1)", transform: "scale(1)" } }),
-  sa = () => ({ to: Qe, config: { duration: 0, easing: r.linear } }),
-  ra = () => ({ from: { opacity: 0 } }),
-  ia = () => ({
+  sa = () => ({ from: { opacity: 1, filter: "brightness(1)", transform: "scale(1)" } }),
+  ra = () => ({ to: Ye, config: { duration: 0, easing: f.linear } }),
+  ia = () => ({ from: { opacity: 0 } }),
+  ta = () => ({
     to: { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
-    config: { duration: 200, easing: r.easeOutCubic },
+    config: { duration: 200, easing: f.easeOutCubic },
   }),
-  ta = {
+  na = {
     iconWrapper: "Compensation_iconWrapper_fc198a86",
     icon: "Compensation_icon_54e1c9",
     icon__withCounter: "Compensation_icon__withCounter_4d92acbd",
     particles: "Compensation_particles_9b14546e",
     fadeIn: "Compensation_fadeIn_db29c4dc",
   },
-  na = c(function ({ reward: e, rowIndex: a, rewardIndex: s, size: r, className: i = "" }) {
-    const { model: n } = we(),
-      { images: o, sounds: c, videos: m } = n.computes.resources(),
-      { dynamicTexts: p } = n.computes.dynamicResources(),
+  oa = p(function ({ reward: e, rowIndex: s, rewardIndex: r, size: t, className: n = "" }) {
+    const { model: l } = ge(),
+      { images: d, sounds: p, videos: u } = l.computes.resources(),
+      { dynamicTexts: _ } = l.computes.dynamicResources(),
       { name: f, value: w } = e.compensation,
-      v = (0, ge.useRef)(null),
-      y =
-        f === l.PremiumPlus
-          ? p.rewardsPremiumDay.plural("premiumDay", Number(w.split(" ").at(-1)))
+      v = (0, ve.useRef)(null),
+      b =
+        f === c.PremiumPlus
+          ? _.rewardsPremiumDay.plural("premiumDay", Number(w.split(" ").at(-1)))
           : "",
-      [x, h] = d(Je),
-      R = ce(ve),
-      N = z(v);
+      [x, h] = a(ea),
+      y = le(be),
+      R = M(v);
     return (
-      (0, ge.useEffect)(() => {
+      (0, ve.useEffect)(() => {
         const e = (e) => {
           switch (e.name) {
-            case Oe(je, a, s).name:
-              v.current?.play();
+            case Pe(Ce, s, r).name:
+              (N.sound(p.compensationAppear), v.current?.play());
               break;
-            case Oe(Ne, a, s).name:
-              (t.sound(c.compensationAppear), h.start(ea()));
+            case Pe(je, s, r).name:
+              h.start(aa());
           }
         };
         return (
-          R.events.on("change", e),
+          y.events.on("change", e),
           () => {
-            R.events.off("change", e);
+            y.events.off("change", e);
           }
         );
-      }, [c, R.events, a, s]),
-      (0, ge.useEffect)(() => {
+      }, [p, y.events, s, r]),
+      (0, ve.useEffect)(() => {
         const e = () => {
-          h.start(ea(0));
+          h.start(aa(0));
         };
         return (
-          R.events.on("skipAll", e),
+          y.events.on("skipAll", e),
           () => {
-            R.events.off("skipAll", e);
+            y.events.off("skipAll", e);
           }
         );
       }),
-      (0, Te.jsxs)(Fe.Compensation, {
-        className: u(ta.base, i),
+      (0, ke.jsxs)(Ue.Compensation, {
+        className: i(na.base, n),
         children: [
-          (0, Te.jsx)(g, {
+          (0, ke.jsx)(g, {
             ref: v,
-            className: ta.particles,
-            src: m.compensationParticles,
-            onEnded: N,
+            className: na.particles,
+            src: u.compensationParticles,
+            onEnded: R,
           }),
-          (0, Te.jsx)(_.div, {
+          (0, ke.jsx)(m.div, {
             style: { ...x },
-            children: (0, Te.jsx)(
-              re,
+            children: (0, ke.jsx)(
+              ie,
               {
-                icon: E(e, b.Big, e.isCompensation),
-                sizes: { height: r.rewardHeight, width: r.rewardWidth },
+                icon: B(e, o.Big, e.isCompensation),
+                sizes: { height: t.rewardHeight, width: t.rewardWidth },
               },
               "compensation_image",
             ),
           }),
-          (0, Te.jsx)(_.div, {
+          (0, ke.jsx)(m.div, {
             style: { opacity: x.opacity },
-            className: ta.iconWrapper,
-            children: (0, Te.jsx)(
-              re,
+            className: na.iconWrapper,
+            children: (0, ke.jsx)(
+              ie,
               {
-                icon: o.compensationIcon,
-                sizes: { height: r.compensationIconHeight, width: r.compensationIconWidth },
-                className: u(ta.icon, w.length > 0 && ta.icon__withCounter),
+                icon: d.compensationIcon,
+                sizes: { height: t.compensationIconHeight, width: t.compensationIconWidth },
+                className: i(na.icon, w.length > 0 && na.icon__withCounter),
               },
               "compensation_icon",
             ),
           }),
           w.length > 0 &&
-            (0, Te.jsx)(_.div, {
+            (0, ke.jsx)(m.div, {
               style: { opacity: x.opacity },
-              children: (0, Te.jsx)(Fe.Title, { type: f, text: w, plural: y }),
+              children: (0, ke.jsx)(Ue.Title, { type: f, text: w, plural: b }),
             }),
         ],
       })
     );
   }),
-  oa = "Card_334a5baa",
-  ca = "Card_reward_ff2c5c28",
-  la = "Card_compensation_46864467",
-  da = "Card_title_43ce242d",
-  ma = "Card_vehicleTitle_a2262475",
-  pa = "Card_loupeWrapper_e3dd749b",
-  ua = "Card_video_30ee6c3b",
-  _a = {
+  ca = "Card_334a5baa",
+  la = "Card_reward_ff2c5c28",
+  da = "Card_compensation_46864467",
+  ma = "Card_title_43ce242d",
+  pa = "Card_vehicleTitle_a2262475",
+  ua = "Card_loupeWrapper_e3dd749b",
+  _a = "Card_video_30ee6c3b",
+  fa = {
     rewardHeight: "80rem",
     rewardWidth: "80rem",
     countHeight: "18rem",
@@ -431,132 +431,132 @@ var Ue = { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
     compensationIconHeight: "24rem",
     nameHeight: "20rem",
     descriptionHeight: "20rem",
-    imageSize: b.Big,
+    imageSize: o.Big,
     premDaysHeight: "65rem",
     premDaysWidth: "65rem",
   },
-  fa = { opacity: 0, display: "none" },
-  wa = { opacity: 1, display: "flex" },
-  ga = { to: wa, config: { duration: 500, easing: r.easeOutCubic } },
-  va = c(function ({ reward: e, rewardIndex: a, rowIndex: s }) {
-    const { model: i, controls: n } = we(),
-      { images: c, texts: m, videos: p, sounds: u } = i.computes.resources(),
-      { dynamicTexts: f } = i.computes.dynamicResources(),
-      w = i.info.eventName.get(),
-      [g, v] = (0, ge.useState)(!1),
-      { tooltipContentId: b, tooltipId: y } = e,
-      x = me(de, (e) => e.value),
-      [h, R] = d(C(e) ? ra : Ye),
-      [N, O] = d(aa),
-      [T, k] = d(() => ({ from: fa })),
-      V = o({
-        contentId: Number(b),
-        args: { tooltipId: y, boxCategory: e.icon, eventName: w },
-        disabled: x !== oe.initial,
+  wa = { opacity: 0, display: "none" },
+  ga = { opacity: 1, display: "flex" },
+  va = { to: ga, config: { duration: 500, easing: f.easeOutCubic } },
+  ba = p(function ({ reward: e, rewardIndex: s, rowIndex: r }) {
+    const { model: i, controls: t } = ge(),
+      { images: n, texts: o, videos: l, sounds: d } = i.computes.resources(),
+      { dynamicTexts: p } = i.computes.dynamicResources(),
+      u = i.info.eventName.get(),
+      [_, w] = (0, ve.useState)(!1),
+      { tooltipContentId: g, tooltipId: v } = e,
+      b = pe(me, (e) => e.value),
+      [h, y] = a(C(e) ? ia : Je),
+      [R, O] = a(sa),
+      [T, k] = a(() => ({ from: wa })),
+      V = x({
+        contentId: Number(g),
+        args: { tooltipId: v, boxCategory: e.icon, eventName: u },
+        disabled: b !== ce.initial,
       }),
-      B =
-        e.name === l.PremiumPlus
-          ? f.rewardsPremiumDay.plural("premiumDay", Number(e.value.split(" ").at(-1)))
+      S =
+        e.name === c.PremiumPlus
+          ? p.rewardsPremiumDay.plural("premiumDay", Number(e.value.split(" ").at(-1)))
           : "",
-      E = ce(ve);
-    ((0, ge.useEffect)(() => {
-      const i = (i) => {
-        switch (i.name) {
-          case Oe(ye, s).name:
-            C(e) || 0 !== a || (R.start(Ze()), t.sound(u.multiRewardAppear));
+      B = le(be);
+    ((0, ve.useEffect)(() => {
+      const a = (a) => {
+        switch (a.name) {
+          case Pe(he, r).name:
+            C(e) || 0 !== s || (y.start(Ze()), N.sound(d.multiRewardAppear));
             break;
-          case Oe(xe, s, a).name:
-            (R.start(C(e) ? ia() : Ze()), t.sound(u.multiRewardAppear));
+          case Pe(ye, r, s).name:
+            (y.start(C(e) ? ta() : Ze()), N.sound(d.multiRewardAppear));
             break;
-          case Oe(Re, s, a).name:
-            v(!0);
+          case Pe(Ne, r, s).name:
+            w(!0);
             break;
-          case Oe(he, s, a).name:
-            n.setActiveRareReward(e);
+          case Pe(Re, r, s).name:
+            t.setActiveRareReward(e);
             break;
-          case Oe(je, s, a).name:
+          case Pe(Ce, r, s).name:
             O.start({
               to: { opacity: 1, transform: "scale(1.15)", filter: "brightness(3)" },
-              config: { duration: 2500, easing: r.linear },
+              config: { duration: 2500, easing: f.linear },
             });
             break;
-          case Oe(Ne, s, a).name:
-            O.start(sa());
+          case Pe(je, r, s).name:
+            O.start(ra());
         }
       };
       return (
-        E.events.on("change", i),
+        B.events.on("change", a),
         () => {
-          E.events.off("change", i);
+          B.events.off("change", a);
         }
       );
-    }, [E.events, s, a, e, R, n, O, u]),
-      (0, ge.useEffect)(() => {
+    }, [B.events, r, s, e, y, t, O, d]),
+      (0, ve.useEffect)(() => {
         const a = () => {
-          (R.start(C(e) ? ia() : { to: Ue, config: { duration: 0, easing: r.easeOutCubic } }),
-            e.isCompensation && O.start(sa()));
+          (y.start(C(e) ? ta() : { to: Ke, config: { duration: 0, easing: f.easeOutCubic } }),
+            e.isCompensation && O.start(ra()));
         };
         return (
-          E.events.on("skipAll", a),
+          B.events.on("skipAll", a),
           () => {
-            E.events.off("skipAll", a);
+            B.events.off("skipAll", a);
           }
         );
       }),
-      (0, ge.useEffect)(() => {
-        switch (x) {
-          case oe.skip:
+      (0, ve.useEffect)(() => {
+        switch (b) {
+          case ce.skip:
+            k.set(ga);
+            break;
+          case ce.preparation:
             k.set(wa);
             break;
-          case oe.preparation:
-            k.set(fa);
-            break;
-          case oe.page:
-            k.start(ga);
+          case ce.page:
+            k.start(va);
         }
-      }, [x]));
-    const S = I(e.rarity) ? p.rareGlow : A(e.rarity) ? p.commonGlow : "";
-    return (0, Te.jsxs)(Fe, {
+      }, [b]));
+    const E = I(e.rarity) ? l.rareGlow : A(e.rarity) ? l.commonGlow : "";
+    return (0, ke.jsxs)(Ue, {
       ...V,
-      className: oa,
+      className: ca,
       children: [
-        (0, Te.jsx)(_.div, {
+        (0, ke.jsx)(m.div, {
           style: { ...h },
-          children: (0, Te.jsxs)(Fe.Content, {
+          children: (0, ke.jsxs)(Ue.Content, {
             children: [
-              Boolean(S) && (0, Te.jsx)(Fe.Glow, { src: S }),
-              (0, Te.jsx)(_.div, {
-                style: { ...N },
-                children: (0, Te.jsx)(ee, {
+              Boolean(E) && (0, ke.jsx)(Ue.Glow, { src: E }),
+              (0, ke.jsx)(m.div, {
+                style: { ...R },
+                children: (0, ke.jsx)(ae, {
                   reward: e,
-                  countText: m.multiplier,
-                  sizes: _a,
-                  className: ca,
-                  currentAnimationState: x,
+                  countText: o.multiplier,
+                  sizes: fa,
+                  className: la,
+                  currentAnimationState: b,
                 }),
               }),
-              (0, Te.jsxs)(_.div, {
-                style: { opacity: N.opacity },
-                className: da,
+              (0, ke.jsxs)(m.div, {
+                style: { opacity: R.opacity },
+                className: ma,
                 children: [
-                  e.name === l.Vehicles &&
-                    (0, Te.jsx)(Fe.VehicleTitle, {
+                  e.name === c.Vehicles &&
+                    (0, ke.jsx)(Ue.VehicleTitle, {
                       vehicleName: e.vehicleShortName,
-                      className: ma,
+                      className: pa,
                     }),
-                  !te.includes(e.name) &&
-                    (0, Te.jsx)(Fe.Title, { type: e.name, text: e.value, plural: B }),
+                  !ne.includes(e.name) &&
+                    (0, ke.jsx)(Ue.Title, { type: e.name, text: e.value, plural: S }),
                 ],
               }),
               j(e) &&
                 !e.isCompensation &&
-                (0, Te.jsx)(_.div, {
+                (0, ke.jsx)(m.div, {
                   style: T,
-                  className: pa,
-                  children: (0, Te.jsx)(Fe.Preview, {
-                    image: c.previewIcon,
+                  className: ua,
+                  children: (0, ke.jsx)(Ue.Preview, {
+                    image: n.previewIcon,
                     onClick: () =>
-                      n.goPreview({
+                      t.goPreview({
                         bonusType: e.name,
                         bonusId: e.id ? e.id : "",
                         styleID: e.styleID,
@@ -564,30 +564,30 @@ var Ue = { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
                   }),
                 }),
               e.isCompensation &&
-                (0, Te.jsx)(na, {
+                (0, ke.jsx)(oa, {
                   reward: e,
-                  size: _a,
-                  rowIndex: s,
-                  rewardIndex: a,
-                  className: la,
+                  size: fa,
+                  rowIndex: r,
+                  rewardIndex: s,
+                  className: da,
                 }),
             ],
           }),
         }),
-        g &&
-          (0, Te.jsx)(Y, {
-            className: ua,
-            sound: e.rarity === P.Rare ? u.rareAnimation : u.epicAnimation,
-            src: p[e.rarity],
-            show: g,
+        _ &&
+          (0, ke.jsx)(J, {
+            className: _a,
+            sound: e.rarity === P.Rare ? d.rareAnimation : d.epicAnimation,
+            src: l[e.rarity],
+            show: _,
             onEnded: function () {
-              E.resume();
+              B.resume();
             },
           }),
       ],
     });
   }),
-  ba = {
+  xa = {
     base: "RewardsRow_8819d1ca",
     ordinal__0: "RewardsRow_ordinal__0_e5b77023",
     ordinal__1: "RewardsRow_ordinal__1_e5b77023",
@@ -600,195 +600,197 @@ var Ue = { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
     divider__3: "RewardsRow_divider__3_e5b77023",
     fadeIn: "RewardsRow_fadeIn_8819d1ca",
   },
-  ya = c(function ({ order: e, rewards: a, isLast: s }) {
-    const { model: r } = we(),
-      { resources: i } = r.computes,
-      { images: t } = i();
-    return (0, Te.jsxs)($e, {
-      className: ba.base,
+  ha = p(function ({ order: e, rewards: a, isLast: s }) {
+    const { model: t } = ge(),
+      { resources: n } = t.computes,
+      { images: o } = n();
+    return (0, ke.jsxs)($e, {
+      className: xa.base,
       children: [
-        (0, Te.jsx)($e.Ordinal, {
-          src: t.divider,
-          className: u(ba.ordinal, ba["ordinal__" + (e - 1)]),
+        (0, ke.jsx)($e.Ordinal, {
+          src: o.divider,
+          className: i(xa.ordinal, xa["ordinal__" + (e - 1)]),
           children: e,
         }),
-        h(a, (a, s) =>
-          (0, Te.jsx)(
-            va,
+        r(a, (a, s) =>
+          (0, ke.jsx)(
+            ba,
             { reward: a, rewardIndex: s, rowIndex: e - 1 },
-            `reward_${e - 1}_${s}_${r.sessionalNumberOpenings.get()}`,
+            `reward_${e - 1}_${s}_${t.sessionalNumberOpenings.get()}`,
           ),
         ),
         !s &&
-          (0, Te.jsx)($e.Divider, {
-            src: t.divider,
-            className: u(ba.divider, ba["divider__" + (e - 1)]),
+          (0, ke.jsx)($e.Divider, {
+            src: o.divider,
+            className: i(xa.divider, xa["divider__" + (e - 1)]),
           }),
       ],
     });
   }),
-  xa = "Layout_1c0c8eb5",
-  ha = "Layout_base__ready_73e4204f",
-  Ra = "Layout_rewards_82ba0c21",
-  Na = "Layout_overlay_2156876",
-  ja = c(function () {
-    const { model: e, controls: a } = we(),
+  ya = "Layout_1c0c8eb5",
+  Ra = "Layout_base__ready_73e4204f",
+  Na = "Layout_rewards_82ba0c21",
+  ja = "Layout_overlay_2156876",
+  Ca = p(function () {
+    const { model: e, controls: a } = ge(),
       {
         boxesCount: s,
-        boxCategory: r,
-        isWindowAccessible: i,
-        isShopVisible: t,
-        boxesCountToGuaranteed: n,
+        boxCategory: t,
+        isWindowAccessible: n,
+        isShopVisible: o,
+        boxesCountToGuaranteed: c,
       } = e.root.get(),
-      o = e.info.isAnimationActive.get(),
-      c = e.info.eventName.get(),
-      l = e.activeRareReward.get(),
-      { resources: d, rewardsListByBoxes: m } = e.computes,
-      { texts: p } = d(),
-      _ = m(),
-      f = me(de, (e) => e.value),
-      w = ce(ve),
-      g = q();
-    (0, ge.useEffect)(() => {
-      switch (Q(f)) {
-        case oe.skip:
-          w.skipAll();
+      l = e.info.isAnimationActive.get(),
+      d = e.info.eventName.get(),
+      m = e.activeRareReward.get(),
+      { resources: p, rewardsListByBoxes: u } = e.computes,
+      { texts: _ } = p(),
+      f = u(),
+      w = pe(me, (e) => e.value),
+      g = le(be),
+      v = F();
+    (0, ve.useEffect)(() => {
+      switch (Y(w)) {
+        case ce.skip:
+          g.skipAll();
           break;
-        case oe.preparation:
-          w.reset();
+        case ce.preparation:
+          g.reset();
           break;
-        case oe.rewards:
-          w.start();
+        case ce.rewards:
+          g.start();
       }
-    }, [f]);
-    return (0, Te.jsxs)(ne, {
-      className: u(xa, f === oe.initial && ha),
+    }, [w]);
+    return (0, ke.jsxs)(oe, {
+      className: i(ya, w === ce.initial && Ra),
       children: [
-        le(c, l) &&
-          (0, Te.jsx)(ne.Overlay, {
-            className: Na,
-            children: (0, Te.jsx)(ae, {
-              res: L(c, l),
-              rareBonus: l,
-              texts: p,
+        de(d, m) &&
+          (0, ke.jsx)(oe.Overlay, {
+            className: ja,
+            children: (0, ke.jsx)(se, {
+              res: z(d, m),
+              rareBonus: m,
+              texts: _,
               controls: {
                 onClose: () => {
-                  (a.setActiveRareReward(null), w.resume());
+                  (a.setActiveRareReward(null), g.resume());
                 },
                 onPlay: () => a.setIsVideoPlaying(!0),
                 onEnded: () => a.setIsVideoPlaying(!1),
               },
-              minimized: !i,
+              minimized: !n,
             }),
           }),
-        (0, Te.jsx)(ne.Header, { text: p.headerTitle, className: g }),
-        (0, Te.jsx)(ne.Body, {
-          children: (0, Te.jsx)("div", {
-            className: Ra,
-            children: h(_, (e, a) =>
-              (0, Te.jsx)(
-                ya,
-                { order: a + 1, isLast: a === _.length - 1, rewards: e },
+        (0, ke.jsx)(oe.Header, { text: _.headerTitle, className: v }),
+        (0, ke.jsx)(oe.Body, {
+          children: (0, ke.jsx)("div", {
+            className: Na,
+            children: r(f, (e, a) =>
+              (0, ke.jsx)(
+                ha,
+                { order: a + 1, isLast: a === f.length - 1, rewards: e },
                 `rewards_row_${a}`,
               ),
             ),
           }),
         }),
-        (0, Te.jsx)(ie, {
-          eventName: c,
-          boxes: { category: r, guaranteedCounts: n },
-          className: g,
-          children: (0, Te.jsx)(ie.Primary, {
+        (0, ke.jsx)(te, {
+          eventName: d,
+          boxes: { category: t, guaranteedCounts: c },
+          className: v,
+          children: (0, ke.jsx)(te.Primary, {
             actions: {
               ...a,
               openNext: () => {
-                (a.incSessionalNumberOpenings(), de.send({ type: X.toPreparation }));
+                (a.incSessionalNumberOpenings(), me.send({ type: X.toPreparation }));
               },
             },
             balance: s,
           }),
         }),
-        (0, Te.jsx)(Z, {
-          eventName: c,
+        (0, ke.jsx)(Z, {
+          eventName: d,
+          hasOpeningVideo: e.computes.hasOpeningVideo(),
           controls: a,
-          isAnimationActive: o,
-          isShopVisible: t && 0 === s,
-          className: g,
+          isAnimationActive: l,
+          isShopVisible: o && 0 === s,
+          className: v,
         }),
       ],
     });
   }),
-  Ca = "App_0",
-  Aa = "App_background_bb0bfe54",
-  Ia = "App_loaderWrapper_60701c61",
-  Oa = c(function () {
-    const { model: e, controls: a } = we(),
+  Aa = "App_0",
+  Ia = "App_background_bb0bfe54",
+  Oa = "App_loaderWrapper_60701c61",
+  Pa = p(function () {
+    const { model: e, controls: a } = ge(),
       { images: s, texts: r } = e.computes.resources(),
       { isWindowAccessible: i } = e.root.get(),
       t = e.info.isAnimationActive.get(),
       n = e.info.isAwaitingResponse.get(),
-      o = e.computes.hasRareReward(),
+      o = e.computes.openingRarity(),
       c = e.info.isReopen.get(),
       l = e.computes.multimediaResource(),
-      d = me(de, (e) => e.value),
-      m = ce(ve);
-    ((0, ge.useEffect)(() => {
+      d = e.computes.isOpeningComplex(),
+      p = pe(me, (e) => e.value),
+      u = le(be);
+    ((0, ve.useEffect)(() => {
       const e = (e) => {
-        e.name === Ce && de.send({ type: X.toPage });
+        e.name === Ae && me.send({ type: X.toPage });
       };
       return (
-        m.events.on("change", e),
+        u.events.on("change", e),
         () => {
-          m.events.off("change", e);
+          u.events.off("change", e);
         }
       );
-    }, [m.events]),
-      y(() => {
-        d === oe.initial && a.close();
+    }, [u.events]),
+      v(() => {
+        p === ce.initial && a.close();
       }),
-      (0, ge.useEffect)(
+      (0, ve.useEffect)(
         () => (
-          de.start(),
+          me.start(),
           () => {
-            de.stop();
+            me.stop();
           }
         ),
         [],
       ),
-      (0, ge.useEffect)(() => {
-        de.send({ type: X.setAnimationActive, isAnimationActive: t });
-      }, [t]),
-      se(c, n, d));
-    const { loadingStyle: p, contentStyle: u } = J(d, a.openNext);
-    return (0, Te.jsxs)(F, {
-      className: Ca,
-      ref: m.rootRef,
+      (0, ve.useEffect)(() => {
+        me.send({ type: X.setAnimationComplex, isAnimationComplex: t && d });
+      }, [t, d]),
+      re(c, n, p));
+    const { loadingStyle: _, contentStyle: f } = ee(p, a.openNext);
+    return (0, ke.jsxs)(U, {
+      className: Aa,
+      ref: u.rootRef,
       children: [
-        (0, Te.jsx)(U, {
-          activeType: o ? G.rare : G.common,
+        (0, ke.jsx)(K, {
+          rarity: o,
           minimized: !i,
           res: l,
-          className: Aa,
+          className: Ia,
           onPlay: () => a.setIsVideoPlaying(!0),
           onEnded: () => a.setIsVideoPlaying(!1),
         }),
-        Q(d) !== K &&
-          (0, Te.jsx)(_.div, {
-            style: u,
-            children: (0, Te.jsx)(F.Content, { children: (0, Te.jsx)(ja, {}) }),
+        Y(p) !== Q &&
+          (0, ke.jsx)(m.div, {
+            style: f,
+            children: (0, ke.jsx)(U.Content, { children: (0, ke.jsx)(Ca, {}) }),
           }),
-        d === oe.waiting &&
-          (0, Te.jsx)(_.div, {
-            style: p,
-            className: Ia,
-            children: (0, Te.jsx)(F.Waiting, { text: r.loader, image: s.loader }),
+        p === ce.waiting &&
+          (0, ke.jsx)(m.div, {
+            style: _,
+            className: Oa,
+            children: (0, ke.jsx)(U.Waiting, { text: r.loader, image: s.loader }),
           }),
       ],
     });
   }),
-  Pa = () =>
-    (0, Te.jsx)(fe, {
-      options: W.MULTIPLE_REWARD,
-      children: (0, Te.jsx)(ke, { children: (0, Te.jsx)(Oa, {}) }),
+  Ta = () =>
+    (0, ke.jsx)(we, {
+      options: G.MULTIPLE_REWARD,
+      children: (0, ke.jsx)(Ve, { children: (0, ke.jsx)(Pa, {}) }),
     });
-export { Pa as default };
+export { Ta as default };

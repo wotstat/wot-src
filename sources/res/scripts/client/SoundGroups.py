@@ -530,11 +530,11 @@ class SoundGroups(object):
         return
 
     def unloadAll(self):
-        MusicControllerWWISE.destroy()
+        MusicControllerWWISE.unloadSpace()
         return
 
     def preloadSoundGroups(self, arenaName):
-        MusicControllerWWISE.init(arenaName)
+        MusicControllerWWISE.loadSpace(arenaName)
         return
 
     def getSound3D(self, node, event):

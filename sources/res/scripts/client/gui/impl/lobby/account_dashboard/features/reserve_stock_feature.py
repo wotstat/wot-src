@@ -1,13 +1,16 @@
+from __future__ import absolute_import
 import typing
 from PlayerEvents import g_playerEvents
-from constants import PREMIUM_TYPE
+from constants import PremiumConfigs, PREMIUM_TYPE
 from gui.ClientUpdateManager import g_clientUpdateManager
 from gui.game_control.wot_plus.utils import getMaxGoldReserveCapacityFromAllTiers
 from gui.impl.lobby.account_dashboard.features.base import FeatureItem
-from gui.impl.lobby.premacc.premacc_helpers import PiggyBankConstants, getOpenTimeHelper
+from gui.impl.lobby.currency_reserves.helpers import PiggyBankConstants, getOpenTimeHelper, getFreeXpEarningVehicles
 from gui.impl.wrappers.function_helpers import replaceNoneKwargsModel
 from gui.shared.event_dispatcher import showPiggyBankView
 from helpers import dependency
+from helpers.server_settings import serverSettingsChangeListener
+from piggy_bank_common.settings_constants import CREDITS_THRESHOLD, CREDITS_VALUE_KEY, GOLD_VALUE_KEY, FREE_XP_THRESHOLD, FREE_XP_VALUE_KEY
 from renewable_subscription_common.schema import renewableSubscriptionsConfigSchema
 from renewable_subscription_common.settings_constants import RS_TIER
 from skeletons.gui.game_control import IGameSessionController, IWotPlusController
@@ -28,10 +31,8 @@ class ReserveStockFeature(FeatureItem):
     def initialize(self, *args, **kwargs):
         super(ReserveStockFeature, self).initialize(*args, **kwargs)
         g_clientUpdateManager.addCallbacks({(PiggyBankConstants.PIGGY_BANK): (self._onPiggyBankChanged), 
-           (PiggyBankConstants.PIGGY_BANK_CREDITS): (self._updateCredits), 
-           (PiggyBankConstants.PIGGY_BANK_GOLD): (self._updateGold), 
-           (PiggyBankConstants.PIGGY_BANK_SMASH_TIMESTAMP_CREDITS): (self._updateLastSmashTimestamp), 
-           (PiggyBankConstants.PIGGY_BANK_SMASH_TIMESTAMP_GOLD): (self._updateLastSmashTimestamp)})
+           b'inventory.1.compDescr': (self._onVehiclesInventoryUpdate)})
+        self._lobbyContext.getServerSettings().onServerSettingsChange += self._onServerSettingsChange
         self._gameSession.onPremiumNotify += self._onPremiumNotify
         self._wotPlus.onDataChanged += self._onWotPlusChanged
         g_playerEvents.onConfigModelUpdated += self._onConfigModelUpdated
@@ -40,6 +41,7 @@ class ReserveStockFeature(FeatureItem):
 
     def finalize(self):
         g_clientUpdateManager.removeObjectCallbacks(self)
+        self._lobbyContext.getServerSettings().onServerSettingsChange -= self._onServerSettingsChange
         self._gameSession.onPremiumNotify -= self._onPremiumNotify
         self._wotPlus.onDataChanged -= self._onWotPlusChanged
         self._viewModel.reserveStock.onClick -= self.__onClick
@@ -51,14 +53,6 @@ class ReserveStockFeature(FeatureItem):
         self._update(model=model)
         return
 
-    def _updateCredits(self, credits=None):
-        self._update(credits=credits)
-        return
-
-    def _updateGold(self, gold=None):
-        self._update(gold=gold)
-        return
-
     def _onPremiumNotify(self, *_):
         self._update()
         return
@@ -68,7 +62,8 @@ class ReserveStockFeature(FeatureItem):
             self._update()
         return
 
-    def _updateLastSmashTimestamp(self, _):
+    @serverSettingsChangeListener(PremiumConfigs.PIGGY_BANK)
+    def _onServerSettingsChange(self, diff):
         self._update()
         return
 
@@ -81,27 +76,34 @@ class ReserveStockFeature(FeatureItem):
             self._update()
         return
 
+    def _onVehiclesInventoryUpdate(self, _):
+        self._update()
+        return
+
     @replaceNoneKwargsModel
-    def _update(self, credits=None, gold=None, model=None):
+    def _update(self, model=None):
         submodel = model.reserveStock
         config = self._lobbyContext.getServerSettings().getPiggyBankConfig()
         data = self._itemsCache.items.stats.piggyBank
-        storage = self._wotPlus.getSettingsStorage()
         submodel.setIsCreditReserveEnabled(config.get(b'enabled', False))
-        submodel.setIsGoldReserveEnabled(storage.isGoldReserveFeatureEnabled())
-        submodel.setCreditCurrentAmount(credits or data.get(b'credits', 0))
-        submodel.setCreditMaxAmount(config.get(b'creditsThreshold', PiggyBankConstants.MAX_AMOUNT))
-        submodel.setGoldCurrentAmount(gold or data.get(b'gold', 0))
+        submodel.setIsGoldReserveEnabled(self._wotPlus.getSettingsStorage().isGoldReserveFeatureEnabled())
+        submodel.setIsFreeXPReserveEnabled(config.get(b'freeXpEnabled', False))
+        submodel.setCreditCurrentAmount(data.get(CREDITS_VALUE_KEY, 0))
+        submodel.setCreditMaxAmount(config.get(CREDITS_THRESHOLD, PiggyBankConstants.MAX_AMOUNT))
+        submodel.setGoldCurrentAmount(data.get(GOLD_VALUE_KEY, 0))
         submodel.setGoldMaxAmount(getMaxGoldReserveCapacityFromAllTiers())
+        submodel.setFreeXPCurrentAmount(data.get(FREE_XP_VALUE_KEY, 0))
+        submodel.setFreeXPMaxAmount(config.get(FREE_XP_THRESHOLD, PiggyBankConstants.FREE_XP_MAX_AMOUNT))
         submodel.setIsPremiumActive(self.__isTankPremiumActive())
         submodel.setIsWotPlusActive(self.__isWotPlusActive())
+        submodel.setIsFreeXPActive(bool(getFreeXpEarningVehicles()))
         submodel.setOpeningSoonThreshold(config.get(b'openSoonThreshold', PiggyBankConstants.OPEN_SOON_THRESHOLD_DEFAULT))
         submodel.setOpeningTime(getOpenTimeHelper(config, data))
         return
 
     def __onClick(self):
         WotPlusAccountDashboardWidgetLogger().logWidgetClickEvent(AccountDashboardFeature.RESERVE_WIDGET)
-        isEnabled = self._lobbyContext.getServerSettings().getPiggyBankConfig().get(b'enabled', False) or self._wotPlus.isWotPlusVisible()
+        isEnabled = self._lobbyContext.getServerSettings().getPiggyBankConfig().get(b'enabled', False) or self._lobbyContext.getServerSettings().getPiggyBankConfig().get(b'freeXpEnabled', False) or self._wotPlus.isWotPlusVisible()
         if isEnabled:
             showPiggyBankView()
         return

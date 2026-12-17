@@ -8185,7 +8185,7 @@
 					<plan>PointsOfInterest/abilities/illuminate_flare_server</plan>
 				</server>
 			</visualScript>
-			<duration>25
+			<duration>20
 				<exports>vse tooltip</exports>
 			</duration>
 			<delay>2
@@ -8206,7 +8206,7 @@
 			<unSpotDuration>3
 				<exports>vse tooltip</exports>
 			</unSpotDuration>
-			<damageIncomeFactor>1.1
+			<damageIncomeFactor>1.15
 				<exports>vse tooltip</exports>
 			</damageIncomeFactor>
 			<decayPhaseDuration>4.3
@@ -8451,7 +8451,7 @@
 			<radius>45
 				<exports>vse tooltip</exports>
 			</radius>
-			<heal>17 28 40
+			<heal>14 28 40
 				<exports>vse tooltip</exports>
 			</heal>
 			<secondaryHealDebuff>0
@@ -8483,7 +8483,7 @@
 			<duration>20
 				<exports>vse tooltip</exports>
 			</duration>
-			<crewBuff>5.5 9 13
+			<crewBuff>6 10 15
 				<exports>vse tooltip</exports>
 			</crewBuff>
 		</script>
@@ -8515,7 +8515,7 @@
 			<heal>10 16 22
 				<exports>vse tooltip</exports>
 			</heal>
-			<gunReloadTimeBuff>6.5
+			<gunReloadTimeBuff>6
 				<exports>vse tooltip</exports>
 			</gunReloadTimeBuff>
 			<tickInterval>1.0
@@ -8544,13 +8544,13 @@
 			<duration>12
 				<exports>vse tooltip</exports>
 			</duration>
-			<aimingTimeBuff>0.55 0.475 0.4
+			<aimingTimeBuff>0.64 0.58 0.52
 				<exports>vse</exports>
 			</aimingTimeBuff>
-			<shotDispersionFactors>0.55 0.475 0.4
+			<shotDispersionFactors>0.64 0.58 0.52
 				<exports>vse tooltip</exports>
 			</shotDispersionFactors>
-			<clipReloadTimeBoost>0.6 0.7 0.85
+			<clipReloadTimeBoost>0.5 0.6 0.7
 				<exports>vse tooltip</exports>
 			</clipReloadTimeBoost>
 		</script>
@@ -8576,13 +8576,13 @@
 			<duration>12
 				<exports>vse tooltip</exports>
 			</duration>
-			<gunReloadTimeBuff>0.8 0.75 0.7
+			<gunReloadTimeBuff>0.82 0.78 0.73
 				<exports>vse tooltip</exports>
 			</gunReloadTimeBuff>
 			<damageDistance>150
 				<exports>vse tooltip</exports>
 			</damageDistance>
-			<shotDispersionFactors>0.8 0.675 0.55
+			<shotDispersionFactors>0.85 0.75 0.65
 				<exports>vse tooltip</exports>
 			</shotDispersionFactors>
 		</script>
@@ -8602,7 +8602,7 @@
 					<plan>comp7Abilities/aoeInspire_server</plan>
 				</server>
 			</visualScript>
-			<cooldownSeconds>12
+			<cooldownSeconds>10
 				<exports>vse</exports>
 			</cooldownSeconds>
 			<duration>20
@@ -8632,16 +8632,16 @@
 			<cooldownSeconds>5
 				<exports>vse</exports>
 			</cooldownSeconds>
-			<delay>3
+			<delay>2
 				<exports>vse tooltip</exports>
 			</delay>
 			<radius>12.5 12.5 15
 				<exports>vse tooltip</exports>
 			</radius>
-			<damage>100 150 250
+			<damage>110 165 275
 				<exports>vse tooltip</exports>
 			</damage>
-			<stunDuration>0 6 8
+			<stunDuration>0 0 0
 				<exports>vse tooltip</exports>
 			</stunDuration>
 			<fraction>0
@@ -8682,7 +8682,7 @@
 					<plan>comp7Abilities/fastRecharge_client</plan>
 				</client>
 			</visualScript>
-			<cooldownSeconds>3
+			<cooldownSeconds>5
 				<exports>vse</exports>
 			</cooldownSeconds>
 			<gunReloadTimeBuff>0.7 0.6 0.50
@@ -8755,7 +8755,7 @@
 			<duration>20
 				<exports>vse tooltip</exports>
 			</duration>
-			<shotDispersionFactors>0.6 0.5 0.4
+			<shotDispersionFactors>0.7 0.6 0.5
 				<exports>vse tooltip</exports>
 			</shotDispersionFactors>
 			<slvl>1.0 1.2 1.45
@@ -8798,6 +8798,38 @@
 			</damageFactors>
 		</script>
 	</comp7_sniper>
+	<comp7_gaze_sniper>
+		<id>9516</id>
+		<userString>#comp7.artefacts.extend:comp7_gaze_sniper/name</userString>
+		<icon>comp7_gaze_sniper 0 0</icon>
+		<price>0</price>
+		<notInShop>True</notInShop>
+		<tags>notForSale roleEquipment</tags>
+		<type>battleAbilities</type>
+		<soundNotification>comp_7_ability_ready</soundNotification>
+		<script>comp7_common.items.comp7_artefacts.Comp7SniperEquipment
+			<visualScript>
+				<server>
+					<plan>comp7Abilities/gaze_sniper_server</plan>
+				</server>
+			</visualScript>
+			<cooldownSeconds>3
+				<exports>vse</exports>
+			</cooldownSeconds>
+			<duration>10 15 20
+				<exports>vse tooltip</exports>
+			</duration>
+			<dispersionFactor>0.01
+				<exports>vse tooltip</exports>
+			</dispersionFactor>
+			<damageDistance>250
+				<exports>vse tooltip</exports>
+			</damageDistance>
+			<damageFactors>1.25 1.35 1.45
+				<exports>vse tooltip</exports>
+			</damageFactors>
+		</script>
+	</comp7_gaze_sniper>
 	<comp7_risky_attack>
 		<id>9512</id>
 		<userString>#comp7.artefacts.extend:comp7_risky_attack/name</userString>

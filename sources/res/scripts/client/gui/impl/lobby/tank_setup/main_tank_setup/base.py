@@ -1,4 +1,6 @@
+from __future__ import absolute_import
 import logging
+from future.utils import viewitems, viewvalues
 from BWUtil import AsyncReturn
 from wg_async import wg_async, wg_await, await_callback
 from gui.impl.common.base_sub_model_view import BaseSubModelView
@@ -20,7 +22,7 @@ class MainTankSetupView(BaseSubModelView):
         return
 
     def currentVehicleUpdated(self, vehicle):
-        for name, subView in self._subViews.iteritems():
+        for name, subView in viewitems(self._subViews):
             subView.getInteractor().updateFrom(vehicle, name == self.getSelectedSetup())
 
         return
@@ -43,13 +45,13 @@ class MainTankSetupView(BaseSubModelView):
 
     def initialize(self, *args, **kwargs):
         super(MainTankSetupView, self).initialize(*args, **kwargs)
-        for subView in self._subViews.itervalues():
+        for subView in viewvalues(self._subViews):
             subView.initialize()
 
         return
 
     def finalize(self):
-        for subView in self._subViews.itervalues():
+        for subView in viewvalues(self._subViews):
             subView.finalize()
 
         self._subViews.clear()

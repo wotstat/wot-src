@@ -71,6 +71,8 @@ package net.wg.gui.battle.views.widgetsPanel.common
       
       private var _hideTween:Tween = null;
       
+      private var _hideAndShowTween:Tween = null;
+      
       private var _fillTween:Tween = null;
       
       private var _fillStartTime:int = 0;
@@ -91,6 +93,7 @@ package net.wg.gui.battle.views.widgetsPanel.common
       
       protected function onDispose() : void
       {
+         this.removeHideAndShowTween();
          this.removeShakeTween();
          this.removeShowTween();
          this.removeHideTween();
@@ -126,6 +129,7 @@ package net.wg.gui.battle.views.widgetsPanel.common
       public function hide(param1:Number) : void
       {
          this.removeShowTween();
+         this.removeHideAndShowTween();
          if(this._hideTween != null || this.alpha == Values.ZERO)
          {
             return;
@@ -140,6 +144,39 @@ package net.wg.gui.battle.views.widgetsPanel.common
          else
          {
             this.alpha = Values.ZERO;
+         }
+      }
+      
+      public function hideAndShow(param1:Number) : void
+      {
+         this.removeHideTween();
+         this.removeShowTween();
+         if(this._hideAndShowTween != null)
+         {
+            return;
+         }
+         if(param1 != Values.ZERO)
+         {
+            if(this.alpha != Values.ZERO)
+            {
+               this._hideAndShowTween = new Tween(param1,this,{"alpha":Values.ZERO},{
+                  "ease":Cubic.easeIn,
+                  "onComplete":this.onHideAndShowComplete
+               });
+            }
+            else
+            {
+               this.fillMaskMc.height = MIN_FILL_HEIGHT;
+               this._hideAndShowTween = new Tween(param1,this,{"alpha":Values.DEFAULT_ALPHA},{
+                  "ease":Cubic.easeOut,
+                  "onComplete":this.onHideAndShowComplete
+               });
+            }
+         }
+         else
+         {
+            this.fillMaskMc.height = MIN_FILL_HEIGHT;
+            alpha = Values.DEFAULT_ALPHA;
          }
       }
       
@@ -217,7 +254,7 @@ package net.wg.gui.battle.views.widgetsPanel.common
       public function show(param1:Number) : void
       {
          this.removeHideTween();
-         if(this._showTween != null || this.alpha == Values.DEFAULT_ALPHA)
+         if(this._showTween != null || this._hideAndShowTween != null || this.alpha == Values.DEFAULT_ALPHA)
          {
             return;
          }
@@ -273,6 +310,17 @@ package net.wg.gui.battle.views.widgetsPanel.common
             this._fillTween.onComplete = null;
             this._fillTween.dispose();
             this._fillTween = null;
+         }
+      }
+      
+      private function removeHideAndShowTween() : void
+      {
+         if(Boolean(this._hideAndShowTween))
+         {
+            this._hideAndShowTween.paused = true;
+            this._hideAndShowTween.onComplete = null;
+            this._hideAndShowTween.dispose();
+            this._hideAndShowTween = null;
          }
       }
       
@@ -347,6 +395,25 @@ package net.wg.gui.battle.views.widgetsPanel.common
       private function onFillComplete() : void
       {
          this.removeFillTween();
+      }
+      
+      private function onHideAndShowComplete() : void
+      {
+         if(!this._hideAndShowTween)
+         {
+            return;
+         }
+         var _loc1_:Number = Number(this._hideAndShowTween.duration);
+         this.removeHideAndShowTween();
+         if(this.alpha != Values.DEFAULT_ALPHA)
+         {
+            this.fillMaskMc.height = MIN_FILL_HEIGHT;
+            this._hideAndShowTween = new Tween(_loc1_,this,{"alpha":Values.DEFAULT_ALPHA},{
+               "ease":Cubic.easeOut,
+               "delay":_loc1_,
+               "onComplete":this.onHideAndShowComplete
+            });
+         }
       }
       
       private function onStartShakeComplete() : void

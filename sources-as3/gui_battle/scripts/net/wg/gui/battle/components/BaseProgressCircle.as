@@ -14,6 +14,8 @@ package net.wg.gui.battle.components
       
       public static const COLORBLIND_STATE:String = "colorblind";
       
+      private static const PROGRESS_NOT_SET:Number = -1;
+      
       public var progressCircle:MovieClip = null;
       
       protected var curFrame:int = 180;
@@ -22,7 +24,7 @@ package net.wg.gui.battle.components
       
       protected var colorblindMode:Boolean = false;
       
-      private var _progress:Number;
+      private var _progress:Number = -1;
       
       public function BaseProgressCircle()
       {
@@ -48,6 +50,11 @@ package net.wg.gui.battle.components
             gotoAndStop(this.state);
             this.progressCircle.gotoAndStop(this.curFrame);
          }
+      }
+      
+      protected function resetProgress() : void
+      {
+         this._progress = PROGRESS_NOT_SET;
       }
       
       protected function getCorrectState(param1:String) : String

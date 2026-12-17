@@ -4,6 +4,7 @@ from functools import partial
 from future.utils import listitems, lrange
 from typing import TYPE_CHECKING
 import BigWorld, CommandMapping
+from ReplayEvents import g_replayEvents
 from constants import EQUIPMENT_STAGES
 from gui import GUI_SETTINGS, TANKMEN_ROLES_ORDER_DICT
 from gui.Scaleform.daapi.view.battle.shared.timers_common import PythonTimer
@@ -108,6 +109,7 @@ class ConsumablesPanel(IAmmoListener, ConsumablesPanelMeta, CallbackDelayer):
         self._extraKeys = {}
         self.__currentActivatedSlotIdx = -1
         self._equipmentsGlowCallbacks = {}
+        self._equipmentsGlowTypes = {}
         if self.sessionProvider.isReplayPlaying:
             self.__reloadTicker = _PythonReloadTicker(weakref.proxy(self))
         else:
@@ -117,6 +119,7 @@ class ConsumablesPanel(IAmmoListener, ConsumablesPanelMeta, CallbackDelayer):
         self.__isViewActive = False
         self.ammoReloadingStatus = {}
         self.__ammoStatesInfo = None
+        self.__shellModes = {}
         return
 
     @property
@@ -181,6 +184,8 @@ class ConsumablesPanel(IAmmoListener, ConsumablesPanelMeta, CallbackDelayer):
         self.__resetStorages(self.__ammoRange, self.__ammoFullMask, True)
         self.__currentActivatedSlotIdx = -1
         self._resetDelayedReload()
+        self.__ammoStatesInfo = None
+        self.__shellModes.clear()
         return
 
     def _resetEquipments(self):
@@ -213,6 +218,7 @@ class ConsumablesPanel(IAmmoListener, ConsumablesPanelMeta, CallbackDelayer):
 
     def _addShellSlot(self, idx, intCD, descriptor, quantity, gunSettings, isInfinite):
         self._cds[idx] = intCD
+        self.ammoReloadingStatus.pop(idx, None)
         bwKey, sfKeyCode = self._genKey(idx)
         self._extraKeys[idx] = self._keys[bwKey] = partial(self.__handleAmmoPressed, intCD)
         tooltipText = self._makeShellTooltip(descriptor, gunSettings)
@@ -311,7 +317,7 @@ class ConsumablesPanel(IAmmoListener, ConsumablesPanelMeta, CallbackDelayer):
         if item.isReusable or self._isAvatarEquipment(item) and item.getStage() != EQUIPMENT_STAGES.PREPARING:
             if self._canApplyingGlowEquipment(item):
                 self._showEquipmentGlow(idx)
-            elif item.becomeReady:
+            elif item.becomeReady and not g_replayEvents.isTimeWarp:
                 glowType = CONSUMABLES_PANEL_SETTINGS.GLOW_ID_GREEN_SPECIAL if self._isAvatarEquipment(item) else CONSUMABLES_PANEL_SETTINGS.GLOW_ID_GREEN
                 self._showEquipmentGlow(idx, glowType)
             elif idx in self._equipmentsGlowCallbacks:
@@ -355,11 +361,15 @@ class ConsumablesPanel(IAmmoListener, ConsumablesPanelMeta, CallbackDelayer):
     def _showEquipmentGlow(self, idx, glowType=CONSUMABLES_PANEL_SETTINGS.GLOW_ID_ORANGE):
         if BigWorld.player().isObserver():
             return
+        isSameHeldGlow = glowType == CONSUMABLES_PANEL_SETTINGS.GLOW_ID_ORANGE and self._equipmentsGlowTypes.get(idx) == glowType
         if idx in self._equipmentsGlowCallbacks:
             BigWorld.cancelCallback(self._equipmentsGlowCallbacks[idx])
             del self._equipmentsGlowCallbacks[idx]
         else:
+            isSameHeldGlow = False
+        if not isSameHeldGlow:
             self.as_setGlowS(idx, glowID=glowType)
+            self._equipmentsGlowTypes[idx] = glowType
         self._equipmentsGlowCallbacks[idx] = BigWorld.callback(self._EQUIPMENT_GLOW_TIME, partial(self._hideEquipmentGlowCallback, idx))
         return
 
@@ -399,8 +409,11 @@ class ConsumablesPanel(IAmmoListener, ConsumablesPanelMeta, CallbackDelayer):
         return
 
     def __onAmmoStatesUpdated(self, ammoStatesInfo):
-        self.__updateMechanicShellMode(ammoStatesInfo)
+        shellModes = self.__updateMechanicShellMode(ammoStatesInfo)
         self.__ammoStatesInfo = ammoStatesInfo
+        if shellModes != self.__shellModes:
+            self.__shellModes = shellModes
+            self._refreshShellTooltips()
         return
 
     def _onEquipmentsCleared(self):
@@ -468,11 +481,21 @@ class ConsumablesPanel(IAmmoListener, ConsumablesPanelMeta, CallbackDelayer):
 
     def __onVehicleFeedbackReceived(self, eventID, _, value):
         if eventID == FEEDBACK_EVENT_ID.VEHICLE_ATTRS_CHANGED:
-            for payload in self.sessionProvider.shared.ammo.getOrderedShellsLayout():
+            self._refreshShellTooltips()
+        return
+
+    def _refreshShellTooltips(self):
+        ammoCtrl = self.sessionProvider.shared.ammo
+        if ammoCtrl is None:
+            return
+        else:
+            for payload in ammoCtrl.getOrderedShellsLayout():
                 intCD, descriptor, _, _, gunSettings = payload[:5]
+                if intCD not in self._cds:
+                    continue
                 self.as_updateTooltipS(idx=self._cds.index(intCD), tooltipStr=self._makeShellTooltip(descriptor, gunSettings))
 
-        return
+            return
 
     def _addListeners(self):
         vehicleCtrl = self.sessionProvider.shared.vehicleState
@@ -601,7 +624,7 @@ class ConsumablesPanel(IAmmoListener, ConsumablesPanelMeta, CallbackDelayer):
             if self.__ammoStatesInfo:
                 ammoMode = self.__ammoStatesInfo.getAmmoMode()
                 shellMode = ammoMode.getShellMode(descriptor.compactDescr)
-            paramsBuilder = getShellTooltipsParamBuilder(shellMode)()
+            paramsBuilder = getShellTooltipsParamBuilder(shellMode, descriptor, vehicleDescriptor)()
             params = paramsBuilder.build(descriptor, vehicleDescriptor, gunSettings)
             body = text_styles.concatStylesToMultiLine(*params)
             fmt = TOOLTIP_FORMAT
@@ -896,8 +919,11 @@ class ConsumablesPanel(IAmmoListener, ConsumablesPanelMeta, CallbackDelayer):
     def __updateMechanicShellMode(self, ammoStatesInfo):
         ammoMode = ammoStatesInfo.getAmmoMode()
         isActive = ammoMode.getActiveMode() == ActiveAmmoMode.MODIFIED_SHELLS
+        shellModes = {}
         for idx in self.__ammoRange:
-            shellMode = ammoMode.getShellMode(self._cds[idx])
+            intCD = self._cds[idx]
+            shellMode = ammoMode.getShellMode(intCD)
             self.as_setShellModeS(idx, shellMode.value, isActive)
+            shellModes[intCD] = shellMode
 
-        return
+        return shellModes

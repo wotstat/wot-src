@@ -1,19 +1,22 @@
 from __future__ import absolute_import
-import json, logging, time, uuid, weakref
+import itertools, json, logging, time, uuid, weakref
 from builtins import range
 from collections import defaultdict
 from functools import partial
 from future.utils import viewitems, viewvalues
 from typing import TYPE_CHECKING
-from account_helpers.AccountSettings import INTEGRATED_AUCTION_NOTIFICATIONS, IS_BATTLE_PASS_EXTRA_START_NOTIFICATION_SEEN, IS_BATTLE_PASS_START_NOTIFICATION_SEEN, LOOT_BOXES_WAS_FINISHED, LOOT_BOXES_WAS_STARTED, PROGRESSIVE_REWARD_VISITED, RECRUITS_NOTIFICATIONS, SENIORITY_AWARDS_COINS_REMINDER_SHOWN_TIMESTAMP, VEH_SKILL_TREE_POPUP_SHOWN, VEH_SKILL_TREE_RECORDED_NOFITICATION_NODE, BattleMatters, CHALLENGES_START_SEEN_NOTIFICATION, CHALLENGES_REMINDER_SEEN_NOTIFICATION
+from account_helpers.AccountSettings import INTEGRATED_AUCTION_NOTIFICATIONS, IS_BATTLE_PASS_EXTRA_START_NOTIFICATION_SEEN, IS_BATTLE_PASS_START_NOTIFICATION_SEEN, LOOT_BOXES_WAS_FINISHED, LOOT_BOXES_WAS_STARTED, PROGRESSIVE_REWARD_VISITED, RECRUITS_NOTIFICATIONS, SENIORITY_AWARDS_COINS_REMINDER_SHOWN_TIMESTAMP, VEH_SKILL_TREE_POPUP_SHOWN, VEH_SKILL_TREE_RECORDED_NOFITICATION_NODE, BattleMatters, CHALLENGES_START_SEEN_NOTIFICATION, CHALLENGES_REMINDER_SEEN_NOTIFICATION, OWNS_FREE_XP_VEHICLE_NOTIFICATION
 from account_helpers.settings_core.settings_constants import SeniorityAwardsStorageKeys
+from challenges_common import ChallengeTypes
 from gui.Scaleform.locale.SYSTEM_MESSAGES import SYSTEM_MESSAGES
 from gui.Scaleform.daapi.settings.views import VIEW_ALIAS
 from gui.Scaleform.framework.entities.View import ViewKey
+from gui.impl.lobby.currency_reserves.helpers import getFreeXpEarningVehicles
 from gui.impl.lobby.gf_notifications import GFNotificationTemplates
 from gui.impl.lobby.gf_notifications.cache import getCache
 from gui.impl.lobby.vehicle_hub.sub_presenters.veh_skill_tree.utils import getCheapestAvailablePerk
 from helpers.events_handler import EventsHandler
+from helpers.server_settings import serverSettingsChangeListener
 from helpers.time_utils import getTimestampByStrDate
 from PlayerEvents import g_playerEvents
 from account_helpers import AccountSettings
@@ -64,7 +67,7 @@ from messenger.m_constants import PROTO_TYPE, SCH_CLIENT_MSG_TYPE, USER_ACTION_I
 from messenger.proto import proto_getter
 from messenger.proto.events import g_messengerEvents
 from messenger.proto.xmpp.xmpp_constants import XMPP_ITEM_TYPE
-from notification.decorators import BattleMattersReminderDecorator, BattlePassLockButtonDecorator, BattlePassSwitchChapterReminderDecorator, C2DProgressionStyleDecorator, C11nMessageDecorator, C11nProgressiveItemDecorator, ClanAppActionDecorator, ClanAppsDecorator, ClanInvitesActionDecorator, ClanInvitesDecorator, ClanSingleAppDecorator, ClanSingleInviteDecorator, CollectionCustomMessageDecorator, CollectionsLockButtonDecorator, EmailConfirmationReminderMessageDecorator, ExchangeRateDiscountDecorator, FriendshipRequestDecorator, IntegratedAuctionStageFinishDecorator, IntegratedAuctionStageStartDecorator, LockButtonMessageDecorator, LootBoxSystemDecorator, LowPriorityDecorator, MapboxButtonDecorator, MessageDecorator, MissingEventsDecorator, PetSystemDecorator, PM3QuestDecorator, PM4QuestDecorator, PostProgressionDecorator, PrbInviteDecorator, PrestigeFirstEntryDecorator, PrestigeLvlUpDecorator, ProgressiveRewardDecorator, RecruitReminderMessageDecorator, SeniorityAwardsDecorator, VehSkillTreePerkAvailableDecorator, WGNCPopUpDecorator, WinbackSelectableRewardReminderDecorator, ChallengesStartDecorator, ChallengesReminderDecorator
+from notification.decorators import BattleMattersReminderDecorator, BattlePassLockButtonDecorator, BattlePassSwitchChapterReminderDecorator, C2DProgressionStyleDecorator, C11nMessageDecorator, C11nProgressiveItemDecorator, ClanAppActionDecorator, ClanAppsDecorator, ClanInvitesActionDecorator, ClanInvitesDecorator, ClanSingleAppDecorator, ClanSingleInviteDecorator, CollectionCustomMessageDecorator, CollectionsLockButtonDecorator, EmailConfirmationReminderMessageDecorator, ExchangeRateDiscountDecorator, FriendshipRequestDecorator, IntegratedAuctionStageFinishDecorator, IntegratedAuctionStageStartDecorator, LockButtonMessageDecorator, LootBoxSystemDecorator, LowPriorityDecorator, MapboxButtonDecorator, MessageDecorator, MissingEventsDecorator, PetSystemDecorator, PM3QuestDecorator, PM4QuestDecorator, PostProgressionDecorator, PrbInviteDecorator, PrestigeFirstEntryDecorator, PrestigeLvlUpDecorator, ProgressiveRewardDecorator, RecruitReminderMessageDecorator, SeniorityAwardsDecorator, VehSkillTreePerkAvailableDecorator, WGNCPopUpDecorator, WinbackSelectableRewardReminderDecorator, ChallengesStartDecorator, ChallengesReminderDecorator, FreeXPVehicleObtainedDecorator
 from notification.settings import NOTIFICATION_TYPE, NotificationData
 from personal_missions import PM_BRANCH, PM_SWITCHES
 from shared_utils import first
@@ -111,6 +114,10 @@ class _StateExtractor(object):
     @classmethod
     def getPiggyBankState(cls):
         return cls.__lobbyContext.getServerSettings().getPiggyBankConfig().get(b'enabled')
+
+    @classmethod
+    def getFreeXpReserveState(cls):
+        return cls.__lobbyContext.getServerSettings().getPiggyBankConfig().get(b'freeXpEnabled', False)
 
     @classmethod
     def getPremQuestsState(cls):
@@ -184,15 +191,15 @@ _FEATURES_DATA = {(PremiumConfigs.DAILY_BONUS): {(_FeatureState.ON): (
                                                                     R.strings.system_messages.maps_black_list.switch_off.body(),
                                                                     SystemMessages.SM_TYPE.FeatureSwitcherOff), 
                                                 _FUNCTION: (_StateExtractor.getPreferredMapsState)}, 
-   (PremiumConfigs.PIGGYBANK): {(_FeatureState.ON): (
-                                                   R.strings.system_messages.piggybank.switch_on.title(),
-                                                   R.strings.system_messages.piggybank.switch_on.body(),
-                                                   SystemMessages.SM_TYPE.FeatureSwitcherOn), 
-                                (_FeatureState.OFF): (
-                                                    R.strings.system_messages.piggybank.switch_off.title(),
-                                                    R.strings.system_messages.piggybank.switch_off.body(),
-                                                    SystemMessages.SM_TYPE.FeatureSwitcherOff), 
-                                _FUNCTION: (_StateExtractor.getPiggyBankState)}, 
+   (PremiumConfigs.PIGGY_BANK): {(_FeatureState.ON): (
+                                                    R.strings.system_messages.piggybank.switch_on.title(),
+                                                    R.strings.system_messages.piggybank.switch_on.body(),
+                                                    SystemMessages.SM_TYPE.FeatureSwitcherOn), 
+                                 (_FeatureState.OFF): (
+                                                     R.strings.system_messages.piggybank.switch_off.title(),
+                                                     R.strings.system_messages.piggybank.switch_off.body(),
+                                                     SystemMessages.SM_TYPE.FeatureSwitcherOff), 
+                                 _FUNCTION: (_StateExtractor.getPiggyBankState)}, 
    (PremiumConfigs.PREM_QUESTS): {(_FeatureState.ON): (
                                                      R.strings.system_messages.premium_quests.switch_on.title(),
                                                      R.strings.system_messages.premium_quests.switch_on.body(),
@@ -1214,6 +1221,55 @@ class NDQSwitcherListener(_NotificationListener):
         return
 
 
+class FreeXpReserveSwitcherListener(_NotificationListener):
+    __DISABLED_MESSAGE = SystemMessages.SM_TYPE.FreeXpReserveDisabledMessage
+    __ENABLED_MESSSAGE = SystemMessages.SM_TYPE.FreeXpReserveEnabledMessage
+    __FreeXP_MESSAGE = {True: (
+            R.strings.system_messages.freeXpReserve.switch_on.title(),
+            None,
+            SystemMessages.SM_TYPE.FreeXpReserveEnabledMessage), 
+       False: (
+             R.strings.system_messages.freeXpReserve.switch_off.title(),
+             R.strings.system_messages.freeXpReserve.switch_off.body(),
+             SystemMessages.SM_TYPE.FreeXpReserveDisabledMessage)}
+    __lobbyContext = dependency.descriptor(ILobbyContext)
+
+    @proto_getter(PROTO_TYPE.BW)
+    def proto(self):
+        return
+
+    def __init__(self):
+        super(FreeXpReserveSwitcherListener, self).__init__()
+        self.__currentState = None
+        return
+
+    def start(self, model):
+        super(FreeXpReserveSwitcherListener, self).start(model)
+        self.__currentState = _StateExtractor.getFreeXpReserveState()
+        self.__lobbyContext.getServerSettings().onServerSettingsChange += self.__onServerSettingsChange
+        return True
+
+    def stop(self):
+        self.__currentState = None
+        self.__lobbyContext.getServerSettings().onServerSettingsChange -= self.__onServerSettingsChange
+        super(FreeXpReserveSwitcherListener, self).stop()
+        return
+
+    @serverSettingsChangeListener(PremiumConfigs.PIGGY_BANK)
+    def __onServerSettingsChange(self, _):
+        newState = _StateExtractor.getFreeXpReserveState()
+        if newState == self.__currentState:
+            return
+        else:
+            self.__currentState = newState
+            if not AccountSettings.getNotifications(OWNS_FREE_XP_VEHICLE_NOTIFICATION, default=False):
+                return
+            msgTitle, msgBody, msgType = self.__FreeXP_MESSAGE[newState]
+            messageData = {b'body': (backport.text(msgBody))} if msgBody else None
+            SystemMessages.pushMessage(type=msgType, text=backport.text(msgTitle), messageData=messageData)
+            return
+
+
 class TankPremiumListener(_NotificationListener):
     __gameSession = dependency.descriptor(IGameSessionController)
     __lobbyContext = dependency.descriptor(ILobbyContext)
@@ -1607,6 +1663,7 @@ class RecruitReminderListener(BaseReminderListener):
 
     def __init__(self):
         super(RecruitReminderListener, self).__init__(NOTIFICATION_TYPE.RECRUIT_REMINDER, self.__ENTITY_ID)
+        self.__recruits = None
         return
 
     def start(self, model):
@@ -1623,6 +1680,7 @@ class RecruitReminderListener(BaseReminderListener):
         AccountSettings.onSettingsChanging -= self.__onAccountSettingsChanging
         g_clientUpdateManager.removeObjectCallbacks(self)
         self.__eventsCache.onProgressUpdated -= self.__tryNotify
+        self.__recruits = None
         return
 
     def _createNotificationData(self, recruits=None, **ctx):
@@ -1654,13 +1712,15 @@ class RecruitReminderListener(BaseReminderListener):
 
     def __onAccountSettingsChanging(self, key, _):
         if key == RECRUITS_NOTIFICATIONS:
-            self.__tryNotify(None)
+            if self.__recruits is None:
+                self.__tryNotify(None)
+                return
+            self._notifyOrRemove(bool(self.__recruits), recruits=self.__recruits)
         return
 
     def __tryNotify(self, _):
-        recruits = getAllRecruitsInfo(sortByExpireTime=True)
-        isAdding = len(recruits) > 0
-        self._notifyOrRemove(isAdding, recruits=recruits)
+        self.__recruits = getAllRecruitsInfo(sortByExpireTime=True)
+        self._notifyOrRemove(bool(self.__recruits), recruits=self.__recruits)
         return
 
 
@@ -1742,6 +1802,7 @@ class SeniorityAwardsTokenListener(BaseReminderListener):
     def __init__(self):
         super(SeniorityAwardsTokenListener, self).__init__(self.__TYPE, self.__ENTITY_ID)
         self.__uiCoinsNotificationLogger = CoinsNotificationLogger()
+        self.__hasNotifiedOnFirstEntry = False
         return
 
     def start(self, model):
@@ -1756,17 +1817,11 @@ class SeniorityAwardsTokenListener(BaseReminderListener):
         super(SeniorityAwardsTokenListener, self).stop()
         self.__seniorityAwardCtrl.onUpdated -= self.__onUpdated
         g_clientUpdateManager.removeObjectCallbacks(self)
+        self.__hasNotifiedOnFirstEntry = False
         return
 
     def _createNotificationData(self, priority, **ctx):
-        timestamp = time_utils.getServerUTCTime()
-        count = self.__seniorityAwardCtrl.getSACoin()
-        isClockOn = timestamp - self.__seniorityAwardCtrl.clockOnNotification > 0
-        timeLeft = self.__seniorityAwardCtrl.timeLeft
-        if not isClockOn or timeLeft <= 0:
-            timeLeft = 0
         gfDataID = str(uuid.uuid4())
-        getCache().setPayload(gfDataID, {b'count': (str(count)), b'timeLeft': timeLeft})
         return NotificationData(self._getNotificationId(), {b'gfDataID': gfDataID}, priority, None)
 
     def _createDecorator(self, data):
@@ -1786,15 +1841,17 @@ class SeniorityAwardsTokenListener(BaseReminderListener):
             self._removeNotification()
             return
         else:
+            isClockOn = self.__seniorityAwardCtrl.isNotificationClockOn
             lastShownTime = AccountSettings.getNotifications(SENIORITY_AWARDS_COINS_REMINDER_SHOWN_TIMESTAMP)
             if lastShownTime is None:
-                self.__updateLastShownTimestamp()
-                return
+                lastShownTime = time_utils.getServerUTCTime()
             pendingReminderTimestamp = self.__seniorityAwardCtrl.pendingReminderTimestamp
             currentTimestamp = time_utils.getServerUTCTime()
             showByPending = bool(pendingReminderTimestamp and lastShownTime < pendingReminderTimestamp)
             showByInterval = bool(not pendingReminderTimestamp and currentTimestamp - lastShownTime >= time_utils.ONE_DAY * self.__DAYS_BETWEEN_NOTIFICATIONS)
-            if showByPending or showByInterval:
+            showByLogin = isClockOn and self.__isFirstEntry() and not self.__hasNotifiedOnFirstEntry
+            lockPopup = self.__seniorityAwardCtrl.isNotificationBlocked
+            if (showByPending or showByInterval or showByLogin) and not lockPopup:
                 priority = NotificationPriorityLevel.MEDIUM
                 parentScreen = SeniorityAwardsLogSpaces.HANGAR
             else:
@@ -1803,6 +1860,8 @@ class SeniorityAwardsTokenListener(BaseReminderListener):
             if self._notify(priority=priority):
                 self.__updateLastShownTimestamp()
                 self.__uiCoinsNotificationLogger.handleDisplayedAction(parentScreen)
+                if showByLogin:
+                    self.__hasNotifiedOnFirstEntry = True
             return
 
     @staticmethod
@@ -1810,6 +1869,10 @@ class SeniorityAwardsTokenListener(BaseReminderListener):
         currentTimestamp = time_utils.getServerUTCTime()
         AccountSettings.setNotifications(SENIORITY_AWARDS_COINS_REMINDER_SHOWN_TIMESTAMP, currentTimestamp)
         return
+
+    def __isFirstEntry(self):
+        model = self._model()
+        return model is not None and model.getFirstEntry()
 
 
 class SeniorityAwardsManualClaimListener(_NotificationListener):
@@ -1891,8 +1954,9 @@ class SeniorityAwardsStateListener(_NotificationListener):
         return
 
     def __checkLastEventState(self):
-        if self.__seniorityAwardCtrl.isEnabled:
-            isActive = self.__seniorityAwardCtrl.isActive
+        config = self.__seniorityAwardCtrl.config
+        if config.enabled:
+            isActive = config.active
             showedOnPause = isSeniorityAwardsSystemNotificationShowed(SeniorityAwardsStorageKeys.SENIORITY_AWARDS_ON_PAUSE_NOTIFICATION_SHOWED)
             if not isActive and not showedOnPause:
                 self.__pushPause()
@@ -2484,14 +2548,13 @@ class EasyTankEquipStateListener(_NotificationListener):
 
 
 class LootBoxSystemListener(_NotificationListener):
-    __slots__ = (b'__isActive', b'__isLootBoxesWasStarted')
     __lootBoxes = dependency.descriptor(ILootBoxSystemController)
     __nameRes = [b'eventName', b'lowerCase']
-    __START_ENTITY_ID = 0
 
     def __init__(self):
         super(LootBoxSystemListener, self).__init__()
         self.__isAvailable = None
+        self.__startEntityIDs = itertools.count()
         return
 
     def start(self, model):
@@ -2548,7 +2611,7 @@ class LootBoxSystemListener(_NotificationListener):
             eventNameText = backport.text(getTextResource(self.__nameRes, eventName)())
             messageData = {b'header': (backport.text(getTextResource(res + [NotificationPathPart.HEADER], eventName)(), eventName=eventNameText)), 
                b'text': (backport.text(getTextResource(res + [NotificationPathPart.TEXT], eventName)(), date=TimeFormatter.getShortDateFormat(localFinishTime)))}
-            model.addNotification(LootBoxSystemDecorator(message=messageData, entityID=self.__START_ENTITY_ID, model=model, savedData={b'eventName': eventName}))
+            model.addNotification(LootBoxSystemDecorator(message=messageData, entityID=next(self.__startEntityIDs), model=model, savedData={b'eventName': eventName}))
             self.__lootBoxes.setSetting(eventName, LOOT_BOXES_WAS_STARTED, True)
         return
 
@@ -2809,7 +2872,15 @@ class ChallengesListener(_NotificationListener):
     def __pushNotification(self):
         if self.__challenges.isEnabled:
             challengesStartSeen = AccountSettings.getNotifications(CHALLENGES_START_SEEN_NOTIFICATION)
-            challengeIDs = {challenge.challengeID for challenge in self.__challenges.availableChallenges()}
+            challengeIDs = set()
+            unseenSpecialChallenges = []
+            for challenge in self.__challenges.availableChallenges():
+                if challenge.challengeType == ChallengeTypes.SPECIAL:
+                    if challenge.challengeID not in challengesStartSeen:
+                        unseenSpecialChallenges.append(challenge)
+                else:
+                    challengeIDs.add(challenge.challengeID)
+
             if not self.__hasReminderNotification():
                 pushReminder = False
                 challengesReminderSeen = AccountSettings.getNotifications(CHALLENGES_REMINDER_SEEN_NOTIFICATION)
@@ -2821,22 +2892,29 @@ class ChallengesListener(_NotificationListener):
                 if pushReminder:
                     self.__pushReminderNotification()
                 AccountSettings.setNotifications(CHALLENGES_REMINDER_SEEN_NOTIFICATION, challengesReminderSeen)
-            if challengeIDs and not challengesStartSeen:
-                self.__pushStartNotification(self.__DEFAULT_ENTITY_ID, True)
-                AccountSettings.setNotifications(CHALLENGES_START_SEEN_NOTIFICATION, challengeIDs)
-                return
+            isFirstNotification = bool(challengeIDs) and not challengesStartSeen
             unseenChallengeIDs = challengeIDs - challengesStartSeen
-            if unseenChallengeIDs:
+            if isFirstNotification or unseenChallengeIDs or unseenSpecialChallenges:
                 seenChallengeIDs = challengesStartSeen | challengeIDs
+                seenChallengeIDs.update(challenge.challengeID for challenge in unseenSpecialChallenges)
                 AccountSettings.setNotifications(CHALLENGES_START_SEEN_NOTIFICATION, seenChallengeIDs)
-                self.__pushStartNotification(max(unseenChallengeIDs), False)
+            if isFirstNotification:
+                self.__pushStartNotification(self.__DEFAULT_ENTITY_ID, {b'first': True})
+            elif unseenChallengeIDs:
+                self.__pushStartNotification(max(unseenChallengeIDs), {b'first': False})
+            for challenge in unseenSpecialChallenges:
+                self.__pushStartNotification(challenge.challengeID, {b'first': False, 
+                   b'challengeID': (challenge.challengeID), 
+                   b'challengeName': (challenge.name), 
+                   b'isSpecial': True})
+
         return
 
-    def __pushStartNotification(self, entityId, firstNotification):
+    def __pushStartNotification(self, entityId, gfData):
         model = self._model()
         if model is not None:
             gfDataID = str(uuid.uuid4())
-            getCache().setPayload(gfDataID, {b'first': firstNotification})
+            getCache().setPayload(gfDataID, gfData)
             model.addNotification(ChallengesStartDecorator(entityId, self.__TYPE, {b'gfDataID': gfDataID}, model, self.__TEMPLATE, NotificationPriorityLevel.HIGH))
         return
 
@@ -2854,6 +2932,39 @@ class ChallengesListener(_NotificationListener):
         return
 
 
+class FreeXpVehicleListener(_NotificationListener):
+    __TYPE = NOTIFICATION_TYPE.FREE_XP_VEHICLE_OBTAINED
+    __DEFAULT_ENTITY_ID = 0
+    __TEMPLATE = GFNotificationTemplates.FREE_XP_VEHICLE_OBTAINED_NOTIFICATION
+
+    def start(self, model):
+        result = super(FreeXpVehicleListener, self).start(model)
+        if result:
+            g_clientUpdateManager.addCallbacks({b'inventory.1.compDescr': (self.__tryNotify)})
+            self.__tryNotify()
+        return result
+
+    def stop(self):
+        super(FreeXpVehicleListener, self).stop()
+        g_clientUpdateManager.removeObjectCallbacks(self)
+        return
+
+    def __tryNotify(self, *_):
+        vehicleOwned = bool(getFreeXpEarningVehicles())
+        wasOwning = AccountSettings.getNotifications(OWNS_FREE_XP_VEHICLE_NOTIFICATION, default=False)
+        if vehicleOwned == wasOwning:
+            return
+        else:
+            AccountSettings.setNotifications(OWNS_FREE_XP_VEHICLE_NOTIFICATION, vehicleOwned)
+            model = self._model()
+            if model is None or model.hasNotification(self.__TYPE, self.__DEFAULT_ENTITY_ID):
+                return
+            if vehicleOwned:
+                gfDataID = str(uuid.uuid4())
+                model.addNotification(FreeXPVehicleObtainedDecorator(self.__DEFAULT_ENTITY_ID, self.__TYPE, {b'gfDataID': gfDataID}, model, self.__TEMPLATE, NotificationPriorityLevel.HIGH))
+            return
+
+
 registerNotificationsListeners((
  ServiceChannelListener, MissingEventsListener, PrbInvitesListener, FriendshipRqsListener, _WGNCListenersContainer,
  ProgressiveRewardListener, SwitcherListener, TankPremiumListener,
@@ -2865,7 +2976,8 @@ registerNotificationsListeners((
  PrestigeListener, SeniorityAwardsVehicleSelectionListener, NDQSwitcherListener,
  XpTranslationRatesDiscountsListener, GoldExchangeRatesDiscountsListener,
  LootBoxSystemListener, EasyTankEquipStateListener, PM3NotificationListener,
- SkillTreePerkAvailableListener, ChallengesListener))
+ SkillTreePerkAvailableListener, ChallengesListener, FreeXpVehicleListener,
+ FreeXpReserveSwitcherListener))
 
 class NotificationsListeners(_NotificationListener):
 

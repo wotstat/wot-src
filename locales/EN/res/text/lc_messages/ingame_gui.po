@@ -706,6 +706,9 @@ msgstr "Damage Caused"
 msgid "efficiencyRibbons/healthAdded"
 msgstr "Vehicle repaired"
 
+msgid "efficiencyRibbons/healthSelfRecovered"
+msgstr "HP restored"
+
 msgid "efficiencyRibbons/kill"
 msgstr "Destroyed"
 
@@ -862,6 +865,15 @@ msgstr "RELOADING..."
 msgid "grille/status/speedlimit"
 msgstr "SPEED LIMIT"
 
+msgid "healthSelfRecovered/hint/description"
+msgstr "to start repairs."
+
+msgid "healthSelfRecovered/hint/noBinding"
+msgstr "The core keys are not assigned"
+
+msgid "healthSelfRecovered/hint/press"
+msgstr "Hold"
+
 msgid "helpScreen/hint/description"
 msgstr "to view the vehicle characteristics"
 
@@ -921,6 +933,9 @@ msgstr "MAXIMUM VEHICLE TIER"
 
 msgid "marker/meters"
 msgstr "m"
+
+msgid "mobilityRammingMark/indicator"
+msgstr "Mobility and reload speed are reduced"
 
 msgid "optDeviceResurrection/ammoBay"
 msgstr "Ammo rack detonation was prevented by the %(device)s equipment"
@@ -987,6 +1002,9 @@ msgstr "Completing loading."
 
 msgid "player_errors/cant_shoot/no_ammo"
 msgstr "Unable to fire: out of shells."
+
+msgid "player_errors/cant_shoot/self_hp_recovery_blocking"
+msgstr "Unable to fire: repairs in progress"
 
 msgid "player_errors/cant_shoot/vehicle_destroyed"
 msgstr "Unable to fire: vehicle destroyed."
@@ -2158,21 +2176,6 @@ msgstr "You received Small Boxes with valuable rewards for completing missions."
 msgid "rewardWindow/lootbox/winHeaderText"
 msgstr "It's time to find out what's in the box!"
 
-msgid "rewardWindow/piggyBank/btnLabel"
-msgstr "Affirmative!"
-
-msgid "rewardWindow/piggyBank/descText"
-msgstr "Credit accumulation suspended. Extend WoT Premium Account to continue replenishing your Credit Reserve."
-
-msgid "rewardWindow/piggyBank/headerText"
-msgstr "Credits received"
-
-msgid "rewardWindow/piggyBank/subHeaderText"
-msgstr "Credit Reserve open"
-
-msgid "rewardWindow/piggyBank/winHeaderText"
-msgstr "Congratulations!"
-
 msgid "rewardWindow/twitch0/btnLabel"
 msgstr "YES, SIR!"
 
@@ -2752,6 +2755,9 @@ msgstr "Basic / Modified:"
 msgid "shells_kinds/params/header/lowChargeShot"
 msgstr "Full / Single-Charge:"
 
+msgid "shells_kinds/params/header/menacingGaze"
+msgstr "Basic: / Improved:"
+
 msgid "shells_kinds/params/header/shellCalibration"
 msgstr "Standard / Adjusted:"
 
@@ -2793,6 +2799,9 @@ msgstr "to switch to Travel mode"
 
 msgid "siegeMode/hint/forMode/3"
 msgstr "?empty?"
+
+msgid "siegeMode/hint/menacingGaze"
+msgstr "when aiming at an enemy to activate Target Tracking Radar"
 
 msgid "siegeMode/hint/noBinding"
 msgstr "The core keys are not assigned"

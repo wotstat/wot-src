@@ -24,6 +24,7 @@ class BATTLE_EFFICIENCY_TYPES(object):
     STATIC_DEATH_ZONE = b'staticDeathZone'
     MINEFIELD_ZONE = b'minefieldZone'
     VEHICLE_HEALTH_ADDED = b'healthAdded'
+    VEHICLE_HEALTH_SELF_RECOVERED = b'healthSelfRecovered'
     WEATHER_ZONE = b'weatherZone'
     FIRE_DAMAGE_ZONE = b'fireDamageZone'
     HE_ROCKET = b'heRocket'

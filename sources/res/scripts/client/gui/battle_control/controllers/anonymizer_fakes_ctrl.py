@@ -159,6 +159,7 @@ class AnonymizerFakesController(IAnonymizerFakesController):
             if not user.isMuted():
                 accDBID = self.__getAccDBID(avatarSessionID)
                 user.addTags((USER_TAG.MUTED,))
+                self.__cacheMuted(avatarSessionID, True)
                 if accDBID > 0:
                     self.proto.contacts.setMuted(accDBID, name)
                 else:
@@ -180,6 +181,7 @@ class AnonymizerFakesController(IAnonymizerFakesController):
                     return
                 accDBID = self.__getAccDBID(avatarSessionID)
                 user.removeTags((USER_TAG.MUTED,))
+                self.__cacheMuted(avatarSessionID, False)
                 if accDBID > 0:
                     self.proto.contacts.unsetMuted(accDBID)
                 else:
@@ -279,6 +281,8 @@ class AnonymizerFakesController(IAnonymizerFakesController):
             tags.update(_IGNORED_DEPS_TAGS)
         elif self.__relationsCache.isTmpIgnored(vehicleData.vehicleID):
             tags.update(_IGNORE_TMP_DEPS_TAGS)
+        if self.__relationsCache.isMuted(vehicleData.vehicleID):
+            tags.add(USER_TAG.MUTED)
         if vehicleData.databaseID > 0 and not constants.IS_CHINA:
             realUser = self.usersStorage.getUser(vehicleData.databaseID)
             if realUser and realUser.isMuted():
@@ -310,6 +314,19 @@ class AnonymizerFakesController(IAnonymizerFakesController):
         if vehID:
             accDBID = self.__arenaDP.getVehicleInfo(vehID).player.accountDBID
         return accDBID
+
+    def __cacheMuted(self, avatarSessionID, muted):
+        vehID = self.__arenaDP.getVehIDBySessionID(avatarSessionID)
+        if not vehID:
+            _logger.error(b'can not get vehicleID for %s', avatarSessionID)
+            return
+        if muted:
+            isCacheChanged = self.__relationsCache.addMuted(vehID)
+        else:
+            isCacheChanged = self.__relationsCache.removeMuted(vehID)
+        if isCacheChanged:
+            self.__relationsCache.save()
+        return
 
     def __modifyRelations(self, avatarSessionID, actionID):
         vehicleID = self.__arenaDP.getVehIDBySessionID(avatarSessionID)

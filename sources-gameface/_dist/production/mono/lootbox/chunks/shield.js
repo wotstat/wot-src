@@ -1,8 +1,8 @@
 import { r as e } from "./rolldown-runtime.js";
-import { Ht as a, Vt as s, _ as i, ft as n, g as t } from "./lib.js";
+import { Gt as a, Kt as s, d as i, f as n, pt as t } from "./lib.js";
 import { r } from "./resources.js";
-a();
-var o = e(n()),
+s();
+var o = e(t()),
   l = {
     ENTRY_POINT: {
       icon: { emptyIconBrightness: 0.4, boxesIconBrightness: 0.4 },
@@ -51,7 +51,7 @@ var o = e(n()),
       },
     },
   },
-  g = (e, a) => {
+  h = (e, a) => {
     const s = (e, a) => {
       const i = { ...e };
       for (const n in i)
@@ -62,17 +62,17 @@ var o = e(n()),
     };
     return s(e, a);
   };
-function h(e, a) {
-  const s = c[i(e)],
-    n = s?.COMMON ? g(l.COMMON, s.COMMON) : l.COMMON;
-  if (!a) return n;
-  const t = s ? g(l[a], s[a]) : l[a],
-    r = Object.keys(t).filter((e) => e in n);
+function g(e, a) {
+  const s = c[n(e)],
+    i = s?.COMMON ? h(l.COMMON, s.COMMON) : l.COMMON;
+  if (!a) return i;
+  const t = s ? h(l[a], s[a]) : l[a],
+    r = Object.keys(t).filter((e) => e in i);
   if (r.length > 0)
     throw new Error(
       `[getConfig] Name conflict in "${e}.${String(a)}": keys [${r.join(", ")}] exist in both componentConfig and commonConfig.`,
     );
-  return { ...t, ...n };
+  return { ...t, ...i };
 }
 var d = {
     base: "Number_cf3a5bc4",
@@ -86,63 +86,63 @@ var d = {
   m = { small: "small", large: "large" };
 function u({
   assets: e,
-  counts: a,
-  size: i = m.small,
-  className: n = "",
+  counts: s,
+  size: n = m.small,
+  className: t = "",
   highlight: r = { enabled: !1, color: "", shadow: "" },
 }) {
   const { icons: l, videos: c } = e;
   return (0, o.jsxs)("div", {
-    className: s(d.base, d[`base__size-${i}`], r.enabled && d.base__highlight, n),
+    className: a(d.base, d[`base__size-${n}`], r.enabled && d.base__highlight, t),
     style: { "--guaranteed-highlight-color": r.color, "--guaranteed-highlight-shadow": r.shadow },
     children: [
       r.enabled
         ? (0, o.jsx)("div", {
             className: d.media,
-            children: (0, o.jsx)(t, { loop: !0, autoplay: !0, className: d.glow, src: c.glow }),
+            children: (0, o.jsx)(i, { loop: !0, autoplay: !0, className: d.glow, src: c.glow }),
           })
         : (0, o.jsx)("div", {
             className: d.media,
             style: { backgroundImage: `url(${l.default})` },
           }),
-      (0, o.jsx)("div", { className: d.count, children: a }),
+      (0, o.jsx)("div", { className: d.count, children: s }),
     ],
   });
 }
 var b = "Icon_2beee90a",
   _ = (e) => ("number" == typeof e ? `${e}rem` : e);
-function N({ src: e, size: a, className: i }) {
+function N({ src: e, size: s, className: i }) {
   return (0, o.jsx)("div", {
-    className: s(b, i),
-    style: { backgroundImage: `url(${e})`, ...(a && { width: _(a.width), height: _(a.height) }) },
+    className: a(b, i),
+    style: { backgroundImage: `url(${e})`, ...(s && { width: _(s.width), height: _(s.height) }) },
   });
 }
 var f = "Highlight_c2944c51",
   v = "Highlight_base__highlight_68b0083b";
 var w = "Title_1dcff219",
   I = "Title_wrapper_5727057f";
-function O({ children: e, className: a, ...i }) {
+function O({ children: e, className: s, ...i }) {
   return (0, o.jsx)("div", {
     ...i,
-    className: s(w, a),
+    className: a(w, s),
     children: (0, o.jsx)("div", { className: I, children: e }),
   });
 }
 ((O.Info = ({ size: e, ...a }) => (0, o.jsx)(N, { size: { width: 24, height: 24 }, ...a })),
-  (O.Highlight = function ({ text: e, color: a, highlight: i, className: n }) {
+  (O.Highlight = function ({ text: e, color: s, highlight: i, className: n }) {
     return (0, o.jsx)("div", {
-      className: s(f, i && v, n),
-      style: { "--guaranteed-highlight-color": a },
+      className: a(f, i && v, n),
+      style: { "--guaranteed-highlight-color": s },
       children: e,
     });
   }));
-var M = {
+var p = {
   images: { guaranteedIconS: "common.shield.shieldS", guaranteedIconM: "common.shield.shieldM" },
   videos: { guaranteedGlowS: "common.shield.glowS", guaranteedGlowM: "common.shield.glowM" },
 };
-function p({ counts: e, size: a = m.small, eventName: s, className: i }) {
+function M({ counts: e, size: a = m.small, eventName: s, className: i }) {
   const n = (function (e, a) {
-      const { images: s, videos: i } = r(M, e);
+      const { images: s, videos: i } = r(p, e);
       switch (a) {
         case m.small:
           return { icons: { default: s.guaranteedIconS }, videos: { glow: i.guaranteedGlowS } };
@@ -150,7 +150,7 @@ function p({ counts: e, size: a = m.small, eventName: s, className: i }) {
           return { icons: { default: s.guaranteedIconM }, videos: { glow: i.guaranteedGlowM } };
       }
     })(s, a),
-    { guaranteed: t } = h(s);
+    { guaranteed: t } = g(s);
   return (0, o.jsx)(u, {
     className: i,
     highlight: { enabled: e <= t.accent, ...t.highlight },
@@ -159,4 +159,4 @@ function p({ counts: e, size: a = m.small, eventName: s, className: i }) {
     assets: n,
   });
 }
-export { h as a, m as i, O as n, N as r, p as t };
+export { g as a, m as i, O as n, N as r, M as t };

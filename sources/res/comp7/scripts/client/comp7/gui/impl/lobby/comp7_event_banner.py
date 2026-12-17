@@ -38,6 +38,10 @@ class Comp7EventBanner(Comp7CoreEventBanner):
     def borderColor(self):
         return b'#65DEFF'
 
+    @property
+    def isVideoWithBlending(self):
+        return True
+
     @staticmethod
     @dependency.replace_none_kwargs(modeCtrl=IComp7Controller)
     def isEntryPointAvailable(modeCtrl=None):

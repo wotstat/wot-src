@@ -55,6 +55,12 @@ msgstr "When researched, increases all {EDCB9E_Start}healing effects{EDCB9E_End}
 msgid "booster/booster_heal/name"
 msgstr "Healing Effects"
 
+msgid "booster/booster_obelisk_power/description"
+msgstr "Enhances the {EDCB9E_Start}effects of all Obelisks you destroy{EDCB9E_End} by {EDCB9E_Start}%(obelisk_shield_duration_add_percent)s%%{EDCB9E_End} for your whole team."
+
+msgid "booster/booster_obelisk_power/name"
+msgstr "Obelisk Overload"
+
 msgid "booster/booster_obelisk_translated_damage/description"
 msgstr "When researched, increases the amount of {EDCB9E_Start}damage transmitted from Obelisks{EDCB9E_End} to enemy vehicles by {EDCB9E_Start}%(obelisk_translated_damage_add_percent)s%%{EDCB9E_End}."
 
@@ -68,7 +74,7 @@ msgid "booster/booster_pick_up_radius/name"
 msgstr "Mirium Pickup Radius"
 
 msgid "booster/booster_pick_up_souls/description"
-msgstr "When researched, increases the {EDCB9E_Start}amount of Mirium collected{EDCB9E_End} from destroyed vehicles by {EDCB9E_Start}%(pick_up_souls_add_percent)s%%{EDCB9E_End}."
+msgstr "When researched, increases the {EDCB9E_Start}amount of Mirium collected{EDCB9E_End} from destroyed vehicles and other sources by {EDCB9E_Start}%(pick_up_souls_add_percent)s%%{EDCB9E_End}."
 
 msgid "booster/booster_pick_up_souls/name"
 msgstr "Mirium Collection"
@@ -90,6 +96,12 @@ msgstr "When researched, increases the {EDCB9E_Start}vehicle’s maximum Mirium 
 
 msgid "booster/booster_souls_capacity/name"
 msgstr "Mirium Capacity"
+
+msgid "booster/booster_stronger_aoe/description"
+msgstr "Enhances the {EDCB9E_Start}effect of Energy Shot, Stun Shot, and Vampiric Shot{EDCB9E_End} based on the number of enemies caught in their radius: {EDCB9E_Start}%(aoe_energy_power_add_percent)s%%{EDCB9E_End} for each affected enemy after the first, up to {EDCB9E_Start}%(aoe_energy_power_max)s%%{EDCB9E_End}."
+
+msgid "booster/booster_stronger_aoe/name"
+msgstr "Resonance Mastery"
 
 msgid "bundle/name/bundleEventPack"
 msgstr "DEFENDER BUNDLE"
@@ -115,11 +127,8 @@ msgstr "BACK"
 msgid "common/close"
 msgstr "CLOSE"
 
-msgid "common/modifierInline"
-msgstr "x{value}"
-
 msgid "common/modifierInlineTimes"
-msgstr "×{value}"
+msgstr "×{{value}}"
 
 msgid "common/progress"
 msgstr "{value} / {maxValue}"
@@ -161,10 +170,10 @@ msgid "difficult/tooltip/description/level1"
 msgstr "Enemies have lower durability and weaker armor. Standard amount of data per battle."
 
 msgid "difficult/tooltip/description/level2"
-msgstr "Enemies have stronger armor. Data per battle is increased by {{modifier}}."
+msgstr "Enemies are tougher, more mobile, and hit harder. Data per battle is increased by {{modifier}}."
 
 msgid "difficult/tooltip/description/level3"
-msgstr "There are more enemies with stronger armor. Data per battle is increased by {{modifier}}."
+msgstr "Face even more powerful enemies who will punish every mistake. Data per battle is increased by {{modifier}}."
 
 msgid "difficult/tooltip/description/reward"
 msgstr "Rewards for destroying the last wave for the first time:"
@@ -205,14 +214,29 @@ msgstr "ADVANCED"
 msgid "difficult/uppercase/level_3"
 msgstr "BRUTAL"
 
-msgid "difficultyWindow/description/level_2"
-msgstr "Enemies have stronger armor. More credits and ×{{modifier}} data per battle."
+msgid "difficultyWindow/communication/description"
+msgstr "Platoon coordination and voice chat are the key to victory"
 
-msgid "difficultyWindow/description/level_3"
-msgstr "More enemies with stronger armor. More credits and ×{{modifier}} data per battle."
+msgid "difficultyWindow/communication/name"
+msgstr "Teamwork"
 
-msgid "difficultyWindow/description/level_4"
-msgstr "Battle and defeat waves of enemies, and show your prowess by reaching the top of the Leaderboard. Unique rewards and much more await you."
+msgid "difficultyWindow/dataAdvanced/description"
+msgstr "Earn ×{{modifier}} data for the increased difficulty"
+
+msgid "difficultyWindow/dataAdvanced/name"
+msgstr "More Data"
+
+msgid "difficultyWindow/dataBrutal/description"
+msgstr "Earn ×{{modifier}} data for the overwhelming difficulty"
+
+msgid "difficultyWindow/dataBrutal/name"
+msgstr "Maximum Data"
+
+msgid "difficultyWindow/formidable/description"
+msgstr "Face even more powerful enemies who will punish every mistake"
+
+msgid "difficultyWindow/formidable/name"
+msgstr "Formidable Enemies"
 
 msgid "difficultyWindow/header/level_2"
 msgstr "ADVANCED DIFFICULTY LEVEL"
@@ -220,20 +244,17 @@ msgstr "ADVANCED DIFFICULTY LEVEL"
 msgid "difficultyWindow/header/level_3"
 msgstr "BRUTAL DIFFICULTY LEVEL"
 
-msgid "difficultyWindow/header/level_4"
-msgstr "LAST STAND MODE"
+msgid "difficultyWindow/rewards/description"
+msgstr "Complete Brutal difficulty to earn a special reward"
 
-msgid "difficultyWindow/headerShort/level_2"
-msgstr "ADVANCED"
+msgid "difficultyWindow/rewards/name"
+msgstr "Recognition"
 
-msgid "difficultyWindow/headerShort/level_3"
-msgstr "BRUTAL"
+msgid "difficultyWindow/stronger/description"
+msgstr "Enemies are tougher, more mobile, and hit harder"
 
-msgid "difficultyWindow/headerShort/level_4"
-msgstr "'LAST STAND'"
-
-msgid "difficultyWindow/rewards"
-msgstr "Rewards for completion:"
+msgid "difficultyWindow/stronger/name"
+msgstr "Stronger Enemies"
 
 msgid "difficultyWindow/title"
 msgstr "AVAILABLE"
@@ -245,7 +266,7 @@ msgid "hangar/narration"
 msgstr "Story"
 
 msgid "hangar/tooltip/about"
-msgstr "Learn more about the Last Stand: Terra Nord event."
+msgstr "Learn more about the Last Stand: Resonance event."
 
 msgid "hangar/tooltip/narration"
 msgstr "Learn more about the event story."
@@ -320,28 +341,28 @@ msgid "narration/actions/voiceover"
 msgstr "Voiceover"
 
 msgid "narration/narrationText/ls_narration_1"
-msgstr "{{@ class $highlightText}}TOP SECRET{{/}}{{titleParagraph}}{{@ class $highlightText}}SECTOR: N-07 (\"Aurora\" Perimeter){{/}}{{pargraphStart}}Our prediction was correct. Station observers recorded the anomaly's approach 11 days prior to the event. For the first time, we saw it coming.{{pargraphStart}}During the calm before the storm, production of ATLAS complexes was standardized. New modules are assembled faster and calibrated more precisely. We carried out training, ran through formations, and prepared back-up squads. Full alert.{{pargraphStart}}But the anomaly had its own plans.{{pargraphStart}}The Funnel didn't open in the predicted sector. It appeared here, in a remote northern region, far from the deployed infrastructure. It's not clear why this location was chosen. Nothing in the models had indicated this area. Emergency redeployment was initiated immediately, but the terrain and distance aren't in our favor. Some vehicles and squads will arrive late.{{pargraphStart}}Every ATLAS complex we managed to deliver is now indispensable.{{pargraphStart}}This time, we were ready for combat. But for combat in a different location.{{pargraphStart}}SIGNATURE: CURATOR (PROJECT M)"
+msgstr "Alright, recording...{{pargraphStart}}{{@ class $highlightText}}Curator, Project M. Entry twenty-six. Field notes. Unofficial.{{/}}{{pargraphStart}}Damn, I can barely feel my fingers. I’ll try to keep this short.{{pargraphStart}}When the Funnel closed over Nordskar, seismic stations picked up identical signals at several other locations around the world. We don’t have enough sensors out there to say exactly what they were. The Commission called it “equipment malfunction.” I don’t buy that. That’s why I’m here. I needed to see it for myself.{{pargraphStart}}There are no traces of the Funnel. The snow’s completely untouched. No cracks, no shards of crystal. I’m waiting for the equipment to finish calibrating, then I’ll take some readings and see if there’s anything left of those fluctuations.{{pargraphStart}}Although…there’s that smell. That same smell that always lingers at a rift site. It’s heavy, almost sticky. Like fresh asphalt, but with a hint of raw fuel oil.{{pargraphStart}}The instruments are calibrated. Turning them on now.{{pargraphStart}}Huh. I expected the fluctuations to be fading, but— {{pargraphStart}}No. They’re getting stronger. Really fast.{{pargraphStart}}That can’t just— {{titleParagraph}}My God… {{pargraphStart}}No. No, no, no. That’s impossible.{{pargraphStart}}Curator speaking. I’m in Sector Imir. Send in an operational force and ATLAS immediately. I repeat, immed—"
 
 msgid "narration/narrationText/ls_narration_2"
-msgstr "{{@ class $highlightText}}Analytical Memo 27/C \"INVASION LOCATION SELECTION\"{{/}}{{titleParagraph}}For internal use. \"Restricted Access\" stamp.{{pargraphStart}}I ask a question I'm obliged to answer, but can't: Why here?{{pargraphStart}}This region has no strategic value for the Funnel. There's nothing here. No infrastructure, no settlements. Only a non-operational military base on the island. Echo tanks can't cross the sea. So why capture a location they can't attack from? {{pargraphStart}}I requested the region's full operational history. The reply was heavily redacted. Whole sections had been blanked out. A second request was sent back with the note \"access restricted by the authority of {{@ class $highlightSecondaryText}}[DATA REMOVED]{{/}}.\" I, the head of the research department, whose recommendations determine this sector's defense strategy, am being denied information about this territory!{{pargraphStart}}Here's what I can deduce from field data: the Funnel's behavior doesn't correspond to what we observed in sector R-22. New types of echo tanks that we haven't encountered before have appeared. They correspond in function to our long-range tank destroyers and are extremely effective on this kind of terrain. The opponent has learned from our tactics and taken countermeasures. Now it's our turn to adapt.{{pargraphStart}}It might be that it needs this place. Or maybe what's underneath it.{{pargraphStart}}I don't know. And it worries me that somebody knows, but won't say.{{pargraphStart}}SIGNATURE: CURATOR (PROJECT M)"
+msgstr "{{@ class $highlightText}}Curator, Project M. Entry twenty-seven. Unofficial.{{/}}{{pargraphStart}}I’m alive. Field headquarters is up, and the first waves have been repelled. The guys got here surprisingly fast. They'd just been pulled for a drill, and then my message came through an hour later. That happy coincidence saved my life.{{pargraphStart}}The units came in new vehicles, too. New combat upgrades, based on what we learned fighting at Nordskar. They're testing it all out now, trying to figure out what gear and tactics work best together.{{pargraphStart}}But still...{{pargraphStart}}How did this happen? Why did it open now? And why are the Funnels at Nordskar and inside the Siegfried Perimeter opening up again at the same time? Are they connected?{{pargraphStart}}There were no traces of fighting here. No tracks through the snow, no wreckages. Nothing. So there were no echo tanks. Then what happened? Did the Funnel open to carry out some sort of recon? Or...{{pargraphStart}}What if it's true? I turned my instruments on right at the point of residual phase tension and calibrated them there. There are models that say a pinpoint detection effect in a place like this could act as a fuze. A kind of anchor for a breakthrough to form around.{{pargraphStart}}I wrote reviews of those models. We didn’t think it was possible. At least, back then we didn't have the knowledge or the data to prove otherwise.{{pargraphStart}}Yesterday, I requested data on every location with the same signature recorded at the same time as Nordskar. I figured I'd get the usual runaround. A few redacted documents, maybe. In a week or later.{{pargraphStart}}I got the response today.{{pargraphStart}}It wasn’t a rejection. Quite the opposite. They sent a whole box full of documents."
 
 msgid "narration/narrationText/ls_narration_3"
-msgstr "{{@ class $highlightText}}CURATOR'S PERSONAL RECORD{{/}}{{pargraphStart}}I've reviewed my own hypotheses. All three.{{pargraphStart}}  1. The anomaly seeks to destroy us. {{pargraphStart}}  2. The anomaly is experimenting. It researches our tactics, studies our response, adjusts, and learns.{{pargraphStart}}  3. The anomaly is training. Each wave is a drill of its new tactics; each battle is training in field conditions.{{pargraphStart}}All three hypotheses share the assumption that we are the target of this invasion.{{pargraphStart}}But what if we aren't?{{pargraphStart}}What if the anomaly is doing something else, and we're simply standing in its way? Like an ant nest flooded while a road's being built. The builder doesn't wage war with the ants. It simply doesn't notice them.{{pargraphStart}}You can stop an enemy who wants to destroy you. You can negotiate with them. But you can't scare something that doesn't acknowledge your existence; you can't outsmart it. It can't be stopped. Because you were never part of its calculations.{{pargraphStart}}I think we've been asking the wrong question. We shouldn't be asking why it's attacking us, but whether it notices us at all.{{pargraphStart}}SIGNATURE: CURATOR (PROJECT M)"
+msgstr "{{@ class $highlightText}}Curator, Project M. Entry twenty-eight. Unofficial.{{/}}{{pargraphStart}}Perimeter defense is going according to plan. Casualties are...within acceptable limits. Still, there's room for improvement. I need to make sure command understands: when Funnel activity peaks, only send in platoons that know how to work together. Without teamwork and clear coordination, their chances of making it back are pretty much zero.{{pargraphStart}}I'm still going through the documents they sent. They’re top secret, but somehow nothing's redacted. Every location with a similar signature had some kind of routine weapons tests going on. A new artillery system, a new explosive. Nothing about Mirium or nuclear testing, though—things that could’ve woken up the \"dormant\" Mirium deep underground.{{pargraphStart}}The dates line up and the signatures match. It all fits.{{pargraphStart}}So...I was wrong.{{pargraphStart}}Wait.{{pargraphStart}}This consignment note says: \"...compensation for negative carrier mass during shielding.\" What? Regular artillery equipment doesn't have negative mass. Nothing on Earth has negative mass, except...{{pargraphStart}}Did they really think I wouldn't catch that? Or did they just assume I wouldn't have time to go through all of this?{{pargraphStart}}There has to be something else in these documents.{{pargraphStart}}Damn, new wave. I'll come back to this later."
 
 msgid "narration/narrationText/ls_narration_4"
-msgstr "{{@ class $highlightText}}FINAL REPORT{{/}}{{titleParagraph}}{{@ class $highlightText}}STATUS: DECLASSIFIED (PARTLY){{/}}{{pargraphStart}}At 03:47, the Funnel collapsed. The anomaly's activity stopped. The sector is clear.{{pargraphStart}}In the final seconds before the collapse, ATLAS meters registered an energy surge that exceeded all previously recorded values. The crews observed a short-lived physical manifestation in the center of the anomaly, which lasted no longer than 12 seconds. After that, the Funnel closed. {{pargraphStart}}Official statement: The incident is over. The territory has been successfully defended. The quarantine has been lifted from the sector.{{pargraphStart}}{{@ class $highlightText}}CURATOR'S PERSONAL NOTE (Only for special reserves){{/}}{{pargraphStart}}We didn't win. It finished.{{pargraphStart}}This wasn't an invasion. It was a cover. A protective perimeter around what manifested in the Funnel's center seconds before its collapse.{{pargraphStart}}Dozens of Obelisks appeared simultaneously. We still don't know what they were doing. ATLAS recorded all the parameters, but it will take time to interpret them. We know one thing with near certainty: the anomaly completed some kind of process.{{pargraphStart}}Whatever it was doing, we need to prepare for the next attack. We have enough data now. Our engineers are already going through the recordings, and, to be honest, I've never seen them so excited. They think we can seriously strengthen our vehicles. We need to do so before the Funnel returns. {{pargraphStart}}I can't stop thinking about one thing: if this happened here and lasted such a short time, how many times has it happened before? In places where there was no ATLAS, no one to see it happening...{{pargraphStart}}SIGNATURE: CURATOR (PROJECT M)"
+msgstr "{{@ class $highlightText}}Curator, Project M. Entry thirty. Unofficial.{{/}}{{pargraphStart}}There's no doubt about it: someone was studying the Funnel before I ever got involved. Not as some anomaly to contain. Rather, as an object to control. I don't know who, or for how long. But I'm sure of one thing: whatever happened inside the Siegfried Perimeter wasn't first contact. We're dealing with the consequences. Someone lost control of the experiment, and that’s when they brought me in. The Project M curator. Someone who's spent years studying Mirium. My job was to hold the line and clean up after THEIR mistake.{{pargraphStart}}But does the Funnel even know someone's trying to use it?{{pargraphStart}}And there's something else. I’m not sure that all the Funnels were the result of their experiment. What if one got away from them and now it’s opening on its own? What if someone started something they can't control anymore...and now they're just trying to cover it all up?{{pargraphStart}}I've got enough evidence to open an internal investigation. I just need to put everything together and—{{pargraphStart}}What's going on? Who are you? Who let you in?{{pargraphStart}}{{@ class $highlightText}}Internal Security Note:{{/}} Recording seized from the detainee's terminal. Author suspended indefinitely. Reason: {{@ class $highlightSecondaryText}}DATA REDACTED{{/}}."
 
 msgid "narration/narrationTitle/ls_artefact_1"
-msgstr "{{number}}. We Were Ready"
+msgstr "{{number}}. Sector Imir"
 
 msgid "narration/narrationTitle/ls_artefact_2"
-msgstr "{{number}}. Why Here?"
+msgstr "{{number}}. Phase Tension"
 
 msgid "narration/narrationTitle/ls_artefact_3"
-msgstr "{{number}}. The Wrong Question"
+msgstr "{{number}}. Negative Mass"
 
 msgid "narration/narrationTitle/ls_artefact_4"
-msgstr "{{number}}. It finished"
+msgstr "{{number}}. Someone Else's Mistake"
 
 msgid "narration/tooltips/disabledNextEpisode_1"
 msgstr "Complete the Regular difficulty level to proceed to the next Story part."
@@ -371,7 +392,7 @@ msgid "promoWindow/header"
 msgstr "PLAY LAST STAND"
 
 msgid "promoWindow/subheader"
-msgstr "Explore a new chapter of the Last Stand PvE game mode from {dateRange}.\nEarn a set of themed {cream_open}3D attachments{cream_close}, Experimental Equipment, and more exclusive rewards."
+msgstr "Explore a new chapter of the Last Stand PvE game mode in Tier IX vehicles from {dateRange}!\nEarn a set of themed {cream_open}3D attachments{cream_close}, Experimental Equipment, and more exclusive rewards."
 
 msgid "questCard/allCompleted"
 msgstr "All daily missions completed"
@@ -434,7 +455,7 @@ msgid "squad/goToAnother/submit"
 msgstr "Leave"
 
 msgid "squad/goToAnother/title"
-msgstr "Leave the Last Stand: Terra Nord event?"
+msgstr "Leave the Last Stand event?"
 
 msgid "squad/leave/cancel"
 msgstr "Cancel"
@@ -446,7 +467,7 @@ msgid "squad/leave/disabledEvent/submit"
 msgstr "Affirmative!"
 
 msgid "squad/leave/disabledEvent/title"
-msgstr "The Last Stand: Terra Nord event has ended"
+msgstr "The Last Stand: Resonance event has ended"
 
 msgid "squad/leave/message"
 msgstr "The Platoon will be dismissed."
@@ -455,7 +476,7 @@ msgid "squad/leave/submit"
 msgstr "Leave"
 
 msgid "squad/leave/title"
-msgstr "Leave the Last Stand: Terra Nord Platoon?"
+msgstr "Leave the Last Stand Platoon?"
 
 msgid "squad/leaveDisabled/cancel"
 msgstr "Continue"
@@ -486,3 +507,24 @@ msgstr "ALL REWARDS RECEIVED"
 
 msgid "stageReward/stageFinal/subheader"
 msgstr "Last Stand: Final Stage completed"
+
+msgid "welcomeScreen/description/block_1"
+msgstr "The enemy is getting stronger, so now you will face off against them in tougher Tier IX vehicles."
+
+msgid "welcomeScreen/description/block_2"
+msgstr "Battles now take place on three maps: Siegfried Line, Nordskar, and the newly added Klondike."
+
+msgid "welcomeScreen/description/block_3"
+msgstr "You can now change your vehicle choice during the pre-battle countdown, allowing you to select a different vehicle better suited to the map and your team's setup."
+
+msgid "welcomeScreen/header/block_1"
+msgstr "Tier IX Vehicles"
+
+msgid "welcomeScreen/header/block_2"
+msgstr "More Locations"
+
+msgid "welcomeScreen/header/block_3"
+msgstr "Tactical Vehicle Selection"
+
+msgid "welcomeScreen/title"
+msgstr "BRIEFING"

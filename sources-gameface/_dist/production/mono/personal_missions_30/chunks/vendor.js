@@ -1,14 +1,14 @@
 import { r as t, t as e } from "./rolldown-runtime.js";
-import { Mt as n, Nt as r, Pt as i, cn as o, kt as a, sn as s } from "./lib.js";
-var c = t(o());
+import { Ft as n, It as r, Pt as i, jt as o, ln as a, un as s } from "./lib.js";
+var c = t(s());
 if (!c.useState) throw new Error("mobx-react-lite requires React with Hooks support");
-if (!i) throw new Error("mobx-react-lite@3 requires mobx at least version 6 to be available");
-var u = t(s());
+if (!r) throw new Error("mobx-react-lite@3 requires mobx at least version 6 to be available");
+var u = t(a());
 function f(t) {
   t();
 }
 function h(t) {
-  return r(t);
+  return n(t);
 }
 var l,
   d,
@@ -88,7 +88,7 @@ var l,
     (null === (e = t.reaction) || void 0 === e || e.dispose(), (t.reaction = null));
   }),
   y = e((t) => {
-    var e = o();
+    var e = s();
     var n =
         "function" == typeof Object.is
           ? Object.is
@@ -97,8 +97,8 @@ var l,
             },
       r = e.useState,
       i = e.useEffect,
-      a = e.useLayoutEffect,
-      s = e.useDebugValue;
+      o = e.useLayoutEffect,
+      a = e.useDebugValue;
     function c(t) {
       var e = t.getSnapshot;
       t = t.value;
@@ -118,11 +118,11 @@ var l,
           }
         : function (t, e) {
             var n = e(),
-              o = r({ inst: { value: n, getSnapshot: e } }),
-              u = o[0].inst,
-              f = o[1];
+              s = r({ inst: { value: n, getSnapshot: e } }),
+              u = s[0].inst,
+              f = s[1];
             return (
-              a(
+              o(
                 function () {
                   ((u.value = n), (u.getSnapshot = e), c(u) && f({ inst: u }));
                 },
@@ -139,7 +139,7 @@ var l,
                 },
                 [t],
               ),
-              s(n),
+              a(n),
               n
             );
           };
@@ -149,7 +149,7 @@ var l,
     e.exports = y();
   })();
 function m(t) {
-  t.reaction = new a("observer".concat(t.name), function () {
+  t.reaction = new o("observer".concat(t.name), function () {
     var e;
     ((t.stateVersion = Symbol()), null === (e = t.onStoreChange) || void 0 === e || e.call(t));
   });
@@ -257,7 +257,7 @@ function E(t, e) {
 var O,
   T,
   N = { $$typeof: !0, render: !0, compare: !0, type: !0, displayName: !0 };
-((T = u.unstable_batchedUpdates) || (T = f), n({ reactionScheduler: T }));
+((T = u.unstable_batchedUpdates) || (T = f), i({ reactionScheduler: T }));
 O = p.finalizeAllImmediately;
 var P = function () {
   return (
@@ -328,7 +328,7 @@ var D = {},
 function A(t) {
   return Object.keys(t);
 }
-function L(t, e, n) {
+function I(t, e, n) {
   void 0 === n && (n = ".");
   var r = z(t, n),
     i = z(e, n);
@@ -337,10 +337,10 @@ function L(t, e, n) {
     : nt(r)
       ? r in i
       : A(r).every(function (t) {
-          return t in i && L(r[t], i[t]);
+          return t in i && I(r[t], i[t]);
         });
 }
-function I(t) {
+function L(t) {
   try {
     return nt(t) || "number" == typeof t ? "".concat(t) : t.type;
   } catch (e) {
@@ -362,19 +362,19 @@ function z(t, e) {
     "_event" in n
     ? t.value
     : tt(t)
-      ? $(t)
+      ? F(t)
       : "string" != typeof t
         ? t
-        : $(M(t, e));
+        : F(M(t, e));
   var n;
 }
-function $(t) {
+function F(t) {
   if (1 === t.length) return t[0];
   for (var e = {}, n = e, r = 0; r < t.length - 1; r++)
     r === t.length - 2 ? (n[t[r]] = t[r + 1]) : ((n[t[r]] = {}), (n = n[t[r]]));
   return e;
 }
-function F(t, e) {
+function $(t, e) {
   for (var n = {}, r = A(t), i = 0; i < r.length; i++) {
     var o = r[i];
     n[o] = e(t[o], o, t, i);
@@ -496,7 +496,7 @@ function K(t, e) {
   return [o, a];
 }
 function Q(t, e) {
-  return F(t.states, function (t, n) {
+  return $(t.states, function (t, n) {
     if (t) {
       var r = (nt(e) ? void 0 : e[n]) || (t ? t.current : void 0);
       if (r) return { current: r, states: Q(t, r) };
@@ -676,13 +676,13 @@ function At(t, e) {
     type: gt,
     event: et(t) ? t : ct(t),
     delay: e ? e.delay : void 0,
-    id: e && void 0 !== e.id ? e.id : et(t) ? t.name : I(t),
+    id: e && void 0 !== e.id ? e.id : et(t) ? t.name : L(t),
   };
 }
-var Lt = function (t) {
+var It = function (t) {
   return { type: wt, assignment: t };
 };
-function It(t, e) {
+function Lt(t, e) {
   var n = "".concat(it.DoneState, ".").concat(t),
     r = {
       type: n,
@@ -715,7 +715,7 @@ function zt(t, e) {
     };
   return r;
 }
-function $t(t, e, n, r, i, o) {
+function Ft(t, e, n, r, i, o) {
   void 0 === o && (o = !1);
   var a = V(
       o
@@ -768,13 +768,13 @@ function $t(t, e, n, r, i, o) {
                     : i.actions)
               )
                 return [];
-              var s = V($t(t, e, u, r, Ct(X(h), t.options.actions), o), 2),
+              var s = V(Ft(t, e, u, r, Ct(X(h), t.options.actions), o), 2),
                 c = s[0];
               return ((u = s[1]), null == f || f.push(u), c);
             case Pt:
               var h;
               if (!(h = n.get(u, r.data))) return [];
-              var l = V($t(t, e, u, r, Ct(X(h), t.options.actions), o), 2),
+              var l = V(Ft(t, e, u, r, Ct(X(h), t.options.actions), o), 2),
                 d = l[0];
               return ((u = l[1]), null == f || f.push(u), d);
             case pt:
@@ -808,7 +808,7 @@ function $t(t, e, n, r, i, o) {
     u,
   ];
 }
-var Ft = function (t) {
+var $t = function (t) {
   return "atomic" === t.type || "final" === t.type;
 };
 function Bt(t) {
@@ -818,7 +818,7 @@ function Bt(t) {
 }
 function Jt(t) {
   var e = [t];
-  return Ft(t) ? e : e.concat(q(Bt(t).map(Jt)));
+  return $t(t) ? e : e.concat(q(Bt(t).map(Jt)));
 }
 function Ut(t, e) {
   var n,
@@ -911,7 +911,7 @@ function qt(t, e) {
   if ("compound" === t.type) {
     var r = n[0];
     if (!r) return {};
-    if (Ft(r)) return r.key;
+    if ($t(r)) return r.key;
   }
   var i = {};
   return (
@@ -1134,7 +1134,7 @@ var Wt = (function () {
         );
       }),
       (t.prototype.matches = function (t) {
-        return L(t, this.value);
+        return I(t, this.value);
       }),
       (t.prototype.hasTag = function (t) {
         return this.tags.has(t);
@@ -1270,7 +1270,7 @@ var oe = "",
         (this.description = this.config.description),
         (this.initial = this.config.initial),
         (this.states = this.config.states
-          ? F(this.config.states, function (e, n) {
+          ? $(this.config.states, function (e, n) {
               var r,
                 i = new t(e, { _parent: o, _key: n });
               return (Object.assign(o.idMap, P((((r = {})[i.id] = i), r), i.idMap)), i);
@@ -1390,7 +1390,7 @@ var oe = "",
             type: this.type,
             initial: this.initial,
             history: this.history,
-            states: F(this.states, function (t) {
+            states: $(this.states, function (t) {
               return t.definition;
             }),
             on: this.on,
@@ -1514,7 +1514,7 @@ var oe = "",
         );
       }),
       (t.prototype.handles = function (t) {
-        var e = I(t);
+        var e = L(t);
         return this.events.includes(e);
       }),
       (t.prototype.resolveState = function (t) {
@@ -1625,7 +1625,7 @@ var oe = "",
                 !d ||
                 (nt(d) && ce(d)
                   ? t.matches(z(this.getStateNodeById(d).path, this.delimiter))
-                  : L(z(d, this.delimiter), J(this.path.slice(0, -2))(t.value))),
+                  : I(z(d, this.delimiter), J(this.path.slice(0, -2))(t.value))),
               y = !1;
             try {
               y = !l || ht(this.machine, l, v, e, t);
@@ -1740,14 +1740,14 @@ var oe = "",
             if ("final" !== r.type) return i;
             var o = r.parent;
             if (!o.parent) return i;
-            i.push(It(r.id, r.doneData), It(o.id, r.doneData ? G(r.doneData, e, n) : void 0));
+            i.push(Lt(r.id, r.doneData), Lt(o.id, r.doneData ? G(r.doneData, e, n) : void 0));
             var a = o.parent;
             return (
               "parallel" === a.type &&
                 Bt(a).every(function (e) {
                   return Yt(t.configuration, e);
                 }) &&
-                i.push(It(a.id)),
+                i.push(Lt(a.id)),
               i
             );
           }),
@@ -1812,7 +1812,7 @@ var oe = "",
           o = ut(e);
         if (t instanceof Wt) r = void 0 === n ? t : this.resolveState(Wt.from(t, n));
         else {
-          var a = nt(t) ? this.resolve($(this.getResolvedPath(t))) : this.resolve(t),
+          var a = nt(t) ? this.resolve(F(this.getResolvedPath(t))) : this.resolve(t),
             s = null != n ? n : this.machine.context;
           r = this.resolveState(Wt.from(a, s));
         }
@@ -1884,7 +1884,7 @@ var oe = "",
         }
         var g,
           m,
-          b = V($t(this, e, h, n, l, this.machine.config.preserveActionOrder), 2),
+          b = V(Ft(this, e, h, n, l, this.machine.config.preserveActionOrder), 2),
           w = b[0],
           S = b[1],
           x = V(
@@ -1948,15 +1948,15 @@ var oe = "",
         var A = j;
         if (!N)
           for (R && (A = this.resolveRaisedTransition(A, { type: bt }, n)); _.length;) {
-            var L = _.shift();
-            A = this.resolveRaisedTransition(A, L._event, n);
+            var I = _.shift();
+            A = this.resolveRaisedTransition(A, I._event, n);
           }
-        var I =
+        var L =
           A.changed ||
           (D
             ? !!A.actions.length || C || typeof D.value != typeof A.value || !Qt(A.value, D.value)
             : void 0);
-        return ((A.changed = I), (A.history = D), (A.tags = Kt(A.configuration)), A);
+        return ((A.changed = L), (A.history = D), (A.tags = Kt(A.configuration)), A);
       }),
       (t.prototype.getStateNode = function (t) {
         if (ce(t)) return this.machine.getStateNodeById(t);
@@ -1999,7 +1999,7 @@ var oe = "",
         if (!t) return this.initialStateValue || se;
         switch (this.type) {
           case "parallel":
-            return F(this.initialStateValue, function (e, r) {
+            return $(this.initialStateValue, function (e, r) {
               return e ? n.getStateNode(r).resolve(t[r] || e) : se;
             });
           case "compound":
@@ -2010,7 +2010,7 @@ var oe = "",
                 : t;
             }
             return A(t).length
-              ? F(t, function (t, e) {
+              ? $(t, function (t, e) {
                   return t ? n.getStateNode(e).resolve(t) : se;
                 })
               : this.initialStateValue || {};
@@ -2045,7 +2045,7 @@ var oe = "",
               throw new Error(
                 "Initial state '".concat(this.initial, "' not found on '").concat(this.key, "'"),
               );
-            e = Ft(this.states[this.initial])
+            e = $t(this.states[this.initial])
               ? this.initial
               : (((t = {})[this.initial] = this.states[this.initial].initialStateValue), t);
           } else e = {};
@@ -2090,7 +2090,7 @@ var oe = "",
             var e = this.config;
             t =
               nt(e.target) && ce(e.target)
-                ? $(this.machine.getStateNodeById(e.target).path.slice(this.path.length - 1))
+                ? F(this.machine.getStateNodeById(e.target).path.slice(this.path.length - 1))
                 : e.target;
           }
           return t;
@@ -2107,7 +2107,7 @@ var oe = "",
       Object.defineProperty(t.prototype, "initialStateNodes", {
         get: function () {
           var t = this;
-          return Ft(this)
+          return $t(this)
             ? [this]
             : "compound" !== this.type || this.initial
               ? q(
@@ -2343,7 +2343,7 @@ var oe = "",
           }
         else n = [];
         var u = this.config.always ? ft("", this.config.always) : [],
-          f = this.config.onDone ? ft(String(It(this.id)), this.config.onDone) : [];
+          f = this.config.onDone ? ft(String(Lt(this.id)), this.config.onDone) : [];
         var h = q(
             this.invoke.map(function (t) {
               var e = [];
@@ -3369,7 +3369,7 @@ function Oe(t, e) {
 }
 var Te = c.useLayoutEffect;
 var Ne = e((t) => {
-    var e = o();
+    var e = s();
     var n =
         "function" == typeof Object.is
           ? Object.is
@@ -3378,8 +3378,8 @@ var Ne = e((t) => {
             },
       r = e.useState,
       i = e.useEffect,
-      a = e.useLayoutEffect,
-      s = e.useDebugValue;
+      o = e.useLayoutEffect,
+      a = e.useDebugValue;
     function c(t) {
       var e = t.getSnapshot;
       t = t.value;
@@ -3399,11 +3399,11 @@ var Ne = e((t) => {
           }
         : function (t, e) {
             var n = e(),
-              o = r({ inst: { value: n, getSnapshot: e } }),
-              u = o[0].inst,
-              f = o[1];
+              s = r({ inst: { value: n, getSnapshot: e } }),
+              u = s[0].inst,
+              f = s[1];
             return (
-              a(
+              o(
                 function () {
                   ((u.value = n), (u.getSnapshot = e), c(u) && f({ inst: u }));
                 },
@@ -3420,7 +3420,7 @@ var Ne = e((t) => {
                 },
                 [t],
               ),
-              s(n),
+              a(n),
               n
             );
           };
@@ -3497,4 +3497,4 @@ function De(t, e, n, r) {
     a
   );
 }
-export { E as a, Lt as i, Oe as n, fe as r, De as t };
+export { E as a, It as i, Oe as n, fe as r, De as t };

@@ -395,6 +395,8 @@ class BATTLE_RESULTS(object):
     DETAILS_CALCULATIONS_CRYSTAL_EVENTS = b'#battle_results:details/calculations/crystal/events'
     DETAILS_CALCULATIONS_PETCREDITS_FULLLABEL = b'#battle_results:details/calculations/petCredits/fullLabel'
     DETAILS_CALCULATIONS_PETCREDITS_SIMPLELABEL = b'#battle_results:details/calculations/petCredits/simpleLabel'
+    DETAILS_CALCULATIONS_PETXP_FULLLABEL = b'#battle_results:details/calculations/petXP/fullLabel'
+    DETAILS_CALCULATIONS_PETXP_SIMPLELABEL = b'#battle_results:details/calculations/petXP/simpleLabel'
     TANKSELECTOR_NEXT = b'#battle_results:tankSelector/next'
     VICTORYSCORE = b'#battle_results:victoryScore'
     EXTERMINATIONVICTORY_ALLIES = b'#battle_results:exterminationVictory/allies'
@@ -578,7 +580,9 @@ class BATTLE_RESULTS(object):
      DETAILS_CALCULATIONS_CRYSTAL_TOTAL,
      DETAILS_CALCULATIONS_CRYSTAL_EVENTS,
      DETAILS_CALCULATIONS_PETCREDITS_FULLLABEL,
-     DETAILS_CALCULATIONS_PETCREDITS_SIMPLELABEL)
+     DETAILS_CALCULATIONS_PETCREDITS_SIMPLELABEL,
+     DETAILS_CALCULATIONS_PETXP_FULLLABEL,
+     DETAILS_CALCULATIONS_PETXP_SIMPLELABEL)
     TEAM_STATS_LABELS_ENUM = (
      TEAM_STATS_LABELS_XP,
      TEAM_STATS_LABELS_XPFORATTACK,

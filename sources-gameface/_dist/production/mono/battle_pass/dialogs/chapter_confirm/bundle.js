@@ -1,33 +1,33 @@
-import { r as t } from "../../chunks/rolldown-runtime.js";
+import { r as e } from "../../chunks/rolldown-runtime.js";
 import {
-  Et as e,
-  Kn as s,
-  Pr as a,
-  Rn as i,
-  Tt as n,
-  Yn as r,
-  Zt as o,
-  _n as c,
-  bt as l,
-  ci as d,
-  fn as h,
+  Kn as t,
+  Pr as s,
+  Rn as a,
+  Yn as n,
+  _n as i,
+  ci as r,
+  cn as o,
+  fn as c,
+  in as l,
+  ln as d,
+  on as h,
   pn as p,
-  tn as m,
-  wt as x,
+  rn as m,
+  sn as x,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { h as b } from "../../chunks/vendor.js";
-d();
+r();
 var _ = "ExtraChapterDescription_b9765d9b",
   u = "ExtraChapterDescription_description_6781df64",
   j = "ExtraChapterDescription_warningIcon_be590846",
   C = "ExtraChapterDescription_highlightText_3444159b",
-  g = r(),
+  g = n(),
   f = R.strings.battle_pass.chapterChoice.confirmation,
   N = () =>
     (0, g.jsx)("div", {
       className: _,
-      children: (0, g.jsx)(l, {
+      children: (0, g.jsx)(d, {
         text: f.extraChapterDescription.text(),
         binding: {
           icon: (0, g.jsx)("span", { className: j }),
@@ -39,47 +39,47 @@ var _ = "ExtraChapterDescription_b9765d9b",
         classMix: u,
       }),
     }),
-  [v, A] = c()(
-    ({ observableModel: t }) => ({ root: t.object() }),
-    ({ externalModel: t }) => ({
-      confirm: t.createCallbackNoArgs("onAccept"),
-      close: t.createCallbackNoArgs("onCancel"),
+  [v, A] = i()(
+    ({ observableModel: e }) => ({ root: e.object() }),
+    ({ externalModel: e }) => ({
+      confirm: e.createCallbackNoArgs("onAccept"),
+      close: e.createCallbackNoArgs("onCancel"),
     }),
   ),
   k = "Container_28f8549e",
-  E = "Container_buttons_4ace6ad5",
-  w = "Container_closeButton_1a873580",
-  z = "Container_divider_9b7ebff",
-  S = R.strings.battle_pass.chapterChoice.confirmation,
+  z = "Container_buttons_4ace6ad5",
+  E = "Container_closeButton_1a873580",
+  S = "Container_divider_9b7ebff",
+  w = R.strings.battle_pass.chapterChoice.confirmation,
   D = b(function () {
-    const { model: t, controls: r } = A(),
-      { prevChapter: o } = t.root.get(),
-      c = s(
-        { buttonSize: n.small },
-        { medium: { buttonSize: n.medium }, extraLarge: { buttonSize: n.large } },
+    const { model: e, controls: n } = A(),
+      { prevChapter: i } = e.root.get(),
+      r = t(
+        { buttonSize: h.small },
+        { medium: { buttonSize: h.medium }, extraLarge: { buttonSize: h.large } },
       );
     return (
-      i(a.ESCAPE, r.close),
+      a(s.ESCAPE, n.close),
       (0, g.jsxs)("div", {
         className: k,
         children: [
-          (0, g.jsx)("div", { className: z }),
+          (0, g.jsx)("div", { className: S }),
           (0, g.jsxs)("div", {
-            className: E,
+            className: z,
             children: [
-              (0, g.jsx)(x, {
-                size: c.buttonSize,
-                onClick: r.confirm,
+              (0, g.jsx)(l, {
+                size: r.buttonSize,
+                onClick: n.confirm,
                 "data-test-id": "confirmButton",
-                children: 0 === o ? S.button.submit() : S.button.switch(),
+                children: 0 === i ? w.button.submit() : w.button.switch(),
               }),
-              (0, g.jsx)(x, {
-                size: c.buttonSize,
-                theme: e.secondary,
-                onClick: r.close,
-                className: w,
+              (0, g.jsx)(l, {
+                size: r.buttonSize,
+                theme: x.secondary,
+                onClick: n.close,
+                className: E,
                 "data-test-id": "cancelButton",
-                children: S.button.cancel(),
+                children: w.button.cancel(),
               }),
             ],
           }),
@@ -87,46 +87,46 @@ var _ = "ExtraChapterDescription_b9765d9b",
       })
     );
   }),
-  T = "App_3018b200",
-  P = "App_title_50c7a92f",
+  P = "App_3018b200",
+  T = "App_title_50c7a92f",
   B = "App_subTitle_78a165db",
   y = "App_topRight_6cd3f8f6",
   M = "App_closeBtn_bc1dfeba",
   $ = R.strings.battle_pass.chapterChoice.confirmation,
-  F = (t) => R.strings.battle_pass.chapter.fullName.$num(t),
+  F = (e) => R.strings.battle_pass.chapter.fullName.$num(e),
   I = b(() => {
-    const { model: t, controls: e } = A(),
+    const { model: e, controls: t } = A(),
       {
         prevChapter: s,
         nextChapter: a,
-        isSwitchFromPostProgressionToExtraChapter: i,
-      } = t.root.get(),
-      n = 0 !== s ? "switch" : "select";
+        isSwitchFromPostProgressionToExtraChapter: n,
+      } = e.root.get(),
+      i = 0 !== s ? "switch" : "select";
     return (0, g.jsxs)("div", {
-      className: T,
+      className: P,
       children: [
         (0, g.jsx)("div", {
           className: y,
           children: (0, g.jsx)("div", {
             className: M,
-            children: (0, g.jsx)(o, { onClose: e.close }),
+            children: (0, g.jsx)(o, { onClose: t.close }),
           }),
         }),
         (0, g.jsx)("div", {
-          className: P,
-          children: (0, g.jsx)(l, { text: $.title.$dyn(n), binding: { chName: F(a) } }),
+          className: T,
+          children: (0, g.jsx)(d, { text: $.title.$dyn(i), binding: { chName: F(a) } }),
         }),
-        i
+        n
           ? (0, g.jsx)(N, {})
           : (0, g.jsx)("div", {
               className: B,
-              children: (0, g.jsx)(l, { text: $.description.$dyn(n), binding: { chName: F(s) } }),
+              children: (0, g.jsx)(d, { text: $.description.$dyn(i), binding: { chName: F(s) } }),
             }),
         (0, g.jsx)(D, {}),
       ],
     });
   });
-h(
+c(
   new p()
     .add(m)
     .addWithProps(v, {})

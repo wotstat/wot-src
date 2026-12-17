@@ -1,21 +1,42 @@
 import { r as s } from "../../chunks/rolldown-runtime.js";
-import { A as e, Dn as t, bt as i, qt as n, vt as a, yt as r } from "../../chunks/lib.js";
+import {
+  A as e,
+  Ct as t,
+  Jt as n,
+  On as o,
+  bt as a,
+  un as l,
+  vt as r,
+  xt as i,
+  yt as d,
+} from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
-/* empty css                 */ t();
-var l = "Content_31a760a2",
-  o = "Content_title_1fdee2fe",
-  c = "Content_image_a2b2b7e0",
-  d = "Content_description_5209fcb",
-  m = s(n(), 1),
-  j = R.strings.user_missions.tooltip.hub.shields,
-  h = () =>
-    (0, m.jsxs)("div", {
-      className: l,
+/* empty css                 */ import { n as c, t as m } from "../../chunks/challenge_asset.js";
+o();
+var [h, j] = t()(({ observableModel: s }) => ({ root: s.object() }), l),
+  u = "Content_31a760a2",
+  b = "Content_title_1fdee2fe",
+  g = "Content_image_3849dd0d",
+  _ = "Content_description_5209fcb",
+  p = s(n(), 1),
+  x = R.strings.user_missions.tooltip.hub.shields,
+  f = r(function () {
+    const { model: s } = j(),
+      { challengeID: e } = s.root.get(),
+      t = c(m.shieldTooltip, e);
+    return (0, p.jsxs)("div", {
+      className: u,
       children: [
-        (0, m.jsx)("div", { className: o, children: j.title() }),
-        (0, m.jsx)("div", { className: c }),
-        (0, m.jsx)("div", { className: d, children: j.description() }),
+        (0, p.jsx)("div", { className: b, children: x.title() }),
+        (0, p.jsx)("div", { className: g, style: { backgroundImage: `url(${t})` } }),
+        (0, p.jsx)("div", { className: _, children: x.description() }),
       ],
-    }),
-  _ = () => (0, m.jsx)(e, { children: (0, m.jsx)(e.Decorator, { children: (0, m.jsx)(h, {}) }) });
-r(new i().add(a).render((0, m.jsx)(_, {})));
+    });
+  }),
+  v = () => (0, p.jsx)(e, { children: (0, p.jsx)(e.Decorator, { children: (0, p.jsx)(f, {}) }) });
+a(
+  new i()
+    .add(d)
+    .add(h)
+    .render((0, p.jsx)(v, {})),
+);

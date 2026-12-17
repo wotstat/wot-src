@@ -661,6 +661,234 @@ msgstr "Neon Dash Vehicles"
 msgid "modes/fall_tanks/userName"
 msgstr "Neon Dash"
 
+msgid "modes/hot_n_cold/banner/progression/finish"
+msgstr "All Stages completed"
+
+msgid "modes/hot_n_cold/banner/progression/resettable"
+msgstr "Progression update"
+
+msgid "modes/hot_n_cold/capsUserName"
+msgstr "HOT & COLD"
+
+msgid "modes/hot_n_cold/detailedUserName"
+msgstr "%(subModeName)s"
+
+msgid "modes/hot_n_cold/entryPoint/inProgress/description"
+msgstr "The heat is on!"
+
+msgid "modes/hot_n_cold/entryPoint/intro/description"
+msgstr "Bring the heat!"
+
+msgid "modes/hot_n_cold/entryPoint/tooltip/description"
+msgstr "Turn up the heat in this time-limited game mode for Tier X vehicles. Stay frosty until you take a hit, then blaze your way through enemy lines before you cool off."
+
+msgid "modes/hot_n_cold/entryPoint/tooltip/performance/highRisk/description"
+msgstr "Your computer's performance is insufficient for this mode. You will experience issues with graphics and vehicle movement. Game client crashes are also probable."
+
+msgid "modes/hot_n_cold/entryPoint/tooltip/performance/highRisk/header"
+msgstr "Low Performance"
+
+msgid "modes/hot_n_cold/entryPoint/tooltip/performance/mediumRisk/description"
+msgstr "This mode demands high computer performance. You may experience issues with map loading, graphics, and vehicle movement. In case of insufficient performance, try a lower graphics quality in Settings."
+
+msgid "modes/hot_n_cold/entryPoint/tooltip/performance/mediumRisk/header"
+msgstr "Possible Reduced Performance"
+
+msgid "modes/hot_n_cold/lootbox/fep_epic"
+msgstr "Epic random reward"
+
+msgid "modes/hot_n_cold/lootbox/fep_legendary"
+msgstr "Legendary random reward"
+
+msgid "modes/hot_n_cold/lootbox/fep_ordinary"
+msgstr "Common random reward"
+
+msgid "modes/hot_n_cold/lootbox/fep_rare"
+msgstr "Rare random reward"
+
+msgid "modes/hot_n_cold/lootbox/fep_unusual"
+msgstr "Uncommon random reward"
+
+msgid "modes/hot_n_cold/metaProgressionTooltip/header/active"
+msgstr "Hot & Cold Mission Stage: %(done)s{par_Open}/%(total)s{par_Close}"
+
+msgid "modes/hot_n_cold/metaProgressionTooltip/reward/tip"
+msgstr "Your progress is counted in any Arcade Cabinet submode."
+
+msgid "modes/hot_n_cold/metaProgressionTooltip/subheader"
+msgstr "Hot & Cold Mission"
+
+msgid "modes/hot_n_cold/modeSubSelector/progression/info"
+msgstr "Your progress is counted in any Arcade Cabinet submode."
+
+msgid "modes/hot_n_cold/modeSubSelector/progression/timer"
+msgstr "until a new Hot & Cold mission is available"
+
+msgid "modes/hot_n_cold/mode_selector/battleCondition"
+msgstr "15v15"
+
+msgid "modes/hot_n_cold/mode_selector/description"
+msgstr "Experimental battles with non-standard rules."
+
+msgid "modes/hot_n_cold/mode_selector/levelCondition"
+msgstr "{parSecondary_open}I{parSecondary_close} Tiers&nbsp;%(levels)s"
+
+msgid "modes/hot_n_cold/mode_selector/performance/highRisk/description"
+msgstr "Your computer's performance is insufficient for this mode. You will experience issues with graphics and vehicle movement. Game client crashes are also probable."
+
+msgid "modes/hot_n_cold/mode_selector/performance/highRisk/header"
+msgstr "Low Performance"
+
+msgid "modes/hot_n_cold/mode_selector/performance/highRisk/headerIcon"
+msgstr "%(icon) Low Performance"
+
+msgid "modes/hot_n_cold/mode_selector/performance/mediumRisk/description"
+msgstr "This mode demands high computer performance. You may experience issues with map loading, graphics, and vehicle movement. In case of insufficient performance, try a lower graphics quality in Settings."
+
+msgid "modes/hot_n_cold/mode_selector/performance/mediumRisk/header"
+msgstr "Possible Reduced Performance"
+
+msgid "modes/hot_n_cold/mode_selector/performance/mediumRisk/headerIcon"
+msgstr "%(icon) Possible Reduced Performance"
+
+msgid "modes/hot_n_cold/mode_selector/progression/resettable"
+msgstr "A new Hot & Cold mission is available in:"
+
+msgid "modes/hot_n_cold/notification/finishSubModes/withProgression"
+msgstr "The %(subModeName)s submode has ended. Progression reset."
+
+msgid "modes/hot_n_cold/notification/finishSubModes/withoutProgression"
+msgstr "The %(subModeName)s submode has ended."
+
+msgid "modes/hot_n_cold/notification/newSubModes/withProgression"
+msgstr "New rewards and the %(subModeName)s submode are available."
+
+msgid "modes/hot_n_cold/notification/newSubModes/withoutProgression"
+msgstr "A new submode is available: %(subModeName)s."
+
+msgid "modes/hot_n_cold/notification/switchOffSubModes"
+msgstr "The %(subModeName)s submode is unavailable due to maintenance."
+
+msgid "modes/hot_n_cold/notification/switchOnSubModes"
+msgstr "The %(subModeName)s submode is available again."
+
+msgid "modes/hot_n_cold/progression/cardsFan/listOfRandomRewards"
+msgstr "Reward List"
+
+msgid "modes/hot_n_cold/progression/complete/congratulations"
+msgstr "Congratulations!"
+
+msgid "modes/hot_n_cold/progression/complete/title"
+msgstr "You completed the Progression"
+
+msgid "modes/hot_n_cold/progression/infinite/congratulations"
+msgstr "Congratulations!"
+
+msgid "modes/hot_n_cold/progression/infinite/infinityStep"
+msgstr "Repeatable Stage"
+
+msgid "modes/hot_n_cold/progression/infinite/mainProgressionFinished"
+msgstr "You completed the Main Progression"
+
+msgid "modes/hot_n_cold/progression/questsList/quest/infinityStageProgress"
+msgstr "Get as many rewards as you can:"
+
+msgid "modes/hot_n_cold/progression/questsList/totalPointsEarned"
+msgstr "Points earned: {{progressionSteps}}"
+
+msgid "modes/hot_n_cold/progression/questsList/totalPointsEarnedStandAloneTitle"
+msgstr "Points earned:"
+
+msgid "modes/hot_n_cold/progression/title"
+msgstr "HOT & COLD MISSIONS"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/completed"
+msgstr "Completed:"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/infinityProgress"
+msgstr "Repeatable"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/progressChangeLabel/forCompletion"
+msgstr "For completion:"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/progressChangeLabel/forLoss"
+msgstr "For defeat:"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/progressChangeLabel/forWin"
+msgstr "For victory:"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/progressChangeLabel/points"
+msgstr "Points:"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/progressChangeLabel/pointsEarned"
+msgstr "Received:"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/progressChangeLabel/template"
+msgstr "{{reason}} {{value}}"
+
+msgid "modes/hot_n_cold/progressionQuests/quest/progressTitle"
+msgstr "{{completed}} {{currentPoints}} {{delimeter}} {{totalPoints}}"
+
+msgid "modes/hot_n_cold/progressionQuests/questSlot/allCompleted"
+msgstr "All currently available missions have been completed"
+
+msgid "modes/hot_n_cold/progressionQuests/questSlot/resettable"
+msgstr "Missions will appear when the Progression begins"
+
+msgid "modes/hot_n_cold/progressionQuests/tooltip/allCompleted"
+msgstr "You have completed all available missions for now. More will appear in the next rotation."
+
+msgid "modes/hot_n_cold/progressionQuests/tooltip/expiresCurrent"
+msgstr "Available for {{timeLeft}}"
+
+msgid "modes/hot_n_cold/progressionQuests/tooltip/expiresInfinite"
+msgstr "Available for {{timeLeft}}"
+
+msgid "modes/hot_n_cold/progressionQuests/tooltip/newMissions"
+msgstr "New missions available in {{timeLeft}}"
+
+msgid "modes/hot_n_cold/progressionQuests/tooltip/noQuestsTitle"
+msgstr "{{eventName}} Status"
+
+msgid "modes/hot_n_cold/progressionQuests/tooltip/questTitle"
+msgstr "{{eventName}} Mission"
+
+msgid "modes/hot_n_cold/rewardsView/header"
+msgstr "LEGENDARY REWARD RECEIVED"
+
+msgid "modes/hot_n_cold/scheduler/notification/available"
+msgstr "The %(subModeName)s battles are available again."
+
+msgid "modes/hot_n_cold/scheduler/notification/available/title"
+msgstr "Ceasefire"
+
+msgid "modes/hot_n_cold/scheduler/notification/modeEnded"
+msgstr "The %(subModeName)s battles have ended."
+
+msgid "modes/hot_n_cold/scheduler/notification/modeEnded/title"
+msgstr "Ceasefire"
+
+msgid "modes/hot_n_cold/scheduler/notification/primeTime"
+msgstr "Ceasefire is in effect. The %(subModeName)s battles are temporarily unavailable."
+
+msgid "modes/hot_n_cold/scheduler/notification/primeTime/title"
+msgstr "Ceasefire"
+
+msgid "modes/hot_n_cold/tierList/description"
+msgstr "Each random reward is an item from the list below that you can receive with a certain probability."
+
+msgid "modes/hot_n_cold/tierList/title"
+msgstr "What's Inside?"
+
+msgid "modes/hot_n_cold/tooltip/filter/body"
+msgstr "Show/hide suitable vehicles for Hot & Cold mode."
+
+msgid "modes/hot_n_cold/tooltip/filter/header"
+msgstr "Hot & Cold Vehicles"
+
+msgid "modes/hot_n_cold/userName"
+msgstr "Hot & Cold"
+
 msgid "modes/undefined/banner/progression/finish"
 msgstr "All Stages completed"
 
@@ -839,10 +1067,10 @@ msgid "modes/undefined/progressionQuests/tooltip/allCompleted"
 msgstr "You have completed all available missions for now. More will appear in the next rotation."
 
 msgid "modes/undefined/progressionQuests/tooltip/expiresCurrent"
-msgstr "Avaliable for {{timeLeft}}"
+msgstr "Available for {{timeLeft}}"
 
 msgid "modes/undefined/progressionQuests/tooltip/expiresInfinite"
-msgstr "Avaliable for {{timeLeft}}"
+msgstr "Available for {{timeLeft}}"
 
 msgid "modes/undefined/progressionQuests/tooltip/newMissions"
 msgstr "New missions available in {{timeLeft}}"
@@ -927,6 +1155,9 @@ msgstr "The progression will be reset in %(days)d days. After that, you will be 
 
 msgid "notification/progressionStageComplete"
 msgstr "You have completed \"%(modeName)s\" stage: %(stage)s. Reward received:"
+
+msgid "notification/progressionStageComplete/infinite"
+msgstr "You have completed \"%(modeName)s\" repeatable stage. Reward received:"
 
 msgid "notification/subModesSeparator"
 msgstr ", "
@@ -1251,6 +1482,78 @@ msgstr "Neon Dash"
 
 msgid "sub_modes/fall_tanks/userName/quoted"
 msgstr "\"Neon Dash\""
+
+msgid "sub_modes/hot_n_cold/capsUserName"
+msgstr "HOT & COLD"
+
+msgid "sub_modes/hot_n_cold/detailsHelp/page1/description"
+msgstr "Every vehicle starts Cold. Receiving damage makes your vehicle Hot, temporarily boosting its mobility and firepower. Further damage increases your Hot level, up to a maximum 4, and resets the timer. When the timer expires, you return to Cold. Fall damage does not activate Hot, increase its level, or reset the timer. When your team is down to its last 4 vehicles, it enters Heat Lock and cannot become Cold again for the rest of the battle."
+
+msgid "sub_modes/hot_n_cold/detailsHelp/page1/title"
+msgstr "Turn up the heat!"
+
+msgid "sub_modes/hot_n_cold/detailsHelpHint/description"
+msgstr "to learn about this mode!"
+
+msgid "sub_modes/hot_n_cold/detailsHelpHint/press"
+msgstr "Press"
+
+msgid "sub_modes/hot_n_cold/detailsHelpTitle"
+msgstr "Hot & Cold"
+
+msgid "sub_modes/hot_n_cold/subModeCard/battleCondition"
+msgstr "15x15"
+
+msgid "sub_modes/hot_n_cold/subModeCard/description"
+msgstr "Get hotter as you take damage, ramping up your power."
+
+msgid "sub_modes/hot_n_cold/subModeCard/levelCondition"
+msgstr "{parSecondary_open}I{parSecondary_close} Tiers&nbsp;%(levels)s"
+
+msgid "sub_modes/hot_n_cold/subModeCard/performance/highRisk/description"
+msgstr "Your computer's performance is insufficient for this mode. You will experience issues with graphics and vehicle movement. Game client crashes are also probable."
+
+msgid "sub_modes/hot_n_cold/subModeCard/performance/highRisk/header"
+msgstr "Low Performance"
+
+msgid "sub_modes/hot_n_cold/subModeCard/performance/highRisk/headerIcon"
+msgstr "%(icon) Low Performance"
+
+msgid "sub_modes/hot_n_cold/subModeCard/performance/mediumRisk/description"
+msgstr "This mode demands high computer performance. You may experience issues with map loading, graphics, and vehicle movement. In case of insufficient performance, try a lower graphics quality in Settings."
+
+msgid "sub_modes/hot_n_cold/subModeCard/performance/mediumRisk/header"
+msgstr "Possible Reduced Performance"
+
+msgid "sub_modes/hot_n_cold/subModeCard/performance/mediumRisk/headerIcon"
+msgstr "%(icon) Possible Reduced Performance"
+
+msgid "sub_modes/hot_n_cold/subModeCard/title"
+msgstr "Hot & Cold"
+
+msgid "sub_modes/hot_n_cold/tips/tip1/description"
+msgstr "Your vehicle starts Cold. Receiving damage turns it Hot, temporarily improving mobility and firepower."
+
+msgid "sub_modes/hot_n_cold/tips/tip1/title"
+msgstr "Cold to Hot"
+
+msgid "sub_modes/hot_n_cold/tips/tip2/description"
+msgstr "Further damage raises the Hot level up to 4 and resets the timer. When it runs out, your vehicle reverts to Cold."
+
+msgid "sub_modes/hot_n_cold/tips/tip2/title"
+msgstr "Four Hot Levels"
+
+msgid "sub_modes/hot_n_cold/tips/tip3/description"
+msgstr "Fall damage does not activate Hot, increase its level, or reset the timer."
+
+msgid "sub_modes/hot_n_cold/tips/tip3/title"
+msgstr "Fall Damage Doesn't Count"
+
+msgid "sub_modes/hot_n_cold/userName"
+msgstr "Hot & Cold"
+
+msgid "sub_modes/hot_n_cold/userName/quoted"
+msgstr "\"Hot & Cold\""
 
 msgid "sub_modes/undefined/capsUserName"
 msgstr "UNKNOWN SUB MODE NAME"

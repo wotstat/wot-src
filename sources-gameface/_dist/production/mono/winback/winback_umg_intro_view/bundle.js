@@ -1,21 +1,21 @@
 import { r as s } from "../chunks/rolldown-runtime.js";
 import {
   B as e,
-  R as a,
-  U as i,
-  V as t,
-  Y as n,
-  Z as o,
-  _t as r,
-  a as c,
-  c as l,
+  O as a,
+  R as i,
+  U as t,
+  V as n,
+  Y as o,
+  Z as r,
+  _t as c,
+  a as l,
   i as d,
   n as m,
   o as u,
   q as p,
   r as g,
   s as _,
-  x as h,
+  t as h,
   z as f,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
@@ -24,38 +24,38 @@ var w = "InfoBlock_6397a401",
   k = "InfoBlock_image_1d210903",
   x = "InfoBlock_title_f9733081",
   v = "InfoBlock_description_d01681a2",
-  I = s(o(), 1);
-function N({ title: s, description: e, image: a }) {
+  I = s(r(), 1);
+function N({ title: s, description: e, image: i }) {
   return (0, I.jsxs)("div", {
     className: w,
     children: [
-      (0, I.jsx)(_, {
+      (0, I.jsx)(u, {
         className: k,
-        path: `${a}_small`,
+        path: `${i}_small`,
         width: 268,
         height: 180,
         adaptive: {
-          medium: { width: 336, height: 228, path: `${a}_medium` },
-          extraLarge: { width: 402, height: 272, path: `${a}_large` },
+          medium: { width: 336, height: 228, path: `${i}_medium` },
+          extraLarge: { width: 402, height: 272, path: `${i}_large` },
         },
       }),
-      (0, I.jsx)(h, { path: s, className: x }),
-      (0, I.jsx)(h, { className: v, path: e, params: { color: "#EEEDE9E5" }, split: !0 }),
+      (0, I.jsx)(a, { path: s, className: x }),
+      (0, I.jsx)(a, { className: v, path: e, params: { color: "#EEEDE9E5" }, split: !0 }),
     ],
   });
 }
-var A = s(f(), 1);
+var A = s(i(), 1);
 function B({ src: s }) {
-  const e = u(s);
+  const e = l(s);
   if ("failure" === e.status || "loading" === e.status) return null;
   if ("function" != typeof e.result)
     return (console.error("Incorrect type plugin result " + typeof e.result), null);
   const a = e.result;
-  return c(a)
+  return d(a)
     ? (0, I.jsx)(a, {})
     : (console.error(`Plugin result is not a React component. Source: ${s}`), null);
 }
-var [V, y] = i("WinbackUmgIntroViewModel")(
+var [V, y] = t("WinbackUmgIntroViewModel")(
     ({ observableModel: s }) => s.object(),
     ({ externalModel: s }) => ({ close: s.createCallbackNoArgs("onClose") }),
   ),
@@ -65,22 +65,22 @@ var [V, y] = i("WinbackUmgIntroViewModel")(
   q = "App_bgFoggingAndBlurring_46add9c6",
   C = "App_container_4d03d2df",
   M = "App_closeButton_f5179698",
-  z = "App_title_90cd7d2b",
-  L = "App_content_1d3433ea",
-  O = "App_spacer_1025ce59",
+  O = "App_title_90cd7d2b",
+  z = "App_content_1d3433ea",
+  L = "App_spacer_1025ce59",
   U = "App_confirmButton_d8666e75",
-  D = r.resolve("strings"),
+  D = c.resolve("strings"),
   F = [R.images.gui.maps.icons.winback.umgIntro.background()],
-  Q = a(function () {
+  Q = f(function () {
     const { model: s, controls: e } = y(),
       { hasBattlePass: a, backgroundPlugin: i, dailyQuestsPlugin: t } = s.get(),
-      o = ((s) =>
+      n = ((s) =>
         s
           ? { description: "battlePass", image: "questsBP" }
           : { description: "default", image: "quests" })(a),
       r = b(F) !== j.Pending;
     p(e.close);
-    const c = n({ value: d.small }, { large: { value: d.medium } });
+    const c = o({ value: g.small }, { large: { value: g.medium } });
     return (0, I.jsxs)("div", {
       className: (0, A.default)(E, !r && P),
       children: [
@@ -91,28 +91,28 @@ var [V, y] = i("WinbackUmgIntroViewModel")(
           (0, I.jsxs)("div", {
             className: C,
             children: [
-              (0, I.jsx)(m, { onClose: e.close, className: M }),
+              (0, I.jsx)(h, { onClose: e.close, className: M }),
               (0, I.jsx)("div", {
-                className: z,
+                className: O,
                 children: D.readOrEmpty("winback.umgIntroView.title"),
               }),
               (0, I.jsxs)("div", {
-                className: L,
+                className: z,
                 children: [
                   (0, I.jsx)(N, {
                     title: "winback.umgIntroView.info.mode.title",
                     description: "winback.umgIntroView.info.mode.description",
                     image: "winback.umgIntro.mode",
                   }),
-                  (0, I.jsx)("div", { className: O }),
+                  (0, I.jsx)("div", { className: L }),
                   t
                     ? (0, I.jsx)(B, { src: t })
                     : (0, I.jsx)(N, {
                         title: "winback.umgIntroView.info.quests.title",
-                        description: `winback.umgIntroView.info.quests.description.${o.description}`,
-                        image: `winback.umgIntro.${o.image}`,
+                        description: `winback.umgIntroView.info.quests.description.${n.description}`,
+                        image: `winback.umgIntro.${n.image}`,
                       }),
-                  (0, I.jsx)("div", { className: O }),
+                  (0, I.jsx)("div", { className: L }),
                   (0, I.jsx)(N, {
                     title: "winback.umgIntroView.info.rewards.title",
                     description: "winback.umgIntroView.info.rewards.description",
@@ -120,9 +120,9 @@ var [V, y] = i("WinbackUmgIntroViewModel")(
                   }),
                 ],
               }),
-              (0, I.jsx)(g, {
+              (0, I.jsx)(m, {
                 onClick: e.close,
-                theme: g.themes.primary,
+                theme: m.themes.primary,
                 size: c.value,
                 className: U,
                 children: D.readOrEmpty("winback.umgIntroView.buttons.confirm"),
@@ -132,7 +132,7 @@ var [V, y] = i("WinbackUmgIntroViewModel")(
       ],
     });
   });
-(l(),
-  t((0, I.jsx)(V, { children: (0, I.jsx)(e, { children: (0, I.jsx)(Q, {}) }) }), {
+(_(),
+  n((0, I.jsx)(V, { children: (0, I.jsx)(e, { children: (0, I.jsx)(Q, {}) }) }), {
     immediateLayout: !1,
   }));

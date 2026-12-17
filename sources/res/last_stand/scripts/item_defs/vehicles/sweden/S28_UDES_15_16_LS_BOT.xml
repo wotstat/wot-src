@@ -1,0 +1,1149 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root xmlns:xmlref="http://bwt/xmlref">
+	<crew>
+		<commander>radioman</commander>
+		<driver></driver>
+		<gunner>loader</gunner>
+	</crew>
+	<supplySlots>2 1 1 6 6 6 7 8 8 8</supplySlots>
+	<postProgressionTree>role_MT_universal</postProgressionTree>
+	<customRoleSlotOptions>3 5</customRoleSlotOptions>
+	<speedLimits>
+		<forward>50</forward>
+		<backward>24</backward>
+	</speedLimits>
+	<invisibility>
+		<moving>0.24</moving>
+		<still>0.32</still>
+		<camouflageBonus>0.03</camouflageBonus>
+		<firePenalty>0.48</firePenalty>
+	</invisibility>
+	<optDevsOverrides>
+		<camouflageNet>
+			<invisibilityBonus>0.1 0.125</invisibilityBonus>
+		</camouflageNet>
+		<deluxeCamouflageNet>
+			<invisibilityBonus>0.125</invisibilityBonus>
+		</deluxeCamouflageNet>
+		<additionalInvisibilityDevice>
+			<invisibilityBonus>0.06 0.08</invisibilityBonus>
+		</additionalInvisibilityDevice>
+		<trophyBasicAdditionalInvisibilityDevice>
+			<invisibilityBonus>0.06</invisibilityBonus>
+		</trophyBasicAdditionalInvisibilityDevice>
+		<trophyUpgradedAdditionalInvisibilityDevice>
+			<invisibilityBonus>0.09</invisibilityBonus>
+		</trophyUpgradedAdditionalInvisibilityDevice>
+		<deluxeAdditionalInvisibilityDevice>
+			<invisibilityBonus>0.1</invisibilityBonus>
+		</deluxeAdditionalInvisibilityDevice>
+	</optDevsOverrides>
+	<repairCost>12.7</repairCost>
+	<crewXpFactor>1.0</crewXpFactor>
+	<camouflage>
+		<priceFactor>2.0</priceFactor>
+		<density>1.07 1.07</density>
+	</camouflage>
+	<hull>
+		<armor>
+			<armor_1>50</armor_1>
+			<armor_2>70</armor_2>
+			<armor_3>50</armor_3>
+			<armor_4>30</armor_4>
+			<armor_5>20</armor_5>
+			<armor_6>20</armor_6>
+			<armor_7>50</armor_7>
+			<armor_8>0</armor_8>
+			<armor_9>20
+				<vehicleDamageFactor>0</vehicleDamageFactor>
+			</armor_9>
+			<armor_10>60</armor_10>
+			<armor_11>40</armor_11>
+			<armor_12>40
+				<vehicleDamageFactor>0</vehicleDamageFactor>
+			</armor_12>
+			<armor_13>20
+				<vehicleDamageFactor>0</vehicleDamageFactor>
+			</armor_13>
+			<armor_14>5
+				<vehicleDamageFactor>0</vehicleDamageFactor>
+			</armor_14>
+			<armor_15>30</armor_15>
+			<armor_16>50</armor_16>
+			<armor_17>5
+				<vehicleDamageFactor>0</vehicleDamageFactor>
+			</armor_17>
+			<leftTrack>20</leftTrack>
+			<rightTrack>20</rightTrack>
+		</armor>
+		<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
+		<weight>12268</weight>
+		<maxHealth>1560</maxHealth>
+		<ammoBayHealth>
+			<maxHealth>260</maxHealth>
+			<maxRegenHealth>180</maxRegenHealth>
+			<repairCost>1.0</repairCost>
+		</ammoBayHealth>
+		<models>
+			<undamaged>vehicles/sweden/S28_UDES_15_16/normal/lod0/Hull.model</undamaged>
+			<destroyed>vehicles/sweden/S28_UDES_15_16/crash/lod0/Hull.model</destroyed>
+			<exploded>vehicles/sweden/S28_UDES_15_16/crash/lod0/Hull.model</exploded>
+		</models>
+		<swinging>
+			<lodDist>FAR</lodDist>
+			<pitchParams>0.34 38 0.36 1 0.05 0.34</pitchParams>
+			<rollParams>1 0.34 38 0.36 1 0.06 0.4</rollParams>
+			<sensitivityToImpulse>0.34</sensitivityToImpulse>
+		</swinging>
+		<exhaust>
+			<pixie>diesel_large</pixie>
+			<nodes>HP_Track_Exhaus_1</nodes>
+		</exhaust>
+		<turretPositions>
+			<turret>-0.00555599993 0.436253011 -0.786036015</turret>
+		</turretPositions>
+		<hitTester>
+			<collisionModelServer>vehicles/sweden/S28_UDES_15_16/collision/Hull.model</collisionModelServer>
+			<collisionModelClient>vehicles/sweden/S28_UDES_15_16/collision_client/Hull.model</collisionModelClient>
+		</hitTester>
+		<hangarShadowTexture>vehicles/sweden/S28_UDES_15_16/UDES_15_16_HangarShadowMap.dds</hangarShadowTexture>
+		<customizationSlots>
+			<slot>
+				<slotType>clan</slotType>
+				<slotId>10000</slotId>
+				<rayStart>-0.8569 0.239748 2.75689</rayStart>
+				<rayEnd>-0.8569 0.230716 2.75259</rayEnd>
+				<rayUp>0 0 -1</rayUp>
+				<size>0.266</size>
+			</slot>
+			<slot>
+				<slotType>paint</slotType>
+				<slotId>11000</slotId>
+				<anchorPosition>0 0.397064 1.87674</anchorPosition>
+				<anchorDirection>0 0.206989 0.978343</anchorDirection>
+			</slot>
+			<slot>
+				<slotType>camouflage</slotType>
+				<slotId>12000</slotId>
+				<anchorPosition>0 0.397064 1.87674</anchorPosition>
+				<anchorDirection>0 0.206989 0.978343</anchorDirection>
+			</slot>
+			<slot>
+				<slotType>inscription</slotType>
+				<slotId>14000</slotId>
+				<rayStart>-1.74975 0.244342 -1.37813</rayStart>
+				<rayEnd>-1.54976 0.244342 -1.37813</rayEnd>
+				<rayUp>0 1 0</rayUp>
+				<size>0.567174971</size>
+			</slot>
+			<slot>
+				<slotType>inscription</slotType>
+				<slotId>14001</slotId>
+				<rayStart>1.74999 0.243881 -1.35466</rayStart>
+				<rayEnd>1.54999 0.243881 -1.35466</rayEnd>
+				<rayUp>0 1 0</rayUp>
+				<size>0.567174971</size>
+			</slot>
+		</customizationSlots>
+		<customization>
+			<customizableVehicleAreas>
+				<paint>HULL</paint>
+				<camouflage>HULL</camouflage>
+			</customizableVehicleAreas>
+		</customization>
+		<camouflage>
+			<tiling>1.65 1.65 0.000000 0.000000</tiling>
+			<density>105.602 104.165</density>
+			<aoTextureSize>1024 1024</aoTextureSize>
+		</camouflage>
+	</hull>
+	<chassis>
+		<Chassis_S28_UDES_15_16_LS_BOT>
+			<userString>#sweden_vehicles:Chassis_S28_UDES_15_16</userString>
+			<tags></tags>
+			<level>10</level>
+			<price>82500</price>
+			<notInShop>true</notInShop>
+			<armor>
+				<leftTrack>20</leftTrack>
+				<rightTrack>20</rightTrack>
+			</armor>
+			<weight>6500</weight>
+			<terrainResistance>0.8 0.9 1.8</terrainResistance>
+			<brakeForce>32000</brakeForce>
+			<rotationIsAroundCenter>true</rotationIsAroundCenter>
+			<rotationSpeed>50</rotationSpeed>
+			<shotDispersionFactors>
+				<vehicleMovement>0.14</vehicleMovement>
+				<vehicleRotation>0.1</vehicleRotation>
+			</shotDispersionFactors>
+			<bulkHealthFactor>3.0</bulkHealthFactor>
+			<maxHealth>250</maxHealth>
+			<maxRegenHealth>190</maxRegenHealth>
+			<repairCost>5.0</repairCost>
+			<models>
+				<undamaged>vehicles/sweden/S28_UDES_15_16/normal/lod0/Chassis.model</undamaged>
+				<destroyed>vehicles/sweden/S28_UDES_15_16/crash/lod0/Chassis.model</destroyed>
+				<exploded>vehicles/sweden/S28_UDES_15_16/crash/lod0/Chassis.model</exploded>
+			</models>
+			<traces>
+				<lodDist>MEDIUM</lodDist>
+				<bufferPrefs>mediumTank</bufferPrefs>
+				<textureSet>usa_02</textureSet>
+				<size>0.5 0.55</size>
+			</traces>
+			<tracks>
+				<lodDist>MEDIUM_TRACK</lodDist>
+				<trackPair>
+					<trackPairIdx>0</trackPairIdx>
+					<leftMaterial>track_mat_L_skinned</leftMaterial>
+					<rightMaterial>track_mat_R_skinned</rightMaterial>
+					<textureScale>-2.7</textureScale>
+					<trackDebris>
+						<isLeft>true</isLeft>
+						<destructionEffect></destructionEffect>
+						<physicalParams>
+							<renderModelOffset>-0.0198459998</renderModelOffset>
+							<interpolationsCount>1</interpolationsCount>
+							<lengthwiseSpringLength>0.11844</lengthwiseSpringLength>
+							<widthwiseSpringLength>0.465265989</widthwiseSpringLength>
+							<hingeJointStiffness>500</hingeJointStiffness>
+							<torsionStiffnessStep>5</torsionStiffnessStep>
+							<wheelGroups>
+								<wheelGroup>
+									<wheelName>WD_L3</wheelName>
+									<groupRadius>0.220638007</groupRadius>
+									<groupInnerOffset>0.350488991</groupInnerOffset>
+									<groupOuterOffset>-0.250488997</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>W_L5</wheelName>
+									<wheelName>W_L4</wheelName>
+									<wheelName>W_L3</wheelName>
+									<wheelName>W_L2</wheelName>
+									<wheelName>W_L1</wheelName>
+									<wheelName>W_L0</wheelName>
+									<groupRadius>0.347775996</groupRadius>
+									<groupInnerOffset>0.350488991</groupInnerOffset>
+									<groupOuterOffset>-0.250488997</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_L2</wheelName>
+									<wheelName>WD_L1</wheelName>
+									<groupRadius>0.11332</groupRadius>
+									<groupInnerOffset>0.350488991</groupInnerOffset>
+									<groupOuterOffset>-0.250488997</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_L0</wheelName>
+									<groupRadius>0.234044001</groupRadius>
+									<groupInnerOffset>0.350488991</groupInnerOffset>
+									<groupOuterOffset>-0.250488997</groupOuterOffset>
+								</wheelGroup>
+							</wheelGroups>
+							<hullCollider>
+								<boxCollider>2.20921397 0 0 0 1.04126 0 0 0 7.18486023 0 0.852059007 -0.565156996</boxCollider>
+								<boxCollider>3.40397906 0 0 0 0.442853004 -0.0051500001 0 0.0701470003 6.03232384 0 1.21156394 -0.0023980001</boxCollider>
+								<boxCollider>0.300000012 0 0 0 0.706723988 0 0 0 5.65273809 -1.77999401 0.655645013 0</boxCollider>
+							</hullCollider>
+						</physicalParams>
+					</trackDebris>
+					<trackDebris>
+						<isLeft>false</isLeft>
+						<destructionEffect></destructionEffect>
+						<physicalParams>
+							<renderModelOffset>-0.0198459998</renderModelOffset>
+							<interpolationsCount>1</interpolationsCount>
+							<lengthwiseSpringLength>0.11844</lengthwiseSpringLength>
+							<widthwiseSpringLength>0.465265989</widthwiseSpringLength>
+							<hingeJointStiffness>500</hingeJointStiffness>
+							<torsionStiffnessStep>5</torsionStiffnessStep>
+							<wheelGroups>
+								<wheelGroup>
+									<wheelName>WD_R3</wheelName>
+									<groupRadius>0.220635995</groupRadius>
+									<groupInnerOffset>-0.350488991</groupInnerOffset>
+									<groupOuterOffset>0.250488997</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>W_R5</wheelName>
+									<wheelName>W_R4</wheelName>
+									<wheelName>W_R3</wheelName>
+									<wheelName>W_R2</wheelName>
+									<wheelName>W_R1</wheelName>
+									<wheelName>W_R0</wheelName>
+									<groupRadius>0.347775996</groupRadius>
+									<groupInnerOffset>-0.350488991</groupInnerOffset>
+									<groupOuterOffset>0.250488997</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_R2</wheelName>
+									<wheelName>WD_R1</wheelName>
+									<groupRadius>0.11332</groupRadius>
+									<groupInnerOffset>-0.350488991</groupInnerOffset>
+									<groupOuterOffset>0.250488997</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_R0</wheelName>
+									<groupRadius>0.234044001</groupRadius>
+									<groupInnerOffset>-0.350488991</groupInnerOffset>
+									<groupOuterOffset>0.250488997</groupOuterOffset>
+								</wheelGroup>
+							</wheelGroups>
+							<hullCollider>
+								<boxCollider>2.20921397 0 0 0 1.04126 0 0 0 7.18486023 -0 0.852059007 -0.565156996</boxCollider>
+								<boxCollider>3.40397906 0 0 0 0.442853004 -0.0051500001 0 0.0701470003 6.03232384 -0 1.21156394 -0.0023980001</boxCollider>
+								<boxCollider>0.300000012 0 0 0 0.706723988 0 0 0 5.65273809 1.77999401 0.655645013 0</boxCollider>
+							</hullCollider>
+						</physicalParams>
+					</trackDebris>
+				</trackPair>
+			</tracks>
+			<AODecals>
+				<decal>
+					<transform>4.61633015 -0 0 -0 1.34202003 -0 0 -0 6.9706502 -0 -0 2.09999998e-05</transform>
+				</decal>
+			</AODecals>
+			<wheels>
+				<lodDist>MEDIUM</lodDist>
+				<wheel>
+					<isLeft>true</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_L0</name>
+					<radius>0.293291003</radius>
+					<geometry>
+						<radius>0.293291003</radius>
+					</geometry>
+				</wheel>
+				<group>
+					<isLeft>true</isLeft>
+					<template>WD_L</template>
+					<radius>0.110389002</radius>
+					<startIndex>1</startIndex>
+					<count>2</count>
+					<geometry>
+						<radius>0.110389002</radius>
+					</geometry>
+				</group>
+				<wheel>
+					<isLeft>true</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_L3</name>
+					<radius>0.226482004</radius>
+					<geometry>
+						<radius>0.226482004</radius>
+					</geometry>
+				</wheel>
+				<group>
+					<isLeft>true</isLeft>
+					<template>W_L</template>
+					<radius>0.347775996</radius>
+					<startIndex>0</startIndex>
+					<count>6</count>
+					<geometry>
+						<radius>0.347775996</radius>
+					</geometry>
+				</group>
+				<wheel>
+					<isLeft>false</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_R0</name>
+					<radius>0.293291003</radius>
+					<geometry>
+						<radius>0.293291003</radius>
+					</geometry>
+				</wheel>
+				<group>
+					<isLeft>false</isLeft>
+					<template>WD_R</template>
+					<radius>0.110389002</radius>
+					<startIndex>1</startIndex>
+					<count>2</count>
+					<geometry>
+						<radius>0.110389002</radius>
+					</geometry>
+				</group>
+				<wheel>
+					<isLeft>false</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_R3</name>
+					<radius>0.226482004</radius>
+					<geometry>
+						<radius>0.226482004</radius>
+					</geometry>
+				</wheel>
+				<group>
+					<isLeft>false</isLeft>
+					<template>W_R</template>
+					<radius>0.347775996</radius>
+					<startIndex>0</startIndex>
+					<count>6</count>
+					<geometry>
+						<radius>0.347775996</radius>
+					</geometry>
+				</group>
+				<generalWheels>true</generalWheels>
+				<traces>
+					<trackTrace>
+						<backmostGroundWheelName>W_L3</backmostGroundWheelName>
+						<frontmostGroundWheelName>W_L0</frontmostGroundWheelName>
+					</trackTrace>
+					<trackTrace>
+						<backmostGroundWheelName>W_R3</backmostGroundWheelName>
+						<frontmostGroundWheelName>W_R0</frontmostGroundWheelName>
+					</trackTrace>
+				</traces>
+			</wheels>
+			<drivingWheels>WD_L0 WD_L3</drivingWheels>
+			<effects>
+				<lodDist>MEDIUM</lodDist>
+				<mud>largeTankMud</mud>
+			</effects>
+			<wwsoundPC>treads_type_pc</wwsoundPC>
+			<wwsoundNPC>trds_chf_npc</wwsoundNPC>
+			<hullPosition>0 0.850493014 0</hullPosition>
+			<hitTester>
+				<collisionModelServer>vehicles/sweden/S28_UDES_15_16/collision/Chassis.model</collisionModelServer>
+				<collisionModelClient>vehicles/sweden/S28_UDES_15_16/collision_client/Chassis.model</collisionModelClient>
+			</hitTester>
+			<topRightCarryingPoint>1.36626 1.83735</topRightCarryingPoint>
+			<maxClimbAngle>25</maxClimbAngle>
+			<navmeshGirth>6.0</navmeshGirth>
+			<hullAiming>
+				<audio>
+					<lodDist>MEDIUM</lodDist>
+					<angleLimitValue>5.0</angleLimitValue>
+					<sounds>
+						<upStart>
+							<underLimitSounds>
+								<wwsoundPC>tangage_gidro_small_angle_up_start_PC</wwsoundPC>
+								<wwsoundNPC>tangage_gidro_small_angle_up_start_NPC</wwsoundNPC>
+							</underLimitSounds>
+							<overLimitSounds>
+								<wwsoundPC>tangage_gidro_high_angle_up_start_PC</wwsoundPC>
+								<wwsoundNPC>tangage_gidro_high_angle_up_start_NPC</wwsoundNPC>
+							</overLimitSounds>
+						</upStart>
+						<upStop>
+							<underLimitSounds>
+								<wwsoundPC>tangage_gidro_small_angle_up_stop_PC</wwsoundPC>
+								<wwsoundNPC>tangage_gidro_small_angle_up_stop_NPC</wwsoundNPC>
+							</underLimitSounds>
+							<overLimitSounds>
+								<wwsoundPC>tangage_gidro_high_angle_up_stop_PC</wwsoundPC>
+								<wwsoundNPC>tangage_gidro_high_angle_up_stop_NPC</wwsoundNPC>
+							</overLimitSounds>
+						</upStop>
+						<downStart>
+							<underLimitSounds>
+								<wwsoundPC>tangage_gidro_small_angle_down_start_PC</wwsoundPC>
+								<wwsoundNPC>tangage_gidro_small_angle_down_start_NPC</wwsoundNPC>
+							</underLimitSounds>
+							<overLimitSounds>
+								<wwsoundPC>tangage_gidro_high_angle_down_start_PC</wwsoundPC>
+								<wwsoundNPC>tangage_gidro_high_angle_down_start_NPC</wwsoundNPC>
+							</overLimitSounds>
+						</downStart>
+						<downStop>
+							<underLimitSounds>
+								<wwsoundPC>tangage_gidro_small_angle_down_stop_PC</wwsoundPC>
+								<wwsoundNPC>tangage_gidro_small_angle_down_stop_NPC</wwsoundNPC>
+							</underLimitSounds>
+							<overLimitSounds>
+								<wwsoundPC>tangage_gidro_high_angle_down_stop_PC</wwsoundPC>
+								<wwsoundNPC>tangage_gidro_high_angle_down_stop_NPC</wwsoundNPC>
+							</overLimitSounds>
+						</downStop>
+					</sounds>
+				</audio>
+			</hullAiming>
+			<leveredSuspension>
+				<lodSettings>
+					<maxLodDistance>LEVERED_SUSPENSION</maxLodDistance>
+					<maxPriority>15</maxPriority>
+				</lodSettings>
+				<lever>
+					<startNode>Lever_Start_L0</startNode>
+					<jointNode>Lever_Joint_L0</jointNode>
+					<trackNode>Track_L0</trackNode>
+					<limits>186.5 150.0</limits>
+				</lever>
+				<lever>
+					<startNode>Lever_Start_R0</startNode>
+					<jointNode>Lever_Joint_R0</jointNode>
+					<trackNode>Track_R0</trackNode>
+					<limits>186.5 150.0</limits>
+				</lever>
+				<lever>
+					<startNode>Lever_Start_L1</startNode>
+					<jointNode>Lever_Joint_L1</jointNode>
+					<trackNode>Track_L1</trackNode>
+					<limits>186.5 150.0</limits>
+				</lever>
+				<lever>
+					<startNode>Lever_Start_R1</startNode>
+					<jointNode>Lever_Joint_R1</jointNode>
+					<trackNode>Track_R1</trackNode>
+					<limits>186.5 150.0</limits>
+				</lever>
+				<lever>
+					<startNode>Lever_Start_L2</startNode>
+					<jointNode>Lever_Joint_L2</jointNode>
+					<trackNode>Track_L2</trackNode>
+					<limits>186.5 140.0</limits>
+				</lever>
+				<lever>
+					<startNode>Lever_Start_R2</startNode>
+					<jointNode>Lever_Joint_R2</jointNode>
+					<trackNode>Track_R2</trackNode>
+					<limits>186.5 140.0</limits>
+				</lever>
+				<lever>
+					<startNode>Lever_Start_L3</startNode>
+					<jointNode>Lever_Joint_L3</jointNode>
+					<trackNode>Track_L3</trackNode>
+					<limits>200.5 120.0</limits>
+				</lever>
+				<lever>
+					<startNode>Lever_Start_R3</startNode>
+					<jointNode>Lever_Joint_R3</jointNode>
+					<trackNode>Track_R3</trackNode>
+					<limits>200.5 120.0</limits>
+				</lever>
+				<lever>
+					<startNode>Lever_Start_L4</startNode>
+					<jointNode>Lever_Joint_L4</jointNode>
+					<trackNode>Track_L4</trackNode>
+					<limits>-30.0 40.0</limits>
+				</lever>
+				<lever>
+					<startNode>Lever_Start_R4</startNode>
+					<jointNode>Lever_Joint_R4</jointNode>
+					<trackNode>Track_R4</trackNode>
+					<limits>-30.0 40.0</limits>
+				</lever>
+				<lever>
+					<startNode>Lever_Start_L5</startNode>
+					<jointNode>Lever_Joint_L5</jointNode>
+					<trackNode>Track_L5</trackNode>
+					<limits>-55.0 45.0</limits>
+				</lever>
+				<lever>
+					<startNode>Lever_Start_R5</startNode>
+					<jointNode>Lever_Joint_R5</jointNode>
+					<trackNode>Track_R5</trackNode>
+					<limits>-55.0 45.0</limits>
+				</lever>
+			</leveredSuspension>
+			<customizationSlots>
+				<slot>
+					<slotType>paint</slotType>
+					<slotId>21000</slotId>
+					<anchorPosition>-1.61832 0.488264 0.089098</anchorPosition>
+					<anchorDirection>-0.956047 0.28845 0.052636</anchorDirection>
+				</slot>
+				<slot>
+					<slotType>style</slotType>
+					<slotId>29000</slotId>
+					<anchorPosition>-0.005556 1.28675 -0.786031</anchorPosition>
+					<anchorDirection>-0 1 0</anchorDirection>
+				</slot>
+			</customizationSlots>
+			<customization>
+				<customizableVehicleAreas>
+					<paint>CHASSIS</paint>
+					<camouflage></camouflage>
+				</customizableVehicleAreas>
+			</customization>
+			<trackThickness>0.002</trackThickness>
+			<physicalTracks>
+				<left>
+					<segmentsCount>103</segmentsCount>
+					<segmentsOuterThickness>0.0377020016</segmentsOuterThickness>
+					<segmentsInnerThickness>-0.00198900001</segmentsInnerThickness>
+					<segmentsPlaneOffset>-1.368</segmentsPlaneOffset>
+					<springsLength>
+						<backwardMovement>
+							<back>0.118375003</back>
+							<top>0.0939840004</top>
+							<front>0.115796998</front>
+							<bottom>0.0944280028</bottom>
+						</backwardMovement>
+						<forwardMovement>
+							<back>0.115015</back>
+							<top>0.0716879964</top>
+							<front>0.118469</front>
+							<bottom>0.0944280028</bottom>
+						</forwardMovement>
+					</springsLength>
+					<mainSegment>
+						<model>vehicles/sweden/S28_UDES_15_16/track/segment.model</model>
+						<length>0.126882002</length>
+					</mainSegment>
+					<collisionHull>
+						<top>
+							<part>
+								<xStart>-2.14032</xStart>
+								<xStep>0.0634410009</xStep>
+								<ySamples>1.08125 1.08125 1.08126 1.08126 1.08126 1.08127 1.08127 1.08128 1.08128 1.08128 1.08129 1.08129 1.08129 1.0813 1.0813 1.0813 1.0813 1.0813 1.0813 1.0813 1.0813 1.0813 0.93741 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 0.944609 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129 1.08129</ySamples>
+							</part>
+						</top>
+					</collisionHull>
+					<bottomWheels>
+						<wheel>WD_L3</wheel>
+						<wheel>W_L5</wheel>
+						<wheel>W_L4</wheel>
+						<wheel>W_L3</wheel>
+						<wheel>W_L2</wheel>
+						<wheel>W_L1</wheel>
+						<wheel>W_L0</wheel>
+						<wheel>WD_L0</wheel>
+					</bottomWheels>
+					<snapWheels>
+						<topFront>
+							<wheelName>WD_L0</wheelName>
+							<basePos>2.72736 0.693675</basePos>
+							<shiftVec>0.218052 0.0793889984</shiftVec>
+							<jointIdx>12</jointIdx>
+						</topFront>
+						<topBack>
+							<wheelName>WD_L3</wheelName>
+							<basePos>-2.56306 0.677503</basePos>
+							<shiftVec>-0.19942 0.089659</shiftVec>
+							<jointIdx>61</jointIdx>
+						</topBack>
+						<bottomBack>
+							<wheelName>W_L5</wheelName>
+							<basePos>-1.83831 0.361699</basePos>
+							<shiftVec>0.020358 -0.345786989</shiftVec>
+							<jointIdx>72</jointIdx>
+						</bottomBack>
+						<bottomFront>
+							<wheelName>W_L0</wheelName>
+							<basePos>1.83291 0.361699</basePos>
+							<shiftVec>0.01641 -0.345398</shiftVec>
+							<jointIdx>0</jointIdx>
+						</bottomFront>
+					</snapWheels>
+					<radiusOverrides>
+						<wheel>
+							<name>WD_L3</name>
+							<radius>0.217170998</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L0</name>
+							<radius>0.230663002</radius>
+						</wheel>
+					</radiusOverrides>
+					<teethSyncs>
+						<syncWithMainModel>true</syncWithMainModel>
+						<segmentSyncPivotOffset>0</segmentSyncPivotOffset>
+						<sync>
+							<name>WD_L3</name>
+							<startAngle>3.02291</startAngle>
+							<teethCount>13</teethCount>
+						</sync>
+						<sync>
+							<name>WD_L0</name>
+							<startAngle>-0.21535</startAngle>
+							<teethCount>13</teethCount>
+						</sync>
+					</teethSyncs>
+					<sourceCollisionHullPoints>
+						<top>
+							<range>
+								<point>-1.25331 1.16709 -2.14028</point>
+								<point>-1.25331 1.1671 -2.07684</point>
+								<point>-1.25331 1.1671 -2.0134</point>
+								<point>-1.25331 1.1671 -1.94996</point>
+								<point>-1.25331 1.16711 -1.88652</point>
+								<point>-1.25331 1.16711 -1.82308</point>
+								<point>-1.25331 1.16711 -1.75964</point>
+								<point>-1.25331 1.16712 -1.69619</point>
+								<point>-1.26331 1.16712 -1.63275</point>
+								<point>-1.25331 1.16713 -1.56931</point>
+								<point>-1.26331 1.16713 -1.50587</point>
+								<point>-1.25331 1.16713 -1.44243</point>
+								<point>-1.25331 1.16714 -1.37899</point>
+								<point>-1.49331 1.16714 -1.31555</point>
+								<point>-1.49331 1.16714 -1.25211</point>
+								<point>-1.49331 1.16714 -1.18867</point>
+								<point>-1.49331 1.16714 -1.12523</point>
+								<point>-1.49331 1.16714 -1.06179</point>
+								<point>-1.49331 1.16714 -0.998346</point>
+								<point>-1.49331 1.16714 -0.934905</point>
+								<point>-1.49331 1.16714 -0.871465</point>
+								<point>-1.49331 1.16714 -0.808024</point>
+								<point>-1.25331 0.777217 -0.744583</point>
+								<point>-1.49331 1.16714 -0.681142</point>
+								<point>-1.49331 1.16714 -0.617701</point>
+								<point>-1.49331 1.16714 -0.554261</point>
+								<point>-1.49331 1.16713 -0.49082</point>
+								<point>-1.49331 1.16713 -0.427379</point>
+								<point>-1.49331 1.16713 -0.363938</point>
+								<point>-1.49331 1.16713 -0.300497</point>
+								<point>-1.49331 1.16713 -0.237057</point>
+								<point>-1.49331 1.16713 -0.173616</point>
+								<point>-1.49331 1.16713 -0.110175</point>
+								<point>-1.49331 1.16713 -0.046735</point>
+								<point>-1.49331 1.16713 0.016706</point>
+								<point>-1.49331 1.16713 0.080147</point>
+								<point>-1.49331 1.16713 0.143588</point>
+								<point>-1.49331 1.16713 0.207029</point>
+								<point>-1.49331 1.16713 0.270469</point>
+								<point>-1.49331 1.16713 0.33391</point>
+								<point>-1.49331 1.16713 0.397351</point>
+								<point>-1.49331 1.16713 0.460792</point>
+								<point>-1.49331 1.16713 0.524233</point>
+								<point>-1.49331 1.16713 0.587673</point>
+								<point>-1.49331 1.16713 0.651114</point>
+								<point>-1.25331 0.787591 0.714555</point>
+								<point>-1.49331 1.16713 0.777996</point>
+								<point>-1.49331 1.16713 0.841437</point>
+								<point>-1.49331 1.16713 0.904877</point>
+								<point>-1.49331 1.16713 0.968318</point>
+								<point>-1.49331 1.16713 1.03176</point>
+								<point>-1.49331 1.16713 1.0952</point>
+								<point>-1.49331 1.16713 1.15864</point>
+								<point>-1.49331 1.16713 1.22208</point>
+								<point>-1.49331 1.16713 1.28552</point>
+								<point>-1.49331 1.16713 1.34896</point>
+								<point>-1.49331 1.16713 1.4124</point>
+								<point>-1.49331 1.16713 1.47584</point>
+								<point>-1.49331 1.16713 1.53929</point>
+								<point>-1.49331 1.16713 1.60273</point>
+								<point>-1.49331 1.16713 1.66617</point>
+								<point>-1.49331 1.16713 1.72961</point>
+								<point>-1.49331 1.16713 1.79305</point>
+								<point>-1.49331 1.16713 1.85649</point>
+								<point>-1.49331 1.16713 1.91993</point>
+								<point>-1.49331 1.16713 1.98337</point>
+								<point>-1.49331 1.16713 2.04681</point>
+								<point>-1.49331 1.16713 2.11025</point>
+								<point>-1.49331 1.16713 2.17369</point>
+							</range>
+						</top>
+					</sourceCollisionHullPoints>
+					<trackPairIdx>0</trackPairIdx>
+				</left>
+				<right>
+					<segmentsCount>103</segmentsCount>
+					<segmentsOuterThickness>0.0377020016</segmentsOuterThickness>
+					<segmentsInnerThickness>-0.00198900001</segmentsInnerThickness>
+					<segmentsPlaneOffset>1.368</segmentsPlaneOffset>
+					<springsLength>
+						<backwardMovement>
+							<back>0.118375003</back>
+							<top>0.0939840004</top>
+							<front>0.115796998</front>
+							<bottom>0.0944280028</bottom>
+						</backwardMovement>
+						<forwardMovement>
+							<back>0.115015</back>
+							<top>0.0716879964</top>
+							<front>0.118469</front>
+							<bottom>0.0944280028</bottom>
+						</forwardMovement>
+					</springsLength>
+					<mainSegment>
+						<model>vehicles/sweden/S28_UDES_15_16/track/segment.model</model>
+						<length>0.126881003</length>
+					</mainSegment>
+					<collisionHull>
+						<top>
+							<part>
+								<xStart>-2.14033</xStart>
+								<xStep>0.0634410009</xStep>
+								<ySamples>1.08011 1.08014 1.08016 1.08018 1.08021 1.08023 1.08026 1.08028 1.0803 1.08033 1.08035 1.08037 1.0804 1.08042 1.08045 1.08047 1.08049 1.08052 1.08054 1.08056 1.08059 1.08061 0.937409 1.08066 1.08068 1.08071 1.08073 1.08075 1.08078 1.0808 1.08082 1.08085 1.08087 1.0809 1.08092 1.08094 1.08097 1.08099 1.08101 1.08104 1.08106 1.08109 1.08111 1.08114 1.08116 0.94461 1.08121 1.08123 1.08126 1.08128 1.08131 1.08133 1.08136 1.08138 1.0814 1.08143 1.08145 1.08148 1.0815 1.08153 1.08155 1.08158 1.0816 1.08162 1.08165 1.08167 1.0817 1.08172 1.08175</ySamples>
+							</part>
+						</top>
+					</collisionHull>
+					<bottomWheels>
+						<wheel>WD_R3</wheel>
+						<wheel>W_R5</wheel>
+						<wheel>W_R4</wheel>
+						<wheel>W_R3</wheel>
+						<wheel>W_R2</wheel>
+						<wheel>W_R1</wheel>
+						<wheel>W_R0</wheel>
+						<wheel>WD_R0</wheel>
+					</bottomWheels>
+					<snapWheels>
+						<topFront>
+							<wheelName>WD_R0</wheelName>
+							<basePos>2.72736 0.693675</basePos>
+							<shiftVec>0.218057007 0.0793759972</shiftVec>
+							<jointIdx>12</jointIdx>
+						</topFront>
+						<topBack>
+							<wheelName>WD_R3</wheelName>
+							<basePos>-2.56306 0.677503</basePos>
+							<shiftVec>-0.199419007 0.0896570012</shiftVec>
+							<jointIdx>61</jointIdx>
+						</topBack>
+						<bottomBack>
+							<wheelName>W_R5</wheelName>
+							<basePos>-1.83831 0.361664</basePos>
+							<shiftVec>0.0203460008 -0.345786989</shiftVec>
+							<jointIdx>72</jointIdx>
+						</bottomBack>
+						<bottomFront>
+							<wheelName>W_R0</wheelName>
+							<basePos>1.83291 0.361663</basePos>
+							<shiftVec>0.0164080001 -0.345398009</shiftVec>
+							<jointIdx>0</jointIdx>
+						</bottomFront>
+					</snapWheels>
+					<radiusOverrides>
+						<wheel>
+							<name>WD_R3</name>
+							<radius>0.217169002</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R0</name>
+							<radius>0.230663002</radius>
+						</wheel>
+					</radiusOverrides>
+					<teethSyncs>
+						<syncWithMainModel>true</syncWithMainModel>
+						<segmentSyncPivotOffset>0</segmentSyncPivotOffset>
+						<sync>
+							<name>WD_R3</name>
+							<startAngle>3.02373</startAngle>
+							<teethCount>13</teethCount>
+						</sync>
+						<sync>
+							<name>WD_R0</name>
+							<startAngle>-0.215307996</startAngle>
+							<teethCount>13</teethCount>
+						</sync>
+					</teethSyncs>
+					<sourceCollisionHullPoints>
+						<top>
+							<range>
+								<point>-1.25331 1.16709 -2.14028</point>
+								<point>-1.25331 1.1671 -2.07684</point>
+								<point>-1.25331 1.1671 -2.0134</point>
+								<point>-1.25331 1.1671 -1.94996</point>
+								<point>-1.25331 1.16711 -1.88652</point>
+								<point>-1.25331 1.16711 -1.82308</point>
+								<point>-1.25331 1.16711 -1.75964</point>
+								<point>-1.25331 1.16712 -1.69619</point>
+								<point>-1.26331 1.16712 -1.63275</point>
+								<point>-1.25331 1.16713 -1.56931</point>
+								<point>-1.26331 1.16713 -1.50587</point>
+								<point>-1.25331 1.16713 -1.44243</point>
+								<point>-1.25331 1.16714 -1.37899</point>
+								<point>-1.49331 1.16714 -1.31555</point>
+								<point>-1.49331 1.16714 -1.25211</point>
+								<point>-1.49331 1.16714 -1.18867</point>
+								<point>-1.49331 1.16714 -1.12523</point>
+								<point>-1.49331 1.16714 -1.06179</point>
+								<point>-1.49331 1.16714 -0.998346</point>
+								<point>-1.49331 1.16714 -0.934905</point>
+								<point>-1.49331 1.16714 -0.871465</point>
+								<point>-1.49331 1.16714 -0.808024</point>
+								<point>-1.25331 0.777217 -0.744583</point>
+								<point>-1.49331 1.16714 -0.681142</point>
+								<point>-1.49331 1.16714 -0.617701</point>
+								<point>-1.49331 1.16714 -0.554261</point>
+								<point>-1.49331 1.16713 -0.49082</point>
+								<point>-1.49331 1.16713 -0.427379</point>
+								<point>-1.49331 1.16713 -0.363938</point>
+								<point>-1.49331 1.16713 -0.300497</point>
+								<point>-1.49331 1.16713 -0.237057</point>
+								<point>-1.49331 1.16713 -0.173616</point>
+								<point>-1.49331 1.16713 -0.110175</point>
+								<point>-1.49331 1.16713 -0.046735</point>
+								<point>-1.49331 1.16713 0.016706</point>
+								<point>-1.49331 1.16713 0.080147</point>
+								<point>-1.49331 1.16713 0.143588</point>
+								<point>-1.49331 1.16713 0.207029</point>
+								<point>-1.49331 1.16713 0.270469</point>
+								<point>-1.49331 1.16713 0.33391</point>
+								<point>-1.49331 1.16713 0.397351</point>
+								<point>-1.49331 1.16713 0.460792</point>
+								<point>-1.49331 1.16713 0.524233</point>
+								<point>-1.49331 1.16713 0.587673</point>
+								<point>-1.49331 1.16713 0.651114</point>
+								<point>-1.25331 0.787591 0.714555</point>
+								<point>-1.49331 1.16713 0.777996</point>
+								<point>-1.49331 1.16713 0.841437</point>
+								<point>-1.49331 1.16713 0.904877</point>
+								<point>-1.49331 1.16713 0.968318</point>
+								<point>-1.49331 1.16713 1.03176</point>
+								<point>-1.49331 1.16713 1.0952</point>
+								<point>-1.49331 1.16713 1.15864</point>
+								<point>-1.49331 1.16713 1.22208</point>
+								<point>-1.49331 1.16713 1.28552</point>
+								<point>-1.49331 1.16713 1.34896</point>
+								<point>-1.49331 1.16713 1.4124</point>
+								<point>-1.49331 1.16713 1.47584</point>
+								<point>-1.49331 1.16713 1.53929</point>
+								<point>-1.49331 1.16713 1.60273</point>
+								<point>-1.49331 1.16713 1.66617</point>
+								<point>-1.49331 1.16713 1.72961</point>
+								<point>-1.49331 1.16713 1.79305</point>
+								<point>-1.49331 1.16713 1.85649</point>
+								<point>-1.49331 1.16713 1.91993</point>
+								<point>-1.49331 1.16713 1.98337</point>
+								<point>-1.49331 1.16713 2.04681</point>
+								<point>-1.49331 1.16713 2.11025</point>
+								<point>-1.49331 1.16713 2.17369</point>
+							</range>
+						</top>
+					</sourceCollisionHullPoints>
+					<trackPairIdx>0</trackPairIdx>
+				</right>
+			</physicalTracks>
+			<repairTime>6.85714293</repairTime>
+		</Chassis_S28_UDES_15_16_LS_BOT>
+	</chassis>
+	<turrets0>
+		<Turret_1_S28_UDES_15_16_LS_BOT>
+			<userString>#sweden_vehicles:Turret_1_S28_UDES_15_16</userString>
+			<tags></tags>
+			<level>10</level>
+			<price>66000</price>
+			<notInShop>true</notInShop>
+			<armor>
+				<armor_1>100</armor_1>
+				<armor_2>280</armor_2>
+				<armor_3>40</armor_3>
+				<armor_4>20</armor_4>
+				<armor_5>20</armor_5>
+				<armor_6>10</armor_6>
+				<armor_7>170</armor_7>
+				<armor_8>0</armor_8>
+				<armor_9>135</armor_9>
+				<armor_10>135</armor_10>
+				<armor_11>210</armor_11>
+				<armor_12>100</armor_12>
+				<armor_13>160</armor_13>
+				<armor_14>115</armor_14>
+				<armor_15>200</armor_15>
+			</armor>
+			<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
+			<weight>9605</weight>
+			<maxHealth>390</maxHealth>
+			<rotationSpeed>40</rotationSpeed>
+			<turretRotatorHealth>
+				<maxHealth>170</maxHealth>
+				<maxRegenHealth>85</maxRegenHealth>
+				<repairCost>1.0</repairCost>
+			</turretRotatorHealth>
+			<circularVisionRadius>400</circularVisionRadius>
+			<surveyingDeviceHealth>
+				<maxHealth>120</maxHealth>
+				<maxRegenHealth>60</maxRegenHealth>
+				<repairCost>1.0</repairCost>
+			</surveyingDeviceHealth>
+			<guns>
+				<_120mm_strvkan_L_40_S28_UDES_15_16_LS_BOT>shared
+					<maxAmmo>40</maxAmmo>
+					<unlocks></unlocks>
+					<armor>
+						<armor_1>280</armor_1>
+						<armor_2>200</armor_2>
+						<armor_3>40</armor_3>
+						<armor_4>20</armor_4>
+						<armor_5>20</armor_5>
+						<armor_6>20</armor_6>
+						<armor_7>60</armor_7>
+						<gun>60</gun>
+					</armor>
+					<turretYawLimits>-180 180</turretYawLimits>
+					<pitchLimits>
+						<minPitch>0 -20 1 -20</minPitch>
+						<maxPitch>0 6 1 6</maxPitch>
+					</pitchLimits>
+					<invisibilityFactorAtShot>0.18</invisibilityFactorAtShot>
+					<reloadTime>9.4</reloadTime>
+					<aimingTime>2.2</aimingTime>
+					<shotDispersionRadius>0.35</shotDispersionRadius>
+					<shotDispersionFactors>
+						<turretRotation>0.08</turretRotation>
+						<afterShot>4.0</afterShot>
+						<whileGunDamaged>2.0</whileGunDamaged>
+					</shotDispersionFactors>
+					<models>
+						<undamaged>vehicles/sweden/S28_UDES_15_16/normal/lod0/Gun_02.model</undamaged>
+						<destroyed>vehicles/sweden/S28_UDES_15_16/crash/lod0/Gun_02.model</destroyed>
+						<exploded>vehicles/sweden/S28_UDES_15_16/crash/lod0/Gun_02.model</exploded>
+					</models>
+					<hitTester>
+						<collisionModelServer>vehicles/sweden/S28_UDES_15_16/collision/Gun_02.model</collisionModelServer>
+						<collisionModelClient>vehicles/sweden/S28_UDES_15_16/collision_client/Gun_02.model</collisionModelClient>
+					</hitTester>
+					<effects>shot_large_mb</effects>
+					<reloadEffect>reload115_152</reloadEffect>
+					<customizationSlots>
+						<slot>
+							<slotType>paint</slotType>
+							<slotId>41000</slotId>
+							<anchorPosition>0.000112 0.008987 2.01364</anchorPosition>
+							<anchorDirection>0 0 1</anchorDirection>
+							<applyTo>4096</applyTo>
+						</slot>
+						<slot>
+							<slotType>paint</slotType>
+							<slotId>41001</slotId>
+							<anchorPosition>0 0.255873 0.255874</anchorPosition>
+							<anchorDirection>0 0.707107 0.707107</anchorDirection>
+							<applyTo>16384</applyTo>
+						</slot>
+						<slot>
+							<slotType>camouflage</slotType>
+							<slotId>42000</slotId>
+							<anchorPosition>0.000112 0.008987 2.01364</anchorPosition>
+							<anchorDirection>0 0 1</anchorDirection>
+							<applyTo>4096</applyTo>
+						</slot>
+						<slot>
+							<slotType>insigniaOnGun</slotType>
+							<slotId>49000</slotId>
+							<rayStart>0 0 2.61305</rayStart>
+							<rayEnd>0 0 3.31305</rayEnd>
+							<rayUp>0.104183 0 0</rayUp>
+							<size>0.7</size>
+						</slot>
+					</customizationSlots>
+					<customization>
+						<customizableVehicleAreas>
+							<paint>GUN GUN_2</paint>
+							<camouflage>GUN</camouflage>
+						</customizableVehicleAreas>
+					</customization>
+					<edgeByVisualModel>false</edgeByVisualModel>
+					<camouflage>
+						<density>113.836 115.502</density>
+						<aoTextureSize>512 512</aoTextureSize>
+					</camouflage>
+				</_120mm_strvkan_L_40_S28_UDES_15_16_LS_BOT>
+			</guns>
+			<models>
+				<undamaged>vehicles/sweden/S28_UDES_15_16/normal/lod0/Turret_01.model</undamaged>
+				<destroyed>vehicles/sweden/S28_UDES_15_16/crash/lod0/Turret_01.model</destroyed>
+				<exploded>vehicles/sweden/S28_UDES_15_16/crash/lod0/Turret_01.model</exploded>
+			</models>
+			<hitTester>
+				<collisionModelServer>vehicles/sweden/S28_UDES_15_16/collision/Turret_01.model</collisionModelServer>
+				<collisionModelClient>vehicles/sweden/S28_UDES_15_16/collision_client/Turret_01.model</collisionModelClient>
+			</hitTester>
+			<gunPosition>0.00680699991 0.460925013 0.443284005</gunPosition>
+			<wwturretRotatorSoundManual>tur_mech_trav</wwturretRotatorSoundManual>
+			<physicsShape>1.059 0 1.081 0.004 0.554 0.174 0.739 0.754 0.345 0.5 0.183 0.5 0.436 0.114 0.003</physicsShape>
+			<customizationSlots>
+				<slot>
+					<slotType>paint</slotType>
+					<slotId>31000</slotId>
+					<anchorPosition>0 0.659942 -1.70123</anchorPosition>
+					<anchorDirection>-0 1 -0</anchorDirection>
+				</slot>
+				<slot>
+					<slotType>camouflage</slotType>
+					<slotId>32000</slotId>
+					<anchorPosition>0 0.659946 -1.70123</anchorPosition>
+					<anchorDirection>-0 1 0</anchorDirection>
+				</slot>
+				<slot>
+					<slotType>player</slotType>
+					<slotId>33000</slotId>
+					<rayStart>-1.2425 0.283769 0.43398</rayStart>
+					<rayEnd>-1.06937 0.196418 0.385045</rayEnd>
+					<rayUp>0 1 0</rayUp>
+					<size>0.3</size>
+				</slot>
+				<slot>
+					<slotType>player</slotType>
+					<slotId>33001</slotId>
+					<isMirrored>true</isMirrored>
+					<rayStart>1.20601 0.294242 0.398833</rayStart>
+					<rayEnd>1.06639 0.156939 0.358188</rayEnd>
+					<rayUp>0 1 0</rayUp>
+					<size>0.3</size>
+				</slot>
+			</customizationSlots>
+			<customization>
+				<customizableVehicleAreas>
+					<paint>TURRET</paint>
+					<camouflage>TURRET</camouflage>
+				</customizableVehicleAreas>
+			</customization>
+			<camouflage>
+				<density>103.706 106.504</density>
+				<aoTextureSize>512 512</aoTextureSize>
+			</camouflage>
+		</Turret_1_S28_UDES_15_16_LS_BOT>
+	</turrets0>
+	<engines>
+		<Saab_Scania_DSI_14C_S28_UDES_15_16_LS_BOT>shared</Saab_Scania_DSI_14C_S28_UDES_15_16_LS_BOT>
+	</engines>
+	<fuelTanks>
+		<Large_LS_BOT>shared</Large_LS_BOT>
+	</fuelTanks>
+	<radios>
+		<Ra_421_1_S28_UDES_15_16_LS_BOT>shared</Ra_421_1_S28_UDES_15_16_LS_BOT>
+	</radios>
+	<clientAdjustmentFactors></clientAdjustmentFactors>
+	<physics>
+		<detailed>
+			<engines>
+				<Saab_Scania_DSI_14C_S28_UDES_15_16_LS_BOT>
+					<smplEnginePower>610</smplEnginePower>
+					<smplFwMaxSpeed>50</smplFwMaxSpeed>
+				</Saab_Scania_DSI_14C_S28_UDES_15_16_LS_BOT>
+			</engines>
+			<chassis>
+				<Chassis_S28_UDES_15_16_LS_BOT>
+					<axleCount>5</axleCount>
+					<grounds>
+						<soft>
+							<rollingFriction>0.1449</rollingFriction>
+						</soft>
+						<medium>
+							<rollingFriction>0.07245</rollingFriction>
+						</medium>
+						<firm>
+							<rollingFriction>0.0644</rollingFriction>
+						</firm>
+					</grounds>
+				</Chassis_S28_UDES_15_16_LS_BOT>
+			</chassis>
+		</detailed>
+	</physics>
+	<siege_mode>
+		<switchOnTime>0</switchOnTime>
+		<switchOffTime>0</switchOffTime>
+		<engineDamageCoeff>2</engineDamageCoeff>
+		<soundStateChange>
+			<on>strv_siege_mode_on_PC</on>
+			<off>strv_siege_mode_off_PC</off>
+		</soundStateChange>
+		<autoSwitchOffRequiredVehicleSpeed>23</autoSwitchOffRequiredVehicleSpeed>
+		<autoSwitchOnRequiredVehicleSpeed>10</autoSwitchOnRequiredVehicleSpeed>
+	</siege_mode>
+	<hull_aiming>
+		<pitch>
+			<isFlexible>True</isFlexible>
+			<wheelCorrectionCenterZ>1.165</wheelCorrectionCenterZ>
+			<wheelsCorrectionSpeed>10</wheelsCorrectionSpeed>
+			<wheelsCorrectionAngles>
+				<pitchMin>-5</pitchMin>
+				<pitchMax>7</pitchMax>
+			</wheelsCorrectionAngles>
+		</pitch>
+		<yawDisabled></yawDisabled>
+	</hull_aiming>
+	<useHullZSize>True</useHullZSize>
+	<useHullZOffset>True</useHullZOffset>
+	<effects>
+		<collision></collision>
+		<damagedStateGroup>large</damagedStateGroup>
+	</effects>
+	<emblems>
+		<default>15515</default>
+		<lodDist>MEDIUM</lodDist>
+		<alpha>0.88</alpha>
+	</emblems>
+</root>

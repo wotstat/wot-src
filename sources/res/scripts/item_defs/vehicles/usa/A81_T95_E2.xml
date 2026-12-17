@@ -722,7 +722,7 @@
 				<slotType>attachment</slotType>
 				<slotId>18000</slotId>
 				<position>-1.642 0.316 -1.377</position>
-				<rotation>-0 0 1.5691</rotation>
+				<rotation>0 0 1.5691</rotation>
 				<scale>1 1 1</scale>
 				<applyType>universal</applyType>
 				<size>medium</size>
@@ -732,7 +732,7 @@
 				<slotType>attachment</slotType>
 				<slotId>18001</slotId>
 				<position>1.642 0.316 -1.377</position>
-				<rotation>0 3.141593 1.5691</rotation>
+				<rotation>0 -3.141592 1.5691</rotation>
 				<scale>1 1 1</scale>
 				<applyType>universal</applyType>
 				<size>medium</size>
@@ -1839,17 +1839,6 @@
 							<anchorShift>0.344451994</anchorShift>
 						</slot>
 						<slot>
-							<slotType>attachment</slotType>
-							<slotId>48000</slotId>
-							<size>medium</size>
-							<position>7.0000001e-06 0.372031987 0.344927996</position>
-							<rotation>0 0 -0</rotation>
-							<scale>1 1 1</scale>
-							<enableVisTunnel>true</enableVisTunnel>
-							<applyType>gunMantlet</applyType>
-							<hangerId>2</hangerId>
-						</slot>
-						<slot>
 							<slotType>insigniaOnGun</slotType>
 							<slotId>49000</slotId>
 							<size>0.476</size>
@@ -2311,14 +2300,26 @@
 				</slot>
 				<slot>
 					<slotType>attachment</slotType>
+					<slotId>38003</slotId>
+					<position>-0.142992005 0.983217001 0.409694999</position>
+					<rotation>0 0 0</rotation>
+					<scale>1 1 1</scale>
+					<applyType>gunMantlet</applyType>
+					<size>medium</size>
+					<enableVisTunnel>true</enableVisTunnel>
+					<hangerId>2</hangerId>
+				</slot>
+				<slot>
+					<slotType>attachment</slotType>
 					<slotId>38000</slotId>
-					<position>-0.687624991 1.07799399 -0.0140079996</position>
-					<rotation>-0 -0 0</rotation>
+					<position>-1.05417097 1.12689805 -0.67551899</position>
+					<rotation>0 0 0</rotation>
 					<scale>1 1 1</scale>
 					<applyType>turret</applyType>
 					<size>medium</size>
 					<enableVisTunnel>true</enableVisTunnel>
 					<hangerId>2</hangerId>
+					<hangerRotation>0 -1.48353 0</hangerRotation>
 				</slot>
 				<slot>
 					<slotType>attachment</slotType>

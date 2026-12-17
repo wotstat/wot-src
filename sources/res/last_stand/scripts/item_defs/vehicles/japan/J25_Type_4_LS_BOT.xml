@@ -1,0 +1,1253 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root xmlns:xmlref="http://bwt/xmlref">
+	<crew>
+		<commander></commander>
+		<gunner></gunner>
+		<driver></driver>
+		<radioman></radioman>
+		<loader></loader>
+		<loader></loader>
+	</crew>
+	<supplySlots>5 1 1 6 6 6 7 8 8 8</supplySlots>
+	<postProgressionTree>role_HT_assault</postProgressionTree>
+	<customRoleSlotOptions>2 4</customRoleSlotOptions>
+	<speedLimits>
+		<forward>25</forward>
+		<backward>12</backward>
+	</speedLimits>
+	<invisibility>
+		<moving>0.002</moving>
+		<still>0.003</still>
+		<camouflageBonus>0.02</camouflageBonus>
+		<firePenalty>0.005</firePenalty>
+	</invisibility>
+	<optDevsOverrides>
+		<camouflageNet>
+			<invisibilityBonus>0.05 0.075</invisibilityBonus>
+		</camouflageNet>
+		<deluxeCamouflageNet>
+			<invisibilityBonus>0.075</invisibilityBonus>
+		</deluxeCamouflageNet>
+		<additionalInvisibilityDevice>
+			<invisibilityBonus>0.03 0.04</invisibilityBonus>
+		</additionalInvisibilityDevice>
+		<trophyBasicAdditionalInvisibilityDevice>
+			<invisibilityBonus>0.03</invisibilityBonus>
+		</trophyBasicAdditionalInvisibilityDevice>
+		<trophyUpgradedAdditionalInvisibilityDevice>
+			<invisibilityBonus>0.05</invisibilityBonus>
+		</trophyUpgradedAdditionalInvisibilityDevice>
+		<deluxeAdditionalInvisibilityDevice>
+			<invisibilityBonus>0.06</invisibilityBonus>
+		</deluxeAdditionalInvisibilityDevice>
+	</optDevsOverrides>
+	<repairCost>8.90</repairCost>
+	<crewXpFactor>1.0</crewXpFactor>
+	<camouflage>
+		<priceFactor>1.8</priceFactor>
+		<density>1.35 1.35</density>
+	</camouflage>
+	<hull>
+		<armor>
+			<armor_1>290</armor_1>
+			<armor_2>290</armor_2>
+			<armor_3>140</armor_3>
+			<armor_4>140</armor_4>
+			<armor_5>75</armor_5>
+			<armor_6>50</armor_6>
+			<armor_7>35
+				<vehicleDamageFactor>0</vehicleDamageFactor>
+			</armor_7>
+			<armor_8>0</armor_8>
+			<armor_9>130</armor_9>
+			<armor_10>230</armor_10>
+			<armor_11>150</armor_11>
+			<armor_12>80</armor_12>
+			<armor_13>260</armor_13>
+			<armor_14>65</armor_14>
+			<armor_15>240</armor_15>
+			<armor_17>300</armor_17>
+			<armor_18>240</armor_18>
+			<armor_19>140</armor_19>
+			<armor_20>135</armor_20>
+			<armor_21>50</armor_21>
+			<armor_22>290</armor_22>
+			<armor_23>240</armor_23>
+			<armor_24>300</armor_24>
+		</armor>
+		<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
+		<weight>78030</weight>
+		<maxHealth>1720</maxHealth>
+		<ammoBayHealth>
+			<maxHealth>260</maxHealth>
+			<maxRegenHealth>175</maxRegenHealth>
+			<repairCost>1.0</repairCost>
+		</ammoBayHealth>
+		<models>
+			<undamaged>vehicles/japan/J25_Type_4/normal/lod0/Hull.model</undamaged>
+			<destroyed>vehicles/japan/J25_Type_4/crash/lod0/Hull.model</destroyed>
+			<exploded>vehicles/japan/J25_Type_4/crash/lod0/Hull.model</exploded>
+		</models>
+		<swinging>
+			<lodDist>FAR</lodDist>
+			<pitchParams>0.2 36 0.34 1 0.04 0.26</pitchParams>
+			<rollParams>1 0.2 36 0.34 1 0.04 0.26</rollParams>
+			<sensitivityToImpulse>0.08</sensitivityToImpulse>
+		</swinging>
+		<exhaust>
+			<pixie>gas_large</pixie>
+			<nodes>HP_Track_Exhaus_1</nodes>
+		</exhaust>
+		<turretPositions>
+			<turret>0.000000 1.02122 -0.03484</turret>
+		</turretPositions>
+		<hitTester>
+			<collisionModelServer>vehicles/japan/J25_Type_4/collision/Hull.model</collisionModelServer>
+			<collisionModelClient>vehicles/japan/J25_Type_4/collision_client/Hull.model</collisionModelClient>
+		</hitTester>
+		<hangarShadowTexture>vehicles/japan/J25_Type_4/Type_4_HangarShadowMap.dds</hangarShadowTexture>
+		<customizationSlots>
+			<slot>
+				<slotType>clan</slotType>
+				<slotId>10000</slotId>
+				<rayStart>-0.031274 0.389933 3.75124</rayStart>
+				<rayEnd>-0.030879 0.196629 3.69991</rayEnd>
+				<rayUp>0 0 -1</rayUp>
+				<size>0.32</size>
+			</slot>
+			<slot>
+				<slotType>paint</slotType>
+				<slotId>11000</slotId>
+				<anchorPosition>0 1.15649 -3.85178</anchorPosition>
+				<anchorDirection>0 0.287566 -0.957761</anchorDirection>
+			</slot>
+			<slot>
+				<slotType>camouflage</slotType>
+				<slotId>12000</slotId>
+				<anchorPosition>0 1.15649 -3.85178</anchorPosition>
+				<anchorDirection>0 0.287566 -0.957761</anchorDirection>
+			</slot>
+		</customizationSlots>
+		<customization>
+			<customizableVehicleAreas>
+				<paint>HULL</paint>
+				<camouflage>HULL</camouflage>
+			</customizableVehicleAreas>
+		</customization>
+		<camouflage>
+			<density>96.2529 95.2364</density>
+			<aoTextureSize>1024 1024</aoTextureSize>
+		</camouflage>
+	</hull>
+	<chassis>
+		<Chassis_J25_Type_4_LS_BOT_2>
+			<notInShop>True</notInShop>
+			<userString>#japan_vehicles:Chassis_J25_Type_4_2</userString>
+			<tags></tags>
+			<level>9</level>
+			<price>68000</price>
+			<armor>
+				<leftTrack>50</leftTrack>
+				<rightTrack>50</rightTrack>
+			</armor>
+			<weight>40000</weight>
+			<terrainResistance>1.1 1.2 1.8</terrainResistance>
+			<brakeForce>72000</brakeForce>
+			<rotationIsAroundCenter>false</rotationIsAroundCenter>
+			<rotationSpeed>20</rotationSpeed>
+			<shotDispersionFactors>
+				<vehicleMovement>0.18</vehicleMovement>
+				<vehicleRotation>0.18</vehicleRotation>
+			</shotDispersionFactors>
+			<bulkHealthFactor>3.0</bulkHealthFactor>
+			<maxHealth>270</maxHealth>
+			<maxRegenHealth>202</maxRegenHealth>
+			<repairCost>5.0</repairCost>
+			<models>
+				<undamaged>vehicles/japan/J25_Type_4/normal/lod0/Chassis.model</undamaged>
+				<destroyed>vehicles/japan/J25_Type_4/crash/lod0/Chassis.model</destroyed>
+				<exploded>vehicles/japan/J25_Type_4/crash/lod0/Chassis.model</exploded>
+			</models>
+			<traces>
+				<lodDist>FAR</lodDist>
+				<bufferPrefs>largeTank</bufferPrefs>
+				<textureSet>germany_02</textureSet>
+				<size>0.5 1.02</size>
+			</traces>
+			<tracks>
+				<lodDist>MEDIUM_TRACK</lodDist>
+				<trackPair>
+					<trackPairIdx>0</trackPairIdx>
+					<leftMaterial>track_mat_L_skinned</leftMaterial>
+					<rightMaterial>track_mat_R_skinned</rightMaterial>
+					<textureScale>-2.05</textureScale>
+					<trackDebris>
+						<isLeft>true</isLeft>
+						<destructionEffect></destructionEffect>
+						<physicalParams>
+							<renderModelOffset>-0.0270269997</renderModelOffset>
+							<lengthwiseSpringLength>0.153124005</lengthwiseSpringLength>
+							<widthwiseSpringLength>0.932376027</widthwiseSpringLength>
+							<hingeJointStiffness>3500</hingeJointStiffness>
+							<torsionStiffnessStep>7</torsionStiffnessStep>
+							<wheelGroups>
+								<wheelGroup>
+									<wheelName>WD_L6</wheelName>
+									<wheelName>WD_L0</wheelName>
+									<groupRadius>0.422362</groupRadius>
+									<groupInnerOffset>0.593006015</groupInnerOffset>
+									<groupOuterOffset>-0.493005991</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>W_L9</wheelName>
+									<wheelName>W_L8</wheelName>
+									<wheelName>W_L7</wheelName>
+									<wheelName>W_L6</wheelName>
+									<wheelName>W_L5</wheelName>
+									<wheelName>W_L4</wheelName>
+									<wheelName>W_L3</wheelName>
+									<wheelName>W_L2</wheelName>
+									<wheelName>W_L1</wheelName>
+									<wheelName>W_L0</wheelName>
+									<groupRadius>0.367828995</groupRadius>
+									<groupInnerOffset>0.593006015</groupInnerOffset>
+									<groupOuterOffset>-0.493005991</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_L5</wheelName>
+									<wheelName>WD_L4</wheelName>
+									<wheelName>WD_L3</wheelName>
+									<wheelName>WD_L2</wheelName>
+									<wheelName>WD_L1</wheelName>
+									<groupRadius>0.150644004</groupRadius>
+									<groupInnerOffset>0.593006015</groupInnerOffset>
+									<groupOuterOffset>-0.493005991</groupOuterOffset>
+								</wheelGroup>
+							</wheelGroups>
+							<hullCollider>
+								<boxCollider>1.96676397 0 0 0 1.95841396 0 0 0 9.79522991 0 1.40727198 -0.144565001</boxCollider>
+								<boxCollider>4.36121321 0 0 0 0.661321998 0 0 0 9.81912136 0 1.95825601 -0.136785001</boxCollider>
+								<boxCollider>0.300000012 0 0 0 1 0 0 0 9.91972923 -2.19883394 1.22362399 -0.105985999</boxCollider>
+							</hullCollider>
+						</physicalParams>
+					</trackDebris>
+					<trackDebris>
+						<isLeft>false</isLeft>
+						<destructionEffect></destructionEffect>
+						<physicalParams>
+							<renderModelOffset>-0.0270310007</renderModelOffset>
+							<lengthwiseSpringLength>0.153072</lengthwiseSpringLength>
+							<widthwiseSpringLength>0.932365</widthwiseSpringLength>
+							<hingeJointStiffness>3500</hingeJointStiffness>
+							<torsionStiffnessStep>7</torsionStiffnessStep>
+							<wheelGroups>
+								<wheelGroup>
+									<wheelName>WD_R6</wheelName>
+									<groupRadius>0.422309011</groupRadius>
+									<groupInnerOffset>-0.593006015</groupInnerOffset>
+									<groupOuterOffset>0.493005991</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>W_R9</wheelName>
+									<wheelName>W_R8</wheelName>
+									<wheelName>W_R7</wheelName>
+									<wheelName>W_R6</wheelName>
+									<wheelName>W_R5</wheelName>
+									<wheelName>W_R4</wheelName>
+									<wheelName>W_R3</wheelName>
+									<wheelName>W_R2</wheelName>
+									<wheelName>W_R1</wheelName>
+									<wheelName>W_R0</wheelName>
+									<groupRadius>0.367828995</groupRadius>
+									<groupInnerOffset>-0.593006015</groupInnerOffset>
+									<groupOuterOffset>0.493005991</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_R5</wheelName>
+									<wheelName>WD_R4</wheelName>
+									<wheelName>WD_R3</wheelName>
+									<wheelName>WD_R2</wheelName>
+									<wheelName>WD_R1</wheelName>
+									<groupRadius>0.15064</groupRadius>
+									<groupInnerOffset>-0.593006015</groupInnerOffset>
+									<groupOuterOffset>0.493005991</groupOuterOffset>
+								</wheelGroup>
+								<wheelGroup>
+									<wheelName>WD_R0</wheelName>
+									<groupRadius>0.420076013</groupRadius>
+									<groupInnerOffset>-0.593006015</groupInnerOffset>
+									<groupOuterOffset>0.493005991</groupOuterOffset>
+								</wheelGroup>
+							</wheelGroups>
+							<hullCollider>
+								<boxCollider>1.96676397 0 0 0 1.95841396 0 0 0 9.79522991 -0 1.40727198 -0.144565001</boxCollider>
+								<boxCollider>4.36121321 0 0 0 0.661321998 0 0 0 9.81912136 -0 1.95825601 -0.136785001</boxCollider>
+								<boxCollider>0.300000012 0 0 0 1 0 0 0 9.91972923 2.19883394 1.22362399 -0.105985999</boxCollider>
+							</hullCollider>
+						</physicalParams>
+					</trackDebris>
+				</trackPair>
+			</tracks>
+			<wheels>
+				<lodDist>MEDIUM</lodDist>
+				<wheel>
+					<isLeft>false</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_R0</name>
+					<radius>0.497381002</radius>
+					<syncAngle>20</syncAngle>
+				</wheel>
+				<group>
+					<isLeft>false</isLeft>
+					<template>WD_R</template>
+					<radius>0.147394001</radius>
+					<startIndex>1</startIndex>
+					<count>5</count>
+				</group>
+				<wheel>
+					<isLeft>false</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_R6</name>
+					<radius>0.430611014</radius>
+					<syncAngle>20</syncAngle>
+				</wheel>
+				<group>
+					<isLeft>false</isLeft>
+					<template>W_R</template>
+					<radius>0.367828995</radius>
+					<startIndex>0</startIndex>
+					<count>10</count>
+				</group>
+				<wheel>
+					<isLeft>true</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_L0</name>
+					<radius>0.497381002</radius>
+					<syncAngle>20</syncAngle>
+				</wheel>
+				<group>
+					<isLeft>true</isLeft>
+					<template>WD_L</template>
+					<radius>0.147394001</radius>
+					<startIndex>1</startIndex>
+					<count>5</count>
+				</group>
+				<wheel>
+					<isLeft>true</isLeft>
+					<isLeading>true</isLeading>
+					<name>WD_L6</name>
+					<radius>0.430611014</radius>
+					<syncAngle>20</syncAngle>
+				</wheel>
+				<group>
+					<isLeft>true</isLeft>
+					<template>W_L</template>
+					<radius>0.367828995</radius>
+					<startIndex>0</startIndex>
+					<count>10</count>
+				</group>
+			</wheels>
+			<drivingWheels>WD_L0 WD_L6</drivingWheels>
+			<effects>
+				<lodDist>MEDIUM</lodDist>
+				<mud>largeTankMud</mud>
+			</effects>
+			<wwsoundPC>treads_type_pc</wwsoundPC>
+			<wwsoundNPC>trds_chf_npc</wwsoundNPC>
+			<hullPosition>0.000000 1.33563 0.000000</hullPosition>
+			<hitTester>
+				<collisionModelServer>vehicles/japan/J25_Type_4/collision/Chassis.model</collisionModelServer>
+				<collisionModelClient>vehicles/japan/J25_Type_4/collision_client/Chassis.model</collisionModelClient>
+			</hitTester>
+			<topRightCarryingPoint>1.51639 3.42226</topRightCarryingPoint>
+			<maxClimbAngle>25</maxClimbAngle>
+			<navmeshGirth>6.0</navmeshGirth>
+			<AODecals>
+				<decal>
+					<transform>4.13144016 0 0 0 1.56909001 0 0 0 9.85618973 0 0 0</transform>
+				</decal>
+			</AODecals>
+			<trackThickness>-0.0102</trackThickness>
+			<trackNodes>
+				<enable>true</enable>
+				<linkBones>false</linkBones>
+				<maxAmplitude>0.1</maxAmplitude>
+				<maxOffset>0.1</maxOffset>
+				<gravity>-9.8</gravity>
+				<elasticity>1100</elasticity>
+				<damping>2</damping>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L0</name>
+					<forwardElastK>1.8</forwardElastK>
+					<backwardElastK>0.55</backwardElastK>
+					<offset>-0.072</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R0</name>
+					<forwardElastK>1.8</forwardElastK>
+					<backwardElastK>0.55</backwardElastK>
+					<offset>-0.072</offset>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L1</name>
+					<forwardElastK>1.7</forwardElastK>
+					<backwardElastK>0.55</backwardElastK>
+					<offset>-0.072</offset>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L2</name>
+					<forwardElastK>1.6</forwardElastK>
+					<backwardElastK>0.55</backwardElastK>
+					<offset>-0.072</offset>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L3</name>
+					<forwardElastK>1.5</forwardElastK>
+					<backwardElastK>0.55</backwardElastK>
+					<offset>-0.072</offset>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L4</name>
+					<forwardElastK>1.4</forwardElastK>
+					<backwardElastK>0.55</backwardElastK>
+					<offset>-0.072</offset>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VT_L5</name>
+					<forwardElastK>1.3</forwardElastK>
+					<backwardElastK>0.55</backwardElastK>
+					<offset>-0.072</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R1</name>
+					<forwardElastK>1.7</forwardElastK>
+					<backwardElastK>0.55</backwardElastK>
+					<offset>-0.072</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R2</name>
+					<forwardElastK>1.6</forwardElastK>
+					<backwardElastK>0.55</backwardElastK>
+					<offset>-0.072</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R3</name>
+					<forwardElastK>1.5</forwardElastK>
+					<backwardElastK>0.55</backwardElastK>
+					<offset>-0.072</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R4</name>
+					<forwardElastK>1.4</forwardElastK>
+					<backwardElastK>0.55</backwardElastK>
+					<offset>-0.072</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VT_R5</name>
+					<forwardElastK>1.3</forwardElastK>
+					<backwardElastK>0.55</backwardElastK>
+					<offset>-0.072</offset>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VD_R0</name>
+					<forwardElastK>0.7</forwardElastK>
+					<backwardElastK>1.5</backwardElastK>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VD_L0</name>
+					<forwardElastK>0.7</forwardElastK>
+					<backwardElastK>1.5</backwardElastK>
+				</node>
+				<node>
+					<isLeft>true</isLeft>
+					<name>Track_VD_L1</name>
+					<forwardElastK>1.5</forwardElastK>
+					<backwardElastK>0.7</backwardElastK>
+				</node>
+				<node>
+					<isLeft>false</isLeft>
+					<name>Track_VD_R1</name>
+					<forwardElastK>1.5</forwardElastK>
+					<backwardElastK>0.7</backwardElastK>
+				</node>
+			</trackNodes>
+			<groundNodes>
+				<group>
+					<template>Track_L</template>
+					<startIndex>0</startIndex>
+					<count>10</count>
+					<isLeft>true</isLeft>
+					<minOffset>-0.06</minOffset>
+					<maxOffset>0.06</maxOffset>
+				</group>
+				<group>
+					<template>Track_R</template>
+					<startIndex>0</startIndex>
+					<count>10</count>
+					<isLeft>false</isLeft>
+					<minOffset>-0.06</minOffset>
+					<maxOffset>0.06</maxOffset>
+				</group>
+			</groundNodes>
+			<splineDesc>
+				<trackPair>
+					<trackPairIdx>0</trackPairIdx>
+					<segmentModelLeft>vehicles/japan/J25_Type_4/track/segment.model</segmentModelLeft>
+					<segmentModelRight>vehicles/japan/J25_Type_4/track/segment.model</segmentModelRight>
+					<left>vehicles/japan/J25_Type_4/track/left.track</left>
+					<right>vehicles/japan/J25_Type_4/track/right.track</right>
+					<segmentLength>0.155</segmentLength>
+					<segmentOffset>0.095</segmentOffset>
+					<atlas>
+						<UTiles>1</UTiles>
+						<VTiles>1</VTiles>
+					</atlas>
+				</trackPair>
+				<lodDist>SPLINE_TRACK</lodDist>
+			</splineDesc>
+			<physicalTracks>
+				<left>
+					<segmentsCount>135</segmentsCount>
+					<segmentsOuterThickness>0.0538449995</segmentsOuterThickness>
+					<segmentsInnerThickness>-0.000209000005</segmentsInnerThickness>
+					<segmentsPlaneOffset>-1.516</segmentsPlaneOffset>
+					<springsLength>
+						<backwardMovement>
+							<back>0.154330999</back>
+							<top>0.15355</top>
+							<front>0.151627004</front>
+							<bottom>0.08612</bottom>
+						</backwardMovement>
+						<forwardMovement>
+							<back>0.143877</back>
+							<top>0.147995993</top>
+							<front>0.161188006</front>
+							<bottom>0.08612</bottom>
+						</forwardMovement>
+					</springsLength>
+					<mainSegment>
+						<model>vehicles/japan/J25_Type_4/track/segment.model</model>
+						<length>0.155505002</length>
+					</mainSegment>
+					<collisionHull>
+						<bottom></bottom>
+						<top>
+							<part>
+								<xStart>-5.01402</xStart>
+								<xStep>0.077753</xStep>
+								<ySamples>1.61313 1.61313 1.61313 1.61313 1.61313 1.61313 1.61313 1.61313 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61314 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61315 1.61316 1.61423 1.61756 1.62088 1.6242 1.62752 1.63084 1.63417 1.63749 1.64081 1.64413 1.64746 1.65078 1.65422 1.65892 1.66362 1.66832 1.67302 1.67772 1.68242 1.68712 1.69182 1.69652 1.70122 1.70592 1.71062 1.71532 1.72002 1.72472 1.72942 1.73412 1.73882 1.74352 1.74822 1.74611 1.743 1.71913 1.68032 1.63124</ySamples>
+							</part>
+						</top>
+					</collisionHull>
+					<bottomWheels>
+						<wheel>WD_L6</wheel>
+						<wheel>W_L9</wheel>
+						<wheel>W_L8</wheel>
+						<wheel>W_L7</wheel>
+						<wheel>W_L6</wheel>
+						<wheel>W_L5</wheel>
+						<wheel>W_L4</wheel>
+						<wheel>W_L3</wheel>
+						<wheel>W_L2</wheel>
+						<wheel>W_L1</wheel>
+						<wheel>W_L0</wheel>
+						<wheel>WD_L0</wheel>
+					</bottomWheels>
+					<snapWheels>
+						<topFront>
+							<wheelName>WD_L0</wheelName>
+							<basePos>4.31576 1.07395</basePos>
+							<shiftVec>0.377945989 0.189201996</shiftVec>
+							<jointIdx>12</jointIdx>
+						</topFront>
+						<topBack>
+							<wheelName>WD_L6</wheelName>
+							<basePos>-4.56294 1.01596</basePos>
+							<shiftVec>-0.389762998 0.162167996</shiftVec>
+							<jointIdx>76</jointIdx>
+						</topBack>
+						<bottomBack>
+							<wheelName>W_L9</wheelName>
+							<basePos>-3.42227 0.394111</basePos>
+							<shiftVec>0.058242999 -0.367624015</shiftVec>
+							<jointIdx>90</jointIdx>
+						</bottomBack>
+						<bottomFront>
+							<wheelName>W_L0</wheelName>
+							<basePos>3.42226 0.39375</basePos>
+							<shiftVec>0.0969050005 -0.354618013</shiftVec>
+							<jointIdx>0</jointIdx>
+						</bottomFront>
+					</snapWheels>
+					<radiusOverrides>
+						<wheel>
+							<name>WD_L6</name>
+							<radius>0.421005994</radius>
+						</wheel>
+						<wheel>
+							<name>WD_L0</name>
+							<radius>0.421512991</radius>
+						</wheel>
+					</radiusOverrides>
+					<teethSyncs>
+						<syncWithMainModel>true</syncWithMainModel>
+						<segmentSyncPivotOffset>0</segmentSyncPivotOffset>
+						<sync>
+							<name>WD_L6</name>
+							<startAngle>-129.975998</startAngle>
+							<teethCount>18</teethCount>
+						</sync>
+						<sync>
+							<name>WD_L0</name>
+							<startAngle>-132.878998</startAngle>
+							<teethCount>18</teethCount>
+						</sync>
+					</teethSyncs>
+					<sourceCollisionHullPoints>
+						<top>
+							<range>
+								<point>-1.88466 1.70103 -5.01453</point>
+								<point>-1.88466 1.70103 -4.93677</point>
+								<point>-1.88466 1.70103 -4.85902</point>
+								<point>-1.88466 1.70103 -4.78127</point>
+								<point>-1.88466 1.70103 -4.70352</point>
+								<point>-1.88466 1.70103 -4.62576</point>
+								<point>-1.88466 1.70102 -4.54801</point>
+								<point>-1.88465 1.70102 -4.47026</point>
+								<point>-1.88465 1.70102 -4.39251</point>
+								<point>-1.88465 1.70102 -4.31475</point>
+								<point>-1.88465 1.70102 -4.237</point>
+								<point>-1.88465 1.70102 -4.15925</point>
+								<point>-1.88465 1.70102 -4.0815</point>
+								<point>-1.88465 1.70102 -4.00374</point>
+								<point>-1.88465 1.70102 -3.92599</point>
+								<point>-1.88465 1.70101 -3.84824</point>
+								<point>-1.88465 1.70101 -3.77048</point>
+								<point>-1.88465 1.70101 -3.69273</point>
+								<point>-1.88465 1.70101 -3.61498</point>
+								<point>-1.88465 1.70101 -3.53723</point>
+								<point>-1.88465 1.70101 -3.45947</point>
+								<point>-1.88465 1.70101 -3.38172</point>
+								<point>-1.88465 1.70101 -3.30397</point>
+								<point>-1.88465 1.70101 -3.22622</point>
+								<point>-1.88465 1.701 -3.14846</point>
+								<point>-1.88465 1.701 -3.07071</point>
+								<point>-1.88465 1.701 -2.99296</point>
+								<point>-1.88465 1.701 -2.91521</point>
+								<point>-1.88465 1.701 -2.83745</point>
+								<point>-1.88465 1.701 -2.7597</point>
+								<point>-1.88465 1.701 -2.68195</point>
+								<point>-1.88465 1.701 -2.6042</point>
+								<point>-1.88465 1.701 -2.52644</point>
+								<point>-1.88465 1.70099 -2.44869</point>
+								<point>-1.88465 1.70099 -2.37094</point>
+								<point>-1.88465 1.70099 -2.29319</point>
+								<point>-1.88465 1.70099 -2.21543</point>
+								<point>-1.88465 1.70099 -2.13768</point>
+								<point>-1.88465 1.70099 -2.05993</point>
+								<point>-1.88465 1.70099 -1.98218</point>
+								<point>-1.88465 1.70099 -1.90442</point>
+								<point>-1.88465 1.70099 -1.82667</point>
+								<point>-1.88465 1.70098 -1.74892</point>
+								<point>-1.88465 1.70098 -1.67116</point>
+								<point>-1.88465 1.70098 -1.59341</point>
+								<point>-1.88465 1.70098 -1.51566</point>
+								<point>-1.88465 1.70098 -1.43791</point>
+								<point>-1.88465 1.70098 -1.36015</point>
+								<point>-1.88465 1.70098 -1.2824</point>
+								<point>-1.88465 1.70098 -1.20465</point>
+								<point>-1.88465 1.70098 -1.1269</point>
+								<point>-1.88465 1.70097 -1.04914</point>
+								<point>-1.88465 1.70097 -0.971392</point>
+								<point>-1.88465 1.70097 -0.893639</point>
+								<point>-1.88465 1.70097 -0.815886</point>
+								<point>-1.88465 1.70097 -0.738134</point>
+								<point>-1.88465 1.70097 -0.660381</point>
+								<point>-1.88465 1.70097 -0.582629</point>
+								<point>-1.88465 1.70097 -0.504876</point>
+								<point>-1.88465 1.70097 -0.427123</point>
+								<point>-1.88465 1.70096 -0.349371</point>
+								<point>-1.88465 1.70096 -0.271618</point>
+								<point>-1.88465 1.70096 -0.193866</point>
+								<point>-1.88465 1.70096 -0.116113</point>
+								<point>-1.88465 1.70096 -0.038361</point>
+								<point>-1.88465 1.70096 0.039392</point>
+								<point>-1.88465 1.70096 0.117145</point>
+								<point>-1.88465 1.70096 0.194897</point>
+								<point>-1.88465 1.70096 0.272649</point>
+								<point>-1.88465 1.70095 0.350402</point>
+								<point>-1.88465 1.70095 0.428155</point>
+								<point>-1.88465 1.70095 0.505908</point>
+								<point>-1.88465 1.70095 0.58366</point>
+								<point>-1.88465 1.70095 0.661413</point>
+								<point>-1.88465 1.70095 0.739166</point>
+								<point>-1.88464 1.70095 0.816918</point>
+								<point>-1.88464 1.70095 0.89467</point>
+								<point>-1.88464 1.70095 0.972423</point>
+								<point>-1.88464 1.70094 1.05018</point>
+								<point>-1.88464 1.70094 1.12793</point>
+								<point>-1.88464 1.70094 1.20568</point>
+								<point>-1.88464 1.70094 1.28343</point>
+								<point>-1.88464 1.70094 1.36119</point>
+								<point>-1.88464 1.70094 1.43894</point>
+								<point>-1.88464 1.70094 1.51669</point>
+								<point>-1.88464 1.70094 1.59444</point>
+								<point>-1.88464 1.70093 1.6722</point>
+								<point>-1.88464 1.70093 1.74995</point>
+								<point>-1.64464 1.70201 1.8277</point>
+								<point>-1.64464 1.70533 1.90545</point>
+								<point>-1.64464 1.70865 1.98321</point>
+								<point>-1.64464 1.71197 2.06096</point>
+								<point>-1.64464 1.71529 2.13871</point>
+								<point>-1.64464 1.71862 2.21646</point>
+								<point>-1.64464 1.72194 2.29422</point>
+								<point>-1.64464 1.72526 2.37197</point>
+								<point>-1.64464 1.72858 2.44972</point>
+								<point>-1.64464 1.7319 2.52748</point>
+								<point>-1.64464 1.73522 2.60523</point>
+								<point>-1.64464 1.73854 2.68298</point>
+								<point>-1.64464 1.74198 2.76073</point>
+								<point>-1.64464 1.74668 2.83849</point>
+								<point>-1.64464 1.75138 2.91624</point>
+								<point>-1.64464 1.75608 2.99399</point>
+								<point>-1.64464 1.76078 3.07174</point>
+								<point>-1.64464 1.76547 3.1495</point>
+								<point>-1.64464 1.77017 3.22725</point>
+								<point>-1.64464 1.77487 3.305</point>
+								<point>-1.64464 1.77957 3.38275</point>
+								<point>-1.64464 1.78427 3.46051</point>
+								<point>-1.64464 1.78897 3.53826</point>
+								<point>-1.64464 1.79367 3.61601</point>
+								<point>-1.64464 1.79836 3.69376</point>
+								<point>-1.64464 1.80306 3.77152</point>
+								<point>-1.64464 1.80776 3.84927</point>
+								<point>-1.64464 1.81246 3.92702</point>
+								<point>-1.64464 1.81716 4.00478</point>
+								<point>-1.64464 1.82186 4.08253</point>
+								<point>-1.64464 1.82656 4.16028</point>
+								<point>-1.64464 1.83125 4.23803</point>
+								<point>-1.64464 1.83595 4.31579</point>
+								<point>-1.64464 1.83384 4.39354</point>
+								<point>-1.64464 1.83073 4.47129</point>
+								<point>-1.64464 1.80686 4.54904</point>
+								<point>-1.86464 1.76805 4.6268</point>
+								<point>-1.83464 1.71897 4.70455</point>
+							</range>
+						</top>
+					</sourceCollisionHullPoints>
+					<trackPairIdx>0</trackPairIdx>
+				</left>
+				<right>
+					<segmentsCount>135</segmentsCount>
+					<segmentsOuterThickness>0.0538549982</segmentsOuterThickness>
+					<segmentsInnerThickness>-0.000207999998</segmentsInnerThickness>
+					<segmentsPlaneOffset>1.516</segmentsPlaneOffset>
+					<springsLength>
+						<backwardMovement>
+							<back>0.154330999</back>
+							<top>0.15355</top>
+							<front>0.151627004</front>
+							<bottom>0.08612</bottom>
+						</backwardMovement>
+						<forwardMovement>
+							<back>0.143877</back>
+							<top>0.147995993</top>
+							<front>0.161188006</front>
+							<bottom>0.08612</bottom>
+						</forwardMovement>
+					</springsLength>
+					<mainSegment>
+						<model>vehicles/japan/J25_Type_4/track/segment.model</model>
+						<length>0.155403003</length>
+					</mainSegment>
+					<collisionHull>
+						<bottom></bottom>
+						<top>
+							<part>
+								<xStart>-5.01601</xStart>
+								<xStep>0.0777010024</xStep>
+								<ySamples>1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.61321 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.6132 1.61319 1.61319 1.61319 1.61319 1.61319 1.61319 1.61319 1.61319 1.61319 1.61319 1.61319 1.61319 1.61318 1.61318 1.61318 1.61318 1.61318 1.61318 1.61318 1.61318 1.61318 1.61318 1.61318 1.61318 1.61318 1.61317 1.61317 1.61317 1.61317 1.61317 1.61317 1.61317 1.61317 1.61317 1.61317 1.61317 1.61317 1.61316 1.61316 1.61316 1.61316 1.61316 1.61316 1.61316 1.61316 1.61316 1.61316 1.61316 1.61316 1.61316 1.61378 1.6171 1.62043 1.62376 1.62708 1.63041 1.63373 1.63706 1.64038 1.64371 1.64703 1.65036 1.65368 1.65838 1.66308 1.66779 1.67249 1.67719 1.68189 1.68659 1.6913 1.696 1.7007 1.7054 1.71011 1.71481 1.71951 1.72421 1.72892 1.73362 1.73832 1.74302 1.74772 1.7543 1.74454 1.72203 1.68629 1.6283</ySamples>
+							</part>
+						</top>
+					</collisionHull>
+					<bottomWheels>
+						<wheel>WD_R6</wheel>
+						<wheel>W_R9</wheel>
+						<wheel>W_R8</wheel>
+						<wheel>W_R7</wheel>
+						<wheel>W_R6</wheel>
+						<wheel>W_R5</wheel>
+						<wheel>W_R4</wheel>
+						<wheel>W_R3</wheel>
+						<wheel>W_R2</wheel>
+						<wheel>W_R1</wheel>
+						<wheel>W_R0</wheel>
+						<wheel>WD_R0</wheel>
+					</bottomWheels>
+					<snapWheels>
+						<topFront>
+							<wheelName>WD_R0</wheelName>
+							<basePos>4.31576 1.07395</basePos>
+							<shiftVec>0.375335008 0.188182995</shiftVec>
+							<jointIdx>12</jointIdx>
+						</topFront>
+						<topBack>
+							<wheelName>WD_R6</wheelName>
+							<basePos>-4.56294 1.01596</basePos>
+							<shiftVec>-0.389681011 0.162224993</shiftVec>
+							<jointIdx>76</jointIdx>
+						</topBack>
+						<bottomBack>
+							<wheelName>W_R9</wheelName>
+							<basePos>-3.42227 0.39411</basePos>
+							<shiftVec>0.0575359985 -0.367624015</shiftVec>
+							<jointIdx>90</jointIdx>
+						</bottomBack>
+						<bottomFront>
+							<wheelName>W_R0</wheelName>
+							<basePos>3.42226 0.39375</basePos>
+							<shiftVec>0.09405 -0.355387</shiftVec>
+							<jointIdx>0</jointIdx>
+						</bottomFront>
+					</snapWheels>
+					<radiusOverrides>
+						<wheel>
+							<name>WD_R6</name>
+							<radius>0.420955002</radius>
+						</wheel>
+						<wheel>
+							<name>WD_R0</name>
+							<radius>0.418716013</radius>
+						</wheel>
+					</radiusOverrides>
+					<teethSyncs>
+						<syncWithMainModel>true</syncWithMainModel>
+						<segmentSyncPivotOffset>0</segmentSyncPivotOffset>
+						<sync>
+							<name>WD_R6</name>
+							<startAngle>-129.975998</startAngle>
+							<teethCount>18</teethCount>
+						</sync>
+						<sync>
+							<name>WD_R0</name>
+							<startAngle>-133.244995</startAngle>
+							<teethCount>18</teethCount>
+						</sync>
+					</teethSyncs>
+					<sourceCollisionHullPoints>
+						<top>
+							<range>
+								<point>1.64459 1.70113 -5.01653</point>
+								<point>1.64459 1.70112 -4.93883</point>
+								<point>1.64459 1.70112 -4.86113</point>
+								<point>1.64459 1.70112 -4.78343</point>
+								<point>1.64459 1.70112 -4.70572</point>
+								<point>1.64459 1.70112 -4.62802</point>
+								<point>1.64459 1.70111 -4.55032</point>
+								<point>1.64459 1.70111 -4.47262</point>
+								<point>1.64459 1.70111 -4.39492</point>
+								<point>1.64459 1.70111 -4.31722</point>
+								<point>1.64459 1.70111 -4.23952</point>
+								<point>1.64459 1.70111 -4.16181</point>
+								<point>1.64459 1.7011 -4.08411</point>
+								<point>1.64459 1.7011 -4.00641</point>
+								<point>1.64459 1.7011 -3.92871</point>
+								<point>1.64459 1.7011 -3.85101</point>
+								<point>1.64459 1.7011 -3.77331</point>
+								<point>1.64459 1.70109 -3.69561</point>
+								<point>1.64459 1.70109 -3.6179</point>
+								<point>1.64459 1.70109 -3.5402</point>
+								<point>1.64459 1.70109 -3.4625</point>
+								<point>1.64459 1.70109 -3.3848</point>
+								<point>1.64459 1.70109 -3.3071</point>
+								<point>1.64459 1.70108 -3.2294</point>
+								<point>1.64459 1.70108 -3.1517</point>
+								<point>1.64459 1.70108 -3.074</point>
+								<point>1.64459 1.70108 -2.99629</point>
+								<point>1.64459 1.70108 -2.91859</point>
+								<point>1.64459 1.70107 -2.84089</point>
+								<point>1.64459 1.70107 -2.76319</point>
+								<point>1.64459 1.70107 -2.68549</point>
+								<point>1.64459 1.70107 -2.60779</point>
+								<point>1.64459 1.70107 -2.53009</point>
+								<point>1.64459 1.70107 -2.45238</point>
+								<point>1.64459 1.70106 -2.37468</point>
+								<point>1.64459 1.70106 -2.29698</point>
+								<point>1.64459 1.70106 -2.21928</point>
+								<point>1.64459 1.70106 -2.14158</point>
+								<point>1.64459 1.70105 -2.06388</point>
+								<point>1.64459 1.70105 -1.98618</point>
+								<point>1.64459 1.70105 -1.90847</point>
+								<point>1.64459 1.70105 -1.83077</point>
+								<point>1.64459 1.70105 -1.75307</point>
+								<point>1.64459 1.70104 -1.67537</point>
+								<point>1.64459 1.70104 -1.59767</point>
+								<point>1.6446 1.70104 -1.51997</point>
+								<point>1.6446 1.70104 -1.44227</point>
+								<point>1.6446 1.70103 -1.36456</point>
+								<point>1.6446 1.70103 -1.28686</point>
+								<point>1.6446 1.70103 -1.20916</point>
+								<point>1.6446 1.70103 -1.13146</point>
+								<point>1.6446 1.70103 -1.05376</point>
+								<point>1.6446 1.70102 -0.976058</point>
+								<point>1.6446 1.70102 -0.898356</point>
+								<point>1.6446 1.70102 -0.820655</point>
+								<point>1.6446 1.70102 -0.742953</point>
+								<point>1.6446 1.70102 -0.665252</point>
+								<point>1.6446 1.70101 -0.587551</point>
+								<point>1.6446 1.70101 -0.509849</point>
+								<point>1.6446 1.70101 -0.432148</point>
+								<point>1.6446 1.70101 -0.354446</point>
+								<point>1.6446 1.701 -0.276745</point>
+								<point>1.6446 1.701 -0.199044</point>
+								<point>1.6446 1.701 -0.121342</point>
+								<point>1.6446 1.701 -0.043641</point>
+								<point>1.6446 1.701 0.03406</point>
+								<point>1.6446 1.70099 0.111762</point>
+								<point>1.6446 1.70099 0.189463</point>
+								<point>1.6446 1.70099 0.267165</point>
+								<point>1.6446 1.70099 0.344866</point>
+								<point>1.6446 1.70098 0.422568</point>
+								<point>1.6446 1.70098 0.500268</point>
+								<point>1.6446 1.70098 0.57797</point>
+								<point>1.6446 1.70098 0.655672</point>
+								<point>1.6446 1.70098 0.733373</point>
+								<point>1.6446 1.70097 0.811075</point>
+								<point>1.6446 1.70097 0.888775</point>
+								<point>1.6446 1.70097 0.966477</point>
+								<point>1.6446 1.70097 1.04418</point>
+								<point>1.6446 1.70097 1.12188</point>
+								<point>1.6446 1.70096 1.19958</point>
+								<point>1.6446 1.70096 1.27728</point>
+								<point>1.6446 1.70096 1.35498</point>
+								<point>1.6446 1.70096 1.43269</point>
+								<point>1.6446 1.70095 1.51039</point>
+								<point>1.6446 1.70095 1.58809</point>
+								<point>1.6446 1.70095 1.66579</point>
+								<point>1.6446 1.70095 1.74349</point>
+								<point>1.6446 1.70157 1.82119</point>
+								<point>1.6446 1.70489 1.89889</point>
+								<point>1.6446 1.70822 1.9766</point>
+								<point>1.6446 1.71154 2.0543</point>
+								<point>1.6446 1.71487 2.132</point>
+								<point>1.6446 1.71819 2.2097</point>
+								<point>1.6446 1.72151 2.2874</point>
+								<point>1.6446 1.72484 2.3651</point>
+								<point>1.6446 1.72816 2.4428</point>
+								<point>1.6446 1.73149 2.5205</point>
+								<point>1.6446 1.73481 2.59821</point>
+								<point>1.6446 1.73813 2.67591</point>
+								<point>1.6446 1.74146 2.75361</point>
+								<point>1.6446 1.74615 2.83131</point>
+								<point>1.6446 1.75086 2.90901</point>
+								<point>1.6446 1.75556 2.98671</point>
+								<point>1.6446 1.76026 3.06442</point>
+								<point>1.6446 1.76496 3.14212</point>
+								<point>1.6446 1.76966 3.21982</point>
+								<point>1.6446 1.77436 3.29752</point>
+								<point>1.6446 1.77906 3.37522</point>
+								<point>1.6446 1.78376 3.45292</point>
+								<point>1.6446 1.78846 3.53062</point>
+								<point>1.6446 1.79316 3.60833</point>
+								<point>1.6446 1.79786 3.68603</point>
+								<point>1.6446 1.80257 3.76373</point>
+								<point>1.6446 1.80727 3.84143</point>
+								<point>1.6446 1.81197 3.91913</point>
+								<point>1.64461 1.81667 3.99683</point>
+								<point>1.64461 1.82137 4.07453</point>
+								<point>1.64461 1.82607 4.15224</point>
+								<point>1.64461 1.83077 4.22994</point>
+								<point>1.64461 1.83547 4.30764</point>
+								<point>1.64461 1.84205 4.38534</point>
+								<point>1.64461 1.83229 4.46304</point>
+								<point>1.64461 1.80977 4.54074</point>
+								<point>1.85461 1.77403 4.61844</point>
+								<point>1.88461 1.71604 4.69614</point>
+							</range>
+						</top>
+					</sourceCollisionHullPoints>
+					<trackPairIdx>0</trackPairIdx>
+				</right>
+			</physicalTracks>
+			<customizationSlots>
+				<slot>
+					<slotType>paint</slotType>
+					<slotId>21000</slotId>
+					<anchorPosition>-2.02622 0.789497 -0.126115</anchorPosition>
+					<anchorDirection>-0.930204988 0.362444997 -0.0578970015</anchorDirection>
+				</slot>
+				<slot>
+					<slotType>style</slotType>
+					<slotId>29000</slotId>
+					<anchorPosition>0.000082 3.62321 -0.035189</anchorPosition>
+					<anchorDirection>0 1 0</anchorDirection>
+				</slot>
+			</customizationSlots>
+			<customization>
+				<customizableVehicleAreas>
+					<paint>CHASSIS</paint>
+					<camouflage></camouflage>
+				</customizableVehicleAreas>
+			</customization>
+			<repairTime>6.85714293</repairTime>
+		</Chassis_J25_Type_4_LS_BOT_2>
+	</chassis>
+	<turrets0>
+		<Turret_1_J25_Type_4_LS_BOT>
+			<userString>#japan_vehicles:Turret_1_J25_Type_4</userString>
+			<tags></tags>
+			<level>9</level>
+			<price>50000</price>
+			<notInShop>true</notInShop>
+			<armor>
+				<armor_1>300</armor_1>
+				<armor_2>300</armor_2>
+				<armor_3>200</armor_3>
+				<armor_4>140</armor_4>
+				<armor_5>75</armor_5>
+				<armor_6>50</armor_6>
+				<armor_7>200</armor_7>
+				<armor_8>0</armor_8>
+				<armor_9>150
+					<vehicleDamageFactor>0</vehicleDamageFactor>
+				</armor_9>
+				<armor_10>200</armor_10>
+				<armor_11>90</armor_11>
+				<armor_12>300</armor_12>
+				<armor_13>170</armor_13>
+				<armor_14>200</armor_14>
+				<armor_15>300</armor_15>
+				<armor_16>90</armor_16>
+				<armor_17>300</armor_17>
+				<armor_18>270</armor_18>
+				<armor_19>230</armor_19>
+				<armor_20>210</armor_20>
+				<armor_21>130</armor_21>
+				<armor_22>170</armor_22>
+				<armor_23>140</armor_23>
+				<armor_24>110</armor_24>
+				<armor_25>110</armor_25>
+				<armor_26>90</armor_26>
+				<armor_27>75</armor_27>
+				<armor_28>200</armor_28>
+				<armor_29>160</armor_29>
+				<armor_30>140</armor_30>
+				<armor_31>190</armor_31>
+				<armor_32>130</armor_32>
+			</armor>
+			<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
+			<weight>35000</weight>
+			<maxHealth>430</maxHealth>
+			<rotationSpeed>18</rotationSpeed>
+			<turretRotatorHealth>
+				<maxHealth>170</maxHealth>
+				<maxRegenHealth>85</maxRegenHealth>
+				<repairCost>1.0</repairCost>
+			</turretRotatorHealth>
+			<circularVisionRadius>400</circularVisionRadius>
+			<surveyingDeviceHealth>
+				<maxHealth>115</maxHealth>
+				<maxRegenHealth>57</maxRegenHealth>
+				<repairCost>2.0</repairCost>
+			</surveyingDeviceHealth>
+			<guns>
+				<_140mm_50_3rd_Year_Type_4_J25_Type_4_LS_BOT>shared
+					<maxAmmo>60</maxAmmo>
+					<unlocks></unlocks>
+					<armor>
+						<gun>60</gun>
+					</armor>
+					<pitchLimits>
+						<minPitch>0 -20 1 -20</minPitch>
+						<maxPitch>0.00000 10.00 0.37222 10.00 0.45556 2.00 0.54444 2.00 0.62778 10.00 1.00000 10.00</maxPitch>
+					</pitchLimits>
+					<invisibilityFactorAtShot>0.152</invisibilityFactorAtShot>
+					<shotDispersionRadius>0.4</shotDispersionRadius>
+					<reloadTime>17.1</reloadTime>
+					<shotDispersionFactors>
+						<turretRotation>0.14</turretRotation>
+						<afterShot>4.0</afterShot>
+						<whileGunDamaged>2.0</whileGunDamaged>
+					</shotDispersionFactors>
+					<aimingTime>2.7</aimingTime>
+					<models>
+						<undamaged>vehicles/japan/J25_Type_4/normal/lod0/Gun_02.model</undamaged>
+						<destroyed>vehicles/japan/J25_Type_4/crash/lod0/Gun_02.model</destroyed>
+						<exploded>vehicles/japan/J25_Type_4/crash/lod0/Gun_02.model</exploded>
+					</models>
+					<hitTester>
+						<collisionModelServer>vehicles/japan/J25_Type_4/collision/Gun_02.model</collisionModelServer>
+						<collisionModelClient>vehicles/japan/J25_Type_4/collision_client/Gun_02.model</collisionModelClient>
+					</hitTester>
+					<effects>shot_largeext</effects>
+					<reloadEffect>reload115_152</reloadEffect>
+					<customizationSlots>
+						<slot>
+							<slotType>paint</slotType>
+							<slotId>41000</slotId>
+							<anchorPosition>0 -0.000463 2.30379</anchorPosition>
+							<anchorDirection>0 0 1</anchorDirection>
+							<applyTo>4096</applyTo>
+						</slot>
+						<slot>
+							<slotType>camouflage</slotType>
+							<slotId>42000</slotId>
+							<anchorPosition>0 -0.000463 2.30379</anchorPosition>
+							<anchorDirection>0 0 1</anchorDirection>
+							<applyTo>4096</applyTo>
+						</slot>
+						<slot>
+							<slotType>insigniaOnGun</slotType>
+							<slotId>49000</slotId>
+							<rayStart>0 -0.005471 1.19888</rayStart>
+							<rayEnd>0 -0.005471 1.88788</rayEnd>
+							<rayUp>0.195 0 0</rayUp>
+							<size>0.689</size>
+						</slot>
+					</customizationSlots>
+					<customization>
+						<customizableVehicleAreas>
+							<paint>GUN</paint>
+							<camouflage>GUN</camouflage>
+						</customizableVehicleAreas>
+					</customization>
+					<camouflage>
+						<tiling>0.61 0.25 0.000000 0.000000</tiling>
+						<density>102.417 104.351</density>
+						<aoTextureSize>512 512</aoTextureSize>
+					</camouflage>
+				</_140mm_50_3rd_Year_Type_4_J25_Type_4_LS_BOT>
+			</guns>
+			<models>
+				<undamaged>vehicles/japan/J25_Type_4/normal/lod0/Turret_01.model</undamaged>
+				<destroyed>vehicles/japan/J25_Type_4/crash/lod0/Turret_01.model</destroyed>
+				<exploded>vehicles/japan/J25_Type_4/crash/lod0/Turret_01.model</exploded>
+			</models>
+			<hitTester>
+				<collisionModelServer>vehicles/japan/J25_Type_4/collision/Turret_01.model</collisionModelServer>
+				<collisionModelClient>vehicles/japan/J25_Type_4/collision_client/Turret_01.model</collisionModelClient>
+			</hitTester>
+			<gunPosition>-0.000000 0.406659 1.59439</gunPosition>
+			<wwturretRotatorSoundManual>tur_mech_trav</wwturretRotatorSoundManual>
+			<physicsShape>1.012 0 1.007 0 0.818 -0.169 0.881 0.535 0.39 0.5 0.126 0.5 0.075 0 0</physicsShape>
+			<customizationSlots>
+				<slot>
+					<slotType>paint</slotType>
+					<slotId>31000</slotId>
+					<anchorPosition>-0 1.26602 0</anchorPosition>
+					<anchorDirection>0 1 0</anchorDirection>
+				</slot>
+				<slot>
+					<slotType>camouflage</slotType>
+					<slotId>32000</slotId>
+					<anchorPosition>-0 1.26602 0</anchorPosition>
+					<anchorDirection>0 1 0</anchorDirection>
+				</slot>
+				<slot>
+					<slotType>player</slotType>
+					<slotId>33000</slotId>
+					<rayStart>-1.35691 0.59826 0.797463</rayStart>
+					<rayEnd>-1.17416 0.556883 0.727516</rayEnd>
+					<rayUp>0 1 0</rayUp>
+					<size>0.32</size>
+				</slot>
+				<slot>
+					<slotType>player</slotType>
+					<slotId>33001</slotId>
+					<isMirrored>true</isMirrored>
+					<rayStart>1.31215 0.586179 0.778573</rayStart>
+					<rayEnd>1.22078 0.565491 0.7436</rayEnd>
+					<rayUp>0 1 0</rayUp>
+					<size>0.32</size>
+				</slot>
+				<slot>
+					<slotType>inscription</slotType>
+					<slotId>34000</slotId>
+					<rayStart>-1.42549 0.604089 -0.793613</rayStart>
+					<rayEnd>-1.23793 0.561622 -0.738659</rayEnd>
+					<rayUp>0 1 0</rayUp>
+					<size>0.8</size>
+				</slot>
+				<slot>
+					<slotType>inscription</slotType>
+					<slotId>34001</slotId>
+					<rayStart>1.35458 0.623337 -0.838772</rayStart>
+					<rayEnd>1.2608 0.602104 -0.811296</rayEnd>
+					<rayUp>0 1 0</rayUp>
+					<size>0.8</size>
+				</slot>
+			</customizationSlots>
+			<customization>
+				<customizableVehicleAreas>
+					<paint>TURRET</paint>
+					<camouflage>TURRET</camouflage>
+				</customizableVehicleAreas>
+			</customization>
+			<camouflage>
+				<tiling>0.64 0.64 0.000000 0.000000</tiling>
+				<density>81.123 79.52</density>
+				<aoTextureSize>512 512</aoTextureSize>
+			</camouflage>
+		</Turret_1_J25_Type_4_LS_BOT>
+	</turrets0>
+	<engines>
+		<_2x_Kawasaki_Type_98_Otsu_4_J25_Type_4_LS_BOT>shared</_2x_Kawasaki_Type_98_Otsu_4_J25_Type_4_LS_BOT>
+	</engines>
+	<fuelTanks>
+		<Large_LS_BOT>shared</Large_LS_BOT>
+	</fuelTanks>
+	<radios>
+		<_Type3_Ko_J25_Type_4_LS_BOT>shared</_Type3_Ko_J25_Type_4_LS_BOT>
+	</radios>
+	<physics>
+		<detailed>
+			<engines>
+				<_2x_Kawasaki_Type_98_Otsu_4_J25_Type_4_LS_BOT>
+					<smplEnginePower>1500</smplEnginePower>
+					<smplFwMaxSpeed>25</smplFwMaxSpeed>
+				</_2x_Kawasaki_Type_98_Otsu_4_J25_Type_4_LS_BOT>
+			</engines>
+			<chassis>
+				<Chassis_J25_Type_4_LS_BOT_2>
+					<grounds>
+						<soft>
+							<rollingFriction>0.1449</rollingFriction>
+						</soft>
+						<medium>
+							<rollingFriction>0.0966</rollingFriction>
+						</medium>
+						<firm>
+							<rollingFriction>0.08855</rollingFriction>
+						</firm>
+					</grounds>
+				</Chassis_J25_Type_4_LS_BOT_2>
+			</chassis>
+		</detailed>
+	</physics>
+	<clientAdjustmentFactors>
+		<armour>1.027497801</armour>
+	</clientAdjustmentFactors>
+	<effects>
+		<collision></collision>
+		<damagedStateGroup>large</damagedStateGroup>
+	</effects>
+	<emblems>
+		<default>15508</default>
+		<lodDist>MEDIUM</lodDist>
+		<alpha>0.88</alpha>
+	</emblems>
+</root>

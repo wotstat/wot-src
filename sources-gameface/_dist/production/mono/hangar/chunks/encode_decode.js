@@ -16,7 +16,7 @@ import {
   Yt as f,
   Zt as v,
   bi as p,
-  uo as y,
+  fo as y,
   zt as m,
 } from "./lib.js";
 var b = y.resolve("strings");

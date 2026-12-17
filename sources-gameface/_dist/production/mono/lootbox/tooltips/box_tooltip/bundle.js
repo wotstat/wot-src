@@ -1,13 +1,13 @@
 import { r as e } from "../../chunks/rolldown-runtime.js";
 import {
-  At as s,
-  B as t,
-  L as a,
+  Ft as s,
+  H as t,
+  Pt as a,
   R as o,
   V as i,
-  ft as r,
-  jt as c,
-  s as n,
+  pt as r,
+  s as c,
+  z as n,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { t as d } from "../../chunks/resources.js";
@@ -22,13 +22,13 @@ var u = {
       guaranteedBoxText: "boxTooltip.guaranteed.text",
     },
   },
-  [j, b] = i()(({ observableModel: e }) => {
-    const a = e.object().get().eventName;
+  [b, j] = t()(({ observableModel: e }) => {
+    const s = e.object().get().eventName;
     return {
       ...{ root: e.object() },
-      computes: { dynamicResources: t(() => d(u, a), { equals: s }) },
+      computes: { dynamicResources: i(() => d(u, s), { equals: a }) },
     };
-  }, c),
+  }, s),
   h = {
     base: "App_d60200ec",
     icon: "App_icon_370a809b",
@@ -41,8 +41,8 @@ var u = {
     fadeIn: "App_fadeIn_0",
   },
   v = e(r(), 1);
-var _ = a(function () {
-  const { model: e } = b(),
+var _ = o(function () {
+  const { model: e } = j(),
     { boxesCountToGuaranteed: s, boxCategory: t, eventName: a } = e.root.get(),
     { dynamicTexts: o } = e.computes.dynamicResources();
   return (0, v.jsxs)("div", {
@@ -75,8 +75,8 @@ var _ = a(function () {
     ],
   });
 });
-o(
-  (0, v.jsx)(j, {
-    children: (0, v.jsx)(n, { children: (0, v.jsx)(n.Decorator, { children: (0, v.jsx)(_, {}) }) }),
+n(
+  (0, v.jsx)(b, {
+    children: (0, v.jsx)(c, { children: (0, v.jsx)(c.Decorator, { children: (0, v.jsx)(_, {}) }) }),
   }),
 );

@@ -1,3 +1,4 @@
+from __future__ import absolute_import
 from collections import OrderedDict
 from goodies.goodie_helpers import getPriceWithDiscount
 from gui.Scaleform.genConsts.TOOLTIPS_CONSTANTS import TOOLTIPS_CONSTANTS
@@ -55,7 +56,8 @@ class WinbackSelectableBonus(SimpleBonus):
             return
 
     def getTooltip(self):
-        return [{b'level': (self.getLevel()), 
+        return [
+         {b'level': (self.getLevel()), 
             b'isDiscount': (self._isDiscount), 
             b'purchaseDiscount': (self.getPurchaseDiscount()), 
             b'researchDiscount': (self.getResearchDiscount())}]
@@ -69,7 +71,7 @@ class WinbackVehicleBonus(SimpleBonus):
         return
 
     def getVehicleCDs(self):
-        return self._value.keys()
+        return list(self._value)
 
     def getRentData(self, vehCD):
         return self._getVehData(vehCD).get(b'rent', {})

@@ -1,4 +1,7 @@
-import typing, adisp
+from __future__ import absolute_import
+import typing
+from future.utils import viewitems
+import adisp
 from wg_async import wg_async, wg_await, await_callback
 from BWUtil import AsyncReturn
 from gui.impl.gen.view_models.views.lobby.tank_setup.sub_views.base_setup_model import BaseSetupModel
@@ -147,7 +150,7 @@ class OptDeviceInteractor(BaseOptDeviceInteractor):
         optDevice = self._itemsCache.items.getItemByCD(int(itemIntCD))
         slotIdx = self.getInstalledLayout().index(optDevice)
         setupIdx = None
-        for layoutIdx, setup in self.getSetupLayout().setups.iteritems():
+        for layoutIdx, setup in viewitems(self.getSetupLayout().setups):
             if optDevice in setup:
                 setupIdx = layoutIdx
                 slotIdx = setup.index(optDevice)

@@ -375,7 +375,7 @@ class CustomizationService(_ServiceItemShopMixin, _ServiceHelpersMixin, ICustomi
         yaw = math.radians(cfg[b'v_start_angles'][0])
         pitch = math.radians(cfg[b'v_start_angles'][1])
         roll = math.radians(cfg[b'v_start_angles'][2])
-        shadowYOffset = cfg[b'shadow_forward_y_offset'] if BigWorld.getGraphicsSetting(b'RENDER_PIPELINE') == 1 else cfg[b'shadow_deferred_y_offset']
+        shadowYOffset = cfg[b'shadow_deferred_y_offset']
         g_eventBus.handleEvent(events.HangarCustomizationEvent(events.HangarCustomizationEvent.CHANGE_VEHICLE_MODEL_TRANSFORM, ctx={b'targetPos': targetPos, 
            b'rotateYPR': (
                         yaw, pitch, roll), 

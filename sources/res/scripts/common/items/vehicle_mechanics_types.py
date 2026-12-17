@@ -29,13 +29,17 @@ class VehicleMechanic(Enum):
     IMPROVED_RAMMING = b'improvedRamming'
     LOW_CHARGE_SHOT = b'lowChargeShot'
     MAGAZINE_GUN = b'magazineGun'
+    MOBILITY_RAMMING = b'mobilityRamming'
+    MOBILITY_RAMMING_MARK = b'mobilityRammingMark'
     OVERHEAT_GUN = b'overheatGun'
     OVERHEAT_STACKS = b'overheatStacks'
     PILLBOX_SIEGE_MODE = b'pillboxSiegeMode'
     POWER_MODE = b'powerMode'
     PROPELLANT_GUN = b'propellantAfterburnerGun'
     RECHARGEABLE_NITRO = b'rechargeableNitro'
+    REPLACEABLE_STACKS = b'replaceableStacks'
     ROCKET_ACCELERATION = b'rocketAcceleration'
+    SELF_HP_RECOVERY = b'selfHPRecovery'
     SHELL_PARAMS_SWITCHER = b'shellParamsSwitcher'
     SHELL_CALIBRATION = b'shellCalibration'
     SIEGE_MODE = b'siegeMode'
@@ -52,6 +56,7 @@ class VehicleMechanic(Enum):
     TURBOSHAFT_ENGINE = b'turboshaftEngine'
     TWIN_GUN = b'twinGun'
     WHEELED_DASH = b'wheeledDash'
+    MENACING_GAZE = b'menacingGaze'
 
     @classmethod
     def find(cls, value):
@@ -112,6 +117,8 @@ class VehicleMechanicKeys(object):
     HYDRAULIC_WHEELED_CHASSIS = VehicleMechanicKey(VehicleMechanic.HYDRAULIC_WHEELED_CHASSIS)
     IMPROVED_RAMMING = VehicleMechanicKey(VehicleMechanic.IMPROVED_RAMMING)
     LOW_CHARGE_SHOT = VehicleMechanicKey(VehicleMechanic.LOW_CHARGE_SHOT)
+    MOBILITY_RAMMING = VehicleMechanicKey(VehicleMechanic.MOBILITY_RAMMING)
+    MOBILITY_RAMMING_MARK = VehicleMechanicKey(VehicleMechanic.MOBILITY_RAMMING_MARK)
     MAGAZINE_GUN = VehicleMechanicKey(VehicleMechanic.MAGAZINE_GUN)
     OVERHEAT_GUN = VehicleMechanicKey(VehicleMechanic.OVERHEAT_GUN)
     OVERHEAT_STACKS = VehicleMechanicKey(VehicleMechanic.OVERHEAT_STACKS)
@@ -119,7 +126,9 @@ class VehicleMechanicKeys(object):
     POWER_MODE = VehicleMechanicKey(VehicleMechanic.POWER_MODE)
     PROPELLANT_GUN = VehicleMechanicKey(VehicleMechanic.PROPELLANT_GUN)
     RECHARGEABLE_NITRO = VehicleMechanicKey(VehicleMechanic.RECHARGEABLE_NITRO)
+    REPLACEABLE_STACKS = VehicleMechanicKey(VehicleMechanic.REPLACEABLE_STACKS)
     ROCKET_ACCELERATION = VehicleMechanicKey(VehicleMechanic.ROCKET_ACCELERATION)
+    SELF_HP_RECOVERY = VehicleMechanicKey(VehicleMechanic.SELF_HP_RECOVERY)
     SHELL_PARAMS_SWITCHER = VehicleMechanicKey(VehicleMechanic.SHELL_PARAMS_SWITCHER)
     SHELL_CALIBRATION = VehicleMechanicKey(VehicleMechanic.SHELL_CALIBRATION)
     SIGHT_POINTER = VehicleMechanicKey(VehicleMechanic.SIGHT_POINTER)
@@ -135,6 +144,7 @@ class VehicleMechanicKeys(object):
     TURBOSHAFT_ENGINE = VehicleMechanicKey(VehicleMechanic.TURBOSHAFT_ENGINE)
     TWIN_GUN = VehicleMechanicKey(VehicleMechanic.TWIN_GUN)
     WHEELED_DASH = VehicleMechanicKey(VehicleMechanic.WHEELED_DASH)
+    MENACING_GAZE = VehicleMechanicKey(VehicleMechanic.MENACING_GAZE)
     COMBAT_THROTTLE = VehicleMechanicKey(VehicleMechanic.SPEC_BOOST_MODE, SpecBoostModeMechanicVariant.COMBAT_THROTTLE)
 
 

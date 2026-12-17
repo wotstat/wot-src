@@ -1,4 +1,4 @@
-from abc import ABCMeta, abstractmethod
+from __future__ import absolute_import
 import typing, wg_async
 from gui.impl.gen import R
 from gui.impl.lobby.account_completion.common.base_overlay_view import BaseOverlayView
@@ -8,7 +8,6 @@ if typing.TYPE_CHECKING:
     from gui.impl.gen.view_models.views.lobby.account_completion.common.base_wgnp_overlay_view_model import BaseWgnpOverlayViewModel
 
 class BaseWGNPOverlayView(BaseOverlayView):
-    __metaclass__ = ABCMeta
     __slots__ = ()
     _TITLE = R.invalid()
     _SUBTITLE = R.invalid()
@@ -59,17 +58,14 @@ class BaseWGNPOverlayView(BaseOverlayView):
         self._updateConfirmButtonAvailability()
         return
 
-    @abstractmethod
     def _updateConfirmButtonAvailability(self):
         raise NotImplementedError
         return
 
-    @abstractmethod
     def _validateInput(self):
         raise NotImplementedError
         return
 
-    @abstractmethod
     def _doRequest(self):
         raise NotImplementedError
         return
@@ -78,7 +74,6 @@ class BaseWGNPOverlayView(BaseOverlayView):
         CurtainWindow.getInstance().close()
         return
 
-    @abstractmethod
     def _handleError(self, response):
         raise NotImplementedError
         return

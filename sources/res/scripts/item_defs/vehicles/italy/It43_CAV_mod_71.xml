@@ -539,7 +539,7 @@
 			<slot>
 				<slotType>attachment</slotType>
 				<slotId>18000</slotId>
-				<position>-1.56949103 0.333923995 -0.581043005</position>
+				<position>-1.56949103 0.309085995 -0.581043005</position>
 				<rotation>-0 -0 1.460326</rotation>
 				<scale>0.999965012 0.999966979 0.999961972</scale>
 				<applyType>universal</applyType>
@@ -548,8 +548,8 @@
 			<slot>
 				<slotType>attachment</slotType>
 				<slotId>18001</slotId>
-				<position>1.569 0.333924 -0.581043</position>
-				<rotation>-0 3.141593 1.460317</rotation>
+				<position>1.569 0.309 -0.581043</position>
+				<rotation>0 -3.141593 1.460317</rotation>
 				<scale>0.999965012 0.999966025 0.999961972</scale>
 				<applyType>universal</applyType>
 				<size>medium</size>
@@ -1939,8 +1939,8 @@
 					<slotType>attachment</slotType>
 					<slotId>38000</slotId>
 					<size>medium</size>
-					<position>-0.565136015 0.941437006 -0.401041001</position>
-					<rotation>-0 0 0</rotation>
+					<position>-0.565136015 0.941437006 -0.358671993</position>
+					<rotation>0 0 -0</rotation>
 					<scale>1 1 1</scale>
 					<applyType>turret</applyType>
 					<enableVisTunnel>true</enableVisTunnel>

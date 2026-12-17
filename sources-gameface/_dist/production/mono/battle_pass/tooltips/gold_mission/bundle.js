@@ -1,19 +1,19 @@
 import { r as s } from "../../chunks/rolldown-runtime.js";
 import {
-  Vr as t,
-  Yn as n,
+  Vr as n,
+  Yn as t,
   _n as e,
-  bt as i,
-  ci as a,
-  fn as o,
+  ci as i,
+  fn as a,
+  ln as o,
   n as r,
   pn as c,
-  tn as d,
+  rn as d,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { h as l } from "../../chunks/vendor.js";
-a();
-var [x, h] = e()(({ observableModel: s }) => ({ ...s.primitives(["count", "days"]) }), t),
+i();
+var [x, h] = e()(({ observableModel: s }) => ({ ...s.primitives(["count", "days"]) }), n),
   _ = "Content_471ad094",
   j = "Content_separator_5b0d3262",
   m = "Content_title_57e98533",
@@ -23,7 +23,7 @@ var [x, h] = e()(({ observableModel: s }) => ({ ...s.primitives(["count", "days"
   b = "Content_duration_2960ffa8",
   C = "Content_description_1ae2425a",
   f = "Content_highlight_38dca14b",
-  v = n(),
+  v = t(),
   N = R.strings.battle_pass.tooltips.goldMission,
   M = l(() => {
     const { model: s } = h();
@@ -31,13 +31,13 @@ var [x, h] = e()(({ observableModel: s }) => ({ ...s.primitives(["count", "days"
       className: _,
       children: [
         (0, v.jsx)("div", { className: m, children: N.title() }),
-        (0, v.jsx)(i, {
+        (0, v.jsx)(o, {
           classMix: p,
           text: N.text(),
           binding: {
             count: (0, v.jsx)("span", { className: g, children: s.count.get() }),
             icon: (0, v.jsx)("span", { className: u }),
-            duration: (0, v.jsx)(i, {
+            duration: (0, v.jsx)(o, {
               classMix: b,
               text: N.textDuration(),
               binding: { days: s.days.get() },
@@ -45,7 +45,7 @@ var [x, h] = e()(({ observableModel: s }) => ({ ...s.primitives(["count", "days"
           },
         }),
         (0, v.jsx)("div", { className: j }),
-        (0, v.jsx)(i, {
+        (0, v.jsx)(o, {
           classMix: C,
           text: N.description(),
           binding: {
@@ -56,7 +56,7 @@ var [x, h] = e()(({ observableModel: s }) => ({ ...s.primitives(["count", "days"
     });
   }),
   k = () => (0, v.jsx)(r, { children: (0, v.jsx)(r.Decorator, { children: (0, v.jsx)(M, {}) }) });
-o(
+a(
   new c()
     .add(d)
     .addWithProps(x, {})

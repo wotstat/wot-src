@@ -1,33 +1,33 @@
 import { r as e } from "../../chunks/rolldown-runtime.js";
 import {
   $n as a,
-  Et as l,
-  K as s,
-  Nt as i,
-  On as t,
-  Vn as r,
-  Xn as n,
-  Y as o,
-  Yn as c,
-  a as m,
-  at as d,
-  c as h,
-  cn as p,
-  ct as u,
-  i as g,
-  kn as v,
-  kt as _,
-  l as x,
-  n as S,
-  nt as y,
-  o as b,
-  ot as f,
-  r as T,
-  s as j,
-  t as k,
-  wn as N,
-  xn as V,
-  zn as w,
+  At as l,
+  Gn as s,
+  Lt as i,
+  Mn as t,
+  Nn as r,
+  Nt as n,
+  On as o,
+  Q as c,
+  Tn as m,
+  Un as d,
+  Y as h,
+  a as p,
+  at as u,
+  c as g,
+  ct as v,
+  er as _,
+  fn as x,
+  ht as S,
+  i as y,
+  l as b,
+  lt as f,
+  n as T,
+  o as j,
+  r as N,
+  rr as k,
+  s as V,
+  t as w,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
 import { n as P, t as D } from "../../chunks/node_model.js";
@@ -40,16 +40,16 @@ var R = {
     eliteIcon: "Final_eliteIcon_73988c9e",
     eliteText: "Final_eliteText_98557917",
   },
-  E = p();
-function F({ vehicleType: e, researched: s }) {
-  const i = a.resolve("strings");
+  E = e(x());
+function F({ vehicleType: e, researched: a }) {
+  const s = k.resolve("strings");
   return (0, E.jsxs)(E.Fragment, {
     children: [
-      !s &&
+      !a &&
         (0, E.jsxs)("div", {
           className: R.requirements,
           children: [
-            (0, E.jsx)(y, {
+            (0, E.jsx)(u, {
               path: "skillTree.tree.counter",
               width: 24,
               height: 24,
@@ -57,8 +57,8 @@ function F({ vehicleType: e, researched: s }) {
             }),
             (0, E.jsx)("div", {
               className: R.requirementsText,
-              children: (0, E.jsx)(h, {
-                text: i.readOrEmpty("veh_skill_tree.tooltips.large.perksResearchRequired"),
+              children: (0, E.jsx)(g, {
+                text: s.readOrEmpty("veh_skill_tree.tooltips.large.perksResearchRequired"),
               }),
             }),
           ],
@@ -68,7 +68,7 @@ function F({ vehicleType: e, researched: s }) {
         children: [
           (0, E.jsx)("div", { className: R.eliteGlow }),
           (0, E.jsx)("div", { className: R.eliteBg }),
-          (0, E.jsx)(y, {
+          (0, E.jsx)(u, {
             path: `vehicleTypes.large.${l(e)}_elite`,
             width: "100%",
             height: 74,
@@ -76,7 +76,7 @@ function F({ vehicleType: e, researched: s }) {
           }),
           (0, E.jsx)("div", {
             className: R.eliteText,
-            children: i.readOrEmpty("veh_skill_tree.tooltips.large.eliteStatus"),
+            children: s.readOrEmpty("veh_skill_tree.tooltips.large.eliteStatus"),
           }),
         ],
       }),
@@ -86,52 +86,52 @@ function F({ vehicleType: e, researched: s }) {
 var $ = "Params_table_5f20ee37",
   A = "Params_row_2c6a19ba",
   C = "Params_cell_f036daa0",
-  I = "Params_cell__baseValue_7dda4017",
-  O = "Params_cell__deltaValue_7dda4017",
-  G = "Params_cell__icon_c5591684",
-  z = "Params_cell__name_296ad44d",
-  M = "Params_cellBaseValue_bef0df54",
+  G = "Params_cell__baseValue_7dda4017",
+  I = "Params_cell__deltaValue_7dda4017",
+  O = "Params_cell__icon_c5591684",
+  M = "Params_cell__name_296ad44d",
+  z = "Params_cellBaseValue_bef0df54",
   q = "Params_delta_51013ac9",
-  H = a.resolve("intl"),
-  B = m(),
-  L = "baseValue",
-  Y = "delta",
-  Z = "icon",
+  H = k.resolve("intl"),
+  L = p(),
+  B = "baseValue",
+  Z = "delta",
+  Y = "icon",
   K = "name",
   W = [
-    B.accessor(L, {
+    L.accessor(B, {
       cell: (e) => {
         const a = e.getValue() > 0;
         return (0, E.jsx)("div", {
-          className: a ? M : "",
+          className: a ? z : "",
           children: a ? H.formatReal("woZeroDigits", e.getValue()) : "",
         });
       },
       meta: {
-        column: { behaviour: b.contentResponsive, minSize: "0rem", maxSize: "500rem" },
+        column: { behaviour: j.contentResponsive, minSize: "0rem", maxSize: "500rem" },
+        className: G,
+      },
+    }),
+    L.accessor(Z, {
+      cell: (e) => (0, E.jsx)("div", { className: q, children: e.getValue() }),
+      meta: {
+        column: { behaviour: j.contentResponsive, minSize: "0rem", maxSize: "500rem" },
         className: I,
       },
     }),
-    B.accessor(Y, {
-      cell: (e) => (0, E.jsx)("div", { className: q, children: e.getValue() }),
-      meta: {
-        column: { behaviour: b.contentResponsive, minSize: "0rem", maxSize: "500rem" },
-        className: O,
-      },
+    L.accessor(Y, {
+      cell: (e) => (0, E.jsx)(u, { width: 24, height: 24, path: e.getValue() }),
+      meta: { column: { behaviour: j.static, size: "38rem" }, className: O },
     }),
-    B.accessor(Z, {
-      cell: (e) => (0, E.jsx)(y, { width: 24, height: 24, path: e.getValue() }),
-      meta: { column: { behaviour: b.static, size: "38rem" }, className: G },
-    }),
-    B.accessor(K, {
-      cell: (e) => (0, E.jsx)(h, { text: e.getValue() }),
+    L.accessor(K, {
+      cell: (e) => (0, E.jsx)(g, { text: e.getValue() }),
       meta: {
-        column: { behaviour: b.screenResponsive, size: "100%", minSize: "0rem", maxSize: "500rem" },
-        className: z,
+        column: { behaviour: j.screenResponsive, size: "100%", minSize: "0rem", maxSize: "500rem" },
+        className: M,
       },
     }),
   ],
-  X = {
+  Q = {
     vehicleEnginePower: "enginePower",
     vehicleStrength: "maxHealth",
     vehicleAllGroundRotationSpeed: "chassisRotationSpeed",
@@ -142,6 +142,7 @@ var $ = "Params_table_5f20ee37",
     vehicleTurretOrCuttingRotationSpeed: "turretRotationSpeed",
     specialShellPenetration: "avgPiercingPower",
     standardShellPenetration: "avgPiercingPower",
+    allShellsPenetration: "avgPiercingPower",
     HEShellPenetration: "avgPiercingPower",
     nonHEShellDamage: "avgDamage",
     gunDepression: "pitchLimits",
@@ -166,7 +167,7 @@ var $ = "Params_table_5f20ee37",
     reloadTimeInClip: "clipFireRate",
     HEshellVelocity: "shellVelocity",
   },
-  J = {
+  U = {
     vehicleStrength: "val",
     turretTraverse: "grads",
     gunTraverse: "grads",
@@ -183,6 +184,7 @@ var $ = "Params_table_5f20ee37",
     gunElevation: "grads",
     standardShellPenetration: "mm",
     specialShellPenetration: "mm",
+    allShellsPenetration: "mm",
     HEShellPenetration: "mm",
     vehicleGunReloadTime: "s",
     reloadTimeSalvo: "s",
@@ -203,21 +205,21 @@ var $ = "Params_table_5f20ee37",
     reloadTimeInClip: "s",
     HEshellVelocity: "mps",
   };
-var Q = a.resolve("strings"),
-  U = a.resolve("intl"),
+var X = k.resolve("strings"),
+  J = k.resolve("intl"),
   ee = ({ valueType: e, value: a, valueKey: l }) => {
     const s = "mul" === e ? 100 * (a - 1) : a,
       i = s > 0 ? "+" : "",
-      t = U.formatReal("woZeroDigits", s);
+      t = J.formatReal("woZeroDigits", s);
     let r = "";
     var n;
     return (
       (r =
         "mul" === e
-          ? Q.readOrEmpty("veh_skill_tree.kpi.bonus.valueTypes.default")
-          : Q.readOr(
-              `veh_skill_tree.kpi.bonus.valueTypes.${((n = l), n in J ? J[n] : "default")}`,
-              () => Q.readOrEmpty("veh_skill_tree.kpi.bonus.valueTypes.default"),
+          ? X.readOrEmpty("veh_skill_tree.kpi.bonus.valueTypes.default")
+          : X.readOr(
+              `veh_skill_tree.kpi.bonus.valueTypes.${((n = l), n in U ? U[n] : "default")}`,
+              () => X.readOrEmpty("veh_skill_tree.kpi.bonus.valueTypes.default"),
             )),
       `${i}${t}${r}`
     );
@@ -225,9 +227,9 @@ var Q = a.resolve("strings"),
 function ae({ baseValue: e, name: a, hasManyParameters: l, index: s }) {
   return e > 0
     ? l
-      ? Q.readOrEmpty(`menu.vehicleInfo.params.${a}_${s}`)
-      : Q.readOrEmpty(`menu.vehicleInfo.params.${a}`)
-    : Q.readOrEmpty(`tank_setup.kpi.bonus.positive.${a}`);
+      ? X.readOrEmpty(`menu.vehicleInfo.params.${a}_${s}`)
+      : X.readOrEmpty(`menu.vehicleInfo.params.${a}`)
+    : X.readOrEmpty(`tank_setup.kpi.bonus.positive.${a}`);
 }
 function le(e) {
   const a = new Array();
@@ -238,7 +240,7 @@ function le(e) {
         a.push({
           baseValue: e.baseValue,
           delta: ee(e),
-          icon: `vehParams.small.${((l = e.name), l in X ? X[l] : l)}`,
+          icon: `vehParams.small.${((l = e.name), l in Q ? Q[l] : l)}`,
           name: ae(e),
         });
     }),
@@ -246,22 +248,22 @@ function le(e) {
   );
 }
 function se() {
-  const { table: e } = T();
-  return (0, E.jsx)(k, {
+  const { table: e } = N();
+  return (0, E.jsx)(w, {
     className: $,
-    children: (0, E.jsx)(k.Body, {
+    children: (0, E.jsx)(w.Body, {
       children: t(e.getRowModel().rows, (e, a) =>
         (0, E.jsx)(
-          k.Row,
+          w.Row,
           {
             className: A,
             children: t(e.getVisibleCells(), (e, l) =>
               (0, E.jsx)(
-                k.Cell,
+                w.Cell,
                 {
                   className: C,
-                  cell: { ...e, rowIndex: a, index: l, tablePart: j.body },
-                  children: g(e.column.columnDef.cell, e.getContext()),
+                  cell: { ...e, rowIndex: a, index: l, tablePart: V.body },
+                  children: y(e.column.columnDef.cell, e.getContext()),
                 },
                 l,
               ),
@@ -275,7 +277,7 @@ function se() {
 }
 function ie({ parameters: e }) {
   return (0, E.jsx)("div", {
-    children: (0, E.jsx)(S, {
+    children: (0, E.jsx)(T, {
       columns: W,
       data: le(e),
       getRowId: (e) => e.name,
@@ -288,7 +290,7 @@ var te = "Special_13e47e4a",
   ne = "Special_info_7622feac",
   oe = "Special_separator_2023f7f7";
 function ce() {
-  const e = a.resolve("strings");
+  const e = k.resolve("strings");
   return (0, E.jsxs)(E.Fragment, {
     children: [
       (0, E.jsx)("div", { className: oe }),
@@ -305,7 +307,7 @@ function ce() {
     ],
   });
 }
-var me = e(n()),
+var me = e(_()),
   de = {
     tooltip: "Tooltip_6d997cee",
     base: "Tooltip_f5cde08",
@@ -321,35 +323,35 @@ var me = e(n()),
     currency: "Tooltip_currency_45bad9e6",
     value: "Tooltip_value_579803eb",
   },
-  he = a.resolve("strings"),
+  he = k.resolve("strings"),
   pe = (e) => he.readOr(`veh_skill_tree.tooltips.title.${e}`, () => e),
   ue = (0, me.forwardRef)(function (
     {
       children: e,
       localizationName: l,
-      iconName: i,
-      price: t,
-      nodeType: r,
-      category: n,
-      imagePath: m,
-      researched: h,
-      style: p,
+      iconName: s,
+      price: i,
+      nodeType: t,
+      category: r,
+      imagePath: n,
+      researched: o,
+      style: m,
     },
-    u,
+    d,
   ) {
-    const g = a.resolve("intl"),
-      v = a.resolve("strings"),
-      _ = r === P.Final || r === P.Major,
-      S = r === P.Common;
+    const p = k.resolve("intl"),
+      g = k.resolve("strings"),
+      _ = t === P.Final || t === P.Major,
+      x = t === P.Common;
     return (0, E.jsx)("div", {
       className: de.tooltip,
-      ref: u,
-      children: (0, E.jsx)(x.Decorator, {
+      ref: d,
+      children: (0, E.jsx)(b.Decorator, {
         children: (0, E.jsxs)("div", {
-          className: c(de.base, de[`base__${r}`]),
+          className: a(de.base, de[`base__${t}`]),
           children: [
             _ &&
-              (0, E.jsx)(y, {
+              (0, E.jsx)(u, {
                 path: "skillTree.tree.tooltips.tooltipBG",
                 width: 320,
                 height: 200,
@@ -358,9 +360,9 @@ var me = e(n()),
             (0, E.jsxs)("div", {
               className: de.headerContainer,
               children: [
-                S &&
-                  (0, E.jsx)(y, {
-                    path: `skillTree.tree.perks.${r}.skills.large.${i}`,
+                x &&
+                  (0, E.jsx)(u, {
+                    path: `skillTree.tree.perks.${t}.skills.large.${s}`,
                     width: 40,
                     height: 40,
                     className: de.icon,
@@ -371,27 +373,27 @@ var me = e(n()),
                     (0, E.jsx)("div", { className: de.title, children: pe(l) }),
                     (0, E.jsx)("div", {
                       className: de.subtitle,
-                      children: v.readOrEmpty(`veh_skill_tree.tooltips.perk.category.${n}`),
+                      children: g.readOrEmpty(`veh_skill_tree.tooltips.perk.category.${r}`),
                     }),
                   ],
                 }),
               ],
             }),
-            m && (0, E.jsx)(y, { path: m, width: 280, height: 160, className: de.visual }),
+            n && (0, E.jsx)(u, { path: n, width: 280, height: 160, className: de.visual }),
             e,
-            !h &&
+            !o &&
               (0, E.jsx)(E.Fragment, {
-                children: (0, E.jsx)(d, {
+                children: (0, E.jsx)(v, {
                   className: de.cost,
                   path: "veh_skill_tree.tooltips.common.cost",
                   params: {
-                    amount: (0, E.jsx)(s, {
+                    amount: (0, E.jsx)(h, {
                       className: de.currency,
-                      type: o.tankXP,
+                      type: c.tankXP,
                       reverse: !0,
                       children: (0, E.jsx)("div", {
                         className: de.value,
-                        children: g.formatNumber("gold", t),
+                        children: p.formatNumber("gold", i),
                       }),
                     }),
                   },
@@ -435,7 +437,7 @@ function ge({ text: e, tagColors: a, binding: l, className: s }) {
     }
     return [t, n];
   })(e, a, l);
-  return (0, E.jsx)(h, { classMix: s, text: i, binding: t, isTruncationAvailable: !0 });
+  return (0, E.jsx)(g, { classMix: s, text: i, binding: t, isTruncationAvailable: !0 });
 }
 var ve = (e, a, l, s) =>
     e === P.Special
@@ -445,28 +447,28 @@ var ve = (e, a, l, s) =>
       : "mechanics" === l
         ? `skillTree.tree.tooltips.tankImage.${s}`
         : void 0,
-  _e = a.resolve("intl"),
+  _e = k.resolve("intl"),
   [xe, Se] = i()(
     ({ observableModel: e }) => ({
       ...e.primitives(["vehicleType", "lockedVehicle"]),
       node: e.object("node"),
-      category: e.transform((e) => N(e, 0) || "", "node.categories"),
+      category: e.transform((e) => o(e, 0) || "", "node.categories"),
       kpi: e.transform((e) => {
         const a = t(e, ({ kpiName: e, kpiValues: a }) =>
           t(a, (l, s) => ({ ...l, name: e, index: s, hasManyParameters: a.length > 1 })),
         ).flat();
-        return V(a, (e) => e.baseValue > 0).concat(V(a, (e) => 0 === e.baseValue));
+        return m(a, (e) => e.baseValue > 0).concat(m(a, (e) => 0 === e.baseValue));
       }, "kpis"),
       descriptionValues: e.transform(
         (e) =>
-          v(
+          r(
             e,
             (a, l, s) => {
               if (l) {
-                const { value: i, valueType: t, valueKey: r } = N(l.kpiValues, 0),
+                const { value: i, valueType: t, valueKey: r } = o(l.kpiValues, 0),
                   n = e.length > 1 ? `${r}${s}` : r,
-                  o = Math.abs("mul" === t ? 100 * (i - 1) : i);
-                a[n] = _e.formatReal("woZeroDigits", o);
+                  c = Math.abs("mul" === t ? 100 * (i - 1) : i);
+                a[n] = _e.formatReal("woZeroDigits", c);
               }
               return a;
             },
@@ -480,38 +482,38 @@ var ve = (e, a, l, s) =>
   ye = "App_separator_5196a6d1",
   be = "App_description_b444b29b",
   fe = [P.Common, P.Major, P.Final],
-  Te = a.resolve("strings"),
+  Te = k.resolve("strings"),
   je = { colorTag: "#ede6d9" },
-  ke = u(function () {
+  Ne = S(function () {
     const { model: e } = Se(),
-      { localizationName: a, status: l, price: s, type: i, vehicleName: t } = e.node.get(),
+      { localizationName: a, status: l, price: i, type: t, vehicleName: r } = e.node.get(),
       n = e.vehicleType.get(),
       o = e.category.get(),
       { iconName: c } = e.node.get(),
       m = e.kpi.get(),
-      d = e.descriptionValues.get(),
-      h = (0, me.useRef)(null),
-      p = l === D.Researched,
-      u = !(i !== P.Special || (p && e.lockedVehicle.get())),
-      g = fe.includes(i) && "mechanics" !== o,
-      v = Te.read(`veh_skill_tree.tooltips.description.${a}`);
-    var _, x;
+      h = e.descriptionValues.get(),
+      p = (0, me.useRef)(null),
+      u = l === D.Researched,
+      g = !(t !== P.Special || (u && e.lockedVehicle.get())),
+      v = fe.includes(t) && "mechanics" !== o,
+      _ = Te.read(`veh_skill_tree.tooltips.description.${a}`);
+    var x, S;
     if (
-      ((_ = (0, me.useCallback)(() => {
-        const e = h.current;
+      ((x = (0, me.useCallback)(() => {
+        const e = p.current;
         if (!e) return;
         const a = e.scrollWidth,
           l = e.scrollHeight;
-        a > 0 && l > 0 && w(a, l);
-        const s = window.getComputedStyle(e);
-        r({
-          top: parseInt(s.getPropertyValue("padding-top"), 10),
-          left: parseInt(s.getPropertyValue("padding-left"), 10),
-          right: parseInt(s.getPropertyValue("padding-right"), 10),
-          bottom: parseInt(s.getPropertyValue("padding-bottom"), 10),
+        a > 0 && l > 0 && d(a, l);
+        const i = window.getComputedStyle(e);
+        s({
+          top: parseInt(i.getPropertyValue("padding-top"), 10),
+          left: parseInt(i.getPropertyValue("padding-left"), 10),
+          right: parseInt(i.getPropertyValue("padding-right"), 10),
+          bottom: parseInt(i.getPropertyValue("padding-bottom"), 10),
         });
-      }, [h])),
-      (x = []),
+      }, [p])),
+      (S = []),
       (0, me.useEffect)(() => {
         let e,
           a = null;
@@ -520,7 +522,7 @@ var ve = (e, a, l, s) =>
             a = requestAnimationFrame(() => {
               a = requestAnimationFrame(() => {
                 a = requestAnimationFrame(() => {
-                  ((a = null), (e = _()));
+                  ((a = null), (e = x()));
                 });
               });
             });
@@ -529,26 +531,26 @@ var ve = (e, a, l, s) =>
             ("function" == typeof e && e(), null !== a && cancelAnimationFrame(a));
           }
         );
-      }, [_, ...x]),
-      i !== P.Ghost)
+      }, [x, ...S]),
+      t !== P.Ghost)
     )
       return (0, E.jsxs)(ue, {
         localizationName: a,
         iconName: c,
-        price: s,
-        nodeType: i,
+        price: i,
+        nodeType: t,
         category: o,
-        imagePath: ve(i, a, o, t),
-        researched: p,
+        imagePath: ve(t, a, o, r),
+        researched: u,
         vehicleType: n,
-        ref: h,
+        ref: p,
         children: [
-          v && (0, E.jsx)(ge, { className: be, text: v, tagColors: je, binding: d }),
-          g && (0, E.jsx)(ie, { parameters: m }),
-          u && (0, E.jsx)(ce, {}),
-          !p && (0, E.jsx)("div", { className: ye }),
-          i === P.Final && (0, E.jsx)(F, { vehicleType: n, researched: p }),
+          _ && (0, E.jsx)(ge, { className: be, text: _, tagColors: je, binding: h }),
+          v && (0, E.jsx)(ie, { parameters: m }),
+          g && (0, E.jsx)(ce, {}),
+          !u && (0, E.jsx)("div", { className: ye }),
+          t === P.Final && (0, E.jsx)(F, { vehicleType: n, researched: u }),
         ],
       });
   });
-_((0, E.jsx)(xe, { children: (0, E.jsx)(ke, {}) }));
+n((0, E.jsx)(xe, { children: (0, E.jsx)(Ne, {}) }));

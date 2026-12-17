@@ -1,4 +1,7 @@
-import logging, nations
+from __future__ import absolute_import
+import logging
+from future.utils import iteritems, itervalues
+import nations
 from blueprints.BlueprintTypes import BlueprintTypes
 from frameworks.wulf import ViewSettings
 from gui.ClientUpdateManager import g_clientUpdateManager
@@ -63,7 +66,7 @@ class FragmentsBalanceContent(ViewImpl):
             item.setValue(self.gui.systemLocale.getNumberFormat(intelligenceFragments))
             item.setIcon(R.images.gui.maps.icons.blueprints.fragment.special.intelligence())
             item.setFragmentCD(BlueprintTypes.INTELLIGENCE_DATA)
-            for nationID, fragmentsCoout in nationalFragments.iteritems():
+            for nationID, fragmentsCoout in iteritems(nationalFragments):
                 nationName = nations.MAP[nationID]
                 item = FragmentItemModel()
                 item.setValue(self.gui.systemLocale.getNumberFormat(fragmentsCoout))
@@ -91,9 +94,9 @@ class FragmentsBalanceContent(ViewImpl):
         with self.viewModel.transaction() as model:
             intelItem = model.intelligenceBalance
             intelItem.setValue(self.gui.systemLocale.getNumberFormat(intelligenceFragments))
-            for index, fragmentsCoout in enumerate(nationalFragments.itervalues()):
+            for index, fragmentsCount in enumerate(itervalues(nationalFragments)):
                 nationalItem = model.currency.getItem(index)
-                nationalItem.setValue(self.gui.systemLocale.getNumberFormat(fragmentsCoout))
+                nationalItem.setValue(self.gui.systemLocale.getNumberFormat(fragmentsCount))
 
             model.currency.invalidate()
         return

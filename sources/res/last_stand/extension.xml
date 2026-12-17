@@ -23,6 +23,7 @@
 			<LSBuffNitroComponent></LSBuffNitroComponent>
 			<LSBuffNitroAccelerationComponent></LSBuffNitroAccelerationComponent>
 			<LSBuffFactorsComponent></LSBuffFactorsComponent>
+			<LSBuffBoosterFactorsComponent></LSBuffBoosterFactorsComponent>
 			<LSBuffSequencesComponent></LSBuffSequencesComponent>
 			<LSBuffWithBoosterSequencesComponent></LSBuffWithBoosterSequencesComponent>
 			<LSArenaVehicleKillComponent></LSArenaVehicleKillComponent>
@@ -65,6 +66,8 @@
 			<LSBuffShootComponent></LSBuffShootComponent>
 			<LSVehicleInstantShotComponent></LSVehicleInstantShotComponent>
 			<LSVehicleShotChargerComponent></LSVehicleShotChargerComponent>
+			<LSVehicleHitPointShotChargerComponent></LSVehicleHitPointShotChargerComponent>
+			<LSAoEHitPointFXComponent></LSAoEHitPointFXComponent>
 			<LSBuffStunVehicleComponent></LSBuffStunVehicleComponent>
 			<LSVehicleMultiAuraHandlerComponent></LSVehicleMultiAuraHandlerComponent>
 			<LSVehicleShellsComponent></LSVehicleShellsComponent>
@@ -74,11 +77,23 @@
 			<LSVehicleInvulnerableMarkerComponent></LSVehicleInvulnerableMarkerComponent>
 			<LSBuffAddDynGroupOnEventComponent></LSBuffAddDynGroupOnEventComponent>
 			<LSVehicleBoosterFactorsComponent></LSVehicleBoosterFactorsComponent>
+			<LSVehicleRolePassiveProviderComponent></LSVehicleRolePassiveProviderComponent>
+			<LSPassiveFatalBlockComponent></LSPassiveFatalBlockComponent>
+			<LSPassiveMiriumPowerComponent></LSPassiveMiriumPowerComponent>
+			<LSPassiveReloadBoostComponent></LSPassiveReloadBoostComponent>
+			<LSPassivePrecisionRewardComponent></LSPassivePrecisionRewardComponent>
+			<LSPassiveAgilityBoostComponent></LSPassiveAgilityBoostComponent>
+			<LSPassiveReflectiveArmorComponent></LSPassiveReflectiveArmorComponent>
+			<LSPassiveSupportRepairComponent></LSPassiveSupportRepairComponent>
+			<LSPassiveMiriumConversionComponent></LSPassiveMiriumConversionComponent>
+			<LSPassiveLongRangeDamageComponent></LSPassiveLongRangeDamageComponent>
+			<LSPassiveMiriumRegenerationComponent></LSPassiveMiriumRegenerationComponent>
 			<LSObeliskInfoComponent></LSObeliskInfoComponent>
 			<LSBeamTargetComponent></LSBeamTargetComponent>
 			<LSBuffNotificationComponent></LSBuffNotificationComponent>
 			<LSVehicleContinuousTurretRotator></LSVehicleContinuousTurretRotator>
 			<LSVehicleDrownedComponent></LSVehicleDrownedComponent>
+			<LSAvatarInBattleVehicleSwitch></LSAvatarInBattleVehicleSwitch>
 		</DynamicComponents>
 	</Components>
 	<Entities>
@@ -93,6 +108,8 @@
 	<cgf>
 		<script>
 			<module>client.last_stand.last_stand_module</module>
+			<module>client.last_stand.ls_battle_module</module>
+			<module>cell.last_stand_cell.ls_battle_module</module>
 		</script>
 	</cgf>
 </root>

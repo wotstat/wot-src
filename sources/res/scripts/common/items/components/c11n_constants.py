@@ -10,7 +10,7 @@ HIDDEN_CAMOUFLAGE_ID = 1
 TOTAL_COUNTER_TYPE_DESCR = -1
 MAX_PROJECTION_DECALS = 9
 MAX_SEQUENCES = 5
-MAX_ATTACHMENTS = 6
+MAX_ATTACHMENTS = 7
 MAX_STAT_TRACKERS = 1
 MAX_USERS_PROJECTION_DECALS = 3
 MAX_PROJECTION_DECALS_PER_AREA = 3
@@ -144,7 +144,8 @@ class ProjectionDecalMatchingTags(object):
 class AttachmentTags(object):
     ROTATABLE = b'rotatable'
     SCALABLE = b'scalable'
-    ALL = (ROTATABLE, SCALABLE)
+    SERIAL_NUMBER = b'attachmentSerialNumber'
+    ALL = (ROTATABLE, SCALABLE, SERIAL_NUMBER)
 
 
 class ApplyArea(object):
@@ -388,8 +389,9 @@ class AttachmentType(object):
     GUN_STATIC = b'gunStatic'
     GUN_RIGHT = b'gunRight'
     GUN_LEFT = b'gunLeft'
+    SERIAL_NUMBER = b'serialNumber'
     GUN_SLOTS = (GUN, GUN_STATIC, GUN_RIGHT, GUN_LEFT)
-    ALL = (UNKNOWN, UNIVERSAL, TURRET, GUN_MANTLET, GUN, GUN_STATIC, GUN_RIGHT, GUN_LEFT)
+    ALL = (UNKNOWN, UNIVERSAL, TURRET, GUN_MANTLET, GUN, GUN_STATIC, GUN_RIGHT, GUN_LEFT, SERIAL_NUMBER)
 
 
 class AttachmentSize(object):

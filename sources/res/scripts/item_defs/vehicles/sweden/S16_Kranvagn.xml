@@ -2007,6 +2007,17 @@
 							<hangerId>2</hangerId>
 						</slot>
 						<slot>
+							<slotType>attachment</slotType>
+							<slotId>48001</slotId>
+							<size>medium</size>
+							<position>6.00000021e-06 0.510536015 1.36223304</position>
+							<rotation>0 0 -0</rotation>
+							<scale>1 1 1</scale>
+							<applyType>gunMantlet</applyType>
+							<enableVisTunnel>true</enableVisTunnel>
+							<hangerId>2</hangerId>
+						</slot>
+						<slot>
 							<slotType>insigniaOnGun</slotType>
 							<slotId>49000</slotId>
 							<rayStart>-0.000315 0.228077 3.15207</rayStart>
@@ -2604,18 +2615,6 @@
 					<showOn>256</showOn>
 					<clipAngle>1.09576</clipAngle>
 					<anchorShift>0.207571998</anchorShift>
-				</slot>
-				<slot>
-					<slotType>attachment</slotType>
-					<slotId>38000</slotId>
-					<position>1.07 1.062 0.211</position>
-					<rotation>-0 0 0</rotation>
-					<scale>1 1 1</scale>
-					<applyType>gunMantlet</applyType>
-					<size>medium</size>
-					<enableVisTunnel>true</enableVisTunnel>
-					<hangerId>2</hangerId>
-					<hangerRotation>-0 0.785398 0</hangerRotation>
 				</slot>
 			</customizationSlots>
 			<customization>

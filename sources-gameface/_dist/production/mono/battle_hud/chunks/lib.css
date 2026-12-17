@@ -76,4 +76,116 @@ html[lang="vi"] input,
 html[lang="th"] input {
   font-family: Warhelios;
   letter-spacing: 0;
+} /* stylelint-disable selector-no-qualifying-type */
+.HotKey_ce853578 {
+  position: relative;
+  z-index: 0;
+}
+
+.HotKey_container_28924433 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.HotKey_container__activated_ceb8cbf1 {
+  animation: HotKey_fadeOut_ca74e5af 1s forwards;
+}
+.HotKey_container__unassigned_adf5d60a {
+  animation: HotKey_pulse_ca74e5af 2s infinite;
+}
+
+.HotKey_left_ca74e5af,
+.HotKey_right_b1ebf1d8 {
+  width: 9rem;
+  height: 30rem;
+  background: no-repeat center/100% 100%;
+}
+
+.HotKey_center_f99d5bd6 {
+  font-size: 15rem;
+  font-weight: 700;
+  line-height: 1.3em;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 10rem;
+  height: 30rem;
+  background: repeat-x center/100% 100%;
+}
+.HotKey_container__default_ca74e5af .HotKey_center_f99d5bd6 {
+  background-image: url("R.images.gui.maps.icons.battle.mechanics.hot_key.default.center");
+  color: rgba(255, 235, 153, 0.7);
+}
+.HotKey_container__unavailable_ca74e5af .HotKey_center_f99d5bd6 {
+  background-image: url("R.images.gui.maps.icons.battle.mechanics.hot_key.unavailable.center");
+  color: rgba(255, 239, 176, 0.2);
+}
+.HotKey_container__activated_ceb8cbf1 .HotKey_center_f99d5bd6 {
+  background-image: url("R.images.gui.maps.icons.battle.mechanics.hot_key.activated.center");
+  color: rgba(148, 60, 34, 0.7);
+}
+.HotKey_container__disabled_ca74e5af .HotKey_center_f99d5bd6 {
+  background-image: url("R.images.gui.maps.icons.battle.mechanics.hot_key.disabled.center");
+  color: var(--color-status-error);
+}
+.HotKey_container__unassigned_adf5d60a .HotKey_center_f99d5bd6 {
+  background-image: url("R.images.gui.maps.icons.battle.mechanics.hot_key.unassigned.center");
+  color: var(--color-status-error);
+}
+
+@keyframes HotKey_pulse_ca74e5af {
+  0% {
+    opacity: 0.2;
+  }
+  50% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 0.2;
+  }
+}
+@keyframes HotKey_fadeOut_ca74e5af {
+  0% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+  100% {
+    opacity: 0;
+  }
+} /* stylelint-disable selector-no-qualifying-type */
+/* This file has been edited with the assistance of an AI tool. */
+.Cooldown_2c919a55 {
+  position: relative;
+}
+
+.Cooldown_container_a38d6189 {
+  width: 58rem;
+  height: 58rem;
+  mask-image: radial-gradient(transparent 23rem, #000 24.5rem, #000 27.5rem, transparent 29rem);
+  mask-repeat: no-repeat;
+}
+
+.Cooldown_fill_49dac3a1 {
+  width: 100%;
+  height: 100%;
+  background-image: linear-gradient(135deg, #fefdfa 15.81%, #ffefb0 65.4%);
+  mask-image: conic-gradient(
+    #000 0deg,
+    #000 calc(var(--progress) * 3.6deg),
+    transparent calc(var(--progress) * 3.6deg)
+  );
+  opacity: 0.7;
+  mask-repeat: no-repeat;
+}
+
+.Cooldown_time_15fd23e0 {
+  font-size: 16rem;
+  font-weight: 400;
+  line-height: 1.3em;
+  color: #fff6d2;
+  position: absolute;
+  bottom: -16rem;
+  left: 59rem;
 }

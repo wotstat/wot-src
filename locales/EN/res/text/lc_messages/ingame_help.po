@@ -322,6 +322,30 @@ msgstr "This vehicle's gun can fire early: single-charge shots, fired during rel
 msgid "detailsHelp/mechanics/lowChargeShot/page1/title"
 msgstr "Multi-Pack Charge System"
 
+msgid "detailsHelp/mechanics/menacingGaze/page1/description"
+msgstr "To mark an enemy vehicle, aim at it and press the hotkey."
+
+msgid "detailsHelp/mechanics/menacingGaze/page1/title"
+msgstr "Target Tracking Radar"
+
+msgid "detailsHelp/mechanics/menacingGaze/page2/description"
+msgstr "Mark an enemy vehicle to gain tracking levels that increase your shots' accuracy and damage the longer you aim or fire at that vehicle. When you aim elsewhere, the effects are gradually lost until you aim at the marked vehicle again."
+
+msgid "detailsHelp/mechanics/menacingGaze/page2/title"
+msgstr "Target Tracking Radar"
+
+msgid "detailsHelp/mechanics/mobilityRamming/page1/description"
+msgstr "At full charge, this system can be activated for increased mobility and ramming damage protection, at the cost of hull traverse speed. It charges passively, as well as through both penetrating and non-penetrating hits on enemies."
+
+msgid "detailsHelp/mechanics/mobilityRamming/page1/title"
+msgstr "Impulse Compression Assist"
+
+msgid "detailsHelp/mechanics/mobilityRamming/page2/description"
+msgstr "Ramming an enemy with your frontal armor while the system is active temporarily reduces their mobility and reload speed."
+
+msgid "detailsHelp/mechanics/mobilityRamming/page2/title"
+msgstr "Ramming Assist"
+
 msgid "detailsHelp/mechanics/overheatStacks/page1/description"
 msgstr "Remaining stationary or moving below a certain speed generates preheat, which increases the average damage and accuracy of your next shot.\nExceeding the speed limit gradually reduces the bonus, while firing or changing shells instantly resets it."
 
@@ -375,6 +399,12 @@ msgstr "Upon activation, jet boosters increase engine power and top forward spee
 
 msgid "detailsHelp/mechanics/rocketAcceleration/page2/title"
 msgstr "Advantages and Disadvantages"
+
+msgid "detailsHelp/mechanics/selfHPRecovery/page1/description"
+msgstr "This vehicle can stop to perform field repairs, restoring HP and fixing damaged modules. During repairs, the vehicle cannot move, but can fire to defend against enemy attacks."
+
+msgid "detailsHelp/mechanics/selfHPRecovery/page1/title"
+msgstr "Emergency Repair System"
 
 msgid "detailsHelp/mechanics/shellCalibration/page1/description"
 msgstr "When you hit a visible enemy vehicle with a shell, the fuze setter on the next shell is adjusted. If the initial shot penetrated enemy armor, the next shot's damage is increased. If it did not, the next shot's penetration is increased."

@@ -1104,7 +1104,7 @@ _(#invites:invites/text/fort/defence) &lt;font color="#c9c9b6"&gt;%(clanAbbrev)s
 			<proxyCurrencyText>&lt;font face='$FieldFont' size='14' color='#FF80C0'&gt;%(message)s&lt;/font&gt;</proxyCurrencyText>
 			<proxyCurrencyTextBig>&lt;font face='$FieldFont' size='22' color='#FF80C0'&gt;&lt;b&gt;%(message)s&lt;/b&gt;&lt;/font&gt;</proxyCurrencyTextBig>
 			<expText>&lt;font face='$FieldFont' size='14' color='#C9C9B6'&gt;%(message)s&lt;/font&gt;</expText>
-			<expTextBig>&lt;font face='$TitleFont' size='22' color='#C9C9B6'&gt;&lt;b&gt;%(message)s&lt;/b&gt;&lt;/font&gt;</expTextBig>
+			<expTextBig>&lt;font face='$TitleFont' size='22' color='#C9C9B6'&gt;%(message)s&lt;/font&gt;</expTextBig>
 			<errCurrencyTextBig>&lt;font face='$TitleFont' size='22' color='#B70000'&gt;&lt;b&gt;%(message)s&lt;/b&gt;&lt;/font&gt;</errCurrencyTextBig>
 			<crystalText>&lt;font face='$FieldFont' size='14' color='#C9C9B6'&gt;%(message)s&lt;/font&gt;</crystalText>
 			<eventCoinText>&lt;font face='$FieldFont' size='14' color='#C9C9B6'&gt;%(message)s&lt;/font&gt;</eventCoinText>

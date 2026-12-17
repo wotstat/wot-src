@@ -1,29 +1,30 @@
 import { r as e } from "../../chunks/rolldown-runtime.js";
 import {
-  Bt as s,
-  Dt as a,
-  F as i,
-  Gt as n,
-  P as t,
+  D as s,
+  E as a,
+  Gt as i,
+  Ht as t,
+  Kt as n,
   Q as o,
-  Ut as r,
-  V as d,
-  W as c,
-  Wt as l,
-  Z as m,
-  cn as _,
-  j as p,
-  ln as g,
-  o as x,
-  on as j,
-  q as v,
-  xt as u,
+  V as r,
+  W as d,
+  Z as c,
+  cn as l,
+  dn as m,
+  kt as _,
+  m as p,
+  o as g,
+  q as x,
+  qt as j,
+  un as u,
+  xt as v,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { a as h } from "../../chunks/vendor.js";
 import { n as N } from "../../chunks/helpers.js";
-var [C, b] = o()(({ observableModel: e }) => {
-    const a = {
+import { t as C } from "../../chunks/quest_separator.js";
+var [b, f] = o()(({ observableModel: e }) => {
+    const s = {
         ...e.primitives([
           "campaignId",
           "operationId",
@@ -40,134 +41,134 @@ var [C, b] = o()(({ observableModel: e }) => {
         orConditions: e.array("orConditions"),
         rewards: e.array("rewards"),
       },
-      i = m(() => a.campaignId.get() >= 3),
-      n = m(() => s(a.andConditions.get(), l), { equals: r }),
-      t = m(() => s(a.orConditions.get(), l), { equals: r }),
-      o = m(() => s(a.rewards.get(), l), { equals: r });
+      a = c(() => s.campaignId.get() >= 3),
+      o = c(() => t(s.andConditions.get(), n), { equals: i }),
+      r = c(() => t(s.orConditions.get(), n), { equals: i }),
+      d = c(() => t(s.rewards.get(), n), { equals: i });
     return {
-      ...a,
-      computes: { isNewCampaign: i, getAndConditions: n, getOrConditions: t, getRewards: o },
+      ...s,
+      computes: { isNewCampaign: a, getAndConditions: o, getOrConditions: r, getRewards: d },
     };
-  }, n),
-  f = e(_(), 1),
-  w = "Conditions_4cd33658",
-  y = "Conditions_condition_38d930eb",
-  I = "Conditions_conditionIcon_bc567c07",
+  }, j),
+  w = e(u(), 1),
+  y = "Conditions_4cd33658",
+  I = "Conditions_condition_38d930eb",
+  k = "Conditions_conditionIcon_bc567c07",
   F = "Conditions_textBlock_b7206a3a",
   O = "Conditions_conditionText_ca1596ea",
-  k = "Conditions_or_26e7a8c3",
-  $ = u();
-function E({ conditions: e, isOrConditions: s }) {
-  return (0, $.jsx)("div", {
-    className: w,
-    children: e.map(({ icon: a, text: i }, n) =>
-      (0, $.jsxs)(
-        f.Fragment,
+  $ = "Conditions_or_a461a02b",
+  E = v();
+function T({ conditions: e, isOrConditions: s }) {
+  return (0, E.jsx)("div", {
+    className: y,
+    children: e.map(({ icon: a, text: i }, t) =>
+      (0, E.jsxs)(
+        w.Fragment,
         {
           children: [
-            (0, $.jsxs)("div", {
-              className: y,
+            (0, E.jsxs)("div", {
+              className: I,
               children: [
-                (0, $.jsx)(c, { className: I, src: a }),
-                (0, $.jsx)("div", {
+                (0, E.jsx)(d, { className: k, src: a }),
+                (0, E.jsx)("div", {
                   className: F,
                   children: i
                     .split("\n")
                     .map((e) =>
-                      (0, $.jsx)(d, { className: O, text: e, upgradeLegacy: !0, split: !0 }, e),
+                      (0, E.jsx)(r, { className: O, text: e, upgradeLegacy: !0, split: !0 }, e),
                     ),
                 }),
               ],
             }),
-            s && n !== e.length - 1 && (0, $.jsx)("div", { className: k }),
+            s && t !== e.length - 1 && (0, E.jsx)(C, { className: $ }),
           ],
         },
-        `${n}_${i}`,
+        `${t}_${i}`,
       ),
     ),
   });
 }
-var T = "Rewards_133d6676",
-  R = "Rewards_reward_37bfce6e",
-  V = "Rewards_lock_aac08787",
-  H = "Rewards_rewardItem__locked_854387f7",
+var R = "Rewards_133d6676",
+  q = "Rewards_reward_37bfce6e",
+  H = "Rewards_lock_aac08787",
+  V = "Rewards_rewardItem__locked_854387f7",
   L = h(function () {
-    const { model: e } = b();
-    return (0, $.jsx)("div", {
-      className: T,
+    const { model: e } = f();
+    return (0, E.jsx)("div", {
+      className: R,
       children: e.computes
         .getRewards()
-        .map((e, s) =>
-          (0, $.jsxs)(
+        .map((e, i) =>
+          (0, E.jsxs)(
             "div",
             {
-              className: R,
+              className: q,
               children: [
-                e.isLocked && (0, $.jsx)("div", { className: V }),
-                (0, $.jsx)(
+                e.isLocked && (0, E.jsx)("div", { className: H }),
+                (0, E.jsx)(
                   p,
                   {
-                    className: j(e.isLocked && H),
+                    className: l(e.isLocked && V),
                     name: e.name,
-                    size: i.Small,
+                    size: s.Small,
                     value: e.value,
-                    valueType: t(e.name),
+                    valueType: a(e.name),
                     image: N(e),
                   },
-                  `${e.name}-${s}`,
+                  `${e.name}-${i}`,
                 ),
               ],
             },
-            `${e.name}-${s}`,
+            `${e.name}-${i}`,
           ),
         ),
     });
   }),
-  q = "Content_vehicle__completed_7ddc57c3",
-  M = "Content_e5bbb355",
-  S = "Content_icon_7cba4289",
-  Q = "Content_title_af74ceb1",
-  U = "Content_completed_f0e4ff90",
-  A = "Content_completedHeader_13d60db5",
-  B = "Content_completedIcon_70917801",
-  D = "Content_completedTitle_359f897d",
-  P = "Content_completedMessage_4a1d508e",
-  W = "Content_conditionsHeader_45c8de10",
-  z = "Content_conditionsTitle_7130eaea",
-  G = "Content_conditions_9af6a89e",
+  M = "Content_vehicle__completed_7ddc57c3",
+  S = "Content_e5bbb355",
+  Q = "Content_icon_7cba4289",
+  A = "Content_title_af74ceb1",
+  D = "Content_completed_f0e4ff90",
+  U = "Content_completedHeader_13d60db5",
+  z = "Content_completedIcon_70917801",
+  B = "Content_completedTitle_359f897d",
+  G = "Content_completedMessage_4a1d508e",
+  K = "Content_conditionsHeader_45c8de10",
+  P = "Content_conditionsTitle_7130eaea",
+  W = "Content_conditions_9af6a89e",
   Z = "Content_vehicles_190316b7",
   J = "Content_vehicle_7bb86a42",
-  K = g.resolve("strings"),
-  X = h(function () {
-    const { model: e } = b(),
+  X = m.resolve("strings"),
+  Y = h(function () {
+    const { model: e } = f(),
       s = e.campaignId.get(),
-      i = e.missionState.get(),
-      n = e.totalVehiclesForQuest.get(),
+      a = e.missionState.get(),
+      i = e.totalVehiclesForQuest.get(),
       t = e.completedInVehicles.get();
-    return (0, $.jsxs)("div", {
-      className: M,
+    return (0, E.jsxs)("div", {
+      className: S,
       children: [
-        (0, $.jsx)("div", { className: S, style: { backgroundImage: `url(${e.icon.get()})` } }),
-        (0, $.jsx)("div", { className: Q, children: e.title.get() }),
-        "complete" === i
-          ? (0, $.jsxs)("div", {
-              className: U,
+        (0, E.jsx)("div", { className: Q, style: { backgroundImage: `url(${e.icon.get()})` } }),
+        (0, E.jsx)("div", { className: A, children: e.title.get() }),
+        "complete" === a
+          ? (0, E.jsxs)("div", {
+              className: D,
               children: [
-                (0, $.jsxs)("div", {
-                  className: A,
+                (0, E.jsxs)("div", {
+                  className: U,
                   children: [
-                    (0, $.jsx)("div", { className: B }),
-                    (0, $.jsx)("div", {
-                      className: D,
-                      children: K.readOrEmpty(
+                    (0, E.jsx)("div", { className: z }),
+                    (0, E.jsx)("div", {
+                      className: B,
+                      children: X.readOrEmpty(
                         "personal_missions_30.tooltip.umg.conditions.title.complete",
                       ),
                     }),
                   ],
                 }),
-                (0, $.jsx)(d, {
-                  className: P,
-                  text: K.readOrEmpty(
+                (0, E.jsx)(r, {
+                  className: G,
+                  text: X.readOrEmpty(
                     `personal_missions_30.tooltip.umg.conditions.allComplete.c_${s}`,
                   ),
                   params: { seriesName: e.title.get() },
@@ -175,37 +176,37 @@ var T = "Rewards_133d6676",
                 }),
               ],
             })
-          : (0, $.jsxs)($.Fragment, {
+          : (0, E.jsxs)(E.Fragment, {
               children: [
                 !e.computes.isNewCampaign() &&
-                  (0, $.jsx)("div", {
-                    className: W,
-                    children: (0, $.jsx)("div", {
-                      className: z,
+                  (0, E.jsx)("div", {
+                    className: K,
+                    children: (0, E.jsx)("div", {
+                      className: P,
                       children:
-                        "active" === i
-                          ? K.readOrEmpty(
+                        "active" === a
+                          ? X.readOrEmpty(
                               "personal_missions_30.tooltip.umg.conditions.title.active",
                             )
-                          : K.readOrEmpty(
+                          : X.readOrEmpty(
                               "personal_missions_30.tooltip.umg.conditions.title.improve",
                             ),
                     }),
                   }),
-                (0, $.jsxs)("div", {
-                  className: G,
+                (0, E.jsxs)("div", {
+                  className: W,
                   children: [
-                    (0, $.jsx)(E, { conditions: e.computes.getOrConditions(), isOrConditions: !0 }),
-                    (0, $.jsx)(E, { conditions: e.computes.getAndConditions() }),
-                    n > 1 &&
-                      (0, $.jsx)("div", {
+                    (0, E.jsx)(T, { conditions: e.computes.getOrConditions(), isOrConditions: !0 }),
+                    (0, E.jsx)(T, { conditions: e.computes.getAndConditions() }),
+                    i > 1 &&
+                      (0, E.jsx)("div", {
                         className: Z,
-                        children: a(n, (e) =>
-                          (0, $.jsx)(
+                        children: _(i, (e) =>
+                          (0, E.jsx)(
                             "div",
                             {
                               className: J,
-                              children: e < t && (0, $.jsx)("div", { className: j(J, q) }),
+                              children: e < t && (0, E.jsx)("div", { className: l(J, M) }),
                             },
                             e,
                           ),
@@ -213,95 +214,95 @@ var T = "Rewards_133d6676",
                       }),
                   ],
                 }),
-                (0, $.jsx)(L, {}),
+                (0, E.jsx)(L, {}),
               ],
             }),
       ],
     });
   }),
-  Y = "Footer_1a3a6ef2",
-  ee = "Footer_base__warning_703d8ea1",
-  se = "Footer_line_ababbfe3",
-  ae = "Footer_warning_251815cd",
-  ie = "Footer_warningIcon_dd3a1acb",
+  ee = "Footer_1a3a6ef2",
+  se = "Footer_base__warning_703d8ea1",
+  ae = "Footer_line_ababbfe3",
+  ie = "Footer_warning_251815cd",
+  te = "Footer_warningIcon_dd3a1acb",
   ne = "Footer_warningText_fe7e2424",
-  te = "Footer_caption_8fd60e2f",
-  oe = "Footer_flag_d1c54678",
-  re = "Footer_status_4e68aa27",
-  de = g.resolve("strings"),
-  ce = h(function () {
-    const { model: e } = b(),
+  oe = "Footer_caption_8fd60e2f",
+  re = "Footer_flag_d1c54678",
+  de = "Footer_status_4e68aa27",
+  ce = m.resolve("strings"),
+  le = h(function () {
+    const { model: e } = f(),
       s = e.missionState.get();
     return "complete" === s
       ? null
       : "wrongVehicle" === s
-        ? (0, $.jsxs)("div", {
-            className: j(Y, ee),
+        ? (0, E.jsxs)("div", {
+            className: l(ee, se),
             children: [
-              (0, $.jsx)("div", { className: se }),
-              (0, $.jsxs)("div", {
-                className: ae,
+              (0, E.jsx)("div", { className: ae }),
+              (0, E.jsxs)("div", {
+                className: ie,
                 children: [
-                  (0, $.jsx)("div", { className: ie }),
-                  (0, $.jsx)("div", {
+                  (0, E.jsx)("div", { className: te }),
+                  (0, E.jsx)("div", {
                     className: ne,
-                    children: de.readOrEmpty(
+                    children: ce.readOrEmpty(
                       "personal_missions_30.tooltip.umg.footer.warning.title",
                     ),
                   }),
                 ],
               }),
-              (0, $.jsx)("div", {
-                className: te,
-                children: de.readOrEmpty("personal_missions_30.tooltip.umg.footer.warning.body"),
+              (0, E.jsx)("div", {
+                className: oe,
+                children: ce.readOrEmpty("personal_missions_30.tooltip.umg.footer.warning.body"),
               }),
             ],
           })
-        : (0, $.jsxs)("div", {
-            className: Y,
+        : (0, E.jsxs)("div", {
+            className: ee,
             children: [
-              (0, $.jsx)("div", { className: se }),
-              (0, $.jsx)("div", { className: oe }),
-              (0, $.jsx)("div", {
-                className: re,
-                children: de.readOrEmpty(`personal_missions_30.tooltip.umg.footer.${s}`),
+              (0, E.jsx)("div", { className: ae }),
+              (0, E.jsx)("div", { className: re }),
+              (0, E.jsx)("div", {
+                className: de,
+                children: ce.readOrEmpty(`personal_missions_30.tooltip.umg.footer.${s}`),
               }),
             ],
           });
   }),
-  le = "Header_overlay_c7c1d9a8",
-  me = "Header_be52b4f8",
-  _e = "Header_title_7b20d2b6",
-  pe = g.resolve("strings"),
-  ge = h(function () {
-    const { model: e } = b(),
+  me = "Header_overlay_c7c1d9a8",
+  _e = "Header_be52b4f8",
+  pe = "Header_title_7b20d2b6",
+  ge = m.resolve("strings"),
+  xe = h(function () {
+    const { model: e } = f(),
       s = e.operationId.get();
-    return (0, $.jsxs)("div", {
-      className: me,
+    return (0, E.jsxs)("div", {
+      className: _e,
       style: {
         backgroundImage: `url(R.images.gui.maps.icons.personal_missions_30.tooltips.umg.bg.c_${s})`,
       },
       children: [
-        (0, $.jsx)("div", { className: le }),
-        (0, $.jsx)(d, {
-          className: _e,
-          text: pe.readOrEmpty("personal_missions.operationTitle.title"),
-          params: { title: pe.readOrEmpty(`personal_missions.operations.title${s}`) },
+        (0, E.jsx)("div", { className: me }),
+        (0, E.jsx)(r, {
+          className: pe,
+          text: ge.readOrEmpty("personal_missions.operationTitle.title"),
+          params: { title: ge.readOrEmpty(`personal_missions.operations.title${s}`) },
           upgradeLegacy: !0,
         }),
       ],
     });
   }),
-  xe = "UmgTooltip_b6709ae6",
-  je = function () {
-    return (0, $.jsx)(x, {
+  je = "UmgTooltip_b6709ae6",
+  ue = function () {
+    return (0, E.jsx)(g, {
       "data-name": "UmgPersonalMissionsTooltip",
-      children: (0, $.jsx)(x.Decorator, {
-        children: (0, $.jsxs)("div", {
-          className: xe,
-          children: [(0, $.jsx)(ge, {}), (0, $.jsx)(X, {}), (0, $.jsx)(ce, {})],
+      children: (0, E.jsx)(g.Decorator, {
+        children: (0, E.jsxs)("div", {
+          className: je,
+          children: [(0, E.jsx)(xe, {}), (0, E.jsx)(Y, {}), (0, E.jsx)(le, {})],
         }),
       }),
     });
   };
-v((0, $.jsx)(C, { children: (0, $.jsx)(je, {}) }));
+x((0, E.jsx)(b, { children: (0, E.jsx)(ue, {}) }));

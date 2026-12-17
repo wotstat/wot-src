@@ -1817,18 +1817,18 @@
 				<slot>
 					<slotType>player</slotType>
 					<slotId>33000</slotId>
-					<rayStart>-1.34947 0.995991 0.071838</rayStart>
-					<rayEnd>-1.1922 0.872427 0.071838</rayEnd>
-					<rayUp>0 1 0</rayUp>
+					<rayStart>-1.31442297 0.959568977 0.0504130013</rayStart>
+					<rayEnd>-1.27510595 0.928677976 0.0504130013</rayEnd>
+					<rayUp>0.617804 0.786332 0</rayUp>
 					<size>0.28</size>
 				</slot>
 				<slot>
 					<slotType>player</slotType>
 					<slotId>33001</slotId>
 					<isMirrored>true</isMirrored>
-					<rayStart>1.74403 0.897884 -0.049927</rayStart>
-					<rayEnd>1.34403 0.897884 -0.049927</rayEnd>
-					<rayUp>0 1 0</rayUp>
+					<rayStart>1.593729 0.90387 -0.043454</rayStart>
+					<rayEnd>1.543729 0.90387 -0.043454</rayEnd>
+					<rayUp>0 1 -0.000346</rayUp>
 					<size>0.28</size>
 					<hideIfDamaged>true</hideIfDamaged>
 				</slot>

@@ -1,18 +1,18 @@
 import { r as a } from "../../chunks/rolldown-runtime.js";
 import {
-  G as e,
-  J as s,
-  Mr as r,
-  Ot as n,
-  Qr as i,
-  Rr as t,
-  Vr as o,
-  X as l,
-  Yn as d,
-  _n as c,
-  ci as _,
-  di as f,
-  en as m,
+  Ct as e,
+  G as s,
+  J as r,
+  Kt as n,
+  Mr as i,
+  Qr as t,
+  Rr as o,
+  Vr as l,
+  X as d,
+  Yn as c,
+  _n as _,
+  ci as f,
+  di as m,
   fn as b,
   gn as p,
   n as w,
@@ -24,24 +24,24 @@ import "../../chunks/global.js";
 import { h } from "../../chunks/vendor.js";
 import { a as x } from "../../chunks/utils.js";
 import { t as R } from "../../chunks/tank_name.js";
-_();
-var [I, N] = c()(({ observableModel: a }) => {
+f();
+var [I, N] = _()(({ observableModel: a }) => {
     const e = {
         root: a.object(),
         initialRewardsArray: a.array("initialReward"),
         compensationRewardsArray: a.array("compensationReward"),
       },
-      s = p((a = 0) => r(e.initialRewardsArray.get().items, a), { equals: t }),
-      n = p((a = 0) => r(e.compensationRewardsArray.get().items, a), { equals: t });
-    return { ...e, computes: { initialReward: s, compensationReward: n } };
-  }, o),
+      s = p((a = 0) => i(e.initialRewardsArray.get().items, a), { equals: o }),
+      r = p((a = 0) => i(e.compensationRewardsArray.get().items, a), { equals: o });
+    return { ...e, computes: { initialReward: s, compensationReward: r } };
+  }, l),
   k = "Arrow_c612004f",
   g = "Arrow_icon_ca620234",
-  y = d();
+  y = c();
 function D({ className: a }) {
   return (0, y.jsx)("div", { className: v(k, a), children: (0, y.jsx)("div", { className: g }) });
 }
-var O = {
+var A = {
     base: "Divider_d6b67ddd",
     base__top: "Divider_base__top_6e207943",
     base__bottom: "Divider_base__bottom_6fbb70c2",
@@ -54,10 +54,10 @@ var O = {
     fadeOut: "Divider_fadeOut_76b1f722",
     fadeIn: "Divider_fadeIn_76b1f722",
   },
-  A = "top",
+  O = "top",
   C = "bottom";
 function E({ position: a }) {
-  return (0, y.jsx)("div", { className: v(O.base, O[`base__${a}`]) });
+  return (0, y.jsx)("div", { className: v(A.base, A[`base__${a}`]) });
 }
 var S = {
     base: "RewardInfo_16031c66",
@@ -76,24 +76,24 @@ var S = {
     fadeIn: "RewardInfo_fadeIn_4a85f1a2",
   },
   q = (a) => {
-    const { name: e, value: r, userName: i } = a;
+    const { name: s, value: n, userName: i } = a;
     if (
-      e === l.Vehicles &&
+      s === d.Vehicles &&
       ((a) => ["vehicleName", "vehicleType", "vehicleLvl", "isElite"].every((e) => e in a))(a)
     ) {
-      const e = { base: S.label, name: S.tankName, level: S.tankLevel };
-      return (0, y.jsx)(R, { ...a, vehicleTypeIconSize: n.x24x24, classNames: e });
+      const s = { base: S.label, name: S.tankName, level: S.tankLevel };
+      return (0, y.jsx)(R, { ...a, vehicleTypeIconSize: e.x24x24, classNames: s });
     }
-    if (e === l.Customizations) return (0, y.jsx)("span", { className: S.label, children: i });
-    const t = u(r, s(e));
+    if (s === d.Customizations) return (0, y.jsx)("span", { className: S.label, children: i });
+    const t = u(n, r(s));
     return (0, y.jsx)("span", {
-      className: v(S.label, S[`label__${e}`]),
-      children: "string" == typeof t ? t : r,
+      className: v(S.label, S[`label__${s}`]),
+      children: "string" == typeof t ? t : n,
     });
   };
 function L({ reward: a }) {
-  const { value: s, tooltipArgs: r, ...n } = x(a);
-  return (0, y.jsxs)("div", { className: S.base, children: [(0, y.jsx)(e, { ...n }), q(a)] });
+  const { value: e, tooltipArgs: r, ...n } = x(a);
+  return (0, y.jsxs)("div", { className: S.base, children: [(0, y.jsx)(s, { ...n }), q(a)] });
 }
 var U = "Content_c10787ee",
   W = "Content_highlight_209aac4a",
@@ -103,7 +103,7 @@ function F({ initialReward: a, compensationReward: e }) {
     className: U,
     children: [
       (0, y.jsx)("div", { className: W }),
-      (0, y.jsx)(E, { position: A }),
+      (0, y.jsx)(E, { position: O }),
       (0, y.jsx)(L, { reward: a }),
       (0, y.jsx)(D, { className: $ }),
       (0, y.jsx)(L, { reward: e }),
@@ -113,8 +113,8 @@ function F({ initialReward: a, compensationReward: e }) {
 }
 var z = "Footer_9d3d3a12",
   M = "Footer_compensation_b57b9f53",
-  P = f.resolve("images"),
-  T = f.resolve("strings");
+  P = m.resolve("images"),
+  T = m.resolve("strings");
 function V() {
   const a = j(
     P.readOrEmpty("battlePass.tooltips.compensation"),
@@ -131,24 +131,24 @@ function V() {
   });
 }
 var G = "Header_title_487f6f3f",
-  H = f.resolve("strings");
+  H = m.resolve("strings");
 function J({ rewardName: a }) {
   return (0, y.jsxs)(y.Fragment, {
     children: [
-      (0, y.jsx)("span", { className: G, children: i(a) }),
-      (0, y.jsx)(m, {
+      (0, y.jsx)("span", { className: G, children: t(a) }),
+      (0, y.jsx)(n, {
         text: H.readOrEmpty(`battle_pass.tooltips.rewardCompensation.description.${a}`),
       }),
     ],
   });
 }
-var Q = "App_fc800ea3",
-  X = h(() => {
+var K = "App_fc800ea3",
+  Q = h(() => {
     const { model: a } = N(),
       e = a.computes.initialReward(),
       s = a.computes.compensationReward();
     return (0, y.jsxs)("div", {
-      className: Q,
+      className: K,
       children: [
         (0, y.jsx)(J, { rewardName: s.name }),
         (0, y.jsx)(F, { initialReward: e, compensationReward: s }),
@@ -158,6 +158,6 @@ var Q = "App_fc800ea3",
   });
 b(
   (0, y.jsx)(I, {
-    children: (0, y.jsx)(w, { children: (0, y.jsx)(w.Decorator, { children: (0, y.jsx)(X, {}) }) }),
+    children: (0, y.jsx)(w, { children: (0, y.jsx)(w.Decorator, { children: (0, y.jsx)(Q, {}) }) }),
   }),
 );

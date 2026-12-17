@@ -23,7 +23,11 @@ package net.wg.gui.battle.eventBattle.views.radialMenu
          super();
       }
       
-      public function setRadialState(param1:String) : void
+      override protected function onDispose() : void
+      {
+      }
+      
+      public function setChatState(param1:Boolean) : void
       {
       }
       
@@ -31,7 +35,7 @@ package net.wg.gui.battle.eventBattle.views.radialMenu
       {
       }
       
-      public function setChatState(param1:Boolean) : void
+      public function setRadialState(param1:String) : void
       {
       }
       
@@ -48,10 +52,6 @@ package net.wg.gui.battle.eventBattle.views.radialMenu
       }
       
       protected function drawText() : void
-      {
-      }
-      
-      override protected function onDispose() : void
       {
       }
       

@@ -62,6 +62,9 @@ class LocationPointManager(CallbackDelayer):
         self.__visualisationData = dict((k, self.__getAreaParamsConfig(v)) for k, v in viewitems(_AREA_VISUAL_SECTION))
         return
 
+    def hasMarkedAreas(self):
+        return bool(self.__markedAreas)
+
     def activate(self):
         ctrl = self.sessionProvider.shared.feedback
         if ctrl:
@@ -70,15 +73,20 @@ class LocationPointManager(CallbackDelayer):
         return
 
     def deactivate(self):
-        CallbackDelayer.destroy(self)
         ctrl = self.sessionProvider.shared.feedback
         if ctrl:
             ctrl.onReplyFeedbackReceived -= self.__onReplyFeedbackReceived
             ctrl.onRemoveCommandReceived -= self.__onRemoveCommandReceived
-        removeIDList = list(self.__markedAreas)
-        for targetID in removeIDList:
+        for targetID in list(self.__markedAreas):
             self.__removeMarkedArea(targetID)
 
+        self.clear()
+        return
+
+    def clear(self):
+        CallbackDelayer.destroy(self)
+        self.__markedAreas.clear()
+        self.__activeLocationMarkerID = None
         return
 
     def loadPrerequisites(self):

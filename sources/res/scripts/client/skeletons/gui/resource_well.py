@@ -73,6 +73,10 @@ class IResourceWellController(IGameController):
         raise NotImplementedError
         return
 
+    def getRewardSerialItemCD(self, rewardID):
+        raise NotImplementedError
+        return
+
     def getRewardStyleID(self, rewardID):
         raise NotImplementedError
         return

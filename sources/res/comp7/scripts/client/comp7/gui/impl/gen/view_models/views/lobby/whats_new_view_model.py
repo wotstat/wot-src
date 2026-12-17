@@ -5,7 +5,7 @@ from gui.impl.gen.view_models.views.lobby.common.vehicle_model import VehicleMod
 class WhatsNewViewModel(ViewModel):
     __slots__ = (b'onClose', b'onVideoOpen')
 
-    def __init__(self, properties=2, commands=2):
+    def __init__(self, properties=3, commands=2):
         super(WhatsNewViewModel, self).__init__(properties=properties, commands=commands)
         return
 
@@ -28,10 +28,22 @@ class WhatsNewViewModel(ViewModel):
     def getRentalVehiclesType():
         return VehicleModel
 
+    def getNewAvailableVehicles(self):
+        return self._getArray(2)
+
+    def setNewAvailableVehicles(self, value):
+        self._setArray(2, value)
+        return
+
+    @staticmethod
+    def getNewAvailableVehiclesType():
+        return VehicleModel
+
     def _initialize(self):
         super(WhatsNewViewModel, self)._initialize()
         self._addViewModelProperty(b'scheduleInfo', ScheduleInfoModel())
         self._addArrayProperty(b'rentalVehicles', Array())
+        self._addArrayProperty(b'newAvailableVehicles', Array())
         self.onClose = self._addCommand(b'onClose')
         self.onVideoOpen = self._addCommand(b'onVideoOpen')
         return

@@ -1,15 +1,15 @@
 import { r as e } from "./rolldown-runtime.js";
-import { B as s, Mt as a, Nt as r, V as t, ut as o, vt as n } from "./lib.js";
+import { Mt as s, Nt as a, U as r, W as t, mt as o, vt as n } from "./lib.js";
 var l = e(t()),
   i = "SynergyRewards_96c42fe1",
   d = "SynergyRewards_rewardInfo_75c5c8e7",
   m = "SynergyRewards_rewardInfoSynergy_a66e4fdb",
-  p = e(a()),
-  y = o(),
-  c = r.resolve("views"),
-  w = r.resolve("strings"),
-  v = r.resolve("images");
-function _({ rewards: e, hasRewards: a, className: r, classNames: t, imageSize: o = 64 }) {
+  p = e(s()),
+  y = e(o()),
+  c = a.resolve("views"),
+  w = a.resolve("strings"),
+  v = a.resolve("images");
+function _({ rewards: e, hasRewards: s, className: a, classNames: t, imageSize: o = 64 }) {
   const _ = {
     name: "synergy",
     image: v.readOrEmpty("petSystem.event_view.synergy_" + (o + "x" + o)),
@@ -23,13 +23,13 @@ function _({ rewards: e, hasRewards: a, className: r, classNames: t, imageSize: 
     },
   };
   return (0, y.jsxs)("div", {
-    className: (0, l.default)(i, r),
+    className: (0, l.default)(i, a),
     children: [
-      a &&
-        n(e, (e, a) =>
-          (0, p.createElement)(s, {
+      s &&
+        n(e, (e, s) =>
+          (0, p.createElement)(r, {
             ...e,
-            key: a,
+            key: s,
             value: e.value,
             valueType: e.valueType,
             special: e.special,
@@ -37,7 +37,7 @@ function _({ rewards: e, hasRewards: a, className: r, classNames: t, imageSize: 
             classNames: { info: d },
           }),
         ),
-      (0, y.jsx)(s, { ..._, className: t.reward, classNames: { info: m } }),
+      (0, y.jsx)(r, { ..._, className: t.reward, classNames: { info: m } }),
     ],
   });
 }

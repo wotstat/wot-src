@@ -408,6 +408,7 @@
               const F = new ResizeObserver(() => {
                 const F = u.scrollWidth,
                   e = u.scrollHeight;
+                if (F <= 0 || e <= 0) return;
                 (fu.view.resize(F, e),
                   (document.body.style.width = `${F}px`),
                   (document.body.style.height = `${e}px`));
@@ -419,7 +420,7 @@
                   bottom: parseInt(A.getPropertyValue("padding-bottom"), 10),
                 });
               });
-              return (F.observe(u), F.disconnect);
+              return (F.observe(u), () => F.disconnect());
             }),
             (0, B.useEffect)(r, []),
             C().createElement(

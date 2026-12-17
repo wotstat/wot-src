@@ -7,11 +7,11 @@ from typing import Tuple, List
 from shared_utils import makeTupleByDict
 _logger = logging.getLogger(__name__)
 
-class RewardConfig(namedtuple(b'RewardConfig', (b'bonus', b'limit', b'isSerial', b'sequence', b'resources', b'availableAfter', b'points', b'order'))):
+class RewardConfig(namedtuple(b'RewardConfig', (b'bonus', b'limit', b'isSerial', b'sequence', b'resources', b'availableAfter', b'points', b'order', b'serialItemCD'))):
     __slots__ = ()
 
     def __new__(cls, **kwargs):
-        defaults = dict(bonus={}, limit=0, isSerial=False, sequence=b'', resources={}, availableAfter=b'', points=0, order=0)
+        defaults = dict(bonus={}, limit=0, isSerial=False, sequence=b'', resources={}, availableAfter=b'', points=0, order=0, serialItemCD=None)
         defaults.update(kwargs)
         cls.__packResourceConfigs(defaults)
         return super(RewardConfig, cls).__new__(cls, **defaults)

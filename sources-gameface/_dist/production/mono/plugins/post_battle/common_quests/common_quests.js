@@ -8982,14 +8982,15 @@ var ng,
   ig,
   lg,
   ug,
-  cg = l(() => {
+  cg,
+  dg = l(() => {
     (ne(),
       Lp(),
       up(),
       Ep(),
       (Yh = Object.fromEntries(Object.entries(ip).map(([e]) => [e, (e) => e]))));
   }),
-  dg = l(() => {
+  pg = l(() => {
     ng = {
       base: "RewardsList_b956755b",
       base__vertical: "RewardsList_base__vertical_59db3c9f",
@@ -8998,15 +8999,15 @@ var ng,
       boxRewardClassName: "RewardsList_boxRewardClassName_882c908d",
     };
   }),
-  pg = l(() => {
+  mg = l(() => {
     (ne(),
       (sg = /* @__PURE__ */ c(Kh(), 1)),
       (rg = /* @__PURE__ */ c(ls(), 1)),
-      cg(),
+      dg(),
       Mp(),
       Zh(),
       tg(),
-      dg(),
+      pg(),
       (ag = Gs()),
       (og = { [Eh.S24x24]: Eh.Small, [Eh.S48x48]: Eh.Small }),
       (ig = (0, rg.memo)(function ({
@@ -9090,10 +9091,10 @@ var ng,
         });
       })));
   }),
-  mg = l(() => {
-    (tg(), pg());
+  fg = l(() => {
+    (tg(), mg());
   });
-function fg({
+function hg({
   bonuses: e,
   size: t,
   resId: n,
@@ -9110,6 +9111,7 @@ function fg({
           image: Bh(e, t),
           value: e.value,
           valueType: Ah(e.name),
+          special: "overlayType" in e && cg(e.overlayType) ? e.overlayType : void 0,
           tooltipArgs: {
             ...$h(
               { tooltipId: a ? `${a}:${e.tooltipId}` : e.tooltipId, name: e.name },
@@ -9135,8 +9137,7 @@ function fg({
     ); /* @__PURE__ */ /* @__PURE__ */
   return (0, ug.jsx)(ig, { ...o, data: i, count: l, boxRewardTooltip: u, size: t });
 }
-var hg,
-  gg,
+var gg,
   _g,
   bg,
   yg,
@@ -9144,11 +9145,20 @@ var hg,
   wg,
   xg,
   Eg,
-  Rg = l(() => {
-    ((lg = /* @__PURE__ */ c(ls())), mg(), Jh(), Jn(), (ug = Gs()));
-  }),
+  Rg,
   Cg = l(() => {
-    hg = {
+    ((lg = /* @__PURE__ */ c(ls())),
+      fg(),
+      Zh(),
+      Jh(),
+      Jn(),
+      (ug = Gs()),
+      (cg = (e) =>
+        !("string" != typeof e || !Object.values(Ch).includes(e)) ||
+        (console.warn(`Invalid overlayType value: ${e}`), !1)));
+  }),
+  Tg = l(() => {
+    gg = {
       glowContainer: "AnimatedRewards_glowContainer_82630782",
       base: "AnimatedRewards_c981a355",
       rewardsWrapper: "AnimatedRewards_rewardsWrapper_11b576b3",
@@ -9156,17 +9166,17 @@ var hg,
       glowImage: "AnimatedRewards_glowImage_4ecce597",
     };
   }),
-  Tg = l(() => {
+  kg = l(() => {
     (el(),
-      (gg = /* @__PURE__ */ c(ls())),
+      (_g = /* @__PURE__ */ c(ls())),
       ed(),
       Jn(),
-      Rg(),
       Cg(),
-      (_g = Gs()),
-      (bg = oe.cubicBezier(0.33, 0, 0.67, 1)),
-      (yg = oe.cubicBezier(0.23, 0, 0.57, 1)),
-      (vg = (0, gg.forwardRef)(function (
+      Tg(),
+      (bg = Gs()),
+      (yg = oe.cubicBezier(0.33, 0, 0.67, 1)),
+      (vg = oe.cubicBezier(0.23, 0, 0.57, 1)),
+      (wg = (0, _g.forwardRef)(function (
         {
           animationRef: e,
           immediateAnimation: t,
@@ -9184,46 +9194,46 @@ var hg,
             ref: e,
             from: { opacity: 0, scale: 0.6 },
             to: async (e) => {
-              (await e({ opacity: 1, scale: 0.8, config: { duration: 330, easing: bg } }),
+              (await e({ opacity: 1, scale: 0.8, config: { duration: 330, easing: yg } }),
                 u.start(),
-                await e({ opacity: 0, scale: 1, config: { duration: 330, easing: bg } }));
+                await e({ opacity: 0, scale: 1, config: { duration: 330, easing: yg } }));
             },
           })),
           [d] = Si(() => ({
             ref: u,
             immediate: t,
             from: { opacity: 1 },
-            to: { opacity: 0.4, config: { duration: 330, easing: yg } },
+            to: { opacity: 0.4, config: { duration: 330, easing: vg } },
           }));
         return (
-          (0, gg.useEffect)(() => {
+          (0, _g.useEffect)(() => {
             t && (e?.pause(), e?.start({ immediate: !0, to: { opacity: 0, scale: 1 } }), u.start());
           }, [t]),
-          /* @__PURE__ */ /* @__PURE__ */ (0, _g.jsxs)("div", {
+          /* @__PURE__ */ /* @__PURE__ */ (0, bg.jsxs)("div", {
             ref: l,
-            className: ae(hg.base, a),
+            className: ae(gg.base, a),
             children: [
-              /* @__PURE__ */ /* @__PURE__ */ (0, _g.jsx)(Wi.div, {
+              /* @__PURE__ */ /* @__PURE__ */ (0, bg.jsx)(Wi.div, {
                 style: d,
-                className: ae(hg.rewardsWrapper, o?.rewardsWrapper),
-                children: /* @__PURE__ */ /* @__PURE__ */ (0, _g.jsx)(fg, {
+                className: ae(gg.rewardsWrapper, o?.rewardsWrapper),
+                children: /* @__PURE__ */ /* @__PURE__ */ (0, bg.jsx)(hg, {
                   ...i,
                   maxRewardsCount: n,
                   bonuses: s,
                   boxRewardTooltipArgs: r,
                 }),
               }),
-              /* @__PURE__ */ /* @__PURE__ */ (0, _g.jsx)("div", {
-                className: ae(hg.glowContainer, o?.glowContainer),
+              /* @__PURE__ */ /* @__PURE__ */ (0, bg.jsx)("div", {
+                className: ae(gg.glowContainer, o?.glowContainer),
                 children: En(n ? Math.min(n, s.length) : s.length, (e) =>
-                  /* @__PURE__ */ /* @__PURE__ */ (0, _g.jsx)(
+                  /* @__PURE__ */ /* @__PURE__ */ (0, bg.jsx)(
                     Wi.div,
                     {
                       style: c,
-                      className: hg.glow,
-                      children: /* @__PURE__ */ /* @__PURE__ */ (0, _g.jsx)(
+                      className: gg.glow,
+                      children: /* @__PURE__ */ /* @__PURE__ */ (0, bg.jsx)(
                         qc,
-                        { path: "post_battle.progression.reward_glow", className: hg.glowImage },
+                        { path: "post_battle.progression.reward_glow", className: gg.glowImage },
                         e,
                       ),
                     },
@@ -9236,7 +9246,7 @@ var hg,
         );
       })));
   });
-function kg({
+function Pg({
   completed: e,
   rewardsGlowRef: t,
   bonuses: n,
@@ -9251,11 +9261,11 @@ function kg({
   className: d,
   rewardItemClassName: p,
 }) {
-  const m = (0, wg.useMemo)(
+  const m = (0, xg.useMemo)(
       () =>
         (function ({ limit: e, rewardsTooltipResId: t, boxRewardTooltipContentId: n, ...s }) {
           return {
-            contentId: n ?? Eg.read((e) => e.lobby.tooltips.AdditionalRewardsTooltip("resId")),
+            contentId: n ?? Rg.read((e) => e.lobby.tooltips.AdditionalRewardsTooltip("resId")),
             args: { showFromIndex: e - 1, ...s },
             resId: t,
           };
@@ -9280,17 +9290,16 @@ function kg({
       rewardItemClassMix: p,
     };
   return e
-    ? /* @__PURE__ */ /* @__PURE__ */ (0, xg.jsx)(vg, {
+    ? /* @__PURE__ */ /* @__PURE__ */ (0, Eg.jsx)(wg, {
         ...f,
         animationRef: t,
         immediateAnimation: o,
         className: d,
         classNames: { glowContainer: d },
       })
-    : /* @__PURE__ */ /* @__PURE__ */ (0, xg.jsx)(fg, { ...f, classMix: d });
+    : /* @__PURE__ */ /* @__PURE__ */ (0, Eg.jsx)(hg, { ...f, classMix: d });
 }
-var Pg,
-  Sg,
+var Sg,
   Ig,
   Ng,
   Mg,
@@ -9298,30 +9307,31 @@ var Pg,
   Dg,
   jg,
   Og,
-  Bg = l(() => {
-    (ne(),
-      (wg = /* @__PURE__ */ c(ls())),
-      Zh(),
-      Rg(),
-      Tg(),
-      (xg = Gs()),
-      (Eg = t.resolve("views")));
-  }),
+  Bg,
   $g = l(() => {
-    Pg = { base: "CompletedMark_fc4eee08", glow: "CompletedMark_glow_33775180" };
+    (ne(),
+      (xg = /* @__PURE__ */ c(ls())),
+      Zh(),
+      Cg(),
+      kg(),
+      (Eg = Gs()),
+      (Rg = t.resolve("views")));
   }),
   Fg = l(() => {
+    Sg = { base: "CompletedMark_fc4eee08", glow: "CompletedMark_glow_33775180" };
+  }),
+  Lg = l(() => {
     (el(),
-      (Sg = /* @__PURE__ */ c(ls())),
-      (Ig = $c()),
+      (Ig = /* @__PURE__ */ c(ls())),
+      (Ng = $c()),
       ed(),
       Jl(),
       Jn(),
-      $g(),
-      (Ng = Gs()),
-      (Mg = oe.cubicBezier(1, 0, 0.95, 1)),
-      (Ag = oe.cubicBezier(0.45, 0, 0.52, 1)),
-      (Dg = (0, Sg.forwardRef)(function (
+      Fg(),
+      (Mg = Gs()),
+      (Ag = oe.cubicBezier(1, 0, 0.95, 1)),
+      (Dg = oe.cubicBezier(0.45, 0, 0.52, 1)),
+      (jg = (0, Ig.forwardRef)(function (
         {
           target: e,
           animationRef: t,
@@ -9338,9 +9348,9 @@ var Pg,
         },
         p,
       ) {
-        const m = (0, Sg.useRef)(i),
+        const m = (0, Ig.useRef)(i),
           f = $l(),
-          h = (0, Ig.useAdaptive)(
+          h = (0, Ng.useAdaptive)(
             {
               icon: { width: 24, height: 24, path: "post_battle.progression.done_24x24" },
               glow: { width: 48, height: 48, path: "post_battle.progression.done_glow_24x24" },
@@ -9360,7 +9370,7 @@ var Pg,
               {
                 maskSize: "40% 80%",
                 opacity: 0.5,
-                config: { duration: 100, easing: Mg },
+                config: { duration: 100, easing: Ag },
                 immediate: m.current?.immediate,
                 onStart: () => {
                   !0 !== m.current?.immediate &&
@@ -9370,15 +9380,15 @@ var Pg,
               {
                 maskSize: "100% 100%",
                 opacity: 1,
-                config: { duration: 100, easing: Mg },
+                config: { duration: 100, easing: Ag },
                 immediate: m.current?.immediate,
               },
             ],
             onRest: () => {
               _.start({
                 to: [
-                  { opacity: 0.6, config: { duration: 160, easing: Ag } },
-                  { opacity: 0, config: { duration: 160, easing: Ag } },
+                  { opacity: 0.6, config: { duration: 160, easing: Dg } },
+                  { opacity: 0, config: { duration: 160, easing: Dg } },
                 ],
                 onRest: c,
               });
@@ -9386,27 +9396,27 @@ var Pg,
             ...m,
           }));
         return (
-          (0, Sg.useEffect)(() => {
+          (0, Ig.useEffect)(() => {
             m.current = i;
           }, [i]),
-          /* @__PURE__ */ /* @__PURE__ */ (0, Ng.jsxs)("div", {
-            className: ae(Pg.base, n),
+          /* @__PURE__ */ /* @__PURE__ */ (0, Mg.jsxs)("div", {
+            className: ae(Sg.base, n),
             children: [
-              /* @__PURE__ */ /* @__PURE__ */ (0, Ng.jsx)(Wi.div, {
+              /* @__PURE__ */ /* @__PURE__ */ (0, Mg.jsx)(Wi.div, {
                 style: g,
-                className: ae(Pg.glow, u?.glow),
-                children: /* @__PURE__ */ /* @__PURE__ */ (0, Ng.jsx)(qc, {
+                className: ae(Sg.glow, u?.glow),
+                children: /* @__PURE__ */ /* @__PURE__ */ (0, Mg.jsx)(qc, {
                   width: o?.width ?? h.glow.width,
                   height: o?.height ?? h.glow.height,
                   path: o?.path ?? h.glow.path,
                 }),
               }),
-              /* @__PURE__ */ /* @__PURE__ */ (0, Ng.jsx)(Wi.div, {
+              /* @__PURE__ */ /* @__PURE__ */ (0, Mg.jsx)(Wi.div, {
                 ...d,
                 style: { ...b, ...l },
                 ref: p,
                 className: u?.icon,
-                children: /* @__PURE__ */ /* @__PURE__ */ (0, Ng.jsx)(qc, {
+                children: /* @__PURE__ */ /* @__PURE__ */ (0, Mg.jsx)(qc, {
                   width: r ?? h.icon.width,
                   height: a ?? h.icon.height,
                   path: s ?? h.icon.path,
@@ -9416,12 +9426,12 @@ var Pg,
           })
         );
       })),
-      (0, Sg.forwardRef)(function ({ path: e, width: t, height: n, ...s }, r) {
-        const a = (0, Ig.useAdaptive)(
+      (0, Ig.forwardRef)(function ({ path: e, width: t, height: n, ...s }, r) {
+        const a = (0, Ng.useAdaptive)(
           { size: 24, path: "post_battle.progression.done_24x24" },
           { large: { size: 32, path: "post_battle.progression.done_32x32" } },
         ); /* @__PURE__ */ /* @__PURE__ */
-        return (0, Ng.jsx)(qc, {
+        return (0, Mg.jsx)(qc, {
           ...s,
           ref: r,
           width: t ?? a.size,
@@ -9430,8 +9440,8 @@ var Pg,
         });
       }));
   }),
-  Lg = l(() => {
-    jg = /* @__PURE__ */ (function (e) {
+  Ug = l(() => {
+    Og = /* @__PURE__ */ (function (e) {
       return (
         (e.EASY = "easy"),
         (e.MEDIUM = "medium"),
@@ -9443,120 +9453,120 @@ var Pg,
       );
     })({});
   });
-function Ug({ value: e, questType: t, className: n }) {
+function zg({ value: e, questType: t, className: n }) {
   return e
-    ? /* @__PURE__ */ /* @__PURE__ */ (0, Og.jsx)("div", {
+    ? /* @__PURE__ */ /* @__PURE__ */ (0, Bg.jsx)("div", {
         className: ae(
           ih.iconImage,
           ih.iconImage__regular,
-          t === jg.PREMIUM && ih.iconImage__gold,
+          t === Og.PREMIUM && ih.iconImage__gold,
           n,
         ),
         style: { backgroundImage: `url(${e})` },
       })
     : null;
 }
-var zg,
-  qg,
+var qg,
   Vg,
   Gg,
   Qg,
-  Hg = l(() => {
-    (Lg(), Jn(), gh(), (Og = Gs()));
-  }),
+  Hg,
   Wg = l(() => {
+    (Ug(), Jn(), gh(), (Bg = Gs()));
+  }),
+  Yg = l(() => {
     /* @__PURE__ */ (c(ls()),
-      (zg = Gs()),
-      (qg = (e) =>
-        /* @__PURE__ */ /* @__PURE__ */ (0, zg.jsx)("svg", {
+      (qg = Gs()),
+      (Vg = (e) =>
+        /* @__PURE__ */ /* @__PURE__ */ (0, qg.jsx)("svg", {
           width: 13,
           height: 7,
           viewBox: "0 0 13 7",
           fill: "none",
           xmlns: "http://www.w3.org/2000/svg",
           ...e,
-          children: /* @__PURE__ */ /* @__PURE__ */ (0, zg.jsx)("path", {
+          children: /* @__PURE__ */ /* @__PURE__ */ (0, qg.jsx)("path", {
             d: "M9 7L13 3.49026L9 0V2.98374L0 3V4H9V7Z",
             fill: "#454443",
           }),
         })));
   });
-function Yg(e) {
+function Xg(e) {
   return "none" === e.type
-    ? /* @__PURE__ */ /* @__PURE__ */ (0, Gg.jsx)("div", {
+    ? /* @__PURE__ */ /* @__PURE__ */ (0, Qg.jsx)("div", {
         className: ae(ih.separator, ih.separator__none, e.className),
       })
     : "union" === e.type
-      ? /* @__PURE__ */ /* @__PURE__ */ (0, Gg.jsx)("div", {
+      ? /* @__PURE__ */ /* @__PURE__ */ (0, Qg.jsx)("div", {
           className: ae(ih.separator, ih.separator__union, e.className),
         })
       : "or" === e.type
-        ? /* @__PURE__ */ /* @__PURE__ */ (0, Gg.jsxs)("div", {
+        ? /* @__PURE__ */ /* @__PURE__ */ (0, Qg.jsxs)("div", {
             className: ae(ih.separator, ih.separator__or, e.className),
             children: [
               /* @__PURE__ */
-              /* @__PURE__ */ (0, Gg.jsx)(qg, {
+              /* @__PURE__ */ (0, Qg.jsx)(Vg, {
                 width: 16,
                 height: 16,
                 className: ih.invertedArrow,
               }),
-              Qg.readOrEmpty("battle_results.conditions.type.or"),
+              Hg.readOrEmpty("battle_results.conditions.type.or"),
               /* @__PURE__ */
-              /* @__PURE__ */ (0, Gg.jsx)(qg, { width: 16, height: 16, className: ih.arrow }),
+              /* @__PURE__ */ (0, Qg.jsx)(Vg, { width: 16, height: 16, className: ih.arrow }),
             ],
           })
-        : /* @__PURE__ */ /* @__PURE__ */ (0, Gg.jsx)("div", {
+        : /* @__PURE__ */ /* @__PURE__ */ (0, Qg.jsx)("div", {
             className: ae(ih.separator, ih.separator__and, e.className),
-            children: Qg.readOrEmpty("battle_results.conditions.type.and"),
+            children: Hg.readOrEmpty("battle_results.conditions.type.and"),
           });
 }
-function Xg(e) {
+function Zg(e) {
   if (!e.children) return null;
-  const t = Vg.Children.toArray(e.children); /* @__PURE__ */ /* @__PURE__ */
-  return (0, Gg.jsx)(Gg.Fragment, {
+  const t = Gg.Children.toArray(e.children); /* @__PURE__ */ /* @__PURE__ */
+  return (0, Qg.jsx)(Qg.Fragment, {
     children: rn(
       t,
       (e) => null != e,
       (t, n) =>
-        /* @__PURE__ */ /* @__PURE__ */ (0, Gg.jsxs)(
-          Vg.Fragment,
-          { children: [n > 0 && /* @__PURE__ */ /* @__PURE__ */ (0, Gg.jsx)(Yg, { ...e }), t] },
+        /* @__PURE__ */ /* @__PURE__ */ (0, Qg.jsxs)(
+          Gg.Fragment,
+          { children: [n > 0 && /* @__PURE__ */ /* @__PURE__ */ (0, Qg.jsx)(Xg, { ...e }), t] },
           n,
         ),
     ),
   });
 }
-var Zg,
-  Kg,
+var Kg,
   Jg,
   e_,
   t_,
   n_,
   s_,
   r_,
-  a_ = l(() => {
+  a_,
+  o_ = l(() => {
     (ne(),
-      (Vg = /* @__PURE__ */ c(ls())),
+      (Gg = /* @__PURE__ */ c(ls())),
       Jn(),
-      Wg(),
+      Yg(),
       gh(),
-      (Gg = Gs()),
-      (Qg = t.resolve("strings")));
+      (Qg = Gs()),
+      (Hg = t.resolve("strings")));
   });
-function o_(e) {
-  return "item" === e.type ? 1 : e.groups.reduce((e, t) => e + o_(t), 0);
-}
 function i_(e) {
+  return "item" === e.type ? 1 : e.groups.reduce((e, t) => e + i_(t), 0);
+}
+function l_(e) {
   if ("item" === e.type) return e.condition?.icon;
   for (const t of e.groups) {
-    const e = i_(t);
+    const e = l_(t);
     if (e) return e;
   }
 }
-function l_(e) {
+function u_(e) {
   const t = e.value;
   return "item" === t.type
-    ? /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsx)(
+    ? /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsx)(
         fh.Condition,
         {
           value: t.condition,
@@ -9572,14 +9582,14 @@ function l_(e) {
         },
         t.index,
       )
-    : /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsx)(Xg, {
+    : /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsx)(Zg, {
         type: t.separate,
         children: rn(
           t.groups,
-          (e) => "items" === e.type || e.index < e_,
+          (e) => "items" === e.type || e.index < t_,
           (n, s) =>
-            /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsx)(
-              l_,
+            /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsx)(
+              u_,
               {
                 value: n,
                 completed: e.completed,
@@ -9597,69 +9607,69 @@ function l_(e) {
         ),
       });
 }
-var u_,
-  c_,
-  d_ = l(() => {
+var c_,
+  d_,
+  p_ = l(() => {
     (el(),
-      (Zg = /* @__PURE__ */ c(ls())),
-      (Kg = $c()),
+      (Kg = /* @__PURE__ */ c(ls())),
+      (Jg = $c()),
       Jn(),
-      Bg(),
-      Fg(),
+      $g(),
+      Lg(),
       Xh(),
       hh(),
-      Hg(),
-      a_(),
+      Wg(),
+      o_(),
       gh(),
-      (Jg = Gs()),
-      (e_ = 5),
-      (t_ = { 1: 5, 2: 5, 3: 3 }),
-      (s_ = {
-        default: { path: `${(n_ = "R.images.gui.maps.icons.post_battle.general_quest")}_32` },
-        medium: { path: n_ },
+      (e_ = Gs()),
+      (t_ = 5),
+      (n_ = { 1: 5, 2: 5, 3: 3 }),
+      (r_ = {
+        default: { path: `${(s_ = "R.images.gui.maps.icons.post_battle.general_quest")}_32` },
+        medium: { path: s_ },
       }),
-      (r_ = (0, Zg.memo)(function (e) {
+      (a_ = (0, Kg.memo)(function (e) {
         const t = Jo(),
           n = Jo(),
           { animation: s, immediateAnimation: r } = oh(),
-          { icon: a, questsAmount: o } = (0, Zg.useMemo)(() => {
-            const t = o_(e.value);
-            return { icon: t > 1 ? (e.generalIcon ?? s_) : (i_(e.value) ?? s_), questsAmount: t };
+          { icon: a, questsAmount: o } = (0, Kg.useMemo)(() => {
+            const t = i_(e.value);
+            return { icon: t > 1 ? (e.generalIcon ?? r_) : (l_(e.value) ?? r_), questsAmount: t };
           }, [e.generalIcon, e.value]),
-          i = (0, Kg.useAdaptive)(a.default, a),
-          l = t_[o] ?? 0,
+          i = (0, Jg.useAdaptive)(a.default, a),
+          l = n_[o] ?? 0,
           u =
             o > 3
               ? "groups__manyQuests"
               : 3 === o
                 ? "groups__threeQuests"
                 : "groups__twoQuests"; /* @__PURE__ */ /* @__PURE__ */
-        return (0, Jg.jsxs)("div", {
-          className: ae(ih.groups, o > e_ - 1 && ih.groups__overflow, o > 1 && ih[u]),
+        return (0, e_.jsxs)("div", {
+          className: ae(ih.groups, o > t_ - 1 && ih.groups__overflow, o > 1 && ih[u]),
           children: [
-            /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsx)("div", {
+            /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsx)("div", {
               className: ih.iconContainer,
               children: e.completed
-                ? /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsx)(Dg, {
+                ? /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsx)(jg, {
                     animationRef: t,
                     className: ih.completedMark,
                     classNames: { icon: ih.completedMarkIcon },
                     springProps: { immediate: r, delay: 170 },
                   })
-                : /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsx)(Ug, {
+                : /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsx)(zg, {
                     value: i.path,
                     questType: e.questType,
                     className: e.iconClassName,
                   }),
             }),
-            /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsx)("div", {
+            /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsx)("div", {
               className: ih.questsWithRewards,
-              children: /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsxs)(Xg, {
+              children: /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsxs)(Zg, {
                 type: e.separate ?? "none",
                 children: [
-                  /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsx)("div", {
+                  /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsx)("div", {
                     className: ih.questsContainer,
-                    children: /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsx)(l_, {
+                    children: /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsx)(u_, {
                       value: e.value,
                       completed: e.completed,
                       questsAmount: o,
@@ -9671,12 +9681,12 @@ var u_,
                     }),
                   }),
                   l > 1 &&
-                    /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsxs)(Jg.Fragment, {
+                    /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsxs)(e_.Fragment, {
                       children: [
-                        /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsx)("div", { className: ih.gap }),
-                        /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsx)("div", {
+                        /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsx)("div", { className: ih.gap }),
+                        /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsx)("div", {
                           className: ih.rewardsContainer,
-                          children: /* @__PURE__ */ /* @__PURE__ */ (0, Jg.jsx)(kg, {
+                          children: /* @__PURE__ */ /* @__PURE__ */ (0, e_.jsx)(Pg, {
                             completed: e.completed,
                             rewardsGlowRef: n,
                             immediateAnimation: r,
@@ -9697,15 +9707,15 @@ var u_,
         });
       })));
   });
-function p_({ completed: e, progress: t, animation: n, immediateAnimation: s, target: r, ...a }) {
+function m_({ completed: e, progress: t, animation: n, immediateAnimation: s, target: r, ...a }) {
   const o = $l(),
-    i = (0, u_.useMemo)(
+    i = (0, c_.useMemo)(
       () => ({ completed: e, animation: n, immediateAnimation: s }),
       [e, n, s],
     ); /* @__PURE__ */ /* @__PURE__ */
-  return (0, c_.jsx)(Yf.Provider, {
+  return (0, d_.jsx)(Yf.Provider, {
     value: i,
-    children: /* @__PURE__ */ /* @__PURE__ */ (0, c_.jsx)(sm, {
+    children: /* @__PURE__ */ /* @__PURE__ */ (0, d_.jsx)(sm, {
       ...a,
       onMouseEnter: (e) => {
         (a.onMouseEnter?.(e),
@@ -9718,44 +9728,44 @@ function p_({ completed: e, progress: t, animation: n, immediateAnimation: s, ta
     }),
   });
 }
-var m_,
-  f_,
+var f_,
   h_,
   g_,
   __,
-  b_ = l(() => {
-    ((u_ = /* @__PURE__ */ c(ls())),
+  b_,
+  y_ = l(() => {
+    ((c_ = /* @__PURE__ */ c(ls())),
       Jl(),
       Jn(),
       am(),
       Xh(),
       hh(),
-      d_(),
-      a_(),
+      p_(),
+      o_(),
       gh(),
-      (c_ = Gs()),
+      (d_ = Gs()),
       hh(),
-      (p_.Content = fh),
-      (p_.Groups = r_),
-      (p_.Separators = Xg));
+      (m_.Content = fh),
+      (m_.Groups = a_),
+      (m_.Separators = Zg));
   }),
-  y_ = l(() => {
+  v_ = l(() => {
     (ne(),
-      (m_ = Bc()),
+      (f_ = Bc()),
       Jl(),
       Jn(),
-      b_(),
+      y_(),
       Oc(),
-      (f_ = Gs()),
-      (h_ = t.resolve("strings")),
-      (g_ = (0, m_.observer)(function ({ target: e, animation: t, immediateAnimation: n }) {
+      (h_ = Gs()),
+      (g_ = t.resolve("strings")),
+      (__ = (0, f_.observer)(function ({ target: e, animation: t, immediateAnimation: n }) {
         const s = kc(),
           r = $l(); /* @__PURE__ */ /* @__PURE__ */
-        return (0, f_.jsx)("div", {
+        return (0, h_.jsx)("div", {
           children: sn(s.model.quests(), (a) => {
             const o = !1 === a.navigationEnabled; /* @__PURE__ */ /* @__PURE__ */
-            return (0, f_.jsx)(
-              p_,
+            return (0, h_.jsx)(
+              m_,
               {
                 disabled: o,
                 target: e,
@@ -9773,9 +9783,9 @@ var m_,
                 animation: t,
                 immediateAnimation: n,
                 actionTooltipParams: {
-                  body: h_.readOrEmpty("battle_results.progression.linkBtn.info"),
+                  body: g_.readOrEmpty("battle_results.progression.linkBtn.info"),
                 },
-                children: /* @__PURE__ */ /* @__PURE__ */ (0, f_.jsx)(p_.Groups, {
+                children: /* @__PURE__ */ /* @__PURE__ */ (0, h_.jsx)(m_.Groups, {
                   value: a.groups,
                   bonuses: a.bonuses,
                   questId: a.id,
@@ -9790,11 +9800,11 @@ var m_,
         });
       })));
   }),
-  v_ = l(() => {
-    (Oc(), y_());
-  }),
   w_ = l(() => {
-    __ = {
+    (Oc(), v_());
+  }),
+  x_ = l(() => {
+    b_ = {
       showCheckMark: { "mission-progress:checkmark": "umg_hub_quest_complete" },
       numbersShown: {
         "mission-progress:received-value": "gui_pbs_missions_progress_stats",
@@ -9802,17 +9812,17 @@ var m_,
       },
     };
   });
-var x_ = l(() => {});
-function E_(e) {
+var E_ = l(() => {});
+function R_(e) {
   for (let t = 0; t < document.styleSheets.length; t++) {
     const n = document.styleSheets.item(t);
     if (n.ownerNode === e) return n;
   }
 }
-function R_(e) {
+function C_(e) {
   for (let t = 0; t < e.cssRules.length; t++) e.deleteRule(t);
 }
-function C_(e) {
+function T_(e) {
   const [t, n] = (function (e) {
       const t = `css-plugin-${e.replaceAll("/", "_").replaceAll(":", "").replaceAll(".", "_")}`,
         n = document.querySelector(`#${t}`);
@@ -9854,9 +9864,9 @@ function C_(e) {
       : Qt(e)
           .then((e) => e.text())
           .then((e) => {
-            const n = E_(t);
+            const n = R_(t);
             if (!n) throw new Error(`Can't find sheets for ${t}`);
-            (R_(n),
+            (C_(n),
               (function (e, t) {
                 const n = (function (e) {
                   const t = [];
@@ -9904,35 +9914,35 @@ function C_(e) {
       )
       .add(() => {
         !(function (e, t) {
-          const n = E_(t);
+          const n = R_(t);
           if (!n)
             return console.error(`Can't find sheets for ${t.id} (${e}). Clean rules skipped.`);
-          R_(n);
+          C_(n);
         })(e, t);
       }),
     { promise: s, link: t, cleanup: a.dispose }
   );
 }
-var T_,
-  k_ = l(() => {
-    (Jn(), x_());
+var k_,
+  P_ = l(() => {
+    (Jn(), E_());
   }),
-  P_ = l(() => {});
-function S_(e) {
+  S_ = l(() => {});
+function I_(e) {
   /* @__PURE__ */ /* @__PURE__ */
-  return (0, T_.jsx)(T_.Fragment, { children: e.children });
+  return (0, k_.jsx)(k_.Fragment, { children: e.children });
 }
-var I_,
-  N_ = l(() => {
-    (P_(), (T_ = Gs()));
-  }),
+var N_,
   M_ = l(() => {
-    N_();
+    (S_(), (k_ = Gs()));
+  }),
+  A_ = l(() => {
+    M_();
   });
-function A_(e) {
+function D_(e) {
   /* @__PURE__ */ /* @__PURE__ */
-  return (0, I_.jsx)(S_, {
-    children: /* @__PURE__ */ /* @__PURE__ */ (0, I_.jsx)(Bl, {
+  return (0, N_.jsx)(I_, {
+    children: /* @__PURE__ */ /* @__PURE__ */ (0, N_.jsx)(Bl, {
       overrides: e.soundsOverrides,
       severity: e.soundSeverity,
       silent: e.soundsOff,
@@ -9940,14 +9950,14 @@ function A_(e) {
     }),
   });
 }
-var D_ = l(() => {
-  (Jl(), M_(), (I_ = Gs()));
+var j_ = l(() => {
+  (Jl(), A_(), (N_ = Gs()));
 });
-var j_ = l(() => {}),
-  O_ = /* @__PURE__ */ u((e) => {
-    (ee(), ne(), os(), v_(), w_(), is(), k_(), ju(), Lp(), D_(), Jl(), Jn());
+var O_ = l(() => {}),
+  B_ = /* @__PURE__ */ u((e) => {
+    (ee(), ne(), os(), w_(), x_(), is(), P_(), ju(), Lp(), j_(), Jl(), Jn());
     var n = Gs();
-    j_();
+    O_();
     var s,
       r,
       a,
@@ -9956,9 +9966,9 @@ var j_ = l(() => {}),
           .resolve("aliases")
           .read((e) => e.battle_results.progression.CommonQuests("resId")),
       },
-      i = new wu().addWithProps(Tc, { options: o }).addWithProps(A_, {
+      i = new wu().addWithProps(Tc, { options: o }).addWithProps(D_, {
         soundsOverrides:
-          ((s = __),
+          ((s = b_),
           Object.entries(s).reduce(
             (e, [t, n]) => (
               (e[t] = (e) => {
@@ -9971,7 +9981,7 @@ var j_ = l(() => {}),
       });
     function l({ animation: e, immediateAnimation: t }) {
       return i.render(
-        /* @__PURE__ */ /* @__PURE__ */ (0, n.jsx)(g_, {
+        /* @__PURE__ */ /* @__PURE__ */ (0, n.jsx)(__, {
           target: "mission-progress:common-quests",
           animation: e,
           immediateAnimation: t,
@@ -10054,7 +10064,7 @@ var j_ = l(() => {}),
                   },
                 };
               })();
-              const a = C_(
+              const a = T_(
                 `${(function (e, t = "/") {
                   let n = -1;
                   for (let s = 0; s < e.length; s++) {
@@ -10102,4 +10112,4 @@ var j_ = l(() => {}),
       }),
       async (e) => ({ ...(await a(e)), id: e.id }));
   });
-export default O_();
+export default B_();

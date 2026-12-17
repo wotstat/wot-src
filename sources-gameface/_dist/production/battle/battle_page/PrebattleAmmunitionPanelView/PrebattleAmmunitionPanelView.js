@@ -2287,7 +2287,7 @@
             },
           ),
           dt = "notUsableSection",
-          mt = ["shellCalibration", "lowChargeShot"],
+          mt = ["shellCalibration", "lowChargeShot", "replaceableStacks", "menacingGaze"],
           bt = "Section_base_d8925",
           Et = "Section_label_c40ad",
           gt = "Section_counter_c122b",

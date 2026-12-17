@@ -1,23 +1,23 @@
 import { r as s } from "../../chunks/rolldown-runtime.js";
 import {
   Vr as e,
-  Yn as o,
-  _n as r,
+  Yn as r,
+  _n as o,
   ci as n,
-  fn as t,
-  n as a,
+  fn as a,
+  n as t,
   pn as i,
-  tn as c,
+  rn as c,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { h as d } from "../../chunks/vendor.js";
 n();
-var [l, h] = r()(({ observableModel: s }) => ({ root: s.object() }), e),
+var [l, h] = o()(({ observableModel: s }) => ({ root: s.object() }), e),
   j = "Content_59739b4",
   m = "Content_title_14ef9ac4",
   p = "Content_description1_ee3d8a6c",
   _ = "Content_description2_54cf7dba",
-  b = o(),
+  b = r(),
   x = R.strings.battle_pass.tooltips.iconLock,
   v = d(() => {
     const { model: s } = h(),
@@ -31,8 +31,8 @@ var [l, h] = r()(({ observableModel: s }) => ({ root: s.object() }), e),
       ],
     });
   }),
-  f = () => (0, b.jsx)(a, { children: (0, b.jsx)(a.Decorator, { children: (0, b.jsx)(v, {}) }) });
-t(
+  f = () => (0, b.jsx)(t, { children: (0, b.jsx)(t.Decorator, { children: (0, b.jsx)(v, {}) }) });
+a(
   new i()
     .add(c)
     .addWithProps(l, {})

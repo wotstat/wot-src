@@ -1,6 +1,7 @@
 from enum import Enum
 from frameworks.wulf import Array, ViewModel
 from gui.impl.gen.view_models.common.missions.challenge_mission_model import ChallengeMissionModel
+from gui.impl.gen.view_models.views.lobby.challenges.bonus_model import BonusModel
 
 class ChallengeState(Enum):
     INACTIVE = b'inactive'
@@ -132,12 +133,16 @@ class ChallengeQuestModel(ViewModel):
     def getMissionsType():
         return ChallengeMissionModel
 
-    def getMainRewardType(self):
-        return self._getString(16)
+    def getMainReward(self):
+        return self._getArray(16)
 
-    def setMainRewardType(self, value):
-        self._setString(16, value)
+    def setMainReward(self, value):
+        self._setArray(16, value)
         return
+
+    @staticmethod
+    def getMainRewardType():
+        return BonusModel
 
     def getCompletions(self):
         return self._getNumber(17)
@@ -171,7 +176,7 @@ class ChallengeQuestModel(ViewModel):
         self._addStringProperty(b'currencyType', b'')
         self._addBoolProperty(b'isEnoughMoney', False)
         self._addArrayProperty(b'missions', Array())
-        self._addStringProperty(b'mainRewardType', b'')
+        self._addArrayProperty(b'mainReward', Array())
         self._addNumberProperty(b'completions', 0)
         self._addNumberProperty(b'allowedCompletions', 0)
         return

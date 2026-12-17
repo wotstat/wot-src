@@ -1,30 +1,30 @@
 import { r } from "../../chunks/rolldown-runtime.js";
 import {
-  Nn as s,
-  St as e,
-  _n as t,
-  _t as o,
-  ln as i,
-  qt as l,
-  xn as a,
-  yt as n,
+  Ct as s,
+  Jt as e,
+  Pn as t,
+  Sn as o,
+  bt as i,
+  un as l,
+  vn as a,
+  vt as n,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
 /* empty css                 */ import { t as m } from "../../chunks/extended_tooltip_decorator.js";
-var [d, p] = e()(
+var [d, p] = s()(
     ({ observableModel: r }) => ({ ...r.primitives(["timeLeft", "rerollInterval"]) }),
-    i,
+    l,
   ),
-  c = r(l(), 1),
-  u = o(function () {
+  c = r(e(), 1),
+  u = n(function () {
     const { model: r } = p(),
-      e = s.resolve("strings"),
-      [o] = t(a(r.rerollInterval.get()), ["h"]);
+      s = t.resolve("strings"),
+      [e] = a(o(r.rerollInterval.get()), ["h"]);
     return (0, c.jsx)(m, {
-      header: e.readOrEmpty("user_missions.tooltip.daily_reroll.header"),
-      description: e.readOrEmpty("user_missions.tooltip.daily_reroll.description"),
-      descriptionParams: { time: o },
+      header: s.readOrEmpty("user_missions.tooltip.daily_reroll.header"),
+      description: s.readOrEmpty("user_missions.tooltip.daily_reroll.description"),
+      descriptionParams: { time: e },
       timerTimeLeft: r.timeLeft.get(),
     });
   });
-n((0, c.jsx)(d, { children: (0, c.jsx)(u, {}) }));
+i((0, c.jsx)(d, { children: (0, c.jsx)(u, {}) }));

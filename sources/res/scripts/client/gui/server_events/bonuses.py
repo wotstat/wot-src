@@ -14,6 +14,7 @@ from shared_utils import CONST_CONTAINER, first, makeTupleByDict, findFirst
 from battle_pass_common import BATTLE_PASS_OFFER_TOKEN_PREFIX, BATTLE_PASS_Q_CHAIN_BONUS_NAME, BATTLE_PASS_Q_CHAIN_TOKEN_PREFIX, BATTLE_PASS_RANDOM_QUEST_BONUS_NAME, BATTLE_PASS_RANDOM_QUEST_TOKEN_PREFIX, BATTLE_PASS_SELECT_BONUS_NAME, BATTLE_PASS_STYLE_PROGRESS_BONUS_NAME, BATTLE_PASS_TOKEN_3D_STYLE, BATTLE_PASS_TOKEN_PREFIX
 from blueprints.BlueprintTypes import BlueprintTypes
 from blueprints.FragmentTypes import getFragmentType
+from challenges_common import ChallengeTokenPrefixes
 from constants import CURRENCY_TOKEN_PREFIX, DOSSIER_TYPE, EVENT_TYPE as _ET, LOOTBOX_TOKEN_PREFIX, PREMIUM_ENTITLEMENTS, RESOURCE_TOKEN_PREFIX, RentType, CUSTOMIZATION_PROGRESS_PREFIX, WoTPlusBonusType, STYLE_3D_PROGRESS_PREFIX, ATTACHMENTS_SET_TOKEN_PREFIX
 from debug_utils import LOG_CURRENT_EXCEPTION, LOG_ERROR
 from dog_tags_common.components_config import componentConfigAdapter as dogTagComponentConfig
@@ -93,7 +94,7 @@ DEFAULT_CREW_LVL = 50
 _CUSTOMIZATIONS_SCALE = 44.0 / 128
 _ZERO_COMPENSATION_MONEY = Money(credits=0, gold=0)
 _CUSTOMIZATION_BONUSES = frozenset([
- 94, 95, 96, 97, 98, 99])
+ 95, 96, 97, 98, 99, 100])
 _META_BONUS_BROWSER_VIEW_TYPE = {b'internal': (VIEW_ALIAS.BROWSER_LOBBY_TOP_SUB), 
    b'overlay': (VIEW_ALIAS.WEB_VIEW_TRANSPARENT)}
 _logger = logging.getLogger(__name__)
@@ -953,7 +954,7 @@ class X5BattleTokensBonus(TokensBonus):
         return
 
     def _format(self, styleSubset):
-        return makeHtmlString((b'html_templates:lobby/quests/bonuses').format(styleSubset), BATTLE_BONUS_X5_TOKEN, {b'value': (self.formatValue())})
+        return makeHtmlString(b'html_templates:lobby/quests/bonuses', BATTLE_BONUS_X5_TOKEN, {b'value': (self.formatValue())})
 
     def formatValue(self):
         return self.getValue()[BATTLE_BONUS_X5_TOKEN][b'count']
@@ -1377,6 +1378,8 @@ def tokensFactory(name, value, isCompensation=False, ctx=None):
             result.append(LootboxCompensationTokenBonus(name, {tID: tValue}, isCompensation, ctx))
         elif tID.startswith(ATTACHMENTS_SET_TOKEN_PREFIX):
             result.append(AttachmentsSetTokenBonus({tID: tValue}, isCompensation, ctx))
+        elif tID.startswith(ChallengeTokenPrefixes.ACCESS):
+            result.append(ChallengeAccessTokenBonus({tID: tValue}, isCompensation, ctx))
         else:
             appropriateTokenFound = False
             for checker, classBonus in collectBonusTokens():
@@ -3242,6 +3245,17 @@ class AttachmentsSetTokenBonus(TokensBonus):
 
     def __init__(self, value, isCompensation=False, ctx=None):
         super(AttachmentsSetTokenBonus, self).__init__(self.NAME, value, isCompensation, ctx)
+        return
+
+    def isShowInGUI(self):
+        return True
+
+
+class ChallengeAccessTokenBonus(TokensBonus):
+    NAME = b'challengeAccessToken'
+
+    def __init__(self, value, isCompensation=False, ctx=None):
+        super(ChallengeAccessTokenBonus, self).__init__(self.NAME, value, isCompensation, ctx)
         return
 
     def isShowInGUI(self):

@@ -5,13 +5,13 @@ msgid "Contact/status/inBattle/last_stand"
 msgstr "In a Last Stand battle"
 
 msgid "advanced/ls_aoeDamageInstantShot"
-msgstr "Fires a shot that damages the target and all enemy vehicles within a 35 m radius."
+msgstr "Fires a shot that damages all enemy vehicles within a 35 m radius of its point of impact, even if it does not directly hit one."
 
 msgid "advanced/ls_aoeDrainEnemyHpInstantShot"
-msgstr "Fires a shot that restores hit points by stealing them from the target and nearby enemy vehicles within a 35 m radius."
+msgstr "Fires a shot that restores hit points by stealing them from enemy vehicles within a 35 m radius of its point of impact, as well as repairing damaged modules and removing the stun effect."
 
 msgid "advanced/ls_aoeStunInstantShot"
-msgstr "Fires a shot that stuns the target and all enemy vehicles within a 35 m radius."
+msgstr "Fires a shot that stuns all enemy vehicles within a 35 m radius of its point of impact, even if it does not directly hit one."
 
 msgid "advanced/ls_damageShield"
 msgstr "Protects against any damage (except ramming, drowning, and impact) for 10 seconds."

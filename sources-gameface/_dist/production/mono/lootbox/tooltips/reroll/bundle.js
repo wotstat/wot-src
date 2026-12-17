@@ -1,23 +1,23 @@
 import { r as e } from "../../chunks/rolldown-runtime.js";
 import {
-  At as t,
-  B as s,
-  C as r,
-  Ht as a,
-  L as c,
-  R as p,
-  V as l,
-  Vt as o,
-  d as i,
-  ft as m,
-  jt as n,
-  s as d,
+  C as t,
+  Ft as s,
+  Gt as r,
+  H as a,
+  Kt as c,
+  Pt as p,
+  R as l,
+  V as o,
+  h as i,
+  pt as m,
+  s as n,
+  z as d,
 } from "../../chunks/lib.js";
 import "../../chunks/global.js";
 import { r as u, t as x } from "../../chunks/resources.js";
 import { t as j } from "../../chunks/group_steps.js";
-import { t as f } from "../../chunks/divider2.js";
-var _ = e(a(), 1),
+import { t as _ } from "../../chunks/divider2.js";
+var f = e(c(), 1),
   h = {
     texts: {
       attempt: "tooltip.reroll.attempt",
@@ -29,43 +29,43 @@ var _ = e(a(), 1),
     images: { divider: "common.noise" },
   },
   N = { dynamicTexts: { title: "tooltip.reroll.title", text: "tooltip.reroll.text" } },
-  [v, g] = l()(({ observableModel: e }) => {
-    const r = { root: e.object(), prices: e.arrayClone("prices") },
-      { eventName: a } = r.root.get(),
-      c = s(() => u(h, a), { equals: t }),
-      p = s(() => x(N, a), { equals: t });
-    return { ...r, computes: { resources: c, dynamicResources: p } };
-  }, n),
+  [v, g] = a()(({ observableModel: e }) => {
+    const t = { root: e.object(), prices: e.arrayClone("prices") },
+      { eventName: s } = t.root.get(),
+      r = o(() => u(h, s), { equals: p }),
+      a = o(() => x(N, s), { equals: p });
+    return { ...t, computes: { resources: r, dynamicResources: a } };
+  }, s),
   y = "Step_ee60b742",
   A = "Step_700f8f43",
   b = "Step_currency_c7a9823f",
   S = "Step_icon_48d4a79d",
   k = "Step_through_54d48531",
   R = e(m(), 1),
-  T = c(function ({ step: e, attemptWidth: t }) {
-    const { model: s } = g(),
-      { rerollAttempts: a, currency: c } = s.root.get(),
-      { texts: p } = s.computes.resources(),
-      l = ((e) =>
+  T = l(function ({ step: e, attemptWidth: s }) {
+    const { model: a } = g(),
+      { rerollAttempts: c, currency: p } = a.root.get(),
+      { texts: l } = a.computes.resources(),
+      o = ((e) =>
         e.end === e.start
-          ? { text: p.singleStep, params: { step: e.end } }
-          : { text: p.template, params: { start: e.start, end: e.end } })(e),
-      m = a - 1 >= e.end;
+          ? { text: l.singleStep, params: { step: e.end } }
+          : { text: l.template, params: { start: e.start, end: e.end } })(e),
+      m = c - 1 >= e.end;
     return (0, R.jsxs)("div", {
       className: y,
       children: [
-        (0, R.jsx)(r, {
-          className: o(A, m && k),
-          text: l.text,
-          params: l.params,
-          style: { width: `${t}rem` },
+        (0, R.jsx)(t, {
+          className: r(A, m && k),
+          text: o.text,
+          params: o.params,
+          style: { width: `${s}rem` },
         }),
         0 === e.value
-          ? (0, R.jsx)(r, { text: p.free, className: o(m && k) })
+          ? (0, R.jsx)(t, { text: l.free, className: r(m && k) })
           : (0, R.jsx)(i, {
-              type: c || "",
+              type: p || "",
               reverse: !0,
-              className: o(b, m && k),
+              className: r(b, m && k),
               classNames: { icon: S },
               children: e.value,
             }),
@@ -77,28 +77,28 @@ var _ = e(a(), 1),
   q = "App_description_dd0cc180",
   w = "App_stepsTitleWrapper_ce9f6626",
   C = "App_attempt_dfe9810f",
-  L = "App_stepTitle_91c959c",
+  F = "App_stepTitle_91c959c",
   O = "App_step_5557ffec",
-  V = "App_divider_adbb8aff",
-  B = "App_steps_c958d9b7",
-  D = c(function () {
+  z = "App_divider_adbb8aff",
+  D = "App_steps_c958d9b7",
+  E = l(function () {
     const { model: e } = g(),
-      { eventName: t } = e.root.get(),
-      s = e.prices.get(),
+      { eventName: s } = e.root.get(),
+      r = e.prices.get(),
       { texts: a } = e.computes.resources(),
       { dynamicTexts: c } = e.computes.dynamicResources(),
-      p = j(s.slice(1)),
-      [l, o] = (0, _.useState)(0),
-      i = (0, _.useRef)(null);
+      p = j(r.slice(1)),
+      [l, o] = (0, f.useState)(0),
+      i = (0, f.useRef)(null);
     return (
-      (0, _.useLayoutEffect)(() => {
+      (0, f.useLayoutEffect)(() => {
         i.current && o(i.current.offsetWidth);
       }, [a.attempt]),
       (0, R.jsxs)("div", {
         className: W,
         children: [
-          (0, R.jsx)(r, { className: $, text: c.title.dynOpt(t) }),
-          (0, R.jsx)(r, { className: q, text: c.text.dynOpt(t) }),
+          (0, R.jsx)(t, { className: $, text: c.title.dynOpt(s) }),
+          (0, R.jsx)(t, { className: q, text: c.text.dynOpt(s) }),
           (0, R.jsxs)(R.Fragment, {
             children: [
               (0, R.jsxs)("div", {
@@ -107,24 +107,24 @@ var _ = e(a(), 1),
                   (0, R.jsx)("div", {
                     className: C,
                     ref: i,
-                    children: (0, R.jsx)(r, { className: L, text: a.attempt }),
+                    children: (0, R.jsx)(t, { className: F, text: a.attempt }),
                   }),
-                  (0, R.jsx)(r, { className: L, text: a.price }),
+                  (0, R.jsx)(t, { className: F, text: a.price }),
                 ],
               }),
               (0, R.jsx)("div", {
-                className: B,
-                children: p.map((e, s) =>
+                className: D,
+                children: p.map((e, t) =>
                   (0, R.jsxs)(
                     "div",
                     {
                       className: O,
                       children: [
-                        (0, R.jsx)(f, { eventName: t, className: V }),
+                        (0, R.jsx)(_, { eventName: s, className: z }),
                         (0, R.jsx)(T, { attemptWidth: l, step: e }),
                       ],
                     },
-                    `${e}_${s}`,
+                    `${e}_${t}`,
                   ),
                 ),
               }),
@@ -134,8 +134,8 @@ var _ = e(a(), 1),
       })
     );
   });
-p(
+d(
   (0, R.jsx)(v, {
-    children: (0, R.jsx)(d, { children: (0, R.jsx)(d.Decorator, { children: (0, R.jsx)(D, {}) }) }),
+    children: (0, R.jsx)(n, { children: (0, R.jsx)(n.Decorator, { children: (0, R.jsx)(E, {}) }) }),
   }),
 );

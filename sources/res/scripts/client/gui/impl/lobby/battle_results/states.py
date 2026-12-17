@@ -1,4 +1,5 @@
-import logging, math, typing, BigWorld, CGF, Math
+from __future__ import absolute_import
+import logging, math, typing, CGF, Math
 from ClientSelectableCameraObject import ClientSelectableCameraObject
 from CurrentVehicle import g_currentPreviewVehicle
 from cgf_components.pbs_components import PostBattleSystem
@@ -598,9 +599,7 @@ def _getVehicleCDAndOutfit(battleResultsService, arenaUniqueID):
 
 
 def _moveTank(hangarConfig, position, yawPitchRoll):
-    isForwardPipeline = BigWorld.getGraphicsSetting(b'RENDER_PIPELINE') == 1
-    shadowOffsetKey = b'shadow_forward_y_offset' if isForwardPipeline else b'shadow_deferred_y_offset'
-    shadowYOffset = hangarConfig[shadowOffsetKey]
+    shadowYOffset = hangarConfig[b'shadow_deferred_y_offset']
     g_eventBus.handleEvent(events.HangarCustomizationEvent(events.HangarCustomizationEvent.CHANGE_VEHICLE_MODEL_TRANSFORM, ctx={b'targetPos': position, 
        b'rotateYPR': yawPitchRoll, 
        b'shadowYOffset': shadowYOffset}), scope=EVENT_BUS_SCOPE.LOBBY)

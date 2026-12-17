@@ -3949,7 +3949,13 @@
                   },
                   o().createElement(
                     "div",
-                    { className: cn, onClick: t.resetFilter },
+                    {
+                      className: cn,
+                      onClick: () => {
+                        (t.resetFilter(), Ee(R.sounds.cancelcloseno()));
+                      },
+                      onMouseEnter: () => Ee(R.sounds.highlight()),
+                    },
                     o().createElement("div", { className: En }),
                     o().createElement("div", { className: dn }),
                   ),

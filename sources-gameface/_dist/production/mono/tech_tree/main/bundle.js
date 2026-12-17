@@ -1232,11 +1232,12 @@ function yi({ className: e, orientation: i = "vertical", arrowClickStep: r = 50,
     T = _ === i,
     x = F.useRef({ x: 0, y: 0 }),
     y = f ? (n / s) * 100 : (o / t) * 100,
-    w = f ? (c / (s - n)) * (100 - y) : (l / (t - o)) * (100 - y),
-    j = f ? s > n : t > o,
-    S = `${Math.floor(Math.max(y, 5))}%`,
-    V = `${Math.ceil(Math.max(w, 0))}%`,
-    P = !0;
+    w = f ? s - n : t - o,
+    j = w > 0 ? ((f ? c : l) / w) * (100 - y) : 0,
+    S = f ? s > n : t > o,
+    V = `${Math.floor(Math.max(y, 5))}%`,
+    P = `${Math.ceil(Math.max(j, 0))}%`,
+    M = !0;
   return (
     F.useEffect(() => {
       const e = (e) => {
@@ -1257,14 +1258,14 @@ function yi({ className: e, orientation: i = "vertical", arrowClickStep: r = 50,
     n && o && s && t
       ? (0, ue.jsxs)("div", {
           ...a,
-          className: b(ti, e, f ? li : ci, !j && si),
-          style: { "--thumbSize": S, "--thumbPosition": V },
+          className: b(ti, e, f ? li : ci, !S && si),
+          style: { "--thumbSize": V, "--thumbPosition": P },
           children: [
             (0, ue.jsx)("div", {
               className: b(di, hi),
               onMouseEnter: p,
               onClick: (e) => {
-                (v(), e.preventDefault(), e.stopPropagation(), u(f ? 0 : -r, f ? -r : 0, P));
+                (v(), e.preventDefault(), e.stopPropagation(), u(f ? 0 : -r, f ? -r : 0, M));
               },
             }),
             (0, ue.jsxs)("div", {
@@ -1276,7 +1277,7 @@ function yi({ className: e, orientation: i = "vertical", arrowClickStep: r = 50,
                     className: pi,
                     onMouseEnter: p,
                     onClick: (e) => {
-                      (v(), e.preventDefault(), e.stopPropagation(), u(f ? 0 : -r, f ? -r : 0, P));
+                      (v(), e.preventDefault(), e.stopPropagation(), u(f ? 0 : -r, f ? -r : 0, M));
                     },
                   }),
                 }),
@@ -1303,7 +1304,7 @@ function yi({ className: e, orientation: i = "vertical", arrowClickStep: r = 50,
                     className: pi,
                     onMouseEnter: p,
                     onClick: (e) => {
-                      (v(), e.preventDefault(), e.stopPropagation(), u(f ? 0 : r, f ? r : 0, P));
+                      (v(), e.preventDefault(), e.stopPropagation(), u(f ? 0 : r, f ? r : 0, M));
                     },
                   }),
                 }),
@@ -1313,7 +1314,7 @@ function yi({ className: e, orientation: i = "vertical", arrowClickStep: r = 50,
               className: b(di, _i),
               onMouseEnter: p,
               onClick: (e) => {
-                (v(), e.preventDefault(), e.stopPropagation(), u(f ? 0 : r, f ? r : 0, P));
+                (v(), e.preventDefault(), e.stopPropagation(), u(f ? 0 : r, f ? r : 0, M));
               },
             }),
           ],

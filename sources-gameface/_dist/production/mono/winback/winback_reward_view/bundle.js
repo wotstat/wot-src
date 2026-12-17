@@ -1,50 +1,50 @@
 import { r as e } from "../chunks/rolldown-runtime.js";
 import {
   $ as a,
-  A as s,
-  B as r,
-  C as i,
-  D as t,
-  E as l,
-  F as c,
-  G as d,
-  H as n,
-  I as o,
-  K as _,
-  L as w,
-  M as R,
-  N as u,
-  O as m,
-  P as b,
-  Q as h,
-  R as p,
-  U as E,
-  V as g,
-  X as f,
-  Z as v,
+  B as s,
+  C as r,
+  D as i,
+  E as t,
+  F as l,
+  G as c,
+  H as d,
+  I as n,
+  K as o,
+  L as _,
+  O as w,
+  P as R,
+  Q as u,
+  R as m,
+  S as b,
+  T as h,
+  U as p,
+  V as E,
+  X as g,
+  Z as f,
+  _ as v,
   _t as x,
   b as N,
   ct as S,
   ft as C,
   gt as j,
   ht as I,
-  it as k,
-  j as V,
-  k as T,
-  mt as O,
-  nt as L,
-  ot as y,
-  pt as A,
-  q as D,
-  rt as z,
-  tt as M,
-  x as F,
+  it as V,
+  mt as k,
+  nt as T,
+  ot as O,
+  pt as y,
+  q as L,
+  rt as A,
+  tt as D,
+  w as z,
+  x as M,
+  y as F,
   z as P,
 } from "../chunks/lib.js";
 import "../chunks/global.js";
 import { n as H, r as G, t as $ } from "../chunks/winback_reward_view_model.js";
 var B = e(j(), 1),
-  U = e(P(), 1),
+  U = e(m(), 1),
   W = [H.SELECTABLE_VEHICLE_FOR_GIFT, H.SELECTABLE_VEHICLE_DISCOUNT],
   K = [
     H.VEHICLE_FOR_GIFT,
@@ -53,7 +53,7 @@ var B = e(j(), 1),
     H.SELECTABLE_VEHICLE_FOR_GIFT,
     H.SELECTABLE_VEHICLE_DISCOUNT,
   ],
-  [Q, q] = E("WinbackRewardViewModel")(
+  [Q, q] = p("WinbackRewardViewModel")(
     ({ observableModel: e }) => {
       const a = {
           primitives: e.primitives([
@@ -62,9 +62,9 @@ var B = e(j(), 1),
             "isSelectableAwardAvailable",
           ]),
           rewards: e.array("rewards"),
-          firstRowMaxRewardsCount: k.box(4),
+          firstRowMaxRewardsCount: V.box(4),
         },
-        s = n(() => {
+        s = d(() => {
           switch (a.primitives.state.get()) {
             case G.WINBACK_PROGRESSION_COMPLETED:
               return l();
@@ -74,7 +74,7 @@ var B = e(j(), 1),
               return w();
           }
         }),
-        r = n(() => {
+        r = d(() => {
           switch (a.primitives.state.get()) {
             case G.WINBACK_PROGRESSION_COMPLETED:
               return c();
@@ -84,18 +84,18 @@ var B = e(j(), 1),
               return R();
           }
         }),
-        i = n(() => y(a.rewards.get(), (e) => !K.includes(e.name))),
-        t = n(() => y(a.rewards.get(), (e) => K.includes(e.name))),
-        l = n(() => y(a.rewards.get(), (e) => W.includes(e.name))),
-        c = n(() => y(a.rewards.get(), (e) => !W.includes(e.name))),
-        d = n(() => {
+        i = d(() => O(a.rewards.get(), (e) => !K.includes(e.name))),
+        t = d(() => O(a.rewards.get(), (e) => K.includes(e.name))),
+        l = d(() => O(a.rewards.get(), (e) => W.includes(e.name))),
+        c = d(() => O(a.rewards.get(), (e) => !W.includes(e.name))),
+        n = d(() => {
           const e = a.rewards.get();
           return 1 === e.length && S(e, 0)?.name === H.VEHICLE_FOR_GIFT;
         }),
-        o = n(() => Boolean(y(a.rewards.get(), (e) => K.includes(e.name)).length)),
-        _ = n(() => Boolean(l().length)),
-        w = n(() => y(a.rewards.get(), (e, s) => s < a.firstRowMaxRewardsCount.get())),
-        R = n(() => y(a.rewards.get(), (e, s) => s >= a.firstRowMaxRewardsCount.get()));
+        o = d(() => Boolean(O(a.rewards.get(), (e) => K.includes(e.name)).length)),
+        _ = d(() => Boolean(l().length)),
+        w = d(() => O(a.rewards.get(), (e, s) => s < a.firstRowMaxRewardsCount.get())),
+        R = d(() => O(a.rewards.get(), (e, s) => s >= a.firstRowMaxRewardsCount.get()));
       return {
         ...a.primitives,
         ...a,
@@ -104,18 +104,18 @@ var B = e(j(), 1),
           getSecondRowRewards: r,
           hasSelectableRewards: _,
           hasVehicleRewards: o,
-          hasOnlyVehicleForGiftReward: d,
-          isRibbonGold: n(() =>
+          hasOnlyVehicleForGiftReward: n,
+          isRibbonGold: d(() =>
             [G.WINBACK_PROGRESSION_COMPLETED, G.REGULAR_PROGRESSION_COMPLETED].includes(
               a.primitives.state.get(),
             ),
           ),
-          isGlowVisible: n(() =>
+          isGlowVisible: d(() =>
             [G.WELCOME, G.REGULAR_PROGRESSION_COMPLETED, G.WINBACK_PROGRESSION_COMPLETED].includes(
               a.primitives.state.get(),
             ),
           ),
-          isLinesVisible: n(() => ![G.PROGRESSION_STEP].includes(a.primitives.state.get())),
+          isLinesVisible: d(() => ![G.PROGRESSION_STEP].includes(a.primitives.state.get())),
         },
       };
     },
@@ -124,26 +124,26 @@ var B = e(j(), 1),
       selectReward: e.createCallbackNoArgs("onSelectReward"),
       showVehicle: e.createCallbackNoArgs("showInHangar"),
       showQuests: e.createCallbackNoArgs("showQuests"),
-      setFirstRowMaxRewardsCount: z((e) => a.firstRowMaxRewardsCount.set(e)),
+      setFirstRowMaxRewardsCount: A((e) => a.firstRowMaxRewardsCount.set(e)),
     }),
   ),
   Y = "Actions_afedde92",
   X = "Actions_button_d816f92b",
-  Z = e(v(), 1),
+  Z = e(f(), 1),
   J = x.resolve("strings"),
-  ee = p(function () {
+  ee = P(function () {
     const { model: e, controls: a } = q(),
       { secondRowRewardsShowed: s } = (0, B.useContext)(ze),
       [r] = ((e) => {
         const a = (0, B.useRef)(null),
           s = (0, B.useRef)(C),
           r = (0, B.useCallback)(() => {
-            s.current = L(() => {
+            s.current = T(() => {
               const s = a.current;
               if (!s) return;
               const r = Array.from(s.querySelectorAll(e)),
                 i = r.reduce((e, a) => Math.max(e, a.scrollWidth), 0);
-              r.forEach((e) => (e.style.minWidth = `${A(i)}rem`));
+              r.forEach((e) => (e.style.minWidth = `${y(i)}rem`));
             });
           }, [e]);
         return (
@@ -159,15 +159,15 @@ var B = e(j(), 1),
           ),
           [a, r]
         );
-      })(`.${b.base}`),
-      i = { size: c.medium, mixClass: X, disabled: !s };
+      })(`.${l.base}`),
+      i = { size: n.medium, mixClass: X, disabled: !s };
     return e.isFirstProgressionStep.get()
       ? (0, Z.jsx)("div", {
           className: Y,
           ref: r,
-          children: (0, Z.jsx)(u, {
+          children: (0, Z.jsx)(R, {
             onClick: a.showQuests,
-            type: o.primary,
+            type: _.primary,
             ...i,
             children: J.readOrEmpty("winback.winbackRewardView.buttons.showQuests"),
           }),
@@ -177,15 +177,15 @@ var B = e(j(), 1),
             className: Y,
             ref: r,
             children: [
-              (0, Z.jsx)(u, {
+              (0, Z.jsx)(R, {
                 onClick: a.selectReward,
-                type: o.primary,
+                type: _.primary,
                 ...i,
                 children: J.readOrEmpty("winback.winbackRewardView.buttons.selectReward"),
               }),
-              (0, Z.jsx)(u, {
+              (0, Z.jsx)(R, {
                 onClick: a.close,
-                type: o.secondary,
+                type: _.secondary,
                 ...i,
                 children: J.readOrEmpty("winback.winbackRewardView.buttons.confirm"),
               }),
@@ -196,15 +196,15 @@ var B = e(j(), 1),
               className: Y,
               ref: r,
               children: [
-                (0, Z.jsx)(u, {
+                (0, Z.jsx)(R, {
                   onClick: a.showVehicle,
-                  type: o.primary,
+                  type: _.primary,
                   ...i,
                   children: J.readOrEmpty("winback.winbackRewardView.buttons.showVehicle"),
                 }),
-                (0, Z.jsx)(u, {
+                (0, Z.jsx)(R, {
                   onClick: a.close,
-                  type: o.secondary,
+                  type: _.secondary,
                   ...i,
                   children: J.readOrEmpty("winback.winbackRewardView.buttons.confirm"),
                 }),
@@ -213,8 +213,8 @@ var B = e(j(), 1),
           : (0, Z.jsx)("div", {
               className: Y,
               ref: r,
-              children: (0, Z.jsx)(u, {
-                type: o.primary,
+              children: (0, Z.jsx)(R, {
+                type: _.primary,
                 onClick: a.close,
                 ...i,
                 children: J.readOrEmpty("winback.winbackRewardView.buttons.confirm"),
@@ -232,7 +232,7 @@ var B = e(j(), 1),
   se = x.resolve("strings"),
   re = [G.SELECTED_REWARDS, G.PROGRESSION_STEP, G.WINBACK_PROGRESSION_COMPLETED],
   ie = [G.REGULAR_PROGRESSION_COMPLETED],
-  te = p(function () {
+  te = P(function () {
     const { model: e } = q(),
       a = e.state.get();
     return (0, Z.jsxs)("div", {
@@ -259,26 +259,26 @@ var B = e(j(), 1),
   }),
   le = (e, a) => ({
     name: e.name,
-    image: m(e, a),
+    image: b(e, a),
     value: e.value,
-    valueType: s(e.name),
+    valueType: z(e.name),
     special: e.overlayType,
-    tooltipArgs: T({ [$]: e.tooltipId }, Number(e.tooltipContentId), { ignoreShowDelay: !0 }),
+    tooltipArgs: r({ [$]: e.tooltipId }, Number(e.tooltipContentId), { ignoreShowDelay: !0 }),
   }),
   ce = (e) => Math.sqrt(1 - Math.pow(e - 1, 2)),
   de = "AnimatedReward_4c41ec42";
 function ne({ index: e = 0, delay: a = 0, onEnd: s, children: r }) {
-  const i = _({
+  const i = o({
     from: { transform: "translateY(20rem)", opacity: 0 },
     to: { transform: "translateY(0rem)", opacity: 1 },
     delay: a + 100 * e,
     config: { duration: 400, easing: ce },
     onStart: () => {
-      O("gui_random_reward_appear");
+      k("gui_random_reward_appear");
     },
     onRest: s,
   });
-  return (0, Z.jsx)(d.div, { className: de, style: i, children: r });
+  return (0, Z.jsx)(c.div, { className: de, style: i, children: r });
 }
 var oe = {
     base: "RegularReward_8b391676",
@@ -297,38 +297,38 @@ var oe = {
     premiumPlusText: "RegularReward_premiumPlusText_7e2a55b",
   },
   _e = {
-    180: R.S180x135,
-    232: R.S232x174,
-    296: R.S296x222,
-    360: R.S400x300,
-    400: R.S400x300,
-    600: R.S600x450,
+    180: t.S180x135,
+    232: t.S232x174,
+    296: t.S296x222,
+    360: t.S400x300,
+    400: t.S400x300,
+    600: t.S600x450,
   };
 function we({ size: e, bonus: a, className: s }) {
   const r = _e[e],
-    { name: c, image: d, value: n, valueType: o, special: _, tooltipArgs: w } = le(a, r),
-    R = l(n, o),
-    u = t(_);
+    { name: t, image: l, value: c, valueType: d, special: n, tooltipArgs: o } = le(a, r),
+    _ = N(c, d),
+    R = M(n);
   return (0, Z.jsx)(i, {
-    tooltipArgs: w,
+    tooltipArgs: o,
     children: (0, Z.jsxs)("div", {
       className: (0, U.default)(oe.base, oe[`base__size${e}`], s),
       children: [
-        (0, Z.jsx)("div", { className: oe.image, style: { backgroundImage: `url(${d})` } }),
-        Boolean(u) &&
+        (0, Z.jsx)("div", { className: oe.image, style: { backgroundImage: `url(${l})` } }),
+        Boolean(R) &&
           (0, Z.jsx)("div", {
             className: oe.overlay,
             style: {
-              backgroundImage: `url(R.images.gui.maps.icons.quests.bonuses.${r}.${u}_overlay)`,
+              backgroundImage: `url(R.images.gui.maps.icons.quests.bonuses.${r}.${R}_overlay)`,
             },
           }),
         (0, Z.jsxs)("div", {
-          className: (0, U.default)(oe.value, oe[`value__${c}`], oe[`value__${o}`]),
+          className: (0, U.default)(oe.value, oe[`value__${t}`], oe[`value__${d}`]),
           children: [
-            R,
-            c === V.PremiumPlus &&
-              "14" === n &&
-              (0, Z.jsx)(F, {
+            _,
+            t === h.PremiumPlus &&
+              "14" === c &&
+              (0, Z.jsx)(w, {
                 path: "winback.winbackRewardView.premiumPlus",
                 className: oe.premiumPlusText,
               }),
@@ -352,43 +352,44 @@ function ue({
   tooltipId: e,
   tooltipContentId: a,
   vehicleLvl: s,
-  name: r,
-  size: t,
-  className: l,
-  priceDiscount: c,
-  expDiscount: d,
+  name: t,
+  size: l,
+  className: c,
+  priceDiscount: d,
+  expDiscount: n,
 }) {
-  const n = r === H.SELECTABLE_VEHICLE_DISCOUNT,
-    o = M(s);
+  const o = t === H.SELECTABLE_VEHICLE_DISCOUNT,
+    _ = D(s);
   return (0, Z.jsx)(i, {
-    tooltipArgs: T({ [$]: e }, Number(a), { ignoreShowDelay: !0 }),
+    tooltipArgs: r({ [$]: e }, Number(a), { ignoreShowDelay: !0 }),
     children: (0, Z.jsxs)("div", {
-      className: (0, U.default)(Re.base, Re[`base__size${t}`], l),
+      className: (0, U.default)(Re.base, Re[`base__size${l}`], c),
       children: [
         (0, Z.jsxs)("div", {
           className: Re.image,
           children: [
-            (0, Z.jsx)("div", { className: Re.levelMark, children: o }),
-            n && (0, Z.jsx)("div", { className: Re.discountMark }),
+            (0, Z.jsx)("div", { className: Re.levelMark, children: _ }),
+            o && (0, Z.jsx)("div", { className: Re.discountMark }),
           ],
         }),
-        n && 0 !== d && 0 !== c
-          ? (0, Z.jsx)(F, {
+        o && 0 !== n && 0 !== d
+          ? (0, Z.jsx)(w, {
               path: "winback.winbackRewardView.selectableReward.discount",
               params: {
-                level: o,
+                level: _,
                 color1: "#f2f2f7",
                 color2: "#fd9",
-                expDiscount: d,
-                priceDiscount: c,
+                expDiscount: n,
+                priceDiscount: d,
               },
+              split: !0,
               className: Re.title,
             })
-          : (0, Z.jsx)(F, {
-              path: n
+          : (0, Z.jsx)(w, {
+              path: o
                 ? "winback.winbackRewardView.selectableReward.reserveDiscount"
                 : "winback.winbackRewardView.selectableReward.gift",
-              params: { level: o },
+              params: { level: _ },
               className: Re.title,
             }),
       ],
@@ -422,56 +423,56 @@ function pe({
   name: e,
   tooltipId: a,
   tooltipContentId: s,
-  isElite: r,
-  isFromStorage: t,
-  vehicleName: l,
-  vehicleLvl: c,
-  vehicleType: d,
-  userName: n,
-  nation: o,
-  size: _,
-  rentDuration: w,
-  className: R,
-  priceDiscount: u,
-  expDiscount: m,
+  isElite: t,
+  isFromStorage: l,
+  vehicleName: c,
+  vehicleLvl: d,
+  vehicleType: n,
+  userName: o,
+  nation: _,
+  size: R,
+  rentDuration: u,
+  className: m,
+  priceDiscount: b,
+  expDiscount: h,
 }) {
-  const b = e === H.VEHICLE_FOR_RENT,
-    h = e === H.VEHICLE_DISCOUNT,
-    p = `R.images.gui.maps.shop.vehicles.c_${be[_]}.${I(l)}`,
-    E = `R.images.gui.maps.icons.filters.nations.${o}`,
-    g = I(d),
-    f = `R.images.gui.maps.icons.vehicleTypes.${r ? (180 === _ ? `elite.${g}` : `big.${g}_elite`) : 180 === _ ? `c_24x24.${g}` : `big.${g}`}`;
+  const p = e === H.VEHICLE_FOR_RENT,
+    E = e === H.VEHICLE_DISCOUNT,
+    g = `R.images.gui.maps.shop.vehicles.c_${be[R]}.${I(c)}`,
+    f = `R.images.gui.maps.icons.filters.nations.${_}`,
+    v = I(n),
+    x = `R.images.gui.maps.icons.vehicleTypes.${t ? (180 === R ? `elite.${v}` : `big.${v}_elite`) : 180 === R ? `c_24x24.${v}` : `big.${v}`}`;
   return (0, Z.jsx)(i, {
-    tooltipArgs: T({ [$]: a }, Number(s), { ignoreShowDelay: !0 }),
+    tooltipArgs: r({ [$]: a }, Number(s), { ignoreShowDelay: !0 }),
     children: (0, Z.jsxs)("div", {
-      className: (0, U.default)(me.base, me[`base__size${_}`], R),
+      className: (0, U.default)(me.base, me[`base__size${R}`], m),
       children: [
         (0, Z.jsxs)("div", {
           className: me.content,
           children: [
-            (0, Z.jsx)("div", { className: me.image, style: { backgroundImage: `url('${p}')` } }),
-            b && (0, Z.jsx)("div", { className: me.rentImage }),
-            h && (0, Z.jsx)("div", { className: me.discountMark }),
+            (0, Z.jsx)("div", { className: me.image, style: { backgroundImage: `url('${g}')` } }),
+            p && (0, Z.jsx)("div", { className: me.rentImage }),
+            E && (0, Z.jsx)("div", { className: me.discountMark }),
           ],
         }),
         (0, Z.jsxs)("div", {
           className: me.title,
           children: [
-            (0, Z.jsx)("div", { className: me.nation, style: { backgroundImage: `url('${E}')` } }),
-            M(c),
+            (0, Z.jsx)("div", { className: me.nation, style: { backgroundImage: `url('${f}')` } }),
+            D(d),
             (0, Z.jsx)("div", {
               className: me.typeContainer,
               children: (0, Z.jsx)("div", {
                 className: me.type,
-                style: { backgroundImage: `url('${f}')` },
+                style: { backgroundImage: `url('${x}')` },
               }),
             }),
-            n,
+            o,
           ],
         }),
         (0, Z.jsx)("div", {
           className: me.description,
-          children: t
+          children: l
             ? (0, Z.jsxs)("div", {
                 className: me.inHangar,
                 children: [
@@ -479,31 +480,31 @@ function pe({
                   he.readOrEmpty("winback.winbackRewardView.vehicleReward.inHangar"),
                 ],
               })
-            : b
+            : p
               ? (0, Z.jsxs)("div", {
                   className: me.rent,
                   children: [
                     (0, Z.jsx)("div", { className: me.rentIcon }),
-                    (0, Z.jsx)(F, {
+                    (0, Z.jsx)(w, {
                       path: "winback.winbackRewardView.vehicleReward.rent",
-                      params: { days: w },
+                      params: { days: u },
                     }),
                   ],
                 })
-              : h
-                ? 0 !== m && 0 !== u
-                  ? (0, Z.jsx)(F, {
+              : E
+                ? 0 !== h && 0 !== b
+                  ? (0, Z.jsx)(w, {
                       path: "winback.winbackRewardView.vehicleReward.discount",
                       params: {
-                        expDiscount: m,
-                        priceDiscount: u,
+                        expDiscount: h,
+                        priceDiscount: b,
                         color1: "#f2f2f7",
                         color2: "#fd9",
                       },
                       split: !0,
                       className: me.discountText,
                     })
-                  : (0, Z.jsx)(F, {
+                  : (0, Z.jsx)(w, {
                       path: "winback.winbackRewardView.vehicleReward.reserveDiscount",
                       className: (0, U.default)(me.discountText, me.discountText__reserveDiscount),
                     })
@@ -532,9 +533,9 @@ var Ee = {
     [a.large]: [600, 600, 360, 360, 360, 360],
     [a.extraLarge]: [600, 600, 600, 360, 360],
   },
-  ve = p(function ({ reward: e }) {
+  ve = P(function ({ reward: e }) {
     const { model: a } = q(),
-      { breakpoint: s } = f(),
+      { breakpoint: s } = g(),
       r = a.computes.getFirstRowRewards().length - 1,
       i = a.computes.hasVehicleRewards(),
       t = fe[s.name][r],
@@ -568,39 +569,39 @@ function Ne({
   name: e,
   vehicleName: a,
   tooltipId: s,
-  tooltipContentId: r,
-  vehicleLvl: t,
-  userName: l,
-  size: c,
-  className: d,
+  tooltipContentId: t,
+  vehicleLvl: l,
+  userName: c,
+  size: d,
+  className: n,
 }) {
-  const n = e === H.VEHICLE_DISCOUNT,
-    o = I(a).toLowerCase();
+  const o = e === H.VEHICLE_DISCOUNT,
+    _ = I(a).toLowerCase();
   return (0, Z.jsx)(i, {
-    tooltipArgs: T({ [$]: s }, Number(r), { ignoreShowDelay: !0 }),
+    tooltipArgs: r({ [$]: s }, Number(t), { ignoreShowDelay: !0 }),
     children: (0, Z.jsxs)("div", {
-      className: (0, U.default)(xe.base, xe[`base__${c}`], d),
+      className: (0, U.default)(xe.base, xe[`base__${d}`], n),
       children: [
         (0, Z.jsxs)("div", {
           className: xe.imageWrapper,
           children: [
             (0, Z.jsx)("div", {
               className: xe.image,
-              style: { backgroundImage: `url('R.images.gui.maps.icons.vehicle.c_420x307.${o}')` },
+              style: { backgroundImage: `url('R.images.gui.maps.icons.vehicle.c_420x307.${_}')` },
             }),
-            n && (0, Z.jsx)("div", { className: xe.discountIcon }),
-            (0, Z.jsx)("div", { className: xe.levelMark, children: M(t) }),
+            o && (0, Z.jsx)("div", { className: xe.discountIcon }),
+            (0, Z.jsx)("div", { className: xe.levelMark, children: D(l) }),
           ],
         }),
-        (0, Z.jsx)("div", { className: xe.name, children: l }),
+        (0, Z.jsx)("div", { className: xe.name, children: c }),
       ],
     }),
   });
 }
 var Se = "SecondRowRewardsResolver_reward_9a61ab72";
 function Ce({ reward: e }) {
-  const { breakpoint: a } = f(),
-    s = a.width >= h.Medium ? R.Big : R.Small;
+  const { breakpoint: a } = g(),
+    s = a.width >= u.Medium ? t.Big : t.Small;
   switch (e.name) {
     case H.SELECTABLE_VEHICLE_DISCOUNT:
     case H.SELECTABLE_VEHICLE_FOR_GIFT:
@@ -610,7 +611,7 @@ function Ce({ reward: e }) {
     case H.VEHICLE_DISCOUNT:
       return (0, Z.jsx)(Ne, { ...e, size: s, className: Se });
     default:
-      return (0, Z.jsx)(N, { ...le(e, s), size: s, className: Se });
+      return (0, Z.jsx)(F, { ...le(e, s), size: s, className: Se });
   }
 }
 var je = {
@@ -629,7 +630,7 @@ var je = {
     secondRowRewards: "Rewards_secondRowRewards_a1e37c96",
   },
   Ie = x.resolve("strings"),
-  ke = p(function () {
+  Ve = P(function () {
     const { model: e } = q(),
       a = e.computes.isRibbonGold(),
       s = e.computes.isLinesVisible(),
@@ -709,18 +710,18 @@ var je = {
       })
     );
   }),
-  Ve = "App_483c1d8c",
+  ke = "App_483c1d8c",
   Te = "App_closeButton_f5179698",
   Oe = "App_header_36a9021",
-  Le = "App_rewards_73e9682",
-  ye = "App_rewards__twoRows_a4fcb094",
+  ye = "App_rewards_73e9682",
+  Le = "App_rewards__twoRows_a4fcb094",
   Ae = "App_actions_3dc4d043",
   De = "App_actions__appear_13271a7f",
   ze = (0, B.createContext)({}),
   Me = x.resolve("strings"),
-  Fe = p(function () {
+  Fe = P(function () {
     const { model: e, controls: a } = q(),
-      { screenWidthRem: s } = f(),
+      { screenWidthRem: s } = g(),
       [r, i] = (0, B.useState)(!1),
       [t, l] = (0, B.useState)(!1),
       c = (0, B.useMemo)(
@@ -735,16 +736,16 @@ var je = {
     ((0, B.useLayoutEffect)(() => {
       a.setFirstRowMaxRewardsCount(s < 2048 ? 4 : 5);
     }, [a, s]),
-      D(a.close));
+      L(a.close));
     const d = Boolean(e.computes.getSecondRowRewards().length);
     return (0, Z.jsx)(ze.Provider, {
       value: c,
       children: (0, Z.jsxs)("div", {
-        className: Ve,
+        className: ke,
         children: [
           (0, Z.jsx)("div", {
             className: Te,
-            children: (0, Z.jsx)(w, {
+            children: (0, Z.jsx)(v, {
               caption: Me.readOrEmpty("winback.winbackRewardView.buttons.close"),
               type: "close",
               side: "right",
@@ -753,8 +754,8 @@ var je = {
           }),
           (0, Z.jsx)("div", { className: Oe, children: (0, Z.jsx)(te, {}) }),
           (0, Z.jsx)("div", {
-            className: (0, U.default)(Le, d && ye),
-            children: (0, Z.jsx)(ke, {}),
+            className: (0, U.default)(ye, d && Le),
+            children: (0, Z.jsx)(Ve, {}),
           }),
           (0, Z.jsx)("div", {
             className: (0, U.default)(Ae, t && De),
@@ -764,6 +765,6 @@ var je = {
       }),
     });
   });
-g((0, Z.jsx)(Q, { children: (0, Z.jsx)(r, { children: (0, Z.jsx)(Fe, {}) }) }), {
+E((0, Z.jsx)(Q, { children: (0, Z.jsx)(s, { children: (0, Z.jsx)(Fe, {}) }) }), {
   immediateLayout: !1,
 });
