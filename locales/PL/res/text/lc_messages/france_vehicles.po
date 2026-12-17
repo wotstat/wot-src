@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Koła wiatru i ognia"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Koła wiatru i ognia"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "„Ach... Nezha. Słyszałeś już to imię, prawda?\n\nBył dzieckiem zbyt dzikim dla świata śmiertelników, przeciwstawił się niebiosom i rozgniewał Króla Smoków Morza Wschodniego – by ostatecznie spotkać gorzki koniec... a przynajmniej tak się wydawało.\n\nWidzisz, dziecko, wkrótce odrodził się jako pełnoprawne bóstwo.\n\nWokół niego tańczyła Armilarna Szarfa – dzika, szkarłatna wstęga, która krępowała jego wrogów. W dłoni trzymał Ognistą Włócznię płonącą jaśniej niż samo słońce. A na nadgarstku nosił złoty Krąg Qiankun, artefakt o nieograniczonej mocy.\n\nOch, jego historia była opowiadana na tysiące sposobów – ale wyciągnij z niej wniosek: nie każdy bunt prowadzi do zguby”."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Czteroosiowy pojazd kołowy z dwoma trybami poruszania się: podróżnym i szybkim. Średni zasięg widzenia i niska siła ognia są rekompensowane fantastyczną prędkością i dynamiką. Dobre maskowanie desygnuje ten pojazd do roli aktywnego zwiadowcy, wykonywania efektywnych manewrów oskrzydlających i przebijania się przez linie przeciwnika."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "Koła WIO"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Ten styl fantasy oddaje hołd ognistemu duchowi Nezha"
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "W latach 1954-1955 szereg pojazdów opancerzonych Panhard EBR został wyposażony w wieże AMX 13 75 FL 10 w celu poprawy siły ognia. Pojady te posiadały identyczne pierścienie oporowe, więc nie wymagały zmian w konstrukcji kadłubów. Zmodernizowane pojazdy pancerne weszły na wyposażenie Armii Francuskiej."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Koła wiatru i ognia"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

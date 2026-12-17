@@ -1,4 +1,4 @@
-# wot-src • wot-eu • 2.4.2.1 #1011
+# wot-src • wot-eu • 2.4.2.2 #1018
 
 [![wot-eu status](https://img.shields.io/endpoint?url=https%3A%2F%2Fwotstat.github.io%2Fgame-unpack-pipeline%2Fbadges%2Fwot-eu.json)](https://github.com/wotstat/wot-src/tree/wot-eu)
 [![wot-na status](https://img.shields.io/endpoint?url=https%3A%2F%2Fwotstat.github.io%2Fgame-unpack-pipeline%2Fbadges%2Fwot-na.json)](https://github.com/wotstat/wot-src/tree/wot-na)
@@ -58,8 +58,8 @@ stubs/               # полный manifest payload IDE stubs
 
 - Target: `wot-eu`
 - Ветка: `wot-eu`
-- Версия: `2.4.2.5544`
+- Версия: `2.4.2.5556`
 - Publisher: `wargaming`
-- GameSnapshot: `sha256:00380baa82bc87619674c221740d4b6fcfaf7323736196906dda7f8ad456d498`
+- GameSnapshot: `sha256:46a2954a97d0240231e3558de1f3ad9d14368c12f13102a16320f4c829199fd1`
 
 Машиночитаемые метаданные и контрольные идентификаторы находятся в `.publication.json`.

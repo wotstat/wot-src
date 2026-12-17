@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Vėjo ir ugnies ratai"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Vėjo ir ugnies ratai"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "\"Ah... Nezha. Tu esi girdėjęs tą vardą, ar ne? \n\nVaikas, pernelyg nevaldomas mirtingųjų pasauliui, kuris išdrįso pasipriešinti dangui ir supykdė Rytų jūros Drakonų karalių – tik tam, kad patirtų tragišką likimą... arba bent jau taip atrodė. \n\nMatai, vaikeli, jis netrukus atgimė kaip savarankiška dievybė. \n\nAplink jį šokdavo Armilinis diržas – žiauri raudona juosta, surišanti jo priešus. Jo rankoje ugnies smaigalio ietis, spindinti ryškiau nei pati saulė. O ant jo riešo auksinis Qiankun ratas, artefaktas, turintis beribę galią. \n\nO jo istorija buvo pasakojama tūkstančiais būdų – bet įsidėmėk jo pamoką: ne kiekvienas maištas veda į pražūtį.\""
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Ratuota mašina, turinti keturias ašis ir du judėjimo režimus: kreiserinį ir greitaeigį. Vidutinis apžvalgos atstumas ir maža šaunamoji galia kompensuojama fantastišku greičiu ir dinamika. Gera maskuotė labai tinka aktyviai žvalgybai bei priešų apvažiavimo manevrams, atsiduriant jiems už nugarų."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "VIU ratai"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Fantastinis stilius, skirtas degančiai Nezha dvasiai"
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "1954 – 1955 metais į dalį Panhard EBR šarvuotų mašinų šaunamosios galios pagerinimui buvo sumontuoti AMX 13 75 FL 10 bokšteliai. Bokštelio žiedas buvo toks pat ir nereikalavo jokių pakeitimų korpuse. Modernizuotos mašinos pateko į Prancūzijos karines pajėgas."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Vėjo ir ugnies ratai"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

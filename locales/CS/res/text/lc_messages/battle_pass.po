@@ -265,6 +265,9 @@ msgstr "Battle Pass"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Vánoční spiknutí"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Stoik"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "VÁNOČNÍ SPIKNUTÍ"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Koupit Vylepšený Pass"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Zakoupením Vylepšeného Passu okamžitě získáte prémiové vozidlo s jedinečným 3D stylem a všechny odměny Vylepšeného Passu."
+msgstr "Zakoupením Vylepšeného Passu okamžitě získáte dalšího jedinečného člena posádky a všechny odměny Vylepšeného Passu."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Další odměny: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "%(seasonNum)s. SEZÓNA BATTLE PASSU"
 
 msgid "navigation/holidayFinal"
-msgstr "BATTLE PASS"
+msgstr "BATTLE PASS: VÁNOČNÍ SPIKNUTÍ"
 
 msgid "navigation/intro"
 msgstr "%(seasonNum)s. SEZÓNA BATTLE PASSU"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "ELITNÍ OKRUH BATTLE PASSU"
 
 msgid "navigation/progression"
-msgstr "KAPITOLA BATTLE PASSU"
+msgstr "BATTLE PASS: VÁNOČNÍ SPIKNUTÍ"
 
 msgid "navigation/tankmenScreen"
 msgstr "JEDINEČNÍ ČLENOVÉ POSÁDKY"
@@ -1114,11 +1120,17 @@ msgstr "BATTLE PASS: KAPITOLA „%(chapter)s“, %(level)s. FÁZE"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Vánoční spiknutí"
+
 msgid "season/fullName/21"
 msgstr "Bezmoc"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "VÁNOČNÍ SPIKNUTÍ"
 
 msgid "season/fullNameUppercased/21"
 msgstr "BEZMOC"

@@ -325,6 +325,27 @@ msgstr "Šeimos reikmentys"
 msgid "attachment/Mafia_Tommys_story/Cus_184_BP19_RacingKit"
 msgstr "Pagaliau \"sąžiningos varžybos\""
 
+msgid "attachment/News_Crew"
+msgstr "Naujienų komanda"
+
+msgid "attachment/News_Crew/Cus_319_TVNews_Satellite"
+msgstr "Palydovinė antena"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera"
+msgstr "Transliacijos kamera"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera/description"
+msgstr "Ar sėdite posėdžių salėje, ar svetainėje, patikimas žinias rasite Atnaujinime: kiekvieną valandą tuo pačiu laiku. Mes pirmi pranešame – jūs pirmi sužinote."
+
+msgid "attachment/News_Crew/Cus_321_TVNews_Equipment1"
+msgstr "Valdymo pultas"
+
+msgid "attachment/News_Crew/Cus_322_TVNews_Equipment2"
+msgstr "Filmavimo įranga"
+
+msgid "attachment/News_Crew/Cus_323_TVNews_Equipment3"
+msgstr "Prodiuserio reikmenys"
+
 msgid "attachment/Nostalgia_Overload"
 msgstr "Nostalgijos perkrova"
 
@@ -426,6 +447,27 @@ msgstr "Šventinis inkaras"
 
 msgid "attachment/River_Race_Revelry/Cus_228_DB_Boat"
 msgstr "Duoklės valtis"
+
+msgid "attachment/Santa_Rocks"
+msgstr "Kalėdų senelis veža"
+
+msgid "attachment/Santa_Rocks/Cus_329_SantaRocks_Husky"
+msgstr "Linguojantis haskis"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree"
+msgstr "Sunkaus metalo eglė"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree/description"
+msgstr "Šaltas plienas simbolizuoja nesulaužomą šventinę dvasią, kuri sukuria puikią nuotaiką tiek Šventinėje operacijoje, tiek už jos ribų."
+
+msgid "attachment/Santa_Rocks/Cus_331_SantaRocks_XmasBoxes"
+msgstr "Kietos kalėdinės dovanos"
+
+msgid "attachment/Santa_Rocks/Cus_332_SantaRocks_Snowman"
+msgstr "Pripučiamas sniego bičas"
+
+msgid "attachment/Santa_Rocks/Cus_333_SantaRocks_Candy"
+msgstr "Žudančios lazdelės"
 
 msgid "attachment/Search_and_Destroy"
 msgstr "Ieškoti ir naikinti"
@@ -3751,6 +3793,12 @@ msgstr "Azimutas"
 msgid "camouflage/bp2025_s19_usa/label"
 msgstr "Radisto dvasia"
 
+msgid "camouflage/bp2026_december_1/label"
+msgstr "Siaučiančios Kalėdos"
+
+msgid "camouflage/bp2026_december_2/label"
+msgstr "Atnaujinimas"
+
 msgid "camouflage/bp2026_june_1/label"
 msgstr "Šebi ergas"
 
@@ -5562,6 +5610,9 @@ msgstr "Kamufliažo šablonas sudarytas iš netaisyklingos formos daugiaspalvių
 
 msgid "camouflage/gift_camouflage_winter/label"
 msgstr "Didelių taškų žiemos"
+
+msgid "camouflage/gift_ny_27/label"
+msgstr "Šventinė klasika"
 
 msgid "camouflage/girls_und_panzer_2024_jatkosota/description"
 msgstr "?empty?"
@@ -17092,8 +17143,17 @@ msgstr "Aš senamadiškas"
 msgid "inscription/special/special_898"
 msgstr "Nesapnuokite košmarų"
 
+msgid "inscription/special/special_899"
+msgstr "Kalėdų senelis veža!"
+
 msgid "inscription/special/special_90"
 msgstr "Grand finalas 2017, Maskva"
+
+msgid "inscription/special/special_900"
+msgstr "Kalėdos jėga"
+
+msgid "inscription/special/special_901"
+msgstr "Eteryje"
 
 msgid "inscription/special/special_906"
 msgstr "Aloha"
@@ -20679,6 +20739,15 @@ msgstr "Epinė pergalė Metaliniuose karuose"
 
 msgid "projection_decals/special/projection_decal_115/description"
 msgstr "Apdovanojimas suteikiamas žaidėjui, esančiam klane, kuris pasiekė maksimalią pergalių seriją globalaus žemėlapio renginyje Metaliniai karai."
+
+msgid "projection_decals/special/projection_decal_1153"
+msgstr "Siaučiantis Kalėdų senis"
+
+msgid "projection_decals/special/projection_decal_1154"
+msgstr "Top 100"
+
+msgid "projection_decals/special/projection_decal_1155"
+msgstr "Užkariauk reitingus"
 
 msgid "projection_decals/special/projection_decal_116"
 msgstr "Žvaigždės ir juostos"
@@ -26947,6 +27016,15 @@ msgstr "Inžinieriaus įrankių komplektas"
 msgid "special_style/EngineersToolkit_desc"
 msgstr "Visų sezonų stilius, kurį galima gauti renginyje Waffenträger: Atpildas."
 
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst"
+msgstr "Vėjo ir ugnies ratai"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc"
+msgstr "Fantastinis stilius, skirtas degančiai Nezha dvasiai."
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc/long"
+msgstr "\"Ah... Nezha. Tu esi girdėjęs tą vardą, ar ne? \n\nVaikas, pernelyg nevaldomas mirtingųjų pasauliui, kuris išdrįso pasipriešinti dangui ir supykdė Rytų jūros Drakonų karalių – tik tam, kad patirtų tragišką likimą... arba bent jau taip atrodė. \n\nMatai, vaikeli, jis netrukus atgimė kaip savarankiška dievybė. \n\nAplink jį šokdavo Armilinis diržas – žiauri raudona juosta, surišanti jo priešus. Jo rankoje ugnies smaigalio ietis, spindinti ryškiau nei pati saulė. O ant jo riešo auksinis Qiankun ratas, artefaktas, turintis beribę galią. \n\nO jo istorija buvo pasakojama tūkstančiais būdų – bet įsidėmėk jo pamoką: ne kiekvienas maištas veda į pražūtį.\""
+
 msgid "special_style/F108_Panhard_EBR_105_MDXXIII4_3DSt"
 msgstr "Karštuolis"
 
@@ -29074,6 +29152,24 @@ msgstr "Visų sezonų stilius, tinkantis stoiškam žvalgui."
 msgid "special_style/bp2025_s19_usa_desc/long"
 msgstr "\"Aš negaliu net įsivaizduoti, ką galime čia rasti, bet turiu visą reikiamą informaciją: yra signalas, ir mes esame čia, kad jį surastume. Įranga yra patikima, reljefas — ne visai, o oras daro viską, kad juos abu palaidotų. Bet visa tai yra darbo dalis. Dirbau ir blogesnėmis sąlygomis, o savo komanda pasitikiu visiškai... bet tikėkimės, kad jos ištikimumo patikrinti nereikės. Bet kokiu atveju, kas ten bebūtų, jie su kuo nors bendrauja, ir mes negalime grįžti namo, kol neišsiaiškinsime, su kuo.\""
 
+msgid "special_style/bp2026_december_1"
+msgstr "Siaučiančios Kalėdos"
+
+msgid "special_style/bp2026_december_1_desc"
+msgstr "Garsus visų sezonų stilius tiems, kurie per šventes mėgsta šėlti."
+
+msgid "special_style/bp2026_december_1_desc/long"
+msgstr "Kalėdų išvakarių naktis, tyla visuos namuos, \nNė viena būtybė nejudėjo, nelojo joks šuo. \nAtėjo elfai prie židinio ir atsargiai sudėjo gitarų stiprintuvus; \nNes netrukus ore aidės roko dainų griausmas. \nIš židinio išėjo raudonai apsirengęs svečias; \nJis prijungė gitarą ir pradėjo groti. \nKalėdų eglutė drebėjo, saldainių lazdelės siūbavo; \nMieguistomis akimis šeima nuskubėjo žemyn pažiūrėti. \nKol dovanų nešėjas grojo, jų akys išsiplėtė iš nuostabos; \nIšgirdus jo griausmingą priedainį: KALĖDOS VALDO, SENELIS VEŽA!"
+
+msgid "special_style/bp2026_december_2"
+msgstr "Atnaujinimas"
+
+msgid "special_style/bp2026_december_2_desc"
+msgstr "Praktiškas visų sezonų stilius, skirtas reportažams iš fronto linijos."
+
+msgid "special_style/bp2026_december_2_desc/long"
+msgstr "Televizijos žinių laida Atnaujinimas šiandien pristatė \"pirmąją studiją ant vikšrų\": pasaulyje neregėtą filmavimo sunkvežimio ir tanko hibridą, kuris laidos boso teigimu leis \"užbaigti metus su trenksmu\". \n\nSpaudai pateiktame pareiškime generalinis direktorius Hartley teigė, kad ši unikali mašina leis jo žurnalistams saugiai dirbti didelės rizikos vietose, \"prie kurių kiti kanalai net arti nelįstų\", ir paragino žiūrovus padėti laidai Atnaujinimas \"užvaldyti reitingus\", stebint kasdienius reportažus šį šventinį sezoną, kuris, kaip jis pažadėjo, bus \"pilnas karštų naujienų\"."
+
 msgid "special_style/bp2026_june_1"
 msgstr "Šebi ergas"
 
@@ -30687,6 +30783,15 @@ msgstr "Unikalus visų sezonų stilius, gautas už surinktą Magiškų Naujųjų
 
 msgid "special_style/gift_NY_2019_desc/long"
 msgstr "Unikalus, bet kurio sezono stilius, gautas užbaigus Magiškųjų Naujųjų metų kolekciją per Atostogų Operaciją 2019. Jis sugrąžina šventinę atmosferą į jūsų garažą. Jokių apribojimų nacijoms."
+
+msgid "special_style/gift_ny_27"
+msgstr "Šventinė klasika"
+
+msgid "special_style/gift_ny_27_desc"
+msgstr "Šiltai apsigaubkite šiuo elegantišku visų sezonų stiliumi."
+
+msgid "special_style/gift_ny_27_desc/long"
+msgstr "O, štai jos! Koks nuostabus vaizdas:\nAukštos dėžių krūvos, gražiai suvyniotos į popierių,\nPapuoštos kėnių šakomis, su nykštukais ir pilnomis kojinėmis.\nManau, viduje laukia gausybė malonumų:\nSuktukai, šokoladai, senamadiškos pižamos...\nViskas puiku, bet man vis tiek trūksta kažko.\nJuk geriausia dovana, kaip mes abu žinome,\nyra ta, kuri turi pabūklą ir kupolą!\nGalbūt su ratukais ir dar geriau, jei su optiniu taikikliu,\nO ant viso to dar kreditų, jei to jau ne per daug...\nŠtai ką mes vadiname dovana, kurios neužmiršime!"
 
 msgid "special_style/girls_und_panzer"
 msgstr "Oarai mergaičių gimnazija"

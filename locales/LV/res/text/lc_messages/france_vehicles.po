@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Vēja un uguns riteņi"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Vēja un uguns riteņi"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "\"Ak... Neža. Tu taču esi dzirdējis šo vārdu, vai ne?\n\nBērns, pārāk nevaldāms mirstīgo pasaulei, viņš izaicināja debesis un saniknoja Austrumu jūras Pūķu Karali, taču piedzīvoja rūgtu galu... vai vismaz tā šķita.\n\nRedzi, bērns, drīz vien viņš atdzima un pats kļuva par dievību.\n\nAp viņu dejoja Armilārais apsējs—Niknais sārts apsējs, kas sasaistīja viņa ienaidniekus. Rokā viņš turēja Uguns smailes šķēpu, kas liesmoja spožāk par pašu sauli. Bet ap plaukstas locītavu viņam bija zeltītais Cjaņkuņa aplis—neizmērojama spēka artefakts.\n\nAk, viņa stāsts ir ticis izstāstīts tūkstoš dažādos veidos, taču iegaumē tā mācību: ne ikviena sacelšanās ved uz bojāeju.\""
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Riteņu transportlīdzeklis ar četriem riteņu pāriem un diviem kustības režīmiem: Kruīza un Ātrais. Tā viduvējo redzamības diapazonu un vāju ugunsspēku kompensē lielisks ātrums un dinamika. Turklāt laba maskēšanās padara to par efektīvu izlūku, kas spēj veikt apvedmanevrus un izlauzties cauri ienaidnieka līnijām."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "V-U-U riteņi"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Šis fantāzijas stils cildina Nežas ugunīgo garu."
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "1954-1955. gadā, skaits Panhard EBR bruņutehniku tika aprīkots ar AMX 13 75 FL 10 torņiem lai uzlabotu to šaujamspēku. Tiem bija tādi paši torņa gredzeni un tiem nevajadzēja nekādas izmaiņas korpusa dizainā. Modernizētā bruņutehnika tika izlaista ar Franču armiju."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Vēja un uguns riteņi"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

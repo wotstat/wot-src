@@ -325,6 +325,27 @@ msgstr "Perhetarpeet"
 msgid "attachment/Mafia_Tommys_story/Cus_184_BP19_RacingKit"
 msgstr "Kovaa \"reilua peliä\""
 
+msgid "attachment/News_Crew"
+msgstr "Uutistoimittajat"
+
+msgid "attachment/News_Crew/Cus_319_TVNews_Satellite"
+msgstr "Satelliittilautanen"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera"
+msgstr "Lähetyskamera"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera/description"
+msgstr "Johtokunnan huoneista aina olohuoneisiin asti The Update tuo sinulle joka tunti uutiset, joihin voit luottaa. Me olemme ensimmäisenä tapahtumapaikalla – ja sinä kuulet siitä ensimmäisenä."
+
+msgid "attachment/News_Crew/Cus_321_TVNews_Equipment1"
+msgstr "Ohjausräkki"
+
+msgid "attachment/News_Crew/Cus_322_TVNews_Equipment2"
+msgstr "Nauhoitusrigi"
+
+msgid "attachment/News_Crew/Cus_323_TVNews_Equipment3"
+msgstr "Tuottajan tarvikkeet"
+
 msgid "attachment/Nostalgia_Overload"
 msgstr "Yliannos nostalgiaa"
 
@@ -426,6 +447,27 @@ msgstr "Juhla-ankkuri"
 
 msgid "attachment/River_Race_Revelry/Cus_228_DB_Boat"
 msgstr "Lahjavene"
+
+msgid "attachment/Santa_Rocks"
+msgstr "Joulupukki rokkaa"
+
+msgid "attachment/Santa_Rocks/Cus_329_SantaRocks_Husky"
+msgstr "Mossaava husky"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree"
+msgstr "Heavy metal -kuusi"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree/description"
+msgstr "Murtumattoman juhlahengen kylmän teräksinen symboli, joka sopii täydellisesti räjähtävän riemun levittämiseen läpi koko Lomaoperaation ja vielä sen jälkeen."
+
+msgid "attachment/Santa_Rocks/Cus_331_SantaRocks_XmasBoxes"
+msgstr "Siistit joululahjat"
+
+msgid "attachment/Santa_Rocks/Cus_332_SantaRocks_Snowman"
+msgstr "Täytettävä lumibroidi"
+
+msgid "attachment/Santa_Rocks/Cus_333_SantaRocks_Candy"
+msgstr "Killerikarkkitangot"
 
 msgid "attachment/Search_and_Destroy"
 msgstr "Etsi ja tuhoa"
@@ -3751,6 +3793,12 @@ msgstr "Atsimuutti"
 msgid "camouflage/bp2025_s19_usa/label"
 msgstr "Radioamatöörien henki"
 
+msgid "camouflage/bp2026_december_1/label"
+msgstr "Rokkijoulu"
+
+msgid "camouflage/bp2026_december_2/label"
+msgstr "The Update"
+
 msgid "camouflage/bp2026_june_1/label"
 msgstr "Erg Chebbi"
 
@@ -5562,6 +5610,9 @@ msgstr "Maastokuvio koostuu epäsäännöllisen muotoisista monivärisistä pilk
 
 msgid "camouflage/gift_camouflage_winter/label"
 msgstr "Suuria läiskiä talvi"
+
+msgid "camouflage/gift_ny_27/label"
+msgstr "Jouluklassikot"
 
 msgid "camouflage/girls_und_panzer_2024_jatkosota/description"
 msgstr "?empty?"
@@ -17092,8 +17143,17 @@ msgstr "Olen vanhaa koulukuntaa"
 msgid "inscription/special/special_898"
 msgstr "Älä näe painajaisia"
 
+msgid "inscription/special/special_899"
+msgstr "Joulupukki rokkaa!"
+
 msgid "inscription/special/special_90"
 msgstr "Suurfinaalit 2017, Moskova"
+
+msgid "inscription/special/special_900"
+msgstr "Joulu rulettaa"
+
+msgid "inscription/special/special_901"
+msgstr "Suorassa lähetyksessä"
 
 msgid "inscription/special/special_906"
 msgstr "Aloha"
@@ -20679,6 +20739,15 @@ msgstr "Eeppinen voitto Metallisodissa"
 
 msgid "projection_decals/special/projection_decal_115/description"
 msgstr "Myönnetään pisimmän voittosarjan maailmankartan \"Metallisodat\" -tapahtumassa keränneen klaanin jäsenille."
+
+msgid "projection_decals/special/projection_decal_1153"
+msgstr "Jestas mikä pukki"
+
+msgid "projection_decals/special/projection_decal_1154"
+msgstr "Top-100"
+
+msgid "projection_decals/special/projection_decal_1155"
+msgstr "Hallitse katsojalukuja"
 
 msgid "projection_decals/special/projection_decal_116"
 msgstr "Tähtilippu"
@@ -26947,6 +27016,15 @@ msgstr "Insinöörin työkalut"
 msgid "special_style/EngineersToolkit_desc"
 msgstr "Kaikkien vuodenaikojen tyyli, jonka voi ansaita Waffenträger: Tilinteon hetki -tapahtuman aikana."
 
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst"
+msgstr "Tuulispäänä"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc"
+msgstr "Tämä fantasiatyyli juhlistaa Nezhan tulista henkeä."
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc/long"
+msgstr "\"Ah... Nezha. Olet kuullut tuon nimen, etkö olekin?\n\nHän oli kuolevaisten maailmaan liian villi lapsi, joka uhmasi taivaita ja suututti Itäisen meren Lohikäärmekuninkaan – vain kohdatakseen katkeran lopun... tai siltä ainakin näytti.\n\nKatsos, lapseni, pian hän syntyi uudelleen itse jumalolennoksi.\n\nHänen ympärillään tanssi armillaarinauha –hurja purppuranpunainen nauha, joka kahlitsi hänen vihollisensa. Hänen kädessään oli tulikärkinen keihäs, joka loisti itse aurinkoakin kirkkaammin. Ja hänen rannettaan kiersi kultainen Qiankun-rengas – rajattoman voimakas artefakti.\n\nOi, hänen tarinansa on kerrottu tuhansin tavoin, mutta paina mieleesi sen opetus: kaikki kapina ei johda tuhoon.\""
+
 msgid "special_style/F108_Panhard_EBR_105_MDXXIII4_3DSt"
 msgstr "Hot Rod"
 
@@ -29074,6 +29152,24 @@ msgstr "Stoalaiselle tiedustelijalle sopiva kaikkien vuodenaikojen tyyli."
 msgid "special_style/bp2025_s19_usa_desc/long"
 msgstr "\"Minulla ei ole aavistustakaan, mitä löydämme täältä, mutta minulla on kaikki, mitä tarvitsen: signaali, jonka aiomme jäljittää. Varusteet ovat mainioita, maasto ei sinne päinkään ja sää tekee parhaansa peittääkseen kaiken. Mutta se on osa tätä työtä. Olen työskennellyt hullummissakin oloissa ja luotan henkeni tiimini käsiin... mutta toivottavasti niin ei ole tarpeen tehdä. Joka tapauksessa tuolla on joku, joka puhuu jollekin... emmekä me voi palata kotiin ennen kuin saamme selvillä, kuka.\""
 
+msgid "special_style/bp2026_december_1"
+msgstr "Rokkijoulu"
+
+msgid "special_style/bp2026_december_1_desc"
+msgstr "Äänekäs kaikkien vuodenaikojen tyyli heille, jotka aikovat rokata läpi juhlan."
+
+msgid "special_style/bp2026_december_1_desc/long"
+msgstr "Oli jouluaatto eikä talossa,\n liikkunut olentokaan, ei edes hiiri kolossaan.\nSilloin tontut saapuivat pinoamaan huolella vahvistimia takkatulen ääreen;\nsillä pian mahtava rock pian täyttäisi ilman pauhullaan.\nTakan uumenista astui punaisiin pukeutunut vieras; \nhän kytki kitaransa ja alkoi tykittää hurjaa sooloa.\nJoulukuusi vapisi, karkkitangot tutisivat;\nperhe kiirehti silmät unihiekassa portaat alas katsomaan.\nKun lahjojen tuoja soitti, heidän silmänsä levisivät järkytyksestä;\nhänen kertosäkeensä raikasi: JOULU JYRÄÄ, JOULUPUKKI ROKKAA!"
+
+msgid "special_style/bp2026_december_2"
+msgstr "The Update"
+
+msgid "special_style/bp2026_december_2_desc"
+msgstr "Käytännöllinen kaikkien vuodenaikojen tyyli, joka on tehty uutisten raportointiin etulinjasta."
+
+msgid "special_style/bp2026_december_2_desc/long"
+msgstr "Kaapeliuutisohjelma The Update esitteli tänään ensimmäisen \"telaketjustudionsa\": uraauurtavan tuotantoauton ja panssarivaunun hybridin, jonka kanavan johtaja lupasi auttavan suosittua ohjelmaa \"päättämään vuoden rytinällä.\"\n\nLehdistölle toimitetussa lausunnossa toimitusjohtaja Hartley sanoi ainutlaatuisen ajoneuvon mahdollistavan sen, että ohjelman toimittajat voivat työskennellä turvallisesti riskialttiissakin paikoissa, \"joihin muut kanavat eivät koskisi pitkällä kepilläkään\" ja kehotti katsojia auttamaan The Updatea \"hallitsemaan katsojalukuja\" seuraamalla joulun ajan päivittäisiä raportteja, joiden hän lupasi olevan \"täynnä räjähtäviä yksinoikeusjuttuja.\""
+
 msgid "special_style/bp2026_june_1"
 msgstr "Erg Chebbi"
 
@@ -30687,6 +30783,15 @@ msgstr "Ainutlaatuinen joka vuodenajan tyyli, joka saatiin \"Taianomainen uusi v
 
 msgid "special_style/gift_NY_2019_desc/long"
 msgstr "Ainutlaatuinen kaikkien vuodenaikojen tyyli, jonka sai \"Taianomainen uusi vuosi\" -kokoelman kokoamisesta Lomaoperaatio 2019 -tapahtuman aikana. Se tuo juhlatunnelman takaisin talliisi. Ei kansakuntakohtaisia rajoituksia."
+
+msgid "special_style/gift_ny_27"
+msgstr "Jouluklassikot"
+
+msgid "special_style/gift_ny_27_desc"
+msgstr "Kietoudu lämmittelemään tähän eleganttiin ja juhlavaan kaikkien vuodenaikojen tyyliin."
+
+msgid "special_style/gift_ny_27_desc/long"
+msgstr "Ah, siellä ne ovat! Mikä näky silmille:\nKorkeat pakettipinot, hienosti paperiin käärittynä,\nlaakerin peittämät, tonttujen ja täysien sukkien ympäröiminä.\nSisällä odottaa varmasti riemuja yllin kyllin:\nhyrriä, suklaata, sieviä pyjamasettejä...\nKaikki tuo on toki mukavaa, mutta kaipaan yhä jotakin.\nSillä kaikkein paras lahja, kuten kumpikin tiedämme,\non sellainen, jossa on tykki ja vielä tykkitorni!\nKenties telaketjut ja tähtäin kaupan päälle,\nja kaikki täyteen krediittejä sullottu, jos se ei ole liikaa pyydetty...\nSitä vasta kutsuisimme ikimuistoiseksi lahjaksi!"
 
 msgid "special_style/girls_und_panzer"
 msgstr "Oarain tyttölukio"

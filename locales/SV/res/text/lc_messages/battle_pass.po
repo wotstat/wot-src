@@ -265,6 +265,9 @@ msgstr "Stridspass"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Julkonspirationen"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Stoiker"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "JULKONSPIRATIONEN"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Köp Uppgraderat Stridspass"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "När du köper Uppgraderat Stridspass för du omedelbart en Premiumvagn med unik 3D-stil och alla uppgraderade belöningar."
+msgstr "När du köper Uppgraderat Stridspass får du direkt ännu en unik högtidsbesättningsmedlem och alla belöningar i det uppgraderade belöningsspåret."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Andra belöningar: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "STRIDSPASS SÄSONG %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "STRIDSPASS"
+msgstr "STRIDSPASS: JULKONSPIRATIONEN"
 
 msgid "navigation/intro"
 msgstr "STRIDSPASS SÄSONG %(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "STRIDSPASS, ELITSPÅR"
 
 msgid "navigation/progression"
-msgstr "STRIDSPASSKAPITEL"
+msgstr "STRIDSPASS: JULKONSPIRATIONEN"
 
 msgid "navigation/tankmenScreen"
 msgstr "UNIKA BESÄTTNINGSMEDLEMMAR"
@@ -1114,11 +1120,17 @@ msgstr "STRIDSPASS: KAPITLET %(chapter)s, DELMOMENT %(level)s"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Julkonspirationen"
+
 msgid "season/fullName/21"
 msgstr "Bänkad"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "JULKONSPIRATIONEN"
 
 msgid "season/fullNameUppercased/21"
 msgstr "BÄNKAD"

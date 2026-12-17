@@ -325,6 +325,27 @@ msgstr "Семейни припаси"
 msgid "attachment/Mafia_Tommys_story/Cus_184_BP19_RacingKit"
 msgstr "Твърд \"феърплей\""
 
+msgid "attachment/News_Crew"
+msgstr "Новинарски екипаж"
+
+msgid "attachment/News_Crew/Cus_319_TVNews_Satellite"
+msgstr "Сателитна антена"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera"
+msgstr "Телевизионна камера"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera/description"
+msgstr "От заседателната зала до всекидневната – следете Актуализацията за новини, на които можете да се доверите: на всеки час. Ние сме първи на мястото на събитията – вие научавате първи."
+
+msgid "attachment/News_Crew/Cus_321_TVNews_Equipment1"
+msgstr "Контролна станция"
+
+msgid "attachment/News_Crew/Cus_322_TVNews_Equipment2"
+msgstr "Система за запис"
+
+msgid "attachment/News_Crew/Cus_323_TVNews_Equipment3"
+msgstr "Конфигурация на продуцента"
+
 msgid "attachment/Nostalgia_Overload"
 msgstr "Прекомерна носталгия"
 
@@ -426,6 +447,27 @@ msgstr "Фестивална котва"
 
 msgid "attachment/River_Race_Revelry/Cus_228_DB_Boat"
 msgstr "Лодка с дарове"
+
+msgid "attachment/Santa_Rocks"
+msgstr "Дядо Коледа Рокс"
+
+msgid "attachment/Santa_Rocks/Cus_329_SantaRocks_Husky"
+msgstr "Хедбенгър Хъски"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree"
+msgstr "Хеви метъл дърво"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree/description"
+msgstr "Студен стоманен символ на несломим празничен дух – идеален за разпръскване на бурно веселие по време на Новогодишно настъпление и отвъд."
+
+msgid "attachment/Santa_Rocks/Cus_331_SantaRocks_XmasBoxes"
+msgstr "Страхотни коледни подаръци"
+
+msgid "attachment/Santa_Rocks/Cus_332_SantaRocks_Snowman"
+msgstr "Надуваем Снежко"
+
+msgid "attachment/Santa_Rocks/Cus_333_SantaRocks_Candy"
+msgstr "Убийствени захарни пръчици"
 
 msgid "attachment/Search_and_Destroy"
 msgstr "Търси и унищожи"
@@ -3751,6 +3793,12 @@ msgstr "Азимут"
 msgid "camouflage/bp2025_s19_usa/label"
 msgstr "Радиолюбителски дух"
 
+msgid "camouflage/bp2026_december_1/label"
+msgstr "Рок Коледа"
+
+msgid "camouflage/bp2026_december_2/label"
+msgstr "Актуализацията"
+
 msgid "camouflage/bp2026_june_1/label"
 msgstr "Ерг Шеби"
 
@@ -5562,6 +5610,9 @@ msgstr "Камуфлажът се състои от разноцветни пе�
 
 msgid "camouflage/gift_camouflage_winter/label"
 msgstr "Едропетнист зимен"
+
+msgid "camouflage/gift_ny_27/label"
+msgstr "Празнична класика"
 
 msgid "camouflage/girls_und_panzer_2024_jatkosota/description"
 msgstr "?empty?"
@@ -17092,8 +17143,17 @@ msgstr "Аз съм от старата школа"
 msgid "inscription/special/special_898"
 msgstr "Не сънувай кошмари"
 
+msgid "inscription/special/special_899"
+msgstr "Дядо Коледа Рокс!"
+
 msgid "inscription/special/special_90"
 msgstr "Гранд финали 2017 Москва"
+
+msgid "inscription/special/special_900"
+msgstr "Правила за Коледа"
+
+msgid "inscription/special/special_901"
+msgstr "В ефир"
 
 msgid "inscription/special/special_906"
 msgstr "Алоха"
@@ -20679,6 +20739,15 @@ msgstr "Епична победа в събитието \"Битки за мет
 
 msgid "projection_decals/special/projection_decal_115/description"
 msgstr "Дава се на член на клана с максималната серия от победи в събитието \"Битки за метал\" на Глобалната карта."
+
+msgid "projection_decals/special/projection_decal_1153"
+msgstr "Дядо Коледа с китара"
+
+msgid "projection_decals/special/projection_decal_1154"
+msgstr "Топ 100"
+
+msgid "projection_decals/special/projection_decal_1155"
+msgstr "Властвайте в класациите"
 
 msgid "projection_decals/special/projection_decal_116"
 msgstr "Звезди и ивици"
@@ -26947,6 +27016,15 @@ msgstr "Инструментариум на Инженера"
 msgid "special_style/EngineersToolkit_desc"
 msgstr "Всесезонен стил, който може да бъде печелен по време на събитието Waffenträger: Разплата."
 
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst"
+msgstr "Колела \"Вятър и огън\""
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc"
+msgstr "Този фентъзи стил възхвалява пламенния дух на Неджа."
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc/long"
+msgstr "\"А... Неджа. Чувал си това име, нали?\n\nКато дете той бе твърде необуздан за света на смъртните – възпротиви се на небесата и разгневи Краля-дракон на Източното море, което доведе до печален край... или поне така изглеждаше.\n\nВиждаш ли, дете, той скоро се прероди – този път като божество.\n\nОколо него се виеше \"Армаларният пояс\" – свирепа пурпурна лента, която сковаваше враговете му. В ръката си държеше копие с огнен връх, сияещо по-ярко от самото слънце. А на китката му блестеше златният кръг \"Циенкун\" – артефакт с безгранична мощ.\n\nЕ, историята му е разказвана по хиляди начини, но запомни поуката от нея: не всеки бунт води до гибел.\""
+
 msgid "special_style/F108_Panhard_EBR_105_MDXXIII4_3DSt"
 msgstr "Хот-род"
 
@@ -29074,6 +29152,24 @@ msgstr "Всесезонен стил, подобаващ на стоическ�
 msgid "special_style/bp2025_s19_usa_desc/long"
 msgstr "\"Нямам представа какво можем да открием тук горе, но имам цялата необходима информация: има сигнал и сме тук, за да го проследим. Оборудването е стабилно, теренът е по-нестабилен, а времето прави всичко възможно да погребе и двете. Но това е част от работата. Работил съм и в по-лоши условия и поверявам живота си на екипа си... но да се надяваме, че няма да се стигне до това. Във всеки случай, който и да е там, говори с някого - и не можем да се приберем, докато не разберем с кого.\""
 
+msgid "special_style/bp2026_december_1"
+msgstr "Рок Коледа"
+
+msgid "special_style/bp2026_december_1_desc"
+msgstr "Дръзка визия за всеки сезон – за онези, които се готвят да разтърсят празничния период."
+
+msgid "special_style/bp2026_december_1_desc/long"
+msgstr "Бе нощта преди Коледа – в къщата тишина,\nНе помръдваше нищо, дори и мишка една.\nНо ето че елфи пристигнаха, грижливо подреждайки усилватели край огнището –\n защото скоро въздухът щеше да се изпълни с гръмотевичния звук на рок парчета.\nОт камината излезе гост, облечен в червено;\nтой включи китарата си и започна да свири бясно.\nЕлхата затрепери, заклатиха се захарните бастунчета;\n семейството, още сънено, се втурна надолу по стълбите, за да види какво става.\nДокато носачът на подаръци свиреше, очите им се разшириха от изумление –\n чувайки мощния му рефрен: \"Коледа е върхът, Дядо Коледа рулира!\""
+
+msgid "special_style/bp2026_december_2"
+msgstr "Актуализацията"
+
+msgid "special_style/bp2026_december_2_desc"
+msgstr "Практичен стил за всеки сезон, създаден за предаване на новини от фронтовата линия."
+
+msgid "special_style/bp2026_december_2_desc/long"
+msgstr "Днес новинарското предаване \"Актуализацията\" представи първото си \"студио на вериги\" – иновативен хибрид между телевизионен камион и танк. Ръководителят на медийната мрежа заяви, че тази уникална машина ще позволи на популярното предаване \"да завърши годината ударно\".\n\nВ изявление до медиите изпълнителният директор Хартли посочи, че машината ще даде възможност на репортерите да работят безопасно от високорискови зони – места, които \"други телевизии дори не биха посмели да доближат\". Той призова зрителите да помогнат на \"Актуализацията\" да оглави класациите по гледаемост, като следят ежедневните репортажи по време на празничния сезон – период, който според него ще бъде \"изпълнен с експлозивни ексклузивни материали\"."
+
 msgid "special_style/bp2026_june_1"
 msgstr "Ерг Шеби"
 
@@ -30687,6 +30783,15 @@ msgstr "Уникален всесезонен стил, получен за съ
 
 msgid "special_style/gift_NY_2019_desc/long"
 msgstr "Уникален всесезонен стил, даван за събиране на колекцията \"Вълшебна Нова година\" по време на акцията \"Новогодишното настъпление 2019\". Връща празничната атмосфера във вашия Парк. Няма ограничения по нации."
+
+msgid "special_style/gift_ny_27"
+msgstr "Празнична класика"
+
+msgid "special_style/gift_ny_27_desc"
+msgstr "Загърнете се топло в този елегантно празничен модел, подходящ за всеки сезон."
+
+msgid "special_style/gift_ny_27_desc/long"
+msgstr "А, ето ги и тях! Каква гледка само:\nвисоки купчини кутии, грижливо опаковани в хартия,\nукрасени с клонки от джел, с елфи и пълни коледни чорапи.\nВътре, предполагам, се крият какви ли не чудеса:\nпумпали, шоколадови бонбони, симпатични пижами...\nВсичко това е чудесно, но някак не ми е достатъчно.\nЗащото най-добрият подарък, както и двамата знаем,\nе онзи, който има оръдие, а към него – и купол!\nМоже би и вериги, и оптически мерник за разкош,\nа вътре – пълно с кредити, ако не е прекалено голямо желание...\nЕто това вече е подарък, който се помни!"
 
 msgid "special_style/girls_und_panzer"
 msgstr "Девическо училище Оараи"

@@ -265,6 +265,9 @@ msgstr "Taistelupassi"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "JOULUSALALIITTO"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Stoalainen"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "JOULUSALALIITTO"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Osta Parempi passi"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Ostamalla Paremman passin saat välittömästi premium-vaunun ainutlaatuisella kolmiulotteisella tyylillä ja kaikki Paremman passin palkinnot."
+msgstr "Ostamalla Paremman passin saat välittömästi toisen ainutlaatuisen juhlavan miehistön jäsenen ja kaikki Paremman passin palkinnot."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Muut palkinnot: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "TAISTELUPASSIN KAUSI %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "TAISTELUPASSI"
+msgstr "TAISTELUPASSI: JOULUSALALIITTO"
 
 msgid "navigation/intro"
 msgstr "TAISTELUPASSIN KAUSI %(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "TAISTELUPASSIN ELIITTIRATA"
 
 msgid "navigation/progression"
-msgstr "TAISTELUPASSIN LUKU"
+msgstr "TAISTELUPASSI: JOULUSALALIITTO"
 
 msgid "navigation/tankmenScreen"
 msgstr "AINUTLAATUISIA MIEHISTÖN JÄSENIÄ"
@@ -1114,11 +1120,17 @@ msgstr "TAISTELUPASSI: LUKU \"%(chapter)s\", VAIHE %(level)s"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "JOULUSALALIITTO"
+
 msgid "season/fullName/21"
 msgstr "Arestissa"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "JOULUSALALIITTO"
 
 msgid "season/fullNameUppercased/21"
 msgstr "ARESTISSA"

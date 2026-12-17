@@ -265,6 +265,9 @@ msgstr "Battle Pass"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "JULEKONSPIRASJONEN"
+
 msgid "chapter/fullName/1114"
 msgstr "CARMEN DE BISONTE"
 
@@ -282,6 +285,9 @@ msgstr "STOISK"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "JULEKONSPIRASJONEN"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Kjøp forbedret pass"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Ved å kjøpe det forbedrede passet får du umiddelbart et premiumkjøretøy med en unik 3D stil og alle belønningene i det forbedrede passet."
+msgstr "Ved å kjøpe det forbedrede passet får du umiddelbart et unikt besetningsmedlem og alle de ekstra belønningene fra det forbedrede passet."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Andre belønninger: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "BATTLE PASS %(seasonNum)s. SESONG"
 
 msgid "navigation/holidayFinal"
-msgstr "BATTLE PASS"
+msgstr "BATTLE PASS: JULEKONSPIRASJONEN"
 
 msgid "navigation/intro"
 msgstr "BATTLE PASS %(seasonNum)s. SESONG"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "BATTLE PASS ELITE CIRCUIT"
 
 msgid "navigation/progression"
-msgstr "BATTLE PASS KAPITTEL"
+msgstr "BATTLE PASS: JULEKONSPIRASJONEN"
 
 msgid "navigation/tankmenScreen"
 msgstr "UNIKE BESETNINGSMEDLEMMER"
@@ -1114,11 +1120,17 @@ msgstr "BATTLE PASS: KAPITTEL %(chapter)s, %(level)s. TRINN"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "JULEKONSPIRASJONEN"
+
 msgid "season/fullName/21"
 msgstr "GROUNDED"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "JULEKONSPIRASJONEN"
 
 msgid "season/fullNameUppercased/21"
 msgstr "GROUNDED"

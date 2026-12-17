@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Kola větru a ohně"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Kola větru a ohně"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "„Ah... Nezha. To jméno znáte, že?\n\nDítko příliš divoké pro svět smrtelníků, jež se vzepjalo nebesům a naštvalo Dračího krále Východního moře – jen aby se setkalo s hořkým osudem... zdánlivě.\n\nVíte, děti, brzy byl znovuzrozen jako božstvo samo.\n\nKolem něj tančila armilární šerpa, zuřivá rudá stuha, která svazovala jeho nepřátele. V ruce nesl kopí s ohnivou špicí, jež zářila jasněji než samo Slunce. A kolem jeho zápěstí byl obmotán zlatý kruh Qiankun, artefakt nezměrné síly.\n\nJeho příběh byl převyprávěn tisícem způsobů – lekce ale zůstává stejná: Ne každá vzpoura vede ke zmaru.“"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Kolové vozidlo se čtyřmi nápravami a dvěma režimy jízdy: cestovním a rychlým. Průměrný dohled a nízkou palebnou sílu vynahrazuje úžasná rychlost a dynamika. Výborné maskování toto vozidlo navíc pasuje do role aktivního průzkumníka a je díky němu efektivní pro obchvatné manévry a průlomy za nepřátelské linie."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "Kola V-a-O"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Tento fantaskní styl oslavuje ohnivou duši Nezhy."
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "V letech 1954–1955 bylo několik obrněných vozidel Panhard EBR vybaveno věžemi FL 10 z tanku AMX 13 75, aby se zlepšila jejich palebná síla. Měly stejné prstence věží a nevyžadovaly žádné změny v konstrukci korby. Zmodernizovaná vozidla byla nasazena ve francouzské armádě."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Kola větru a ohně"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

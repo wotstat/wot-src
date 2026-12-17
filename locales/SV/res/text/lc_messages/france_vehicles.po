@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Vind-och-eldhjul"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Vind-och-eldhjul"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "\"Ah... Nezha, du har hört namnet, eller hur?\n\nHan var för vild för de dödligas rike, trotsade gudarna och förargade Drakkungen i Österhavet, för vilket han mötte sitt bittra öde... till synes iallafall.\n\nDu förstår, mitt barn, han återföddes strax själv som en gud.\n\nRunt honom dansade armillärbandet, ett rött band som kunde binda hans fiender. I handen bar har ett flammande spjut som lyste starkare än själva solen. Runt handleden bar han den gyllene quiankun-ringen, en artefakt med otroliga krafter.\n\nHans saga har berättats på tusen sätt, men alla lär samma läxa: Alla uppror leder inte till nederlag.\""
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "En fyraxlad pansarbil med två körinställningar: terrängkörning och förflyttning. Medelmåttig siktsträcka och låg eldkraft kompenseras av fantastisk hastighet och rörlighet. Dessutom har den bra kamouflageförmåga vilket gör det till en bra aktiv spaningsvagn och lämpad för flankstrider och för att utnyttja genombrott."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "VoE-hjul"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Den här fantasistilen är tillägnad Nezhas eldiga anda."
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "Under åren 1954 och 1955 utrustades ett antal pansarbilar av typ Panhard EBR med torn från AMX 13 75 FL 10 för ökad eldkraft. Då båda tornringarna hade samma mått krävdes inga förändringar i skrovet. Dessa moderniserade exemplar användes av franska armén."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Vind-och-eldhjul"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

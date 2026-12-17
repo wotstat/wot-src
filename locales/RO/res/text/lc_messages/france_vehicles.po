@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "\"Ah... Nezha. Ai auzit de numele acesta, nu-i așa?\n\nUn copil prea sălbatic pentru universul muritorilor, el a sfidat cerurile și l-a înfuriat pe Regele Dragon al Mării de Est, doar pentru a-și găsi un sfârșit amar... sau cel puțin așa a părut.\n\nVezi tu, copile, el a renăscut curând ca o zeitate în toată puterea cuvântului.\n\nÎn jurul lui dansa Eșarfa Armilară: o panglică purpurie feroce care îi lega pe dușmanii săi. În mâna lui se afla Sulița cu Vârf de Foc, arzând mai strălucitor decât soarele însuși. Iar în jurul încheieturii sale, cercul auriu Qiankun, un artefact de putere nemărginită.\n\nOh, povestea lui a fost spusă în o mie de feluri, dar ia aminte la lecția lui: nu orice răzvrătire duce la pieire.\""
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Vehicul cu roți cu patru osii și două moduri de transport: Traversare și Rapid. Raza vizuală mediocră și puterea de foc redusă sunt compensate de viteza și dinamica fantastice. În plus, camuflajul bun îi conferă rolul de cercetaș activ și îl face ideal pentru manevre de flancare eficiente și traversare a liniilor inamice."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "W-A-F Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Acest stil fantastic sărbătorește spiritul înflăcărat al lui Nezha"
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "Între 1954-1955, unele vehicule blindate Panhard EBR au fost echipate cu turele AMX 13 75 FL 10 pentru a le crește puterea de foc. Aveau aceleași inele ale turelelor și nu necesitau modificări ale corpului. Vehiculele blindate modernizate au fost utilizate în armate franceză."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

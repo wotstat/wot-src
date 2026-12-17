@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Колеса вітру й вогню"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Колеса вітру й вогню"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "«Ох… Нечжа. Ви ж чули це ім'я, правда?\n\nДитя, надто норовливе для світу смертних. Він кинув виклик небесам і розгнівав Короля-дракона Східного моря, зустрівши гіркий кінець… принаймні, так здавалося.\n\nБачте, дітлахи, невдовзі він і сам відродився як справжнє божество.\n\nНавколо нього звивалася Армілярна стрічка — смужка яскраво-багряної тканини, що сковувала його ворогів. У руці він мав Вогняний спис, що палав яскравіше за саме сонце. А його зап'ясток прикрашало золоте Кільце Цянькунь — артефакт безмежної сили.\n\nЩо ж, його історію розповіли на тисячу ладів, однак засвойте її урок: не всякий бунт веде до загибелі»."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Колісна машина з чотирма осями, що має два режими руху: маневрений і швидкісний. Посередній радіус огляду й не найліпшу вогневу міць компенсують чудові швидкість і динаміка, а також добре маскування, які дозволяють грати роль активного розвідника та здійснювати ефективні флангові обходи з проривами в тил."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "Колеса ВВ"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Цей фентезійний стиль натхнений палким духом Нечжі"
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "У 1954–1955 рр. на кілька бронеавтомобілів Panhard EBR встановили башту FL 10 від танка АМХ 13 75 з метою підвищити вогневу потужність. Місце кріплення башти було таким самим, тому конструктивні зміни в корпус вносити не довелося. Переобладнані бронеавтомобілі надійшли на озброєння французької армії."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Колеса вітру й вогню"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,11 +4282,17 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
 msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
+msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
 msgstr "OFL mle. 54 (Lynx)"
@@ -4374,6 +4410,9 @@ msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
 msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
+msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"
 msgstr "Sprgr. 18"

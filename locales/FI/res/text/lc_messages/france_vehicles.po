@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Tuulispäänä"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Tuulispäänä"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "\"Ah... Nezha. Olet kuullut tuon nimen, etkö olekin?\n\nHän oli kuolevaisten maailmaan liian villi lapsi, joka uhmasi taivaita ja suututti Itäisen meren Lohikäärmekuninkaan – vain kohdatakseen katkeran lopun... tai siltä ainakin näytti.\n\nKatsos, lapseni, pian hän syntyi uudelleen itse jumalolennoksi.\n\nHänen ympärillään tanssi armillaarinauha –hurja purppuranpunainen nauha, joka kahlitsi hänen vihollisensa. Hänen kädessään oli tulikärkinen keihäs, joka loisti itse aurinkoakin kirkkaammin. Ja hänen rannettaan kiersi kultainen Qiankun-rengas – rajattoman voimakas artefakti.\n\nOi, hänen tarinansa on kerrottu tuhansin tavoin, mutta paina mieleesi sen opetus: kaikki kapina ei johda tuhoon.\""
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Panssariauto, jolla oli neljä akselia ja kaksi eri liiketapaa: matka-ajo ja pika-ajo. Keksinkertaista näkökykyä ja heikkoa tulivoimaa hyvitetään fantastisella nopeudella ja liikeominaisuuksilla. Lisäksi hyvä naamiointikyky tekee tästä vaunusta loistavan aktiivisen tiedustelijan, joka on tehoks koukkaaja ja läpimurtojen tekijä."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "Tuulispää"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Tämä fantasiatyyli juhlistaa Nezhan tulista henkeä"
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "Vuosina 1954-1955 joukku Panhard EBR panssariautoja varustettiin AMX 13 75 FL 10 torneilla niiden tulivoiman parantamiseksi. Niiden tornikehät olivat samanlaiset, eikä runkoon tarvinut näin ollen tehdä muutoksia. Modernisoidut panssariajoneuvot otettiin palvelukäyttöön Ranskan armeijassa."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Tuulispäänä"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

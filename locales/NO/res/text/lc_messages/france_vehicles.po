@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "\"Ah... Nezha. Du har hørt det navnet, har du ikke?\n\nEt barn som var villere enn menneskene taklet, som trosset himmelen og gjorde Østhavets dragekonge rasende—bare for å møte en bitter slutt... eller slik så det ut, da.\n\nMen, barnet mitt, han ble snart gjenfødt som en gud på egne premisser.\n\nRundt ham danset det himmelske skjerfet—et flammende rødt bånd som tøylet fiendene hans. I sin hånd holdt han spydet med flammespiss, som lyste sterkere enn selve solen. Og rundt håndleddet bar han den gylne Qiankun ringen, et magisk våpen med ubegrenset kraft.\n\nÅ, historien hans er blitt fortalt på tusen forskjellige måter—men lær av den: Ikke alt opprør fører til undergang.\""
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Et kjøretøy med hjul på fire aksler og to forflytningsmodi: Cruise og rask. Middelmådig synsrekkevidde og lav ildkraft kompenseres med fantastisk fart og dynamikk. I tillegg setter skjuleevnen dette kjøretøyet i en rolle som en aktiv speider og gjør at den passer best til effektive flankemanøvre samt å bryte gjennom fiendens linjer."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "W-A-F Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Denne fantasi stilen hyller Nezhas fyrrige ånd"
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "I 1954–1955 ble et antall Panhard EBR pansrede kjøretøy utstyrt med tårn fra AMX 13 75 FL 10 for å forbedre ildkraften. De hadde de samme tårnringene og det krevde ingen endringer i skrogdesignet. De moderniserte pansrede kjøretøyene ble tatt over av den franske hæren."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

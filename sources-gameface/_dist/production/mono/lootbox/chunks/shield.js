@@ -1,8 +1,8 @@
 import { r as e } from "./rolldown-runtime.js";
-import { Ht as a, Vt as s, _ as i, ft as n, g as t } from "./lib.js";
+import { Ht as a, Vt as s, _ as i, ft as t, g as n } from "./lib.js";
 import { r } from "./resources.js";
 a();
-var o = e(n()),
+var o = e(t()),
   l = {
     ENTRY_POINT: {
       icon: { emptyIconBrightness: 0.4, boxesIconBrightness: 0.4 },
@@ -50,29 +50,35 @@ var o = e(n()),
         hasPanelShadow: !0,
       },
     },
+    retroHo: {
+      HOME_VIEW: {
+        hasIdle: !0,
+        hoverZone: { width: "35%", height: "45%", horizontalOffset: "31%", verticalOffset: "33%" },
+      },
+    },
   },
-  g = (e, a) => {
+  h = (e, a) => {
     const s = (e, a) => {
       const i = { ...e };
-      for (const n in i)
+      for (const t in i)
         a &&
-          n in a &&
-          ("object" == typeof i[n] ? (i[n] = s(i[n], a[n] ?? i[n])) : (i[n] = a[n] ?? i[n]));
+          t in a &&
+          ("object" == typeof i[t] ? (i[t] = s(i[t], a[t] ?? i[t])) : (i[t] = a[t] ?? i[t]));
       return i;
     };
     return s(e, a);
   };
-function h(e, a) {
+function g(e, a) {
   const s = c[i(e)],
-    n = s?.COMMON ? g(l.COMMON, s.COMMON) : l.COMMON;
-  if (!a) return n;
-  const t = s ? g(l[a], s[a]) : l[a],
-    r = Object.keys(t).filter((e) => e in n);
+    t = s?.COMMON ? h(l.COMMON, s.COMMON) : l.COMMON;
+  if (!a) return t;
+  const n = s ? h(l[a], s[a]) : l[a],
+    r = Object.keys(n).filter((e) => e in t);
   if (r.length > 0)
     throw new Error(
       `[getConfig] Name conflict in "${e}.${String(a)}": keys [${r.join(", ")}] exist in both componentConfig and commonConfig.`,
     );
-  return { ...t, ...n };
+  return { ...n, ...t };
 }
 var d = {
     base: "Number_cf3a5bc4",
@@ -88,18 +94,18 @@ function u({
   assets: e,
   counts: a,
   size: i = m.small,
-  className: n = "",
+  className: t = "",
   highlight: r = { enabled: !1, color: "", shadow: "" },
 }) {
   const { icons: l, videos: c } = e;
   return (0, o.jsxs)("div", {
-    className: s(d.base, d[`base__size-${i}`], r.enabled && d.base__highlight, n),
+    className: s(d.base, d[`base__size-${i}`], r.enabled && d.base__highlight, t),
     style: { "--guaranteed-highlight-color": r.color, "--guaranteed-highlight-shadow": r.shadow },
     children: [
       r.enabled
         ? (0, o.jsx)("div", {
             className: d.media,
-            children: (0, o.jsx)(t, { loop: !0, autoplay: !0, className: d.glow, src: c.glow }),
+            children: (0, o.jsx)(n, { loop: !0, autoplay: !0, className: d.glow, src: c.glow }),
           })
         : (0, o.jsx)("div", {
             className: d.media,
@@ -111,13 +117,13 @@ function u({
 }
 var b = "Icon_2beee90a",
   _ = (e) => ("number" == typeof e ? `${e}rem` : e);
-function N({ src: e, size: a, className: i }) {
+function f({ src: e, size: a, className: i }) {
   return (0, o.jsx)("div", {
     className: s(b, i),
     style: { backgroundImage: `url(${e})`, ...(a && { width: _(a.width), height: _(a.height) }) },
   });
 }
-var f = "Highlight_c2944c51",
+var N = "Highlight_c2944c51",
   v = "Highlight_base__highlight_68b0083b";
 var w = "Title_1dcff219",
   I = "Title_wrapper_5727057f";
@@ -128,10 +134,10 @@ function O({ children: e, className: a, ...i }) {
     children: (0, o.jsx)("div", { className: I, children: e }),
   });
 }
-((O.Info = ({ size: e, ...a }) => (0, o.jsx)(N, { size: { width: 24, height: 24 }, ...a })),
-  (O.Highlight = function ({ text: e, color: a, highlight: i, className: n }) {
+((O.Info = ({ size: e, ...a }) => (0, o.jsx)(f, { size: { width: 24, height: 24 }, ...a })),
+  (O.Highlight = function ({ text: e, color: a, highlight: i, className: t }) {
     return (0, o.jsx)("div", {
-      className: s(f, i && v, n),
+      className: s(N, i && v, t),
       style: { "--guaranteed-highlight-color": a },
       children: e,
     });
@@ -141,7 +147,7 @@ var M = {
   videos: { guaranteedGlowS: "common.shield.glowS", guaranteedGlowM: "common.shield.glowM" },
 };
 function p({ counts: e, size: a = m.small, eventName: s, className: i }) {
-  const n = (function (e, a) {
+  const t = (function (e, a) {
       const { images: s, videos: i } = r(M, e);
       switch (a) {
         case m.small:
@@ -150,13 +156,13 @@ function p({ counts: e, size: a = m.small, eventName: s, className: i }) {
           return { icons: { default: s.guaranteedIconM }, videos: { glow: i.guaranteedGlowM } };
       }
     })(s, a),
-    { guaranteed: t } = h(s);
+    { guaranteed: n } = g(s);
   return (0, o.jsx)(u, {
     className: i,
-    highlight: { enabled: e <= t.accent, ...t.highlight },
+    highlight: { enabled: e <= n.accent, ...n.highlight },
     counts: e,
     size: a,
-    assets: n,
+    assets: t,
   });
 }
-export { h as a, m as i, O as n, N as r, p as t };
+export { g as a, m as i, O as n, f as r, p as t };

@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Rüzgar ve Ateşli Tekerler"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Rüzgar ve Ateşli Tekerler"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "\"Ah... Nezha. Bu ismi duymuşsundur, değil mi?\n\nÖlümlüler dünyası için fazla vahşi bir çocuktu; göklere karşı geldi ve Doğu Denizi’nin Ejderha Kralı’nı kızdırdı ancak acı bir sonla karşılaştı... ya da öyle görünüyordu.\n\nGörüyorsun ya, evlat, çok geçmeden kendi başına bir tanrı olarak yeniden doğdu.\n\nEtrafında, düşmanlarını bağlayan kıpkırmızı bir kurdele olan Çember Kuşağı dans ediyordu. Elinde ise güneşten bile daha parlak bir şekilde yanan Ateş Uçlu Mızrak vardı. Bileğinde de sınırsız güce sahip bir eser olan altın Qiankun Çemberi vardı.\n\nAh, onun hikâyesi binlerce şekilde anlatıldı ama onun dersine kulak ver: Her isyan yıkıma yol açmaz.\""
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Dört aksa ve Seyir ile Sürat hareket modlarına sahip tekerlekli bir araç. Vasat görüş mesafesi ve düşük ateş gücü inanılmaz hız ve dinamikler ile telafi ediliyor. Ek olarak iyi gizlilik bu aracı aktif gözcü rolüne yerleştiriyor ve kendini en iyi kanattan çevirme ve düşman hatlarının arkasına sarkma konusunda göstermesini sağlıyor."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "RvA Tekerler"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Bu fantezi stil, Nezha'nın ateşli ruhunu yansıtıyor."
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "1954-1955'te bir miktar Panhard ERB zırhlı araç ateş güçlerini artırmak için AMX 13 75 FL 10 kule ile donatılmıştı. Aynı kule çemberine sahiptiler ve gövde tasarımında herhangi bir değişiklik gerektirmiyordu. Modernize edilen zırhlı araçlar Fransız Ordusunda konuşlandırıldı."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Rüzgar ve Ateşli Tekerler"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

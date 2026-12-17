@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "\"Αχ... ο Nezha. Έχετε ακούσει αυτό το όνομα, έτσι δεν είναι;\n\nΈνα παιδί τόσο ατίθασο που δεν χωρούσε στον κόσμο των θνητών, αψήφησε τους ουρανούς και εξόργισε τον Βασιλιά των Δράκων της Ανατολικής Θάλασσας, για να βρει ένα πικρό τέλος... ή έτσι τουλάχιστον φαινόταν.\n\nΣύντομα αναγεννήθηκε όμως ως θεότητα με δική της υπόσταση.\n\nΓύρω του χόρευε η Ουράνια Κορδέλα, μια κατακόκκινη κορδέλα που ακινητοποιούσε τους εχθρούς του. Στο χέρι του κρατούσε το Πύρινο Δόρυ, που έλαμπε πιο δυνατά κι από τον ίδιο τον ήλιο. Και γύρω από τον καρπό του φορούσε τον Χρυσό Κύκλο Qiankun, ένα τεχνούργημα απεριόριστης δύναμης.\n\nΗ ιστορία του έχει ειπωθεί με χίλιους διαφορετικούς τρόπους... Μα να θυμάστε το δίδαγμά του: δεν οδηγεί κάθε εξέγερση στην καταστροφή.\""
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Ένα τροχήλατο όχημα με 4 άξονες τροχών και 2 φάσεις κίνησης: Πορείας και Ταχύτητας. Το σχετικά μέτριο εύρος ορατότητας και η μικρή δύναμη πυρός αντισταθμίζονται από την πολύ μεγάλη ταχύτητα και ευκινησία. Οι καλοί συντελεστές κάλυψης το καθιστούν πολύ καλό ανιχνευτή εν κινήσει και του δίνουν τη δυνατότητα να κινείται χωρίς να εντοπίζεται."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "W-A-F Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Αυτή η φανταστική τεχνοτροπία τιμά το φλογερό πνεύμα του Nezha."
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "Την περίοδο 1954–1955, ένας αριθμός τεθωρακισμένων οχημάτων Panhard EBR εξοπλίστηκε με πυργίσκους AMX 13 75 FL 10 για να αυξηθεί η δύναμη πυρός τους. Διέθεταν τον ίδιο δακτύλιο πυργίσκου και έτσι δεν χρειάστηκε να γίνουν μετατροπές στο σκάφος των οχημάτων. Τα εκσυγχρονισμένα αυτά τεθωρακισμένα οχήματα μπήκαν στην υπηρεσία του Γαλλικού Στρατού."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

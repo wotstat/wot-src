@@ -265,6 +265,9 @@ msgstr "Боен пропуск"
 msgid "chapter/fullName/10021"
 msgstr "Кармен де Бизонте"
 
+msgid "chapter/fullName/10071"
+msgstr "Коледен заговор"
+
 msgid "chapter/fullName/1114"
 msgstr "Кармен де Бизонте"
 
@@ -282,6 +285,9 @@ msgstr "Стоик"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "КАРМЕН ДЕ БИЗОНТЕ"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "КОЛЕДЕН ЗАГОВОР"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "КАРМЕН ДЕ БИЗОНТЕ"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Купи подобрен пропуск"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Чрез закупуването на Подобрен пропуск вие незабавно ще получите Премиум машина с уникален триизмерен стил и всички подобрени награди."
+msgstr "Купувайки Подобрения пропуск, вие незабавно получавате друг уникален член на екипажа и всички награди за Подобрения пропуск."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Други награди: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "БОЕН ПРОПУСК СЕЗОН %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "БОЕН ПРОПУСК"
+msgstr "БОЕН ПРОПУСК: КОЛЕДЕН ЗАГОВОР"
 
 msgid "navigation/intro"
 msgstr "БОЕН ПРОПУСК СЕЗОН %(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "БОЕН ПРОПУСК ЕЛИТНА ВЕРИГА"
 
 msgid "navigation/progression"
-msgstr "ГЛАВА НА БОЕН ПРОПУСК"
+msgstr "БОЕН ПРОПУСК: КОЛЕДЕН ЗАГОВОР"
 
 msgid "navigation/tankmenScreen"
 msgstr "УНИКАЛНИ ЧЛЕНОВЕ НА ЕКИПАЖА"
@@ -1114,11 +1120,17 @@ msgstr "БОЕН ПРОПУСК: ГЛАВА %(chapter)s, ЕТАП %(level)s"
 msgid "season/fullName/1002"
 msgstr "Кармен де Бизонте"
 
+msgid "season/fullName/1007"
+msgstr "Коледен заговор"
+
 msgid "season/fullName/21"
 msgstr "Заземен"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "КАРМЕН ДЕ БИЗОНТЕ"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "КОЛЕДЕН ЗАГОВОР"
 
 msgid "season/fullNameUppercased/21"
 msgstr "ЗАЗЕМЕН"

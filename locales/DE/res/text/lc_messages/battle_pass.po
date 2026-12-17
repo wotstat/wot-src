@@ -265,6 +265,9 @@ msgstr "Battle Pass"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Weihnachtsverschwörung"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Stoiker"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "WEIHNACHTSVERSCHWÖRUNG"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Verbesserten Pass kaufen"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Wenn Sie den verbesserten Pass kaufen, erhalten Sie sofort Zugang zu einem Premiumfahrzeug mit einzigartigem 3D-Stil und allen Belohnungen für den verbesserten Pass."
+msgstr "Wenn Sie den verbesserten Pass kaufen, erhalten Sie sofort ein weiteres einzigartiges Besatzungsmitglied und alle Belohnungen des verbesserten Passes."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Andere Belohnungen: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "SAISON %(seasonNum)s DES BATTLE PASS"
 
 msgid "navigation/holidayFinal"
-msgstr "BATTLE PASS"
+msgstr "BATTLE PASS: WEIHNACHTSVERSCHWÖRUNG"
 
 msgid "navigation/intro"
 msgstr "SAISON %(seasonNum)s DES BATTLE PASS"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "ELITESTUFEN DES BATTLE PASS"
 
 msgid "navigation/progression"
-msgstr "KAPITEL DES BATTLE PASS"
+msgstr "BATTLE PASS: WEIHNACHTSVERSCHWÖRUNG"
 
 msgid "navigation/tankmenScreen"
 msgstr "EINZIGARTIGE BESATZUNGSMITGLIEDER"
@@ -1114,11 +1120,17 @@ msgstr "BATTLE PASS: KAPITEL „%(chapter)s“, STUFE %(level)s"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Weihnachtsverschwörung"
+
 msgid "season/fullName/21"
 msgstr "Festgesetzt"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "WEIHNACHTSVERSCHWÖRUNG"
 
 msgid "season/fullNameUppercased/21"
 msgstr "FESTGESETZT"

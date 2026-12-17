@@ -4,10 +4,10 @@ package
    import flash.system.Security;
    
    [ExcludeClass]
-   public class _3e07b5c7a8917ed7ddc3ce33b4240846f0f0470cf054379faeb2a492feb7c74b_flash_display_Sprite extends Sprite
+   public class _0f593fad35985ad14a2387548d16c61a4e16b310b52de62481491c1b1294e13d_flash_display_Sprite extends Sprite
    {
       
-      public function _3e07b5c7a8917ed7ddc3ce33b4240846f0f0470cf054379faeb2a492feb7c74b_flash_display_Sprite()
+      public function _0f593fad35985ad14a2387548d16c61a4e16b310b52de62481491c1b1294e13d_flash_display_Sprite()
       {
          super();
       }

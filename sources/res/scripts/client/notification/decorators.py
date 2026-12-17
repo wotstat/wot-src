@@ -1233,6 +1233,9 @@ class LootBoxSystemDecorator(MessageDecorator):
     def getSavedData(self):
         return self._entity.get(b'savedData', {})
 
+    def getType(self):
+        return NOTIFICATION_TYPE.LOOTBOX_SYSTEM_START
+
     def _getEvents(self):
         return (
          (
@@ -1255,7 +1258,8 @@ class LootBoxSystemDecorator(MessageDecorator):
         if self._entity is None:
             return
         else:
-            self._entity[b'buttonsStates'] = {b'submit': (NOTIFICATION_BUTTON_STATE.DEFAULT if self.__lootBoxes.isAvailable else NOTIFICATION_BUTTON_STATE.VISIBLE)}
+            eventName = self.getSavedData().get(b'eventName')
+            self._entity[b'buttonsStates'] = {b'submit': (NOTIFICATION_BUTTON_STATE.DEFAULT if self.__lootBoxes.isAvailable(eventName) else NOTIFICATION_BUTTON_STATE.VISIBLE)}
             return
 
     def __update(self, *_):

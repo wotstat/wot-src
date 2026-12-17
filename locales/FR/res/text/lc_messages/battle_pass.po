@@ -265,6 +265,9 @@ msgstr "Passe de combat"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Conspiration de Noël"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Stoïque"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "CONSPIRATION DE NOËL"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Acheter le Passe amélioré"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "En achetant le Passe amélioré, vous recevrez immédiatement un véhicule premium avec un style 3D unique et toutes les Récompenses du Passe amélioré."
+msgstr "En achetant le Passe amélioré, vous recevrez immédiatement un autre membre d'équipage unique, ainsi que toutes les récompenses du Passe amélioré."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Autres récompenses : %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "PASSE DE COMBAT SAISON %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "PASSE DE COMBAT"
+msgstr "PASSE DE COMBAT : CONSPIRATION DE NOËL"
 
 msgid "navigation/intro"
 msgstr "PASSE DE COMBAT SAISON %(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "CIRCUIT D'ÉLITE DU PASSE DE COMBAT"
 
 msgid "navigation/progression"
-msgstr "CHAPITRE DU PASSE DE COMBAT"
+msgstr "PASSE DE COMBAT : CONSPIRATION DE NOËL"
 
 msgid "navigation/tankmenScreen"
 msgstr "MEMBRES D'ÉQUIPAGE UNIQUES"
@@ -1114,11 +1120,17 @@ msgstr "PASSE DE COMBAT : CHAPITRE %(chapter)s, ÉTAPE %(level)s"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Conspiration de Noël"
+
 msgid "season/fullName/21"
 msgstr "Consigné"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "CONSPIRATION DE NOËL"
 
 msgid "season/fullNameUppercased/21"
 msgstr "CONSIGNÉ"

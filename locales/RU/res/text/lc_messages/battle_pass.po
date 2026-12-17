@@ -265,6 +265,9 @@ msgstr "Боевой пропуск"
 msgid "chapter/fullName/10021"
 msgstr "Песнь о зубре"
 
+msgid "chapter/fullName/10071"
+msgstr "Рождественский заговор"
+
 msgid "chapter/fullName/1114"
 msgstr "Песнь о зубре"
 
@@ -282,6 +285,9 @@ msgstr "Стоик"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "ПЕСНЬ О ЗУБРЕ"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "РОЖДЕСТВЕНСКИЙ ЗАГОВОР"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "ПЕСНЬ О ЗУБРЕ"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Купить Улучшенный пропуск"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Купив Улучшенный пропуск, вы мгновенно получите премиум танк с уникальным 3D-стилем и все награды из улучшенной линейки."
+msgstr "Купив Улучшенный пропуск, вы мгновенно получите второго члена экипажа, а также все награды из улучшенной линейки."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Ещё наград: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "БОЕВОЙ ПРОПУСК, СЕЗОН %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "БОЕВОЙ ПРОПУСК"
+msgstr "БОЕВОЙ ПРОПУСК: РОЖДЕСТВЕНСКИЙ ЗАГОВОР"
 
 msgid "navigation/intro"
 msgstr "БОЕВОЙ ПРОПУСК, СЕЗОН %(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "БОЕВОЙ ПРОПУСК, ТРОПА ПРЕСТИЖА"
 
 msgid "navigation/progression"
-msgstr "ГЛАВА БОЕВОГО ПРОПУСКА"
+msgstr "БОЕВОЙ ПРОПУСК: РОЖДЕСТВЕНСКИЙ ЗАГОВОР"
 
 msgid "navigation/tankmenScreen"
 msgstr "УНИКАЛЬНЫЕ ЧЛЕНЫ ЭКИПАЖА"
@@ -1114,11 +1120,17 @@ msgstr "БОЕВОЙ ПРОПУСК. ГЛАВА «%(chapter)s», ЭТАП %(leve
 msgid "season/fullName/1002"
 msgstr "Песнь о зубре"
 
+msgid "season/fullName/1007"
+msgstr "Рождественский заговор"
+
 msgid "season/fullName/21"
 msgstr "Отстранённые"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "ПЕСНЬ О ЗУБРЕ"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "РОЖДЕСТВЕНСКИЙ ЗАГОВОР"
 
 msgid "season/fullNameUppercased/21"
 msgstr "ОТСТРАНЁННЫЕ"

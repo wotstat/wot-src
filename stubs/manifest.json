@@ -2,8 +2,8 @@
   "binaries": [
     {
       "path": "win64/WorldOfTanks.exe",
-      "sha256": "19719934fe1a737ce6dca8a88f5f9dac3bb15cc899fa900f1683d1310a0fdcaf",
-      "size": 82254504
+      "sha256": "b7a9768513180087ef7b72efa6eb1202d98bde164359b66f776f0d8e9fc18fd5",
+      "size": 82260136
     },
     {
       "path": "win64/python27.dll",
@@ -771,7 +771,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x32b3d35",
+            "registration_rva": "0x32b5115",
             "required_parameters": 0,
             "return_type": "float",
             "scopes": []
@@ -1443,7 +1443,7 @@
             "descriptor": "() -> bool",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22a85ba",
+            "registration_rva": "0x22a85ca",
             "required_parameters": null,
             "return_type": "bool",
             "scopes": []
@@ -1558,7 +1558,7 @@
               "Any",
               "Any"
             ],
-            "registration_rva": "0x32ca4ca",
+            "registration_rva": "0x32cb8aa",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -2953,7 +2953,7 @@
               "GameObject",
               "int"
             ],
-            "registration_rva": "0x22e22fa",
+            "registration_rva": "0x22e230a",
             "required_parameters": null,
             "return_type": "Any",
             "scopes": []
@@ -2970,7 +2970,7 @@
             "parameter_types": [
               "GameObject"
             ],
-            "registration_rva": "0x22e231a",
+            "registration_rva": "0x22e232a",
             "required_parameters": null,
             "return_type": "Any",
             "scopes": []
@@ -2987,7 +2987,7 @@
               "GameObject",
               "int"
             ],
-            "registration_rva": "0x22e231a",
+            "registration_rva": "0x22e232a",
             "required_parameters": 1,
             "return_type": "Any",
             "scopes": []
@@ -4151,7 +4151,7 @@
             "descriptor": "() -> None",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x32ca4ea",
+            "registration_rva": "0x32cb8ca",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -4170,7 +4170,7 @@
               "Any",
               "Any"
             ],
-            "registration_rva": "0x32ca4ea",
+            "registration_rva": "0x32cb8ca",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -5040,7 +5040,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x2dafbfb",
+            "registration_rva": "0x2db05cb",
             "required_parameters": 0,
             "return_type": "Math.Vector4",
             "scopes": []
@@ -5151,7 +5151,7 @@
               "Any",
               "Math.Vector4"
             ],
-            "registration_rva": "0x2dafbfb",
+            "registration_rva": "0x2db05cb",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -10931,7 +10931,7 @@
               "Any",
               "int"
             ],
-            "registration_rva": "0x329e47f",
+            "registration_rva": "0x329f71f",
             "required_parameters": 1,
             "return_type": "None",
             "scopes": []
@@ -11092,7 +11092,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x32a61d0",
+            "registration_rva": "0x32a75b0",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11105,7 +11105,7 @@
             "descriptor": "() -> None",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x32a61ee",
+            "registration_rva": "0x32a75ce",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11120,7 +11120,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x32a61ee",
+            "registration_rva": "0x32a75ce",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11139,7 +11139,7 @@
               "int",
               "bool"
             ],
-            "registration_rva": "0x2f18fd9",
+            "registration_rva": "0x2f199a9",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11158,7 +11158,7 @@
               "int",
               "bool"
             ],
-            "registration_rva": "0x2f1906f",
+            "registration_rva": "0x2f19a3f",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11181,7 +11181,7 @@
               "bool",
               "bool"
             ],
-            "registration_rva": "0x2f1906f",
+            "registration_rva": "0x2f19a3f",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11209,7 +11209,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x1fa4fab",
+            "registration_rva": "0x1fa4fbb",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11258,7 +11258,7 @@
               "Any",
               "KeyEvent"
             ],
-            "registration_rva": "0x329ebd3",
+            "registration_rva": "0x329fe73",
             "required_parameters": 1,
             "return_type": "bool",
             "scopes": []
@@ -11320,7 +11320,7 @@
               "Any",
               "MouseEvent"
             ],
-            "registration_rva": "0x329ebff",
+            "registration_rva": "0x329fe9f",
             "required_parameters": 1,
             "return_type": "bool",
             "scopes": []
@@ -11352,7 +11352,7 @@
             "descriptor": "() -> %",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x3276e32",
+            "registration_rva": "0x3277802",
             "required_parameters": null,
             "return_type": "Any",
             "scopes": []
@@ -11365,7 +11365,7 @@
             "descriptor": "() -> %",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x32a622a",
+            "registration_rva": "0x32a760a",
             "required_parameters": null,
             "return_type": "Any",
             "scopes": []
@@ -11378,7 +11378,7 @@
             "descriptor": "() -> %",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x32a62a2",
+            "registration_rva": "0x32a7682",
             "required_parameters": null,
             "return_type": "Any",
             "scopes": []
@@ -11397,7 +11397,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f18ff7",
+            "registration_rva": "0x2f199c7",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11416,7 +11416,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f18ff7",
+            "registration_rva": "0x2f199c7",
             "required_parameters": 2,
             "return_type": "None",
             "scopes": []
@@ -11439,7 +11439,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f18ff7",
+            "registration_rva": "0x2f199c7",
             "required_parameters": 2,
             "return_type": "None",
             "scopes": []
@@ -11458,7 +11458,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f19015",
+            "registration_rva": "0x2f199e5",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11477,7 +11477,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f19015",
+            "registration_rva": "0x2f199e5",
             "required_parameters": 2,
             "return_type": "None",
             "scopes": []
@@ -11500,7 +11500,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f19015",
+            "registration_rva": "0x2f199e5",
             "required_parameters": 2,
             "return_type": "None",
             "scopes": []
@@ -11523,7 +11523,7 @@
               "float",
               "float"
             ],
-            "registration_rva": "0x2f19102",
+            "registration_rva": "0x2f19ad2",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11546,7 +11546,7 @@
               "float",
               "float"
             ],
-            "registration_rva": "0x2f19102",
+            "registration_rva": "0x2f19ad2",
             "required_parameters": 4,
             "return_type": "None",
             "scopes": []
@@ -11565,7 +11565,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f18f9d",
+            "registration_rva": "0x2f1996d",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11584,7 +11584,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f18f9d",
+            "registration_rva": "0x2f1996d",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11603,7 +11603,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f19051",
+            "registration_rva": "0x2f19a21",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11626,7 +11626,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f19051",
+            "registration_rva": "0x2f19a21",
             "required_parameters": 2,
             "return_type": "None",
             "scopes": []
@@ -11645,7 +11645,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f18f7f",
+            "registration_rva": "0x2f1994f",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11664,7 +11664,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f19123",
+            "registration_rva": "0x2f19af3",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11687,7 +11687,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f19123",
+            "registration_rva": "0x2f19af3",
             "required_parameters": 2,
             "return_type": "None",
             "scopes": []
@@ -11706,7 +11706,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f18fbb",
+            "registration_rva": "0x2f1998b",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11725,7 +11725,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f18fbb",
+            "registration_rva": "0x2f1998b",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11748,7 +11748,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f18fbb",
+            "registration_rva": "0x2f1998b",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11773,7 +11773,7 @@
               "float",
               "float"
             ],
-            "registration_rva": "0x2f190ab",
+            "registration_rva": "0x2f19a7b",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11792,7 +11792,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f1908d",
+            "registration_rva": "0x2f19a5d",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11815,7 +11815,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f1908d",
+            "registration_rva": "0x2f19a5d",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11834,7 +11834,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f19033",
+            "registration_rva": "0x2f19a03",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11853,7 +11853,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f19033",
+            "registration_rva": "0x2f19a03",
             "required_parameters": 2,
             "return_type": "None",
             "scopes": []
@@ -11876,7 +11876,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f19033",
+            "registration_rva": "0x2f19a03",
             "required_parameters": 2,
             "return_type": "None",
             "scopes": []
@@ -11901,7 +11901,7 @@
               "float",
               "float"
             ],
-            "registration_rva": "0x2f190e7",
+            "registration_rva": "0x2f19ab7",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11920,7 +11920,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f190c9",
+            "registration_rva": "0x2f19a99",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -11943,7 +11943,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x2f190c9",
+            "registration_rva": "0x2f19a99",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -12516,7 +12516,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x2d947cc",
+            "registration_rva": "0x2d9519c",
             "required_parameters": 0,
             "return_type": "Any",
             "scopes": []
@@ -12531,7 +12531,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x2d947cc",
+            "registration_rva": "0x2d9519c",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -12548,7 +12548,7 @@
               "Any",
               "Any"
             ],
-            "registration_rva": "0x2d947cc",
+            "registration_rva": "0x2d9519c",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -12565,7 +12565,7 @@
             "parameter_types": [
               "list[tuple[float, Any]]"
             ],
-            "registration_rva": "0x2d95201",
+            "registration_rva": "0x2d95bd1",
             "required_parameters": 0,
             "return_type": "Any",
             "scopes": []
@@ -12582,7 +12582,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x2d95399",
+            "registration_rva": "0x2d95d69",
             "required_parameters": null,
             "return_type": "list[tuple[float, Any]]",
             "scopes": []
@@ -12599,7 +12599,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x2d94661",
+            "registration_rva": "0x2d95031",
             "required_parameters": 0,
             "return_type": "Math.Vector3",
             "scopes": []
@@ -12614,7 +12614,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x2d94661",
+            "registration_rva": "0x2d95031",
             "required_parameters": 0,
             "return_type": "bool",
             "scopes": []
@@ -12633,7 +12633,7 @@
               "Any",
               "Math.Vector3"
             ],
-            "registration_rva": "0x22baaed",
+            "registration_rva": "0x22baafd",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -12660,7 +12660,7 @@
               "Math.Vector3",
               "float"
             ],
-            "registration_rva": "0x22bb02d",
+            "registration_rva": "0x22bb03d",
             "required_parameters": 1,
             "return_type": "None",
             "scopes": []
@@ -12686,7 +12686,7 @@
               "Any",
               "Any"
             ],
-            "registration_rva": "0x22bac06",
+            "registration_rva": "0x22bac16",
             "required_parameters": 1,
             "return_type": "None",
             "scopes": []
@@ -12711,7 +12711,7 @@
               "float",
               "float"
             ],
-            "registration_rva": "0x22badeb",
+            "registration_rva": "0x22badfb",
             "required_parameters": 1,
             "return_type": "None",
             "scopes": []
@@ -12728,7 +12728,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x2d849b7",
+            "registration_rva": "0x2d85277",
             "required_parameters": 0,
             "return_type": "bool",
             "scopes": []
@@ -12745,7 +12745,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x2d84a39",
+            "registration_rva": "0x2d852f9",
             "required_parameters": 0,
             "return_type": "bool",
             "scopes": []
@@ -12762,7 +12762,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x2d84abb",
+            "registration_rva": "0x2d8537b",
             "required_parameters": 0,
             "return_type": "bool",
             "scopes": []
@@ -12779,7 +12779,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x2daf8bd",
+            "registration_rva": "0x2db028d",
             "required_parameters": 0,
             "return_type": "Any",
             "scopes": []
@@ -12798,7 +12798,7 @@
               "Any",
               "Math.Vector4"
             ],
-            "registration_rva": "0x2daf565",
+            "registration_rva": "0x2daff35",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -12815,7 +12815,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x2db05f5",
+            "registration_rva": "0x2db0fc5",
             "required_parameters": 0,
             "return_type": "Any",
             "scopes": []
@@ -12832,7 +12832,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x2dafa65",
+            "registration_rva": "0x2db0435",
             "required_parameters": 0,
             "return_type": "list[tuple[float, Any]]",
             "scopes": []
@@ -12849,7 +12849,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x2dafc74",
+            "registration_rva": "0x2db0644",
             "required_parameters": null,
             "return_type": "Math.Vector4",
             "scopes": []
@@ -13070,7 +13070,7 @@
               "Math.Matrix",
               "Math.Vector3"
             ],
-            "registration_rva": "0x2d64dad",
+            "registration_rva": "0x2d64dbd",
             "required_parameters": null,
             "return_type": "float",
             "scopes": []
@@ -13091,7 +13091,7 @@
               "float",
               "float | None"
             ],
-            "registration_rva": "0x2d64b88",
+            "registration_rva": "0x2d64b98",
             "required_parameters": null,
             "return_type": "Math.Vector2",
             "scopes": []
@@ -13112,7 +13112,7 @@
               "Math.Vector3",
               "Math.Vector3"
             ],
-            "registration_rva": "0x2d64a8b",
+            "registration_rva": "0x2d64a9b",
             "required_parameters": null,
             "return_type": "Math.Vector3",
             "scopes": []
@@ -13133,7 +13133,7 @@
               "float",
               "float | None"
             ],
-            "registration_rva": "0x2d64c77",
+            "registration_rva": "0x2d64c87",
             "required_parameters": null,
             "return_type": "Math.Vector3",
             "scopes": []
@@ -13154,7 +13154,7 @@
               "float",
               "float | None"
             ],
-            "registration_rva": "0x2d64d66",
+            "registration_rva": "0x2d64d76",
             "required_parameters": null,
             "return_type": "Math.Vector4",
             "scopes": []
@@ -13167,7 +13167,7 @@
             "descriptor": "() -> Matrix",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x2d649d8",
+            "registration_rva": "0x2d649e8",
             "required_parameters": null,
             "return_type": "Math.Matrix",
             "scopes": []
@@ -13180,7 +13180,7 @@
             "descriptor": "() -> Matrix",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x2d64a35",
+            "registration_rva": "0x2d64a45",
             "required_parameters": null,
             "return_type": "Math.Matrix",
             "scopes": []
@@ -13195,7 +13195,7 @@
             "parameter_types": [
               "Math.Vector3"
             ],
-            "registration_rva": "0x2d64a35",
+            "registration_rva": "0x2d64a45",
             "required_parameters": null,
             "return_type": "Math.Matrix",
             "scopes": []
@@ -13208,7 +13208,7 @@
             "descriptor": "() -> Matrix",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x2d649f5",
+            "registration_rva": "0x2d64a05",
             "required_parameters": null,
             "return_type": "Math.Matrix",
             "scopes": []
@@ -13223,7 +13223,7 @@
             "parameter_types": [
               "Math.Vector3"
             ],
-            "registration_rva": "0x2d649f5",
+            "registration_rva": "0x2d64a05",
             "required_parameters": null,
             "return_type": "Math.Matrix",
             "scopes": []
@@ -13236,7 +13236,7 @@
             "descriptor": "() -> Matrix",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x2d64a55",
+            "registration_rva": "0x2d64a65",
             "required_parameters": null,
             "return_type": "Math.Matrix",
             "scopes": []
@@ -13251,7 +13251,7 @@
             "parameter_types": [
               "Math.Vector3"
             ],
-            "registration_rva": "0x2d64a55",
+            "registration_rva": "0x2d64a65",
             "required_parameters": null,
             "return_type": "Math.Matrix",
             "scopes": []
@@ -13270,7 +13270,7 @@
               "Math.Vector3",
               "Math.Vector3"
             ],
-            "registration_rva": "0x2d64a55",
+            "registration_rva": "0x2d64a65",
             "required_parameters": null,
             "return_type": "Math.Matrix",
             "scopes": []
@@ -13283,7 +13283,7 @@
             "descriptor": "() -> Matrix",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x2d64a15",
+            "registration_rva": "0x2d64a25",
             "required_parameters": null,
             "return_type": "Math.Matrix",
             "scopes": []
@@ -13298,7 +13298,7 @@
             "parameter_types": [
               "Math.Vector3"
             ],
-            "registration_rva": "0x2d64a15",
+            "registration_rva": "0x2d64a25",
             "required_parameters": null,
             "return_type": "Math.Matrix",
             "scopes": []
@@ -13311,7 +13311,7 @@
             "descriptor": "() -> Matrix",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x2d64a6b",
+            "registration_rva": "0x2d64a7b",
             "required_parameters": null,
             "return_type": "Math.Matrix",
             "scopes": []
@@ -13326,7 +13326,7 @@
             "parameter_types": [
               "Math.Vector3"
             ],
-            "registration_rva": "0x2d64a6b",
+            "registration_rva": "0x2d64a7b",
             "required_parameters": null,
             "return_type": "Math.Matrix",
             "scopes": []
@@ -13345,7 +13345,7 @@
               "Math.Vector3",
               "Math.Vector3"
             ],
-            "registration_rva": "0x2d64a6b",
+            "registration_rva": "0x2d64a7b",
             "required_parameters": 2,
             "return_type": "Math.Matrix",
             "scopes": []
@@ -13362,7 +13362,7 @@
             "parameter_types": [
               "int"
             ],
-            "registration_rva": "0x2db095d",
+            "registration_rva": "0x2db132d",
             "required_parameters": null,
             "return_type": "Any",
             "scopes": []
@@ -13383,7 +13383,7 @@
               "Math.Vector2",
               "Math.Vector3"
             ],
-            "registration_rva": "0x2d64dc3",
+            "registration_rva": "0x2d64dd3",
             "required_parameters": 1,
             "return_type": "int",
             "scopes": []
@@ -13402,7 +13402,7 @@
               "Math.Vector3",
               "Math.Vector3"
             ],
-            "registration_rva": "0x2d64aab",
+            "registration_rva": "0x2d64abb",
             "required_parameters": null,
             "return_type": "Math.Vector3",
             "scopes": []
@@ -13421,7 +13421,7 @@
               "Math.Vector3",
               "Math.Vector3"
             ],
-            "registration_rva": "0x2d64aab",
+            "registration_rva": "0x2d64abb",
             "required_parameters": 2,
             "return_type": "Math.Vector3",
             "scopes": []
@@ -13895,7 +13895,7 @@
             "descriptor": "() -> Optional[int]",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22e17a8",
+            "registration_rva": "0x22e17b8",
             "required_parameters": null,
             "return_type": "int | None",
             "scopes": []
@@ -13908,7 +13908,7 @@
             "descriptor": "() -> bool",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22e174a",
+            "registration_rva": "0x22e175a",
             "required_parameters": null,
             "return_type": "bool",
             "scopes": []
@@ -13921,7 +13921,7 @@
             "descriptor": "() -> bool",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22e1776",
+            "registration_rva": "0x22e1786",
             "required_parameters": null,
             "return_type": "bool",
             "scopes": []
@@ -15001,21 +15001,21 @@
           "confidence": "exact-native-enum",
           "member": "DISTANCE_TO_CANNON",
           "owner": "RTPCSourceType",
-          "registration_rva": "0x22bed9e",
+          "registration_rva": "0x22bedae",
           "value": 4
         },
         "REMAINING_AMMO_CLIP_PERCENT": {
           "confidence": "exact-native-enum",
           "member": "REMAINING_AMMO_CLIP_PERCENT",
           "owner": "RTPCSourceType",
-          "registration_rva": "0x22bed86",
+          "registration_rva": "0x22bed96",
           "value": 3
         },
         "VALUE": {
           "confidence": "exact-native-enum",
           "member": "VALUE",
           "owner": "RTPCSourceType",
-          "registration_rva": "0x22bed6e",
+          "registration_rva": "0x22bed7e",
           "value": 0
         }
       },
@@ -15036,20 +15036,20 @@
             "confidence": "exact-native-enum",
             "members": {
               "DISTANCE_TO_CANNON": {
-                "registration_rva": "0x22bed9e",
+                "registration_rva": "0x22bedae",
                 "value": 4
               },
               "REMAINING_AMMO_CLIP_PERCENT": {
-                "registration_rva": "0x22bed86",
+                "registration_rva": "0x22bed96",
                 "value": 3
               },
               "VALUE": {
-                "registration_rva": "0x22bed6e",
+                "registration_rva": "0x22bed7e",
                 "value": 0
               }
             },
             "module": "Sound",
-            "registration_rva": "0x22bed54"
+            "registration_rva": "0x22bed64"
           },
           "methods": {}
         }
@@ -15062,7 +15062,7 @@
             "descriptor": "() -> unicode",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22c654a",
+            "registration_rva": "0x22c655a",
             "required_parameters": null,
             "return_type": "str",
             "scopes": []
@@ -15075,7 +15075,7 @@
             "descriptor": "() -> unicode",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22c652a",
+            "registration_rva": "0x22c653a",
             "required_parameters": null,
             "return_type": "str",
             "scopes": []
@@ -15088,7 +15088,7 @@
             "descriptor": "() -> None",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22c64ea",
+            "registration_rva": "0x22c64fa",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -15101,7 +15101,7 @@
             "descriptor": "() -> None",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22c656a",
+            "registration_rva": "0x22c657a",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -15116,7 +15116,7 @@
             "parameter_types": [
               "bool"
             ],
-            "registration_rva": "0x22c656a",
+            "registration_rva": "0x22c657a",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -15129,7 +15129,7 @@
             "descriptor": "() -> None",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22c650a",
+            "registration_rva": "0x22c651a",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -15144,7 +15144,7 @@
             "parameter_types": [
               "str"
             ],
-            "registration_rva": "0x22c650a",
+            "registration_rva": "0x22c651a",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -15389,28 +15389,28 @@
           "confidence": "exact-native-enum",
           "member": "SAWTOOTH",
           "owner": "Waveform",
-          "registration_rva": "0x2db015c",
+          "registration_rva": "0x2db0b2c",
           "value": 3
         },
         "SINE": {
           "confidence": "exact-native-enum",
           "member": "SINE",
           "owner": "Waveform",
-          "registration_rva": "0x2db0144",
+          "registration_rva": "0x2db0b14",
           "value": 2
         },
         "SQUARE": {
           "confidence": "exact-native-enum",
           "member": "SQUARE",
           "owner": "Waveform",
-          "registration_rva": "0x2db0114",
+          "registration_rva": "0x2db0ae4",
           "value": 0
         },
         "TRIANGLE": {
           "confidence": "exact-native-enum",
           "member": "TRIANGLE",
           "owner": "Waveform",
-          "registration_rva": "0x2db012c",
+          "registration_rva": "0x2db0afc",
           "value": 1
         }
       },
@@ -15428,24 +15428,24 @@
             "confidence": "exact-native-enum",
             "members": {
               "SAWTOOTH": {
-                "registration_rva": "0x2db015c",
+                "registration_rva": "0x2db0b2c",
                 "value": 3
               },
               "SINE": {
-                "registration_rva": "0x2db0144",
+                "registration_rva": "0x2db0b14",
                 "value": 2
               },
               "SQUARE": {
-                "registration_rva": "0x2db0114",
+                "registration_rva": "0x2db0ae4",
                 "value": 0
               },
               "TRIANGLE": {
-                "registration_rva": "0x2db012c",
+                "registration_rva": "0x2db0afc",
                 "value": 1
               }
             },
             "module": "Vector4MatrixAdaptor",
-            "registration_rva": "0x2db00f9"
+            "registration_rva": "0x2db0ac9"
           },
           "methods": {}
         }
@@ -15458,49 +15458,49 @@
           "confidence": "exact-native-enum",
           "member": "STYLE_LOOKAT",
           "owner": "Style",
-          "registration_rva": "0x2db03ae",
+          "registration_rva": "0x2db0d7e",
           "value": 5
         },
         "STYLE_LOOKAT_SCALEZ": {
           "confidence": "exact-native-enum",
           "member": "STYLE_LOOKAT_SCALEZ",
           "owner": "Style",
-          "registration_rva": "0x2db03c6",
+          "registration_rva": "0x2db0d96",
           "value": 6
         },
         "STYLE_XYZ_SCALE": {
           "confidence": "exact-native-enum",
           "member": "STYLE_XYZ_SCALE",
           "owner": "Style",
-          "registration_rva": "0x2db0336",
+          "registration_rva": "0x2db0d06",
           "value": 0
         },
         "STYLE_XY_SCALE": {
           "confidence": "exact-native-enum",
           "member": "STYLE_XY_SCALE",
           "owner": "Style",
-          "registration_rva": "0x2db034e",
+          "registration_rva": "0x2db0d1e",
           "value": 1
         },
         "STYLE_X_ROTATE": {
           "confidence": "exact-native-enum",
           "member": "STYLE_X_ROTATE",
           "owner": "Style",
-          "registration_rva": "0x2db0366",
+          "registration_rva": "0x2db0d36",
           "value": 2
         },
         "STYLE_Y_ROTATE": {
           "confidence": "exact-native-enum",
           "member": "STYLE_Y_ROTATE",
           "owner": "Style",
-          "registration_rva": "0x2db037e",
+          "registration_rva": "0x2db0d4e",
           "value": 3
         },
         "STYLE_Z_ROTATE": {
           "confidence": "exact-native-enum",
           "member": "STYLE_Z_ROTATE",
           "owner": "Style",
-          "registration_rva": "0x2db0396",
+          "registration_rva": "0x2db0d66",
           "value": 4
         }
       },
@@ -15521,36 +15521,36 @@
             "confidence": "exact-native-enum",
             "members": {
               "STYLE_LOOKAT": {
-                "registration_rva": "0x2db03ae",
+                "registration_rva": "0x2db0d7e",
                 "value": 5
               },
               "STYLE_LOOKAT_SCALEZ": {
-                "registration_rva": "0x2db03c6",
+                "registration_rva": "0x2db0d96",
                 "value": 6
               },
               "STYLE_XYZ_SCALE": {
-                "registration_rva": "0x2db0336",
+                "registration_rva": "0x2db0d06",
                 "value": 0
               },
               "STYLE_XY_SCALE": {
-                "registration_rva": "0x2db034e",
+                "registration_rva": "0x2db0d1e",
                 "value": 1
               },
               "STYLE_X_ROTATE": {
-                "registration_rva": "0x2db0366",
+                "registration_rva": "0x2db0d36",
                 "value": 2
               },
               "STYLE_Y_ROTATE": {
-                "registration_rva": "0x2db037e",
+                "registration_rva": "0x2db0d4e",
                 "value": 3
               },
               "STYLE_Z_ROTATE": {
-                "registration_rva": "0x2db0396",
+                "registration_rva": "0x2db0d66",
                 "value": 4
               }
             },
             "module": "Vector4Swizzle",
-            "registration_rva": "0x2db031b"
+            "registration_rva": "0x2db0ceb"
           },
           "methods": {}
         }
@@ -15840,7 +15840,7 @@
             "descriptor": "() -> int",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc67f",
+            "registration_rva": "0x22fc68f",
             "required_parameters": null,
             "return_type": "int",
             "scopes": []
@@ -15853,7 +15853,7 @@
             "descriptor": "() -> int",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc58f",
+            "registration_rva": "0x22fc59f",
             "required_parameters": null,
             "return_type": "int",
             "scopes": []
@@ -15866,7 +15866,7 @@
             "descriptor": "() -> unicode",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc535",
+            "registration_rva": "0x22fc545",
             "required_parameters": null,
             "return_type": "str",
             "scopes": []
@@ -15879,7 +15879,7 @@
             "descriptor": "() -> bool",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc622",
+            "registration_rva": "0x22fc632",
             "required_parameters": null,
             "return_type": "bool",
             "scopes": []
@@ -15892,7 +15892,7 @@
             "descriptor": "() -> %",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc49f",
+            "registration_rva": "0x22fc4af",
             "required_parameters": null,
             "return_type": "Any",
             "scopes": []
@@ -15905,7 +15905,7 @@
             "descriptor": "() -> None",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc69d",
+            "registration_rva": "0x22fc6ad",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -15918,7 +15918,7 @@
             "descriptor": "() -> None",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc5ad",
+            "registration_rva": "0x22fc5bd",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -15933,7 +15933,7 @@
             "parameter_types": [
               "bool"
             ],
-            "registration_rva": "0x22fc5ad",
+            "registration_rva": "0x22fc5bd",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -15946,7 +15946,7 @@
             "descriptor": "() -> None",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc607",
+            "registration_rva": "0x22fc617",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -15961,7 +15961,7 @@
             "parameter_types": [
               "bool"
             ],
-            "registration_rva": "0x22fc607",
+            "registration_rva": "0x22fc617",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -15974,7 +15974,7 @@
             "descriptor": "() -> bool",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc661",
+            "registration_rva": "0x22fc671",
             "required_parameters": null,
             "return_type": "bool",
             "scopes": []
@@ -15987,7 +15987,7 @@
             "descriptor": "() -> bool",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc4bd",
+            "registration_rva": "0x22fc4cd",
             "required_parameters": null,
             "return_type": "bool",
             "scopes": []
@@ -16000,7 +16000,7 @@
             "descriptor": "() -> bool",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc4db",
+            "registration_rva": "0x22fc4eb",
             "required_parameters": null,
             "return_type": "bool",
             "scopes": []
@@ -16013,7 +16013,7 @@
             "descriptor": "() -> None",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc517",
+            "registration_rva": "0x22fc527",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -16030,7 +16030,7 @@
               "str",
               "int"
             ],
-            "registration_rva": "0x22fc517",
+            "registration_rva": "0x22fc527",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -16043,7 +16043,7 @@
             "descriptor": "() -> int",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc5cb",
+            "registration_rva": "0x22fc5db",
             "required_parameters": null,
             "return_type": "int",
             "scopes": []
@@ -16062,7 +16062,7 @@
               "str",
               "int"
             ],
-            "registration_rva": "0x22fc4f9",
+            "registration_rva": "0x22fc509",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -17878,7 +17878,7 @@
               "Any",
               "float"
             ],
-            "registration_rva": "0x32c89fe",
+            "registration_rva": "0x32c9dde",
             "required_parameters": 2,
             "return_type": "None",
             "scopes": []
@@ -18265,7 +18265,7 @@
             "descriptor": "() -> None",
             "parameter_names": [],
             "parameter_types": [],
-            "registration_rva": "0x22fc5e9",
+            "registration_rva": "0x22fc5f9",
             "required_parameters": null,
             "return_type": "None",
             "scopes": []
@@ -18295,7 +18295,7 @@
             "parameter_types": [
               "bool"
             ],
-            "registration_rva": "0x22fc5e9",
+            "registration_rva": "0x22fc5f9",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -18312,7 +18312,7 @@
               "Any",
               "Any"
             ],
-            "registration_rva": "0x32c1600",
+            "registration_rva": "0x32c29e0",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -18551,7 +18551,7 @@
               "float",
               "Any | None"
             ],
-            "registration_rva": "0x32c1600",
+            "registration_rva": "0x32c29e0",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -18574,7 +18574,7 @@
               "float",
               "Any | None"
             ],
-            "registration_rva": "0x32c1600",
+            "registration_rva": "0x32c29e0",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -18601,7 +18601,7 @@
               "float",
               "Any | None"
             ],
-            "registration_rva": "0x32c1600",
+            "registration_rva": "0x32c29e0",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -18628,7 +18628,7 @@
               "bool",
               "Any | None"
             ],
-            "registration_rva": "0x32c1600",
+            "registration_rva": "0x32c29e0",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -18981,7 +18981,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x329fbd3",
+            "registration_rva": "0x32a0e73",
             "required_parameters": null,
             "return_type": "Any",
             "scopes": []
@@ -19030,7 +19030,7 @@
               "Any",
               "Math.Vector2"
             ],
-            "registration_rva": "0x329fbd3",
+            "registration_rva": "0x32a0e73",
             "required_parameters": 1,
             "return_type": "None",
             "scopes": []
@@ -19047,7 +19047,7 @@
               "Any",
               "Math.Vector3"
             ],
-            "registration_rva": "0x329fbd3",
+            "registration_rva": "0x32a0e73",
             "required_parameters": 1,
             "return_type": "None",
             "scopes": []
@@ -19064,7 +19064,7 @@
               "Any",
               "Math.Vector4"
             ],
-            "registration_rva": "0x329fbd3",
+            "registration_rva": "0x32a0e73",
             "required_parameters": 1,
             "return_type": "None",
             "scopes": []
@@ -19197,7 +19197,7 @@
             "parameter_types": [
               "Any"
             ],
-            "registration_rva": "0x32b6d72",
+            "registration_rva": "0x32b8152",
             "required_parameters": null,
             "return_type": "bool",
             "scopes": []
@@ -19949,7 +19949,7 @@
               "Any",
               "Vector4ProviderHelper"
             ],
-            "registration_rva": "0x2daf7e1",
+            "registration_rva": "0x2db01b1",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -20102,7 +20102,7 @@
               "Any",
               "list[float]"
             ],
-            "registration_rva": "0x2d64f83",
+            "registration_rva": "0x2d64f93",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -20153,7 +20153,7 @@
               "Any",
               "list[tuple[float, Any]]"
             ],
-            "registration_rva": "0x2d9a128",
+            "registration_rva": "0x2d9aaf8",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -20261,7 +20261,7 @@
               "Any",
               "float"
             ],
-            "registration_rva": "0x22becc8",
+            "registration_rva": "0x22becd8",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -20337,7 +20337,7 @@
               "Any | None",
               "str | None"
             ],
-            "registration_rva": "0x32aa246",
+            "registration_rva": "0x32ab626",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -20508,7 +20508,7 @@
               "bool",
               "float"
             ],
-            "registration_rva": "0x22a9227",
+            "registration_rva": "0x22a9237",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -20622,7 +20622,7 @@
               "int",
               "GameObject"
             ],
-            "registration_rva": "0x2c922d7",
+            "registration_rva": "0x2c922e7",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -20717,7 +20717,7 @@
               "int",
               "str"
             ],
-            "registration_rva": "0x22b7249",
+            "registration_rva": "0x22b7259",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -20812,7 +20812,7 @@
               "str",
               "float"
             ],
-            "registration_rva": "0x22becc8",
+            "registration_rva": "0x22becd8",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -20890,7 +20890,7 @@
               "Any",
               "Any"
             ],
-            "registration_rva": "0x2298a12",
+            "registration_rva": "0x2298a22",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -21247,7 +21247,7 @@
               "int",
               "float"
             ],
-            "registration_rva": "0x2299b54",
+            "registration_rva": "0x2299b64",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -21373,7 +21373,7 @@
               "Compound",
               "OutfitData"
             ],
-            "registration_rva": "0x229d95a",
+            "registration_rva": "0x229d96a",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -21394,7 +21394,7 @@
               "float",
               "int"
             ],
-            "registration_rva": "0x32c9987",
+            "registration_rva": "0x32cad67",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -21541,7 +21541,7 @@
               "str",
               "bool"
             ],
-            "registration_rva": "0x22c1f75",
+            "registration_rva": "0x22c1f85",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -21606,7 +21606,7 @@
               "int",
               "int"
             ],
-            "registration_rva": "0x22da684",
+            "registration_rva": "0x22da694",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -21629,7 +21629,7 @@
               "str",
               "list[str]"
             ],
-            "registration_rva": "0x22a52de",
+            "registration_rva": "0x22a52ee",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -21675,7 +21675,7 @@
               "bool",
               "Any"
             ],
-            "registration_rva": "0x22a2905",
+            "registration_rva": "0x22a2915",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -21698,7 +21698,7 @@
               "float",
               "float"
             ],
-            "registration_rva": "0x32c41c3",
+            "registration_rva": "0x32c55a3",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -21744,7 +21744,7 @@
               "Math.Vector3",
               "Math.Vector3"
             ],
-            "registration_rva": "0x22ba976",
+            "registration_rva": "0x22ba986",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -21767,7 +21767,7 @@
               "Math.Vector3",
               "float"
             ],
-            "registration_rva": "0x22bb187",
+            "registration_rva": "0x22bb197",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -21790,7 +21790,7 @@
               "float",
               "Any"
             ],
-            "registration_rva": "0x2d653e4",
+            "registration_rva": "0x2d653f4",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -21882,7 +21882,7 @@
               "Any",
               "Any"
             ],
-            "registration_rva": "0x2db091f",
+            "registration_rva": "0x2db12ef",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -22141,7 +22141,7 @@
               "Math.Vector2",
               "float"
             ],
-            "registration_rva": "0x22ad789",
+            "registration_rva": "0x22ad799",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -22166,7 +22166,7 @@
               "Math.Vector3",
               "float"
             ],
-            "registration_rva": "0x22baf91",
+            "registration_rva": "0x22bafa1",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -22563,7 +22563,7 @@
               "float",
               "float"
             ],
-            "registration_rva": "0x22c02ae",
+            "registration_rva": "0x22c02be",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -22708,7 +22708,7 @@
               "str",
               "str"
             ],
-            "registration_rva": "0x22dae83",
+            "registration_rva": "0x22dae93",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -22795,7 +22795,7 @@
               "float",
               "float"
             ],
-            "registration_rva": "0x22aa469",
+            "registration_rva": "0x22aa479",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -22892,7 +22892,7 @@
               "int",
               "str"
             ],
-            "registration_rva": "0x22da9f9",
+            "registration_rva": "0x22daa09",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -22925,7 +22925,7 @@
               "bool",
               "int"
             ],
-            "registration_rva": "0x22db09b",
+            "registration_rva": "0x22db0ab",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []
@@ -23001,7 +23001,7 @@
               "int",
               "ArmorHitPlacement"
             ],
-            "registration_rva": "0x22dac97",
+            "registration_rva": "0x22daca7",
             "required_parameters": 0,
             "return_type": "None",
             "scopes": []

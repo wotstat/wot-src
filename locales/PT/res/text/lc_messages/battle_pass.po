@@ -265,6 +265,9 @@ msgstr "Passe de Batalha"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "CONSPIRAÇÃO DE NATAL"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Estoico"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "CONSPIRAÇÃO DE NATAL"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Adquirir Passe Melhorado"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Ao adquirir o Passe Melhorado, irá receber imediatamente um veículo Premium com um estilo 3D único e todas as Recompensas do Passe Melhorado."
+msgstr "Ao adquirir o Passe Melhorado, irá receber imediatamente outro membro da tripulação único e todas as recompensas do Passe Melhoradas."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Outras Recompensas: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "TEMPORADA %(seasonNum)s DO PASSE DE BATALHA"
 
 msgid "navigation/holidayFinal"
-msgstr "PASSE DE BATALHA"
+msgstr "PASSE DE BATALHA: CONSPIRAÇÃO DE NATAL"
 
 msgid "navigation/intro"
 msgstr "TEMPORADA %(seasonNum)s DO PASSE DE BATALHA"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "CIRCUITO ELITE DO PASSE DE BATALHA"
 
 msgid "navigation/progression"
-msgstr "CAPÍTULO DO PASSE DE BATALHA"
+msgstr "PASSE DE BATALHA: CONSPIRAÇÃO DE NATAL"
 
 msgid "navigation/tankmenScreen"
 msgstr "MEMBROS DE TRIPULAÇÃO ÚNICOS"
@@ -1114,11 +1120,17 @@ msgstr "PASSE DE BATALHA: CAPÍTULO %(chapter)s, FASE %(level)s"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "CONSPIRAÇÃO DE NATAL"
+
 msgid "season/fullName/21"
 msgstr "Ligado à Terra"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "CONSPIRAÇÃO DE NATAL"
 
 msgid "season/fullNameUppercased/21"
 msgstr "LIGADO À TERRA"

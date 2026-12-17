@@ -28,8 +28,8 @@ import "../../chunks/global.js";
 import { h as v } from "../../chunks/vendor.js";
 import { u as k } from "../../chunks/utils.js";
 import { t as I } from "../../chunks/types.js";
-import { t as T } from "../../chunks/separator.js";
-import { a as y, i as B, n as C, r as E, t as S } from "../../chunks/per_battle_points_table.js";
+import { a as T, i as y, n as B, r as C, t as E } from "../../chunks/per_battle_points_table.js";
+import { t as S } from "../../chunks/separator.js";
 import { t as O } from "../../chunks/icon_text_block.js";
 var W = e(n(), 1),
   L = (function (e) {
@@ -72,15 +72,15 @@ var W = e(n(), 1),
   }),
   V = (0, W.memo)(({ header: e, points: s, columnClassMix: a, hasAdditionalPoints: t }) =>
     (0, U.jsxs)("div", {
-      className: u(y.pointsColumn, a),
+      className: u(T.pointsColumn, a),
       children: [
-        (0, U.jsx)("div", { className: y.tableHeader, children: e }),
+        (0, U.jsx)("div", { className: T.tableHeader, children: e }),
         s.map((e, s) =>
           (0, U.jsx)(
             "div",
             {
-              className: y.label,
-              children: (0, U.jsx)(E, {
+              className: T.label,
+              children: (0, U.jsx)(C, {
                 value: e.points,
                 hasAdditionalPoints: t,
                 externalValue: e.externalPoints,
@@ -127,7 +127,7 @@ var W = e(n(), 1),
       l = (0, W.useMemo)(() => e.squadMode.map(({ value: e }) => e), [e]);
     return (0, U.jsxs)(U.Fragment, {
       children: [
-        (0, U.jsx)(B, {
+        (0, U.jsx)(y, {
           columnWidth: 140,
           header: z.solo(),
           headerClassMix: q.header,
@@ -140,7 +140,7 @@ var W = e(n(), 1),
           hasAdditionalPoints: s,
           header: (0, U.jsx)("div", { className: q.pointsIcon }),
         }),
-        (0, U.jsx)(B, {
+        (0, U.jsx)(y, {
           columnWidth: 140,
           header: z.squad(),
           headerClassMix: q.header,
@@ -242,12 +242,12 @@ var W = e(n(), 1),
           className: Q.header,
           children: te.includes(s) ? (0, U.jsx)(K, {}) : r,
         }),
-        (0, U.jsx)(S, {
+        (0, U.jsx)(E, {
           mixClass: Q.perBattlePointsTable,
           separatorRows: l ? o.soloMode : t.items,
           children: l
             ? (0, U.jsx)(X, { rewardPoints: o, hasAdditionalPoints: a })
-            : (0, U.jsx)(C, {
+            : (0, U.jsx)(B, {
                 rewardPoints: t,
                 hasAdditionalPoints: a,
                 hasDraw: s !== I.FRONTLINE,
@@ -527,7 +527,7 @@ var W = e(n(), 1),
         (0, U.jsx)(le, {}),
         n &&
           (0, U.jsxs)(U.Fragment, {
-            children: [(0, U.jsx)(T, {}), (0, U.jsx)(Y, { className: Fe })],
+            children: [(0, U.jsx)(S, {}), (0, U.jsx)(Y, { className: Fe })],
           }),
         r && (0, U.jsx)(he, {}),
       ],
@@ -603,12 +603,12 @@ var W = e(n(), 1),
         (0, U.jsx)(Je, { className: ss }),
         (0, U.jsx)(Ze, { rewards: e.rewardsCommon.get(), className: ts }),
         (0, U.jsx)(le, {}),
-        (t || !s) && (0, U.jsx)(T, {}),
+        (t || !s) && (0, U.jsx)(S, {}),
         (0, U.jsxs)("div", {
           className: as,
           children: [
             t && (0, U.jsx)(Y, { className: u(s && os) }),
-            t && !s && (0, U.jsx)(T, { className: ls }),
+            t && !s && (0, U.jsx)(S, { className: ls }),
             !s &&
               (0, U.jsx)("div", {
                 children: (0, U.jsx)(O, {

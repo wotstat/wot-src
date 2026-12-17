@@ -265,6 +265,9 @@ msgstr "Savaş Kartı"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Noel Komplosu"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Metin"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "NOEL KOMPLOSU"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Gelişmiş Kart Satın Alın"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Gelişmiş Kart satın aldığınızda özgün 3B stili olan bir Premium araç ve tüm Gelişmiş Kart Ödüllerini hemen alacaksınız."
+msgstr "Gelişmiş Kartı satın alarak anında başka bir özgün mürettebat üyesi ve tüm Gelişmiş Kart ödüllerini alacaksınız."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Diğer Ödüller: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "SAVAŞ KARTI SEZON %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "SAVAŞ KARTI"
+msgstr "SAVAŞ KARTI: NOEL KOMPLOSU"
 
 msgid "navigation/intro"
 msgstr "SAVAŞ KARTI SEZON %(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "SAVAŞ KARTI ELİT PARKUR"
 
 msgid "navigation/progression"
-msgstr "SAVAŞ KARTI BÖLÜMÜ"
+msgstr "SAVAŞ KARTI: NOEL KOMPLOSU"
 
 msgid "navigation/tankmenScreen"
 msgstr "ÖZGÜN MÜRETTEBAT ÜYELERİ"
@@ -1114,11 +1120,17 @@ msgstr "SAVAŞ KARTI: %(chapter)s BÖLÜMÜ, %(level)s. AŞAMA"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Noel Komplosu"
+
 msgid "season/fullName/21"
 msgstr "Cezalı"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "NOEL KOMPLOSU"
 
 msgid "season/fullNameUppercased/21"
 msgstr "CEZALI"

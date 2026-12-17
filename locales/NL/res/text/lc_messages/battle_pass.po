@@ -265,6 +265,9 @@ msgstr "Vechtpas"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Kerstcomplot"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Stoïcijns"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "KERSTCOMPLOT"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Verbeterde pas kopen"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Wanneer je de verbeterde pas koopt, zul je direct een Premium voertuig met een unieke 3D-stijl en alle beloningen van de verbeterde pas ontvangen."
+msgstr "Als je de verbeterde pas koopt, ontvang je meteen een ander uniek bemanningslid en alle beloningen van de verbeterde pas."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Andere beloningen: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "VECHTPAS SEIZOEN %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "VECHTPAS"
+msgstr "VECHTPAS: KERSTCOMPLOT"
 
 msgid "navigation/intro"
 msgstr "VECHTPAS SEIZOEN %(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "VECHTPAS ELITE CIRCUIT"
 
 msgid "navigation/progression"
-msgstr "VECHTPASHOOFDSTUK"
+msgstr "VECHTPAS: KERSTCOMPLOT"
 
 msgid "navigation/tankmenScreen"
 msgstr "UNIEKE BEMANNINGSLEDEN"
@@ -1114,11 +1120,17 @@ msgstr "VECHTPAS: HOOFDSTUK \"%(chapter)s\", STADIUM %(level)s"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Kerstcomplot"
+
 msgid "season/fullName/21"
 msgstr "Aan de grond gezet"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "KERSTCOMPLOT"
 
 msgid "season/fullNameUppercased/21"
 msgstr "AAN DE GROND GEZET"

@@ -265,6 +265,9 @@ msgstr "Battle Pass"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Karácsonyi összeesküvés"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Bölcs"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "KARÁCSONYI ÖSSZEESKÜVÉS"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Az Improved Pass megvásárlása"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Az Improved Pass megvásárlásával azonnal kapsz egy egyedi 3D-stílussal ellátott prémium járművet és az Improved Pass összes jutalmát."
+msgstr "Az Improved Pass megvásárlásával azonnal kapsz egy másik egyedi harckocsizót, valamint bezsebelheted az Improved Pass minden jutalmát."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Egyéb jutalmak: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "BATTLE PASS %(seasonNum)s. SZEZON"
 
 msgid "navigation/holidayFinal"
-msgstr "BATTLE PASS"
+msgstr "BATTLE PASS: KARÁCSONYI ÖSSZEESKÜVÉS"
 
 msgid "navigation/intro"
 msgstr "BATTLE PASS %(seasonNum)s. SZEZON"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "BATTLE PASS ELIT KÖR"
 
 msgid "navigation/progression"
-msgstr "BATTLE PASS-FEJEZET"
+msgstr "BATTLE PASS: KARÁCSONYI ÖSSZEESKÜVÉS"
 
 msgid "navigation/tankmenScreen"
 msgstr "EGYEDI HARCKOCSIZÓK"
@@ -1114,11 +1120,17 @@ msgstr "BATTLE PASS: %(chapter)s FEJEZET, %(level)s. SZAKASZ"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Karácsonyi összeesküvés"
+
 msgid "season/fullName/21"
 msgstr "Nem bevethető"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "KARÁCSONYI ÖSSZEESKÜVÉS"
 
 msgid "season/fullNameUppercased/21"
 msgstr "NEM BEVETHETŐ"

@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Točkovi vetra i vatre"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Točkovi vetra i vatre"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "\"Eh... Nezha. Čuo si za to ime, zar ne?\n\n Kao dete, bio je previše neobuzdan za smrtni svet, prkosio je nebesima i razgnevio Kralja zmajeva Istočnog mora - a onda doživeo tragičan kraj... ili se bar tako činilo.\n\n Znaš, dete, ubrzo se ponovo rodio, ovog puta kao božanstvo.\n\n Oko njega je plesala Armillary traka - žestoka, crvena traka koja je vezala njegove neprijatelje. U ruci je držao Koplje sa vatrenim vrhom, koje je sijalo jače od samog sunca. A oko zgloba mu je bila zlatna Qiankun narukvica, artefakt beskonačne moći.\n\n Njegova priča je ispričana na hiljadu načina - ali zapamti pouku priče: ne vodi svaka pobuna u propast.\""
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Vozilo sa točkovima i četiri osovine i dva režima kretanja: krstareći i brzinski. Osrednji vidokrug i mala vatrena moć su kompenzovani odličnom brzinom i dinamikom. Pored toga dobra prikrivenost stavlja ovo vozilo u ulogu aktivnog skauta i čini ga najbolje opremljenim za efikasne manevre po bokovima i probijanje iza neprijateljskih linija."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "Točkovi V-I-F"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Ovaj stil fantazije proslavlja vatreni duh Nezha."
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "Tokom 1954.-1955. broj Panhard EBR oklopnih vozla je opremljeno AMX 13 75 FL 10 kupolama da bi im se povečala vatrena moć. Imala su isti prsten kupole i nisu zahtevala nikakvu promenu dizajna trupa. Modrnizovana oklopna vozila su poslata u francusku armiju."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Točkovi vetra i vatre"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4373,6 +4409,9 @@ msgid "_75mm_SA50_mle_50"
 msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
+msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
 msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"

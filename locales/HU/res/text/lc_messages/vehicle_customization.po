@@ -325,6 +325,27 @@ msgstr "Családi ellátmány"
 msgid "attachment/Mafia_Tommys_story/Cus_184_BP19_RacingKit"
 msgstr "„Tisztességes játék” nehéz fokozaton"
 
+msgid "attachment/News_Crew"
+msgstr "Híradós stáb"
+
+msgid "attachment/News_Crew/Cus_319_TVNews_Satellite"
+msgstr "Műholdvevő antenna"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera"
+msgstr "Közvetítőkamera"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera/description"
+msgstr "A tárgyalóteremtől a nappaliig kövesd a The Update műsorát, és értesülj óráról órára a megbízható hírekről! Mi mindig ott vagyunk az események sűrűjében, hogy te elsőként értesülhess a legfontosabbakról."
+
+msgid "attachment/News_Crew/Cus_321_TVNews_Equipment1"
+msgstr "Vezérlőpult"
+
+msgid "attachment/News_Crew/Cus_322_TVNews_Equipment2"
+msgstr "Stúdiófelszerelés"
+
+msgid "attachment/News_Crew/Cus_323_TVNews_Equipment3"
+msgstr "Produceri munkaállomás"
+
 msgid "attachment/Nostalgia_Overload"
 msgstr "Nosztalgiahullám"
 
@@ -426,6 +447,27 @@ msgstr "Ünnepi horgony"
 
 msgid "attachment/River_Race_Revelry/Cus_228_DB_Boat"
 msgstr "Emlékhajó"
+
+msgid "attachment/Santa_Rocks"
+msgstr "Zúzós mikulás"
+
+msgid "attachment/Santa_Rocks/Cus_329_SantaRocks_Husky"
+msgstr "Bólogató husky"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree"
+msgstr "Heavy metal fa"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree/description"
+msgstr "A rendíthetetlen ünnepi hangulat hideg acélból készült jelképe, amely tökéletes arra, hogy robbanékony jókedvet hozzon az Ünnepi hadműveletbe és azon túl is."
+
+msgid "attachment/Santa_Rocks/Cus_331_SantaRocks_XmasBoxes"
+msgstr "Menő karácsonyi ajándékok"
+
+msgid "attachment/Santa_Rocks/Cus_332_SantaRocks_Snowman"
+msgstr "Felfújható hóhaver"
+
+msgid "attachment/Santa_Rocks/Cus_333_SantaRocks_Candy"
+msgstr "Király cukorpálcák"
 
 msgid "attachment/Search_and_Destroy"
 msgstr "Felkutatás és megsemmisítés"
@@ -3751,6 +3793,12 @@ msgstr "Azimut"
 msgid "camouflage/bp2025_s19_usa/label"
 msgstr "Rádióamatőr szellem"
 
+msgid "camouflage/bp2026_december_1/label"
+msgstr "Fergeteges karácsony"
+
+msgid "camouflage/bp2026_december_2/label"
+msgstr "Híradó"
+
 msgid "camouflage/bp2026_june_1/label"
 msgstr "Erg Chebbi"
 
@@ -5562,6 +5610,9 @@ msgstr "Az álcafestés szabálytalan formájú, többszínű foltokból áll, m
 
 msgid "camouflage/gift_camouflage_winter/label"
 msgstr "Nagy foltos téli"
+
+msgid "camouflage/gift_ny_27/label"
+msgstr "Ünnepi klasszikusok"
 
 msgid "camouflage/girls_und_panzer_2024_jatkosota/description"
 msgstr "?empty?"
@@ -17092,8 +17143,17 @@ msgstr "Régimódi vagyok"
 msgid "inscription/special/special_898"
 msgstr "Ne legyenek rémálmaid!"
 
+msgid "inscription/special/special_899"
+msgstr "A Mikulás a legjobb!"
+
 msgid "inscription/special/special_90"
 msgstr "2017. Nagydöntő, Moszkva"
+
+msgid "inscription/special/special_900"
+msgstr "Karácsony a legjobb!"
+
+msgid "inscription/special/special_901"
+msgstr "Élő adásban"
 
 msgid "inscription/special/special_906"
 msgstr "Aloha"
@@ -20679,6 +20739,15 @@ msgstr "Epikus győzelem a Metal Wars-ban"
 
 msgid "projection_decals/special/projection_decal_115/description"
 msgstr "Azon klán tagjainak jutalma, akik a leghosszabb győzelmi sorozatot érték el a Metal Wars esemény során a világ térképen."
+
+msgid "projection_decals/special/projection_decal_1153"
+msgstr "Zúzó Mikulás"
+
+msgid "projection_decals/special/projection_decal_1154"
+msgstr "Top 100"
+
+msgid "projection_decals/special/projection_decal_1155"
+msgstr "Urald a listákat"
 
 msgid "projection_decals/special/projection_decal_116"
 msgstr "Csillagok és csíkok"
@@ -26947,6 +27016,15 @@ msgstr "A mérnök eszköztára"
 msgid "special_style/EngineersToolkit_desc"
 msgstr "Négy évszakos álcafestés, amelyet a Waffenträger: Leszámolás esemény során lehet megszerezni."
 
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst"
+msgstr "Szél- és tűzkerekek"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc"
+msgstr "Ez a fantázia stílus Nezha tüzes szellemét dicsőíti."
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc/long"
+msgstr "„Á… Nezha. Hallottál már róla, ugye?\n\nEgy gyermek, aki túl vad volt a halandók világához; szembeszállt az égiekkel, és felbosszantotta a Keleti-tenger sárkánykirályát – csakhogy keserű véget ért… vagy legalábbis úgy tűnt.\n\nTudod, gyermekem, hamarosan önálló istenségként született újjá.\n\nKörülötte táncolt az Armilláris öv – egy vad, vérvörös szalag, amely gúzsba kötötte ellenségeit. Kezében a tűzhegyű lándzsa, amely fényesebben ragyogott, mint maga a nap. Csuklóján pedig az arany Qiankun-kör, a határtalan erővel rendelkező ereklye.\n\nTörténetét ezerféleképpen elmesélték már – de ne feledd a tanulságát: nem minden lázadás vezet pusztuláshoz.”"
+
 msgid "special_style/F108_Panhard_EBR_105_MDXXIII4_3DSt"
 msgstr "Hot Rod"
 
@@ -29074,6 +29152,24 @@ msgstr "Egy büszke felderítőhöz illő négy évszakos stílus."
 msgid "special_style/bp2025_s19_usa_desc/long"
 msgstr "\"Fogalmam sincs, hogy mit fogunk találni, de minden szükséges információ a rendelkezésemre áll: adott egy jel, és azért vagyunk itt, hogy lenyomozzuk. A felszerelés megfelelő, a terep kevésbé, és az időjárás mindent megtesz, hogy mindkettőt betemesse. De ez mind a munka része. Dolgoztam már rosszabb körülmények között, és az életemet is rábíznám a csapatomra... de reméljük, hogy erre nem kerül sor. Mindenesetre, bárki is van odakint, beszél valakivel – és addig nem mehetünk haza, amíg meg nem tudjuk, kivel.\""
 
+msgid "special_style/bp2026_december_1"
+msgstr "Fergeteges karácsony"
+
+msgid "special_style/bp2026_december_1_desc"
+msgstr "Feltűnő, négy évszakos stílus azoknak, akik fel akarják rázni az ünnepi szezont."
+
+msgid "special_style/bp2026_december_1_desc/long"
+msgstr "Szent karácsony éjjel, a házban csend honol\nSemmi sem moccan, még egér sem zajol\nA manók óvatosan elkezdték egymásra rakni az erősítőket a kandalló mellett;\nHiszen hamarosan rockzene mennydörgésével telik meg az emelet.\nA kandallóból előlépett egy pirosba öltözött figura;\nAki bedugta a gitárját, majd rámarkolt a húrokra.\nA karácsonyfa megremegett, a cukorkák rázkódtak;\nAz álmos család lerohant a lépcsőn, hogy lássa, lent mik játszódnak.\nMíg az ajándékhozó játszott, a szemük döbbenetükben tágra nyílt;\nA dübörgő refrénre: A KARÁCSONY A LEGJOBB, A MIKULÁS A LEGJOBB!"
+
+msgid "special_style/bp2026_december_2"
+msgstr "Híradó"
+
+msgid "special_style/bp2026_december_2_desc"
+msgstr "Praktikus, négy évszakos stílus, amelyet a legfrissebb hírek helyszíni közvetítéséhez terveztek."
+
+msgid "special_style/bp2026_december_2_desc/long"
+msgstr "A Híradó ma bemutatta első „lánctalpas stúdióját”: egy teherautó és egy harckocsi úttörő hibridjét, amelyről a csatorna vezetője azt állította, hogy a népszerű műsor „nagy durranással zárhatja az évet”.\n\nA sajtónak elküldött nyilatkozatában Hartley vezérigazgató elmondta, hogy ez az egyedülálló jármű lehetővé teszi a riporterek számára, hogy biztonságosan tudósítsanak olyan magas kockázatú helyszínekről, amelyeknek „más csatornák a közelébe se mennének”, és felszólította a nézőket, hogy segítsék a Híradót, hogy „uralja a nézettségi listákat” azzal, hogy az ünnepi időszakban is nézik a napi adásokat, amelyekről elmondta, hogy „robbanásszerű exkluzív hírekkel lesznek tele”."
+
 msgid "special_style/bp2026_june_1"
 msgstr "Erg Chebbi"
 
@@ -30687,6 +30783,15 @@ msgstr "Egyedi, négyévszakos stílus, a Varázslatos Újév kollekció teljes�
 
 msgid "special_style/gift_NY_2019_desc/long"
 msgstr "Egy egyedi négy évszakos stílus, mely a Varázslatos újév kollekció teljesítéséért járt a 2019-es ünnepi hadműveletek során. Feleleveníti az ünnepi hangulatot a garázsodban. Nincs megkötés nemzetekre."
+
+msgid "special_style/gift_ny_27"
+msgstr "Ünnepi klasszikusok"
+
+msgid "special_style/gift_ny_27_desc"
+msgstr "Öltözz melegen ezzel az elegáns, ünnepi hangulatú, négyévszakos stílussal!"
+
+msgid "special_style/gift_ny_27_desc/long"
+msgstr "Á, hát ott vannak! Micsoda látvány!\nPapírba csomagolt dobozok tornyosulnak egymás hegyén-hátán,\nünnepi díszekkel, manókkal és ajándékokkal megtömött zoknikkal.\nOdabent, gondolom, mindenféle finomság lapul:\nbúgócsigák, csokoládék, bájos pizsamák…\nMindez szép és jó, de valami még mindig hiányzik.\nHiszen mindketten tudjuk mi a legjobb ajándék,\naz, amelyiknek ágyúja és kupolája is van!\nTalán lánctalpak is vannak rajta, meg egy távcső, biztos, ami biztos,\nés legyen tele kredittel, ha ez nem túl nagy kérés…\nNa, ez aztán az emlékezetes ajándék!"
 
 msgid "special_style/girls_und_panzer"
 msgstr "Oarai Lánygimnázium"

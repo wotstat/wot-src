@@ -1,17 +1,17 @@
 import { r as s } from "../../chunks/rolldown-runtime.js";
 import {
-  L as e,
-  R as i,
-  Rt as n,
-  St as o,
-  _t as t,
-  qt as r,
-  vt as a,
-  yt as l,
-  z as c,
+  H as e,
+  Rt as i,
+  St as n,
+  U as o,
+  V as t,
+  _t as r,
+  qt as a,
+  vt as l,
+  yt as c,
 } from "../../chunks/lib.js";
 import "../../chunks/_wg-global-styles.js";
-var [d, m] = o()(
+var [d, m] = n()(
     ({ observableModel: s }) => ({
       ...s.primitives(["header", "description", "buttonText", "icon"]),
     }),
@@ -24,10 +24,10 @@ var [d, m] = o()(
   j = "MissionHubIntroView_title_d8509827",
   x = "MissionHubIntroView_description_f111e687",
   v = "MissionHubIntroView_divider_c63a837",
-  g = s(r(), 1),
-  p = t(() => {
-    n();
-    const { model: s, controls: o } = m();
+  g = s(a(), 1),
+  p = r(() => {
+    i();
+    const { model: s, controls: n } = m();
     return (0, g.jsx)("div", {
       className: u,
       children: (0, g.jsxs)("div", {
@@ -43,10 +43,10 @@ var [d, m] = o()(
               (0, g.jsx)("div", { className: j, children: s.header.get() }),
               (0, g.jsx)("div", { className: x, children: s.description.get() }),
               (0, g.jsx)("div", { className: v }),
-              (0, g.jsx)(e, {
-                size: i.small,
-                theme: c.primary,
-                onClick: o.onClose,
+              (0, g.jsx)(t, {
+                size: e.small,
+                theme: o.primary,
+                onClick: n.onClose,
                 children: s.buttonText.get(),
               }),
             ],
@@ -55,4 +55,4 @@ var [d, m] = o()(
       }),
     });
   });
-l((0, g.jsx)(a, { children: (0, g.jsx)(d, { children: (0, g.jsx)(p, {}) }) }));
+c((0, g.jsx)(l, { children: (0, g.jsx)(d, { children: (0, g.jsx)(p, {}) }) }));

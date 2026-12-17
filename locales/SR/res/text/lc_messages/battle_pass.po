@@ -265,6 +265,9 @@ msgstr "Borbena propusnica"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Božićna zavera"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Stoik"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "BOŽIĆNA ZAVERA"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Kupi poboljšanu propusnicu"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Za kupovinu poboljšane propusnice, dobićeš Premium vozilo sa jedinstvenim 3D stilom i sve poboljšane nagrade."
+msgstr "Kupovinom poboljšane propusnice, odmah dobijaš još jednog jedinstvenog člana posade i sve nagrade poboljšane propusnice."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Ostale nagrade: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "BORBENA PROPUSNICA SEZONA %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "BORBENA PROPUSNICA"
+msgstr "BORBENA PROPUSNICA: BOŽIĆNA ZAVERA"
 
 msgid "navigation/intro"
 msgstr "BORBENA PROPUSNICA SEZONA %(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "ELITNA STAZA BORBENE DOZVOLE"
 
 msgid "navigation/progression"
-msgstr "POGLAVLJE BORBENE PROPUSNICE"
+msgstr "BORBENA PROPUSNICA: BOŽIĆNA ZAVERA"
 
 msgid "navigation/tankmenScreen"
 msgstr "JEDINSTVENI ČLANOVI POSADE"
@@ -1114,11 +1120,17 @@ msgstr "BORBENA PROPUSNICA: %(chapter)s POGLAVLJE, ETAPA %(level)s"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Božićna zavera"
+
 msgid "season/fullName/21"
 msgstr "Prizemljen"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "BOŽIĆNA ZAVERA"
 
 msgid "season/fullNameUppercased/21"
 msgstr "PRIZEMLJEN"

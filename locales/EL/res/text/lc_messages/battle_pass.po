@@ -265,6 +265,9 @@ msgstr "Battle Pass"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Christmas Conspiracy"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Stoic"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "CHRISTMAS CONSPIRACY"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Αγορά Improved Pass"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Αγοράζοντας το Improved Pass, θα λάβετε άμεσα ένα Προνομιακό Όχημα μαζί με μία αποκλειστική τεχνοτροπία 3D και όλα τα Αναβαθμισμένα Έπαθλα."
+msgstr "Αγοράζοντας το Improved Pass, θα λάβετε άμεσα ένα ακόμη αποκλειστικό μέλος πληρώματος, καθώς και όλα τα Αναβαθμισμένα Έπαθλα."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Άλλα έπαθλα: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "ΕΠΑΘΛΑ ΠΕΡΙΟΔΟΥ %(seasonNum)s PASS SEASON"
 
 msgid "navigation/holidayFinal"
-msgstr "BATTLE PASS"
+msgstr "BATTLE PASS: CHRISTMAS CONSPIRACY"
 
 msgid "navigation/intro"
 msgstr "ΕΠΑΘΛΑ ΠΕΡΙΟΔΟΥ %(seasonNum)s PASS SEASON"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "ΕΠΙΛΕΚΤΗ ΔΙΑΔΡΟΜΗ BATTLE PASS"
 
 msgid "navigation/progression"
-msgstr "ΚΕΦΑΛΑΙΟ BATTLE PASS"
+msgstr "BATTLE PASS: CHRISTMAS CONSPIRACY"
 
 msgid "navigation/tankmenScreen"
 msgstr "ΜΟΝΑΔΙΚΑ ΜΕΛΗ ΠΛΗΡΩΜΑΤΟΣ"
@@ -1114,11 +1120,17 @@ msgstr "BATTLE PASS: ΚΕΦΑΛΑΙΟ %(chapter)s, ΦΑΣΗ %(level)s"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Christmas Conspiracy"
+
 msgid "season/fullName/21"
 msgstr "Grounded"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "CHRISTMAS CONSPIRACY"
 
 msgid "season/fullNameUppercased/21"
 msgstr "GROUNDED"

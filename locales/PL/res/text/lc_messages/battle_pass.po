@@ -265,6 +265,9 @@ msgstr "Przepustka bitewna"
 msgid "chapter/fullName/10021"
 msgstr "Pieśń o żubrze"
 
+msgid "chapter/fullName/10071"
+msgstr "Świąteczny spisek"
+
 msgid "chapter/fullName/1114"
 msgstr "Pieśń o żubrze"
 
@@ -282,6 +285,9 @@ msgstr "Stoik"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "PIEŚŃ O ŻUBRZE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "ŚWIĄTECZNY SPISEK"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "PIEŚŃ O ŻUBRZE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Kup ulepszoną przepustkę"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Gdy kupisz Ulepszoną przepustkę, natychmiast otrzymasz dostęp do pojazdu premium i unikalnego stylu 3D, a także do wszystkich nagród Ulepszonej przepustki."
+msgstr "Gdy kupisz ulepszoną przepustkę, natychmiast otrzymasz kolejnego unikalnego członka załogi i nagrody ulepszonej przepustki."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Inne nagrody: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "PRZEPUSTKA BITEWNA, SEZON %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "PRZEPUSTKA BITEWNA"
+msgstr "PRZEPUSTKA BITEWNA: ŚWIĄTECZNY SPISEK"
 
 msgid "navigation/intro"
 msgstr "PRZEPUSTKA BITEWNA, SEZON %(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "ELITARNY KRĄG PRZEPUSTKI BITEWNEJ"
 
 msgid "navigation/progression"
-msgstr "ROZDZIAŁ PRZEPUSTKI BITEWNEJ"
+msgstr "PRZEPUSTKA BITEWNA: ŚWIĄTECZNY SPISEK"
 
 msgid "navigation/tankmenScreen"
 msgstr "UNIKALNI CZŁONKOWIE ZAŁOGI"
@@ -1114,11 +1120,17 @@ msgstr "PRZEPUSTKA BITEWNA: ROZDZIAŁ %(chapter)s, ETAP %(level)s"
 msgid "season/fullName/1002"
 msgstr "Pieśń o żubrze"
 
+msgid "season/fullName/1007"
+msgstr "Świąteczny spisek"
+
 msgid "season/fullName/21"
 msgstr "Uziemiony"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "PIEŚŃ O ŻUBRZE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "ŚWIĄTECZNY SPISEK"
 
 msgid "season/fullNameUppercased/21"
 msgstr "UZIEMIONY"

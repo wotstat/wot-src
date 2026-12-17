@@ -265,6 +265,9 @@ msgstr "Pase de batalla"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Conspiración navideña"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Estoico"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "CONSPIRACIÓN NAVIDEÑA"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Comprar Pase mejorado"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Al comprar el Pase mejorado, recibirás inmediatamente un vehículo premium con un estilo 3D único y podrás acceder a las recompensas del Pase mejorado."
+msgstr "Al comprar el Pase mejorado, recibirás al instante otro tripulante festivo único y todas las recompensas del Pase mejorado."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Otras recompensas: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "TEMPORADA %(seasonNum)s DEL PASE DE BATALLA"
 
 msgid "navigation/holidayFinal"
-msgstr "PASE DE BATALLA"
+msgstr "PASE DE BATALLA: CONSPIRACIÓN NAVIDEÑA"
 
 msgid "navigation/intro"
 msgstr "TEMPORADA %(seasonNum)s DEL PASE DE BATALLA"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "CIRCUITO DE ÉLITE DEL PASE DE BATALLA"
 
 msgid "navigation/progression"
-msgstr "CAPÍTULO DEL PASE DE BATALLA"
+msgstr "PASE DE BATALLA: CONSPIRACIÓN NAVIDEÑA"
 
 msgid "navigation/tankmenScreen"
 msgstr "TRIPULANTES ÚNICOS"
@@ -1114,11 +1120,17 @@ msgstr "PASE DE BATALLA: CAPÍTULO «%(chapter)s», ETAPA %(level)s"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Conspiración navideña"
+
 msgid "season/fullName/21"
 msgstr "Restricción"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "CONSPIRACIÓN NAVIDEÑA"
 
 msgid "season/fullNameUppercased/21"
 msgstr "RESTRICCIÓN"

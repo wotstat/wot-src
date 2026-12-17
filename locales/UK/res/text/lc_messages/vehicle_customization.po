@@ -325,6 +325,27 @@ msgstr "Приладдя сім’ї"
 msgid "attachment/Mafia_Tommys_story/Cus_184_BP19_RacingKit"
 msgstr "Важка «Чесна гра»"
 
+msgid "attachment/News_Crew"
+msgstr "Команда новин"
+
+msgid "attachment/News_Crew/Cus_319_TVNews_Satellite"
+msgstr "Супутникова тарілка"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera"
+msgstr "Ефірна камера"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera/description"
+msgstr "З переговорної до вашої вітальні: вмикайте «Апдейт» і дивіться новини, яким можна довіряти. Щогодини, точно до хвилини. Ми перші на місці, щоб ви дізнавалися про все першими."
+
+msgid "attachment/News_Crew/Cus_321_TVNews_Equipment1"
+msgstr "Стійка керування"
+
+msgid "attachment/News_Crew/Cus_322_TVNews_Equipment2"
+msgstr "Обладнання для запису"
+
+msgid "attachment/News_Crew/Cus_323_TVNews_Equipment3"
+msgstr "Обладнання продюсера"
+
 msgid "attachment/Nostalgia_Overload"
 msgstr "Вибух ностальгії"
 
@@ -426,6 +447,27 @@ msgstr "Фестивальний якір"
 
 msgid "attachment/River_Race_Revelry/Cus_228_DB_Boat"
 msgstr "Човен із підношенням"
+
+msgid "attachment/Santa_Rocks"
+msgstr "Санта рулить!"
+
+msgid "attachment/Santa_Rocks/Cus_329_SantaRocks_Husky"
+msgstr "Хаскі-баблхед"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree"
+msgstr "Ялинка з важкого металу"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree/description"
+msgstr "Сталевий символ непорушного святкового духу, ідеальний для того, щоб ділитися атмосферою свята в Новорічному наступі й поза ним."
+
+msgid "attachment/Santa_Rocks/Cus_331_SantaRocks_XmasBoxes"
+msgstr "Круті новорічні подарунки"
+
+msgid "attachment/Santa_Rocks/Cus_332_SantaRocks_Snowman"
+msgstr "Надувний снігобро"
+
+msgid "attachment/Santa_Rocks/Cus_333_SantaRocks_Candy"
+msgstr "Убивчі карамельні тростини"
 
 msgid "attachment/Search_and_Destroy"
 msgstr "Знайти та знищити"
@@ -3751,6 +3793,12 @@ msgstr "Азимут"
 msgid "camouflage/bp2025_s19_usa/label"
 msgstr "Радіофан"
 
+msgid "camouflage/bp2026_december_1/label"
+msgstr "Запальне Різдво"
+
+msgid "camouflage/bp2026_december_2/label"
+msgstr "Апдейт"
+
 msgid "camouflage/bp2026_june_1/label"
 msgstr "Ерг-Шеббі"
 
@@ -5562,6 +5610,9 @@ msgstr "Складається з неоднакових плям різних �
 
 msgid "camouflage/gift_camouflage_winter/label"
 msgstr "Великоплямистий зимовий"
+
+msgid "camouflage/gift_ny_27/label"
+msgstr "Святкова класика"
 
 msgid "camouflage/girls_und_panzer_2024_jatkosota/description"
 msgstr "?empty?"
@@ -17092,8 +17143,17 @@ msgstr "Я старої школи"
 msgid "inscription/special/special_898"
 msgstr "Спіть без кошмарів"
 
+msgid "inscription/special/special_899"
+msgstr "Санта рулить!"
+
 msgid "inscription/special/special_90"
 msgstr "Гранд-Фінал 2017 Москва"
+
+msgid "inscription/special/special_900"
+msgstr "Різдвяні правила"
+
+msgid "inscription/special/special_901"
+msgstr "В ефірі"
 
 msgid "inscription/special/special_906"
 msgstr "Алоха"
@@ -20679,6 +20739,15 @@ msgstr "Epic Win події «Битва за метал»"
 
 msgid "projection_decals/special/projection_decal_115/description"
 msgstr "Нагорода для члена клану, який здобув максимальну серію перемог у події «Битва за метал» на Глобальній мапі."
+
+msgid "projection_decals/special/projection_decal_1153"
+msgstr "Драйвовий Санта"
+
+msgid "projection_decals/special/projection_decal_1154"
+msgstr "Топ-100"
+
+msgid "projection_decals/special/projection_decal_1155"
+msgstr "На чолі рейтингів"
 
 msgid "projection_decals/special/projection_decal_116"
 msgstr "Зірки та смуги"
@@ -26947,6 +27016,15 @@ msgstr "Інструменти Інженера"
 msgid "special_style/EngineersToolkit_desc"
 msgstr "Всесезонний стиль, доступний для отримання в межах події «Ваффентрагер: Розплата»."
 
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst"
+msgstr "Колеса вітру й вогню"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc"
+msgstr "Цей фентезійний стиль натхнений палким духом Нечжі."
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc/long"
+msgstr "«Ох… Нечжа. Ви ж чули це ім'я, правда?\n\nДитя, надто норовливе для світу смертних. Він кинув виклик небесам і розгнівав Короля-дракона Східного моря, зустрівши гіркий кінець… принаймні, так здавалося.\n\nБачте, дітлахи, невдовзі він і сам відродився як справжнє божество.\n\nНавколо нього звивалася Армілярна стрічка — смужка яскраво-багряної тканини, що сковувала його ворогів. У руці він мав Вогняний спис, що палав яскравіше за саме сонце. А його зап'ясток прикрашало золоте Кільце Цянькунь — артефакт безмежної сили.\n\nЩо ж, його історію розповіли на тисячу ладів, однак засвойте її урок: не всякий бунт веде до загибелі»."
+
 msgid "special_style/F108_Panhard_EBR_105_MDXXIII4_3DSt"
 msgstr "Хот-род"
 
@@ -29074,6 +29152,24 @@ msgstr "Всесезонний стиль, гідний суворого роз�
 msgid "special_style/bp2025_s19_usa_desc/long"
 msgstr "«Навіть не уявляю, що ми тут знайдемо, але справа проста: є сигнал, і ми тут, щоб його відстежити. Обладнання надійне, рельєф — не дуже, а погода робить усе, щоб поховати і те, і інше. Але це частина роботи. Бувало й гірше, і я готовий віддати за справу своє життя... та сподіваймося, що до цього не дійде. У будь-якому разі хтось там говорить із кимось — і ми не повернемося додому, доки все не з'ясуємо»."
 
+msgid "special_style/bp2026_december_1"
+msgstr "Запальне Різдво"
+
+msgid "special_style/bp2026_december_1_desc"
+msgstr "Драйвовий всесезонний стиль для готових запалити на свята."
+
+msgid "special_style/bp2026_december_1_desc/long"
+msgstr "У ніч перед Різдвом панує тиша —\nНе ворушиться навіть жодна миша.\nБіля каміна ставить ельф колонки,\nБо скоро розпочнеться рок-тусовка.\nОсь у червоному з каміна вийшов гість,\nГітару під'єднав — і чутно скрізь.\nЯлинка затремтіла, захиталась,\nДомашні сонні сходами спускались.\nВід гри чарівника всі круглі очі.\nГримить: «ЩАСЛИВОЇ РІЗДВЯНОЇ РОК-НОЧІ!»"
+
+msgid "special_style/bp2026_december_2"
+msgstr "Апдейт"
+
+msgid "special_style/bp2026_december_2_desc"
+msgstr "Практичний всесезонний стиль для репортажів із передової."
+
+msgid "special_style/bp2026_december_2_desc/long"
+msgstr "Сьогодні в ефірі кабельна програма новин «Апдейт» показала свою першу «студію на гусеницях» — революційний гібрид пересувної телестанції і танка. Очільник мережі пообіцяв, що завдяки новинці популярне шоу «гучно закриє рік».\n\nУ заяві для преси гендиректор Гартлі зазначив, що унікальна машина дозволить репортерам безпечно працювати в гарячих точках, до яких «інші телеканали й на гарматний постріл не підійдуть». Також він закликав глядачів допомогти «Апдейту» опинитися на чолі рейтингів і переглядати щоденні репортажі у свята, які, за його словами, будуть сповнені гучних ексклюзивів."
+
 msgid "special_style/bp2026_june_1"
 msgstr "Ерг-Шеббі"
 
@@ -30687,6 +30783,15 @@ msgstr "Унікальний всесезонний стиль, що видал�
 
 msgid "special_style/gift_NY_2019_desc/long"
 msgstr "Унікальний всесезонний стиль, який є нагородою за збір повної колекції «Чарівний Новий рік» ігрової події «Новорічний наступ-2019». Повертає в Гараж ту саму святкову атмосферу. Не має національних обмежень."
+
+msgid "special_style/gift_ny_27"
+msgstr "Святкова класика"
+
+msgid "special_style/gift_ny_27_desc"
+msgstr "Закутуйтесь у цей елегантний святковий всесезонний стиль."
+
+msgid "special_style/gift_ny_27_desc/long"
+msgstr "А ось і вони! Яка ж це краса:\nСтоси коробок у барвистім папері,\nПадуба гілки й панчохи для ельфів.\nУсередині, певно, скарби чарівні:\nДзиґи, цукерки, піжами рясні…\nХоч усе це й мило на вигляд, але хочеться іншого серцю, авжеж.\nБо найкращий дарунок, ти й сам добре знаєш,\nЦе той, де гармата і башта лита!\nЩе й на гусеницях і з гарним прицілом,\nА якщо ще й кредитів туди докладуть…\nПро подаруночок цей аж ніяк не забудуть!"
 
 msgid "special_style/girls_und_panzer"
 msgstr "Школа Оарай"

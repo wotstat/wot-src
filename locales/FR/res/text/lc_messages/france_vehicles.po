@@ -325,6 +325,9 @@ msgstr "Panhard EBR 90 bis"
 msgid "Chassis_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
 
+msgid "Chassis_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
 msgid "Chassis_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
 
@@ -888,6 +891,21 @@ msgstr "EBR 90"
 
 msgid "F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_descr"
+msgstr "« Ah… Nezha. Vous avez déjà entendu ce nom, n'est-ce pas ?\n\nEnfant trop indomptable pour le monde des mortels, il défia les cieux et provoqua la colère du Roi-dragon de la mer de l'Est, avant de connaître une fin tragique… du moins, en apparence.\n\nCar voyez-vous, mon enfant, il ne tarda pas à renaître et à devenir lui-même une divinité.\n\nAutour de lui virevoltait l'Écharpe armillaire, un redoutable ruban écarlate capable d'entraver ses ennemis. Dans sa main, la Lance à pointe de feu flamboyait plus fort que le soleil lui-même. Et à son poignet brillait le Cercle Qiankun, un artefact doré au pouvoir sans limites.\n\nOh, son histoire a été contée de mille façons, mais retenez cette leçon : toute rébellion ne mène pas à la ruine. »"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_long_special"
+msgstr "Un véhicule à roues à quatre essieux et deux modes de mouvement : Croisière et Rapide. Sa portée de vue médiocre et sa faible puissance de feu sont compensées par sa vitesse fantastique et son dynamisme. Sa bonne dissimulation renforce son rôle d'éclaireur actif et favorise les débordements ainsi que les percées derrière les lignes ennemies."
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short"
+msgstr "W-A-F Wheels"
+
+msgid "F106_Panhard_EBR_75_Mle1954_CFE_W_short_special"
+msgstr "Ce style fantastique rend hommage à l'esprit fougueux de Nezha."
 
 msgid "F106_Panhard_EBR_75_Mle1954_descr"
 msgstr "De 1954 à 1955, un certain nombre d'automitrailleuses Panhard EBR ont été équipées de tourelles AMX 13 75 FL 10 pour améliorer leur puissance de feu. Elles disposaient du même anneau de tourelle et ne nécessitèrent donc aucune modification de la conception de la caisse. Ces véhicules blindés modernisés ont été déployés au sein de l'Armée française."
@@ -2290,6 +2308,9 @@ msgstr "Obusier de 155 mm\nmle. 1950"
 msgid "Panhard_12H_6000_54"
 msgstr "Panhard 12H 6000 mle. 54"
 
+msgid "Panhard_12H_6000_54_CFE_W"
+msgstr "Panhard 12H 6000 mle. 54"
+
 msgid "Panhard_12H_6000_63"
 msgstr "Panhard 12H 6000 mle. 63"
 
@@ -2483,6 +2504,9 @@ msgid "SCR_528_F_SH"
 msgstr "SCR-528 F"
 
 msgid "SCR_528_Fr"
+msgstr "SCR-528 Fr"
+
+msgid "SCR_528_Fr_CFE_W"
 msgstr "SCR-528 Fr"
 
 msgid "SCR_528_oie"
@@ -2697,6 +2721,9 @@ msgstr "Panhard EBR 90"
 
 msgid "Turret_1_F106_Panhard_EBR_75_Mle1954"
 msgstr "Panhard EBR 75 (FL 10)"
+
+msgid "Turret_1_F106_Panhard_EBR_75_Mle1954_CFE_W"
+msgstr "Wind-And-Fire Wheels"
 
 msgid "Turret_1_F107_Hotchkiss_EBR"
 msgstr "Hotchkiss EBR"
@@ -4168,6 +4195,9 @@ msgstr "T45"
 msgid "_75mm_OCC_mle_54"
 msgstr "OCC mle. 54"
 
+msgid "_75mm_OCC_mle_54_CFE_W"
+msgstr "OCC mle. 54"
+
 msgid "_75mm_OCC_mle_54_Lynx"
 msgstr "OCC mle. 54 (Lynx)"
 
@@ -4252,10 +4282,16 @@ msgstr "OE mle. 51"
 msgid "_75mm_OE_mle_54"
 msgstr "OE mle.54"
 
+msgid "_75mm_OE_mle_54_CFE_W"
+msgstr "OE mle. 54"
+
 msgid "_75mm_OE_mle_54_Lynx"
 msgstr "OE mle. 54 (Lynx)"
 
 msgid "_75mm_OFL_mle_54"
+msgstr "OFL mle. 54"
+
+msgid "_75mm_OFL_mle_54_CFE_W"
 msgstr "OFL mle. 54"
 
 msgid "_75mm_OFL_mle_54_Lynx"
@@ -4374,6 +4410,9 @@ msgstr "75 mm SA50 mle. 50"
 
 msgid "_75mm_SA50_mle_54"
 msgstr "75 mm SA50 mle. 54"
+
+msgid "_75mm_SA50_mle_54_CFE_W"
+msgstr "75 mm SA50 mle. 54"
 
 msgid "_75mm_Sprg.18"
 msgstr "Sprgr. 18"

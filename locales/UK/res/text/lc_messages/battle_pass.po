@@ -265,6 +265,9 @@ msgstr "Бойова перепустка"
 msgid "chapter/fullName/10021"
 msgstr "Пісня про зубра"
 
+msgid "chapter/fullName/10071"
+msgstr "Різдвяна змова"
+
 msgid "chapter/fullName/1114"
 msgstr "Пісня про зубра"
 
@@ -282,6 +285,9 @@ msgstr "Стоїк"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "ПІСНЯ ПРО ЗУБРА"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "РІЗДВЯНА ЗМОВА"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "ПІСНЯ ПРО ЗУБРА"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Купити Поліпшену перепустку"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Придбавши Поліпшену перепустку, ви миттєво отримаєте доступ до преміум машини з унікальним 3D-стилем і всіх нагород із поліпшеної лінійки."
+msgstr "Придбавши Поліпшену перепустку, ви одразу отримаєте ще одного унікального члена екіпажу й усі нагороди поліпшеної лінійки."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Інші нагороди: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "БОЙОВА ПЕРЕПУСТКА, СЕЗОН %(seasonNum)s"
 
 msgid "navigation/holidayFinal"
-msgstr "БОЙОВА ПЕРЕПУСТКА"
+msgstr "БОЙОВА ПЕРЕПУСТКА: РІЗДВЯНА ЗМОВА"
 
 msgid "navigation/intro"
 msgstr "БОЙОВА ПЕРЕПУСТКА, СЕЗОН %(seasonNum)s"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "БОЙОВА ПЕРЕПУСТКА. ЕЛІТНИЙ ШЛЯХ"
 
 msgid "navigation/progression"
-msgstr "ГЛАВА БОЙОВОЇ ПЕРЕПУСТКИ"
+msgstr "БОЙОВА ПЕРЕПУСТКА: РІЗДВЯНА ЗМОВА"
 
 msgid "navigation/tankmenScreen"
 msgstr "УНІКАЛЬНІ ЧЛЕНИ ЕКІПАЖУ"
@@ -1114,11 +1120,17 @@ msgstr "БОЙОВА ПЕРЕПУСТКА. ГЛАВА «%(chapter)s», ЕТАП 
 msgid "season/fullName/1002"
 msgstr "Пісня про зубра"
 
+msgid "season/fullName/1007"
+msgstr "Різдвяна змова"
+
 msgid "season/fullName/21"
 msgstr "Відсторонені"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "ПІСНЯ ПРО ЗУБРА"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "РІЗДВЯНА ЗМОВА"
 
 msgid "season/fullNameUppercased/21"
 msgstr "ВІДСТОРОНЕНІ"

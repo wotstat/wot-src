@@ -325,6 +325,27 @@ msgstr "Courses en famille"
 msgid "attachment/Mafia_Tommys_story/Cus_184_BP19_RacingKit"
 msgstr "Fair-play à la dure"
 
+msgid "attachment/News_Crew"
+msgstr "Équipe de reportage"
+
+msgid "attachment/News_Crew/Cus_319_TVNews_Satellite"
+msgstr "Antenne parabolique"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera"
+msgstr "Caméra de reportage"
+
+msgid "attachment/News_Crew/Cus_320_TVNews_Camera/description"
+msgstr "Des salles de réunion aux salons, suivez À la une pour des informations fiables, toutes les heures, à heure fixe. Nous sommes les premiers sur place, vous êtes les premiers informés."
+
+msgid "attachment/News_Crew/Cus_321_TVNews_Equipment1"
+msgstr "Baie de régie"
+
+msgid "attachment/News_Crew/Cus_322_TVNews_Equipment2"
+msgstr "Équipement d'enregistrement"
+
+msgid "attachment/News_Crew/Cus_323_TVNews_Equipment3"
+msgstr "Matériel du producteur"
+
 msgid "attachment/Nostalgia_Overload"
 msgstr "Une bonne dose de nostalgie"
 
@@ -426,6 +447,27 @@ msgstr "Ancre du festival"
 
 msgid "attachment/River_Race_Revelry/Cus_228_DB_Boat"
 msgstr "Bateau d'offrandes"
+
+msgid "attachment/Santa_Rocks"
+msgstr "Le Père Noël déchire"
+
+msgid "attachment/Santa_Rocks/Cus_329_SantaRocks_Husky"
+msgstr "Husky métalleux"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree"
+msgstr "Sapin heavy metal"
+
+msgid "attachment/Santa_Rocks/Cus_330_SantaRocks_XmasTree/description"
+msgstr "Un symbole d'acier froid incarnant l'esprit indomptable des fêtes, idéal pour répandre une joie explosive pendant les Opés des fêtes et bien au-delà."
+
+msgid "attachment/Santa_Rocks/Cus_331_SantaRocks_XmasBoxes"
+msgstr "Cadeaux de Noël au frais"
+
+msgid "attachment/Santa_Rocks/Cus_332_SantaRocks_Snowman"
+msgstr "Bonhomme de neige gonflable"
+
+msgid "attachment/Santa_Rocks/Cus_333_SantaRocks_Candy"
+msgstr "Sucres d'orge mortels"
 
 msgid "attachment/Search_and_Destroy"
 msgstr "Recherche et destruction"
@@ -3751,6 +3793,12 @@ msgstr "Azimuth"
 msgid "camouflage/bp2025_s19_usa/label"
 msgstr "Esprit radioamateur"
 
+msgid "camouflage/bp2026_december_1/label"
+msgstr "Noël rock'n'roll"
+
+msgid "camouflage/bp2026_december_2/label"
+msgstr "À la une"
+
 msgid "camouflage/bp2026_june_1/label"
 msgstr "Erg Chebbi"
 
@@ -5562,6 +5610,9 @@ msgstr "Ce motif de camouflage comprenait des taches multicolores de formes irr�
 
 msgid "camouflage/gift_camouflage_winter/label"
 msgstr "Hivernal à grandes taches"
+
+msgid "camouflage/gift_ny_27/label"
+msgstr "Classique des fêtes"
 
 msgid "camouflage/girls_und_panzer_2024_jatkosota/description"
 msgstr "?empty?"
@@ -17092,8 +17143,17 @@ msgstr "Je suis de la vieille école"
 msgid "inscription/special/special_898"
 msgstr "Ne faites pas de cauchemars"
 
+msgid "inscription/special/special_899"
+msgstr "Le Père Noël déchire !"
+
 msgid "inscription/special/special_90"
 msgstr "Grand Finals 2017, Moscou"
+
+msgid "inscription/special/special_900"
+msgstr "Noël, c'est le pied"
+
+msgid "inscription/special/special_901"
+msgstr "À l'antenne"
 
 msgid "inscription/special/special_906"
 msgstr "Aloha"
@@ -20679,6 +20739,15 @@ msgstr "Victoire épique lors de Guerres du métal"
 
 msgid "projection_decals/special/projection_decal_115/description"
 msgstr "Décernée aux membres du clan avec la plus grande série de victoires lors de l'évènement Guerres du métal sur la carte globale."
+
+msgid "projection_decals/special/projection_decal_1153"
+msgstr "Père Noël solo de guitare"
+
+msgid "projection_decals/special/projection_decal_1154"
+msgstr "Top 100"
+
+msgid "projection_decals/special/projection_decal_1155"
+msgstr "Explosez l'audimat"
 
 msgid "projection_decals/special/projection_decal_116"
 msgstr "Bannière étoilée"
@@ -26947,6 +27016,15 @@ msgstr "Boîte à outils de l'Ingénieur"
 msgid "special_style/EngineersToolkit_desc"
 msgstr "Un style toutes saisons qui peut être reçu durant l'évènement Waffenträger : Représailles."
 
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst"
+msgstr "Roues de vent et de feu"
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc"
+msgstr "Ce style fantastique rend hommage à l'esprit fougueux de Nezha."
+
+msgid "special_style/F106_Panhard_EBR_75_Mle1954_360_AAA_3Dst_desc/long"
+msgstr "« Ah… Nezha. Vous avez déjà entendu ce nom, n'est-ce pas ?\n\nEnfant trop indomptable pour le monde des mortels, il défia les cieux et provoqua la colère du Roi-dragon de la mer de l'Est, avant de connaître une fin tragique… du moins, en apparence.\n\nCar voyez-vous, mon enfant, il ne tarda pas à renaître et à devenir lui-même une divinité.\n\nAutour de lui virevoltait l'Écharpe armillaire, un redoutable ruban écarlate capable d'entraver ses ennemis. Dans sa main, la Lance à pointe de feu flamboyait plus fort que le soleil lui-même. Et à son poignet brillait le Cercle Qiankun, un artefact doré au pouvoir sans limites.\n\nOh, son histoire a été contée de mille façons, mais retenez cette leçon : toute rébellion ne mène pas à la ruine. »"
+
 msgid "special_style/F108_Panhard_EBR_105_MDXXIII4_3DSt"
 msgstr "Hot Rod"
 
@@ -29074,6 +29152,24 @@ msgstr "Un style toutes saisons digne d'un éclaireur stoïque."
 msgid "special_style/bp2025_s19_usa_desc/long"
 msgstr "« Je n'ai aucune idée de ce que nous allons trouver ici, mais je dispose de tous les renseignements dont j'ai besoin : il y a un signal, et nous sommes là pour le traquer. L'équipement est fiable, le terrain beaucoup moins, et la météo fait tout son possible pour nous ensevelir. Mais cela fait partie du travail. J'ai connu pire, et je confierai ma vie à mon équipe… mais espérons que cela ne soit pas nécessaire. Quoi qu'il en soit, qui que ce soit là-bas, il parle à quelqu'un, et nous ne rentrerons pas avant d'avoir découvert avec qui. »"
 
+msgid "special_style/bp2026_december_1"
+msgstr "Noël rock'n'roll"
+
+msgid "special_style/bp2026_december_1_desc"
+msgstr "Un style toutes saisons bruyant pour ceux qui comptent faire vibrer les fêtes de fin d'année."
+
+msgid "special_style/bp2026_december_1_desc/long"
+msgstr "C'était la veille de Noël, tout dormait dans la maison,\nPas même une souris ne troublait le silence de saison.\nQuand des lutins près du feu installèrent des amplis,\nPour qu'un tonnerre de rock fasse trembler la nuit.\nSoudain, par la cheminée, surgit un homme vêtu de rouge,\nIl brancha sa guitare et fit vibrer tout ce qui bouge.\nLe sapin frissonna, les sucres d'orge tremblèrent,\nLes yeux encore embrumés, tous en bas dévalèrent.\nDevant le Père Noël, la famille resta sous le choc,\nQuand il hurla son refrain : VIVE NOËL, LE PÈRE NOËL, C'EST ROCK !"
+
+msgid "special_style/bp2026_december_2"
+msgstr "À la une"
+
+msgid "special_style/bp2026_december_2_desc"
+msgstr "Un style toutes saisons pratique, conçu pour couvrir l'actualité depuis la ligne de front."
+
+msgid "special_style/bp2026_december_2_desc/long"
+msgstr "La chaîne d'information The Update a dévoilé aujourd'hui son premier « studio sur chenilles », un hybride inédit entre char et camion de reportage qui, selon son directeur, permettra à l'émission de « finir l'année en beauté ».\n\nDans un communiqué, le PDG Hartley a déclaré que ce véhicule unique permettrait à ses journalistes d'opérer en toute sécurité dans des zones à risque « où les autres chaînes n'oseraient pas s'aventurer ». Il a invité les téléspectateurs à suivre les reportages quotidiens d'À la une pendant les fêtes pour « exploser l'audimat », promettant une avalanche de « scoops explosifs »."
+
 msgid "special_style/bp2026_june_1"
 msgstr "Erg Chebbi"
 
@@ -30687,6 +30783,15 @@ msgstr "Un style unique toutes saisons reçu en terminant la collection du Nouve
 
 msgid "special_style/gift_NY_2019_desc/long"
 msgstr "Un style toutes saisons unique reçu en terminant la collection du Nouvel An magique lors de l'évènement Opés des fêtes 2019. Il replonge votre garage dans l'Atmosphère festive. Il n'y a aucune restriction de nation."
+
+msgid "special_style/gift_ny_27"
+msgstr "Classique des fêtes"
+
+msgid "special_style/gift_ny_27_desc"
+msgstr "Restez bien au chaud avec ce style toutes saisons aux élégantes couleurs des fêtes."
+
+msgid "special_style/gift_ny_27_desc/long"
+msgstr "Ah, les voilà ! Quel merveilleux spectacle !\nDes piles de cadeaux, emballés comme par miracle !\nDu houx, des lutins, des chaussettes bien garnies,\nEt dedans, j'imagine, des trésors à l'infini :\nDes toupies, des chocolats, des pyjamas bien douillets…\nTout cela est charmant, mais je reste insatisfait.\nCar le plus beau cadeau, vous le savez comme moi,\nC'est un char avec un canon et un coupole sur le toit !\nDes chenilles, une lunette de visée, tant qu'à faire,\nEt des crédits à ras bord, si ce n'est pas trop demander…\nVoilà un cadeau qu'on n'est pas près d'oublier !"
 
 msgid "special_style/girls_und_panzer"
 msgstr "Lycée Oarai"

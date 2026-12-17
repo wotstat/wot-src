@@ -265,6 +265,9 @@ msgstr "Kaujas Caurlaide"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Ziemassvētku sazvērstība"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Stoiķis"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "ZIEMASSVĒTKU SAZVĒRSTĪBA"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Pērciet Uzlaboto Caurlaidi"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Nopērkot Uzlaboto Caurlaidi, jūs nekavējoties saņemsiet Premium tanku ar unikālu 3D stilu un visas Uzlabotās Caurlaides Balvas."
+msgstr "Iegādājoties Uzlaboto caurlaidi, jūs nekavējoties saņemsiet vēl vienu unikālu apkalpes locekli un visas Uzlabotās caurlaides balvas."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Citas Balvas: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "KAUJAS CAURLAIDES %(seasonNum)s SEZONA"
 
 msgid "navigation/holidayFinal"
-msgstr "KAUJAS CAURLAIDE"
+msgstr "KAUJAS CAURLAIDE: ZIEMASSVĒTKU SAZVĒRESTĪBA"
 
 msgid "navigation/intro"
 msgstr "KAUJAS CAURLAIDES %(seasonNum)s SEZONA"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "KAUJAS CAURLAIDES ELITES TRASE"
 
 msgid "navigation/progression"
-msgstr "KAUJAS CAURLAIDES NODAĻA"
+msgstr "KAUJAS CAURLAIDE: ZIEMASSVĒTKU SAZVĒRESTĪBA"
 
 msgid "navigation/tankmenScreen"
 msgstr "UNIKĀLI APKALPES LOCEKĻI"
@@ -1114,11 +1120,17 @@ msgstr "KAUJAS CAURLAIDE: %(chapter)s NODAĻA, STADIJA %(level)s"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Ziemassvētku sazvērstība"
+
 msgid "season/fullName/21"
 msgstr "Piezemēts"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "ZIEMASSVĒTKU SAZVĒRSTĪBA"
 
 msgid "season/fullNameUppercased/21"
 msgstr "PIEZEMĒTS"

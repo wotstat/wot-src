@@ -265,6 +265,9 @@ msgstr "Pass di battaglia"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Cospirazione di Natale"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Stoico"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "COSPIRAZIONE DI NATALE"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Acquista il Pass migliorato"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Acquistando il Pass migliorato, riceverai immediatamente un veicolo Premium con uno stile 3D unico e tutte le ricompense del Pass migliorato."
+msgstr "Acquistando il Pass migliorato, riceverai immediatamente un altro membro dell'equipaggio unico e tutte le ricompense del Pass migliorato."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Altre ricompense: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "STAGIONE %(seasonNum)s DI PASS DI BATTAGLIA"
 
 msgid "navigation/holidayFinal"
-msgstr "PASS DI BATTAGLIA"
+msgstr "PASS DI BATTAGLIA: COSPIRAZIONE DI NATALE"
 
 msgid "navigation/intro"
 msgstr "STAGIONE %(seasonNum)s DI PASS DI BATTAGLIA"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "CIRCUITO ELITE DI PASS DI BATTAGLIA"
 
 msgid "navigation/progression"
-msgstr "CAPITOLO DI PASS DI BATTAGLIA"
+msgstr "PASS DI BATTAGLIA: COSPIRAZIONE DI NATALE"
 
 msgid "navigation/tankmenScreen"
 msgstr "MEMBRI DELL'EQUIPAGGIO UNICI"
@@ -1114,11 +1120,17 @@ msgstr "PASS DI BATTAGLIA: CAPITOLO %(chapter)s, FASE %(level)s"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Cospirazione di Natale"
+
 msgid "season/fullName/21"
 msgstr "Esonerati"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "COSPIRAZIONE DI NATALE"
 
 msgid "season/fullNameUppercased/21"
 msgstr "ESONERATI"

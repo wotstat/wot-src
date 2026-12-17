@@ -265,6 +265,9 @@ msgstr "Kovinis leidimas"
 msgid "chapter/fullName/10021"
 msgstr "Carmen de Bisonte"
 
+msgid "chapter/fullName/10071"
+msgstr "Kalėdų sąmokslas"
+
 msgid "chapter/fullName/1114"
 msgstr "Carmen de Bisonte"
 
@@ -282,6 +285,9 @@ msgstr "Stoikas"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "CARMEN DE BISONTE"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "KALĖDŲ SĄMOKSLAS"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "CARMEN DE BISONTE"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Pirkti pagerintą leidimą"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Nusipirkę pagerintą leidimą iš karto gausite Premium mašiną su unikaliu 3D stiliumi ir visus Pagerinto leidimo apdovanojimus."
+msgstr "Įsigiję pagerintą leidimą iš karto gausite dar vieną unikalų įgulos narį ir visus Pagerinto leidimo apdovanojimus."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Kiti apdovanojimai: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "KOVINIO LEIDIMO %(seasonNum)s SEZONAS"
 
 msgid "navigation/holidayFinal"
-msgstr "KOVINIS LEIDIMAS"
+msgstr "KOVINIS LEIDIMAS: KALĖDŲ SĄMOKSLAS"
 
 msgid "navigation/intro"
 msgstr "KOVINIO LEIDIMO %(seasonNum)s SEZONAS"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "KOVINIO LEIDIMO ELITINĖ GRANDINĖ"
 
 msgid "navigation/progression"
-msgstr "KOVINIO LEIDIMO SKYRIUS"
+msgstr "KOVINIS LEIDIMAS: KALĖDŲ SĄMOKSLAS"
 
 msgid "navigation/tankmenScreen"
 msgstr "UNIKALŪS ĮGULOS NARIAI"
@@ -1114,11 +1120,17 @@ msgstr "KOVINIS LEIDIMAS: SKYRIUS %(chapter)s, %(level)s ETAPAS"
 msgid "season/fullName/1002"
 msgstr "Carmen de Bisonte"
 
+msgid "season/fullName/1007"
+msgstr "Kalėdų sąmokslas"
+
 msgid "season/fullName/21"
 msgstr "Arčiau žemės"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "CARMEN DE BISONTE"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "KALĖDŲ SĄMOKSLAS"
 
 msgid "season/fullNameUppercased/21"
 msgstr "ARČIAU ŽEMĖS"

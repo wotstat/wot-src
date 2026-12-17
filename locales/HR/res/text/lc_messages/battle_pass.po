@@ -265,6 +265,9 @@ msgstr "Borbena propusnica"
 msgid "chapter/fullName/10021"
 msgstr "Bizonova pjesma"
 
+msgid "chapter/fullName/10071"
+msgstr "BOŽIĆNA UROTA"
+
 msgid "chapter/fullName/1114"
 msgstr "Bizonova pjesma"
 
@@ -282,6 +285,9 @@ msgstr "Stoik"
 
 msgid "chapter/fullNameUppercased/10021"
 msgstr "BIZONOVA PJESMA"
+
+msgid "chapter/fullNameUppercased/10071"
+msgstr "BOŽIĆNA UROTA"
 
 msgid "chapter/fullNameUppercased/1114"
 msgstr "BIZONOVA PJESMA"
@@ -479,7 +485,7 @@ msgid "holidayFinalScreen/buyState/buyButton"
 msgstr "Kupi Poboljšanu propusnicu"
 
 msgid "holidayFinalScreen/buyState/description"
-msgstr "Kupnjom Poboljšane propusnice ćete odmah dobiti premium vozilo s jedinstvenim 3D stilom i svim nagradama Poboljšane propusnice."
+msgstr "Kupnjom Poboljšane propusnice ćete odmah dobiti još jednog jedinstvenog člana posade i sve nagrade Poboljšane propusnice."
 
 msgid "holidayFinalScreen/buyState/moreRewards"
 msgstr "Ostale nagrade: %(count)s"
@@ -737,7 +743,7 @@ msgid "navigation/chapterChoice"
 msgstr "SEZONA %(seasonNum)s BORBENE PROPUSNICE"
 
 msgid "navigation/holidayFinal"
-msgstr "BORBENA PROPUSNICA"
+msgstr "BORBENA PROPUSNICA: BOŽIĆNA UROTA"
 
 msgid "navigation/intro"
 msgstr "SEZONA %(seasonNum)s BORBENE PROPUSNICE"
@@ -746,7 +752,7 @@ msgid "navigation/postProgression"
 msgstr "ELITNI NAPREDAK BORBENE PROPUSNICE"
 
 msgid "navigation/progression"
-msgstr "POGLAVLJE BORBENE PROPUSNICE"
+msgstr "BORBENA PROPUSNICA: BOŽIĆNA UROTA"
 
 msgid "navigation/tankmenScreen"
 msgstr "JEDINSTVENI ČLANOVI POSADE"
@@ -1114,11 +1120,17 @@ msgstr "BORBENA PROPUSNICA: POGLAVLJE %(chapter)s, ETAPA %(level)s"
 msgid "season/fullName/1002"
 msgstr "Bizonova pjesma"
 
+msgid "season/fullName/1007"
+msgstr "BOŽIĆNA UROTA"
+
 msgid "season/fullName/21"
 msgstr "Uzemljen"
 
 msgid "season/fullNameUppercased/1002"
 msgstr "BIZONOVA PJESMA"
+
+msgid "season/fullNameUppercased/1007"
+msgstr "BOŽIĆNA UROTA"
 
 msgid "season/fullNameUppercased/21"
 msgstr "UZEMLJEN"
