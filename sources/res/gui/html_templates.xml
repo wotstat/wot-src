@@ -770,6 +770,7 @@ _(#invites:invites/text/fort/defence) &lt;font color="#c9c9b6"&gt;%(clanAbbrev)s
 				<battle_bonus_x5>&lt;/font&gt;&lt;img src='img://gui/maps/icons/library/bonus_x5.png' width='46' height='18' vspace='-4' /&gt;&lt;font color='#95907F'&gt;(x%(value)s) &lt;/font&gt;</battle_bonus_x5>
 				<crew_bonus_x3>&lt;/font&gt;&lt;img src='img://gui/maps/icons/library/bonus_x3.png' width='46' height='18' vspace='-4' /&gt;&lt;font color='#95907F'&gt;(x%(value)s) &lt;/font&gt;</crew_bonus_x3>
 				<earlyAccessToken>_(#quests:bonuses/item/earlyAccessToken): %(count)d &lt;img src='img://gui/maps/icons/quests/bonuses/small/earlyAccessToken.png' width='16' height='16' vspace='-4'/&gt;</earlyAccessToken>
+				<tankAcademyVehicleOffer>&lt;font color='#95907F'&gt;%(value)s&lt;/font&gt;</tankAcademyVehicleOffer>
 				<versusAIProgressionsToken>&lt;img src='img://gui/maps/icons/missions/tokens/16x16/token_%(progressionName)s.png' width='16' height='16' vspace='-4'/&gt;&lt;font color='#95907F'&gt; %(valueName)s (x%(count)s)&lt;/font&gt;</versusAIProgressionsToken>
 				<entitlement>%(value)s)</entitlement>
 				<paragonsUnlocks>_(#quests:bonusName/paragonsUnlocks)%(value)s</paragonsUnlocks>
