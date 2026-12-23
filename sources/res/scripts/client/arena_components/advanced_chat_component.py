@@ -722,7 +722,7 @@ class AdvancedChatComponent(ClientArenaComponent):
                 command = BattleCommandFactory.createByAction(actionID=actionID, args=protoData)
                 self._handleRegularCommand(command)
             elif replyToActionName == BATTLE_CHAT_COMMAND_NAMES.GOING_THERE or replyToActionName in _CHAT_CMD_CREATE_IF_NO_ORIGINAL_COMMAND_BASES:
-                cmdGoingThere = g_mutedMessages.pop(targetID)
+                cmdGoingThere = g_mutedMessages[targetID]
                 protoData = cmdGoingThere.getCommandData()
                 protoData[b'int64Arg1'] = replierVehicleID
                 if replyToActionName == BATTLE_CHAT_COMMAND_NAMES.GOING_THERE:

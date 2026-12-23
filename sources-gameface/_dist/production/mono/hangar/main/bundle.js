@@ -16251,7 +16251,7 @@ function UB({
           }),
         }),
         (0, ri.jsxs)(un.div, {
-          style: { ...M, opacity: E.val.to([30, 50], [0, 1]) },
+          style: { ...M, opacity: E.val.to([30, 50], [0, 1], "clamp") },
           className: (0, ed.default)(FB.container, FB[`container__${p}`]),
           children: [
             (0, ri.jsx)(qB, {

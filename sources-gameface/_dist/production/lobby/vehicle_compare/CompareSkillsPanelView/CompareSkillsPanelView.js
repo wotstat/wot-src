@@ -1931,7 +1931,10 @@
                     }),
                   ),
                 [o],
-              );
+              ),
+              d = (0, i.useCallback)(() => {
+                (j.playClick(), n.click());
+              }, [n]);
             return (
               (0, i.useEffect)(() => u(), [u, l.length]),
               (0, i.useEffect)(
@@ -1961,7 +1964,7 @@
                   { className: Se },
                   a().createElement(
                     "div",
-                    { className: Le, onClick: n.click, onMouseEnter: j.playHighlight },
+                    { className: Le, onClick: d, onMouseEnter: j.playHighlight },
                     s ? a().createElement(te, { skills: l }) : a().createElement(be, null),
                   ),
                   s &&

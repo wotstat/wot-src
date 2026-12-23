@@ -9,8 +9,8 @@
 	<postProgressionTree>role_ATSPG_sniper</postProgressionTree>
 	<customRoleSlotOptions>3 5</customRoleSlotOptions>
 	<speedLimits>
-		<forward>50</forward>
-		<backward>18</backward>
+		<forward>55</forward>
+		<backward>20</backward>
 	</speedLimits>
 	<invisibility>
 		<moving>0.221</moving>
@@ -73,7 +73,7 @@
 		</armor>
 		<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
 		<weight>8120</weight>
-		<maxHealth>1280</maxHealth>
+		<maxHealth>1320</maxHealth>
 		<ammoBayHealth>
 			<maxHealth>230</maxHealth>
 			<maxRegenHealth>173</maxRegenHealth>
@@ -507,7 +507,7 @@
 			<terrainResistance>1 1.2 2</terrainResistance>
 			<brakeForce>24000</brakeForce>
 			<rotationIsAroundCenter>true</rotationIsAroundCenter>
-			<rotationSpeed>28</rotationSpeed>
+			<rotationSpeed>33</rotationSpeed>
 			<shotDispersionFactors>
 				<vehicleMovement>0.16</vehicleMovement>
 				<vehicleRotation>0.16</vehicleRotation>
@@ -1542,8 +1542,8 @@
 			</armor>
 			<primaryArmor>armor_1 armor_3 armor_4</primaryArmor>
 			<weight>4350</weight>
-			<maxHealth>320</maxHealth>
-			<rotationSpeed>19</rotationSpeed>
+			<maxHealth>330</maxHealth>
+			<rotationSpeed>35</rotationSpeed>
 			<turretRotatorHealth>
 				<maxHealth>170</maxHealth>
 				<maxRegenHealth>85</maxRegenHealth>
@@ -1630,10 +1630,10 @@
 					</pitchLimits>
 					<invisibilityFactorAtShot>0.225</invisibilityFactorAtShot>
 					<shotDispersionRadius>0.33</shotDispersionRadius>
-					<reloadTime>5</reloadTime>
+					<reloadTime>5.3</reloadTime>
 					<shotDispersionFactors>
 						<turretRotation>0.1</turretRotation>
-						<afterShot>3</afterShot>
+						<afterShot>2.5</afterShot>
 						<whileGunDamaged>2.0</whileGunDamaged>
 					</shotDispersionFactors>
 					<aimingTime>1.6</aimingTime>
@@ -2189,7 +2189,7 @@
 			<engines>
 				<ZTS_Martin_V12_vznetovy_vz_70>
 					<smplEnginePower>480</smplEnginePower>
-					<smplFwMaxSpeed>50</smplFwMaxSpeed>
+					<smplFwMaxSpeed>55</smplFwMaxSpeed>
 				</ZTS_Martin_V12_vznetovy_vz_70>
 			</engines>
 			<chassis>

@@ -124,6 +124,10 @@ class ModelStickers(object):
     def partIdxOverriden(self):
         return self.__partIdxOverriden
 
+    @property
+    def isDamaged(self):
+        return self.__isDamaged
+
     def attachStickers(self, model, partIdx, parentNode, isDamaged, toPartRootMatrix=None):
         self.detachStickers()
         self.__model = model
@@ -759,6 +763,7 @@ class VehicleStickers(object):
         self.__parametrizedDamageStickers = {}
         self.__pendingParametrizedDamageStickers = {}
         self.__stickers = {}
+        self.__insigniaReceivers = {}
         for componentName, emblemSlots in componentSlots:
             if componentName == Insignia.Types.SINGLE:
                 componentIdx = Insignia.Indexes.SINGLE
@@ -818,6 +823,7 @@ class VehicleStickers(object):
             componentStickers = self.__stickers[key]
             componentStickers.stickers.attachStickers(gunGeometry, gunPartIdx, gunNode, isDamaged, toPartRoot)
             componentStickers.stickers.bindReceiver(gunReceiverId)
+            self.__insigniaReceivers.pop(key, None)
 
         if collisionComponent:
             for code, sticker in self.__parametrizedDamageStickers.items():
@@ -842,15 +848,34 @@ class VehicleStickers(object):
                 self.__delParametrizedDamageSticker(sticker.handle)
                 sticker.handle = None
 
+        self.__insigniaReceivers.clear()
         return
 
-    def attachInsigniaReceiverStickers(self, vehiclePart, modelLink, offsetToRootMatrix, componentID):
+    def attachInsigniaReceiverStickers(self, vehiclePart, modelLink, offsetToRootMatrix, componentID, receiverGameObjectId):
         if vehiclePart in self.__stickers:
             componentStickers = self.__stickers[vehiclePart]
             componentStickers.stickers.detachStickers()
             componentStickers.stickers.attachInsigniaSticker(modelLink, 0, offsetToRootMatrix)
             componentStickers.stickers.bindReceiver(componentID)
+            self.__insigniaReceivers[vehiclePart] = receiverGameObjectId
         return
+
+    def detachInsigniaReceiverStickers(self, vehiclePart, receiverGameObjectId, compoundModel):
+        if self.__insigniaReceivers.get(vehiclePart) != receiverGameObjectId:
+            return
+        else:
+            self.__insigniaReceivers.pop(vehiclePart, None)
+            componentStickers = self.__stickers[vehiclePart]
+            isDamaged = componentStickers.stickers.isDamaged
+            componentStickers.stickers.detachStickers()
+            gunNode, toPartRoot = self.__getInsigniaAttachNode(vehiclePart, isDamaged, compoundModel)
+            if gunNode is None:
+                return
+            gunPartIdx = TankPartIndexes.GUN
+            stickerSystem = CGF.getSystem(self.__go.spaceID, VehicleStickersSystem)
+            componentStickers.stickers.attachStickers(compoundModel.getPartGeometryLink(gunPartIdx), gunPartIdx, gunNode, isDamaged, toPartRoot)
+            componentStickers.stickers.bindReceiver(stickerSystem.getReceiverId(self.__go, gunPartIdx))
+            return
 
     def bindReceiver(self, partIdx, receiverId):
         for componentStickers in viewvalues(self.__stickers):

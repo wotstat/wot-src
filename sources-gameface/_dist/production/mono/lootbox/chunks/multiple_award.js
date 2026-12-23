@@ -276,7 +276,7 @@ function Ue({ children: e, className: a, ...s }) {
 }),
   (Ue.Glow = function ({ className: e, src: a }) {
     const s = (0, ve.useRef)(null);
-    return (q(s), (0, ke.jsx)(w, { className: i(Le, e), src: a, autoplay: !0, loop: !0, ref: s }));
+    return (re(s), (0, ke.jsx)(w, { className: i(Le, e), src: a, autoplay: !0, loop: !0, ref: s }));
   }),
   (Ue.VehicleTitle = function ({ vehicleName: e, className: a = "" }) {
     return (0, ke.jsx)("div", { className: i(qe, a), children: e });
@@ -445,14 +445,14 @@ var Ke = { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
       u = i.info.eventName.get(),
       [_, w] = (0, ve.useState)(!1),
       { tooltipContentId: g, tooltipId: v } = e,
-      b = pe(me, (e) => e.value),
+      b = pe(q, (e) => e.value),
       [h, y] = a(C(e) ? ia : Je),
       [R, O] = a(sa),
       [T, k] = a(() => ({ from: wa })),
       V = x({
         contentId: Number(g),
         args: { tooltipId: v, boxCategory: e.icon, eventName: u },
-        disabled: b !== ce.initial,
+        disabled: b !== me.initial,
       }),
       S =
         e.name === c.PremiumPlus
@@ -505,13 +505,13 @@ var Ke = { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
       }),
       (0, ve.useEffect)(() => {
         switch (b) {
-          case ce.skip:
+          case me.skip:
             k.set(ga);
             break;
-          case ce.preparation:
+          case me.preparation:
             k.set(wa);
             break;
-          case ce.page:
+          case me.page:
             k.start(va);
         }
       }, [b]));
@@ -646,23 +646,23 @@ var Ke = { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
       { resources: p, rewardsListByBoxes: u } = e.computes,
       { texts: _ } = p(),
       f = u(),
-      w = pe(me, (e) => e.value),
+      w = pe(q, (e) => e.value),
       g = le(be),
       v = F();
     (0, ve.useEffect)(() => {
-      switch (Y(w)) {
-        case ce.skip:
+      switch (Q(w)) {
+        case me.skip:
           g.skipAll();
           break;
-        case ce.preparation:
+        case me.preparation:
           g.reset();
           break;
-        case ce.rewards:
+        case me.rewards:
           g.start();
       }
     }, [w]);
     return (0, ke.jsxs)(oe, {
-      className: i(ya, w === ce.initial && Ra),
+      className: i(ya, w === me.initial && Ra),
       children: [
         de(d, m) &&
           (0, ke.jsx)(oe.Overlay, {
@@ -702,7 +702,7 @@ var Ke = { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
             actions: {
               ...a,
               openNext: () => {
-                (a.incSessionalNumberOpenings(), me.send({ type: X.toPreparation }));
+                (a.incSessionalNumberOpenings(), q.send({ type: ce.toPreparation }));
               },
             },
             balance: s,
@@ -732,11 +732,11 @@ var Ke = { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
       c = e.info.isReopen.get(),
       l = e.computes.multimediaResource(),
       d = e.computes.isOpeningComplex(),
-      p = pe(me, (e) => e.value),
+      p = pe(q, (e) => e.value),
       u = le(be);
     ((0, ve.useEffect)(() => {
       const e = (e) => {
-        e.name === Ae && me.send({ type: X.toPage });
+        e.name === Ae && q.send({ type: ce.toPage });
       };
       return (
         u.events.on("change", e),
@@ -746,22 +746,22 @@ var Ke = { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
       );
     }, [u.events]),
       v(() => {
-        p === ce.initial && a.close();
+        p === me.initial && a.close();
       }),
       (0, ve.useEffect)(
         () => (
-          me.start(),
+          q.start(),
           () => {
-            me.stop();
+            q.stop();
           }
         ),
         [],
       ),
       (0, ve.useEffect)(() => {
-        me.send({ type: X.setAnimationComplex, isAnimationComplex: t && d });
+        q.send({ type: ce.setAnimationComplex, isAnimationComplex: t && d });
       }, [t, d]),
-      re(c, n, p));
-    const { loadingStyle: _, contentStyle: f } = ee(p, a.openNext);
+      ee(c, n, p));
+    const { loadingStyle: _, contentStyle: f } = Y(p, a.openNext);
     return (0, ke.jsxs)(U, {
       className: Aa,
       ref: u.rootRef,
@@ -774,12 +774,12 @@ var Ke = { opacity: 1, transform: "translateX(0rem)", filter: "brightness(1)" },
           onPlay: () => a.setIsVideoPlaying(!0),
           onEnded: () => a.setIsVideoPlaying(!1),
         }),
-        Y(p) !== Q &&
+        Q(p) !== X &&
           (0, ke.jsx)(m.div, {
             style: f,
             children: (0, ke.jsx)(U.Content, { children: (0, ke.jsx)(Ca, {}) }),
           }),
-        p === ce.waiting &&
+        p === me.waiting &&
           (0, ke.jsx)(m.div, {
             style: _,
             className: Oa,

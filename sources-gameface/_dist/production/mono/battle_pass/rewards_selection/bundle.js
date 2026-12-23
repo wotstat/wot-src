@@ -553,7 +553,7 @@ var xe = {
     tabBorderImage__active: "Content_tabBorderImage__active_81864d24",
     tabBorderImage__hover: "Content_tabBorderImage__hover_a26dd782",
     tabContent: "Content_tabContent_c4bf3aa",
-    contentTab: "Content_contentTab_d65f5b89",
+    contentTab: "Content_contentTab_81acab27",
     contentTab__shown: "Content_contentTab__shown_9936ffdd",
     footer: "Content_footer_eaf6c6e0",
     bottomLip: "Content_bottomLip_f6b13712",

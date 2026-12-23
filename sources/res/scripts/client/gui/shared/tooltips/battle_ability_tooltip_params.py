@@ -351,6 +351,7 @@ g_battleAbilityParamsRenderers = {b'FixedTextParam': (makeRenderer(FixedTextPara
    b'DirectMetersTextParam': (makeRenderer(DirectMetersTextParam.extendBlocks)), 
    b'MulDirectPercentageTextParam': (makeRenderer(DirectPercentageTextParam.extendBlocks)), 
    b'AddDirectPercentageTextParam': (makeRenderer(DirectPercentageTextParam.extendBlocks, isMultiplier=False)), 
+   b'AddDirectPercentagePerSecondTextParam': (makeRenderer(DirectPercentageTextParam.extendBlocks, isMultiplier=False)), 
    b'MulReciprocalPercentageTextParam': (makeRenderer(ReciprocalPercentageTextParam.extendBlocks)), 
    b'AddReciprocalPercentageTextParam': (makeRenderer(ReciprocalPercentageTextParam.extendBlocks, isMultiplier=False)), 
    b'ShellStunSecondsTextParam': (makeRenderer(ShellStunSecondsTextParam.extendBlocks)), 

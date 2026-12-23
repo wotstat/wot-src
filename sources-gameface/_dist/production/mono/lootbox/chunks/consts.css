@@ -1,4 +1,4 @@
-@keyframes Background_fadeIn_26effab7 {
+@keyframes RarityLayer_fadeIn_6794bff8 {
   from {
     opacity: 0;
   }
@@ -8,14 +8,33 @@
 }
 /* stylelint-disable selector-no-qualifying-type */
 /* stylelint-disable selector-no-qualifying-type */
-.Background_c9c07c32 {
-  width: 100%;
-  height: 100%;
-  overflow: hidden;
-  position: relative;
+.RarityLayer_video__fadeIn_8f8078a5,
+.RarityLayer_base__fadeIn_3f5ecc48 {
+  transition-timing-function: linear;
+  transition-duration: var(--layer-fade-duration);
+  transition-property: opacity;
 }
 
-.Background_image_935043b1 {
+.RarityLayer_ef62a47b {
+  opacity: 0;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: 0;
+}
+.RarityLayer_base__show_6794bff8,
+.RarityLayer_base__hideDelayed_21478194 {
+  opacity: 1;
+  z-index: 1;
+}
+.RarityLayer_base__fadeIn_3f5ecc48 {
+  opacity: 1;
+  z-index: 2;
+}
+
+.RarityLayer_image_3586fbf2 {
   background: no-repeat center/cover;
   opacity: 0;
   position: absolute;
@@ -24,22 +43,22 @@
   bottom: 0;
   left: 0;
 }
-.Background_image__show_7f14a6c7 {
+.RarityLayer_image__show_8f8078a5 {
   opacity: 1;
 }
 
-.Background_c9c07c32 .Background_video_ef91df {
+.RarityLayer_video_c1ec256b {
   opacity: 0;
   position: absolute;
   top: 50%;
   left: 50%;
   transform: translate(-50%, -50%);
 }
-.Background_c9c07c32 .Background_video__show_7f14a6c7 {
+.RarityLayer_video__show_8f8078a5 {
   opacity: 1;
 }
-.Background_c9c07c32 .Background_video__hide_d60dcdcb {
-  display: none;
+.RarityLayer_video__fadeIn_8f8078a5 {
+  opacity: 1;
 }
 @keyframes BackgroundSwitcher_fadeIn_e3a89c70 {
   from {
@@ -51,27 +70,10 @@
 }
 /* stylelint-disable selector-no-qualifying-type */
 /* stylelint-disable selector-no-qualifying-type */
-.BackgroundSwitcher_61eb6080 {
+.BackgroundSwitcher_77d2b810 {
+  overflow: hidden;
   position: relative;
   z-index: 0;
-}
-
-.BackgroundSwitcher_61eb6080 .BackgroundSwitcher_background_52e8d550 {
-  position: absolute;
-  top: 0;
-  right: 0;
-  bottom: 0;
-  left: 0;
-  transition: opacity 0.25s linear;
-}
-.BackgroundSwitcher_61eb6080 .BackgroundSwitcher_background__show_121a5362 {
-  opacity: 1;
-  z-index: -1;
-}
-.BackgroundSwitcher_61eb6080 .BackgroundSwitcher_background__hide_e139ddcb {
-  opacity: 0;
-  z-index: -2;
-  transition-delay: 0.6s;
 }
 @keyframes Content_fadeIn_da09528a {
   from {

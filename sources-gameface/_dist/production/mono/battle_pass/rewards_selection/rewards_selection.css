@@ -1067,10 +1067,10 @@
   position: relative;
 }
 
-.Content_contentTab_d65f5b89 {
+.Content_contentTab_81acab27 {
   opacity: 0;
   animation-name: Content_fadeIn_da09528a;
-  animation-duration: 0.5;
+  animation-duration: 0.5s;
   animation-fill-mode: forwards;
   animation-timing-function: ease-in;
   animation-delay: 0s;
@@ -1082,7 +1082,7 @@
   opacity: 0;
   pointer-events: none;
 }
-.mediaLarge .Content_contentTab_d65f5b89 {
+.mediaLarge .Content_contentTab_81acab27 {
   width: 1314rem;
 }
 .Content_contentTab__shown_9936ffdd {

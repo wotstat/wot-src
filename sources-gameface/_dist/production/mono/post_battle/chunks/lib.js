@@ -31739,29 +31739,30 @@ var $x = Fp("Table", Px),
   }),
   (qx.behaviours = _S));
 var Wx = "TruncateText_dcb41d92",
-  Kx = (0, se.forwardRef)(function ({ text: e, tooltipParams: t, className: n, ...r }, o) {
-    const i = Md({ header: t?.header, body: t?.body || e }),
-      a = (0, se.useRef)(null),
-      [l, s] = (0, se.useState)(!1),
-      u = (0, se.useCallback)(() => {
-        a.current &&
-          s(a.current.scrollWidth - Math.ceil(a.current.getBoundingClientRect().width) > 0);
-      }, []);
-    return (
-      (0, se.useEffect)(() => {
-        l || i.onMouseLeave();
-      }, [l, i]),
-      Ll(u, [u]),
-      kd(u, [u]),
-      Ol(a, u),
-      (0, fl.jsx)("div", {
-        ...r,
-        ref: Xf([o, a]),
-        className: de(Wx, n),
-        ...(l ? i : {}),
-        children: e,
-      })
-    );
+  Kx = (0, se.forwardRef)(function (
+    { text: e, tooltipParams: t, className: n, onMouseEnter: r, onMouseLeave: o, onClick: i, ...a },
+    l,
+  ) {
+    const s = Md({ header: t?.header, body: t?.body || e }),
+      u = (0, se.useRef)(null);
+    return (0, fl.jsx)("div", {
+      ...a,
+      ref: Xf([l, u]),
+      className: de(Wx, n),
+      onMouseEnter: function (e) {
+        (r?.(e),
+          u.current &&
+            u.current.scrollWidth - Math.ceil(u.current.getBoundingClientRect().width) > 0 &&
+            s.onMouseEnter(e));
+      },
+      onMouseLeave: function (e) {
+        (o?.(e), s.onMouseLeave());
+      },
+      onClick: function (e) {
+        (i?.(e), s.onClick());
+      },
+      children: e,
+    });
   }),
   Qx = { x24x24: "24x24", x32x32: "32x32", x48x48: "48x48" },
   Yx = {

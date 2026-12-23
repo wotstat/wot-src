@@ -261,8 +261,17 @@ def forwardAsFuture(value):
         return _AlwaysReadyFuture(_FulfilledPromiseResult(value, None))
 
 
-class TimeoutError(SoftException):
-    pass
+try:
+    from BWTwoWay import BWCustomError
+
+    class TimeoutError(SoftException, BWCustomError):
+        pass
+
+
+except ImportError:
+
+    class TimeoutError(SoftException):
+        pass
 
 
 class BrokenPromiseError(SoftException):

@@ -3113,6 +3113,7 @@ This bug is reproduced in Google Chrome 81.0.4044.113
   height: 24rem;
 }
 
+/* This file has been edited with the assistance of an AI tool. */
 .Content_base_bfd91 {
   display: flex;
   flex-direction: column;
@@ -3120,13 +3121,13 @@ This bug is reproduced in Google Chrome 81.0.4044.113
   padding: 15rem 20rem 14rem;
   pointer-events: none;
 }
-
 .Content_base__disabled_e88c3 {
   opacity: 0.5;
 }
 .Content_content_cabfb {
   display: flex;
   flex-direction: column;
+  width: 100%;
   margin-bottom: 1rem;
 }
 .Content_name_d57b6 {
@@ -3135,6 +3136,8 @@ This bug is reproduced in Google Chrome 81.0.4044.113
   font-weight: 700;
   line-height: 1.15;
   width: 100%;
+  margin: -14rem;
+  padding: 14rem;
   text-overflow: ellipsis;
   white-space: nowrap;
   overflow: hidden;

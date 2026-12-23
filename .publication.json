@@ -1,7 +1,7 @@
 {
   "branch": "wot-common-test",
   "client_type": "sd",
-  "commit_subject": "2.4.3.0 #1022",
+  "commit_subject": "2.4.3.0 #1023",
   "counts": {
     "locales": {
       "EN": 281,
@@ -13,7 +13,7 @@
     "stubs": 102
   },
   "default_locale": "EN",
-  "descriptor_sha256": "c7e1980929c8d819343432a2450fb91ed90608342d61ed599548a882eae94417",
+  "descriptor_sha256": "5d1497db2eb4c83a0383778e602d4b7bd75b634867255a8018b91089ea2b72a8",
   "languages": [
     "EN",
     "RU"
@@ -21,8 +21,8 @@
   "publisher": "wargaming",
   "schema_version": 1,
   "snapshot_contract_version": "1.1.0",
-  "snapshot_created_at": "2026-12-17T14:24:16.214405Z",
-  "snapshot_id": "sha256:3e564528da485a4587a764b366d572da6f87ac72555a2b80479494ec28473f45",
+  "snapshot_created_at": "2026-12-23T18:42:26.668833Z",
+  "snapshot_id": "sha256:5db045725910dfc8ff4354778cc52f2efa7151a2d44e39e5c661e1621823996b",
   "target": "wot-common-test",
-  "version_name": "2.4.3.5560"
+  "version_name": "2.4.3.5562"
 }

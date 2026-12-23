@@ -151,6 +151,7 @@ class AbilitiesTemplates(object):
            b'DirectMetersTextParam': templateMeters, 
            b'MulDirectPercentageTextParam': templatePercents, 
            b'AddDirectPercentageTextParam': templatePercents, 
+           b'AddDirectPercentagePerSecondTextParam': (self.percentsBySecond), 
            b'MulReciprocalPercentageTextParam': templatePercents, 
            b'AddReciprocalPercentageTextParam': templatePercents, 
            b'ShellStunSecondsTextParam': templateSeconds, 
@@ -161,18 +162,6 @@ class AbilitiesTemplates(object):
            b'AddNestedPercentageTextParam': templatePercents, 
            b'NestedShellStunSecondsTextParam': templateSeconds, 
            b'MulNestedPercentageTextTupleValueParam': templatePercents}
-
-    @property
-    def skillParamsByIdentifier(self):
-        return {b'healthRegenPerTick': (self.percentsBySecond)}
-
-    def getSkillParamTemplate(self, param, tooltipIdentifier, tooltipRenderer):
-        if isinstance(param, str):
-            return self.default
-        templatesByIdentifier = self.skillParamsByIdentifier
-        if tooltipIdentifier in templatesByIdentifier:
-            return templatesByIdentifier[tooltipIdentifier]
-        return self.skillParams.get(tooltipRenderer, self.default)
 
 
 TEMPLATES = AbilitiesTemplates(R.strings.fl_battle_abilities_setup.infoPanel.param.valueTemplate)
@@ -198,7 +187,7 @@ def getSkillParams(skillLevelData):
                    b'value': (str(param)), 
                    b'sign': (SKILL_PARAM_SIGN.get(tooltipIdentifier, b'')), 
                    b'isDynamic': False, 
-                   b'valueTemplate': (str(backport.text(TEMPLATES.getSkillParamTemplate(param, tooltipIdentifier, tooltipRenderer))))})
+                   b'valueTemplate': (str(backport.text(TEMPLATES.default if isinstance(param, str) else TEMPLATES.skillParams.get(tooltipRenderer, TEMPLATES.default))))})
 
     paramsById = defaultdict(list)
     valuesById = defaultdict(set)

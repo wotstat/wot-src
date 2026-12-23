@@ -6,3 +6,8 @@ class MobilityRammingWidgetMeta(VehicleMechanicWidget):
         if self._isDAAPIInited():
             return self.flashObject.as_setProgress(progress, isInstantly)
         return
+
+    def as_setAvailableS(self, value):
+        if self._isDAAPIInited():
+            return self.flashObject.as_setAvailable(value)
+        return

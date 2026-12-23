@@ -15,8 +15,8 @@ import {
   St as p,
   V as _,
   Wt as f,
-  a as g,
-  d as b,
+  a as b,
+  d as g,
   nt as x,
   pt as w,
   q as h,
@@ -37,17 +37,17 @@ import {
   S as M,
   _ as X,
   a as K,
-  c as Q,
-  d as U,
-  f as Y,
-  g as J,
-  h as Z,
-  i as ee,
-  l as ae,
-  m as se,
-  n as te,
-  o as re,
-  p as ie,
+  b as Q,
+  c as U,
+  d as Y,
+  f as J,
+  g as Z,
+  h as ee,
+  i as ae,
+  l as se,
+  m as te,
+  n as re,
+  o as ie,
   r as ne,
   s as oe,
   t as le,
@@ -66,7 +66,7 @@ var fe = {
     open: D.open,
     openRare: D.openRare,
   },
-  ge = {
+  be = {
     images: {
       previewIcon: "awardViews.previewIcon",
       compensationIcon: "common.icons.compensation.s36x36",
@@ -100,7 +100,7 @@ var fe = {
     },
     sounds: fe,
   },
-  be = {
+  ge = {
     dynamicVideos: { boxesOpening: "awardViews.openingBoxVideo" },
     dynamicTexts: { rewardsPremiumDay: "common.rewards.premiumDay" },
     dynamicImages: { boxesOpening: "awardViews.openingBox" },
@@ -121,8 +121,8 @@ var fe = {
           reroll: e.object("reroll"),
           activeRareReward: p.box(null),
         },
-        t = _(() => V(ge, a.root.get().eventName), { equals: d }),
-        i = _(() => z(be, a.root.get().eventName), { equals: d }),
+        t = _(() => V(be, a.root.get().eventName), { equals: d }),
+        i = _(() => z(ge, a.root.get().eventName), { equals: d }),
         n = _(() => s(a.bonuses.get(), (e) => I(e.rarity)), { equals: d }),
         o = _(() => {
           const { boxCategory: e } = a.root.get(),
@@ -296,12 +296,12 @@ var He = {
     to: [{ opacity: 1, filter: "brightness(2)" }, $e],
     config: { duration: 600, easing: f.easeInOutCubic },
     onRest: () => {
-      pe.send({ type: X.toPage });
+      Q.send({ type: de.toPage });
     },
   },
   Fe = u(function ({ className: e }) {
     const { model: s } = we(),
-      t = _e(pe, (e) => e.value),
+      t = _e(Q, (e) => e.value),
       { texts: n } = s.computes.resources(),
       { dynamicTexts: o } = s.computes.dynamicResources(),
       d = s.extraBonuses.get(),
@@ -309,13 +309,13 @@ var He = {
     return (
       (0, he.useEffect)(() => {
         switch (t) {
-          case de.skip:
+          case pe.skip:
             p.set($e);
             break;
-          case de.preparation:
+          case pe.preparation:
             p.set(Le);
             break;
-          case de.extra:
+          case pe.extra:
             p.start(qe);
         }
       }, [t, p]),
@@ -373,7 +373,7 @@ function Ue({ children: e, className: a }) {
   return (0, ke.jsx)("div", { className: i(Qe, a), children: e });
 }
 ((Ue.Glow = function ({ src: e, size: a, className: s }) {
-  return (0, ke.jsx)(g, {
+  return (0, ke.jsx)(b, {
     className: s,
     style: { width: a.width, height: a.height },
     src: e,
@@ -440,7 +440,7 @@ function ia({ children: e, className: a, ...s }) {
       $(s, () => s.current?.play()),
       (0, ke.jsx)("div", {
         className: i(Je, a),
-        children: (0, ke.jsx)(b, { ref: s, className: Ze, src: e, loop: !0 }),
+        children: (0, ke.jsx)(g, { ref: s, className: Ze, src: e, loop: !0 }),
       })
     );
   }),
@@ -459,11 +459,11 @@ var na = { opacity: 0, transform: "scale(0.96)", filter: "brightness(1.5)", imme
     config: { duration: 200, easing: f.easeOutCubic },
   }),
   fa = (e = 200) => ({ to: { opacity: 1 }, config: { duration: e, easing: f.easeOutCubic } }),
-  ga = (e = 400) => ({
+  ba = (e = 400) => ({
     to: { opacity: 1, transform: "scale(1)", filter: "brightness(1)" },
     config: { duration: e, easing: f.easeInOutCubic },
   }),
-  ba = (e = 500) => ({
+  ga = (e = 500) => ({
     to: [
       { opacity: 1, transform: "scale(1.4)", filter: "brightness(3)", visibility: "visible" },
       la,
@@ -525,7 +525,7 @@ var ha = "Compensation_db29c4dc",
       u = (0, he.useRef)(null),
       p = K(u),
       [_, f] = a(() => ca),
-      [g, x] = a(() => oa),
+      [b, x] = a(() => oa),
       [w, h] = a(() => ma),
       y = wa(t),
       v = me(ye);
@@ -545,7 +545,7 @@ var ha = "Compensation_db29c4dc",
                 u.current?.play());
               break;
             case Se(Ce, s).name:
-              (h.start(pa), x.start(ba()));
+              (h.start(pa), x.start(ga()));
           }
         };
         return (
@@ -557,7 +557,7 @@ var ha = "Compensation_db29c4dc",
       }, [d, v.events, s]),
       (0, he.useEffect)(() => {
         const e = () => {
-          (h.start({ from: { display: "flex" }, config: { duration: 0 } }), x.start(ba(0)));
+          (h.start({ from: { display: "flex" }, config: { duration: 0 } }), x.start(ga(0)));
         };
         return (
           v.events.on("skipAll", e),
@@ -577,7 +577,7 @@ var ha = "Compensation_db29c4dc",
               size: { width: y.compensationGlowSize, height: y.compensationGlowSize },
             }),
           }),
-          (0, ke.jsx)(b, {
+          (0, ke.jsx)(g, {
             ref: u,
             className: va,
             style: { width: y.compensationGlowSize, height: y.compensationGlowSize },
@@ -587,7 +587,7 @@ var ha = "Compensation_db29c4dc",
             },
           }),
           (0, ke.jsx)(m.div, {
-            style: { ...g, visibility: g.visibility },
+            style: { ...b, visibility: b.visibility },
             children: (0, ke.jsx)(ne, {
               icon: O(e, l.S600x450, e.isCompensation),
               sizes: { height: y.rewardHeight, width: y.rewardWidth },
@@ -648,9 +648,9 @@ var ha = "Compensation_db29c4dc",
     const { model: r, controls: n } = we(),
       o = r.eventName.get(),
       { images: l, videos: d, texts: u, sounds: p } = r.computes.resources(),
-      [_, g] = (0, he.useState)(!1),
-      b = wa(t),
-      x = _e(pe, (e) => e.value),
+      [_, b] = (0, he.useState)(!1),
+      g = wa(t),
+      x = _e(Q, (e) => e.value),
       [w, y] = a(() => na),
       [v, N] = a(() => na),
       [R, C] = a(() => ua),
@@ -663,13 +663,13 @@ var ha = "Compensation_db29c4dc",
             n.setActiveRareReward(e);
             break;
           case Se(je, s).name:
-            g(!0);
+            b(!0);
             break;
           case Se(ve, s).name:
             (y.start(_a()), N.start(_a()), C.start(fa()), j.sound(p.rewardAppear));
             break;
           case Se(Ne, s).name:
-            (y.start(ga()), C.start(fa()), N.start(ga()));
+            (y.start(ba()), C.start(fa()), N.start(ba()));
             break;
           case Se(Te, s).name:
             y.start({
@@ -700,7 +700,7 @@ var ha = "Compensation_db29c4dc",
                 config: { duration: 0 },
               }),
               N.start({ from: { opacity: 0 }, config: { duration: 0 } }))
-            : (y.start(ga(0)), N.start(ga(0))),
+            : (y.start(ba(0)), N.start(ba(0))),
             C.start(fa(0)));
         };
         return (
@@ -714,7 +714,7 @@ var ha = "Compensation_db29c4dc",
       E = h({
         contentId: Number(z),
         args: { tooltipId: V, boxCategory: e.icon, eventName: o },
-        disabled: x !== de.initial,
+        disabled: x !== pe.initial,
       }),
       O = I(B) ? d.rareGlow : A(B) ? d.commonGlow : "";
     return (0, ke.jsxs)(ia, {
@@ -724,24 +724,24 @@ var ha = "Compensation_db29c4dc",
         e.isCompensation && (0, ke.jsx)(Ra, { id: s, reward: e, isTop1: t, className: Ba }),
         Boolean(O) &&
           (0, ke.jsx)(m.div, {
-            style: { opacity: R.opacity, width: b.glowSize, height: b.glowSize },
+            style: { opacity: R.opacity, width: g.glowSize, height: g.glowSize },
             className: za,
             children: (0, ke.jsx)(ia.RareGlow, { src: O }),
           }),
         (0, ke.jsx)(m.div, {
           style: { ...w },
-          children: (0, ke.jsx)(te, {
+          children: (0, ke.jsx)(re, {
             reward: e,
-            sizes: b,
+            sizes: g,
             countText: u.multiplier,
             currentAnimationState: x,
           }),
         }),
         (0, ke.jsx)(m.div, {
-          style: { ...v, width: S ? b.rewardWidth : void 0 },
+          style: { ...v, width: S ? g.rewardWidth : void 0 },
           children: S
-            ? (0, ke.jsx)(W, { reward: e, style: b, className: Ia })
-            : (0, ke.jsx)(Ca, { reward: e, style: { labelFontSize: b.nameHeight } }),
+            ? (0, ke.jsx)(W, { reward: e, style: g, className: Ia })
+            : (0, ke.jsx)(Ca, { reward: e, style: { labelFontSize: g.nameHeight } }),
         }),
         T(e) &&
           !e.isCompensation &&
@@ -752,18 +752,18 @@ var ha = "Compensation_db29c4dc",
               image: l.previewIcon,
               onClick: () =>
                 n.goPreview({ bonusType: e.name, bonusId: e.id ? e.id : "", styleID: e.styleID }),
-              className: i(Pa, x === de.initial && ka),
+              className: i(Pa, x === pe.initial && ka),
             }),
           }),
         _ &&
-          (0, ke.jsx)(ee, {
+          (0, ke.jsx)(ae, {
             className: Va,
-            style: { width: b.rareVideoSize, height: b.rareVideoSize },
+            style: { width: g.rareVideoSize, height: g.rareVideoSize },
             sound: e.rarity === P.Rare ? p.rareAnimation : p.epicAnimation,
             src: d[e.rarity],
             show: _,
             onEnded: function () {
-              (k.resume(), g(!1));
+              (k.resume(), b(!1));
             },
           }),
       ],
@@ -777,12 +777,12 @@ var ha = "Compensation_db29c4dc",
       n = s.computes.mainRewards(),
       o = s.extraBonuses.get().length,
       [l, c] = (0, he.useState)(0),
-      d = _e(pe, (e) => e.value),
+      d = _e(Q, (e) => e.value),
       m = me(ye);
     return (
       (0, he.useEffect)(() => {
         const e = (e) => {
-          if (e.name === Ae) pe.send({ type: o > 0 ? X.toExtra : X.toPage });
+          if (e.name === Ae) Q.send({ type: o > 0 ? de.toExtra : de.toPage });
         };
         return (
           m.events.on("change", e),
@@ -793,13 +793,13 @@ var ha = "Compensation_db29c4dc",
       }, [m.events, t, o]),
       (0, he.useEffect)(() => {
         switch (Z(d)) {
-          case de.skip:
+          case pe.skip:
             m.skipAll();
             break;
-          case de.preparation:
+          case pe.preparation:
             (m.reset(), c(Ga));
             break;
-          case de.rewards:
+          case pe.rewards:
             m.start();
         }
       }, [d]),
@@ -840,21 +840,21 @@ var ha = "Compensation_db29c4dc",
       u = a.reroll.get(),
       p = a.activeRareReward.get(),
       _ = a.eventName.get(),
-      [f, g] = (0, he.useState)(!1),
-      b = Q(),
-      x = _e(pe, (e) => e.value);
-    const w = { active: f, reset: (0, he.useCallback)(() => g(!1), []) },
+      [f, b] = (0, he.useState)(!1),
+      g = U(),
+      x = _e(Q, (e) => e.value);
+    const w = { active: f, reset: (0, he.useCallback)(() => b(!1), []) },
       h = me(ye),
       y = (0, he.useCallback)(() => {
-        (s.clearActiveRareReward(), g(!0), h.resume());
+        (s.clearActiveRareReward(), b(!0), h.resume());
       }, [h, s]);
     return (0, ke.jsxs)(ce, {
-      className: i(Wa.base, x === de.initial && Wa.base__ready),
+      className: i(Wa.base, x === pe.initial && Wa.base__ready),
       children: [
         Boolean(p) &&
           (0, ke.jsx)(ce.Overlay, {
             className: Wa.overlay,
-            children: (0, ke.jsx)(re, {
+            children: (0, ke.jsx)(ie, {
               res: M(_, p),
               rareBonus: p,
               texts: d,
@@ -866,7 +866,7 @@ var ha = "Compensation_db29c4dc",
               minimized: !o,
             }),
           }),
-        (0, ke.jsx)(ce.Header, { text: d.headerTitle, className: b }),
+        (0, ke.jsx)(ce.Header, { text: d.headerTitle, className: g }),
         (0, ke.jsxs)(ce.Body, {
           children: [
             (0, ke.jsx)(Da, { resume: w, className: i(m > 0 && Wa.rewardsPosition) }),
@@ -876,14 +876,14 @@ var ha = "Compensation_db29c4dc",
         (0, ke.jsxs)(oe, {
           eventName: _,
           boxes: { category: t, guaranteedCounts: n },
-          className: b,
+          className: g,
           children: [
             (0, ke.jsx)(oe.Primary, {
               actions: {
                 ...s,
                 openNext: () =>
                   (function (a) {
-                    (e(a), pe.send({ type: X.toPreparation }));
+                    (e(a), Q.send({ type: de.toPreparation }));
                   })(s.openNext),
               },
               balance: r,
@@ -896,13 +896,13 @@ var ha = "Compensation_db29c4dc",
               }),
           ],
         }),
-        (0, ke.jsx)(ae, {
+        (0, ke.jsx)(se, {
           eventName: _,
           hasOpeningVideo: a.computes.hasOpeningVideo(),
           controls: s,
           isAnimationActive: c,
           isShopVisible: l && 0 === r,
-          className: b,
+          className: g,
         }),
       ],
     });
@@ -921,35 +921,35 @@ var ha = "Compensation_db29c4dc",
       c = e.computes.multimediaResource(),
       d = e.computes.isOpeningComplex(),
       u = e.isReopen.get(),
-      p = _e(pe, (e) => e.value),
+      p = _e(Q, (e) => e.value),
       _ = me(ye);
     (x(() => {
-      p === de.initial && a.close();
+      p === pe.initial && a.close();
     }),
       (0, he.useEffect)(
         () => (
-          pe.start(),
+          Q.start(),
           () => {
-            pe.stop();
+            Q.stop();
           }
         ),
         [],
       ),
       (0, he.useEffect)(() => {
-        pe.send({ type: X.setAnimationComplex, isAnimationComplex: i && d });
+        Q.send({ type: de.setAnimationComplex, isAnimationComplex: i && d });
       }, [i, d]));
     const f = (0, he.useRef)(a.openNext),
-      g = (0, he.useCallback)(() => f.current(), []);
+      b = (0, he.useCallback)(() => f.current(), []);
     ((0, he.useEffect)(() => {
-      o && ((f.current = a.reroll), pe.send({ type: X.toPreparation }));
+      o && ((f.current = a.reroll), Q.send({ type: de.toPreparation }));
     }, [o, a.reroll]),
-      ie(u, n, p));
-    const { loadingStyle: b, contentStyle: w } = se(p, g);
-    return (0, ke.jsxs)(U, {
+      te(u, n, p));
+    const { loadingStyle: g, contentStyle: w } = ee(p, b);
+    return (0, ke.jsxs)(Y, {
       className: $a,
       ref: _.rootRef,
       children: [
-        (0, ke.jsx)(Y, {
+        (0, ke.jsx)(J, {
           rarity: l,
           minimized: !r,
           res: c,
@@ -957,10 +957,10 @@ var ha = "Compensation_db29c4dc",
           onPlay: () => a.setIsVideoPlaying(!0),
           onEnded: () => a.setIsVideoPlaying(!1),
         }),
-        Z(p) !== J &&
+        Z(p) !== X &&
           (0, ke.jsx)(m.div, {
             style: w,
-            children: (0, ke.jsx)(U.Content, {
+            children: (0, ke.jsx)(Y.Content, {
               children: (0, ke.jsx)(Ha, {
                 onPreparation: (e) => {
                   f.current = e;
@@ -968,11 +968,11 @@ var ha = "Compensation_db29c4dc",
               }),
             }),
           }),
-        p === de.waiting &&
+        p === pe.waiting &&
           (0, ke.jsx)(m.div, {
-            style: b,
+            style: g,
             className: La,
-            children: (0, ke.jsx)(U.Waiting, { image: s.loader, text: t.loader }),
+            children: (0, ke.jsx)(Y.Waiting, { image: s.loader, text: t.loader }),
           }),
       ],
     });
